@@ -318,7 +318,7 @@
 
       <div class="ds-comp">
         <header><h3 class="h3">Badge rekomendasi</h3><code>&lt;PickBadge&gt; · .badge-pick</code></header>
-        <div class="ds-demo row"><PickBadge /><article class="tile" style="max-width:220px" data-cursor="swipe"><p class="label tile-top">#digitalisasi<PickBadge /></p><h3><a href="#designsystem"><span>Hover: bintangnya berputar</span></a></h3></article></div>
+        <div class="ds-demo row"><PickBadge /><article class="tile" style="max-width:220px" data-cursor="swipe"><div class="tile-top"><span class="label">#digitalisasi</span><PickBadge /></div><h3><a href="#designsystem"><span>Hover: bintangnya berputar</span></a></h3></article></div>
         <p class="small muted">Untuk konten bertanda <code>pick: true</code> di content pack. Item pick otomatis naik ke urutan teratas halaman 1 di Blog, Decks, dan Posts. Isian <code>--ink</code> dengan teks <code>--a1</code>: kontrasnya sama dengan aksen bertinta, jadi tetap terbaca di atas tile beraksen.</p>
       </div>
 
@@ -337,7 +337,7 @@
       <div class="ds-comp">
         <header><h3 class="h3">Papan seri</h3><code>&lt;SeriesBoard cta&gt;</code></header>
         <div class="ds-demo"><SeriesBoard cta={false} /></div>
-        <p class="small muted">Cerita enam langkah dalam bentuk papan kanban. Autoplay hanya saat terlihat di layar, berhenti saat di-hover, di-fokus, atau saat pembaca menekan kontrol. Tombol panah kiri/kanan dan titik langkah selalu tersedia. Durasi dibaca dari <code>--dur-loop</code> dan <code>--dur-7</code>, easing dari <code>--spring</code>. Dengan reduce motion: tanpa autoplay, langsung di langkah 5. Paket pengetahuan yang mengalir di garis hanya memakai transform.</p>
+        <p class="small muted">Cerita enam langkah dalam bentuk papan kanban. Autoplay hanya saat terlihat di layar, berhenti saat di-hover, di-fokus, atau saat pembaca menekan kontrol. Tombol panah kiri/kanan dan titik langkah selalu tersedia. Durasi dibaca dari <code>--dur-loop</code> dan <code>--dur-7</code>, easing dari <code>--spring</code>. Dengan reduce motion: tanpa autoplay, langsung di langkah 5. Paket pengetahuan yang mengalir di garis hanya memakai transform dan ikut berhenti saat dijeda atau keluar layar. Lompatan kartu tujuan berdurasi 2,5 × <code>--dur-7</code> (dua lompatan, sengaja di luar skala).</p>
       </div>
 
       <div class="ds-comp">

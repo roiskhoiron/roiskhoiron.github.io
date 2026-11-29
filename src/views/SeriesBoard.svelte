@@ -42,6 +42,8 @@
 
   let step = 0;
   let playing = true;
+  let userPlay = false; // Play pressed by the reader: hover and focus do not pause it
+  let stepped = false; // the reader changed step: announce captions from now on
   let inView = false;
   let hovered = false;
   let shown = false; // the board has entered the screen once
@@ -101,22 +103,26 @@
     const end = to(t);
     if (!animated || still || step > 1) { hop.style.transform = end; guess = true; return; }
     guess = false;
+    // each leg springs on its own; the whole path runs linear (2 legs × 1.25 × --dur-7)
     const spring = css('--spring') || 'ease-out';
     const anim = hop.animate([
-      { transform: 'translate(0px, 0px)', opacity: 1 },
-      { transform: to(m, 34) + ' rotate(3deg)', opacity: 0.85, offset: 0.25 },
-      { transform: to(m), opacity: 0.7, offset: 0.45 },
-      { transform: to(t, 34) + ' rotate(-3deg)', opacity: 0.6, offset: 0.7 },
+      { transform: 'translate(0px, 0px)', opacity: 1, easing: spring },
+      { transform: to(m, 34) + ' rotate(3deg)', opacity: 0.85, offset: 0.25, easing: spring },
+      { transform: to(m), opacity: 0.7, offset: 0.45, easing: spring },
+      { transform: to(t, 34) + ' rotate(-3deg)', opacity: 0.6, offset: 0.7, easing: spring },
       { transform: end, opacity: 0.5 }
-    ], { duration: ms('--dur-7') * 2.5, easing: spring });
+    ], { duration: ms('--dur-7') * 2.5, easing: 'linear', fill: 'forwards' });
     running.push(anim);
-    anim.onfinish = () => { hop.style.transform = end; guess = true; running = running.filter((r) => r !== anim); };
+    // land, then hand opacity back to CSS so the guess fades up instead of snapping
+    anim.onfinish = () => { hop.style.transform = end; guess = true; anim.cancel(); running = running.filter((r) => r !== anim); };
   }
 
   // knowledge packets travel every visible link, on a loop
+  $: moving = playing && inView && (userPlay || !hovered) && !still;
   function flow() {
-    packets.forEach((p) => p.getAnimations().forEach((a) => a.cancel()));
-    if (still || !board) return;
+    packets.forEach((p) => p?.getAnimations().forEach((a) => a.cancel()));
+    // packets move only while the story plays and is on screen; pausing stops everything
+    if (!moving || !board) return;
     const svgPaths = board.querySelectorAll<SVGPathElement>('.sb-link-top');
     const loop = ms('--dur-loop');
     svgPaths.forEach((path, i) => {
@@ -134,7 +140,7 @@
   function go(i: number, user = false) {
     const prev = step;
     step = Math.max(0, Math.min(last, i));
-    if (user) playing = false;
+    if (user) { playing = false; userPlay = false; stepped = true; }
     placeHop(step === 1 && prev === 0);
     queueMicrotask(flow);
     schedule();
@@ -142,14 +148,18 @@
 
   function schedule() {
     clearTimeout(timer);
-    if (!playing || !inView || hovered || still) return;
-    if (step === last) { playing = false; return; }
+    moving = playing && inView && (userPlay || !hovered) && !still;
+    queueMicrotask(flow);
+    if (!moving) return;
+    if (step === last) { playing = false; userPlay = false; queueMicrotask(flow); return; }
     timer = setTimeout(() => go(step + 1), ms('--dur-loop') + ms('--dur-7'));
   }
   function toggle() {
-    if (playing) { playing = false; clearTimeout(timer); return; }
-    playing = true;
-    if (step === last) go(0); else schedule();
+    stepped = true;
+    if (playing) { playing = false; userPlay = false; schedule(); return; }
+    playing = true; userPlay = true;
+    if (step === last) { step = 0; placeHop(false); }
+    schedule();
   }
   function key(e: KeyboardEvent) {
     if (e.key === 'ArrowRight') { e.preventDefault(); go(step + 1, true); }
@@ -161,7 +171,9 @@
   let io: IntersectionObserver;
   let ro: ResizeObserver;
   onMount(() => {
-    still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const rm = matchMedia('(prefers-reduced-motion: reduce)');
+    still = rm.matches;
+    rm.addEventListener('change', () => { still = rm.matches; if (still) { playing = false; userPlay = false; } schedule(); });
     wideMq = matchMedia('(min-width: 720px)');
     if (still) { playing = false; step = 4; }
     measure();
@@ -177,11 +189,11 @@
   onDestroy(() => { clearTimeout(timer); io?.disconnect(); ro?.disconnect(); running.forEach((a) => a.cancel()); });
 </script>
 
-<section class="sb" aria-label="Seri digitalisasi bisnis dalam enam langkah" on:mouseenter={() => { hovered = true; clearTimeout(timer); }} on:mouseleave={() => { hovered = false; schedule(); }} on:focusin={() => { hovered = true; clearTimeout(timer); }} on:focusout={() => { hovered = false; schedule(); }}>
-  <div class="sb-caption" aria-live="polite">
+<section class="sb" aria-label="Seri digitalisasi bisnis dalam enam langkah" on:mouseenter={() => { hovered = true; schedule(); }} on:mouseleave={() => { hovered = false; schedule(); }} on:focusin={() => { hovered = true; schedule(); }} on:focusout={() => { hovered = false; schedule(); }}>
+  <div class="sb-caption" aria-live={stepped ? 'polite' : 'off'} aria-atomic="true">
     {#key step}
       <p class="label">Langkah {step + 1} dari {steps.length}</p>
-      <h3 class="sb-h">{steps[step].h}</h3>
+      <p class="sb-h">{steps[step].h}</p>
       <p class="sb-s">{steps[step].s}</p>
     {/key}
   </div>
@@ -194,7 +206,7 @@
         {#each Array(lane.slots) as _, s}
           <div class="sb-slot" bind:this={slotEls[l + '-' + s]}>
             {#each cards.filter((c) => c[0] === l && c[1] === s) as c}
-              <div class="sb-card" class:on={step >= c[2] && step < last + 1}>{c[3]}</div>
+              <div class="sb-card" class:on={step >= c[2]} aria-hidden={step < c[2]}>{c[3]}</div>
             {/each}
           </div>
         {/each}
@@ -215,7 +227,7 @@
       {/each}
     </svg>
 
-    <div class="sb-card sb-hop" class:on={step <= 1} class:guess bind:this={hop} style={hopBox}>
+    <div class="sb-card sb-hop" class:on={step <= 1} class:guess bind:this={hop} style={hopBox} aria-hidden={step > 1}>
       {guess ? 'Tebakan' : 'Tujuan bisnis'}
     </div>
 
@@ -229,13 +241,13 @@
   </div>
 
   <div class="sb-controls">
-    <button class="icon-btn" on:click={() => go(step - 1, true)} disabled={step === 0} aria-label="Langkah sebelumnya">←</button>
+    <button class="icon-btn" on:click={() => go(step - 1, true)} aria-disabled={step === 0} aria-label="Langkah sebelumnya">←</button>
     <div class="sb-dots">
       {#each steps as s, i}
-        <button class="sb-dot" class:run={playing && inView && !hovered && i === step} style="--hold:{hold}ms" aria-label="Langkah {i + 1}: {s.h}" aria-current={i === step ? 'step' : undefined} on:click={() => go(i, true)}><i></i></button>
+        <button class="sb-dot" class:run={moving && i === step} style="--hold:{hold}ms" aria-label="Langkah {i + 1}: {s.h}" aria-current={i === step ? 'step' : undefined} on:click={() => go(i, true)}><i></i></button>
       {/each}
     </div>
-    <button class="icon-btn" on:click={() => go(step + 1, true)} disabled={step === last} aria-label="Langkah berikutnya">→</button>
+    <button class="icon-btn" on:click={() => go(step + 1, true)} aria-disabled={step === last} aria-label="Langkah berikutnya">→</button>
     <button class="icon-btn sb-play" on:click={toggle} aria-pressed={playing}>{playing ? 'Jeda' : step === last ? 'Putar ulang' : 'Putar'}</button>
   </div>
 </section>

@@ -413,7 +413,7 @@ const slide = (label: string, title: string, body: string, extra: Partial<PostSl
 
 export const postSlides: Record<string, PostSlide[]> = {
   [s1]: [
-    slide('Digitalisasi · 1/5', 'Proyekmu molor bukan karena programmernya', 'Dari pengalaman saya, digitalisasi jarang gagal karena teknologi. Akarnya: knowledge transfer yang putus. Geser →'),
+    slide('Digitalisasi · 1/5', 'Proyek molor bukan salah programmer', 'Dari pengalaman saya, digitalisasi jarang gagal karena teknologi. Akarnya: knowledge transfer yang putus. Geser →'),
     slide('Gray zone', 'Pemilik hanya punya dua pertanyaan', 'Kapan jadi, dan berapa biayanya. Semua yang terjadi di antara keduanya jadi area abu-abu.', { bullets: ['Tidak ada yang tahu persis apa yang dijanjikan.', 'Permintaan baru masuk tanpa catatan.', 'Tebakan manajer diwariskan ke tim teknis.'] }),
     slide('Ilustrasi', 'Satu fitur "kecil" di bulan kedua', 'Tim mengerjakannya diam-diam. Timeline molor. Di akhir, pemilik bertanya kenapa jadwal meleset. Tidak ada catatan apa pun.'),
     slide('Solusinya', 'Kontrak cara kerja per milestone', 'Owner, product manager, dan project manager sepakat sebelum mulai.', { bullets: ['Owner: goals milestone (biasanya MVP).', 'PjM: budget dan timeline.', 'PM: requirement dan resource.', 'Titik tengah ketemu → tanda tangan.'] }),

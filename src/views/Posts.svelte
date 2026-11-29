@@ -19,7 +19,7 @@
   <div class="tiles">
     {#each asPosts(shown) as p (p.slug)}
       <article class="tile" data-cursor="swipe">
-        <p class="label tile-top">#{p.tag}{#if p.pick}<PickBadge />{/if}</p>
+        <div class="tile-top"><span class="label">#{p.tag}</span>{#if p.pick}<PickBadge />{/if}</div>
         <h3><a href="#posts/{p.slug}"><span>{p.title}</span></a></h3>
         <p>{p.desc}</p>
         <div class="foot label"><span>{fmtDate(p.date)}</span><ShareButton variant="mini" item={{ section: 'posts', slug: p.slug, title: p.title, text: p.desc, tags: [p.tag] }} /></div>

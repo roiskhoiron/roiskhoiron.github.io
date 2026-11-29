@@ -51,7 +51,7 @@ export const decks: Deck[] = [
 ];
 
 export const posts: Post[] = [
-  post(s1, 'Proyekmu Molor Bukan Karena Programmernya',
+  post(s1, 'Proyek Molor Bukan Salah Programmer',
     'Satu permintaan "kecil" di bulan kedua bisa menggeser seluruh jadwal. Begini kontrak milestone membuat setiap perubahan punya harga yang terlihat. Part 1/5.'),
   post(s2, 'Kode Rapi, Tapi Tidak Ada yang Pakai',
     'Tim membangun daftar fitur dari kantor pusat. Agent di lapangan tetap bekerja dengan cara lama. Tiga pertanyaan BPM yang mencegahnya. Part 2/5.'),
