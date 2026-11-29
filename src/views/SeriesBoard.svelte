@@ -114,7 +114,11 @@
     ], { duration: ms('--dur-7') * 2.5, easing: 'linear', fill: 'forwards' });
     running.push(anim);
     // land, then hand opacity back to CSS so the guess fades up instead of snapping
-    anim.onfinish = () => { hop.style.transform = end; guess = true; anim.cancel(); running = running.filter((r) => r !== anim); };
+    anim.onfinish = () => {
+      hop.style.transform = end; hop.style.opacity = '0.5'; guess = true; anim.cancel();
+      requestAnimationFrame(() => requestAnimationFrame(() => { hop.style.opacity = ''; }));
+      running = running.filter((r) => r !== anim);
+    };
   }
 
   // knowledge packets travel every visible link, on a loop
@@ -241,6 +245,7 @@
   </div>
 
   <div class="sb-controls">
+    <div class="sb-nav">
     <button class="icon-btn" on:click={() => go(step - 1, true)} aria-disabled={step === 0} aria-label="Langkah sebelumnya">←</button>
     <div class="sb-dots">
       {#each steps as s, i}
@@ -248,6 +253,7 @@
       {/each}
     </div>
     <button class="icon-btn" on:click={() => go(step + 1, true)} aria-disabled={step === last} aria-label="Langkah berikutnya">→</button>
+    </div>
     <button class="icon-btn sb-play" on:click={toggle} aria-pressed={playing}>{playing ? 'Jeda' : step === last ? 'Putar ulang' : 'Putar'}</button>
   </div>
 </section>

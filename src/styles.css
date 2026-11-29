@@ -552,6 +552,7 @@ footer { padding-bottom: 96px; }
 .sb-sub { font-size: var(--text-lead); font-weight: 600; }
 .sb-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 8px; }
 .sb-controls .icon-btn[aria-disabled='true'] { opacity: 0.4; cursor: default; }
+.sb-nav { display: flex; align-items: center; gap: 4px; } /* arrows and dots stay on one row; only Play wraps */
 .sb-dots { display: flex; }
 .sb-dot { display: grid; place-items: center; width: 40px; height: 40px; }
 .sb-dot i { position: relative; display: block; width: 22px; height: 10px; overflow: hidden; border-radius: var(--radius-pill); border: var(--border-hair) solid var(--fg); background: var(--card); transform: scaleX(0.55); transition: transform var(--dur-3) var(--spring), background var(--dur-1) var(--ease); }
