@@ -9,8 +9,13 @@
   import { glideTo } from '../lib/scroll';
   import Pager from './Pager.svelte';
   import ShareButton from './ShareButton.svelte';
+  import PickBadge from './PickBadge.svelte';
+  import SeriesNav from './SeriesNav.svelte';
+  import SeriesBoard from './SeriesBoard.svelte';
+  import { parts } from '../lib/packs/digitalisasi/meta';
+  import { fig, node, ask, arr, row, loop } from '../lib/blog-html';
 
-  const VERSION = '1.0';
+  const VERSION = '1.1';
   const REPO = 'https://github.com/roiskhoiron/roiskhoiron.github.io/blob/master/';
 
   // ── colour maths for the contrast table (WCAG 2.x) ──
@@ -76,7 +81,7 @@
   const jump = (id: string) => glideTo(document.getElementById(id));
 
   // keep in step with the component table in docs/design/DESIGN_SYSTEM.md
-  const components = ['Button', 'Tab / filter', 'Field', 'Tag', 'Highlighter, link', 'Section head', 'Deck card', 'Carousel tile', 'List entry', 'Door', 'Stats', 'Sticker', 'Pager', 'Share', 'Player'];
+  const components = ['Button', 'Tab / filter', 'Field', 'Tag', 'Highlighter, link', 'Section head', 'Deck card', 'Carousel tile', 'List entry', 'Door', 'Stats', 'Sticker', 'Pager', 'Share', 'Player', 'Pick badge', 'Article figure', 'Series nav', 'Series board'];
   const demoItem = { section: 'decks' as const, slug: 'sejarah-apollo-11', title: 'Apollo 11: Alarm 1202 dan Software yang Tidak Panik', text: 'Contoh item untuk tombol share di halaman design system.', tags: ['sejarah'] };
 </script>
 
@@ -309,6 +314,30 @@
         <header><h3 class="h3">Tombol share</h3><code>&lt;ShareButton variant="icon|pill|mini"&gt;</code></header>
         <div class="ds-demo row"><ShareButton item={demoItem} /><ShareButton item={demoItem} variant="pill" /><ShareButton item={demoItem} variant="mini" /></div>
         <p class="small muted">Membuka sheet berbagi dengan tab Kirim link dan Studio posting.</p>
+      </div>
+
+      <div class="ds-comp">
+        <header><h3 class="h3">Badge rekomendasi</h3><code>&lt;PickBadge&gt; · .badge-pick</code></header>
+        <div class="ds-demo row"><PickBadge /><article class="tile" style="max-width:220px" data-cursor="swipe"><p class="label tile-top">#digitalisasi<PickBadge /></p><h3><a href="#designsystem"><span>Hover: bintangnya berputar</span></a></h3></article></div>
+        <p class="small muted">Untuk konten bertanda <code>pick: true</code> di content pack. Item pick otomatis naik ke urutan teratas halaman 1 di Blog, Decks, dan Posts. Isian <code>--ink</code> dengan teks <code>--a1</code>: kontrasnya sama dengan aksen bertinta, jadi tetap terbaca di atas tile beraksen.</p>
+      </div>
+
+      <div class="ds-comp">
+        <header><h3 class="h3">Diagram artikel</h3><code>fig() · node() · arr() · pair() · loop()</code></header>
+        <div class="ds-demo prose" style="font-size:inherit">{@html fig('Perubahan boleh masuk, asal lewat kontrak', 'Contoh: kotak, panah, satu langkah kunci, satu jalur balik.', row(node('Goals', 'Business owner'), arr(), ask('Setuju?'), arr('ya'), node('Kontrak', 'Ditandatangani', true)), loop('Tidak setuju: revisi, lalu ajukan ulang.'))}</div>
+        <p class="small muted">Helper di <code>src/lib/blog-html.ts</code>. Teksnya teks asli (bisa dibaca screen reader dan dicari), bukan gambar. Di HP baris menumpuk dan panah berputar ke bawah. Tabel (<code>table()</code>) dan kutipan (<code>quote()</code>) memakai keluarga yang sama; tabel lebar bisa digeser, tidak memaksa kolom melebar.</p>
+      </div>
+
+      <div class="ds-comp">
+        <header><h3 class="h3">Navigasi seri</h3><code>&lt;SeriesNav slug&gt;</code></header>
+        <div class="ds-demo"><SeriesNav slug={parts[1].slug} /></div>
+        <p class="small muted">Muncul di atas dan bawah artikel seri. Part aktif ditandai <code>aria-current="page"</code>, bukan warna saja.</p>
+      </div>
+
+      <div class="ds-comp">
+        <header><h3 class="h3">Papan seri</h3><code>&lt;SeriesBoard cta&gt;</code></header>
+        <div class="ds-demo"><SeriesBoard cta={false} /></div>
+        <p class="small muted">Cerita enam langkah dalam bentuk papan kanban. Autoplay hanya saat terlihat di layar, berhenti saat di-hover, di-fokus, atau saat pembaca menekan kontrol. Tombol panah kiri/kanan dan titik langkah selalu tersedia. Durasi dibaca dari <code>--dur-loop</code> dan <code>--dur-7</code>, easing dari <code>--spring</code>. Dengan reduce motion: tanpa autoplay, langsung di langkah 5. Paket pengetahuan yang mengalir di garis hanya memakai transform.</p>
       </div>
 
       <div class="ds-comp">

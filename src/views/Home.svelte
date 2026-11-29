@@ -1,5 +1,8 @@
 <script lang="ts">
   import ShareButton from './ShareButton.svelte';
+  import PickBadge from './PickBadge.svelte';
+  import SeriesBoard from './SeriesBoard.svelte';
+  import { parts, SERIES } from '../lib/packs/digitalisasi/meta';
   import { videosData } from '../lib/data';
   import { allDecks, allPosts, allNotes } from '../lib/content';
   import { buildFeed, fmtDate, kindLabel, kindRoute, type FeedKind } from '../lib/feed';
@@ -17,7 +20,7 @@
   $: items = (kind === 'all' ? feed.filter((f, i) => feed.findIndex((g) => g.title === f.title) === i) : feed.filter((f) => f.kind === kind)).slice(0, 6);
   $: allHref = kind === 'all' || kind === 'blog' ? '#blog' : '#' + kindRoute[kind];
   $: allText = kind === 'deck' ? `All ${allDecks.length} decks` : kind === 'post' ? `All ${allPosts.length} carousels` : `All ${allNotes.length} notes`;
-  const pick = allNotes.find((b) => b.featured) ?? allNotes[0];
+  const pick = allNotes.find((b) => b.pick) ?? allNotes.find((b) => b.featured) ?? allNotes[0];
   const cta = { blog: 'Read', post: 'Swipe', deck: 'Open' };
   // stickers land somewhere different on every visit
   const stickers = profile.stack.map((name) => ({ name, left: Math.random() * 68, top: 1 + Math.random() * 46 }));
@@ -102,9 +105,29 @@
   </div>
 </section>
 
+<section class="section" aria-labelledby="series-h">
+  <div class="section-head"><span class="no">02</span><h2 class="h2" id="series-h">Start with this series.</h2></div>
+  <div class="series">
+    <div class="series-intro">
+      <PickBadge />
+      <h3 class="h3">{SERIES}</h3>
+      <p class="muted small">Lima part dari sekitar enam tahun saya sebagai software and product engineer: kenapa digitalisasi molor, dan cara menyambung kembali alur pengetahuan dari business owner sampai QA. Tersedia sebagai blog, deck, dan carousel.</p>
+      <ol class="series-parts">
+        {#each parts as p, i}
+          <li>
+            <a class="series-part" href="#blog/{p.slug}"><span class="n">{i + 1}</span><span><b>{p.short}</b><small>{p.who}</small></span></a>
+            <span class="series-alt"><a class="link" href="#decks/{p.slug}">Deck</a><a class="link" href="#posts/{p.slug}">Carousel</a></span>
+          </li>
+        {/each}
+      </ol>
+    </div>
+    <SeriesBoard />
+  </div>
+</section>
+
 <section class="section" aria-labelledby="recent-h">
   <div class="section-head">
-    <span class="no">02</span><h2 class="h2" id="recent-h">Fresh from the lab.</h2>
+    <span class="no">03</span><h2 class="h2" id="recent-h">Fresh from the lab.</h2>
     <div class="tabs tools" role="group" aria-label="Filter recent items">
       {#each tabs as [k, label]}
         <button class="tab" aria-pressed={kind === k} on:click={() => (kind = k)}>{label}<span class="n">{count(k)}</span></button>
@@ -114,7 +137,7 @@
   <div class="entries">
     {#each items as it (it.kind + it.slug)}
       <article class="entry" data-cursor={cta[it.kind]}>
-        <div class="entry-meta"><span>{fmtDate(it.date)}</span><span class="kind kind-{it.kind}">{kindLabel[it.kind]}</span></div>
+        <div class="entry-meta"><span>{fmtDate(it.date)}</span><span class="kind kind-{it.kind}">{kindLabel[it.kind]}</span>{#if it.pick}<PickBadge />{/if}</div>
         <div>
           <h3 class="entry-title"><a href="#{kindRoute[it.kind]}/{it.slug}"><span>{it.title}</span></a></h3>
           <p>{it.desc}</p>
@@ -127,7 +150,7 @@
 </section>
 
 <section class="section" aria-labelledby="about-h">
-  <div class="section-head"><span class="no">03</span><h2 class="h2" id="about-h">About, in short.</h2></div>
+  <div class="section-head"><span class="no">04</span><h2 class="h2" id="about-h">About, in short.</h2></div>
   <div class="two" style="padding-top:20px">
     <div class="stack" style="gap:18px">
       <p class="lead">Hi, I'm Khoiron. I work where mobile, backend and AI meet: building for enterprise at Digital Sekuriti Indonesia (AI Care, Callink) and teaching through CodingSkuy.</p>

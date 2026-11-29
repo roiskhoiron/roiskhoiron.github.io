@@ -1,6 +1,7 @@
 <script lang="ts">
   import ShareButton from './ShareButton.svelte';
   import Library from './Library.svelte';
+  import PickBadge from './PickBadge.svelte';
   import { allDecks, slideCount } from '../lib/content';
   import { fmtDate } from '../lib/feed';
   import type { Deck } from '../lib/data';
@@ -21,6 +22,7 @@
       <article class="card" data-cursor="open">
         <span class="tabmark">{kind(d.type)} · {d.lang}</span>
         <span class="label count">{slideCount(d)} slides</span>
+        {#if d.pick}<PickBadge />{/if}
         <h3 class="h3"><a class="stretch" href="#decks/{d.slug}"><span>{d.title}</span></a></h3>
         <p>{d.desc}</p>
         <div class="row" style="gap:6px">{#each d.tags as t}<span class="tag">{t}</span>{/each}</div>

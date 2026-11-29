@@ -1,6 +1,7 @@
 <script lang="ts">
   import ShareButton from './ShareButton.svelte';
   import Library from './Library.svelte';
+  import PickBadge from './PickBadge.svelte';
   import { allNotes } from '../lib/content';
   import { fmtDate } from '../lib/feed';
   import type { BlogPost } from '../lib/data';
@@ -12,8 +13,8 @@
   let filter = 'all', query = '';
   $: q = query.trim().toLowerCase();
   $: found = allNotes.filter((b) => (filter === 'all' || b.tags.includes(filter)) && (!q || (b.title + b.excerpt + b.tags.join(' ')).toLowerCase().includes(q)));
-  // the featured note leads page 1
-  $: lead = found.find((b) => b.featured) ?? found[0];
+  // a recommended note leads page 1, then the featured one
+  $: lead = found.find((b) => b.pick) ?? found.find((b) => b.featured) ?? found[0];
   $: list = lead ? [lead, ...found.filter((b) => b !== lead)] : [];
   const asNotes = (x: unknown) => x as BlogPost[];
 </script>
@@ -25,7 +26,7 @@
     {#each asNotes(shown) as b, i (b.slug)}
       {@const top = page === 1 && i === 0}
       <article class="entry" data-cursor="read" class:featured={top}>
-        <div class="entry-meta"><span>{fmtDate(b.date)}</span><span>{b.mins} min read</span>{#if top}<span class="pen">Pilihan</span>{/if}</div>
+        <div class="entry-meta"><span>{fmtDate(b.date)}</span><span>{b.mins} min read</span>{#if b.pick}<PickBadge />{:else if top}<span class="pen">Pilihan</span>{/if}</div>
         <div>
           <h2 class="entry-title"><a href="#blog/{b.slug}"><span>{b.title}</span></a></h2>
           <p style="margin-top:6px">{b.excerpt}</p>
