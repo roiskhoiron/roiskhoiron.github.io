@@ -1,7 +1,7 @@
 import { allDecks, allPosts, allNotes, slideCount } from './content';
 
 export type FeedKind = 'blog' | 'post' | 'deck';
-export type FeedItem = { kind: FeedKind; slug: string; title: string; desc: string; date: string; meta: string };
+export type FeedItem = { kind: FeedKind; slug: string; title: string; desc: string; date: string; meta: string; pick?: boolean };
 
 export const kindLabel: Record<FeedKind, string> = { blog: 'Blog', post: 'Carousel', deck: 'Deck' };
 export const kindRoute: Record<FeedKind, string> = { blog: 'blog', post: 'posts', deck: 'decks' };
@@ -18,9 +18,9 @@ export function fmtDate(iso: string): string {
  *  Decks and carousels whose slides are not written yet are left out (no dead ends). */
 export function buildFeed(): FeedItem[] {
   const items: FeedItem[] = [
-    ...allNotes.map((b) => ({ kind: 'blog' as const, slug: b.slug, title: b.title, desc: b.excerpt, date: b.date, meta: `${b.mins} min read` })),
-    ...allPosts.map((p) => ({ kind: 'post' as const, slug: p.slug, title: p.title, desc: p.desc, date: p.date, meta: `#${p.tag}` })),
-    ...allDecks.map((d) => ({ kind: 'deck' as const, slug: d.slug, title: d.title, desc: d.desc, date: d.date, meta: `${slideCount(d)} slides` }))
+    ...allNotes.map((b) => ({ kind: 'blog' as const, slug: b.slug, title: b.title, desc: b.excerpt, date: b.date, meta: `${b.mins} min read`, pick: b.pick })),
+    ...allPosts.map((p) => ({ kind: 'post' as const, slug: p.slug, title: p.title, desc: p.desc, date: p.date, meta: `#${p.tag}`, pick: p.pick })),
+    ...allDecks.map((d) => ({ kind: 'deck' as const, slug: d.slug, title: d.title, desc: d.desc, date: d.date, meta: `${slideCount(d)} slides`, pick: d.pick }))
   ];
   // newest first; items published on the same day alternate between kinds
   const rank = new Map<FeedItem, number>();

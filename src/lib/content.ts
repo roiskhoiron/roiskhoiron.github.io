@@ -30,9 +30,12 @@ const packNotes = deal(packs.map((m) => m.notes));
 const newest = <T extends { date: string }>(list: T[]) =>
   list.map((x, i) => [x, i] as const).sort((a, b) => (a[0].date < b[0].date ? 1 : a[0].date > b[0].date ? -1 : a[1] - b[1])).map(([x]) => x);
 
-export const allDecks: Deck[] = newest([...packDecks, ...decksData.filter((d) => deckSlides[d.slug])]);
-export const allPosts: Post[] = newest([...packPosts, ...postsData.filter((p) => postsSlides[p.slug])]);
-export const allNotes: BlogPost[] = newest([...packNotes, ...blogData]);
+// Recommended pieces (`pick`) lead page 1 of every list, in their authored order.
+const picksFirst = <T extends { pick?: boolean }>(list: T[]) => [...list.filter((x) => x.pick), ...list.filter((x) => !x.pick)];
+
+export const allDecks: Deck[] = picksFirst(newest([...packDecks, ...decksData.filter((d) => deckSlides[d.slug])]));
+export const allPosts: Post[] = picksFirst(newest([...packPosts, ...postsData.filter((p) => postsSlides[p.slug])]));
+export const allNotes: BlogPost[] = picksFirst(newest([...packNotes, ...blogData]));
 
 const deckBySlug = new Map(allDecks.map((d) => [d.slug, d]));
 const postBySlug = new Map(allPosts.map((p) => [p.slug, p]));

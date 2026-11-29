@@ -7,7 +7,8 @@ working in this repository. Humans: the same rules apply to you.
 
 The personal site of Khoiron Rois (khoirlabs / CodingSkuy): Svelte 4 + Vite, hash
 routing, deployed to GitHub Pages from `master` by `.github/workflows/deploy.yml`.
-Content: 100 decks, 100 carousels, 100 notes, 19 videos.
+Content: 105 decks, 105 carousels, 105 notes, 19 videos. The five-part series in
+`src/lib/packs/digitalisasi/` is marked `pick` and leads page 1 of every list.
 
 ## Commands
 
@@ -54,7 +55,9 @@ For a full UI/UX task, follow `.claude/skills/uiux-workflow/SKILL.md` (Claude Co
 
 Content packs are validated for format and voice; keep Bahasa Indonesia, address the
 reader as "kamu", no invented statistics, no first-person anecdotes except in the Agent
-Workflow series (the owner's own projects).
+Workflow series and the Digitalisasi series (both the owner's own work, in the owner's own voice).
+Mark a piece `pick: true` in its pack's `meta.ts` to show it with the "Rekomendasi" badge
+at the top of page 1.
 
 ## Never
 

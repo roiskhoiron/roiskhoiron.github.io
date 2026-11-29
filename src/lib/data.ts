@@ -1,4 +1,4 @@
-export type Deck = { title:string; slug:string; slides:number; type:string; tags:string[]; lang:string; desc:string; color:string; date:string };
+export type Deck = { title:string; slug:string; slides:number; type:string; tags:string[]; lang:string; desc:string; color:string; date:string; pick?:boolean };
 export type DeckSlide = {
   layout: 'cover'|'bullets'|'code'|'cards'|'split';
   subtitle: string; title: string; message?: string;
@@ -6,9 +6,9 @@ export type DeckSlide = {
   leftTitle?: string; leftPoints?: string[]; rightTitle?: string; rightPoints?: string[];
   gradient?: string;
 };
-export type Post = { title:string; slug:string; tag:string; date:string; desc:string; color:string; accent:string };
+export type Post = { title:string; slug:string; tag:string; date:string; desc:string; color:string; accent:string; pick?:boolean };
 export type PostSlide = { num:string; label:string; title:string; subtitle?:string; body:string; theme:'white'|'black'; bullets?:string[]; code?:string|null };
-export type BlogPost = { title:string; slug:string; date:string; mins:number; tags:string[]; excerpt:string; featured?:boolean };
+export type BlogPost = { title:string; slug:string; date:string; mins:number; tags:string[]; excerpt:string; featured?:boolean; pick?:boolean };
 export { blogData, blogFull } from './blog';
 import { moreDecks, moreDeckSlides, morePosts, morePostSlides } from './library';
 export type Video = { id:string; title:string; desc:string; thumb:string; date:string; duration:string; views:string; isShort:boolean; isLive:boolean; tag:string };

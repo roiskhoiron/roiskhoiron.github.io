@@ -114,6 +114,13 @@ staggered scroll reveal, count-up (`use:countUp`), stickers (`use:fling`).
 | Pager | `<Pager base page pages total size anchor>` | page in the URL |
 | Share | `<ShareButton item variant>` + `ShareSheet` / `ShareStudio` | |
 | Player | `DeckPlayer` (`.slide`), `PostPlayer` (`.frame`) | swipe + keys |
+| Pick badge | `<PickBadge>` (`.badge-pick`) | for `pick: true` items; picks lead page 1 of every list |
+| Article figure | `fig() node() ask() arr() pair() loop()` in `blog-html.ts`; also `table()`, `quote()` | real text, stacks on phones; wide tables scroll inside `.table-wrap` |
+| Series nav | `<SeriesNav slug>` (`.series-nav`) | part chips, `aria-current="page"` |
+| Series board | `<SeriesBoard cta>` (`.sb-*`) | six-step kanban story; autoplay only in view, pauses on hover/focus/interaction, arrows + dots; reduced motion starts at step 5 with no autoplay |
+
+Grid and flex children that hold a table or a diagram need `min-width: 0`, or their
+min-content width (a table's `min-width`) widens the whole column on phones.
 
 Rules: a stretched link (`a::after { inset: 0 }`) covers the card, so any button inside
 needs its own layer (`position: relative; z-index: 2`) and its parent must not create

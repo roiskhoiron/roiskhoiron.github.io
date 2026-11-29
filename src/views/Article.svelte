@@ -1,5 +1,8 @@
 <script lang="ts">
   import ShareButton from './ShareButton.svelte';
+  import SeriesNav from './SeriesNav.svelte';
+  import SeriesBoard from './SeriesBoard.svelte';
+  import { parts } from '../lib/packs/digitalisasi/meta';
   import { allNotes, loadNote } from '../lib/content';
   import { listHash } from '../lib/router';
   import type { Full } from '../lib/blog-html';
@@ -31,6 +34,8 @@
         <div class="row" style="gap:6px">{#each post.tags as t}<span class="tag">{t}</span>{/each}</div>
         <div><ShareButton variant="pill" item={{ section: 'blog', slug, title: post.title, text: post.excerpt, tags: post.tags }} /></div>
       </header>
+      <SeriesNav {slug} />
+      {#if slug === parts[0].slug}<div class="article-board"><SeriesBoard cta={false} /></div>{/if}
       <div class="prose">
         {#if !ready}
           <div class="slide-wait" role="status" aria-label="Memuat"><i></i><i></i><i></i></div>
@@ -48,6 +53,7 @@
           <ShareButton variant="pill" item={{ section: 'blog', slug, title: post.title, text: post.excerpt, tags: post.tags }} />
         </aside>
       {/if}
+      <SeriesNav {slug} />
       <nav class="pager" aria-label="More notes">
         {#if older}<a href="#blog/{older.slug}"><span class="label">← Older</span><b>{older.title}</b></a>{/if}
         {#if newer}<a href="#blog/{newer.slug}"><span class="label">Newer →</span><b>{newer.title}</b></a>{/if}
