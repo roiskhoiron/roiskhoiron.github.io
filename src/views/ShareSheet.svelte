@@ -16,8 +16,8 @@
   $: url = it ? shareUrl(it) : '';
   $: open(it);
   async function open(x: typeof it) {
-    copied = false; tab = 'link';
-    if (x) { lastFocus = document.activeElement as HTMLElement; lockScroll(true); await tick(); panel?.querySelector<HTMLElement>('.sh-copy')?.focus(); }
+    copied = false; tab = x?.quote ? 'studio' : 'link'; // a highlight goes straight to the studio
+    if (x) { lastFocus = document.activeElement as HTMLElement; lockScroll(true); await tick(); panel?.querySelector<HTMLElement>(x.quote ? '.sh-tabs [aria-selected="true"]' : '.sh-copy')?.focus(); }
     else { lockScroll(false); lastFocus?.focus?.(); lastFocus = null; }
   }
   const close = () => sharing.set(null);
@@ -62,7 +62,7 @@
       <div class="sh-preview">
         <span class="sh-kind">{sectionLabel[it.section]}</span>
         <h2 id="sh-title">{it.title}</h2>
-        <p>{it.text}</p>
+        <p>{it.quote ? `“${it.quote}”` : it.text}</p>
         <span class="sh-url">{url.replace(/^https?:\/\//, '')}</span>
       </div>
       <button class="sh-copy" class:done={copied} on:click={doCopy}>

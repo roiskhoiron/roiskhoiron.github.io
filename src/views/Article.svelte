@@ -1,5 +1,6 @@
 <script lang="ts">
   import ShareButton from './ShareButton.svelte';
+  import HighlightShare from './HighlightShare.svelte';
   import SeriesNav from './SeriesNav.svelte';
   import SeriesBoard from './SeriesBoard.svelte';
   import { parts } from '../lib/packs/digitalisasi/meta';
@@ -20,6 +21,7 @@
   $: newer = sorted[i - 1];
   $: older = sorted[i + 1];
   $: if (post) saveResume({ kind: 'blog', slug, title: post.title, idx: 0, total: 1 });
+  let prose: HTMLElement;
   const jump = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
 </script>
 
@@ -36,7 +38,7 @@
       </header>
       <SeriesNav {slug} />
       {#if slug === parts[0].slug}<div class="article-board"><SeriesBoard cta={false} /></div>{/if}
-      <div class="prose">
+      <div class="prose" bind:this={prose}>
         {#if !ready}
           <div class="slide-wait" role="status" aria-label="Memuat"><i></i><i></i><i></i></div>
         {:else if full}
@@ -47,9 +49,10 @@
           <p class="muted">The full write-up for this note is not published yet.</p>
         {/if}
       </div>
+      {#if ready && full}<HighlightShare root={prose} item={{ section: 'blog', slug, title: post.title, text: post.excerpt, tags: post.tags }} />{/if}
       {#if ready}
         <aside class="share-cta">
-          <p><b>Bermanfaat?</b> Kirim ke teman yang sedang belajar hal yang sama.</p>
+          <p><b>Bermanfaat?</b> Kirim ke teman yang sedang belajar hal yang sama. Atau blok kalimat favoritmu untuk dibagikan sebagai kutipan.</p>
           <ShareButton variant="pill" item={{ section: 'blog', slug, title: post.title, text: post.excerpt, tags: post.tags }} />
         </aside>
       {/if}

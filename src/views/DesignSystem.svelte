@@ -16,7 +16,7 @@
   import { parts } from '../lib/packs/digitalisasi/meta';
   import { fig, node, ask, arr, row, loop, story, stack, hub, vs, checks } from '../lib/blog-html';
 
-  const VERSION = '1.3';
+  const VERSION = '1.4';
   const REPO = 'https://github.com/roiskhoiron/roiskhoiron.github.io/blob/master/';
 
   // ── colour maths for the contrast table (WCAG 2.x) ──
@@ -82,7 +82,7 @@
   const jump = (id: string) => glideTo(document.getElementById(id));
 
   // keep in step with the component table in docs/design/DESIGN_SYSTEM.md
-  const components = ['Button', 'Tab / filter', 'Field', 'Tag', 'Highlighter, link', 'Section head', 'Deck card', 'Carousel tile', 'List entry', 'Door', 'Stats', 'Sticker', 'Pager', 'Share', 'Player', 'Pick badge', 'Article figure', 'Story points', 'Series nav', 'Series board', 'Series stack'];
+  const components = ['Button', 'Tab / filter', 'Field', 'Tag', 'Highlighter, link', 'Section head', 'Deck card', 'Carousel tile', 'List entry', 'Door', 'Stats', 'Sticker', 'Pager', 'Share', 'Player', 'Pick badge', 'Article figure', 'Story points', 'Series nav', 'Series board', 'Series stack', 'Highlight share'];
   const demoItem = { section: 'decks' as const, slug: 'sejarah-apollo-11', title: 'Apollo 11: Alarm 1202 dan Software yang Tidak Panik', text: 'Contoh item untuk tombol share di halaman design system.', tags: ['sejarah'] };
 </script>
 
@@ -314,7 +314,7 @@
       <div class="ds-comp">
         <header><h3 class="h3">Tombol share</h3><code>&lt;ShareButton variant="icon|pill|mini"&gt;</code></header>
         <div class="ds-demo row"><ShareButton item={demoItem} /><ShareButton item={demoItem} variant="pill" /><ShareButton item={demoItem} variant="mini" /></div>
-        <p class="small muted">Membuka sheet berbagi dengan tab Kirim link dan Studio posting. Di Studio, gambar bisa diganti layout-nya (Kartu, Poster, Pita, Kutipan, Belah, Minimal) dan warnanya, atau diacak dengan tombol Acak. Teks gambar selalu dipas ke kotaknya (font mengecil, lalu dipotong dengan elipsis), jadi tidak pernah keluar kartu. Aturannya ada di <code>src/lib/poster.ts</code>.</p>
+        <p class="small muted">Membuka sheet berbagi dengan tab Kirim link dan Studio posting. Di Studio, gambar bisa diganti layout-nya (Kartu, Poster, Pita, Kutipan, Belah, Minimal) dan warnanya, atau diacak dengan tombol Acak. Teks gambar selalu dipas ke kotaknya (font mengecil, lalu dipotong dengan elipsis), jadi tidak pernah keluar kartu. Aturannya ada di <code>src/lib/poster.ts</code>. Di artikel blog, pembaca juga bisa memblok 12–280 karakter lalu menekan <b>Bagikan kutipan</b> (<code>&lt;HighlightShare&gt;</code>): Studio terbuka di layout Kutipan dengan teks pilihan sebagai judul.</p>
       </div>
 
       <div class="ds-comp">

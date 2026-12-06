@@ -4,7 +4,10 @@
 import { writable } from 'svelte/store';
 
 export type ShareSection = 'decks' | 'posts' | 'blog' | 'videos';
-export type ShareItem = { section: ShareSection; slug: string; title: string; text: string; tags?: string[] };
+/** `quote`: a passage the reader highlighted in the item; the studio then leads with it. */
+export type ShareItem = { section: ShareSection; slug: string; title: string; text: string; tags?: string[]; quote?: string };
+/** Longest highlight that still reads as a headline. */
+export const QUOTE_MAX = 280;
 
 export const sharing = writable<ShareItem | null>(null);
 
@@ -61,6 +64,17 @@ export const hashtags = (it: ShareItem, n: number) => [...new Set([...(it.tags ?
 /** A starting caption per platform; the reader edits it before posting. */
 export function caption(it: ShareItem, p: Platform) {
   const url = shareUrl(it);
+  if (it.quote) {
+    const q = `“${it.quote}”`;
+    if (p === 'linkedin') return `${q}\n\nDari artikel "${it.title}":\n${url}\n\n${hashtags(it, 3)} #khoirlabs`;
+    if (p === 'threads') return `${q}\n\nDari "${it.title}"\n${url}`;
+    if (p === 'x') {
+      const tail = `\n\n${url}`;
+      const room = 280 - xLength(tail);
+      return (xLength(q) <= room ? q : q.slice(0, room - 2) + '…”') + tail;
+    }
+    return url;
+  }
   if (p === 'linkedin') return `${it.title}\n\n${it.text}\n\nSelengkapnya di khoirlabs:\n${url}\n\n${hashtags(it, 3)} #khoirlabs`;
   if (p === 'threads') return `${it.title}\n\n${it.text}\n\n${url}`;
   if (p === 'x') {

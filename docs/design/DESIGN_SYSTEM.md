@@ -114,6 +114,7 @@ staggered scroll reveal, count-up (`use:countUp`), stickers (`use:fling`).
 | Pager | `<Pager base page pages total size anchor>` | page in the URL |
 | Share | `<ShareButton item variant>` + `ShareSheet` / `ShareStudio` | |
 | Share studio layouts | `render(item, palette, format, layout)` in `src/lib/poster.ts`; picker `.st-layouts` (`role=radiogroup`, roving tabindex, arrow keys) | six layouts (kartu, poster, pita, kutipan, belah, minimal) × six palettes; titles, descriptions and labels are fitted to their box (font shrinks, then ellipsis), never overflow; on story, layout content starts at 340px (only the brand line and sticker sit above it) and the band below the author row stays clear |
+| Highlight share | `<HighlightShare root item>` (`.hl-share`, `.hl-btn`) | blog articles only; selecting 12–280 characters in `.prose` (not code, tables, checklists) shows "Bagikan kutipan": floats above the selection on desktop, docks above the tab bar on phones/touch; rendered into `body` because `.view` has a transform; opens the studio on the Kutipan layout with `item.quote` as the headline and the article title as its source |
 | Player | `DeckPlayer` (`.slide`), `PostPlayer` (`.frame`) | swipe + keys |
 | Pick badge | `<PickBadge>` (`.badge-pick`) | for `pick: true` items; picks lead page 1 of every list |
 | Article figure | `fig() node() ask() arr() pair() loop()` in `blog-html.ts`; also `table()`, `quote()` | real text, stacks on phones; wide tables scroll inside `.table-wrap` |

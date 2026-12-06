@@ -11,7 +11,8 @@ import avatarUrl from '../assets/portrait-400.webp';
 
 export type Format = 'story' | 'post' | 'card';
 export const SIZES: Record<Format, [number, number]> = { story: [1080, 1920], post: [1080, 1350], card: [1200, 630] };
-export type PosterItem = { section: string; title: string; text: string; tag?: string };
+/** `quote`: a passage the reader highlighted; it becomes the headline and the title becomes its source. */
+export type PosterItem = { section: string; title: string; text: string; tag?: string; quote?: string };
 
 export type Layout = 'kartu' | 'poster' | 'pita' | 'kutipan' | 'belah' | 'minimal';
 export const LAYOUTS: { id: Layout; label: string }[] = [
@@ -154,7 +155,10 @@ export async function render(it: PosterItem, p: Palette, format: Format, layout:
   const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
   const ctx = cv.getContext('2d')!;
   const label = `${sectionLabel[it.section] ?? ''}${it.tag ? ' · #' + it.tag : ''}`;
-  const T = it.title.toUpperCase();
+  // a highlighted quote leads; the article title moves to the line under it
+  const head = it.quote ? `“${it.quote}”` : it.title;
+  const sub = it.quote ? `Dari: ${it.title}` : it.text;
+  const T = it.quote ? head : head.toUpperCase();
   const story = format === 'story';
   const ds = (story ? 40 : format === 'post' ? 38 : 26);
   let authorInk = p.fg, topInk = p.fg;
@@ -172,7 +176,7 @@ export async function render(it: PosterItem, p: Palette, format: Format, layout:
     const inset = (story ? 60 : 56) * s;
     const pl = pill(ctx, c.x + inset, c.y + inset, label, 32 * s, INK, INK, p.a1, 0, c.w - inset * 2);
     const tb: Box = { x: c.x + inset, y: c.y + inset + pl.h + 36 * s, w: c.w - inset * 2, h: c.h - inset * 2 - pl.h - 36 * s };
-    titleAndText(ctx, T, it.text, tb, { max: story ? 108 : format === 'post' ? 104 : 80, min: 40 * s, ds: ds * (format === 'card' ? 0.85 : 1), color: INK, dLines: story ? 5 : format === 'post' ? 4 : 2 });
+    titleAndText(ctx, T, sub, tb, { max: story ? 108 : format === 'post' ? 104 : 80, min: 40 * s, ds: ds * (format === 'card' ? 0.85 : 1), color: INK, dLines: story ? 5 : format === 'post' ? 4 : 2 });
     ctx.restore();
   }
 
@@ -182,7 +186,7 @@ export async function render(it: PosterItem, p: Palette, format: Format, layout:
     ctx.lineWidth = 14 * s; ctx.strokeStyle = INK; ctx.beginPath(); ctx.roundRect(28 * s, 28 * s, W - 56 * s, H - 56 * s, 44 * s); ctx.stroke();
     const pl = pill(ctx, A.x, A.y, label, 32 * s, INK, INK, p.a1, -2, A.w - 20 * s);
     const tb: Box = { x: A.x, y: A.y + pl.h + 40 * s, w: A.w, h: A.h - pl.h - 40 * s };
-    titleAndText(ctx, T, it.text, tb, { max: (format === 'card' ? 110 : 190), min: 44 * s, ds, color: INK, share: 0.78, dLines: story ? 4 : 3, lh: 0.96 });
+    titleAndText(ctx, T, sub, tb, { max: (format === 'card' ? 110 : 190), min: 44 * s, ds, color: INK, share: 0.78, dLines: story ? 4 : 3, lh: 0.96 });
     authorInk = INK; topInk = INK;
   }
 
@@ -210,12 +214,12 @@ export async function render(it: PosterItem, p: Palette, format: Format, layout:
     });
     const rest: Box = { x: A.x, y: y + 30 * s, w: A.w, h: A.y + A.h - y - 30 * s };
     const n = Math.min(story ? 5 : format === 'post' ? 4 : 2, Math.floor(rest.h / (ds * 1.38)));
-    if (it.text && n >= 1) { ctx.fillStyle = p.fg; ctx.font = regular(ds); ctx.globalAlpha = 0.86; drawLines(ctx, clamp(ctx, it.text, rest.w, n), rest.x, rest.y, ds, 1.38); ctx.globalAlpha = 1; }
+    if (sub && n >= 1) { ctx.fillStyle = p.fg; ctx.font = regular(ds); ctx.globalAlpha = 0.86; drawLines(ctx, clamp(ctx, sub, rest.w, n), rest.x, rest.y, ds, 1.38); ctx.globalAlpha = 1; }
   }
 
   else if (layout === 'kutipan') {
     blob(ctx, W, H * 0.3, 360 * s, p.a2, 0.3);
-    const quoteText = it.text || it.title;
+    const quoteText = it.quote || it.text || it.title;
     const mark = 260 * s;
     ctx.fillStyle = p.a1; ctx.font = display(mark); ctx.textBaseline = 'alphabetic'; ctx.fillText('“', A.x - 10 * s, A.y + mark * 0.78);
     // caption at the bottom of the area: label and the title
@@ -244,7 +248,7 @@ export async function render(it: PosterItem, p: Palette, format: Format, layout:
     drawLines(ctx, t.lines, tb.x, tb.y + Math.max(0, tb.h - t.lines.length * t.size), t.size, 1.0); // sits on the split line
     const db: Box = { x: A.x, y: split + 44 * s, w: A.w, h: A.y + A.h - split - 44 * s };
     const n = Math.min(story ? 5 : 3, Math.floor(db.h / (ds * 1.38)));
-    if (it.text && n >= 1) { ctx.fillStyle = p.fg; ctx.font = regular(ds); ctx.globalAlpha = 0.88; drawLines(ctx, clamp(ctx, it.text, db.w, n), db.x, db.y, ds, 1.38); ctx.globalAlpha = 1; }
+    if (sub && n >= 1) { ctx.fillStyle = p.fg; ctx.font = regular(ds); ctx.globalAlpha = 0.88; drawLines(ctx, clamp(ctx, sub, db.w, n), db.x, db.y, ds, 1.38); ctx.globalAlpha = 1; }
     topInk = INK;
   }
 
@@ -257,7 +261,7 @@ export async function render(it: PosterItem, p: Palette, format: Format, layout:
     (ctx as any).letterSpacing = `${4 * s}px`; ctx.textBaseline = 'alphabetic'; ctx.fillText(fitWidth(ctx, label.toUpperCase(), A.x + A.w - x), x, A.y + 30 * s); (ctx as any).letterSpacing = '0px';
     ctx.globalAlpha = 1;
     const tb: Box = { x, y: A.y + 90 * s, w: A.x + A.w - x, h: A.h - 90 * s };
-    titleAndText(ctx, it.title, it.text, tb, { max: format === 'card' ? 84 : 120, min: 40 * s, ds, color: p.fg, share: 0.66, dLines: story ? 5 : format === 'post' ? 4 : 2, lh: 1.06 });
+    titleAndText(ctx, head, sub, tb, { max: format === 'card' ? 84 : 120, min: 40 * s, ds, color: p.fg, share: 0.66, dLines: story ? 5 : format === 'post' ? 4 : 2, lh: 1.06 });
   }
 
   if (story) {

@@ -12,7 +12,7 @@
 
   let platform: Platform = 'linkedin';
   let pal = Math.max(0, PALETTES.indexOf(paletteFor(item.section + '/' + item.slug)));
-  let layout: Layout = 'kartu';
+  let layout: Layout = item.quote ? 'kutipan' : 'kartu'; // a highlight opens as a quote card
   const texts: Partial<Record<Platform, string>> = {};
   $: conf = platforms.find((p) => p.id === platform)!;
   $: story = conf.format === 'story';
@@ -28,7 +28,7 @@
   $: draw(conf.format, pal, layout);
   async function draw(format: 'story' | 'post' | 'card', pi: number, lay: Layout) {
     const my = ++token; busy = true;
-    const cv = await drawPoster({ section: item.section, title: item.title, text: item.text, tag: item.tags?.[0] }, PALETTES[pi], format, lay);
+    const cv = await drawPoster({ section: item.section, title: item.title, text: item.text, tag: item.tags?.[0], quote: item.quote }, PALETTES[pi], format, lay);
     const b = await toBlob(cv);
     if (my !== token) return;
     if (img) URL.revokeObjectURL(img);
@@ -36,7 +36,7 @@
   }
   onDestroy(() => { if (img) URL.revokeObjectURL(img); });
 
-  const fileName = () => `khoirlabs-${item.slug}-${conf.format}-${layout}.png`;
+  const fileName = () => `khoirlabs-${item.slug}${item.quote ? '-kutipan' : ''}-${conf.format}-${layout}.png`;
   const asFile = () => new File([blob!], fileName(), { type: 'image/png' });
   const canShareFile = typeof navigator !== 'undefined' && !!navigator.canShare && (() => {
     try { return navigator.canShare({ files: [new File(['x'], 'x.png', { type: 'image/png' })] }); } catch { return false; }
