@@ -119,7 +119,7 @@ staggered scroll reveal, count-up (`use:countUp`), stickers (`use:fling`).
 | Story points | `story() stack() hub() vs() checks()` in `blog-html.ts` (`.story-*`, `.stack*`, `.hub*`, `.vs*`, `.checks`) | narrative illustrations in articles; real text; `mood` is shown by fill *and* border style; one column on phones; checklists are not saved |
 | Series nav | `<SeriesNav slug>` (`.series-nav`) | any series in `src/lib/series.ts`; part chips, `aria-current="page"` |
 | Series board | `<SeriesBoard cta>` (`.sb-*`) | six-step kanban story; autoplay only in view, pauses on hover/focus/interaction, arrows + dots; reduced motion starts at step 5 with no autoplay |
-| Series stack | `<SeriesStack>` (`.climb-*`) | a series as layers on a dashed ground; DOM order = reading order, column reversed visually |
+| Series stack | `<SeriesStack>` (`.climb-*`) | engineer-ai series only (four coloured layers); DOM order = reading order, column reversed visually; focus ring and link underline switch to `--ink` on accent layers |
 
 Grid and flex children that hold a table or a diagram need `min-width: 0`, or their
 min-content width (a table's `min-width`) widens the whole column on phones.

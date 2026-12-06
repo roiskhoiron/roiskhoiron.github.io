@@ -1,5 +1,5 @@
 <script lang="ts">
-  // The engineer-in-the-AI-era series drawn as a building: the prologue is the ground,
+  // Engineer-ai only (styles colour four layers). The series drawn as a building: the prologue is the ground,
   // each part a layer resting on the one below. DOM order is reading order (ground first);
   // the column is reversed only visually, so screen readers and Tab follow the series.
   import { parts } from '../lib/packs/engineer-ai/meta';

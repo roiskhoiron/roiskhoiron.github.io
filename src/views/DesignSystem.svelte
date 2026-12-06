@@ -14,7 +14,7 @@
   import SeriesBoard from './SeriesBoard.svelte';
   import SeriesStack from './SeriesStack.svelte';
   import { parts } from '../lib/packs/digitalisasi/meta';
-  import { fig, node, ask, arr, row, loop, story, vs, checks } from '../lib/blog-html';
+  import { fig, node, ask, arr, row, loop, story, stack, hub, vs, checks } from '../lib/blog-html';
 
   const VERSION = '1.2';
   const REPO = 'https://github.com/roiskhoiron/roiskhoiron.github.io/blob/master/';
@@ -331,7 +331,7 @@
 
       <div class="ds-comp">
         <header><h3 class="h3">Story point</h3><code>story() · stack() · hub() · vs() · checks()</code></header>
-        <div class="ds-demo prose" style="font-size:inherit">{@html story('Satu bulan setelah MVP', 'Contoh: titik waktu, satu kalimat, dan chip suasana.', { at: 'Minggu 1', title: 'MVP jalan', text: 'Pengguna senang.', tag: 'jalan', mood: 'up' }, { at: 'Minggu 2', title: 'Fitur baru', text: 'Laporan lama ikut rusak.', tag: 'rusak', mood: 'down' })}{@html vs('Sebelum dan sesudah', 'Cara lama', 'Cara baru', ['Satu prompt besar', 'Tiket kecil dengan kriteria jelas'])}{@html checks('Checklist audit', 'Tidak ada secret di repo.', 'Setiap endpoint mengecek kepemilikan.')}</div>
+        <div class="ds-demo prose" style="font-size:inherit">{@html story('Satu bulan setelah MVP', 'Contoh: titik waktu, satu kalimat, dan chip suasana.', { at: 'Minggu 1', title: 'MVP jalan', text: 'Pengguna senang.', tag: 'jalan', mood: 'up' }, { at: 'Minggu 2', title: 'Fitur baru', text: 'Laporan lama ikut rusak.', tag: 'rusak', mood: 'down' })}{@html vs('Sebelum dan sesudah', 'Cara lama', 'Cara baru', ['Satu prompt besar', 'Tiket kecil dengan kriteria jelas'])}{@html checks('Checklist audit', 'Tidak ada secret di repo.', 'Setiap endpoint mengecek kepemilikan.')}{@html stack('Lapisan', 'Fondasi di bawah.', { name: 'Atas', does: 'Bertumpu pada lapisan di bawahnya.', without: 'tidak ada arah.' }, { name: 'Tengah', does: 'Menjaga kepercayaan.', without: 'berbahaya.' }, { name: 'Fondasi', does: 'Menopang semuanya.', without: 'runtuh.' })}{@html hub('Inti dan bagiannya', 'Sampai enam bagian di sekeliling inti.', 'Inti', 'Pusat', ['Bagian 1', 'Satu kalimat'], ['Bagian 2', 'Satu kalimat'], ['Bagian 3', 'Satu kalimat'], ['Bagian 4', 'Satu kalimat'])}</div>
         <p class="small muted">Ilustrasi naratif di dalam artikel, semuanya teks asli. <code>story()</code>: jalur titik cerita; <code>mood</code> <code>up</code> mengisi chip dengan <code>--a1</code>, <code>down</code> memakai garis putus-putus (bukan warna saja). <code>stack()</code>: lapisan yang bertumpu, fondasi di bawah. <code>hub()</code>: inti dengan sampai enam bagian di sekelilingnya. <code>vs()</code>: sebelum → sesudah per baris. <code>checks()</code>: checklist yang bisa dicentang pembaca, tidak disimpan. Di HP semuanya menumpuk satu kolom.</p>
       </div>
 
@@ -350,7 +350,7 @@
       <div class="ds-comp">
         <header><h3 class="h3">Tumpukan seri</h3><code>&lt;SeriesStack&gt;</code> <code>.climb-*</code></header>
         <div class="ds-demo"><SeriesStack /></div>
-        <p class="small muted">Seri yang digambar sebagai bangunan: prolog jadi tanah (garis putus-putus), setiap part satu lapisan di atasnya. Urutan DOM sama dengan urutan baca, kolomnya hanya dibalik secara visual, jadi screen reader dan Tab mengikuti seri dari prolog.</p>
+        <p class="small muted">Seri yang digambar sebagai bangunan: prolog jadi tanah (garis putus-putus), setiap part satu lapisan di atasnya. Urutan DOM sama dengan urutan baca, kolomnya hanya dibalik secara visual, jadi screen reader dan Tab mengikuti seri dari prolog. Di lapisan beraksen, ring fokus dan garis bawah link memakai <code>--ink</code>. Saat ini khusus seri Engineer di Era AI (empat lapisan berwarna).</p>
       </div>
 
       <div class="ds-comp">
