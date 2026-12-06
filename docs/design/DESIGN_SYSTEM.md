@@ -113,6 +113,7 @@ staggered scroll reveal, count-up (`use:countUp`), stickers (`use:fling`).
 | Sticker | `.sticker[use:fling]` | decoration only |
 | Pager | `<Pager base page pages total size anchor>` | page in the URL |
 | Share | `<ShareButton item variant>` + `ShareSheet` / `ShareStudio` | |
+| Share studio layouts | `render(item, palette, format, layout)` in `src/lib/poster.ts`; picker `.st-layouts` (`role=radiogroup`, roving tabindex, arrow keys) | six layouts (kartu, poster, pita, kutipan, belah, minimal) × six palettes; text is fitted to its box (font shrinks, then ellipsis), never overflows; story keeps the top 300px and the band below the author row clear |
 | Player | `DeckPlayer` (`.slide`), `PostPlayer` (`.frame`) | swipe + keys |
 | Pick badge | `<PickBadge>` (`.badge-pick`) | for `pick: true` items; picks lead page 1 of every list |
 | Article figure | `fig() node() ask() arr() pair() loop()` in `blog-html.ts`; also `table()`, `quote()` | real text, stacks on phones; wide tables scroll inside `.table-wrap` |

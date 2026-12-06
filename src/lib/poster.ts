@@ -1,6 +1,10 @@
-// Draws branded share images in the browser: a 9:16 story and a 4:5 feed post.
-// (The 1200×630 link-preview card is rendered at build time by scripts/share-pages.ts
-// in the same style; the "card" format here only mirrors it for on-screen previews.)
+// Draws branded share images in the browser: a 9:16 story, a 4:5 feed post and a 1.91:1 card,
+// each in one of several layouts. (The link-preview card that platforms fetch is rendered at
+// build time by scripts/share-pages.ts; the "card" format here is the downloadable image.)
+//
+// Every text block is fitted into a box: the font shrinks until the text fits both the width
+// and the height, and the description gives up lines before anything can spill. Nothing is
+// drawn outside its box, whatever the title length.
 import { INK, type Palette } from './palettes';
 import { sectionLabel } from './palettes';
 import avatarUrl from '../assets/portrait-400.webp';
@@ -9,115 +13,250 @@ export type Format = 'story' | 'post' | 'card';
 export const SIZES: Record<Format, [number, number]> = { story: [1080, 1920], post: [1080, 1350], card: [1200, 630] };
 export type PosterItem = { section: string; title: string; text: string; tag?: string };
 
+export type Layout = 'kartu' | 'poster' | 'pita' | 'kutipan' | 'belah' | 'minimal';
+export const LAYOUTS: { id: Layout; label: string }[] = [
+  { id: 'kartu', label: 'Kartu' },
+  { id: 'poster', label: 'Poster' },
+  { id: 'pita', label: 'Pita' },
+  { id: 'kutipan', label: 'Kutipan' },
+  { id: 'belah', label: 'Belah' },
+  { id: 'minimal', label: 'Minimal' }
+];
+
 const DISPLAY = '"Anybody Variable", "Anybody", system-ui, sans-serif';
 const TEXT = '"Onest Variable", "Onest", system-ui, sans-serif';
+const display = (s: number) => `800 ${s}px ${DISPLAY}`;
+const bold = (s: number) => `700 ${s}px ${TEXT}`;
+const regular = (s: number) => `400 ${s}px ${TEXT}`;
 
 let avatar: Promise<HTMLImageElement> | null = null;
 const loadAvatar = () => (avatar ??= new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = avatarUrl; }));
 
-function lines(ctx: CanvasRenderingContext2D, text: string, width: number, max: number) {
-  const words = text.split(/\s+/), out: string[] = [];
+type Ctx = CanvasRenderingContext2D;
+type Box = { x: number; y: number; w: number; h: number };
+
+/** Greedy word wrap. Returns lines; a single word wider than `width` stays on its own line. */
+function wrap(ctx: Ctx, text: string, width: number) {
+  const out: string[] = [];
   let cur = '';
-  for (const w of words) {
+  for (const w of text.split(/\s+/).filter(Boolean)) {
     const next = cur ? cur + ' ' + w : w;
-    if (ctx.measureText(next).width <= width || !cur) cur = next;
+    if (!cur || ctx.measureText(next).width <= width) cur = next;
     else { out.push(cur); cur = w; }
   }
   if (cur) out.push(cur);
-  if (out.length > max) {
-    const kept = out.slice(0, max);
-    let last = kept[max - 1];
-    while (ctx.measureText(last + '…').width > width && last.length > 1) last = last.slice(0, -1);
-    kept[max - 1] = last.trimEnd() + '…';
-    return kept;
-  }
   return out;
 }
-function pill(ctx: CanvasRenderingContext2D, x: number, y: number, label: string, size: number, fill: string, ink: string, rot = 0) {
+/** Wraps into at most `max` lines, ending the last with "…" when text is cut. */
+function clamp(ctx: Ctx, text: string, width: number, max: number) {
+  const all = wrap(ctx, text, width);
+  if (all.length <= max) return all;
+  const kept = all.slice(0, max);
+  let last = kept[max - 1];
+  while (ctx.measureText(last + '…').width > width && last.length > 1) last = last.slice(0, -1);
+  kept[max - 1] = last.trimEnd() + '…';
+  return kept;
+}
+/** The largest size (from `max` down to `min`) at which `text` fits the box; at `min` it is clamped. */
+function fit(ctx: Ctx, text: string, font: (s: number) => string, w: number, h: number, max: number, min: number, lh: number) {
+  for (let s = Math.round(max); s >= min; s -= 2) {
+    ctx.font = font(s);
+    const ls = wrap(ctx, text, w);
+    if (ls.length * s * lh <= h && ls.every((l) => ctx.measureText(l).width <= w)) return { size: s, lines: ls };
+  }
+  ctx.font = font(min);
+  // last resort: break over-long words by characters
+  const ls = clamp(ctx, text, w, Math.max(1, Math.floor(h / (min * lh)))).map((l) => {
+    while (ctx.measureText(l).width > w && l.length > 2) l = l.slice(0, -2) + '…';
+    return l;
+  });
+  return { size: min, lines: ls };
+}
+function drawLines(ctx: Ctx, ls: string[], x: number, y: number, size: number, lh: number) {
+  ctx.textBaseline = 'alphabetic';
+  ls.forEach((l, i) => ctx.fillText(l, x, y + size * 0.9 + i * size * lh));
+  return y + ls.length * size * lh;
+}
+/**
+ * Title, then description, inside one box. The title takes up to `share` of the height;
+ * the description gets whatever is left, in whole lines, or is dropped.
+ */
+function titleAndText(ctx: Ctx, title: string, text: string, b: Box, o: { max: number; min: number; ds: number; color: string; share?: number; dLines?: number; lh?: number }) {
+  const lh = o.lh ?? 1.02;
+  const t = fit(ctx, title, display, b.w, b.h * (o.share ?? 0.7), o.max, o.min, lh);
+  ctx.fillStyle = o.color; ctx.font = display(t.size);
+  let y = drawLines(ctx, t.lines, b.x, b.y, t.size, lh);
+  const gap = o.ds * 1.1, dlh = 1.38;
+  const room = Math.floor((b.y + b.h - y - gap) / (o.ds * dlh));
+  const n = Math.min(room, o.dLines ?? 4);
+  if (text && n >= 1) {
+    ctx.font = regular(o.ds); ctx.globalAlpha = 0.86;
+    y = drawLines(ctx, clamp(ctx, text, b.w, n), b.x, y + gap, o.ds, dlh);
+    ctx.globalAlpha = 1;
+  }
+  return y;
+}
+function pill(ctx: Ctx, x: number, y: number, label: string, size: number, fill: string, stroke: string, ink: string, rot = 0) {
   ctx.save();
-  ctx.font = `700 ${size}px ${TEXT}`;
+  ctx.font = bold(size);
   const w = ctx.measureText(label).width + size * 1.6, h = size * 1.9;
   ctx.translate(x, y); ctx.rotate((rot * Math.PI) / 180);
   ctx.beginPath(); ctx.roundRect(0, 0, w, h, h / 2); ctx.fillStyle = fill; ctx.fill();
-  ctx.lineWidth = Math.max(3, size / 8); ctx.strokeStyle = ink; ctx.stroke();
+  ctx.lineWidth = Math.max(2, size / 8); ctx.strokeStyle = stroke; ctx.stroke();
   ctx.fillStyle = ink; ctx.textBaseline = 'middle'; ctx.fillText(label, size * 0.8, h / 2 + 1);
   ctx.restore();
-  return w;
+  return { w, h };
 }
-function blob(ctx: CanvasRenderingContext2D, x: number, y: number, r: number, color: string, alpha: number) {
+function blob(ctx: Ctx, x: number, y: number, r: number, color: string, alpha: number) {
   ctx.save(); ctx.globalAlpha = alpha; ctx.fillStyle = color; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill(); ctx.restore();
 }
-async function author(ctx: CanvasRenderingContext2D, x: number, y: number, size: number, p: Palette, sub: string) {
+async function author(ctx: Ctx, x: number, y: number, size: number, color: string, sub: string) {
   const img = await loadAvatar().catch(() => null);
   ctx.save();
   ctx.beginPath(); ctx.arc(x + size / 2, y + size / 2, size / 2, 0, Math.PI * 2); ctx.closePath();
-  ctx.lineWidth = size / 18; ctx.strokeStyle = p.fg; ctx.stroke(); ctx.clip();
+  ctx.lineWidth = size / 18; ctx.strokeStyle = color; ctx.stroke(); ctx.clip();
   if (img) ctx.drawImage(img, x, y, size, size);
   ctx.restore();
-  ctx.fillStyle = p.fg; ctx.textBaseline = 'alphabetic';
-  ctx.font = `700 ${size * 0.4}px ${TEXT}`; ctx.fillText('Khoiron Rois', x + size * 1.25, y + size * 0.45);
-  ctx.globalAlpha = 0.78; ctx.font = `400 ${size * 0.3}px ${TEXT}`; ctx.fillText(sub, x + size * 1.25, y + size * 0.85); ctx.globalAlpha = 1;
+  ctx.fillStyle = color; ctx.textBaseline = 'alphabetic';
+  ctx.font = bold(size * 0.4); ctx.fillText('Khoiron Rois', x + size * 1.25, y + size * 0.45);
+  ctx.globalAlpha = 0.8; ctx.font = regular(size * 0.3); ctx.fillText(sub, x + size * 1.25, y + size * 0.85); ctx.globalAlpha = 1;
 }
 
-export async function render(it: PosterItem, p: Palette, format: Format): Promise<HTMLCanvasElement> {
-  await Promise.all([document.fonts.load(`800 80px ${DISPLAY}`), document.fonts.load(`700 40px ${TEXT}`), document.fonts.load(`400 40px ${TEXT}`)]).catch(() => {});
+/**
+ * Frame geometry per format. `area` is where a layout may put its content.
+ * Story: the top 300px sit under Instagram's bar and the band below the author row is left
+ * empty for the link sticker.
+ */
+function frame(format: Format) {
   const [W, H] = SIZES[format];
+  const s = format === 'card' ? 0.62 : 1; // type scale relative to the 1080-wide formats
+  const pad = format === 'story' ? 90 : format === 'post' ? 84 : 56;
+  const av = format === 'story' ? 120 : format === 'post' ? 104 : 64;
+  const avY = format === 'story' ? 1370 : H - pad - av;
+  const top = format === 'story' ? 340 : pad;
+  const bottom = format === 'story' ? 1320 : avY - (format === 'post' ? 48 : 22);
+  return { W, H, s, pad, av, avY, area: { x: pad, y: top, w: W - pad * 2, h: bottom - top } as Box };
+}
+
+export async function render(it: PosterItem, p: Palette, format: Format, layout: Layout = 'kartu'): Promise<HTMLCanvasElement> {
+  await Promise.all([document.fonts.load(display(80)), document.fonts.load(bold(40)), document.fonts.load(regular(40))]).catch(() => {});
+  const F = frame(format);
+  const { W, H, s, area: A } = F;
   const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
   const ctx = cv.getContext('2d')!;
-  ctx.fillStyle = p.bg; ctx.fillRect(0, 0, W, H);
   const label = `${sectionLabel[it.section] ?? ''}${it.tag ? ' · #' + it.tag : ''}`;
-  const titleFont = (s: number) => { ctx.font = `800 ${s}px ${DISPLAY}`; (ctx as any).fontStretch = 'normal'; };
+  const T = it.title.toUpperCase();
+  const story = format === 'story';
+  const ds = (story ? 40 : format === 'post' ? 38 : 26);
+  let authorInk = p.fg, topInk = p.fg;
 
-  if (format === 'story') {
-    blob(ctx, W - 40, 260, 380, p.a2, 0.4); blob(ctx, 80, H - 200, 420, p.a3, 0.3);
-    // brand line — kept below Instagram's top bar
-    ctx.fillStyle = p.fg; ctx.font = `700 34px ${TEXT}`; ctx.globalAlpha = 0.8; ctx.fillText('KHOIRLABS · CODINGSKUY', 90, 290); ctx.globalAlpha = 1;
-    // the tilted card
-    const cx = 90, cy = 400, cw = W - 180, chh = 860;
-    ctx.save(); ctx.translate(W / 2, cy + chh / 2); ctx.rotate((-2.5 * Math.PI) / 180); ctx.translate(-W / 2, -(cy + chh / 2));
-    ctx.fillStyle = p.fg; ctx.beginPath(); ctx.roundRect(cx + 18, cy + 18, cw, chh, 56); ctx.fill();
-    ctx.fillStyle = p.a1; ctx.beginPath(); ctx.roundRect(cx, cy, cw, chh, 56); ctx.fill();
-    ctx.lineWidth = 7; ctx.strokeStyle = INK; ctx.stroke();
-    pill(ctx, cx + 60, cy + 64, label, 34, INK, INK);
-    ctx.fillStyle = p.a1; ctx.font = `700 34px ${TEXT}`; ctx.textBaseline = 'middle'; ctx.fillText(label, cx + 60 + 27, cy + 64 + 33); ctx.textBaseline = 'alphabetic';
-    const t = it.title.toUpperCase();
-    const size = t.length <= 30 ? 104 : t.length <= 50 ? 88 : 74;
-    titleFont(size); ctx.fillStyle = INK;
-    const tl = lines(ctx, t, cw - 120, 5);
-    tl.forEach((l, i) => ctx.fillText(l, cx + 60, cy + 230 + size * 0.95 + i * size * 1.02));
-    ctx.font = `400 40px ${TEXT}`; ctx.globalAlpha = 0.85;
-    const dl = lines(ctx, it.text, cw - 120, 5);
-    const dy = cy + 230 + size * 0.95 + tl.length * size * 1.02 + 40;
-    dl.forEach((l, i) => ctx.fillText(l, cx + 60, dy + i * 54));
-    ctx.globalAlpha = 1; ctx.restore();
-    // the band below the author row stays empty: that is where the link sticker goes
-    await author(ctx, 100, 1360, 120, p, 'Software Engineer · roiskhoiron.github.io');
-    pill(ctx, W - 400, 215, 'ngoding kuy!', 36, p.fg, p.fg, 5);
-    ctx.fillStyle = p.bg; ctx.font = `700 36px ${TEXT}`; ctx.save(); ctx.translate(W - 400, 215); ctx.rotate((5 * Math.PI) / 180); ctx.textBaseline = 'middle'; ctx.fillText('ngoding kuy!', 29, 35); ctx.restore();
-    return cv;
+  ctx.fillStyle = p.bg; ctx.fillRect(0, 0, W, H);
+
+  if (layout === 'kartu') {
+    blob(ctx, W - 40, story ? 260 : 0, 380 * s, p.a2, 0.4); blob(ctx, 80, H - 200 * s, 420 * s, p.a3, 0.3);
+    const c: Box = story ? A : { x: A.x, y: A.y + 10 * s, w: A.w, h: A.h - 10 * s };
+    const r = 56 * s;
+    ctx.save(); ctx.translate(c.x + c.w / 2, c.y + c.h / 2); ctx.rotate((-2 * Math.PI) / 180); ctx.translate(-(c.x + c.w / 2), -(c.y + c.h / 2));
+    ctx.fillStyle = p.fg; ctx.beginPath(); ctx.roundRect(c.x + 16 * s, c.y + 16 * s, c.w, c.h, r); ctx.fill();
+    ctx.fillStyle = p.a1; ctx.beginPath(); ctx.roundRect(c.x, c.y, c.w, c.h, r); ctx.fill();
+    ctx.lineWidth = 7 * s; ctx.strokeStyle = INK; ctx.stroke();
+    const inset = (story ? 60 : 56) * s;
+    const pl = pill(ctx, c.x + inset, c.y + inset, label, 32 * s, INK, INK, p.a1);
+    const tb: Box = { x: c.x + inset, y: c.y + inset + pl.h + 36 * s, w: c.w - inset * 2, h: c.h - inset * 2 - pl.h - 36 * s };
+    titleAndText(ctx, T, it.text, tb, { max: story ? 108 : format === 'post' ? 104 : 80, min: 40 * s, ds: ds * (format === 'card' ? 0.85 : 1), color: INK, dLines: story ? 5 : format === 'post' ? 4 : 2 });
+    ctx.restore();
   }
 
-  // post (4:5) and card (1.91:1) share one layout, scaled to the frame
-  const pad = format === 'post' ? 84 : 64;
-  blob(ctx, W + 60, -40, format === 'post' ? 420 : 300, p.a2, 0.4);
-  blob(ctx, W * 0.72, H + 90, format === 'post' ? 360 : 230, p.a3, 0.3);
-  const ps = format === 'post' ? 34 : 24;
-  const pw = pill(ctx, pad, pad, label, ps, p.a1, INK, -3);
-  ctx.fillStyle = p.fg; ctx.globalAlpha = 0.75; ctx.font = `700 ${ps * 0.9}px ${TEXT}`; ctx.textBaseline = 'middle';
-  ctx.fillText('KHOIRLABS', pad + pw + 24, pad + ps); ctx.globalAlpha = 1; ctx.textBaseline = 'alphabetic';
-  const t = it.title.toUpperCase();
-  const base = format === 'post' ? (t.length <= 30 ? 112 : t.length <= 50 ? 94 : 78) : (t.length <= 28 ? 86 : t.length <= 46 ? 72 : 58);
-  titleFont(base); ctx.fillStyle = p.fg;
-  const tl = lines(ctx, t, W - pad * 2, format === 'post' ? 6 : 3);
-  const top = format === 'post' ? 300 : H / 2 - (tl.length * base) / 2 - 10;
-  tl.forEach((l, i) => ctx.fillText(l, pad, top + base * 0.9 + i * base * 1.0));
-  const ds = format === 'post' ? 40 : 27;
-  ctx.font = `400 ${ds}px ${TEXT}`; ctx.globalAlpha = 0.85;
-  const dl = lines(ctx, it.text, W - pad * 2, format === 'post' ? 4 : 2);
-  dl.forEach((l, i) => ctx.fillText(l, pad, top + base * 0.9 + tl.length * base + ds * 1.2 + i * ds * 1.35));
-  ctx.globalAlpha = 1;
-  const av = format === 'post' ? 104 : 64;
-  await author(ctx, pad, H - pad - av, av, p, 'roiskhoiron.github.io');
+  else if (layout === 'poster') {
+    ctx.fillStyle = p.a1; ctx.fillRect(0, 0, W, H);
+    blob(ctx, W, 0, 520 * s, p.a2, 0.55); blob(ctx, 0, H, 420 * s, p.a3, 0.45);
+    ctx.lineWidth = 14 * s; ctx.strokeStyle = INK; ctx.beginPath(); ctx.roundRect(28 * s, 28 * s, W - 56 * s, H - 56 * s, 44 * s); ctx.stroke();
+    const pl = pill(ctx, A.x, A.y, label, 32 * s, INK, INK, p.a1, -2);
+    const tb: Box = { x: A.x, y: A.y + pl.h + 40 * s, w: A.w, h: A.h - pl.h - 40 * s };
+    titleAndText(ctx, T, it.text, tb, { max: (format === 'card' ? 110 : 190), min: 44 * s, ds, color: INK, share: 0.78, dLines: story ? 4 : 3, lh: 0.96 });
+    authorInk = INK; topInk = INK;
+  }
+
+  else if (layout === 'pita') {
+    blob(ctx, W - 60 * s, H * 0.55, 460 * s, p.a3, 0.25);
+    const pl = pill(ctx, A.x, A.y, label, 32 * s, p.a1, INK, INK, -3);
+    const tb: Box = { x: A.x + 18 * s, y: A.y + pl.h + 56 * s, w: A.w - 36 * s, h: (A.h - pl.h - 56 * s) * 0.74 };
+    const lh = 1.44;
+    const t = fit(ctx, T, display, tb.w, tb.h, format === 'card' ? 90 : 128, 40 * s, lh);
+    ctx.font = display(t.size);
+    const bands = [p.a1, p.a2, p.a3];
+    let y = tb.y;
+    t.lines.forEach((l, i) => {
+      const lw = ctx.measureText(l).width;
+      ctx.save();
+      ctx.translate(tb.x, y + t.size * lh / 2); ctx.rotate(((i % 2 ? 0.8 : -0.8) * Math.PI) / 180);
+      ctx.fillStyle = bands[i % 3]; ctx.beginPath(); ctx.roundRect(-16 * s, -t.size * 0.62, lw + 32 * s, t.size * 1.18, 10 * s); ctx.fill();
+      ctx.lineWidth = 4 * s; ctx.strokeStyle = INK; ctx.stroke();
+      ctx.fillStyle = INK; ctx.textBaseline = 'middle'; ctx.fillText(l, 0, t.size * 0.04);
+      ctx.restore();
+      y += t.size * lh;
+    });
+    const rest: Box = { x: A.x, y: y + 30 * s, w: A.w, h: A.y + A.h - y - 30 * s };
+    const n = Math.min(story ? 5 : format === 'post' ? 4 : 2, Math.floor(rest.h / (ds * 1.38)));
+    if (it.text && n >= 1) { ctx.fillStyle = p.fg; ctx.font = regular(ds); ctx.globalAlpha = 0.86; drawLines(ctx, clamp(ctx, it.text, rest.w, n), rest.x, rest.y, ds, 1.38); ctx.globalAlpha = 1; }
+  }
+
+  else if (layout === 'kutipan') {
+    blob(ctx, W, H * 0.3, 360 * s, p.a2, 0.3);
+    const quoteText = it.text || it.title;
+    const mark = 260 * s;
+    ctx.fillStyle = p.a1; ctx.font = display(mark); ctx.textBaseline = 'alphabetic'; ctx.fillText('“', A.x - 10 * s, A.y + mark * 0.78);
+    // caption at the bottom of the area: label and the title
+    const capH = (format === 'card' ? 150 : 190) * s;
+    const qb: Box = { x: A.x, y: A.y + mark * 0.55, w: A.w, h: A.h - mark * 0.55 - capH - 24 * s };
+    const q = fit(ctx, quoteText, bold, qb.w, qb.h, format === 'card' ? 56 : 84, 26 * s, 1.24);
+    ctx.fillStyle = p.fg; ctx.font = bold(q.size); drawLines(ctx, q.lines, qb.x, qb.y, q.size, 1.24);
+    const cy = A.y + A.h - capH;
+    ctx.fillStyle = p.a1; ctx.fillRect(A.x, cy, 120 * s, 8 * s);
+    const pl = pill(ctx, A.x, cy + 28 * s, label, 26 * s, p.a2, INK, INK);
+    ctx.fillStyle = p.fg; ctx.globalAlpha = 0.9;
+    const tt = fit(ctx, it.title, bold, A.w, capH - pl.h - 40 * s, 40 * s, 22 * s, 1.25);
+    ctx.font = bold(tt.size); drawLines(ctx, tt.lines, A.x, cy + 28 * s + pl.h + 12 * s, tt.size, 1.25); ctx.globalAlpha = 1;
+  }
+
+  else if (layout === 'belah') {
+    const split = A.y + A.h * (format === 'card' ? 0.62 : 0.6);
+    ctx.fillStyle = p.a2; ctx.fillRect(0, 0, W, split);
+    blob(ctx, W - 80 * s, split * 0.35, 300 * s, p.a1, 0.5);
+    ctx.fillStyle = INK; ctx.fillRect(0, split - 8 * s, W, 16 * s);
+    const pl = pill(ctx, A.x, A.y, label, 32 * s, INK, INK, p.a2);
+    const tb: Box = { x: A.x, y: A.y + pl.h + 34 * s, w: A.w, h: split - 40 * s - (A.y + pl.h + 34 * s) };
+    const t = fit(ctx, T, display, tb.w, tb.h, format === 'card' ? 96 : 140, 40 * s, 1.0);
+    ctx.fillStyle = INK; ctx.font = display(t.size);
+    drawLines(ctx, t.lines, tb.x, tb.y + Math.max(0, tb.h - t.lines.length * t.size), t.size, 1.0); // sits on the split line
+    const db: Box = { x: A.x, y: split + 44 * s, w: A.w, h: A.y + A.h - split - 44 * s };
+    const n = Math.min(story ? 5 : 3, Math.floor(db.h / (ds * 1.38)));
+    if (it.text && n >= 1) { ctx.fillStyle = p.fg; ctx.font = regular(ds); ctx.globalAlpha = 0.88; drawLines(ctx, clamp(ctx, it.text, db.w, n), db.x, db.y, ds, 1.38); ctx.globalAlpha = 1; }
+    topInk = INK;
+  }
+
+  else {
+    // minimal: one accent rule, the title in the house colours, lots of air
+    const bar = 16 * s;
+    ctx.fillStyle = p.a1; ctx.fillRect(A.x, A.y, bar, A.h);
+    const x = A.x + bar + 44 * s;
+    ctx.fillStyle = p.fg; ctx.globalAlpha = 0.78; ctx.font = bold(28 * s);
+    (ctx as any).letterSpacing = `${4 * s}px`; ctx.textBaseline = 'alphabetic'; ctx.fillText(label.toUpperCase(), x, A.y + 30 * s); (ctx as any).letterSpacing = '0px';
+    ctx.globalAlpha = 1;
+    const tb: Box = { x, y: A.y + 90 * s, w: A.x + A.w - x, h: A.h - 90 * s };
+    titleAndText(ctx, it.title, it.text, tb, { max: format === 'card' ? 84 : 120, min: 40 * s, ds, color: p.fg, share: 0.66, dLines: story ? 5 : format === 'post' ? 4 : 2, lh: 1.06 });
+  }
+
+  if (story) {
+    // brand line and sticker, kept below Instagram's top bar
+    ctx.fillStyle = topInk; ctx.font = bold(34); ctx.globalAlpha = 0.85; ctx.textBaseline = 'alphabetic'; ctx.fillText('KHOIRLABS · CODINGSKUY', 90, 290); ctx.globalAlpha = 1;
+    pill(ctx, W - 400, 215, 'ngoding kuy!', 36, p.fg, p.fg, p.bg, 5);
+    // the band below the author row stays empty: that is where the link sticker goes
+    await author(ctx, F.pad + 10, F.avY, F.av, authorInk, 'Software Engineer · roiskhoiron.github.io');
+  } else {
+    if (layout !== 'poster') { ctx.fillStyle = p.fg; ctx.globalAlpha = 0.7; ctx.font = bold(26 * s); ctx.textBaseline = 'alphabetic'; const k = 'KHOIRLABS'; ctx.fillText(k, W - F.pad - ctx.measureText(k).width, F.avY + F.av * 0.6); ctx.globalAlpha = 1; }
+    await author(ctx, F.pad, F.avY, F.av, authorInk, 'roiskhoiron.github.io');
+  }
   return cv;
 }
 

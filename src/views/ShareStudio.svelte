@@ -3,7 +3,7 @@
   // mock of that platform so the reader sees the post before publishing it.
   import { onDestroy } from 'svelte';
   import { platforms, caption, postUrl, xLength, copy, shareUrl, type ShareItem, type Platform } from '../lib/share';
-  import { render as drawPoster, toBlob } from '../lib/poster';
+  import { render as drawPoster, toBlob, LAYOUTS, type Layout } from '../lib/poster';
   import { PALETTES, paletteFor } from '../lib/palettes';
   import { confetti } from '../lib/fx';
   import avatar from '../assets/portrait-400.webp';
@@ -12,6 +12,7 @@
 
   let platform: Platform = 'linkedin';
   let pal = Math.max(0, PALETTES.indexOf(paletteFor(item.section + '/' + item.slug)));
+  let layout: Layout = 'kartu';
   const texts: Partial<Record<Platform, string>> = {};
   $: conf = platforms.find((p) => p.id === platform)!;
   $: story = conf.format === 'story';
@@ -22,12 +23,12 @@
   const link = shareUrl(item);
   const host = new URL(link).host;
 
-  // the image is redrawn whenever the format or colours change
+  // the image is redrawn whenever the format, layout or colours change
   let img = '', blob: Blob | null = null, busy = true, token = 0;
-  $: draw(conf.format, pal);
-  async function draw(format: 'story' | 'post' | 'card', pi: number) {
+  $: draw(conf.format, pal, layout);
+  async function draw(format: 'story' | 'post' | 'card', pi: number, lay: Layout) {
     const my = ++token; busy = true;
-    const cv = await drawPoster({ section: item.section, title: item.title, text: item.text, tag: item.tags?.[0] }, PALETTES[pi], format);
+    const cv = await drawPoster({ section: item.section, title: item.title, text: item.text, tag: item.tags?.[0] }, PALETTES[pi], format, lay);
     const b = await toBlob(cv);
     if (my !== token) return;
     if (img) URL.revokeObjectURL(img);
@@ -35,7 +36,7 @@
   }
   onDestroy(() => { if (img) URL.revokeObjectURL(img); });
 
-  const fileName = () => `khoirlabs-${item.slug}-${conf.format}.png`;
+  const fileName = () => `khoirlabs-${item.slug}-${conf.format}-${layout}.png`;
   const asFile = () => new File([blob!], fileName(), { type: 'image/png' });
   const canShareFile = typeof navigator !== 'undefined' && !!navigator.canShare && (() => {
     try { return navigator.canShare({ files: [new File(['x'], 'x.png', { type: 'image/png' })] }); } catch { return false; }
@@ -64,6 +65,20 @@
     window.open(postUrl(item, platform, text), '_blank', 'noopener');
   }
   const palName = () => PALETTES[pal].name;
+  // layout picker: a radio group with arrow keys and one tab stop
+  let layBtns: HTMLButtonElement[] = [];
+  function layKey(e: KeyboardEvent, i: number) {
+    const d = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
+    if (!d) return;
+    e.preventDefault();
+    const j = (i + d + LAYOUTS.length) % LAYOUTS.length;
+    layout = LAYOUTS[j].id; layBtns[j]?.focus();
+  }
+  function shuffle() {
+    const others = LAYOUTS.filter((l) => l.id !== layout);
+    layout = others[Math.floor(Math.random() * others.length)].id;
+    pal = (pal + 1 + Math.floor(Math.random() * (PALETTES.length - 1))) % PALETTES.length;
+  }
 </script>
 
 <div class="studio">
@@ -108,10 +123,19 @@
           </div>
         </article>
       {/if}
-      <button class="st-remix" on:click={() => (pal = (pal + 1) % PALETTES.length)} title="Ganti warna gambar">
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.7L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 0 1-13.7 5.7L4 15.5M4 20v-4.5h4.5" /></svg>
-        Warna: {palName()}
-      </button>
+      <div class="st-layouts" role="radiogroup" aria-label="Layout gambar">
+        {#each LAYOUTS as l, i}
+          <button role="radio" class="st-lay lay-{l.id}" aria-checked={layout === l.id} tabindex={layout === l.id ? 0 : -1} bind:this={layBtns[i]} on:click={() => (layout = l.id)} on:keydown={(e) => layKey(e, i)}><i aria-hidden="true"></i>{l.label}</button>
+        {/each}
+      </div>
+      <div class="st-tools">
+        <button class="st-remix" on:click={() => (pal = (pal + 1) % PALETTES.length)} title="Ganti warna gambar">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.7L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 0 1-13.7 5.7L4 15.5M4 20v-4.5h4.5" /></svg>
+          Warna: {palName()}
+        </button>
+        <button class="st-shuffle" on:click={shuffle} title="Acak layout dan warna">🎲 Acak</button>
+      </div>
+      <p class="st-combo" aria-live="polite">{LAYOUTS.find((l) => l.id === layout)?.label} · {palName()}</p>
     </div>
 
     <!-- caption and actions -->
@@ -158,9 +182,26 @@
   .st-body { display: grid; gap: 20px; align-items: start; }
   @media (min-width: 760px) { .st-body { grid-template-columns: 360px 1fr; } }
   .st-preview { display: grid; gap: 10px; justify-items: center; align-content: start; }
-  .st-remix { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: var(--radius-pill); border: var(--border-base) solid var(--fg); font-size: .8rem; font-weight: 700; background: conic-gradient(var(--a1), var(--a2), var(--a3), var(--a1)); color: var(--ink); transition: transform var(--dur-2) var(--spring); }
+  .st-remix { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border-radius: var(--radius-pill); border: var(--border-base) solid var(--fg); font-size: .8rem; font-weight: 700; background: conic-gradient(var(--a1), var(--a2), var(--a3), var(--a1)); color: var(--ink); transition: transform var(--dur-2) var(--spring); }
   .st-remix:hover { transform: rotate(-3deg) scale(1.04); }
   .st-remix:active svg { transform: rotate(360deg); transition: transform var(--dur-4) var(--spring); }
+  .st-layouts { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; max-width: 360px; }
+  .st-lay { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; padding: 0 14px 0 10px; border-radius: var(--radius-pill); border: var(--border-base) solid var(--line); font-weight: 700; font-size: .8rem; transition: transform var(--dur-2) var(--spring), background var(--dur-1) var(--ease), color var(--dur-1) var(--ease), border-color var(--dur-1) var(--ease); }
+  .st-lay:hover { transform: translateY(-2px); border-color: var(--fg); }
+  .st-lay[aria-checked='true'] { background: var(--a1); color: var(--ink); border-color: var(--fg); }
+  /* a tiny sketch of each layout */
+  .st-lay i { position: relative; flex: none; width: 14px; height: 18px; border: var(--border-hair) solid currentColor; border-radius: var(--radius-xs); }
+  .st-lay i::after { content: ''; position: absolute; background: currentColor; }
+  .lay-kartu i::after { inset: 3px 2px 6px; rotate: -6deg; }
+  .lay-poster i { background: currentColor; }
+  .lay-pita i::after { left: 2px; right: 3px; top: 4px; height: 3px; box-shadow: 0 5px 0 currentColor; }
+  .lay-kutipan i::after { content: '“'; background: none; left: 2px; top: -3px; font: 800 14px/1 var(--display); }
+  .lay-belah i::after { left: 0; right: 0; top: 0; height: 55%; }
+  .lay-minimal i::after { left: 2px; top: 3px; bottom: 3px; width: 2px; }
+  .st-tools { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+  .st-shuffle { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: var(--radius-pill); border: var(--border-base) solid var(--fg); font-size: .8rem; font-weight: 700; transition: transform var(--dur-2) var(--spring), background var(--dur-1) var(--ease), color var(--dur-1) var(--ease); }
+  .st-shuffle:hover { transform: rotate(4deg) scale(1.04); background: var(--a3); color: var(--ink); }
+  .st-combo { font-size: .74rem; color: var(--soft); min-height: 1.2em; }
   .loading { position: relative; }
   .loading::after { content: ''; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, var(--glare) 50%, transparent 70%) 0 0 / 200% 100%; animation: shine var(--dur-loop-fast) linear infinite; border-radius: inherit; }
   @keyframes shine { to { background-position: -200% 0; } }

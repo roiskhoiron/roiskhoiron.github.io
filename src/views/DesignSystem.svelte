@@ -16,7 +16,7 @@
   import { parts } from '../lib/packs/digitalisasi/meta';
   import { fig, node, ask, arr, row, loop, story, stack, hub, vs, checks } from '../lib/blog-html';
 
-  const VERSION = '1.2';
+  const VERSION = '1.3';
   const REPO = 'https://github.com/roiskhoiron/roiskhoiron.github.io/blob/master/';
 
   // ── colour maths for the contrast table (WCAG 2.x) ──
@@ -314,7 +314,7 @@
       <div class="ds-comp">
         <header><h3 class="h3">Tombol share</h3><code>&lt;ShareButton variant="icon|pill|mini"&gt;</code></header>
         <div class="ds-demo row"><ShareButton item={demoItem} /><ShareButton item={demoItem} variant="pill" /><ShareButton item={demoItem} variant="mini" /></div>
-        <p class="small muted">Membuka sheet berbagi dengan tab Kirim link dan Studio posting.</p>
+        <p class="small muted">Membuka sheet berbagi dengan tab Kirim link dan Studio posting. Di Studio, gambar bisa diganti layout-nya (Kartu, Poster, Pita, Kutipan, Belah, Minimal) dan warnanya, atau diacak dengan tombol Acak. Teks gambar selalu dipas ke kotaknya (font mengecil, lalu dipotong dengan elipsis), jadi tidak pernah keluar kartu. Aturannya ada di <code>src/lib/poster.ts</code>.</p>
       </div>
 
       <div class="ds-comp">
