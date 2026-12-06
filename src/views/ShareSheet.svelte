@@ -48,7 +48,7 @@
 {#if it}
   <!-- svelte-ignore a11y-click-events-have-key-events a11y-no-static-element-interactions -->
   <div class="share-backdrop" transition:fade={{ duration: 160 }} on:click|self={close}>
-    <div class="sheet" class:wide={tab === 'studio'} bind:this={panel} role="dialog" aria-modal="true" aria-labelledby="sh-title" in:fly={{ y: 60, duration: 420, easing: backOut }} out:fly={{ y: 40, duration: 180 }}>
+    <div class="sheet" class:wide={tab === 'studio'} bind:this={panel} role="dialog" aria-modal="true" aria-label="Bagikan: {it.title}" in:fly={{ y: 60, duration: 420, easing: backOut }} out:fly={{ y: 40, duration: 180 }}>
       <div class="sh-head">
         <div class="sh-tabs" role="tablist" aria-label="Cara berbagi">
           <button role="tab" aria-selected={tab === 'link'} on:click={() => (tab = 'link')}>Kirim link</button>

@@ -71,7 +71,7 @@ export function caption(it: ShareItem, p: Platform) {
     if (p === 'x') {
       const tail = `\n\n${url}`;
       const room = 280 - xLength(tail);
-      return (xLength(q) <= room ? q : q.slice(0, room - 2) + '…”') + tail;
+      return (xLength(q) <= room ? q : [...q].slice(0, room - 2).join('').replace(/\s+\S*$/, '') + '…”') + tail;
     }
     return url;
   }
