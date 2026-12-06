@@ -65,19 +65,25 @@
     window.open(postUrl(item, platform, text), '_blank', 'noopener');
   }
   const palName = () => PALETTES[pal].name;
+  // announced only for actions that don't move focus (the radios speak for themselves)
+  let status = '';
+  function nextPal() { pal = (pal + 1) % PALETTES.length; status = `Warna: ${palName()}`; }
   // layout picker: a radio group with arrow keys and one tab stop
   let layBtns: HTMLButtonElement[] = [];
   function layKey(e: KeyboardEvent, i: number) {
-    const d = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
-    if (!d) return;
+    const n = LAYOUTS.length;
+    const j = e.key === 'Home' ? 0 : e.key === 'End' ? n - 1
+      : e.key === 'ArrowRight' || e.key === 'ArrowDown' ? (i + 1) % n
+      : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? (i - 1 + n) % n : -1;
+    if (j < 0) return;
     e.preventDefault();
-    const j = (i + d + LAYOUTS.length) % LAYOUTS.length;
     layout = LAYOUTS[j].id; layBtns[j]?.focus();
   }
   function shuffle() {
     const others = LAYOUTS.filter((l) => l.id !== layout);
     layout = others[Math.floor(Math.random() * others.length)].id;
     pal = (pal + 1 + Math.floor(Math.random() * (PALETTES.length - 1))) % PALETTES.length;
+    status = `${LAYOUTS.find((l) => l.id === layout)?.label} · ${palName()}`;
   }
 </script>
 
@@ -129,13 +135,14 @@
         {/each}
       </div>
       <div class="st-tools">
-        <button class="st-remix" on:click={() => (pal = (pal + 1) % PALETTES.length)} title="Ganti warna gambar">
+        <button class="st-remix" on:click={nextPal} title="Ganti warna gambar">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.7L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 0 1-13.7 5.7L4 15.5M4 20v-4.5h4.5" /></svg>
           Warna: {palName()}
         </button>
-        <button class="st-shuffle" on:click={shuffle} title="Acak layout dan warna">🎲 Acak</button>
+        <button class="st-shuffle" on:click={shuffle} title="Acak layout dan warna"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" /><circle cx="9" cy="9" r="1.3" fill="currentColor" /><circle cx="15" cy="15" r="1.3" fill="currentColor" /><circle cx="15" cy="9" r="1.3" fill="currentColor" /><circle cx="9" cy="15" r="1.3" fill="currentColor" /></svg>Acak</button>
       </div>
-      <p class="st-combo" aria-live="polite">{LAYOUTS.find((l) => l.id === layout)?.label} · {palName()}</p>
+      <p class="st-combo" aria-hidden="true">{LAYOUTS.find((l) => l.id === layout)?.label} · {palName()}</p>
+      <p class="st-live" aria-live="polite">{status}</p>
     </div>
 
     <!-- caption and actions -->
@@ -188,17 +195,18 @@
   .st-layouts { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; max-width: 360px; }
   .st-lay { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; padding: 0 14px 0 10px; border-radius: var(--radius-pill); border: var(--border-base) solid var(--line); font-weight: 700; font-size: .8rem; transition: transform var(--dur-2) var(--spring), background var(--dur-1) var(--ease), color var(--dur-1) var(--ease), border-color var(--dur-1) var(--ease); }
   .st-lay:hover { transform: translateY(-2px); border-color: var(--fg); }
-  .st-lay[aria-checked='true'] { background: var(--a1); color: var(--ink); border-color: var(--fg); }
+  .st-lay[aria-checked='true'] { background: var(--a1); color: var(--ink); border-color: var(--fg); animation: pop var(--dur-3) var(--spring); }
   /* a tiny sketch of each layout */
   .st-lay i { position: relative; flex: none; width: 14px; height: 18px; border: var(--border-hair) solid currentColor; border-radius: var(--radius-xs); }
   .st-lay i::after { content: ''; position: absolute; background: currentColor; }
   .lay-kartu i::after { inset: 3px 2px 6px; rotate: -6deg; }
   .lay-poster i { background: currentColor; }
   .lay-pita i::after { left: 2px; right: 3px; top: 4px; height: 3px; box-shadow: 0 5px 0 currentColor; }
-  .lay-kutipan i::after { content: '“'; background: none; left: 2px; top: -3px; font: 800 14px/1 var(--display); }
+  .lay-kutipan i::after { content: '“'; background: none; left: 2px; top: -3px; font: 800 1.4em/1 var(--display); } /* icon glyph, sized to the sketch */
   .lay-belah i::after { left: 0; right: 0; top: 0; height: 55%; }
   .lay-minimal i::after { left: 2px; top: 3px; bottom: 3px; width: 2px; }
   .st-tools { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+  .st-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .st-shuffle { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: var(--radius-pill); border: var(--border-base) solid var(--fg); font-size: .8rem; font-weight: 700; transition: transform var(--dur-2) var(--spring), background var(--dur-1) var(--ease), color var(--dur-1) var(--ease); }
   .st-shuffle:hover { transform: rotate(4deg) scale(1.04); background: var(--a3); color: var(--ink); }
   .st-combo { font-size: .74rem; color: var(--soft); min-height: 1.2em; }

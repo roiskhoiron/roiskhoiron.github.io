@@ -66,7 +66,9 @@ function fit(ctx: Ctx, text: string, font: (s: number) => string, w: number, h: 
   }
   ctx.font = font(min);
   // last resort: break over-long words by characters
-  const ls = clamp(ctx, text, w, Math.max(1, Math.floor(h / (min * lh)))).map((l) => {
+  const rows = Math.floor(h / (min * lh));
+  if (rows < 1) return { size: min, lines: [] as string[] };
+  const ls = clamp(ctx, text, w, rows).map((l) => {
     while (ctx.measureText(l).width > w && l.length > 2) l = l.slice(0, -2) + '…';
     return l;
   });
@@ -96,9 +98,16 @@ function titleAndText(ctx: Ctx, title: string, text: string, b: Box, o: { max: n
   }
   return y;
 }
-function pill(ctx: Ctx, x: number, y: number, label: string, size: number, fill: string, stroke: string, ink: string, rot = 0) {
+/** Cuts a single line with an ellipsis until it is no wider than `w` (font must already be set). */
+function fitWidth(ctx: Ctx, t: string, w: number) {
+  if (ctx.measureText(t).width <= w) return t;
+  while (t.length > 1 && ctx.measureText(t + '…').width > w) t = t.slice(0, -1);
+  return t.trimEnd() + '…';
+}
+function pill(ctx: Ctx, x: number, y: number, label: string, size: number, fill: string, stroke: string, ink: string, rot = 0, maxW = Infinity) {
   ctx.save();
   ctx.font = bold(size);
+  label = fitWidth(ctx, label, maxW - size * 1.6);
   const w = ctx.measureText(label).width + size * 1.6, h = size * 1.9;
   ctx.translate(x, y); ctx.rotate((rot * Math.PI) / 180);
   ctx.beginPath(); ctx.roundRect(0, 0, w, h, h / 2); ctx.fillStyle = fill; ctx.fill();
@@ -154,14 +163,14 @@ export async function render(it: PosterItem, p: Palette, format: Format, layout:
 
   if (layout === 'kartu') {
     blob(ctx, W - 40, story ? 260 : 0, 380 * s, p.a2, 0.4); blob(ctx, 80, H - 200 * s, 420 * s, p.a3, 0.3);
-    const c: Box = story ? A : { x: A.x, y: A.y + 10 * s, w: A.w, h: A.h - 10 * s };
+    const c: Box = story ? A : { x: A.x, y: A.y + 10 * s, w: A.w, h: A.h - 40 * s } // room for the tilt + shadow above the author row;
     const r = 56 * s;
     ctx.save(); ctx.translate(c.x + c.w / 2, c.y + c.h / 2); ctx.rotate((-2 * Math.PI) / 180); ctx.translate(-(c.x + c.w / 2), -(c.y + c.h / 2));
     ctx.fillStyle = p.fg; ctx.beginPath(); ctx.roundRect(c.x + 16 * s, c.y + 16 * s, c.w, c.h, r); ctx.fill();
     ctx.fillStyle = p.a1; ctx.beginPath(); ctx.roundRect(c.x, c.y, c.w, c.h, r); ctx.fill();
     ctx.lineWidth = 7 * s; ctx.strokeStyle = INK; ctx.stroke();
     const inset = (story ? 60 : 56) * s;
-    const pl = pill(ctx, c.x + inset, c.y + inset, label, 32 * s, INK, INK, p.a1);
+    const pl = pill(ctx, c.x + inset, c.y + inset, label, 32 * s, INK, INK, p.a1, 0, c.w - inset * 2);
     const tb: Box = { x: c.x + inset, y: c.y + inset + pl.h + 36 * s, w: c.w - inset * 2, h: c.h - inset * 2 - pl.h - 36 * s };
     titleAndText(ctx, T, it.text, tb, { max: story ? 108 : format === 'post' ? 104 : 80, min: 40 * s, ds: ds * (format === 'card' ? 0.85 : 1), color: INK, dLines: story ? 5 : format === 'post' ? 4 : 2 });
     ctx.restore();
@@ -171,7 +180,7 @@ export async function render(it: PosterItem, p: Palette, format: Format, layout:
     ctx.fillStyle = p.a1; ctx.fillRect(0, 0, W, H);
     blob(ctx, W, 0, 520 * s, p.a2, 0.55); blob(ctx, 0, H, 420 * s, p.a3, 0.45);
     ctx.lineWidth = 14 * s; ctx.strokeStyle = INK; ctx.beginPath(); ctx.roundRect(28 * s, 28 * s, W - 56 * s, H - 56 * s, 44 * s); ctx.stroke();
-    const pl = pill(ctx, A.x, A.y, label, 32 * s, INK, INK, p.a1, -2);
+    const pl = pill(ctx, A.x, A.y, label, 32 * s, INK, INK, p.a1, -2, A.w - 20 * s);
     const tb: Box = { x: A.x, y: A.y + pl.h + 40 * s, w: A.w, h: A.h - pl.h - 40 * s };
     titleAndText(ctx, T, it.text, tb, { max: (format === 'card' ? 110 : 190), min: 44 * s, ds, color: INK, share: 0.78, dLines: story ? 4 : 3, lh: 0.96 });
     authorInk = INK; topInk = INK;
@@ -179,7 +188,7 @@ export async function render(it: PosterItem, p: Palette, format: Format, layout:
 
   else if (layout === 'pita') {
     blob(ctx, W - 60 * s, H * 0.55, 460 * s, p.a3, 0.25);
-    const pl = pill(ctx, A.x, A.y, label, 32 * s, p.a1, INK, INK, -3);
+    const pl = pill(ctx, A.x, A.y, label, 32 * s, p.a1, INK, INK, -3, A.w - 20 * s);
     const tb: Box = { x: A.x + 18 * s, y: A.y + pl.h + 56 * s, w: A.w - 36 * s, h: (A.h - pl.h - 56 * s) * 0.74 };
     const lh = 1.44;
     const t = fit(ctx, T, display, tb.w, tb.h, format === 'card' ? 90 : 128, 40 * s, lh);
@@ -189,10 +198,13 @@ export async function render(it: PosterItem, p: Palette, format: Format, layout:
     t.lines.forEach((l, i) => {
       const lw = ctx.measureText(l).width;
       ctx.save();
-      ctx.translate(tb.x, y + t.size * lh / 2); ctx.rotate(((i % 2 ? 0.8 : -0.8) * Math.PI) / 180);
-      ctx.fillStyle = bands[i % 3]; ctx.beginPath(); ctx.roundRect(-16 * s, -t.size * 0.62, lw + 32 * s, t.size * 1.18, 10 * s); ctx.fill();
+      // turn around the band's centre; neighbours tilt opposite ways, so keep lw·θ well under the gap
+      const gap = t.size * (lh - 1.18), half = lw / 2 + 16 * s;
+      const th = Math.min((0.8 * Math.PI) / 180, (gap * 0.4) / (2 * half));
+      ctx.translate(tb.x + lw / 2, y + t.size * lh / 2); ctx.rotate(i % 2 ? th : -th);
+      ctx.fillStyle = bands[i % 3]; ctx.beginPath(); ctx.roundRect(-half, -t.size * 0.62, lw + 32 * s, t.size * 1.18, 10 * s); ctx.fill();
       ctx.lineWidth = 4 * s; ctx.strokeStyle = INK; ctx.stroke();
-      ctx.fillStyle = INK; ctx.textBaseline = 'middle'; ctx.fillText(l, 0, t.size * 0.04);
+      ctx.fillStyle = INK; ctx.textBaseline = 'middle'; ctx.fillText(l, -lw / 2, t.size * 0.04);
       ctx.restore();
       y += t.size * lh;
     });
@@ -207,15 +219,16 @@ export async function render(it: PosterItem, p: Palette, format: Format, layout:
     const mark = 260 * s;
     ctx.fillStyle = p.a1; ctx.font = display(mark); ctx.textBaseline = 'alphabetic'; ctx.fillText('“', A.x - 10 * s, A.y + mark * 0.78);
     // caption at the bottom of the area: label and the title
-    const capH = (format === 'card' ? 150 : 190) * s;
+    const capH = (format === 'card' ? 200 : 230) * s;
     const qb: Box = { x: A.x, y: A.y + mark * 0.55, w: A.w, h: A.h - mark * 0.55 - capH - 24 * s };
     const q = fit(ctx, quoteText, bold, qb.w, qb.h, format === 'card' ? 56 : 84, 26 * s, 1.24);
     ctx.fillStyle = p.fg; ctx.font = bold(q.size); drawLines(ctx, q.lines, qb.x, qb.y, q.size, 1.24);
     const cy = A.y + A.h - capH;
     ctx.fillStyle = p.a1; ctx.fillRect(A.x, cy, 120 * s, 8 * s);
-    const pl = pill(ctx, A.x, cy + 28 * s, label, 26 * s, p.a2, INK, INK);
+    const pl = pill(ctx, A.x, cy + 28 * s, label, 26 * s, p.a2, INK, INK, 0, A.w);
     ctx.fillStyle = p.fg; ctx.globalAlpha = 0.9;
-    const tt = fit(ctx, it.title, bold, A.w, capH - pl.h - 40 * s, 40 * s, 22 * s, 1.25);
+    const minT = format === 'card' ? 22 : 30; // absolute px: readable in a feed
+    const tt = fit(ctx, it.title, bold, A.w, capH - pl.h - 40 * s, Math.max(minT, 44 * s), minT, 1.25);
     ctx.font = bold(tt.size); drawLines(ctx, tt.lines, A.x, cy + 28 * s + pl.h + 12 * s, tt.size, 1.25); ctx.globalAlpha = 1;
   }
 
@@ -224,7 +237,7 @@ export async function render(it: PosterItem, p: Palette, format: Format, layout:
     ctx.fillStyle = p.a2; ctx.fillRect(0, 0, W, split);
     blob(ctx, W - 80 * s, split * 0.35, 300 * s, p.a1, 0.5);
     ctx.fillStyle = INK; ctx.fillRect(0, split - 8 * s, W, 16 * s);
-    const pl = pill(ctx, A.x, A.y, label, 32 * s, INK, INK, p.a2);
+    const pl = pill(ctx, A.x, A.y, label, 32 * s, INK, INK, p.a2, 0, A.w);
     const tb: Box = { x: A.x, y: A.y + pl.h + 34 * s, w: A.w, h: split - 40 * s - (A.y + pl.h + 34 * s) };
     const t = fit(ctx, T, display, tb.w, tb.h, format === 'card' ? 96 : 140, 40 * s, 1.0);
     ctx.fillStyle = INK; ctx.font = display(t.size);
@@ -241,7 +254,7 @@ export async function render(it: PosterItem, p: Palette, format: Format, layout:
     ctx.fillStyle = p.a1; ctx.fillRect(A.x, A.y, bar, A.h);
     const x = A.x + bar + 44 * s;
     ctx.fillStyle = p.fg; ctx.globalAlpha = 0.78; ctx.font = bold(28 * s);
-    (ctx as any).letterSpacing = `${4 * s}px`; ctx.textBaseline = 'alphabetic'; ctx.fillText(label.toUpperCase(), x, A.y + 30 * s); (ctx as any).letterSpacing = '0px';
+    (ctx as any).letterSpacing = `${4 * s}px`; ctx.textBaseline = 'alphabetic'; ctx.fillText(fitWidth(ctx, label.toUpperCase(), A.x + A.w - x), x, A.y + 30 * s); (ctx as any).letterSpacing = '0px';
     ctx.globalAlpha = 1;
     const tb: Box = { x, y: A.y + 90 * s, w: A.x + A.w - x, h: A.h - 90 * s };
     titleAndText(ctx, it.title, it.text, tb, { max: format === 'card' ? 84 : 120, min: 40 * s, ds, color: p.fg, share: 0.66, dLines: story ? 5 : format === 'post' ? 4 : 2, lh: 1.06 });
