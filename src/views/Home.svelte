@@ -2,7 +2,9 @@
   import ShareButton from './ShareButton.svelte';
   import PickBadge from './PickBadge.svelte';
   import SeriesBoard from './SeriesBoard.svelte';
+  import SeriesStack from './SeriesStack.svelte';
   import { parts, SERIES } from '../lib/packs/digitalisasi/meta';
+  import { SERIES as AI_SERIES, parts as aiParts } from '../lib/packs/engineer-ai/meta';
   import { videosData } from '../lib/data';
   import { allDecks, allPosts, allNotes } from '../lib/content';
   import { buildFeed, fmtDate, kindLabel, kindRoute, type FeedKind } from '../lib/feed';
@@ -106,7 +108,16 @@
 </section>
 
 <section class="section" aria-labelledby="series-h">
-  <div class="section-head"><span class="no">02</span><h2 class="h2" id="series-h">Start with this series.</h2></div>
+  <div class="section-head"><span class="no">02</span><h2 class="h2" id="series-h">Start with a series.</h2></div>
+  <div class="series">
+    <div class="series-intro">
+      <PickBadge />
+      <h3 class="h3">{AI_SERIES}</h3>
+      <p class="muted small">Prolog dan tiga part untuk kamu yang ingin tetap relevan saat kode makin murah: mengendalikan coding agent, mengamankan hasilnya, lalu membawanya ke masalah bisnis yang tepat. Lengkap dengan ilustrasi story point, tersedia sebagai blog, deck, dan carousel.</p>
+      <p><a class="btn btn-ink" href="#blog/{aiParts[0].slug}">Mulai dari prolog</a></p>
+    </div>
+    <SeriesStack />
+  </div>
   <div class="series">
     <div class="series-intro">
       <PickBadge />

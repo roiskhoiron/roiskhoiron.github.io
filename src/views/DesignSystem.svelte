@@ -12,10 +12,11 @@
   import PickBadge from './PickBadge.svelte';
   import SeriesNav from './SeriesNav.svelte';
   import SeriesBoard from './SeriesBoard.svelte';
+  import SeriesStack from './SeriesStack.svelte';
   import { parts } from '../lib/packs/digitalisasi/meta';
-  import { fig, node, ask, arr, row, loop } from '../lib/blog-html';
+  import { fig, node, ask, arr, row, loop, story, vs, checks } from '../lib/blog-html';
 
-  const VERSION = '1.1';
+  const VERSION = '1.2';
   const REPO = 'https://github.com/roiskhoiron/roiskhoiron.github.io/blob/master/';
 
   // ── colour maths for the contrast table (WCAG 2.x) ──
@@ -81,7 +82,7 @@
   const jump = (id: string) => glideTo(document.getElementById(id));
 
   // keep in step with the component table in docs/design/DESIGN_SYSTEM.md
-  const components = ['Button', 'Tab / filter', 'Field', 'Tag', 'Highlighter, link', 'Section head', 'Deck card', 'Carousel tile', 'List entry', 'Door', 'Stats', 'Sticker', 'Pager', 'Share', 'Player', 'Pick badge', 'Article figure', 'Series nav', 'Series board'];
+  const components = ['Button', 'Tab / filter', 'Field', 'Tag', 'Highlighter, link', 'Section head', 'Deck card', 'Carousel tile', 'List entry', 'Door', 'Stats', 'Sticker', 'Pager', 'Share', 'Player', 'Pick badge', 'Article figure', 'Story points', 'Series nav', 'Series board', 'Series stack'];
   const demoItem = { section: 'decks' as const, slug: 'sejarah-apollo-11', title: 'Apollo 11: Alarm 1202 dan Software yang Tidak Panik', text: 'Contoh item untuk tombol share di halaman design system.', tags: ['sejarah'] };
 </script>
 
@@ -329,6 +330,12 @@
       </div>
 
       <div class="ds-comp">
+        <header><h3 class="h3">Story point</h3><code>story() · stack() · hub() · vs() · checks()</code></header>
+        <div class="ds-demo prose" style="font-size:inherit">{@html story('Satu bulan setelah MVP', 'Contoh: titik waktu, satu kalimat, dan chip suasana.', { at: 'Minggu 1', title: 'MVP jalan', text: 'Pengguna senang.', tag: 'jalan', mood: 'up' }, { at: 'Minggu 2', title: 'Fitur baru', text: 'Laporan lama ikut rusak.', tag: 'rusak', mood: 'down' })}{@html vs('Sebelum dan sesudah', 'Cara lama', 'Cara baru', ['Satu prompt besar', 'Tiket kecil dengan kriteria jelas'])}{@html checks('Checklist audit', 'Tidak ada secret di repo.', 'Setiap endpoint mengecek kepemilikan.')}</div>
+        <p class="small muted">Ilustrasi naratif di dalam artikel, semuanya teks asli. <code>story()</code>: jalur titik cerita; <code>mood</code> <code>up</code> mengisi chip dengan <code>--a1</code>, <code>down</code> memakai garis putus-putus (bukan warna saja). <code>stack()</code>: lapisan yang bertumpu, fondasi di bawah. <code>hub()</code>: inti dengan sampai enam bagian di sekelilingnya. <code>vs()</code>: sebelum → sesudah per baris. <code>checks()</code>: checklist yang bisa dicentang pembaca, tidak disimpan. Di HP semuanya menumpuk satu kolom.</p>
+      </div>
+
+      <div class="ds-comp">
         <header><h3 class="h3">Navigasi seri</h3><code>&lt;SeriesNav slug&gt;</code></header>
         <div class="ds-demo"><SeriesNav slug={parts[1].slug} /></div>
         <p class="small muted">Muncul di atas dan bawah artikel seri. Part aktif ditandai <code>aria-current="page"</code>, bukan warna saja.</p>
@@ -338,6 +345,12 @@
         <header><h3 class="h3">Papan seri</h3><code>&lt;SeriesBoard cta&gt;</code></header>
         <div class="ds-demo"><SeriesBoard cta={false} /></div>
         <p class="small muted">Cerita enam langkah dalam bentuk papan kanban. Autoplay hanya saat terlihat di layar, berhenti saat di-hover, di-fokus, atau saat pembaca menekan kontrol. Tombol panah kiri/kanan dan titik langkah selalu tersedia. Durasi dibaca dari <code>--dur-loop</code> dan <code>--dur-7</code>, easing dari <code>--spring</code>. Dengan reduce motion: tanpa autoplay, langsung di langkah 5. Paket pengetahuan yang mengalir di garis hanya memakai transform dan ikut berhenti saat dijeda atau keluar layar. Lompatan kartu tujuan berdurasi 2,5 × <code>--dur-7</code> (dua lompatan, sengaja di luar skala).</p>
+      </div>
+
+      <div class="ds-comp">
+        <header><h3 class="h3">Tumpukan seri</h3><code>&lt;SeriesStack&gt;</code> <code>.climb-*</code></header>
+        <div class="ds-demo"><SeriesStack /></div>
+        <p class="small muted">Seri yang digambar sebagai bangunan: prolog jadi tanah (garis putus-putus), setiap part satu lapisan di atasnya. Urutan DOM sama dengan urutan baca, kolomnya hanya dibalik secara visual, jadi screen reader dan Tab mengikuti seri dari prolog.</p>
       </div>
 
       <div class="ds-comp">

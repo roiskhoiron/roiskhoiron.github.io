@@ -7,8 +7,9 @@ working in this repository. Humans: the same rules apply to you.
 
 The personal site of Khoiron Rois (khoirlabs / CodingSkuy): Svelte 4 + Vite, hash
 routing, deployed to GitHub Pages from `master` by `.github/workflows/deploy.yml`.
-Content: 105 decks, 105 carousels, 105 notes, 19 videos. The five-part series in
-`src/lib/packs/digitalisasi/` is marked `pick` and leads page 1 of every list.
+Content: 109 decks, 109 carousels, 109 notes, 19 videos. Two series are marked `pick` and
+lead page 1 of every list, newest first: `src/lib/packs/engineer-ai/` (prologue + 3 parts) and
+`src/lib/packs/digitalisasi/` (5 parts). Series are registered in `src/lib/series.ts`.
 
 ## Commands
 
