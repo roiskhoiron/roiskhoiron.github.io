@@ -322,4 +322,4 @@ export async function renderBlock(it: PosterItem, shot: HTMLCanvasElement, ratio
   return cv;
 }
 
-export const toBlob = (cv: HTMLCanvasElement) => new Promise<Blob>((res) => cv.toBlob((b) => res(b!), 'image/png'));
+export const toBlob = (cv: HTMLCanvasElement) => new Promise<Blob>((res, rej) => { try { cv.toBlob((b) => (b ? res(b) : rej(new Error('empty image'))), 'image/png'); } catch (e) { rej(e); } });

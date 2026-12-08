@@ -17,6 +17,11 @@ function fonts() {
     for (const sheet of [...document.styleSheets]) {
       try { for (const r of [...sheet.cssRules]) if (r instanceof CSSFontFaceRule) rules.push(r); } catch { /* cross-origin sheet */ }
     }
+    // only the faces this page has loaded (e.g. latin), not every subset in the stylesheet
+    const norm = (s: string) => s.replace(/["']/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+    const loaded = new Set([...document.fonts].filter((f) => f.status === 'loaded').map((f) => norm(f.family) + '|' + norm(f.unicodeRange)));
+    const used = rules.filter((r) => loaded.has(norm(r.style.getPropertyValue('font-family')) + '|' + norm(r.style.getPropertyValue('unicode-range') || 'U+0-10FFFF')));
+    if (used.length) rules.splice(0, rules.length, ...used);
     const out = await Promise.all(rules.map(async (r) => {
       let css = r.cssText;
       const urls = [...css.matchAll(/url\(["']?([^"')]+)["']?\)/g)].map((m) => m[1]);
@@ -31,11 +36,15 @@ function fonts() {
 
 let uid = 0;
 /** Copies computed styles from `src` onto `dst`, recursively; pseudo-elements go into `css`. */
-function inline(src: Element, dst: Element, css: string[]) {
+const SIZE = new Set(['width', 'height', 'inline-size', 'block-size']);
+function inline(src: Element, dst: Element, css: string[], root = true) {
   const win = src.ownerDocument.defaultView!;
   const cs = win.getComputedStyle(src);
   const st = (dst as HTMLElement).style;
-  for (let i = 0; i < cs.length; i++) { const k = cs[i]; st.setProperty(k, cs.getPropertyValue(k), cs.getPropertyPriority(k)); }
+  // used sizes of shrink-to-fit boxes (a legend, inline blocks) are left out: font metrics in the
+  // image can differ by a pixel, and a fixed width would then wrap their text
+  const free = !root && (src.tagName === 'LEGEND' || cs.display.startsWith('inline') || cs.display === 'table');
+  for (let i = 0; i < cs.length; i++) { const k = cs[i]; if (free && SIZE.has(k)) continue; st.setProperty(k, cs.getPropertyValue(k), cs.getPropertyPriority(k)); }
   // no motion or transitions in a still image
   st.setProperty('animation', 'none'); st.setProperty('transition', 'none');
   for (const pseudo of ['::before', '::after'] as const) {
@@ -49,7 +58,7 @@ function inline(src: Element, dst: Element, css: string[]) {
     css.push(`.${cls}${pseudo}{${body}animation:none;transition:none}`);
   }
   const a = [...src.children], b = [...dst.children];
-  a.forEach((c, i) => b[i] && inline(c, b[i], css));
+  a.forEach((c, i) => b[i] && inline(c, b[i], css, false));
 }
 
 /** Variables that hold a palette, plus the ones derived from it in tokens.css. */
@@ -67,12 +76,14 @@ async function stage() {
   f.setAttribute('aria-hidden', 'true'); f.tabIndex = -1;
   f.style.cssText = 'position:fixed;left:-99999px;top:0;width:1200px;height:900px;border:0;visibility:hidden;pointer-events:none';
   document.body.append(f);
+  try {
   const d = f.contentDocument!;
   const head = [...document.querySelectorAll('link[rel="stylesheet"], style')].map((n) => n.outerHTML).join('');
   d.open(); d.write(`<!doctype html><html><head><meta charset="utf-8">${head}</head><body style="margin:0;background:none"></body></html>`); d.close();
   await Promise.all([...d.querySelectorAll<HTMLLinkElement>('link[rel="stylesheet"]')].map((l) =>
     l.sheet ? 0 : new Promise((ok) => { l.addEventListener('load', ok); l.addEventListener('error', ok); })));
   await d.fonts?.ready;
+  } catch (e) { f.remove(); throw e; }
   return f;
 }
 
@@ -83,7 +94,7 @@ const WIDTHS = [400, 460, 520, 580, 640, 720, 800];
  * Renders `node` in palette `p` for a frame area of `room` (image px). Returns the canvas
  * and the scale the block will be drawn at (image px per CSS px), before any shrinking.
  */
-export async function snap(node: HTMLElement, p: Palette, room: { w: number; h: number }, ratio = 3) {
+export async function snap(node: HTMLElement, p: Palette, room: { w: number; h: number }, ratio = Math.min(3, Math.max(2, devicePixelRatio * 1.5))) {
   const f = await stage();
   try {
     const d = f.contentDocument!;
@@ -113,6 +124,11 @@ export async function snap(node: HTMLElement, p: Palette, room: { w: number; h: 
     // leave room for the block's offset shadow
     const pad = 16;
     const w = width + pad, h = Math.ceil(copy.getBoundingClientRect().height) + pad;
+    // ticked boxes: checkedness is a property, and only attributes are serialised
+    const ins = [...copy.querySelectorAll('input')], outs = [...out.querySelectorAll('input')];
+    ins.forEach((i, n) => { const o = outs[n]; if (!o) return; if (i.checked) o.setAttribute('checked', ''); else o.removeAttribute('checked'); });
+    // stay inside the canvas size limits of mobile browsers
+    ratio = Math.min(ratio, 8000 / h, 8000 / w);
     const html = new XMLSerializer().serializeToString(out);
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w * ratio}" height="${h * ratio}" viewBox="0 0 ${w} ${h}">` +
       `<foreignObject x="0" y="0" width="${w}" height="${h}"><div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px">` +
@@ -121,8 +137,12 @@ export async function snap(node: HTMLElement, p: Palette, room: { w: number; h: 
     img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
     await img.decode();
     const cv = document.createElement('canvas');
-    cv.width = w * ratio; cv.height = h * ratio;
-    cv.getContext('2d')!.drawImage(img, 0, 0, cv.width, cv.height);
+    cv.width = Math.round(w * ratio); cv.height = Math.round(h * ratio);
+    cv.dataset.cssw = String(w); // lets the caller know the scale
+    const ctx = cv.getContext('2d');
+    if (!ctx) throw new Error('no canvas');
+    ctx.drawImage(img, 0, 0, cv.width, cv.height);
+    ctx.getImageData(0, 0, 1, 1); // throws if the browser tainted the canvas (older Safari)
     return cv;
   } finally {
     f.remove();

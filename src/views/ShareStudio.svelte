@@ -28,22 +28,28 @@
   // the image is redrawn whenever the format, layout or colours change
   let img = '', blob: Blob | null = null, busy = true, token = 0;
   // block posts: one snapshot of the block per palette; `small` when it had to shrink a lot
-  const RATIO = 3;
   const shots: Record<string, Promise<HTMLCanvasElement> | undefined> = {};
   let small = false, failed = false;
   $: draw(conf.format, pal, layout);
   async function draw(format: 'story' | 'post' | 'card', pi: number, lay: Layout) {
     const my = ++token; busy = true;
     const pi_ = { section: item.section, title: item.title, text: item.text, tag: item.tags?.[0], quote: item.quote };
-    let cv: HTMLCanvasElement;
+    let cv: HTMLCanvasElement, b: Blob;
     if (item.block) {
       const key = `${pi}-${format}`;
-      shots[key] ??= snap(item.block, PALETTES[pi], blockRoom(format).room, RATIO);
-      try { cv = await renderBlock(pi_, await shots[key]!, RATIO, PALETTES[pi], format); }
-      catch { shots[key] = undefined; failed = true; cv = await drawPoster(pi_, PALETTES[pi], format, lay); }
-      small = cv.dataset.small === '1';
-    } else cv = await drawPoster(pi_, PALETTES[pi], format, lay);
-    const b = await toBlob(cv);
+      // keep only this palette's snapshots: each one is a large bitmap
+      for (const k in shots) if (!k.startsWith(`${pi}-`)) { shots[k]?.then((c) => { c.width = 0; }).catch(() => {}); delete shots[k]; }
+      shots[key] ??= snap(item.block, PALETTES[pi], blockRoom(format).room);
+      try {
+        const shot = await shots[key]!;
+        cv = await renderBlock(pi_, shot, shot.width / Number(shot.dataset.cssw), PALETTES[pi], format);
+        b = await toBlob(cv); failed = false;
+      } catch {
+        delete shots[key]; failed = true;
+        cv = await drawPoster(pi_, PALETTES[pi], format, lay); b = await toBlob(cv);
+      }
+      small = !failed && cv.dataset.small === '1';
+    } else { cv = await drawPoster(pi_, PALETTES[pi], format, lay); b = await toBlob(cv); }
     if (my !== token) return;
     if (img) URL.revokeObjectURL(img);
     blob = b; img = URL.createObjectURL(b); busy = false;
