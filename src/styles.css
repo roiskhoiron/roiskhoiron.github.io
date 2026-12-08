@@ -449,7 +449,8 @@ footer { padding-bottom: 96px; }
 .prose .fig, .prose .checks, .prose blockquote { position: relative; }
 /* code blocks and numbered lists carry the share button on a wrapper (src/lib/block-share.ts) */
 .blk-wrap { position: relative; }
-.prose * + .blk-wrap, .prose .blk-wrap + * { margin-top: var(--space-5); }
+.prose * + .blk-wrap, .prose .blk-wrap + :not(h3, h4) { margin-top: var(--space-5); }
+.prose h2 + .blk-wrap:not(.is-list) { margin-top: var(--space-8); } /* room for the button under a heading */
 .blk-wrap.is-list > .blk-share { top: 0; right: 0; }
 .blk-wrap.is-list > ol > li:first-child { padding-right: var(--space-12); }
 /* a checklist's legend sits on the top border with the share button: keep them apart */

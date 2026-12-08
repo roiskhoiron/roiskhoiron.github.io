@@ -32,7 +32,7 @@
     if (!root.contains(r.commonAncestorContainer)) return hide();
     if ([r.startContainer, r.endContainer, r.commonAncestorContainer].some((n) => el(n)?.closest(SKIP))) return hide();
     // also when the selection runs across a code block or table in the middle
-    if ([...root.querySelectorAll(SKIP)].some((n) => r.intersectsNode(n))) return hide();
+    if ([...root.querySelectorAll(SKIP)].some((n) => !n.closest('.blk-share') && r.intersectsNode(n))) return hide();
     const t = sel.toString().replace(/\s+/g, ' ').trim();
     if (t.length < MIN) return hide();
     quote = t; tooLong = t.length > QUOTE_MAX;
