@@ -1,0 +1,137 @@
+// Turns an element of the page into a canvas, without a dependency: the element is
+// copied with every computed style written inline, wrapped in an SVG <foreignObject>
+// together with the site's fonts (as data URLs), and the SVG is drawn onto a canvas.
+// Used by the share studio to post a bordered block of an article as an image.
+import type { Palette } from './palettes';
+
+const SKIP = '.blk-share';
+let fontCSS: Promise<string> | null = null;
+
+const toDataUrl = (url: string) =>
+  fetch(url).then((r) => r.blob()).then((b) => new Promise<string>((ok) => { const f = new FileReader(); f.onload = () => ok(f.result as string); f.readAsDataURL(b); }));
+
+/** The page's @font-face rules with their files inlined (once per visit). */
+function fonts() {
+  return (fontCSS ??= (async () => {
+    const rules: CSSFontFaceRule[] = [];
+    for (const sheet of [...document.styleSheets]) {
+      try { for (const r of [...sheet.cssRules]) if (r instanceof CSSFontFaceRule) rules.push(r); } catch { /* cross-origin sheet */ }
+    }
+    const out = await Promise.all(rules.map(async (r) => {
+      let css = r.cssText;
+      const urls = [...css.matchAll(/url\(["']?([^"')]+)["']?\)/g)].map((m) => m[1]);
+      for (const u of urls) {
+        try { css = css.replace(u, await toDataUrl(new URL(u, r.parentStyleSheet?.href ?? location.href).href)); } catch { /* keep the url */ }
+      }
+      return css;
+    }));
+    return out.join('\n');
+  })());
+}
+
+let uid = 0;
+/** Copies computed styles from `src` onto `dst`, recursively; pseudo-elements go into `css`. */
+function inline(src: Element, dst: Element, css: string[]) {
+  const win = src.ownerDocument.defaultView!;
+  const cs = win.getComputedStyle(src);
+  const st = (dst as HTMLElement).style;
+  for (let i = 0; i < cs.length; i++) { const k = cs[i]; st.setProperty(k, cs.getPropertyValue(k), cs.getPropertyPriority(k)); }
+  // no motion or transitions in a still image
+  st.setProperty('animation', 'none'); st.setProperty('transition', 'none');
+  for (const pseudo of ['::before', '::after'] as const) {
+    const ps = win.getComputedStyle(src, pseudo);
+    const content = ps.getPropertyValue('content');
+    if (!content || content === 'none' || content === 'normal') continue;
+    const cls = `snap-${++uid}`;
+    dst.classList.add(cls);
+    let body = '';
+    for (let i = 0; i < ps.length; i++) { const k = ps[i]; body += `${k}:${ps.getPropertyValue(k)};`; }
+    css.push(`.${cls}${pseudo}{${body}animation:none;transition:none}`);
+  }
+  const a = [...src.children], b = [...dst.children];
+  a.forEach((c, i) => b[i] && inline(c, b[i], css));
+}
+
+/** Variables that hold a palette, plus the ones derived from it in tokens.css. */
+function paletteVars(p: Palette) {
+  return `--bg:${p.bg};--fg:${p.fg};--card:${p.card};--a1:${p.a1};--a2:${p.a2};--a3:${p.a3};` +
+    '--line:color-mix(in srgb, var(--fg) 24%, transparent);--soft:color-mix(in srgb, var(--fg) 74%, var(--bg));color:var(--fg);';
+}
+
+/**
+ * A hidden same-origin iframe with the site's styles and a desktop-sized viewport, so the
+ * block is laid out as on a wide screen even when the reader is on a phone.
+ */
+async function stage() {
+  const f = document.createElement('iframe');
+  f.setAttribute('aria-hidden', 'true'); f.tabIndex = -1;
+  f.style.cssText = 'position:fixed;left:-99999px;top:0;width:1200px;height:900px;border:0;visibility:hidden;pointer-events:none';
+  document.body.append(f);
+  const d = f.contentDocument!;
+  const head = [...document.querySelectorAll('link[rel="stylesheet"], style')].map((n) => n.outerHTML).join('');
+  d.open(); d.write(`<!doctype html><html><head><meta charset="utf-8">${head}</head><body style="margin:0;background:none"></body></html>`); d.close();
+  await Promise.all([...d.querySelectorAll<HTMLLinkElement>('link[rel="stylesheet"]')].map((l) =>
+    l.sheet ? 0 : new Promise((ok) => { l.addEventListener('load', ok); l.addEventListener('error', ok); })));
+  await d.fonts?.ready;
+  return f;
+}
+
+/** Widths (CSS px) the block is tried at; the one whose shape best fills the frame wins. */
+const WIDTHS = [400, 460, 520, 580, 640, 720, 800];
+
+/**
+ * Renders `node` in palette `p` for a frame area of `room` (image px). Returns the canvas
+ * and the scale the block will be drawn at (image px per CSS px), before any shrinking.
+ */
+export async function snap(node: HTMLElement, p: Palette, room: { w: number; h: number }, ratio = 3) {
+  const f = await stage();
+  try {
+    const d = f.contentDocument!;
+    const host = d.createElement('div');
+    host.className = 'prose';
+    host.style.cssText = paletteVars(p);
+    const copy = d.importNode(node, true) as HTMLElement;
+    copy.querySelectorAll(SKIP).forEach((n) => n.remove());
+    copy.style.margin = '0';
+    host.append(copy);
+    d.body.append(host);
+    // pick the width at which the block fills the room best
+    let best = { w: WIDTHS[0], k: 0 };
+    for (const w of WIDTHS) {
+      host.style.width = `${w}px`;
+      const h = copy.getBoundingClientRect().height;
+      const k = Math.min(room.w / w, room.h / h);
+      if (k > best.k) best = { w, k };
+    }
+    const width = best.w;
+    host.style.width = `${width}px`;
+    const out = copy.cloneNode(true) as HTMLElement;
+    const css: string[] = [];
+    inline(copy, out, css);
+    out.style.setProperty('margin', '0');
+    out.style.setProperty('rotate', '0deg'); out.style.setProperty('transform', 'none'); out.style.setProperty('translate', 'none');
+    // leave room for the block's offset shadow
+    const pad = 16;
+    const w = width + pad, h = Math.ceil(copy.getBoundingClientRect().height) + pad;
+    const html = new XMLSerializer().serializeToString(out);
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w * ratio}" height="${h * ratio}" viewBox="0 0 ${w} ${h}">` +
+      `<foreignObject x="0" y="0" width="${w}" height="${h}"><div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px">` +
+      `<style>${await fonts()}\n${css.join('\n')}</style>${html}</div></foreignObject></svg>`;
+    const img = new Image();
+    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+    await img.decode();
+    const cv = document.createElement('canvas');
+    cv.width = w * ratio; cv.height = h * ratio;
+    cv.getContext('2d')!.drawImage(img, 0, 0, cv.width, cv.height);
+    return cv;
+  } finally {
+    f.remove();
+  }
+}
+
+/** A short title for a block: its figure title, checklist legend or first words. */
+export function blockTitle(node: HTMLElement) {
+  const t = node.querySelector('.fig-title, legend')?.textContent ?? node.textContent ?? '';
+  const s = t.replace(/\s+/g, ' ').trim();
+  return s.length > 90 ? s.slice(0, 88).replace(/\s+\S*$/, '') + '…' : s;
+}

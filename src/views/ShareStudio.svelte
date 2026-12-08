@@ -3,14 +3,16 @@
   // mock of that platform so the reader sees the post before publishing it.
   import { onDestroy } from 'svelte';
   import { platforms, caption, postUrl, xLength, copy, shareUrl, type ShareItem, type Platform } from '../lib/share';
-  import { render as drawPoster, toBlob, LAYOUTS, type Layout } from '../lib/poster';
+  import { render as drawPoster, renderBlock, blockRoom, toBlob, LAYOUTS, type Layout } from '../lib/poster';
+  import { snap } from '../lib/snap';
   import { PALETTES, paletteFor } from '../lib/palettes';
   import { confetti } from '../lib/fx';
   import avatar from '../assets/portrait-400.webp';
 
   export let item: ShareItem;
 
-  let platform: Platform = 'linkedin';
+  // a tall block reads best on a tall format
+  let platform: Platform = item.block ? 'igstory' : 'linkedin';
   let pal = Math.max(0, PALETTES.indexOf(paletteFor(item.section + '/' + item.slug)));
   let layout: Layout = item.quote ? 'kutipan' : 'kartu'; // a highlight opens as a quote card
   const texts: Partial<Record<Platform, string>> = {};
@@ -25,10 +27,22 @@
 
   // the image is redrawn whenever the format, layout or colours change
   let img = '', blob: Blob | null = null, busy = true, token = 0;
+  // block posts: one snapshot of the block per palette; `small` when it had to shrink a lot
+  const RATIO = 3;
+  const shots: Record<string, Promise<HTMLCanvasElement> | undefined> = {};
+  let small = false, failed = false;
   $: draw(conf.format, pal, layout);
   async function draw(format: 'story' | 'post' | 'card', pi: number, lay: Layout) {
     const my = ++token; busy = true;
-    const cv = await drawPoster({ section: item.section, title: item.title, text: item.text, tag: item.tags?.[0], quote: item.quote }, PALETTES[pi], format, lay);
+    const pi_ = { section: item.section, title: item.title, text: item.text, tag: item.tags?.[0], quote: item.quote };
+    let cv: HTMLCanvasElement;
+    if (item.block) {
+      const key = `${pi}-${format}`;
+      shots[key] ??= snap(item.block, PALETTES[pi], blockRoom(format).room, RATIO);
+      try { cv = await renderBlock(pi_, await shots[key]!, RATIO, PALETTES[pi], format); }
+      catch { shots[key] = undefined; failed = true; cv = await drawPoster(pi_, PALETTES[pi], format, lay); }
+      small = cv.dataset.small === '1';
+    } else cv = await drawPoster(pi_, PALETTES[pi], format, lay);
     const b = await toBlob(cv);
     if (my !== token) return;
     if (img) URL.revokeObjectURL(img);
@@ -36,7 +50,7 @@
   }
   onDestroy(() => { if (img) URL.revokeObjectURL(img); });
 
-  const fileName = () => `khoirlabs-${item.slug}${item.quote ? '-kutipan' : ''}-${conf.format}-${layout}.png`;
+  const fileName = () => `khoirlabs-${item.slug}${item.quote ? '-kutipan' : ''}${item.block ? '-blok' : ''}-${conf.format}${item.block ? '' : '-' + layout}.png`;
   const asFile = () => new File([blob!], fileName(), { type: 'image/png' });
   const canShareFile = typeof navigator !== 'undefined' && !!navigator.canShare && (() => {
     try { return navigator.canShare({ files: [new File(['x'], 'x.png', { type: 'image/png' })] }); } catch { return false; }
@@ -80,10 +94,9 @@
     layout = LAYOUTS[j].id; layBtns[j]?.focus();
   }
   function shuffle() {
-    const others = LAYOUTS.filter((l) => l.id !== layout);
-    layout = others[Math.floor(Math.random() * others.length)].id;
+    if (!item.block) { const others = LAYOUTS.filter((l) => l.id !== layout); layout = others[Math.floor(Math.random() * others.length)].id; }
     pal = (pal + 1 + Math.floor(Math.random() * (PALETTES.length - 1))) % PALETTES.length;
-    status = `${LAYOUTS.find((l) => l.id === layout)?.label} · ${palName()}`;
+    status = item.block ? `Warna: ${palName()}` : `${LAYOUTS.find((l) => l.id === layout)?.label} · ${palName()}`;
   }
 </script>
 
@@ -129,19 +142,23 @@
           </div>
         </article>
       {/if}
+      {#if item.block}
+        <p class="st-blocknote">{failed ? 'Kotak ini belum bisa dijadikan gambar di browser ini, jadi dipakai kartu judul biasa.' : small ? 'Kotaknya cukup tinggi, jadi tulisannya mengecil di format ini. Format Story paling terbaca.' : 'Layout mengikuti bentuk kotaknya. Ganti warnanya di bawah.'}</p>
+      {:else}
       <div class="st-layouts" role="radiogroup" aria-label="Layout gambar">
         {#each LAYOUTS as l, i}
           <button role="radio" class="st-lay lay-{l.id}" aria-checked={layout === l.id} tabindex={layout === l.id ? 0 : -1} bind:this={layBtns[i]} on:click={() => (layout = l.id)} on:keydown={(e) => layKey(e, i)}><i aria-hidden="true"></i>{l.label}</button>
         {/each}
       </div>
+      {/if}
       <div class="st-tools">
         <button class="st-remix" on:click={nextPal} title="Ganti warna gambar">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.7L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 0 1-13.7 5.7L4 15.5M4 20v-4.5h4.5" /></svg>
           Warna: {palName()}
         </button>
-        <button class="st-shuffle" on:click={shuffle} title="Acak layout dan warna"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" /><circle cx="9" cy="9" r="1.3" fill="currentColor" /><circle cx="15" cy="15" r="1.3" fill="currentColor" /><circle cx="15" cy="9" r="1.3" fill="currentColor" /><circle cx="9" cy="15" r="1.3" fill="currentColor" /></svg>Acak</button>
+        <button class="st-shuffle" on:click={shuffle} title={item.block ? "Acak warna" : "Acak layout dan warna"}><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" /><circle cx="9" cy="9" r="1.3" fill="currentColor" /><circle cx="15" cy="15" r="1.3" fill="currentColor" /><circle cx="15" cy="9" r="1.3" fill="currentColor" /><circle cx="9" cy="15" r="1.3" fill="currentColor" /></svg>Acak</button>
       </div>
-      <p class="st-combo" aria-hidden="true">{LAYOUTS.find((l) => l.id === layout)?.label} · {palName()}</p>
+      <p class="st-combo" aria-hidden="true">{item.block ? 'Kotak' : LAYOUTS.find((l) => l.id === layout)?.label} · {palName()}</p>
       <p class="st-live" aria-live="polite">{status}</p>
     </div>
 
@@ -206,6 +223,7 @@
   .lay-belah i::after { left: 0; right: 0; top: 0; height: 55%; }
   .lay-minimal i::after { left: 2px; top: 3px; bottom: 3px; width: 2px; }
   .st-tools { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+  .st-blocknote { max-width: 360px; text-align: center; font-size: var(--text-small); color: var(--soft); }
   .st-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .st-shuffle { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: var(--radius-pill); border: var(--border-base) solid var(--fg); font-size: .8rem; font-weight: 700; transition: transform var(--dur-2) var(--spring), background var(--dur-1) var(--ease), color var(--dur-1) var(--ease); }
   .st-shuffle:hover { transform: rotate(4deg) scale(1.04); background: var(--a3); color: var(--ink); }

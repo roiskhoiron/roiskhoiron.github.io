@@ -5,7 +5,8 @@ import { writable } from 'svelte/store';
 
 export type ShareSection = 'decks' | 'posts' | 'blog' | 'videos';
 /** `quote`: a passage the reader highlighted in the item; the studio then leads with it. */
-export type ShareItem = { section: ShareSection; slug: string; title: string; text: string; tags?: string[]; quote?: string };
+/** `block`: a bordered block of the article (figure, checklist, callout) to post as an image; `blockTitle` names it. */
+export type ShareItem = { section: ShareSection; slug: string; title: string; text: string; tags?: string[]; quote?: string; block?: HTMLElement; blockTitle?: string };
 /** Longest highlight that still reads as a headline. */
 export const QUOTE_MAX = 280;
 
@@ -64,6 +65,13 @@ export const hashtags = (it: ShareItem, n: number) => [...new Set([...(it.tags ?
 /** A starting caption per platform; the reader edits it before posting. */
 export function caption(it: ShareItem, p: Platform) {
   const url = shareUrl(it);
+  if (it.block) {
+    const t = it.blockTitle || it.title;
+    if (p === 'linkedin') return `${t}\n\nDari artikel "${it.title}":\n${url}\n\n${hashtags(it, 3)} #khoirlabs`;
+    if (p === 'threads') return `${t}\n\nDari "${it.title}"\n${url}`;
+    if (p === 'x') return `${t}\n\n${url}\n${hashtags(it, 1)}`;
+    return url;
+  }
   if (it.quote) {
     const q = `“${it.quote}”`;
     if (p === 'linkedin') return `${q}\n\nDari artikel "${it.title}":\n${url}\n\n${hashtags(it, 3)} #khoirlabs`;

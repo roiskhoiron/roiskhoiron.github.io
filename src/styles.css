@@ -446,6 +446,15 @@ footer { padding-bottom: 96px; }
 .prose ol > li::before { content: counter(step); position: absolute; left: 0; top: 0.1em; display: grid; place-items: center; width: 28px; height: 28px; border-radius: var(--radius-pill); background: var(--a2); color: var(--ink); border: var(--border-hair) solid var(--fg); font-family: var(--display); font-size: var(--text-label); font-weight: 800; rotate: 0deg; }
 .prose ol > li:nth-child(3n + 2)::before { background: var(--a3); } .prose ol > li:nth-child(3n)::before { background: var(--a1); }
 .prose * + ol, .prose * + .table-wrap, .prose * + blockquote, .prose * + .fig, .prose ol + p, .prose .table-wrap + p, .prose blockquote + p, .prose .fig + p, .prose ol + h3, .prose ul + h3, .prose .table-wrap + h3 { margin-top: 18px; }
+.prose .fig, .prose .checks, .prose blockquote { position: relative; }
+/* share-as-image button on bordered blocks (src/lib/block-share.ts): a sticker on the top edge */
+.blk-share { position: absolute; top: calc(-1 * var(--space-6)); right: var(--space-4); z-index: 2; display: grid; place-items: center; width: 40px; height: 40px; border-radius: var(--radius-pill); border: var(--border-base) solid var(--fg); background: var(--bg); color: var(--fg); box-shadow: var(--lift-1) var(--fg); transition: transform var(--dur-2) var(--spring), opacity var(--dur-1) var(--ease), background var(--dur-1) var(--ease), color var(--dur-1) var(--ease); }
+.blk-share:hover { background: var(--a1); color: var(--ink); transform: rotate(-8deg) scale(1.08); }
+.blk-share:active { transform: scale(.92); }
+@media (hover: hover) {
+  .blk-share { opacity: .55; }
+  :is(.fig, .checks, blockquote):hover > .blk-share, .blk-share:focus-visible { opacity: 1; }
+}
 .prose blockquote { padding: 18px 22px; border: var(--border-base) solid var(--fg); border-left-width: 8px; border-radius: var(--radius-xl); background: var(--card); box-shadow: var(--lift-2) var(--a3); }
 .prose blockquote p + p { margin-top: 10px; }
 .table-wrap { overflow-x: auto; border: var(--border-base) solid var(--fg); border-radius: var(--radius-xl); background: var(--card); }

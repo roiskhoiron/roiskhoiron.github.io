@@ -1,6 +1,7 @@
 <script lang="ts">
   import ShareButton from './ShareButton.svelte';
   import HighlightShare from './HighlightShare.svelte';
+  import { blockShare } from '../lib/block-share';
   import SeriesNav from './SeriesNav.svelte';
   import SeriesBoard from './SeriesBoard.svelte';
   import { parts } from '../lib/packs/digitalisasi/meta';
@@ -38,7 +39,7 @@
       </header>
       <SeriesNav {slug} />
       {#if slug === parts[0].slug}<div class="article-board"><SeriesBoard cta={false} /></div>{/if}
-      <div class="prose" bind:this={prose}>
+      <div class="prose" bind:this={prose} use:blockShare={{ section: 'blog', slug, title: post.title, text: post.excerpt, tags: post.tags }}>
         {#if !ready}
           <div class="slide-wait" role="status" aria-label="Memuat"><i></i><i></i><i></i></div>
         {:else if full}

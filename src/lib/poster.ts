@@ -277,4 +277,49 @@ export async function render(it: PosterItem, p: Palette, format: Format, layout:
   return cv;
 }
 
+/**
+ * A bordered block of an article (already rendered to `shot` by snap.ts) in the brand frame:
+ * label on top, the block as large as the area allows, the article as its source below.
+ * `small` is set on the canvas when the block had to shrink below its on-screen size.
+ */
+/** The box a block gets inside the frame (image px), below the label pill and above its source line. */
+export function blockRoom(format: Format, pillH = 30 * frame(format).s * 1.9) {
+  const { s, area: A } = frame(format);
+  const capH = (format === 'card' ? 64 : 120) * s;
+  const top = A.y + pillH + 28 * s;
+  return { top, capH, room: { w: A.w, h: A.y + A.h - capH - 16 * s - top } };
+}
+
+export async function renderBlock(it: PosterItem, shot: HTMLCanvasElement, ratio: number, p: Palette, format: Format): Promise<HTMLCanvasElement> {
+  await Promise.all([document.fonts.load(display(80)), document.fonts.load(bold(40))]).catch(() => {});
+  const F = frame(format);
+  const { W, H, s, area: A } = F;
+  const story = format === 'story';
+  const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+  const ctx = cv.getContext('2d')!;
+  ctx.fillStyle = p.bg; ctx.fillRect(0, 0, W, H);
+  blob(ctx, W - 40 * s, story ? 300 : 0, 360 * s, p.a2, 0.22); blob(ctx, 60 * s, H - 160 * s, 380 * s, p.a3, 0.18);
+  const label = `${sectionLabel[it.section] ?? ''}${it.tag ? ' · #' + it.tag : ''}`;
+  const pl = pill(ctx, A.x, A.y, label, 30 * s, p.a1, INK, INK, -2, A.w - 20 * s);
+  const { top, room, capH } = blockRoom(format, pl.h);
+  const k = Math.min(room.w / shot.width, room.h / shot.height, 2.2 / ratio); // at most 2.2 image px per CSS px
+  const dw = shot.width * k, dh = shot.height * k;
+  ctx.drawImage(shot, A.x + (room.w - dw) / 2, top, dw, dh);
+  // one CSS pixel of the block is k * ratio image pixels; below ~1 the text gets small
+  if (k * ratio < (format === 'card' ? 1 : 1.3)) cv.dataset.small = '1';
+  const minT = format === 'card' ? 22 : 30;
+  ctx.fillStyle = p.fg; ctx.globalAlpha = 0.88;
+  const tt = fit(ctx, 'Dari: ' + it.title, bold, A.w, capH, Math.max(minT, 38 * s), minT, 1.25);
+  ctx.font = bold(tt.size); drawLines(ctx, tt.lines, A.x, top + dh + 16 * s, tt.size, 1.25); ctx.globalAlpha = 1;
+  if (story) {
+    ctx.fillStyle = p.fg; ctx.font = bold(34); ctx.globalAlpha = 0.85; ctx.textBaseline = 'alphabetic'; ctx.fillText('KHOIRLABS · CODINGSKUY', 90, 290); ctx.globalAlpha = 1;
+    pill(ctx, W - 400, 215, 'ngoding kuy!', 36, p.fg, p.fg, p.bg, 5);
+    await author(ctx, F.pad + 10, F.avY, F.av, p.fg, 'Software Engineer · roiskhoiron.github.io');
+  } else {
+    ctx.fillStyle = p.fg; ctx.globalAlpha = 0.7; ctx.font = bold(26 * s); ctx.textBaseline = 'alphabetic'; const kk = 'KHOIRLABS'; ctx.fillText(kk, W - F.pad - ctx.measureText(kk).width, F.avY + F.av * 0.6); ctx.globalAlpha = 1;
+    await author(ctx, F.pad, F.avY, F.av, p.fg, 'roiskhoiron.github.io');
+  }
+  return cv;
+}
+
 export const toBlob = (cv: HTMLCanvasElement) => new Promise<Blob>((res) => cv.toBlob((b) => res(b!), 'image/png'));
