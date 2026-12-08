@@ -149,7 +149,7 @@
         </article>
       {/if}
       {#if item.block}
-        <p class="st-blocknote">{failed ? 'Kotak ini belum bisa dijadikan gambar di browser ini, jadi dipakai kartu judul biasa.' : small ? 'Kotaknya cukup tinggi, jadi tulisannya mengecil di format ini. Format Story paling terbaca.' : 'Layout mengikuti bentuk kotaknya. Ganti warnanya di bawah.'}</p>
+        <p class="st-blocknote">{failed ? 'Kotak ini belum bisa dijadikan gambar di browser ini, jadi dipakai kartu judul biasa.' : item.blockNote ? item.blockNote : small ? 'Kotaknya cukup tinggi, jadi tulisannya mengecil di format ini. Format Story paling terbaca.' : 'Layout mengikuti bentuk kotaknya. Ganti warnanya di bawah.'}</p>
       {:else}
       <div class="st-layouts" role="radiogroup" aria-label="Layout gambar">
         {#each LAYOUTS as l, i}

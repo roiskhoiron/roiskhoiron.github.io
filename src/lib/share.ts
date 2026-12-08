@@ -6,7 +6,8 @@ import { writable } from 'svelte/store';
 export type ShareSection = 'decks' | 'posts' | 'blog' | 'videos';
 /** `quote`: a passage the reader highlighted in the item; the studio then leads with it. */
 /** `block`: a bordered block of the article (figure, checklist, callout) to post as an image; `blockTitle` names it. */
-export type ShareItem = { section: ShareSection; slug: string; title: string; text: string; tags?: string[]; quote?: string; block?: HTMLElement; blockTitle?: string };
+export type ShareItem = { section: ShareSection; slug: string; title: string; text: string; tags?: string[]; quote?: string;
+  block?: HTMLElement; blockTitle?: string; blockKind?: 'block' | 'code' | 'steps'; blockNote?: string };
 /** Longest highlight that still reads as a headline. */
 export const QUOTE_MAX = 280;
 
@@ -67,9 +68,11 @@ export function caption(it: ShareItem, p: Platform) {
   const url = shareUrl(it);
   if (it.block) {
     const t = it.blockTitle || it.title;
-    if (p === 'linkedin') return `${t}\n\nDari artikel "${it.title}":\n${url}\n\n${hashtags(it, 3)} #khoirlabs`;
-    if (p === 'threads') return `${t}\n\nDari "${it.title}"\n${url}`;
-    if (p === 'x') return `${t}\n\n${url}\n${hashtags(it, 1)}`;
+    // code in an image can't be copied: point to the article, where it can
+    const from = it.blockKind === 'code' ? `Kode lengkapnya, siap di-copy, ada di artikel "${it.title}"` : `Dari artikel "${it.title}"`;
+    if (p === 'linkedin') return `${t}\n\n${from}:\n${url}\n\n${hashtags(it, 3)} #khoirlabs`;
+    if (p === 'threads') return `${t}\n\n${from}\n${url}`;
+    if (p === 'x') return `${t}\n\n${it.blockKind === 'code' ? 'Kode lengkap: ' : ''}${url}\n${hashtags(it, 1)}`;
     return url;
   }
   if (it.quote) {

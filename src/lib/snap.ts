@@ -104,6 +104,8 @@ export async function snap(node: HTMLElement, p: Palette, room: { w: number; h: 
     const copy = d.importNode(node, true) as HTMLElement;
     copy.querySelectorAll(SKIP).forEach((n) => n.remove());
     copy.style.margin = '0';
+    // code wraps in the image instead of scrolling sideways
+    if (copy.tagName === 'PRE') { copy.style.whiteSpace = 'pre-wrap'; copy.style.overflowWrap = 'anywhere'; copy.style.overflow = 'visible'; }
     host.append(copy);
     d.body.append(host);
     // pick the width at which the block fills the room best
@@ -149,9 +151,17 @@ export async function snap(node: HTMLElement, p: Palette, room: { w: number; h: 
   }
 }
 
-/** A short title for a block: its figure title, checklist legend or first words. */
+/** The heading a block sits under: the nearest h3/h4 before it, else its section's h2. */
+function headingFor(node: HTMLElement) {
+  let n = (node.closest('.blk-wrap') ?? node).previousElementSibling;
+  for (; n; n = n.previousElementSibling) if (/^H[2-4]$/.test(n.tagName)) return n.textContent ?? '';
+  return node.closest('section')?.querySelector('h2')?.textContent ?? '';
+}
+/** A short title for a block: its figure title or checklist legend; for code and lists, the heading above. */
 export function blockTitle(node: HTMLElement) {
-  const t = node.querySelector('.fig-title, legend')?.textContent ?? node.textContent ?? '';
+  const own = node.querySelector(':scope > .fig-title, :scope > legend')?.textContent;
+  const t = own ?? (/^(PRE|OL)$/.test(node.tagName) ? headingFor(node) : '') ?? '';
+  if (!t.trim() && !own) return (node.textContent ?? '').replace(/\s+/g, ' ').trim().slice(0, 80);
   const s = t.replace(/\s+/g, ' ').trim();
   return s.length > 90 ? s.slice(0, 88).replace(/\s+\S*$/, '') + '…' : s;
 }
