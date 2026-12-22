@@ -39,7 +39,7 @@
       const key = `${pi}-${format}`;
       // keep only this palette's snapshots: each one is a large bitmap
       for (const k in shots) if (!k.startsWith(`${pi}-`)) { shots[k]?.then((c) => { c.width = 0; }).catch(() => {}); delete shots[k]; }
-      shots[key] ??= snap(item.block, PALETTES[pi], blockRoom(format).room);
+      shots[key] ??= snap(item.block, PALETTES[pi], { ...blockRoom(format).room, tall: format !== 'card' });
       try {
         const shot = await shots[key]!;
         cv = await renderBlock(pi_, shot, shot.width / Number(shot.dataset.cssw), PALETTES[pi], format);

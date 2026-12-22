@@ -91,6 +91,8 @@ async function stage() {
 const WIDTHS = [400, 460, 520, 580, 640, 720, 800];
 /** Wider fallbacks, used only when the block cannot fit any of the widths above. */
 const WIDE = [960, 1120];
+/** Image px per CSS px below which the studio warns that the text got small (story, post). */
+const READABLE = 1.3;
 
 /** True when something inside `el` sticks out past its right edge (text cut off in the image). */
 function overflows(el: HTMLElement) {
@@ -100,10 +102,11 @@ function overflows(el: HTMLElement) {
 }
 
 /**
- * Renders `node` in palette `p` for a frame area of `room` (image px). Returns the canvas
+ * Renders `node` in palette `p` for a frame area of `room` (image px); `room.tall` marks a
+ * portrait frame, where a top-to-bottom arrangement of the block is preferred. Returns the canvas
  * and the scale the block will be drawn at (image px per CSS px), before any shrinking.
  */
-export async function snap(node: HTMLElement, p: Palette, room: { w: number; h: number }, ratio = Math.min(3, Math.max(2, devicePixelRatio * 1.5))) {
+export async function snap(node: HTMLElement, p: Palette, room: { w: number; h: number; tall?: boolean }, ratio = Math.min(3, Math.max(2, devicePixelRatio * 1.5))) {
   const f = await stage();
   try {
     const d = f.contentDocument!;
@@ -120,16 +123,23 @@ export async function snap(node: HTMLElement, p: Palette, room: { w: number; h: 
     // the viewport follows the width being tried, so the site's breakpoints apply as they would
     // on a screen that wide (a flow diagram turns vertical when narrow instead of overflowing)
     const at = (w: number) => { f.style.width = `${w}px`; host.style.width = `${w}px`; };
-    // pick the width at which the block fills the room best, among those where nothing overflows
-    let best = { w: 0, k: 0 };
+    // try each width; ones where something overflows are out
+    const tried: { w: number; h: number; k: number }[] = [];
     for (const w of WIDTHS) {
       at(w);
       if (overflows(copy)) continue;
       const h = copy.getBoundingClientRect().height;
-      const k = Math.min(room.w / w, room.h / h);
-      if (k > best.k) best = { w, k };
+      // image px per CSS px; the poster never draws above 2.2, so more does not count
+      tried.push({ w, h, k: Math.min(room.w / w, room.h / h, 2.2) });
     }
-    if (!best.w) best.w = WIDE.find((w) => (at(w), !overflows(copy))) ?? WIDE[WIDE.length - 1];
+    const top = (list: typeof tried) => list.reduce<(typeof tried)[number] | null>((a, b) => (!a || b.k > a.k ? b : a), null);
+    const fill = top(tried);
+    // in a tall frame (story, post) a tall arrangement wins when its text is readable or about as
+    // large as the best fit's, so a flow diagram is posted top to bottom; code keeps its best fit,
+    // since narrow widths only wrap it more
+    const tall = fill && room.tall && copy.tagName !== 'PRE'
+      ? top(tried.filter((t) => t.h >= t.w && t.k >= Math.min(READABLE, fill.k * 0.9))) : null;
+    const best = tall ?? fill ?? { w: WIDE.find((w) => (at(w), !overflows(copy))) ?? WIDE[WIDE.length - 1] };
     const width = best.w;
     at(width);
     const out = copy.cloneNode(true) as HTMLElement;
