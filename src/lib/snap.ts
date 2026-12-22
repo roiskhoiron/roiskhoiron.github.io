@@ -135,9 +135,9 @@ export async function snap(node: HTMLElement, p: Palette, room: { w: number; h: 
     const top = (list: typeof tried) => list.reduce<(typeof tried)[number] | null>((a, b) => (!a || b.k > a.k ? b : a), null);
     const fill = top(tried);
     // in a tall frame (story, post) a tall arrangement wins when its text is readable or about as
-    // large as the best fit's, so a flow diagram is posted top to bottom; code keeps its best fit,
-    // since narrow widths only wrap it more
-    const tall = fill && room.tall && copy.tagName !== 'PRE'
+    // large as the best fit's, so a flow diagram is posted top to bottom; code and tables keep their best fit,
+    // since narrow widths only wrap them more
+    const tall = fill && room.tall && copy.tagName !== 'PRE' && !copy.classList.contains('table-wrap')
       ? top(tried.filter((t) => t.h >= t.w && t.k >= Math.min(READABLE, fill.k * 0.9))) : null;
     const best = tall ?? fill ?? { w: WIDE.find((w) => (at(w), !overflows(copy))) ?? WIDE[WIDE.length - 1] };
     const width = best.w;
@@ -181,10 +181,10 @@ function headingFor(node: HTMLElement) {
   for (; n; n = n.previousElementSibling) if (/^H[2-4]$/.test(n.tagName)) return n.textContent ?? '';
   return node.closest('section')?.querySelector('h2')?.textContent ?? '';
 }
-/** A short title for a block: its figure title or checklist legend; for code and lists, the heading above. */
+/** A short title for a block: its figure title or checklist legend; for code, lists and tables, the heading above. */
 export function blockTitle(node: HTMLElement) {
   const own = node.querySelector(':scope > .fig-title, :scope > legend')?.textContent;
-  const t = own ?? (/^(PRE|OL)$/.test(node.tagName) ? headingFor(node) : '') ?? '';
+  const t = own ?? (/^(PRE|OL)$/.test(node.tagName) || node.classList.contains('table-wrap') ? headingFor(node) : '') ?? '';
   if (!t.trim() && !own) return (node.textContent ?? '').replace(/\s+/g, ' ').trim().slice(0, 80);
   const s = t.replace(/\s+/g, ' ').trim();
   return s.length > 90 ? s.slice(0, 88).replace(/\s+\S*$/, '') + '…' : s;

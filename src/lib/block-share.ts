@@ -1,13 +1,13 @@
 // A share button on every shareable block of an article: bordered blocks (figures and
-// story points, checklists, callouts), code blocks, and numbered lists of 3+ steps.
+// story points, checklists, callouts), tables, code blocks, and numbered lists of 3+ steps.
 // It opens the share studio with that block as the image.
 import { share, type ShareItem } from './share';
 import { blockTitle } from './snap';
 
 /** Blocks that carry the button themselves. */
 const BLOCKS = 'figure.fig, fieldset.checks, blockquote';
-/** Blocks that get a wrapper for it: code scrolls sideways (a button on its edge would be clipped), and a list may only hold <li>. */
-const WRAPPED = 'pre, ol';
+/** Blocks that get a wrapper for it: code and tables scroll sideways (a button on their edge would be clipped), and a list may only hold <li>. */
+const WRAPPED = 'pre, ol, .table-wrap';
 const INSIDE = '.fig, .checks, blockquote, .blk-wrap, li';
 /** Longest code that still reads in one image. */
 export const CODE_LINES = 30;
@@ -45,7 +45,7 @@ export function blockShare(root: HTMLElement, item: ShareItem) {
       if (isList && (el.className || steps(el) < 3)) return; // plain numbered lists of 3+ steps only
       const w = document.createElement('div');
       w.className = isList ? 'blk-wrap is-list' : 'blk-wrap';
-      el.before(w); w.append(el, button(el, isList ? 'steps' : 'code'));
+      el.before(w); w.append(el, button(el, isList ? 'steps' : el.tagName === 'PRE' ? 'code' : 'block'));
     });
   };
   const mo = new MutationObserver(() => { if (!raf) raf = requestAnimationFrame(add); });
