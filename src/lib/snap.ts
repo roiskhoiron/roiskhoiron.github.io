@@ -89,6 +89,15 @@ async function stage() {
 
 /** Widths (CSS px) the block is tried at; the one whose shape best fills the frame wins. */
 const WIDTHS = [400, 460, 520, 580, 640, 720, 800];
+/** Wider fallbacks, used only when the block cannot fit any of the widths above. */
+const WIDE = [960, 1120];
+
+/** True when something inside `el` sticks out past its right edge (text cut off in the image). */
+function overflows(el: HTMLElement) {
+  const right = el.getBoundingClientRect().right + 1;
+  for (const n of el.querySelectorAll('*')) if (n.getBoundingClientRect().right > right) return true;
+  return false;
+}
 
 /**
  * Renders `node` in palette `p` for a frame area of `room` (image px). Returns the canvas
@@ -108,16 +117,21 @@ export async function snap(node: HTMLElement, p: Palette, room: { w: number; h: 
     if (copy.tagName === 'PRE') { copy.style.whiteSpace = 'pre-wrap'; copy.style.overflowWrap = 'anywhere'; copy.style.overflow = 'visible'; }
     host.append(copy);
     d.body.append(host);
-    // pick the width at which the block fills the room best
-    let best = { w: WIDTHS[0], k: 0 };
+    // the viewport follows the width being tried, so the site's breakpoints apply as they would
+    // on a screen that wide (a flow diagram turns vertical when narrow instead of overflowing)
+    const at = (w: number) => { f.style.width = `${w}px`; host.style.width = `${w}px`; };
+    // pick the width at which the block fills the room best, among those where nothing overflows
+    let best = { w: 0, k: 0 };
     for (const w of WIDTHS) {
-      host.style.width = `${w}px`;
+      at(w);
+      if (overflows(copy)) continue;
       const h = copy.getBoundingClientRect().height;
       const k = Math.min(room.w / w, room.h / h);
       if (k > best.k) best = { w, k };
     }
+    if (!best.w) best.w = WIDE.find((w) => (at(w), !overflows(copy))) ?? WIDE[WIDE.length - 1];
     const width = best.w;
-    host.style.width = `${width}px`;
+    at(width);
     const out = copy.cloneNode(true) as HTMLElement;
     const css: string[] = [];
     inline(copy, out, css);
