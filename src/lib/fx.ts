@@ -125,7 +125,7 @@ export function confetti(x = innerWidth / 2, y = innerHeight / 2, n = 36) {
 }
 
 /* ── global layer: cursor, magnets, tilt, reveal, marquee speed ───── */
-const REVEAL = '.section-head, .path, .entry, .card, .tile, .video, .xp, .principles li, .stats > div, .facts > div, .feature, .quote, .page-head > *, .toolbar, .pager a, .prose > section, .foot-grid > *';
+const REVEAL = '.section-head, .path, .entry, .card, .tile, .video, .xp, .principles li, .stats > div, .facts > div, .feature, .quote, .work, .chart li, .reach > *, .page-head > *, .toolbar, .pager a, .prose > section, .foot-grid > *';
 const TILT = '.card, .tile, .path, .spec, .feature, .thumb';
 const MAGNET = '.btn, .icon-btn, .step, .remix';
 const HOT = 'a, button, .sticker, input, [data-cursor]';

@@ -70,7 +70,8 @@ highlighter `.hl`; links use `.link`.
 
 `--space-1 … --space-16` (4 → 64 px) for new components; 1–3 px optical nudges may stay
 raw. Spacing is not machine-checked yet, so reviewers check it by eye. Max width `--wrap`, side
-padding `--gutter`. Below 900 px the nav becomes the floating tab bar.
+padding `--gutter`. Below 900 px the nav becomes the floating tab bar; from 900 px the header
+stays on screen (sticky). `body` uses `overflow-x: clip`: `hidden` would break every sticky element.
 
 ## 6. Motion
 
@@ -108,7 +109,7 @@ staggered scroll reveal, count-up (`use:countUp`), stickers (`use:fling`).
 | Deck card | `article.card > .tabmark, .count, h3 a.stretch` | whole card clickable |
 | Carousel tile | `article.tile` | 4:5, accent fill, slight tilt |
 | List entry | `article.entry` | fill sweep + blob shape on hover |
-| Door | `article.path` | A/B/C choices on home |
+| Door | `article.path` | A/B/C choices: the three ways to connect at the end of home |
 | Stats | `.stats > div > .n[use:countUp]` | |
 | Sticker | `.sticker[use:fling]` | decoration only |
 | Pager | `<Pager base page pages total size anchor>` | page in the URL |
@@ -121,6 +122,9 @@ staggered scroll reveal, count-up (`use:countUp`), stickers (`use:fling`).
 | Article figure | `fig() node() ask() arr() pair() loop()` in `blog-html.ts`; also `table()`, `quote()` | real text, stacks on phones; wide tables scroll inside `.table-wrap` |
 | Story points | `story() stack() hub() vs() checks()` in `blog-html.ts` (`.story-*`, `.stack*`, `.hub*`, `.vs*`, `.checks`) | narrative illustrations in articles; real text; `mood` is shown by fill *and* border style; one column on phones; checklists are not saved |
 | Series nav | `<SeriesNav slug>` (`.series-nav`) | any series in `src/lib/series.ts`; part chips, `aria-current="page"` |
+| Craft cards | `<Craft>` (`.craft-*`) | home: design, build, engineer, manage; cards pile up with `position: sticky` (off below 640 px height); keyboard focus on a covered card scrolls it back; loops only without reduced motion |
+| Product card | `<Works>` (`.work-*`), data in `products` (`src/lib/profile.ts`) | bento, first card leads; numbers only from public store pages, with their date; no store page means no link; drawn icons, not company logos |
+| Dealt hand | `<DealtHand>` (`.hand-*`) | five random pieces, picks excluded; fan from 1000 px, swipeable row below; new hand announced with `role="status"` |
 | Series board | `<SeriesBoard cta>` (`.sb-*`) | six-step kanban story; autoplay only in view, pauses on hover/focus/interaction, arrows + dots; reduced motion starts at step 5 with no autoplay |
 | Series stack | `<SeriesStack>` (`.climb-*`) | engineer-ai series only (four coloured layers); DOM order = reading order, column reversed visually; focus ring and link underline switch to `--ink` on accent layers |
 

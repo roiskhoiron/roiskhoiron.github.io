@@ -29,8 +29,9 @@ export function toTop() {
 export function glideTo(el: Element | null, offset = -HEADER_GAP) {
   if (!el) return;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (lenis) { lenis.scrollTo(el as HTMLElement, { offset, duration: 0.9, force: true }); return; }
+  // measured here, not by Lenis: its own position lags behind a jump the browser just made (focus)
   const y = el.getBoundingClientRect().top + scrollY + offset;
+  if (lenis) { lenis.scrollTo(Math.max(0, y), { duration: 0.9, force: true }); return; }
   window.scrollTo({ top: Math.max(0, y), behavior: reduce ? 'instant' as ScrollBehavior : 'smooth' });
 }
 

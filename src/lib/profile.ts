@@ -1,8 +1,8 @@
 // Everything the site says about Khoiron lives here, so facts are edited in one place.
 export const profile = {
   name: 'Khoiron Rois',
-  role: 'Software Engineer',
-  focus: 'Mobile, backend & AI',
+  role: 'Product Engineer',
+  focus: 'Design · build · engineer · manage',
   base: 'Yogyakarta, Indonesia',
   tz: 'GMT+7',
   email: 'rois.khoiron@gmail.com',
@@ -13,17 +13,46 @@ export const profile = {
     linkedin: 'https://www.linkedin.com/in/rois-khoiron/',
     youtube: 'https://www.youtube.com/@codingskuy/videos',
     instagram: 'https://www.instagram.com/codingskuy_/',
-    appstore: 'https://apps.apple.com/developer/khoirlabs'
+    experience: 'https://www.linkedin.com/in/rois-khoiron/details/experience/',
+    projects: 'https://www.linkedin.com/in/rois-khoiron/details/projects/',
+    certifications: 'https://www.linkedin.com/in/rois-khoiron/details/certifications/',
+    recommendations: 'https://www.linkedin.com/in/rois-khoiron/details/recommendations/',
+    codingschool: 'https://github.com/codingskuy/coding-school'
   },
   stack: ['Flutter', 'SwiftUI', 'Kotlin', 'Dart', 'TypeScript', 'Firebase'],
   intro:
-    'A software engineer who builds complete products, not just apps. 5+ years shipping iOS and Android with Flutter, SwiftUI and Kotlin, plus the backend systems and APIs behind them.'
+    'A product engineer who designs, builds and ships products people use. 5+ years shipping iOS and Android with Flutter, SwiftUI and Kotlin, plus the backend systems and APIs behind them.'
 };
 
+/** `href` is the evidence behind each number. */
 export const stats = [
-  { n: '5+', label: 'Years engineering', note: 'Mobile (Flutter, SwiftUI, Kotlin) plus backend & APIs.' },
-  { n: '22+', label: 'Projects delivered', note: 'End to end, mobile to backend.' },
-  { n: '33', label: 'Licenses & certificates', note: 'Professional skill certifications.' }
+  { href: profile.links.experience, n: '5+', label: 'Years engineering', note: 'Mobile (Flutter, SwiftUI, Kotlin) plus backend & APIs.' },
+  { href: profile.links.projects, n: '22+', label: 'Projects delivered', note: 'End to end, mobile to backend.' },
+  { href: profile.links.certifications, n: '33', label: 'Licenses & certificates', note: 'Professional skill certifications.' }
+];
+
+/** Products Khoiron worked on. Facts and numbers come from the public store pages
+ *  (checked December 2026); `by` is the company that publishes the app. */
+export type Product = { name: string; kind: string; by: string; text: string; proof: [string, string][]; note?: string; links: [string, string][]; icon: 'home' | 'chat' | 'spark' | 'call' | 'care' };
+export const products: Product[] = [
+  { name: 'Brighton Real Estate', kind: 'Property', by: 'Brighton', icon: 'home',
+    text: 'Property search across Indonesia. People use it to buy, rent and work out a mortgage.',
+    proof: [['100K+', 'downloads'], ['4.9★', '5,700+ ratings']], note: 'Google Play, Dec 2026',
+    links: [['Google Play', 'https://play.google.com/store/apps/details?id=com.brightoncorporation'], ['App Store', 'https://apps.apple.com/id/app/brighton-real-estate/id1203280367']] },
+  { name: 'Brighton Chat', kind: 'Messaging', by: 'Brighton', icon: 'chat',
+    text: 'Chat, groups and a forum made for Brighton property agents.',
+    proof: [['1K+', 'downloads'], ['4.9★', '140+ ratings']], note: 'Google Play, Dec 2026',
+    links: [['Google Play', 'https://play.google.com/store/apps/details?id=com.brighton.chat'], ['App Store', 'https://apps.apple.com/id/app/brighton-chat/id6819132822']] },
+  { name: 'Torcons', kind: 'AI assistant', by: 'Torcons AI', icon: 'spark',
+    text: 'An everyday AI assistant for asking questions, making images and sorting ideas.',
+    proof: [['1K+', 'downloads'], ['4.1★', '30+ ratings']], note: 'Google Play, Dec 2026',
+    links: [['Google Play', 'https://play.google.com/store/apps/details?id=ai.torcons.chat'], ['App Store', 'https://apps.apple.com/id/app/torcons/id6771310514']] },
+  { name: 'Callink', kind: 'Team calls', by: 'PT Digital Sekuriti Indonesia', icon: 'call',
+    text: 'Team messaging, voice and video calls, and shared files in one place.',
+    proof: [], links: [['Google Play', 'https://play.google.com/store/apps/details?id=chat.callink.id'], ['App Store', 'https://apps.apple.com/id/app/callink/id1551523355']] },
+  { name: 'AI Care', kind: 'Health', by: 'PT Atmatech Global Informatika', icon: 'care',
+    text: 'A health app where people describe their symptoms to an AI assistant.',
+    proof: [], note: 'No longer listed on the App Store', links: [] }
 ];
 
 export const principles = [
@@ -53,7 +82,7 @@ export const skills: [string, string[]][] = [
   ['Mobile', ['Flutter', 'SwiftUI', 'Kotlin', 'Dart', 'C++', 'TypeScript']],
   ['Backend & APIs', ['REST APIs', 'Firebase', 'Node.js', 'System design', 'Scalability']],
   ['AI & data', ['AI integration', 'Data science', 'Performance', 'Clean architecture']],
-  ['Featured work', ['HappyExpress Logistics', 'AI Care', 'Callink', 'Nikah Saja']],
+  ['Featured work', ['Brighton Real Estate', 'Brighton Chat', 'Torcons', 'AI Care', 'Callink', 'HappyExpress Logistics', 'Nikah Saja']],
   ['Tools', ['Git', 'Figma', 'IntelliJ', 'Rive']],
   ['Certifications', ['IDCamp', 'BEKRAF', 'Dicoding MADE', 'SQL Sololearn']]
 ];

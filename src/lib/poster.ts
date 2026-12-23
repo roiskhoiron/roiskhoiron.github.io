@@ -269,7 +269,7 @@ export async function render(it: PosterItem, p: Palette, format: Format, layout:
     ctx.fillStyle = topInk; ctx.font = bold(34); ctx.globalAlpha = 0.85; ctx.textBaseline = 'alphabetic'; ctx.fillText('KHOIRLABS · CODINGSKUY', 90, 290); ctx.globalAlpha = 1;
     pill(ctx, W - 400, 215, 'ngoding kuy!', 36, p.fg, p.fg, p.bg, 5);
     // the band below the author row stays empty: that is where the link sticker goes
-    await author(ctx, F.pad + 10, F.avY, F.av, authorInk, 'Software Engineer · roiskhoiron.github.io');
+    await author(ctx, F.pad + 10, F.avY, F.av, authorInk, 'Product Engineer · roiskhoiron.github.io');
   } else {
     if (layout !== 'poster') { ctx.fillStyle = p.fg; ctx.globalAlpha = 0.7; ctx.font = bold(26 * s); ctx.textBaseline = 'alphabetic'; const k = 'KHOIRLABS'; ctx.fillText(k, W - F.pad - ctx.measureText(k).width, F.avY + F.av * 0.6); ctx.globalAlpha = 1; }
     await author(ctx, F.pad, F.avY, F.av, authorInk, 'roiskhoiron.github.io');
@@ -314,7 +314,7 @@ export async function renderBlock(it: PosterItem, shot: HTMLCanvasElement, ratio
   if (story) {
     ctx.fillStyle = p.fg; ctx.font = bold(34); ctx.globalAlpha = 0.85; ctx.textBaseline = 'alphabetic'; ctx.fillText('KHOIRLABS · CODINGSKUY', 90, 290); ctx.globalAlpha = 1;
     pill(ctx, W - 400, 215, 'ngoding kuy!', 36, p.fg, p.fg, p.bg, 5);
-    await author(ctx, F.pad + 10, F.avY, F.av, p.fg, 'Software Engineer · roiskhoiron.github.io');
+    await author(ctx, F.pad + 10, F.avY, F.av, p.fg, 'Product Engineer · roiskhoiron.github.io');
   } else {
     ctx.fillStyle = p.fg; ctx.globalAlpha = 0.7; ctx.font = bold(26 * s); ctx.textBaseline = 'alphabetic'; const kk = 'KHOIRLABS'; ctx.fillText(kk, W - F.pad - ctx.measureText(kk).width, F.avY + F.av * 0.6); ctx.globalAlpha = 1;
     await author(ctx, F.pad, F.avY, F.av, p.fg, 'roiskhoiron.github.io');

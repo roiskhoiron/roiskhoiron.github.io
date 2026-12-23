@@ -65,7 +65,7 @@
     : view === 'video' ? videosData.find((d) => d.id === slug)?.title
     : view === 'designsystem' ? 'Design System'
     : view === 'home' ? '' : view[0].toUpperCase() + view.slice(1);
-  $: if (typeof document !== 'undefined') document.title = title ? `${title} — khoirlabs` : 'Khoiron Rois — Software Engineer · khoirlabs';
+  $: if (typeof document !== 'undefined') document.title = title ? `${title} — khoirlabs` : 'Khoiron Rois — Product Engineer · khoirlabs';
 
   const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
   const tabIcons: Record<string, string> = {

@@ -13,10 +13,13 @@
   import SeriesNav from './SeriesNav.svelte';
   import SeriesBoard from './SeriesBoard.svelte';
   import SeriesStack from './SeriesStack.svelte';
+  import Craft from './Craft.svelte';
+  import Works from './Works.svelte';
+  import DealtHand from './DealtHand.svelte';
   import { parts } from '../lib/packs/digitalisasi/meta';
   import { fig, node, ask, arr, row, loop, story, stack, hub, vs, checks } from '../lib/blog-html';
 
-  const VERSION = '1.5';
+  const VERSION = '1.6';
   const REPO = 'https://github.com/roiskhoiron/roiskhoiron.github.io/blob/master/';
 
   // ── colour maths for the contrast table (WCAG 2.x) ──
@@ -82,7 +85,7 @@
   const jump = (id: string) => glideTo(document.getElementById(id));
 
   // keep in step with the component table in docs/design/DESIGN_SYSTEM.md
-  const components = ['Button', 'Tab / filter', 'Field', 'Tag', 'Highlighter, link', 'Section head', 'Deck card', 'Carousel tile', 'List entry', 'Door', 'Stats', 'Sticker', 'Pager', 'Share', 'Player', 'Pick badge', 'Article figure', 'Story points', 'Series nav', 'Series board', 'Series stack', 'Highlight share', 'Block share'];
+  const components = ['Button', 'Tab / filter', 'Field', 'Tag', 'Highlighter, link', 'Section head', 'Deck card', 'Carousel tile', 'List entry', 'Door', 'Stats', 'Sticker', 'Pager', 'Share', 'Player', 'Pick badge', 'Article figure', 'Story points', 'Series nav', 'Series board', 'Series stack', 'Craft cards', 'Product card', 'Dealt hand', 'Highlight share', 'Block share'];
   const demoItem = { section: 'decks' as const, slug: 'sejarah-apollo-11', title: 'Apollo 11: Alarm 1202 dan Software yang Tidak Panik', text: 'Contoh item untuk tombol share di halaman design system.', tags: ['sejarah'] };
 </script>
 
@@ -351,6 +354,24 @@
         <header><h3 class="h3">Tumpukan seri</h3><code>&lt;SeriesStack&gt;</code> <code>.climb-*</code></header>
         <div class="ds-demo"><SeriesStack /></div>
         <p class="small muted">Seri yang digambar sebagai bangunan: prolog jadi tanah (garis putus-putus), setiap part satu lapisan di atasnya. Urutan DOM sama dengan urutan baca, kolomnya hanya dibalik secara visual, jadi screen reader dan Tab mengikuti seri dari prolog. Di lapisan beraksen, ring fokus dan garis bawah link memakai <code>--ink</code>. Saat ini khusus seri Engineer di Era AI (empat lapisan berwarna).</p>
+      </div>
+
+      <div class="ds-comp">
+        <header><h3 class="h3">Kartu tumpuk</h3><code>&lt;Craft&gt;</code></header>
+        <div class="ds-demo"><Craft /></div>
+        <p class="small muted">Empat cara kerja di halaman utama. Kartu bertumpuk saat digulir dengan <code>position: sticky</code>, tanpa JavaScript; di layar pendek (di bawah 640 px) kartu tidak menempel. Fokus keyboard pada kartu yang tertutup menggulirnya kembali ke atas.</p>
+      </div>
+
+      <div class="ds-comp">
+        <header><h3 class="h3">Kartu produk</h3><code>&lt;Works&gt;</code></header>
+        <div class="ds-demo"><Works /></div>
+        <p class="small muted">Datanya di <code>products</code> (<code>src/lib/profile.ts</code>). Angka hanya dari halaman store publik, selalu dengan tanggalnya. Produk tanpa halaman store tampil tanpa tautan. Ikon digambar sendiri; logo asli hanya dipakai dengan izin pemiliknya.</p>
+      </div>
+
+      <div class="ds-comp">
+        <header><h3 class="h3">Kartu yang dibagikan</h3><code>&lt;DealtHand&gt;</code></header>
+        <div class="ds-demo"><DealtHand /></div>
+        <p class="small muted">Lima bacaan acak dari seluruh pustaka, di luar seri rekomendasi. Mengipas di desktop, digeser di HP dan tablet. Kartu baru diumumkan lewat <code>role="status"</code>.</p>
       </div>
 
       <div class="ds-comp">

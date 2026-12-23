@@ -133,7 +133,7 @@
             <img src={avatar} alt="" />
             <div>
               <b>{platform === 'threads' ? 'codingskuy_' : 'Khoiron Rois'}</b>
-              <span>{platform === 'linkedin' ? 'Software Engineer · Baru saja' : platform === 'x' ? 'sekarang' : '1 mnt'}</span>
+              <span>{platform === 'linkedin' ? 'Product Engineer · Baru saja' : platform === 'x' ? 'sekarang' : '1 mnt'}</span>
             </div>
           </header>
           <p class="mk-text" class:clamp={platform === 'linkedin'}>{text}</p>
