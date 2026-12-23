@@ -81,7 +81,7 @@
   @container (min-width: 700px) {
     .craft-card { min-height: 380px; padding: var(--space-10); grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); align-items: center; gap: var(--space-10); }
     .craft-art { width: min(100%, 380px); }
-    .craft-verb { font-size: min(var(--text-h1), 8cqi); }
+    .craft-verb { font-size: min(var(--text-h1), 7cqi); }
   }
   @media (prefers-reduced-motion: no-preference) {
     .pen { animation: sketch var(--dur-loop) var(--sway) infinite alternate; }

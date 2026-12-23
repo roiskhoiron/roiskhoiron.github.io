@@ -302,10 +302,10 @@ footer { padding-bottom: 96px; }
 
 /* ── article ──────────────────────────────────────── */
 .article { display: grid; gap: 40px; }
-@media (min-width: 980px) { .article { grid-template-columns: minmax(0, 68ch) 230px; justify-content: space-between; } }
+@media (min-width: 1024px) { .article { grid-template-columns: minmax(0, 68ch) 230px; justify-content: space-between; } }
 .article .h1 { text-transform: none; }
 .toc { display: none; }
-@media (min-width: 980px) { .toc { display: grid; gap: 6px; align-content: start; align-self: start; position: sticky; top: 100px; max-height: calc(100vh - 124px); overflow-y: auto; overscroll-behavior: contain; padding: 18px; border: var(--border-base) solid var(--fg); border-radius: var(--r); background: var(--card); rotate: 1.5deg; } }
+@media (min-width: 1024px) { .toc { display: grid; gap: 6px; align-content: start; align-self: start; position: sticky; top: 100px; max-height: calc(100vh - 124px); overflow-y: auto; overscroll-behavior: contain; padding: 18px; border: var(--border-base) solid var(--fg); border-radius: var(--r); background: var(--card); rotate: 1.5deg; } }
 .toc a { font-size: 0.88rem; line-height: 1.35; padding: 5px 8px; border-radius: var(--radius-md); transition: background var(--dur-1) var(--ease), color var(--dur-1) var(--ease), translate var(--dur-2) var(--spring); }
 .toc a:hover { background: var(--a1); color: var(--ink); translate: 4px 0; }
 .prose { display: grid; gap: 40px; font-size: 1.08rem; line-height: 1.75; }
