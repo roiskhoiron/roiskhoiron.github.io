@@ -64,7 +64,7 @@ function inline(src: Element, dst: Element, css: string[], root = true) {
 /** Variables that hold a palette, plus the ones derived from it in tokens.css. */
 function paletteVars(p: Palette) {
   return `--bg:${p.bg};--fg:${p.fg};--card:${p.card};--a1:${p.a1};--a2:${p.a2};--a3:${p.a3};` +
-    '--line:color-mix(in srgb, var(--fg) 24%, transparent);--soft:color-mix(in srgb, var(--fg) 74%, var(--bg));color:var(--fg);';
+    '--line:color-mix(in srgb, var(--fg) 24%, transparent);--soft:color-mix(in srgb, var(--fg) 78%, var(--bg));color:var(--fg);';
 }
 
 /**

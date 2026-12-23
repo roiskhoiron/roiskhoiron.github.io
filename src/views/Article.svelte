@@ -64,7 +64,7 @@
       </nav>
     </article>
     {#if full}
-      <nav class="toc" aria-label="On this page">
+      <nav class="toc" aria-label="On this page" data-lenis-prevent>
         <p class="label">On this page</p>
         {#each full.sections as s}<a href="#blog/{slug}" on:click|preventDefault={() => jump(s.id)}>{s.title}</a>{/each}
       </nav>

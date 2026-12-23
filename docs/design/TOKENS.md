@@ -31,7 +31,7 @@ Runtime variables set by the active palette: `--bg --fg --card --a1 --a2 --a3`. 
 | Variable | Value | Use |
 |---|---|---|
 | `--line` | `color-mix(in srgb, var(--fg) 24%, transparent)` | Hairlines and quiet borders. |
-| `--soft` | `color-mix(in srgb, var(--fg) 74%, var(--bg))` | Secondary text. |
+| `--soft` | `color-mix(in srgb, var(--fg) 78%, var(--bg))` | Secondary text. |
 | `--code-soft` | `color-mix(in srgb, var(--code-ink) 78%, transparent)` | Secondary text inside dark code areas. |
 
 ## font

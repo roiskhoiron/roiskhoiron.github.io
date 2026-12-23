@@ -17,10 +17,11 @@
     const cards = [...list.children] as HTMLElement[];
     const gap = parseFloat(getComputedStyle(list).rowGap) || 0;
     const y = cards.slice(0, i).reduce((h, c) => h + c.offsetHeight + gap, 0);
-    requestAnimationFrame(() => glideTo(list, y - 96 - i * 14)); // after the browser's own focus scroll
+    requestAnimationFrame(() => glideTo(list, y - 96 - i * 14, true)); // after the browser's own focus scroll
   }
 </script>
 
+<div class="craft-box">
 <ol class="craft" bind:this={list}>
   {#each steps as s, i}
     <li class="craft-card c{i}" style="--i:{i}" on:focusin={(e) => uncover(e, i)}>
@@ -54,8 +55,10 @@
     </li>
   {/each}
 </ol>
+</div>
 
 <style>
+  .craft-box { container-type: inline-size; }
   .craft { display: flex; flex-direction: column; gap: var(--space-5); }
   .craft-card { --paper: var(--a3); --pop: var(--a2); display: grid; gap: var(--space-4); align-content: space-between; padding: var(--space-6); border: var(--border-base) solid var(--ink); border-radius: var(--radius-stage); background: var(--a1); color: var(--ink); min-height: 470px; overflow: hidden; }
   .c1 { background: var(--a2); --paper: var(--a1); --pop: var(--a3); }
@@ -74,9 +77,11 @@
   .craft-link span { transition: translate var(--dur-2) var(--spring); }
   .craft-link:hover span { translate: 4px 0; }
   .craft-art { width: min(100%, 180px); justify-self: end; }
-  @media (min-width: 760px) {
+  /* the space the cards have, not the viewport: they also live in the narrower docs column */
+  @container (min-width: 700px) {
     .craft-card { min-height: 380px; padding: var(--space-10); grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); align-items: center; gap: var(--space-10); }
     .craft-art { width: min(100%, 380px); }
+    .craft-verb { font-size: min(var(--text-h1), 8cqi); }
   }
   @media (prefers-reduced-motion: no-preference) {
     .pen { animation: sketch var(--dur-loop) var(--sway) infinite alternate; }

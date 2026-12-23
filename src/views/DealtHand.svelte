@@ -24,7 +24,7 @@
     {#each hand as it, i (it.kind + it.slug)}
       <li style="--i:{i}">
         <a class="hand-card t{i % 3}" href="#{kindRoute[it.kind]}/{it.slug}" data-cursor="take">
-          <span class="label">{kindLabel[it.kind]}</span><b>{it.title}</b><span class="small">{it.meta}</span>
+          <span class="label">{kindLabel[it.kind]}</span><b lang="id">{it.title}</b><span class="small">{it.meta}</span>
         </a>
       </li>
     {/each}
@@ -39,10 +39,11 @@
   .hand-card { display: grid; grid-template-rows: auto 1fr auto; gap: var(--space-3); height: 100%; min-height: 290px; padding: var(--space-5); border: var(--border-base) solid var(--ink); border-radius: var(--radius-card); background: var(--a1); color: var(--ink); box-shadow: var(--lift-2) var(--fg); transition: transform var(--dur-3) var(--spring), box-shadow var(--dur-2) var(--ease); }
   .t1 { background: var(--a2); } .t2 { background: var(--a3); }
   .hand-card .label { color: var(--ink); }
-  .hand-card b { font-family: var(--display); font-weight: 800; font-size: var(--text-h3); line-height: 1.12; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 7; line-clamp: 7; -webkit-box-orient: vertical; overflow: hidden; align-self: start; }
+  .hand-card b { font-family: var(--display); font-weight: 800; font-size: var(--text-h3); line-height: 1.12; overflow-wrap: break-word; hyphens: auto; display: -webkit-box; -webkit-line-clamp: 7; line-clamp: 7; -webkit-box-orient: vertical; overflow: hidden; align-self: start; }
   @media (min-width: 1000px) {
     .hand { justify-content: center; gap: 0; margin-inline: 0; padding: var(--space-10) var(--space-8) var(--space-16); overflow: visible; }
-    .hand li { flex: 0 1 236px; margin-inline: calc(var(--space-3) * -1); }
+    .hand li { flex: 0 1 236px; margin-inline: calc(var(--space-2) * -1); }
+    .hand-card b { font-size: 1.1rem; }
     .hand-card { min-height: 320px; transform: translateY(calc((var(--i) - 2) * (var(--i) - 2) * 9px)) rotate(calc((var(--i) - 2) * 5deg)); }
     .hand li:hover, .hand li:focus-within { position: relative; z-index: 2; }
     .hand-card:hover, .hand-card:focus-visible { transform: translateY(-18px) rotate(0deg) scale(1.05); box-shadow: var(--lift-5) var(--fg); }

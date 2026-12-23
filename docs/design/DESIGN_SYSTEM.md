@@ -71,7 +71,7 @@ highlighter `.hl`; links use `.link`.
 `--space-1 … --space-16` (4 → 64 px) for new components; 1–3 px optical nudges may stay
 raw. Spacing is not machine-checked yet, so reviewers check it by eye. Max width `--wrap`, side
 padding `--gutter`. Below 900 px the nav becomes the floating tab bar; from 900 px the header
-stays on screen (sticky). `body` uses `overflow-x: clip`: `hidden` would break every sticky element.
+stays on screen (sticky). Move to a keyboard-focused element with `glideTo(el, offset, true)`: a glide would fight the next Tab. `body` uses `overflow-x: clip`: `hidden` would break every sticky element.
 
 ## 6. Motion
 

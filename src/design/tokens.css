@@ -7,7 +7,7 @@
   --scrim: rgba(14, 16, 20, 0.55);
   --glare: rgba(255, 255, 255, 0.28);
   --line: color-mix(in srgb, var(--fg) 24%, transparent);
-  --soft: color-mix(in srgb, var(--fg) 74%, var(--bg));
+  --soft: color-mix(in srgb, var(--fg) 78%, var(--bg));
   --code-soft: color-mix(in srgb, var(--code-ink) 78%, transparent);
   --display: 'Anybody Variable', Anybody, system-ui, sans-serif;
   --sans: 'Onest Variable', Onest, system-ui, sans-serif;
