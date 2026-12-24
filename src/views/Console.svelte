@@ -43,7 +43,7 @@
   afterUpdate(() => items().forEach((el, i) => (i === sel ? el.setAttribute('aria-current', 'true') : el.removeAttribute('aria-current'))));
   function openProduct(i: number) {
     const card = document.getElementById(`work-${i}`);
-    glideTo(card ?? document.getElementById('products')); card?.focus({ preventScroll: true });
+    glideTo(card ?? document.getElementById('products'), -130); card?.focus({ preventScroll: true });
   }
   function press(k: string) {
     pressed = k; setTimeout(() => { if (pressed === k) pressed = ''; }, 160);
