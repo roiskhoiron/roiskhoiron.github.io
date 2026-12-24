@@ -93,7 +93,7 @@
 <header class="page-head ds-hero">
   <p class="label">Design system · v{VERSION} · sumber: src/design/tokens.json</p>
   <h1 class="h1" use:split>Design <span class="hl">system.</span></h1>
-  <p class="lead">Bahasa visual khoirlabs: konsol saku yang dibungkus seperti jajanan jadul, bentuk seperti stiker, huruf yang bisa melar, dan gerak di setiap interaksi. Semua di halaman ini dibaca langsung dari token dan dirender oleh komponen asli situs.</p>
+  <p class="lead">Bahasa visual khoirlabs: konsol saku kuning, halaman baca yang tenang, bentuk seperti stiker, huruf yang bisa melar, dan gerak di setiap interaksi. Semua di halaman ini dibaca langsung dari token dan dirender oleh komponen asli situs.</p>
   <div class="ds-stats">
     <div><b use:countUp>{PALETTES.length}</b><span class="label">palet</span></div>
     <div><b use:countUp>{tokenCount}</b><span class="label">token</span></div>
@@ -131,7 +131,7 @@
     <!-- 02 ───────────────────────────── -->
     <section id="warna" class="ds-sec">
       <div class="section-head"><span class="no">02</span><h2 class="h2">Warna.</h2></div>
-      <p class="lead">Dua palet khas: <b>Konsol</b> (kuning) untuk halaman utama dan <b>Jajanan</b> (krem) untuk semua halaman baca. Enam palet lain adalah bonus lewat tombol remix (atau tombol <kbd>C</kbd>). Komponen tidak pernah tahu palet mana yang aktif: ia hanya memakai peran warna.</p>
+      <p class="lead">Dua palet khas: <b>Konsol</b> (kuning) untuk halaman utama dan <b>Kertas</b> (krem) untuk semua halaman baca. Enam palet lain adalah bonus lewat tombol remix (atau tombol <kbd>C</kbd>). Komponen tidak pernah tahu palet mana yang aktif: ia hanya memakai peran warna.</p>
       <div class="ds-roles">
         {#each [['--bg', 'Latar halaman'], ['--fg', 'Teks utama, garis tebal'], ['--card', 'Permukaan yang terangkat'], ['--a1', 'Aksen utama, tombol primer'], ['--a2', 'Aksen kedua, lift dekoratif'], ['--a3', 'Aksen ketiga, hover'], ['--ink', 'Teks di atas aksen'], ['--soft', 'Teks sekunder'], ['--line', 'Garis tipis'], ['--scrim', 'Latar di belakang dialog']] as [v, use]}
           <div class="ds-role"><span class="ds-chip" style="background: var({v})"></span><code>{v}</code><span class="small muted">{use}</span></div>

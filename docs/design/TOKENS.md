@@ -7,7 +7,7 @@ Generated from `src/design/tokens.json` by `bun run tokens`. Do not edit by hand
 | Palette | bg | fg | card | a1 | a2 | a3 |
 |---|---|---|---|---|---|---|
 | Konsol | `#ffc629` | `#1b1508` | `#fff6d6` | `#ff8462` | `#c3a6ff` | `#74dfbf` |
-| Jajanan | `#fff0d2` | `#2a120d` | `#fffaf0` | `#ffc629` | `#ff9474` | `#74dfbf` |
+| Kertas | `#fff0d2` | `#2a120d` | `#fffaf0` | `#ffc629` | `#ff9474` | `#74dfbf` |
 | Pasar Malam | `#17102b` | `#f6f0ff` | `#241a40` | `#c6ff3d` | `#ff6fae` | `#5ee6ff` |
 | Es Krim | `#fff4e0` | `#1d1433` | `#ffffff` | `#ff6b4a` | `#b79bff` | `#3ddbc0` |
 | Tropis | `#06342f` | `#f3ffe9` | `#0b4a43` | `#ffd23f` | `#ff8a65` | `#9ef01a` |

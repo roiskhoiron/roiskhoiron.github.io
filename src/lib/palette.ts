@@ -1,4 +1,4 @@
-// The signature pair follows the page (Konsol on home, Jajanan elsewhere); the remix button
+// The signature pair follows the page (Konsol on home, Kertas elsewhere); the remix button
 // swaps in one of the extra palettes. First paint is handled by the inline script in index.html.
 import { writable } from 'svelte/store';
 

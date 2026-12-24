@@ -21,8 +21,8 @@ changing anything a visitor can see. Token values live in [`TOKENS.md`](TOKENS.m
 
 ## 2. Colour
 
-The look is a pocket console wrapped like an old Indonesian snack. Two **signature palettes**
-carry it: **Konsol** (yellow) on home and **Jajanan** (cream) on every other page, so long reads
+The look is a pocket game console. Two **signature palettes**
+carry it: **Konsol** (yellow) on home and **Kertas** (cream) on every other page, so long reads
 stay calm. `index.html` picks one from the route before first paint and `syncPalette()` follows
 route changes. Six extra palettes sit behind the remix button (or `C`); a remixed palette stays
 for the visit and the cycle ends back at the signature pair.
@@ -127,7 +127,7 @@ staggered scroll reveal, count-up (`use:countUp`), stickers (`use:fling`).
 | Story points | `story() stack() hub() vs() checks()` in `blog-html.ts` (`.story-*`, `.stack*`, `.hub*`, `.vs*`, `.checks`) | narrative illustrations in articles; real text; `mood` is shown by fill *and* border style; one column on phones; checklists are not saved |
 | Series nav | `<SeriesNav slug>` (`.series-nav`) | any series in `src/lib/series.ts`; part chips, `aria-current="page"` |
 | Console | `<Console>` (`.gb-*`), puzzles in `src/lib/bugs.ts` | home hero; four screens (photo, Tebak Bug, products, reads); d-pad and A/B drive the same buttons and links that can be tapped; arrow keys work inside; results in `role="status"`; solved puzzles stay in `localStorage` (`kl-bugs`) |
-| Sunburst | `.rays` in `Home.svelte` | snack-wrapper rays behind the console; decoration, turns slowly, still with reduced motion |
+| Dotted page | `html[data-pal='0'] body` in `styles.css` | the console's texture, on the Konsol palette only |
 | Craft cards | `<Craft>` (`.craft-*`) | home: design, build, engineer, manage; cards pile up with `position: sticky` (off below 640 px height); keyboard focus on a covered card scrolls it back; loops only without reduced motion |
 | Product card | `<Works>` (`.work-*`), data in `products` (`src/lib/profile.ts`) | bento, first card leads, last (sixth) closes full width; order = owner's priority; numbers only from public store pages, with their date; no store page means no link; real store icons (`public/apps/<icon>.webp`, 384 px), unaltered |
 | Dealt hand | `<DealtHand>` (`.hand-*`) | five random pieces with title and summary, picks excluded; fan from 1000 px, swipeable row below; new hand announced with `role="status"` |

@@ -1,5 +1,5 @@
 /* khoirlabs — "ngoding kuy" design system.
-   A pocket console (yellow home) wrapped like an old Indonesian snack (cream pages): chunky sticker shapes, stretchy type,
+   A pocket console: yellow, dotted home and calm cream reading pages, chunky sticker shapes, stretchy type,
    and motion on everything. Colours come from the palette set in index.html:
    --bg / --fg / --card for surfaces, --a1 --a2 --a3 as fills behind --ink. */
 
@@ -25,6 +25,9 @@ input { font: inherit; color: inherit; }
 body::before, body::after { content: ''; position: fixed; z-index: -1; width: 70vmax; height: 70vmax; border-radius: 50%; pointer-events: none; opacity: 0.2; }
 body::before { left: -25vmax; top: -30vmax; background: radial-gradient(closest-side, var(--a2), transparent); animation: drift var(--dur-drift) var(--sway) infinite alternate; }
 body::after { right: -30vmax; bottom: -35vmax; background: radial-gradient(closest-side, var(--a3), transparent); animation: drift calc(var(--dur-drift) * 1.15) var(--sway) infinite alternate-reverse; }
+/* Konsol: a dotted, moulded-plastic page instead of the clouds */
+html[data-pal='0'] body { background-image: radial-gradient(color-mix(in srgb, var(--fg) 13%, transparent) 1.5px, transparent 2px); background-size: 18px 18px; }
+html[data-pal='0'] body::before, html[data-pal='0'] body::after { display: none; }
 @keyframes drift { to { transform: translate(18vmax, 12vmax) scale(1.25); } }
 
 /* ── type ─────────────────────────────────────────── */

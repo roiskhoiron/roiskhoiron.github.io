@@ -72,6 +72,7 @@
 
 <!-- svelte-ignore a11y-no-static-element-interactions -->
 <div class="gb" on:keydown={keys}>
+  <span class="gb-crank" aria-hidden="true"></span>
   <div class="gb-top" aria-hidden="true"><b>khoirlabs</b><span class="gb-dots"><i></i><i></i><i></i></span></div>
   <section class="gb-screen" aria-label="Console screen: {screens[screen]}" bind:this={box}>
     <p class="gb-bar"><b>{screens[screen]}</b><span>{screen === 1 ? `${solved.length}/${BUGS.length} solved` : `${screen + 1}/${screens.length}`}</span></p>
@@ -130,6 +131,7 @@
 <style>
   .gb { position: relative; width: min(100%, 380px); margin-inline: auto; padding: var(--space-4) var(--space-5) var(--space-6); border: var(--border-heavy) solid var(--fg); border-radius: var(--radius-stage); background: color-mix(in srgb, var(--a1) 34%, var(--bg)); box-shadow: var(--lift-5) var(--fg); rotate: 2deg; transition: rotate var(--dur-5) var(--spring); }
   .gb:hover, .gb:focus-within { rotate: 0deg; }
+  .gb-crank { position: absolute; z-index: -1; right: calc(var(--space-5) * -1); top: 38%; width: 26px; height: 130px; border: var(--border-heavy) solid var(--fg); border-radius: 0 var(--radius-md) var(--radius-md) 0; background: var(--a3); box-shadow: var(--lift-2) var(--fg); }
   .gb-top { display: flex; align-items: center; justify-content: space-between; padding: 0 var(--space-1) var(--space-3); font-family: var(--display); font-weight: 900; font-size: var(--text-small); }
   .gb-dots { display: flex; gap: var(--space-1); } .gb-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--fg); }
   .gb-screen { position: relative; display: flex; flex-direction: column; height: 364px; border: var(--border-heavy) solid var(--fg); border-radius: var(--radius-lg); background: var(--card); overflow: hidden; }
@@ -175,6 +177,7 @@
   .gb-ab button { width: 60px; height: 60px; border: var(--border-heavy) solid var(--ink); border-radius: 50%; color: var(--ink); font-family: var(--display); font-weight: 900; font-size: var(--text-h3); box-shadow: var(--lift-1) var(--ink); transition: transform var(--dur-1) var(--spring); }
   .gb-ab .a { background: var(--a1); } .gb-ab .b { background: var(--a2); }
   .gb-ab button:active, .gb-ab button.down { transform: translate(3px, 3px); box-shadow: none; }
+  @media (max-width: 379px) { .gb { padding-inline: var(--space-3); } .gb-pad { padding-inline: 0; } .gb-ab { gap: var(--space-2); } .gb-ab button { width: 52px; height: 52px; } .gb-cross { grid-template: repeat(3, 40px) / repeat(3, 40px); } }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   @media (prefers-reduced-motion: reduce) { .gb-say span, .gb-line.miss { animation: none; } .gb, .gb-ab button { transition: none; } }
 </style>

@@ -15,7 +15,7 @@
   import { kindRoute } from '../lib/feed';
   import { profile, experience, stats } from '../lib/profile';
   import { resume, clearResume } from '../lib/resume';
-  import { split, fling, countUp } from '../lib/fx';
+  import { split, countUp } from '../lib/fx';
   import { glideTo } from '../lib/scroll';
 
   const see = (id: string) => glideTo(document.getElementById(id));
@@ -63,10 +63,7 @@
   </div>
 
   <div class="hero-art">
-    <span class="rays" aria-hidden="true"></span>
     <Console />
-    <span class="sticker stamp" use:fling data-cursor="throw" aria-hidden="true">Asli<br />Jogja</span>
-    <span class="sticker ribbon" use:fling data-cursor="throw" aria-hidden="true">Ngoding kuy!</span>
   </div>
 </section>
 
@@ -172,13 +169,7 @@
 
 <style>
   .hero-line { font-size: clamp(2.6rem, 7.6vw, 5.6rem); }
-  /* sunburst from old snack wrappers, centred on the console */
-  .rays { position: absolute; z-index: -1; left: 50%; top: 50%; width: 1800px; height: 1800px; margin: -900px 0 0 -900px; background: repeating-conic-gradient(color-mix(in srgb, var(--a1) 30%, transparent) 0 7deg, transparent 7deg 14deg); -webkit-mask-image: radial-gradient(closest-side, var(--ink) 15%, transparent); mask-image: radial-gradient(closest-side, var(--ink) 15%, transparent); pointer-events: none; animation: rays calc(var(--dur-drift) * 5) linear infinite; }
-  @keyframes rays { to { transform: rotate(1turn); } }
-  .hero-art { padding: var(--space-8) var(--space-3) var(--space-10); }
-  .hero-art .stamp { right: 0; top: 0; display: grid; place-items: center; width: 84px; height: 84px; padding: 0; border-radius: 50%; background: var(--a3); font-family: var(--display); font-weight: 900; font-size: var(--text-small); line-height: 1; text-align: center; text-transform: uppercase; }
-  .hero-art .ribbon { left: 0; bottom: 0; border-radius: var(--radius-xs); background: var(--card); color: var(--fg); border-color: var(--fg); font-family: var(--display); font-weight: 900; font-size: var(--text-lead); text-transform: uppercase; }
-  @media (prefers-reduced-motion: reduce) { .rays { animation: none; } }
+  .hero-art { min-width: 0; padding: var(--space-5) var(--space-3) var(--space-8); }
   .amp { font-stretch: 75%; }
   .who { align-items: start; }
   .who-text { display: grid; gap: var(--space-5); }
