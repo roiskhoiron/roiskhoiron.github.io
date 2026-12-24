@@ -280,9 +280,9 @@ footer { padding-bottom: 96px; }
 .tile:hover { rotate: 0deg; box-shadow: var(--lift-5) var(--fg); }
 .tile .label, .tile p { color: inherit; opacity: 0.82; }
 .tile h3 { font-family: var(--display); font-size: 1.4rem; overflow-wrap: anywhere; line-height: 1.02; font-weight: 850; margin-top: auto; text-transform: uppercase; transition: font-stretch var(--dur-4) var(--ease); }
-.tile { min-height: max-content; } .tile > * { flex-shrink: 0; } .tile h3 { padding-top: var(--space-3); } /* long titles grow the tile instead of sliding under the badge */
+.tile > * { flex-shrink: 0; } .tile h3 { padding-top: var(--space-3); } /* long titles keep clear of the badge */
 .tile:hover h3 { font-stretch: 85%; }
-.tile p { font-size: 0.88rem; line-height: 1.4; margin-top: 10px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.tile p { font-size: 0.88rem; line-height: 1.4; margin-top: 10px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .tile .foot { display: flex; justify-content: space-between; margin-top: 14px; }
 .videos { display: grid; gap: 28px 22px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
 .videos.shorts { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
