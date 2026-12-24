@@ -78,7 +78,7 @@
 </script>
 
 <svelte:window on:keydown={keys} on:scroll={onScroll} on:pointerover={(e) => { const a = e.target instanceof Element && e.target.closest('a[href^="#"]'); if (a) prefetch(a.getAttribute('href') ?? ''); }} />
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main" on:click|preventDefault={() => { const m = document.getElementById('main'); if (m) { m.tabIndex = -1; m.focus(); } }}>Skip to content</a>
 <ShareSheet />
 <CommandPalette bind:open={paletteOpen} on:go={(e) => go(e.detail)} on:theme={() => deal()} />
 {#if view === 'article'}<div class="progress" style="transform:scaleX({progress})"></div>{/if}

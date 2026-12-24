@@ -39,7 +39,12 @@
         /* tokens:palettes:end */
         // 0 and 1 are the signature pair: Konsol on home, Kertas everywhere else.
         // A palette picked with the remix button stays for the rest of the visit.
-        var signature = function () { return /^#?\/?(home)?$/.test(location.hash) ? 0 : 1; };
+        // Same rule as parse() in src/lib/router.ts: whatever is not a section renders home.
+        var signature = function () {
+          var head = location.hash.slice(1).split('/')[0];
+          if (!head) return /\/designsystem\/?$/.test(location.pathname) ? 1 : 0;
+          return /^(about|decks|videos|posts|blog|designsystem)$/.test(head) ? 1 : 0;
+        };
         var saved = -1;
         try { saved = parseInt(sessionStorage.getItem('kl-pal') || '-1', 10); } catch (e) {}
         var auto = !(saved > 1 && saved < P.length);

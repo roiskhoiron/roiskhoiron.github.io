@@ -1,5 +1,5 @@
 // "Tebak Bug": one short snippet, one wrong line. Each puzzle leads to the article that explains it.
-// Keep code to 6 lines of 38 characters: it has to fit the console screen on a phone.
+// Keep code to 6 lines of 40 characters: it has to fit the console screen on a phone.
 export type Bug = { lang: string; symptom: string; code: string[]; bug: number; why: string; slug: string };
 
 export const BUGS: Bug[] = [
@@ -14,13 +14,13 @@ export const BUGS: Bug[] = [
     why: 'Indeks terakhir adalah length - 1. Dengan <=, putaran terakhir membaca item yang tidak ada.' },
   { lang: 'JavaScript', slug: 'md5-plus-salt-tetap-salah', symptom: 'Database bocor, password cepat tertebak.',
     code: ['const salt = randomBytes(16);', 'const hash = md5(salt + password);', 'await saveUser(email, salt, hash);'], bug: 1,
-    why: 'MD5 terlalu cepat, jadi mudah ditebak miliaran kali. Pakai hash khusus password seperti Argon2id.' },
+    why: 'MD5 terlalu cepat, penyerang bisa mencoba miliaran tebakan per detik. Pakai hash khusus password seperti Argon2id.' },
   { lang: 'JavaScript', slug: 'jwt-bukan-pengganti-sesi', symptom: 'Siapa pun bisa mengaku jadi admin.',
     code: ['const token = getToken(req);', 'const user = jwt.decode(token);', 'if (user.role === "admin") {', '  showAdminPage();', '}'], bug: 1,
     why: 'decode hanya membaca isi token. Yang memeriksa tanda tangannya adalah verify.' },
   { lang: 'Dockerfile', slug: 'di-laptop-jalan-bukan-alasan', symptom: 'Kemarin jalan, hari ini build-nya gagal.',
     code: ['FROM node:latest', 'WORKDIR /app', 'COPY . .', 'RUN npm ci', 'CMD ["node", "server.js"]'], bug: 0,
-    why: 'latest bisa menunjuk versi berbeda setiap hari. Kunci versinya supaya hasil build tetap sama.' },
+    why: 'latest bisa menunjuk versi berbeda setiap hari. Kunci versinya supaya tidak berubah tiba-tiba.' },
   { lang: 'Kotlin', slug: 'globalscope-jalan-pintas-bocor', symptom: 'Layar sudah ditutup, request tetap jalan.',
     code: ['fun load() {', '  GlobalScope.launch {', '    user.value = api.getUser()', '  }', '}'], bug: 1,
     why: 'GlobalScope hidup selama aplikasi hidup. viewModelScope berhenti bersama layarnya.' },

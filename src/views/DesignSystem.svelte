@@ -360,7 +360,7 @@
       <div class="ds-comp">
         <header><h3 class="h3">Konsol saku</h3><code>&lt;Console&gt;</code></header>
         <div class="ds-demo"><Console /></div>
-        <p class="small muted">Pusat halaman utama. Empat layar: foto, Tebak Bug, produk, dan bacaan. Panah berpindah layar dan pilihan, <b>A</b> memilih, <b>B</b> membuka bacaan acak; semua isi layar juga bisa disentuh atau dipilih dengan keyboard. Soal ada di <code>src/lib/bugs.ts</code> (maksimal 6 baris, 38 karakter), satu soal utama per hari, dan progresnya hanya disimpan di perangkat pembaca.</p>
+        <p class="small muted">Pusat halaman utama. Empat layar: foto, Tebak Bug, produk, dan bacaan. Panah berpindah layar dan pilihan, <b>A</b> memilih, <b>B</b> membuka bacaan acak; semua isi layar juga bisa disentuh atau dipilih dengan keyboard. Soal ada di <code>src/lib/bugs.ts</code> (maksimal 6 baris, 40 karakter), satu soal utama per hari, dan progresnya hanya disimpan di perangkat pembaca.</p>
       </div>
 
       <div class="ds-comp">
@@ -392,7 +392,7 @@
       <div class="section-head"><span class="no">08</span><h2 class="h2">Aksesibilitas.</h2></div>
       <ul class="ds-check">
         <li>Teks lolos kontras AA di semua palet (lihat tabel di bagian Warna).</li>
-        <li>Fokus keyboard terlihat: outline 3 px berwarna <code>--a1</code>.</li>
+        <li>Fokus keyboard terlihat: outline 3 px berwarna <code>--fg</code>, atau <code>--ink</code> di atas aksen.</li>
         <li>Dialog (search, share) mengunci fokus, ditutup dengan Esc, dan mengembalikan fokus.</li>
         <li>Status pakai atribut, bukan warna saja: <code>aria-pressed</code>, <code>aria-current</code>, <code>aria-selected</code>.</li>
         <li>Target sentuh minimal 40 px; tombol utama 48 px atau lebih.</li>

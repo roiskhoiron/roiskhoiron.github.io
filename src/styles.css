@@ -280,6 +280,7 @@ footer { padding-bottom: 96px; }
 .tile:hover { rotate: 0deg; box-shadow: var(--lift-5) var(--fg); }
 .tile .label, .tile p { color: inherit; opacity: 0.82; }
 .tile h3 { font-family: var(--display); font-size: 1.4rem; overflow-wrap: anywhere; line-height: 1.02; font-weight: 850; margin-top: auto; text-transform: uppercase; transition: font-stretch var(--dur-4) var(--ease); }
+.tile > * { flex-shrink: 0; } .tile h3 { padding-top: var(--space-3); } /* long titles grow the tile instead of sliding under the badge */
 .tile:hover h3 { font-stretch: 85%; }
 .tile p { font-size: 0.88rem; line-height: 1.4; margin-top: 10px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .tile .foot { display: flex; justify-content: space-between; margin-top: 14px; }
@@ -699,6 +700,8 @@ footer { padding-bottom: 96px; }
 }
 .series + .series { margin-top: var(--space-12); padding-top: var(--space-12); border-top: var(--border-base) dashed var(--line); }
 /* on accent layers the global --a1 ring and underline would vanish: use ink */
-.climb-layer:not(.ground) :focus-visible { outline-color: var(--ink); }
+#main:focus { outline: none; }
+/* on accent fills the ring is ink, like the text: --fg is too light there on dark palettes */
+.tile:not(:nth-child(4n)) :focus-visible, .path :focus-visible, .stat-link:focus-visible, .climb-layer:not(.ground) :focus-visible { outline-color: var(--ink); }
 .climb-layer:not(.ground) .climb-alt .link { background-image: linear-gradient(var(--ink), var(--ink)); }
 .climb-layer:not(.ground) .climb-alt .link:hover { color: var(--card); }

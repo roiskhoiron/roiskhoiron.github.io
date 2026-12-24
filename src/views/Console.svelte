@@ -2,7 +2,7 @@
   // The hero as a pocket console. Left/right change the screen, up/down move the selection,
   // A opens or confirms, B deals a random read. Everything on screen is also a plain link or
   // button, so the console works by tapping, by keyboard and by its own buttons.
-  import { onMount, tick } from 'svelte';
+  import { afterUpdate, onMount, tick } from 'svelte';
   import { buildFeed, kindRoute } from '../lib/feed';
   import { profile, products } from '../lib/profile';
   import { parts } from '../lib/packs/engineer-ai/meta';
@@ -30,6 +30,7 @@
     sel = all.length ? (n + all.length) % all.length : 0;
     // keep keyboard focus with the selection, but only when it was already on the screen
     if (box.contains(document.activeElement)) all[sel]?.focus();
+    else said = all[sel]?.getAttribute('aria-label') ?? all[sel]?.innerText.replace(/\s+/g, ' ') ?? '';
   }
   /** Run a change that replaces what is on screen; keyboard focus moves to its first item. */
   function swap(change: () => void) {
@@ -37,7 +38,13 @@
     change(); sel = 0;
     if (inside) tick().then(() => items()[0]?.focus());
   }
-  function show(n: number) { swap(() => { screen = (n + screens.length) % screens.length; said = ''; }); }
+  function show(n: number) { swap(() => { screen = (n + screens.length) % screens.length; said = screen === 1 && !done ? `Tebak Bug. ${bug.symptom}` : screens[screen]; }); }
+  // the selection is a state, not only a colour
+  afterUpdate(() => items().forEach((el, i) => (i === sel ? el.setAttribute('aria-current', 'true') : el.removeAttribute('aria-current'))));
+  function openProduct(i: number) {
+    const card = document.getElementById(`work-${i}`);
+    glideTo(card ?? document.getElementById('products')); card?.focus({ preventScroll: true });
+  }
   function press(k: string) {
     pressed = k; setTimeout(() => { if (pressed === k) pressed = ''; }, 160);
     if (k === 'left') show(screen - 1);
@@ -86,9 +93,9 @@
           <p class="gb-line hit"><i>{bug.bug + 1}</i><code>{bug.code[bug.bug]}</code></p>
           <p class="gb-why">{bug.why}</p>
           <div class="gb-acts">
-            <a class="gb-act" class:on={sel === 0} data-item href="#blog/{bug.slug}" title={article?.title}>Baca kenapa →</a>
-            <button class="gb-act" class:on={sel === 1} data-item on:click={next}>Soal lain</button>
-            <button class="gb-act" class:on={sel === 2} data-item on:click={shareScore}>{shared ? 'Disalin ✓' : 'Bagikan'}</button>
+            <a class="gb-act" class:on={sel === 0} data-item on:focus={() => (sel = 0)} href="#blog/{bug.slug}" title={article?.title}>Baca kenapa →</a>
+            <button class="gb-act" class:on={sel === 1} data-item on:focus={() => (sel = 1)} on:click={next}>Soal lain</button>
+            <button class="gb-act" class:on={sel === 2} data-item on:focus={() => (sel = 2)} on:click={shareScore}>{shared ? 'Disalin ✓' : 'Bagikan'}</button>
           </div>
         {:else}
           <ol class="gb-code">
@@ -101,7 +108,7 @@
     {:else if screen === 2}
       <ul class="gb-list">
         {#each products as p, i}
-          <li><button class="gb-row" class:on={sel === i} data-item on:focus={() => (sel = i)} on:click={() => glideTo(document.getElementById(`work-${i}`) ?? document.getElementById('products'))}><img src="/apps/{p.icon}.webp" alt="" width="28" height="28" /><b>{p.name}</b><span>{p.kind}</span></button></li>
+          <li><button class="gb-row" class:on={sel === i} data-item on:focus={() => (sel = i)} on:click={() => openProduct(i)}><img src="/apps/{p.icon}.webp" alt="" width="28" height="28" /><b>{p.name}</b><span>{p.kind}</span></button></li>
         {/each}
       </ul>
     {:else}
@@ -112,7 +119,7 @@
       </ul>
     {/if}
   </section>
-  <p class="sr" role="status">{said}</p>
+  <p class="sr" role="status" lang={screen % 2 ? 'id' : 'en'}>{said}</p>
   <div class="gb-pad">
     <div class="gb-cross" role="group" aria-label="Direction pad">
       <button class="up" class:down={pressed === 'up'} on:click={() => press('up')} aria-label="Move selection up">▲</button>
@@ -129,26 +136,27 @@
 </div>
 
 <style>
-  .gb { position: relative; width: min(100%, 380px); margin-inline: auto; padding: var(--space-4) var(--space-5) var(--space-6); border: var(--border-heavy) solid var(--fg); border-radius: var(--radius-stage); background: color-mix(in srgb, var(--a1) 34%, var(--bg)); box-shadow: var(--lift-5) var(--fg); rotate: 2deg; transition: rotate var(--dur-5) var(--spring); }
+  .gb { container-type: inline-size; position: relative; width: min(100%, 380px); margin-inline: auto; padding: var(--space-4) var(--space-5) var(--space-6); border: var(--border-heavy) solid var(--fg); border-radius: var(--radius-stage); background: color-mix(in srgb, var(--a1) 34%, var(--bg)); box-shadow: var(--lift-5) var(--fg); rotate: 2deg; transition: rotate var(--dur-5) var(--spring); }
   .gb:hover, .gb:focus-within { rotate: 0deg; }
   .gb-crank { position: absolute; z-index: -1; right: calc(var(--space-5) * -1); top: 38%; width: 26px; height: 130px; border: var(--border-heavy) solid var(--fg); border-radius: 0 var(--radius-md) var(--radius-md) 0; background: var(--a3); box-shadow: var(--lift-2) var(--fg); }
   .gb-top { display: flex; align-items: center; justify-content: space-between; padding: 0 var(--space-1) var(--space-3); font-family: var(--display); font-weight: 900; font-size: var(--text-small); }
   .gb-dots { display: flex; gap: var(--space-1); } .gb-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--fg); }
-  .gb-screen { position: relative; display: flex; flex-direction: column; height: 364px; border: var(--border-heavy) solid var(--fg); border-radius: var(--radius-lg); background: var(--card); overflow: hidden; }
+  .gb-screen { position: relative; display: flex; flex-direction: column; height: 388px; border: var(--border-heavy) solid var(--fg); border-radius: var(--radius-lg); background: var(--card); overflow: hidden; }
   .gb-bar { flex: 0 0 auto; display: flex; justify-content: space-between; gap: var(--space-3); padding: var(--space-2) var(--space-3); background: var(--fg); color: var(--bg); font-size: var(--text-label); font-weight: 700; }
   .gb-photo { flex: 1; min-height: 0; background: var(--a3); }
   .gb-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
   .gb-say { position: absolute; left: var(--space-3); right: var(--space-3); bottom: var(--space-3); display: grid; gap: var(--space-1); padding: var(--space-3); border: var(--border-base) solid var(--ink); border-radius: var(--radius-md); background: var(--a1); color: var(--ink); text-align: left; font-family: var(--mono); font-size: var(--text-small); line-height: 1.3; }
   .gb-say span { animation: blink var(--dur-loop-fast) var(--sway) infinite; }
-  @keyframes blink { 50% { opacity: 0.7; } }
+  @keyframes blink { 50% { opacity: 0.85; } }
   .gb-game { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-3) var(--space-2) var(--space-2); overflow-y: auto; }
   .gb-ask { display: grid; gap: var(--space-1); padding-inline: var(--space-1); font-size: var(--text-small); line-height: 1.3; }
   .gb-ask span { display: flex; justify-content: space-between; color: var(--soft); } .gb-ask i { font-style: normal; font-weight: 700; }
   .gb-code { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 2px; }
-  .gb-code li { flex: 1 0 34px; max-height: 58px; }
-  .gb-line { display: flex; align-items: center; gap: var(--space-2); width: 100%; height: 100%; min-height: 34px; padding: 0 var(--space-2); border-radius: var(--radius-sm); text-align: left; }
+  .gb-code li { flex: 1 0 40px; max-height: 58px; }
+  .gb-line { display: flex; align-items: center; gap: var(--space-2); width: 100%; height: 100%; min-height: 40px; padding: 0 var(--space-2); border-radius: var(--radius-sm); text-align: left; }
   .gb-line i { flex: 0 0 1.1em; font-style: normal; font-family: var(--mono); font-size: 0.72rem; font-weight: 700; opacity: 0.75; }
   .gb-line code { font-family: var(--mono); font-size: 0.78rem; line-height: 1.25; letter-spacing: -0.03em; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .gb-line.on i { opacity: 1; }
   .gb-line.on { background: var(--a1); color: var(--ink); }
   .gb-line.miss { text-decoration: line-through; background: none; color: var(--soft); animation: shake var(--dur-3) var(--ease); }
   .gb-line.miss.on { box-shadow: inset 0 0 0 2px var(--line); }
@@ -177,7 +185,9 @@
   .gb-ab button { width: 60px; height: 60px; border: var(--border-heavy) solid var(--ink); border-radius: 50%; color: var(--ink); font-family: var(--display); font-weight: 900; font-size: var(--text-h3); box-shadow: var(--lift-1) var(--ink); transition: transform var(--dur-1) var(--spring); }
   .gb-ab .a { background: var(--a1); } .gb-ab .b { background: var(--a2); }
   .gb-ab button:active, .gb-ab button.down { transform: translate(3px, 3px); box-shadow: none; }
-  @media (max-width: 379px) { .gb { padding-inline: var(--space-3); } .gb-pad { padding-inline: 0; } .gb-ab { gap: var(--space-2); } .gb-ab button { width: 52px; height: 52px; } .gb-cross { grid-template: repeat(3, 40px) / repeat(3, 40px); } }
+  @media (max-width: 379px) { .gb { padding-inline: var(--space-3); } }
+  /* sized from the console itself: it is narrow on phones and in the two-column hero alike */
+  @container (max-width: 300px) { .gb-pad { padding-inline: 0; margin-inline: calc(var(--space-2) * -1); } .gb-ab { gap: var(--space-2); } .gb-ab button { width: 52px; height: 52px; } .gb-cross { grid-template: repeat(3, 40px) / repeat(3, 40px); } }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   @media (prefers-reduced-motion: reduce) { .gb-say span, .gb-line.miss { animation: none; } .gb, .gb-ab button { transition: none; } }
 </style>
