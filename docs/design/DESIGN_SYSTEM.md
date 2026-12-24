@@ -124,7 +124,7 @@ staggered scroll reveal, count-up (`use:countUp`), stickers (`use:fling`).
 | Series nav | `<SeriesNav slug>` (`.series-nav`) | any series in `src/lib/series.ts`; part chips, `aria-current="page"` |
 | Craft cards | `<Craft>` (`.craft-*`) | home: design, build, engineer, manage; cards pile up with `position: sticky` (off below 640 px height); keyboard focus on a covered card scrolls it back; loops only without reduced motion |
 | Product card | `<Works>` (`.work-*`), data in `products` (`src/lib/profile.ts`) | bento, first card leads, last (sixth) closes full width; order = owner's priority; numbers only from public store pages, with their date; no store page means no link; real store icons (`public/apps/<icon>.webp`, 384 px), unaltered |
-| Dealt hand | `<DealtHand>` (`.hand-*`) | five random pieces, picks excluded; fan from 1000 px, swipeable row below; new hand announced with `role="status"` |
+| Dealt hand | `<DealtHand>` (`.hand-*`) | five random pieces with title and summary, picks excluded; fan from 1000 px, swipeable row below; new hand announced with `role="status"` |
 | Series board | `<SeriesBoard cta>` (`.sb-*`) | six-step kanban story; autoplay only in view, pauses on hover/focus/interaction, arrows + dots; reduced motion starts at step 5 with no autoplay |
 | Series stack | `<SeriesStack>` (`.climb-*`) | engineer-ai series only (four coloured layers); DOM order = reading order, column reversed visually; focus ring and link underline switch to `--ink` on accent layers |
 
