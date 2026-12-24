@@ -32,25 +32,26 @@ export const stats = [
 ];
 
 /** Products Khoiron worked on. Facts and numbers come from the public store pages
- *  (checked December 2026); `by` is the company that publishes the app. */
-export type Product = { name: string; kind: string; by: string; text: string; proof: [string, string][]; note?: string; links: [string, string][]; icon: 'home' | 'chat' | 'spark' | 'call' | 'care' };
+ *  (checked December 2026); `by` is the company that publishes the app;
+ *  `icon` is its real store icon in public/apps/, owned by that company. */
+export type Product = { name: string; kind: string; by: string; text: string; proof: [string, string][]; note?: string; links: [string, string][]; icon: string };
 export const products: Product[] = [
-  { name: 'Brighton Real Estate', kind: 'Property', by: 'Brighton', icon: 'home',
+  { name: 'Brighton Real Estate', kind: 'Property', by: 'Brighton', icon: 'brighton-real-estate',
     text: 'Property search across Indonesia. People use it to buy, rent and work out a mortgage.',
     proof: [['100K+', 'downloads'], ['4.9★', '5,700+ ratings']], note: 'Google Play, Dec 2026',
     links: [['Google Play', 'https://play.google.com/store/apps/details?id=com.brightoncorporation'], ['App Store', 'https://apps.apple.com/id/app/brighton-real-estate/id1203280367']] },
-  { name: 'Brighton Chat', kind: 'Messaging', by: 'Brighton', icon: 'chat',
+  { name: 'Brighton Chat', kind: 'Messaging', by: 'Brighton', icon: 'brighton-chat',
     text: 'Chat, groups and a forum made for Brighton property agents.',
     proof: [['1K+', 'downloads'], ['4.9★', '140+ ratings']], note: 'Google Play, Dec 2026',
     links: [['Google Play', 'https://play.google.com/store/apps/details?id=com.brighton.chat'], ['App Store', 'https://apps.apple.com/id/app/brighton-chat/id6819132822']] },
-  { name: 'Torcons', kind: 'AI assistant', by: 'Torcons AI', icon: 'spark',
+  { name: 'Torcons', kind: 'AI assistant', by: 'Torcons AI', icon: 'torcons',
     text: 'An everyday AI assistant for asking questions, making images and sorting ideas.',
     proof: [['1K+', 'downloads'], ['4.1★', '30+ ratings']], note: 'Google Play, Dec 2026',
     links: [['Google Play', 'https://play.google.com/store/apps/details?id=ai.torcons.chat'], ['App Store', 'https://apps.apple.com/id/app/torcons/id6771310514']] },
-  { name: 'Callink', kind: 'Team calls', by: 'PT Digital Sekuriti Indonesia', icon: 'call',
+  { name: 'Callink', kind: 'Team calls', by: 'PT Digital Sekuriti Indonesia', icon: 'callink',
     text: 'Team messaging, voice and video calls, and shared files in one place.',
     proof: [], links: [['Google Play', 'https://play.google.com/store/apps/details?id=chat.callink.id'], ['App Store', 'https://apps.apple.com/id/app/callink/id1551523355']] },
-  { name: 'AI Care', kind: 'Health', by: 'PT Atmatech Global Informatika', icon: 'care',
+  { name: 'AI Care', kind: 'Health', by: 'PT Atmatech Global Informatika', icon: 'ai-care',
     text: 'A health app where people describe their symptoms to an AI assistant.',
     proof: [], note: 'No longer listed on the App Store', links: [] }
 ];
