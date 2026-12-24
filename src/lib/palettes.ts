@@ -1,4 +1,4 @@
-// The six colour palettes, read from the design tokens (src/design/tokens.json).
+// The colour palettes, read from the design tokens (src/design/tokens.json).
 // index.html carries a generated copy because it must paint before any module loads.
 export type Palette = { name: string; bg: string; fg: string; card: string; a1: string; a2: string; a3: string };
 import tokens from '../design/tokens.json';

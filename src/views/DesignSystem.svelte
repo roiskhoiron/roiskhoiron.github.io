@@ -5,7 +5,7 @@
   import tokens from '../design/tokens.json';
   import { PALETTES, INK, type Palette } from '../lib/palettes';
   import { split, fling, countUp, confetti } from '../lib/fx';
-  import { remix } from '../lib/palette';
+  import { remix, pickPalette } from '../lib/palette';
   import { glideTo } from '../lib/scroll';
   import Pager from './Pager.svelte';
   import ShareButton from './ShareButton.svelte';
@@ -13,13 +13,14 @@
   import SeriesNav from './SeriesNav.svelte';
   import SeriesBoard from './SeriesBoard.svelte';
   import SeriesStack from './SeriesStack.svelte';
+  import Console from './Console.svelte';
   import Craft from './Craft.svelte';
   import Works from './Works.svelte';
   import DealtHand from './DealtHand.svelte';
   import { parts } from '../lib/packs/digitalisasi/meta';
   import { fig, node, ask, arr, row, loop, story, stack, hub, vs, checks } from '../lib/blog-html';
 
-  const VERSION = '1.6';
+  const VERSION = '2.0';
   const REPO = 'https://github.com/roiskhoiron/roiskhoiron.github.io/blob/master/';
 
   // ── colour maths for the contrast table (WCAG 2.x) ──
@@ -32,7 +33,7 @@
     ['fg / bg', p.fg, p.bg], ['soft / bg', mix(p.fg, p.bg, 0.74), p.bg], ['fg / card', p.fg, p.card],
     ['ink / a1', INK, p.a1], ['ink / a2', INK, p.a2], ['ink / a3', INK, p.a3]
   ] as const;
-  const use = (i: number) => (window as any).__KL.apply(i);
+  const use = (i: number) => pickPalette(i);
 
   // ── token tables ──
   type Row = { name: string; value: string; desc: string };
@@ -85,14 +86,14 @@
   const jump = (id: string) => glideTo(document.getElementById(id));
 
   // keep in step with the component table in docs/design/DESIGN_SYSTEM.md
-  const components = ['Button', 'Tab / filter', 'Field', 'Tag', 'Highlighter, link', 'Section head', 'Deck card', 'Carousel tile', 'List entry', 'Door', 'Stats', 'Sticker', 'Pager', 'Share', 'Player', 'Pick badge', 'Article figure', 'Story points', 'Series nav', 'Series board', 'Series stack', 'Craft cards', 'Product card', 'Dealt hand', 'Highlight share', 'Block share'];
+  const components = ['Button', 'Tab / filter', 'Field', 'Tag', 'Highlighter, link', 'Section head', 'Deck card', 'Carousel tile', 'List entry', 'Door', 'Stats', 'Sticker', 'Pager', 'Share', 'Player', 'Pick badge', 'Article figure', 'Story points', 'Series nav', 'Series board', 'Series stack', 'Console', 'Craft cards', 'Product card', 'Dealt hand', 'Highlight share', 'Block share'];
   const demoItem = { section: 'decks' as const, slug: 'sejarah-apollo-11', title: 'Apollo 11: Alarm 1202 dan Software yang Tidak Panik', text: 'Contoh item untuk tombol share di halaman design system.', tags: ['sejarah'] };
 </script>
 
 <header class="page-head ds-hero">
   <p class="label">Design system · v{VERSION} · sumber: src/design/tokens.json</p>
   <h1 class="h1" use:split>Design <span class="hl">system.</span></h1>
-  <p class="lead">Bahasa visual khoirlabs: warna yang diacak, bentuk seperti stiker, huruf yang bisa melar, dan gerak di setiap interaksi. Semua di halaman ini dibaca langsung dari token dan dirender oleh komponen asli situs.</p>
+  <p class="lead">Bahasa visual khoirlabs: konsol saku yang dibungkus seperti jajanan jadul, bentuk seperti stiker, huruf yang bisa melar, dan gerak di setiap interaksi. Semua di halaman ini dibaca langsung dari token dan dirender oleh komponen asli situs.</p>
   <div class="ds-stats">
     <div><b use:countUp>{PALETTES.length}</b><span class="label">palet</span></div>
     <div><b use:countUp>{tokenCount}</b><span class="label">token</span></div>
@@ -130,7 +131,7 @@
     <!-- 02 ───────────────────────────── -->
     <section id="warna" class="ds-sec">
       <div class="section-head"><span class="no">02</span><h2 class="h2">Warna.</h2></div>
-      <p class="lead">Ada enam palet. Setiap kunjungan mendapat satu secara acak, dan tombol remix (atau tombol <kbd>C</kbd>) menggantinya. Komponen tidak pernah tahu palet mana yang aktif: ia hanya memakai peran warna.</p>
+      <p class="lead">Dua palet khas: <b>Konsol</b> (kuning) untuk halaman utama dan <b>Jajanan</b> (krem) untuk semua halaman baca. Enam palet lain adalah bonus lewat tombol remix (atau tombol <kbd>C</kbd>). Komponen tidak pernah tahu palet mana yang aktif: ia hanya memakai peran warna.</p>
       <div class="ds-roles">
         {#each [['--bg', 'Latar halaman'], ['--fg', 'Teks utama, garis tebal'], ['--card', 'Permukaan yang terangkat'], ['--a1', 'Aksen utama, tombol primer'], ['--a2', 'Aksen kedua, lift dekoratif'], ['--a3', 'Aksen ketiga, hover'], ['--ink', 'Teks di atas aksen'], ['--soft', 'Teks sekunder'], ['--line', 'Garis tipis'], ['--scrim', 'Latar di belakang dialog']] as [v, use]}
           <div class="ds-role"><span class="ds-chip" style="background: var({v})"></span><code>{v}</code><span class="small muted">{use}</span></div>
@@ -354,6 +355,12 @@
         <header><h3 class="h3">Tumpukan seri</h3><code>&lt;SeriesStack&gt;</code> <code>.climb-*</code></header>
         <div class="ds-demo"><SeriesStack /></div>
         <p class="small muted">Seri yang digambar sebagai bangunan: prolog jadi tanah (garis putus-putus), setiap part satu lapisan di atasnya. Urutan DOM sama dengan urutan baca, kolomnya hanya dibalik secara visual, jadi screen reader dan Tab mengikuti seri dari prolog. Di lapisan beraksen, ring fokus dan garis bawah link memakai <code>--ink</code>. Saat ini khusus seri Engineer di Era AI (empat lapisan berwarna).</p>
+      </div>
+
+      <div class="ds-comp">
+        <header><h3 class="h3">Konsol saku</h3><code>&lt;Console&gt;</code></header>
+        <div class="ds-demo"><Console /></div>
+        <p class="small muted">Pusat halaman utama. Empat layar: foto, Tebak Bug, produk, dan bacaan. Panah berpindah layar dan pilihan, <b>A</b> memilih, <b>B</b> membuka bacaan acak; semua isi layar juga bisa disentuh atau dipilih dengan keyboard. Soal ada di <code>src/lib/bugs.ts</code> (maksimal 6 baris, 38 karakter), satu soal utama per hari, dan progresnya hanya disimpan di perangkat pembaca.</p>
       </div>
 
       <div class="ds-comp">

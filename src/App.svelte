@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte';
   import { startFx, arm } from './lib/fx';
-  import { remix, paletteName } from './lib/palette';
+  import { remix, paletteName, syncPalette } from './lib/palette';
   import { route, pages, parentOf, go, startRouter } from './lib/router';
   import { videosData } from './lib/data';
   import { findDeck, findPost, findNote, prefetch } from './lib/content';
@@ -34,7 +34,7 @@
     return () => { stopRouter(); stopFx(); stopScroll(); };
   });
   // re-arm scroll reveal whenever the view changes
-  $: if (ready && $route) tick().then(arm);
+  $: if (ready && $route) { syncPalette(); tick().then(arm); }
 
   const deal = (e?: MouseEvent) => (e && e.clientX ? remix(e.clientX, e.clientY) : remix());
 

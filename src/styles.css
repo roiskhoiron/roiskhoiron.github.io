@@ -1,5 +1,5 @@
 /* khoirlabs — "ngoding kuy" design system.
-   Loud colour dealt at random per visit, chunky sticker shapes, stretchy type,
+   A pocket console (yellow home) wrapped like an old Indonesian snack (cream pages): chunky sticker shapes, stretchy type,
    and motion on everything. Colours come from the palette set in index.html:
    --bg / --fg / --card for surfaces, --a1 --a2 --a3 as fills behind --ink. */
 
@@ -17,7 +17,7 @@ a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 input { font: inherit; color: inherit; }
 ::selection { background: var(--a1); color: var(--ink); }
-:focus-visible { outline: 3px solid var(--a1); outline-offset: 3px; border-radius: var(--radius-sm); }
+:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; border-radius: var(--radius-sm); }
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
 ::view-transition-new(root) { z-index: 2; }
 

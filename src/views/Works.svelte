@@ -5,7 +5,7 @@
 
 <ul class="works">
   {#each products as p, i}
-    <li class="work w{i}">
+    <li class="work w{i}" id="work-{i}">
       <div class="work-art"><img src="/apps/{p.icon}.webp" alt="" width="384" height="384" loading="lazy" decoding="async" /><span class="label">{p.kind}</span></div>
       <div class="work-body">
         <h3 class="work-name">{p.name}</h3>

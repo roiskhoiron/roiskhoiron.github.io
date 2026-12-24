@@ -30,6 +30,7 @@ lead page 1 of every list, newest first: `src/lib/packs/engineer-ai/` (prologue 
 - `src/styles.css` — global styles and component classes (uses tokens only)
 - `src/views/` — one component per page/feature; `DesignSystem.svelte` is the live docs
 - `src/lib/` — router, content loading, motion (`fx.ts`), sharing, palettes
+- `src/lib/bugs.ts` — puzzles for "Tebak Bug" on the home console; each links to an existing article
 - `src/lib/packs/<id>/` — content packs (`meta.ts` eager, `content.ts` lazy)
 - `scripts/` — tokens, design check, share pages, screenshots
 - `docs/design/` — `DESIGN_SYSTEM.md` (rules) and `TOKENS.md` (generated)
@@ -41,7 +42,7 @@ Read `docs/design/DESIGN_SYSTEM.md` first. In short:
 1. Use tokens and existing classes. No hex colours, font names, `cubic-bezier()` or
    off-scale radius/shadow/duration in components. Deliberate exceptions (e.g. mock-ups
    of other platforms) go between `design-exception:start <reason>` / `design-exception:end`.
-2. Accent fills carry `--ink` text. Text passes AA on all six palettes.
+2. Accent fills carry `--ink` text. Text passes AA on all eight palettes.
 3. Motion: `transform`/`opacity` only, `--spring` or `--ease`, `--dur-*`. Must work with
    `prefers-reduced-motion`.
 4. New component or token → update `/designsystem` (`src/views/DesignSystem.svelte`) and

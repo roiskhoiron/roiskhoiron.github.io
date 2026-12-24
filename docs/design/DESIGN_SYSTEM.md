@@ -21,7 +21,11 @@ changing anything a visitor can see. Token values live in [`TOKENS.md`](TOKENS.m
 
 ## 2. Colour
 
-Six palettes; one is dealt at random per visit and the remix button (or `C`) cycles them.
+The look is a pocket console wrapped like an old Indonesian snack. Two **signature palettes**
+carry it: **Konsol** (yellow) on home and **Jajanan** (cream) on every other page, so long reads
+stay calm. `index.html` picks one from the route before first paint and `syncPalette()` follows
+route changes. Six extra palettes sit behind the remix button (or `C`); a remixed palette stays
+for the visit and the cycle ends back at the signature pair.
 Components never know which palette is active, they only use **roles**:
 
 | Role | Use |
@@ -122,6 +126,8 @@ staggered scroll reveal, count-up (`use:countUp`), stickers (`use:fling`).
 | Article figure | `fig() node() ask() arr() pair() loop()` in `blog-html.ts`; also `table()`, `quote()` | real text, stacks on phones; wide tables scroll inside `.table-wrap` |
 | Story points | `story() stack() hub() vs() checks()` in `blog-html.ts` (`.story-*`, `.stack*`, `.hub*`, `.vs*`, `.checks`) | narrative illustrations in articles; real text; `mood` is shown by fill *and* border style; one column on phones; checklists are not saved |
 | Series nav | `<SeriesNav slug>` (`.series-nav`) | any series in `src/lib/series.ts`; part chips, `aria-current="page"` |
+| Console | `<Console>` (`.gb-*`), puzzles in `src/lib/bugs.ts` | home hero; four screens (photo, Tebak Bug, products, reads); d-pad and A/B drive the same buttons and links that can be tapped; arrow keys work inside; results in `role="status"`; solved puzzles stay in `localStorage` (`kl-bugs`) |
+| Sunburst | `.rays` in `Home.svelte` | snack-wrapper rays behind the console; decoration, turns slowly, still with reduced motion |
 | Craft cards | `<Craft>` (`.craft-*`) | home: design, build, engineer, manage; cards pile up with `position: sticky` (off below 640 px height); keyboard focus on a covered card scrolls it back; loops only without reduced motion |
 | Product card | `<Works>` (`.work-*`), data in `products` (`src/lib/profile.ts`) | bento, first card leads, last (sixth) closes full width; order = owner's priority; numbers only from public store pages, with their date; no store page means no link; real store icons (`public/apps/<icon>.webp`, 384 px), unaltered |
 | Dealt hand | `<DealtHand>` (`.hand-*`) | five random pieces with title and summary, picks excluded; fan from 1000 px, swipeable row below; new hand announced with `role="status"` |
@@ -138,7 +144,7 @@ components (the site footer is styled globally).
 
 ## 8. Accessibility checklist
 
-- [ ] Text passes AA on all six palettes (see the contrast tables on /designsystem).
+- [ ] Text passes AA on all eight palettes (see the contrast tables on /designsystem).
 - [ ] Visible focus (3 px `--a1` outline) on every control.
 - [ ] Dialogs trap focus, close on Esc, restore focus.
 - [ ] State via `aria-pressed`, `aria-current`, `aria-selected` — not colour alone.
@@ -152,7 +158,7 @@ components (the site footer is styled globally).
    run `bun run tokens`, and document why.
 2. Build with existing classes and components first.
 3. `bun run design:check --strict` passes (CI runs it on every build).
-4. Screenshots on three palettes (Pasar Malam, Es Krim, Kobalt) at 1280 px and 390 px:
+4. Screenshots on three palettes (signature, Pasar Malam, Kobalt) at 1280 px and 390 px:
    `bun run design:shots`. No horizontal scroll, nothing clipped, contrast holds.
 5. Keyboard and reduced-motion pass.
 6. New components or tokens appear on `/designsystem` and in this file, in the same commit.

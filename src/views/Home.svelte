@@ -4,6 +4,7 @@
   import { onMount } from 'svelte';
   import PickBadge from './PickBadge.svelte';
   import SeriesStack from './SeriesStack.svelte';
+  import Console from './Console.svelte';
   import Craft from './Craft.svelte';
   import Works from './Works.svelte';
   import DealtHand from './DealtHand.svelte';
@@ -16,12 +17,8 @@
   import { resume, clearResume } from '../lib/resume';
   import { split, fling, countUp } from '../lib/fx';
   import { glideTo } from '../lib/scroll';
-  import portrait400 from '../assets/portrait-400.webp';
-  import portrait800 from '../assets/portrait-800.webp';
 
   const see = (id: string) => glideTo(document.getElementById(id));
-  // stickers land somewhere different on every visit, but always along the edges: never on the face
-  const stickers = profile.stack.map((name, i) => ({ name, side: i % 2 ? 'right' : 'left', x: Math.random() * 3, top: 2 + (i >> 1) * 17 + Math.random() * 6 }));
   const ticker = ['Product design', 'Product building', 'Product engineering', 'Product management', 'ngoding kuy!'];
   const minutes = (slug: string) => allNotes.find((n) => n.slug === slug)?.mins;
 
@@ -66,23 +63,10 @@
   </div>
 
   <div class="hero-art">
-  {#each stickers as s}
-    <span class="sticker" style="{s.side}:{s.x}%;top:{s.top}%" use:fling data-cursor="throw">{s.name}</span>
-  {/each}
-  <span class="hint" aria-hidden="true">↑ throw the stickers</span>
-  <aside class="spec" aria-label="Profile summary">
-    <figure class="spec-photo">
-      <img src={portrait400} srcset="{portrait400} 400w, {portrait800} 800w" sizes="(min-width: 900px) 380px, 92vw" width="400" height="400" alt="Portrait of Khoiron Rois" fetchpriority="high" />
-      <figcaption>5+ yrs</figcaption>
-    </figure>
-    <dl>
-      <dt>Name</dt><dd>{profile.name}</dd>
-      <dt>Does</dt><dd>{profile.focus}</dd>
-      <dt>Stack</dt><dd>{profile.stack.join(' · ')}</dd>
-      <dt>Base</dt><dd>{profile.base} · {profile.tz}</dd>
-      <dt>Teaches</dt><dd>CodingSkuy</dd>
-    </dl>
-  </aside>
+    <span class="rays" aria-hidden="true"></span>
+    <Console />
+    <span class="sticker stamp" use:fling data-cursor="throw" aria-hidden="true">Asli<br />Jogja</span>
+    <span class="sticker ribbon" use:fling data-cursor="throw" aria-hidden="true">Ngoding kuy!</span>
   </div>
 </section>
 
@@ -188,6 +172,13 @@
 
 <style>
   .hero-line { font-size: clamp(2.6rem, 7.6vw, 5.6rem); }
+  /* sunburst from old snack wrappers, centred on the console */
+  .rays { position: absolute; z-index: -1; left: 50%; top: 50%; width: 1800px; height: 1800px; margin: -900px 0 0 -900px; background: repeating-conic-gradient(color-mix(in srgb, var(--a1) 30%, transparent) 0 7deg, transparent 7deg 14deg); -webkit-mask-image: radial-gradient(closest-side, var(--ink) 15%, transparent); mask-image: radial-gradient(closest-side, var(--ink) 15%, transparent); pointer-events: none; animation: rays calc(var(--dur-drift) * 5) linear infinite; }
+  @keyframes rays { to { transform: rotate(1turn); } }
+  .hero-art { padding: var(--space-8) var(--space-3) var(--space-10); }
+  .hero-art .stamp { right: 0; top: 0; display: grid; place-items: center; width: 84px; height: 84px; padding: 0; border-radius: 50%; background: var(--a3); font-family: var(--display); font-weight: 900; font-size: var(--text-small); line-height: 1; text-align: center; text-transform: uppercase; }
+  .hero-art .ribbon { left: 0; bottom: 0; border-radius: var(--radius-xs); background: var(--card); color: var(--fg); border-color: var(--fg); font-family: var(--display); font-weight: 900; font-size: var(--text-lead); text-transform: uppercase; }
+  @media (prefers-reduced-motion: reduce) { .rays { animation: none; } }
   .amp { font-stretch: 75%; }
   .who { align-items: start; }
   .who-text { display: grid; gap: var(--space-5); }
