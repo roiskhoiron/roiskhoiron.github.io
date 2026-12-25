@@ -55,9 +55,7 @@
     .w0 .work-art img { width: 200px; border-radius: var(--radius-stage); }
     .w0 .work-body { gap: var(--space-6); padding: var(--space-8); } .w0 .work-name { max-width: 22ch; font-size: var(--text-h2); line-height: 1.1; }
     .w0 .steps { grid-auto-flow: column; grid-auto-columns: 1fr; gap: var(--space-8); }
-    /* five missions: one lead, then two by two; the two small cards close the grid */
-    .work:not(.w0) { grid-column: span 3; }
-    .w5, .w6 { grid-template: 1fr / 170px minmax(0, 1fr); }
-    .w5 .work-art, .w6 .work-art { border-bottom: 0; border-right: var(--border-base) solid var(--fg); } .w5 .work-art img, .w6 .work-art img { width: 88px; }
+    /* one lead, then three by two */
+    .work:not(.w0) { grid-column: span 2; }
   }
 </style>

@@ -32,7 +32,7 @@ export const stats = [
 ];
 
 /** Products Khoiron worked on. The ones with a `need` are told as missions (need → what people can do → proof → my part);
- *  the first mission leads. `part` is Khoiron's own work: leave it out until it is confirmed, never guess it. Facts and numbers come from the public store pages
+ *  the first mission leads. Keep the three yellow Brighton icons apart when you reorder. `part` is Khoiron's own work: leave it out until it is confirmed, never guess it. Facts and numbers come from the public store pages
  *  (checked December 2026); `by` is the company that publishes the app;
  *  `icon` is its real store icon in public/apps/, owned by that company. */
 export type Product = { name: string; kind: string; by: string; need?: string; now?: string; part?: string; text: string; proof: [string, string][]; note?: string; links: [string, string][]; icon: string };
@@ -43,12 +43,6 @@ export const products: Product[] = [
     text: 'Chat, groups and a forum made for Brighton property agents.',
     proof: [['1K+', 'downloads'], ['4.9★', '140+ ratings']], note: 'Google Play, Dec 2026',
     links: [['Google Play', 'https://play.google.com/store/apps/details?id=com.brighton.chat'], ['App Store', 'https://apps.apple.com/id/app/brighton-chat/id6819132822']] },
-  { name: 'Bright Staff', kind: 'HR & finance', by: 'Brighton', icon: 'bright-staff',
-    need: "Run a property company's HR and finance in one system.",
-    now: "Brighton's staff handle HR and finance work in one connected app.",
-    text: 'The internal app for HR and finance at Brighton.',
-    proof: [['500+', 'downloads']], note: 'Google Play, Dec 2026',
-    links: [['Google Play', 'https://play.google.com/store/apps/details?id=com.brighton.staff'], ['App Store', 'https://apps.apple.com/id/app/bright-staff/id1603758703']] },
   { name: 'Torcons Chat', kind: 'AI assistant', by: 'Torcons AI', icon: 'torcons',
     need: "Turn AI into an everyday helper.",
     now: "People ask questions, make images and think ideas through in one chat.",
@@ -67,6 +61,12 @@ export const products: Product[] = [
     part: "Mobile architecture, plus the backend systems and APIs behind the app.",
     text: 'Team messaging, voice and video calls, and shared files in one place.',
     proof: [], links: [['Google Play', 'https://play.google.com/store/apps/details?id=chat.callink.id'], ['App Store', 'https://apps.apple.com/id/app/callink/id1551523355']] },
+  { name: 'Bright Staff', kind: 'HR & finance', by: 'Brighton', icon: 'bright-staff',
+    need: "Run a property company's HR and finance in one system.",
+    now: "Brighton's staff handle HR and finance work in one connected app.",
+    text: 'The internal app for HR and finance at Brighton.',
+    proof: [['500+', 'downloads']], note: 'Google Play, Dec 2026',
+    links: [['Google Play', 'https://play.google.com/store/apps/details?id=com.brighton.staff'], ['App Store', 'https://apps.apple.com/id/app/bright-staff/id1603758703']] },
   { name: 'Torcons Notes', kind: 'AI notes', by: 'Torcons AI', icon: 'torcons',
     text: 'Notes inside Torcons. Save and organise them, and AI sums up the key points.',
     proof: [], note: 'Part of Torcons', links: [['Website', 'https://torcons.ai/id/']] },
