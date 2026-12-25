@@ -4,7 +4,7 @@
   // button, so the console works by tapping, by keyboard and by its own buttons.
   import { afterUpdate, onMount, tick } from 'svelte';
   import { buildFeed, kindRoute } from '../lib/feed';
-  import { profile, products } from '../lib/profile';
+  import { products, missions } from '../lib/profile';
   import { parts } from '../lib/packs/engineer-ai/meta';
   import { BUGS, dayNumber, solvedBugs, markSolved } from '../lib/bugs';
   import { allNotes } from '../lib/content';
@@ -15,7 +15,7 @@
   import portrait400 from '../assets/portrait-400.webp';
   import portrait800 from '../assets/portrait-800.webp';
 
-  const screens = ['Khoiron', 'Tebak Bug', 'Products', 'Top reads'];
+  const screens = ['Khoiron', 'Missions', 'Tebak Bug', 'Top reads'];
   let screen = 0, sel = 0, box: HTMLElement, pressed = '';
 
   const today = dayNumber();
@@ -38,7 +38,7 @@
     change(); sel = 0;
     if (inside) tick().then(() => items()[0]?.focus());
   }
-  function show(n: number) { swap(() => { screen = (n + screens.length) % screens.length; said = screen === 1 && !done ? `Tebak Bug. ${bug.symptom}` : screens[screen]; }); }
+  function show(n: number) { swap(() => { screen = (n + screens.length) % screens.length; said = screen === 2 && !done ? `Tebak Bug. ${bug.symptom}` : screens[screen]; }); }
   // the selection is a state, not only a colour
   afterUpdate(() => items().forEach((el, i) => (i === sel ? el.setAttribute('aria-current', 'true') : el.removeAttribute('aria-current'))));
   function openProduct(i: number) {
@@ -82,11 +82,11 @@
   <span class="gb-crank" aria-hidden="true"></span>
   <div class="gb-top" aria-hidden="true"><b>khoirlabs</b><span class="gb-dots"><i></i><i></i><i></i></span></div>
   <section class="gb-screen" aria-label="Console screen: {screens[screen]}" bind:this={box}>
-    <p class="gb-bar"><b>{screens[screen]}</b><span>{screen === 1 ? `${solved.length}/${BUGS.length} solved` : `${screen + 1}/${screens.length}`}</span></p>
+    <p class="gb-bar"><b>{screens[screen]}</b><span>{screen === 2 ? `${solved.length}/${BUGS.length} solved` : `${screen + 1}/${screens.length}`}</span></p>
     {#if screen === 0}
       <div class="gb-photo"><img src={portrait400} srcset="{portrait400} 400w, {portrait800} 800w" sizes="360px" width="400" height="400" alt="Portrait of Khoiron Rois" fetchpriority="high" /></div>
-      <button class="gb-say" data-item on:click={() => show(1)}><b>Can you spot today's bug?</b><span>▶ Press A to play</span></button>
-    {:else if screen === 1}
+      <button class="gb-say" data-item on:click={() => openProduct(0)}><small>Mission 1 · {missions[0].name}</small><b>{missions[0].need}</b><span>▶ Press A to see it</span></button>
+    {:else if screen === 2}
       <div class="gb-game" lang="id">
         <p class="gb-ask"><b>{bug.symptom}</b>{#if !done}<span>Baris mana yang salah? <i>{bug.lang}</i></span>{/if}</p>
         {#if done}
@@ -105,7 +105,7 @@
           </ol>
         {/if}
       </div>
-    {:else if screen === 2}
+    {:else if screen === 1}
       <ul class="gb-list">
         {#each products as p, i}
           <li><button class="gb-row" class:on={sel === i} data-item on:focus={() => (sel = i)} on:click={() => openProduct(i)}><img src="/apps/{p.icon}.webp" alt="" width="28" height="28" /><b>{p.name}</b><span>{p.kind}</span></button></li>
@@ -119,7 +119,7 @@
       </ul>
     {/if}
   </section>
-  <p class="sr" role="status" lang={screen % 2 ? 'id' : 'en'}>{said}</p>
+  <p class="sr" role="status" lang={screen > 1 ? 'id' : 'en'}>{said}</p>
   <div class="gb-pad">
     <div class="gb-cross" role="group" aria-label="Direction pad">
       <button class="up" class:down={pressed === 'up'} on:click={() => press('up')} aria-label="Move selection up">▲</button>
@@ -130,7 +130,7 @@
     </div>
     <div class="gb-ab">
       <div><button class="b" class:down={pressed === 'b'} on:click={() => press('b')} aria-label="B: open a random read">B</button><span aria-hidden="true">random</span></div>
-      <div><button class="a" class:down={pressed === 'a'} on:click={() => press('a')} aria-label="A: open the selected item">A</button><span aria-hidden="true">{screen === 0 ? 'play' : 'select'}</span></div>
+      <div><button class="a" class:down={pressed === 'a'} on:click={() => press('a')} aria-label="A: open the selected item">A</button><span aria-hidden="true">{screen === 0 ? 'open' : 'select'}</span></div>
     </div>
   </div>
 </div>
@@ -146,6 +146,7 @@
   .gb-photo { flex: 1; min-height: 0; background: var(--a3); }
   .gb-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
   .gb-say { position: absolute; left: var(--space-3); right: var(--space-3); bottom: var(--space-3); display: grid; gap: var(--space-1); padding: var(--space-3); border: var(--border-base) solid var(--ink); border-radius: var(--radius-md); background: var(--a1); color: var(--ink); text-align: left; font-family: var(--mono); font-size: var(--text-small); line-height: 1.3; }
+  .gb-say small { font-size: var(--text-label); font-weight: 700; } .gb-say b { font-family: var(--body); }
   .gb-say span { animation: blink var(--dur-loop-fast) var(--sway) infinite; }
   @keyframes blink { 50% { opacity: 0.85; } }
   .gb-game { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-3) var(--space-2) var(--space-2); overflow-y: auto; }

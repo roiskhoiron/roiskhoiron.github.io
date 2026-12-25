@@ -360,7 +360,7 @@
       <div class="ds-comp">
         <header><h3 class="h3">Konsol saku</h3><code>&lt;Console&gt;</code></header>
         <div class="ds-demo"><Console /></div>
-        <p class="small muted">Pusat halaman utama. Empat layar: foto, Tebak Bug, produk, dan bacaan. Panah berpindah layar dan pilihan, <b>A</b> memilih, <b>B</b> membuka bacaan acak; semua isi layar juga bisa disentuh atau dipilih dengan keyboard. Soal ada di <code>src/lib/bugs.ts</code> (maksimal 6 baris, 40 karakter), satu soal utama per hari, dan progresnya hanya disimpan di perangkat pembaca.</p>
+        <p class="small muted">Pusat halaman utama. Empat layar: foto dengan misi pertama, daftar misi, Tebak Bug, dan bacaan. Panah berpindah layar dan pilihan, <b>A</b> memilih, <b>B</b> membuka bacaan acak; semua isi layar juga bisa disentuh atau dipilih dengan keyboard. Soal ada di <code>src/lib/bugs.ts</code> (maksimal 6 baris, 40 karakter), satu soal utama per hari, dan progresnya hanya disimpan di perangkat pembaca.</p>
       </div>
 
       <div class="ds-comp">
@@ -370,9 +370,9 @@
       </div>
 
       <div class="ds-comp">
-        <header><h3 class="h3">Kartu produk</h3><code>&lt;Works&gt;</code></header>
+        <header><h3 class="h3">Kartu misi</h3><code>&lt;Works&gt;</code></header>
         <div class="ds-demo"><Works /></div>
-        <p class="small muted">Datanya di <code>products</code> (<code>src/lib/profile.ts</code>). Angka hanya dari halaman store publik, selalu dengan tanggalnya. Produk tanpa halaman store tampil tanpa tautan. Ikonnya ikon asli dari store (<code>public/apps/</code>, 384 px) dan tidak diubah warna atau bentuknya.</p>
+        <p class="small muted">Judulnya kebutuhan bisnis, lalu apa yang kini bisa dilakukan, bukti, dan bagian saya. Bagian yang belum ada faktanya tidak ditampilkan. Datanya di <code>products</code> (<code>src/lib/profile.ts</code>). Angka hanya dari halaman store publik, selalu dengan tanggalnya. Produk tanpa halaman store tampil tanpa tautan. Ikonnya ikon asli dari store (<code>public/apps/</code>, 384 px) dan tidak diubah warna atau bentuknya.</p>
       </div>
 
       <div class="ds-comp">

@@ -31,33 +31,46 @@ export const stats = [
   { href: profile.links.certifications, n: '33', label: 'Licenses & certificates', note: 'Professional skill certifications.' }
 ];
 
-/** Products Khoiron worked on, in the owner's order: the first card leads, the last one closes full width. Facts and numbers come from the public store pages
+/** Products Khoiron worked on. The ones with a `need` are told as missions (need → what people can do → proof → my part);
+ *  the first mission leads. `part` is Khoiron's own work: leave it out until it is confirmed, never guess it. Facts and numbers come from the public store pages
  *  (checked December 2026); `by` is the company that publishes the app;
  *  `icon` is its real store icon in public/apps/, owned by that company. */
-export type Product = { name: string; kind: string; by: string; text: string; proof: [string, string][]; note?: string; links: [string, string][]; icon: string };
+export type Product = { name: string; kind: string; by: string; need?: string; now?: string; part?: string; text: string; proof: [string, string][]; note?: string; links: [string, string][]; icon: string };
 export const products: Product[] = [
-  { name: 'Torcons Chat', kind: 'AI assistant', by: 'Torcons AI', icon: 'torcons',
-    text: 'An everyday AI assistant for asking questions, making images and thinking ideas through.',
-    proof: [['1K+', 'downloads'], ['4.1★', '30+ ratings']], note: 'Google Play, Dec 2026',
-    links: [['Google Play', 'https://play.google.com/store/apps/details?id=ai.torcons.chat'], ['App Store', 'https://apps.apple.com/id/app/torcons/id6771310514']] },
   { name: 'Brighton Chat', kind: 'Messaging', by: 'Brighton', icon: 'brighton-chat',
+    need: "Give Brighton's property agents their own place to talk.",
+    now: "Agents chat one to one, run groups and ask each other questions in a forum.",
     text: 'Chat, groups and a forum made for Brighton property agents.',
     proof: [['1K+', 'downloads'], ['4.9★', '140+ ratings']], note: 'Google Play, Dec 2026',
     links: [['Google Play', 'https://play.google.com/store/apps/details?id=com.brighton.chat'], ['App Store', 'https://apps.apple.com/id/app/brighton-chat/id6819132822']] },
+  { name: 'Torcons Chat', kind: 'AI assistant', by: 'Torcons AI', icon: 'torcons',
+    need: "Turn AI into an everyday helper.",
+    now: "People ask questions, make images and think ideas through in one chat.",
+    text: 'An everyday AI assistant for asking questions, making images and thinking ideas through.',
+    proof: [['1K+', 'downloads'], ['4.1★', '30+ ratings']], note: 'Google Play, Dec 2026',
+    links: [['Google Play', 'https://play.google.com/store/apps/details?id=ai.torcons.chat'], ['App Store', 'https://apps.apple.com/id/app/torcons/id6771310514']] },
+  { name: 'Brighton Real Estate', kind: 'Property', by: 'Brighton', icon: 'brighton-real-estate',
+    need: "Help people across Indonesia find a place and understand the cost.",
+    now: "People search homes to buy or rent, then work out the mortgage in the same app.",
+    text: 'Property search across Indonesia. People use it to buy, rent and work out a mortgage.',
+    proof: [['100K+', 'downloads'], ['4.9★', '5,700+ ratings']], note: 'Google Play, Dec 2026',
+    links: [['Google Play', 'https://play.google.com/store/apps/details?id=com.brightoncorporation'], ['App Store', 'https://apps.apple.com/id/app/brighton-real-estate/id1203280367']] },
+  { name: 'Callink', kind: 'Team calls', by: 'PT Digital Sekuriti Indonesia', icon: 'callink',
+    need: "Let a team message, call and share files without switching apps.",
+    now: "Teams have chat, voice, video and files in one place.",
+    part: "Mobile architecture, plus the backend systems and APIs behind the app.",
+    text: 'Team messaging, voice and video calls, and shared files in one place.',
+    proof: [], links: [['Google Play', 'https://play.google.com/store/apps/details?id=chat.callink.id'], ['App Store', 'https://apps.apple.com/id/app/callink/id1551523355']] },
   { name: 'Torcons Notes', kind: 'AI notes', by: 'Torcons AI', icon: 'torcons',
     text: 'Notes inside Torcons. Save and organise them, and AI sums up the key points.',
     proof: [], note: 'Part of Torcons', links: [['Website', 'https://torcons.ai/id/']] },
-  { name: 'Callink', kind: 'Team calls', by: 'PT Digital Sekuriti Indonesia', icon: 'callink',
-    text: 'Team messaging, voice and video calls, and shared files in one place.',
-    proof: [], links: [['Google Play', 'https://play.google.com/store/apps/details?id=chat.callink.id'], ['App Store', 'https://apps.apple.com/id/app/callink/id1551523355']] },
   { name: 'AI Care', kind: 'Health', by: 'PT Atmatech Global Informatika', icon: 'ai-care',
+    part: "Mobile architecture, plus the backend systems and APIs behind the app.",
     text: 'A health app where people describe their symptoms to an AI assistant.',
-    proof: [], note: 'No longer listed on the App Store', links: [] },
-  { name: 'Brighton Real Estate', kind: 'Property', by: 'Brighton', icon: 'brighton-real-estate',
-    text: 'Property search across Indonesia. People use it to buy, rent and work out a mortgage.',
-    proof: [['100K+', 'downloads'], ['4.9★', '5,700+ ratings']], note: 'Google Play, Dec 2026',
-    links: [['Google Play', 'https://play.google.com/store/apps/details?id=com.brightoncorporation'], ['App Store', 'https://apps.apple.com/id/app/brighton-real-estate/id1203280367']] }
+    proof: [], note: 'No longer listed on the App Store', links: [] }
 ];
+
+export const missions = products.filter((p) => p.need);
 
 export const principles = [
   ['Product-driven engineering', 'Understanding the why and the user problem before writing code.'],

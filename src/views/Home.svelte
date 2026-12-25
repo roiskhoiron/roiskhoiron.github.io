@@ -1,6 +1,6 @@
 <script lang="ts">
   // The home page is an introduction that gets closer as you scroll:
-  // who I am → how I work → what I made → what I write → how to reach me.
+  // what I solve → the missions → who I am → how I work → what I write → how to reach me.
   import { onMount } from 'svelte';
   import PickBadge from './PickBadge.svelte';
   import SeriesStack from './SeriesStack.svelte';
@@ -16,9 +16,7 @@
   import { profile, experience, stats } from '../lib/profile';
   import { resume, clearResume } from '../lib/resume';
   import { split, countUp } from '../lib/fx';
-  import { glideTo } from '../lib/scroll';
 
-  const see = (id: string) => glideTo(document.getElementById(id));
   const ticker = ['Product design', 'Product building', 'Product engineering', 'Product management', 'ngoding kuy!'];
   const minutes = (slug: string) => allNotes.find((n) => n.slug === slug)?.mins;
 
@@ -39,11 +37,11 @@
 <section class="hero">
   <div class="hero-copy">
     <p class="hello"><i>👋</i> {profile.name} · {profile.role} · {profile.base}</p>
-    <h1 class="display hero-line" use:split>I design, build <span class="amp">&amp;</span> ship <span class="hl">products</span> people use.</h1>
-    <p class="lead">I'm a product engineer. I take an idea from the first sketch to an app in someone's hand, then help the team keep it going.</p>
+    <h1 class="display hero-line" use:split>I turn business problems into <span class="hl">apps</span> people use.</h1>
+    <p class="lead">Tell me what slows your team down. I design the app, build it and help keep it running.</p>
     <div class="hero-cta">
-      <button class="btn btn-ink" on:click={() => see('products')}>See the products <span aria-hidden="true">↓</span></button>
-      <button class="btn btn-line" on:click={() => see('hello')}>Let's talk</button>
+      <a class="btn btn-ink" href="{profile.whatsapp}?text={encodeURIComponent('Hi Khoiron, here is what slows my team down: ')}" target="_blank" rel="noopener">Tell me your problem <span aria-hidden="true">↗</span></a>
+      <a class="btn btn-line" href="#about">See my experience</a>
     </div>
     {#if $resume}
       <div class="resume">
@@ -55,6 +53,11 @@
         <button on:click={clearResume} aria-label="Dismiss">✕</button>
       </div>
     {/if}
+    <dl class="hero-facts">
+      <div><dt>years building apps</dt><dd>5+</dd></div>
+      <div><dt>projects delivered</dt><dd>22+</dd></div>
+      <div><dt>downloads on the largest app I worked on</dt><dd>100K+</dd></div>
+    </dl>
     <p class="hero-ext">
       <a class="link" href={profile.links.linkedin} target="_blank" rel="noopener">LinkedIn ↗</a>
       <a class="link" href={profile.links.github} target="_blank" rel="noopener">GitHub ↗</a>
@@ -71,8 +74,14 @@
   <div class="marquee-track">{#each [...ticker, ...ticker, ...ticker, ...ticker] as t}<span>{t} ✦</span>{/each}</div>
 </div>
 
+<section class="section" id="products" aria-labelledby="products-h">
+  <div class="section-head"><span class="no">01</span><h2 class="h2" id="products-h">Every app here started with a need.</h2></div>
+  <Works />
+  <p class="row shelf"><a class="btn btn-line" href={profile.links.projects} target="_blank" rel="noopener">More projects on LinkedIn ↗</a><a class="btn btn-line" href={profile.links.certifications} target="_blank" rel="noopener">Certificates on LinkedIn ↗</a></p>
+</section>
+
 <section class="section" id="who" aria-labelledby="who-h">
-  <div class="section-head"><span class="no">01</span><h2 class="h2" id="who-h">So, who is Khoiron?</h2></div>
+  <div class="section-head"><span class="no">02</span><h2 class="h2" id="who-h">So, who is Khoiron?</h2></div>
   <div class="two who">
     <div class="who-text">
       <p class="lead">I build mobile apps for a living, and I care about everything around them: why a product exists, how it feels, the systems behind it, and whether a team can keep it running.</p>
@@ -100,14 +109,8 @@
 </section>
 
 <section class="section" id="craft" aria-labelledby="craft-h">
-  <div class="section-head"><span class="no">02</span><h2 class="h2" id="craft-h">One product, four hats.</h2></div>
+  <div class="section-head"><span class="no">03</span><h2 class="h2" id="craft-h">One product, four hats.</h2></div>
   <Craft />
-</section>
-
-<section class="section" id="products" aria-labelledby="products-h">
-  <div class="section-head"><span class="no">03</span><h2 class="h2" id="products-h">Products I worked on.</h2></div>
-  <Works />
-  <p class="row shelf"><a class="btn btn-line" href={profile.links.projects} target="_blank" rel="noopener">More projects on LinkedIn ↗</a><a class="btn btn-line" href={profile.links.certifications} target="_blank" rel="noopener">Certificates on LinkedIn ↗</a></p>
 </section>
 
 <section class="section" id="writing" aria-labelledby="writing-h">
@@ -168,9 +171,12 @@
 </section>
 
 <style>
-  .hero-line { font-size: clamp(2.6rem, 7.6vw, 5.6rem); }
+  .hero-line { font-size: clamp(2.4rem, 5.6vw, 4.1rem); }
   .hero-art { min-width: 0; padding: var(--space-5) var(--space-3) var(--space-8); }
-  .amp { font-stretch: 75%; }
+  .hero-facts { display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-6); }
+  .hero-facts div { display: flex; align-items: center; flex-direction: row-reverse; gap: var(--space-2); }
+  .hero-facts dd { font-family: var(--display); font-weight: 900; font-stretch: 115%; font-size: var(--text-h2); line-height: 1; }
+  .hero-facts dt { max-width: 17ch; font-size: var(--text-small); line-height: 1.25; }
   .who { align-items: start; }
   .who-text { display: grid; gap: var(--space-5); }
   .who-xp { padding-block: var(--space-3); }
