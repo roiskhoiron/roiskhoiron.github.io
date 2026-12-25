@@ -37,8 +37,8 @@
 <section class="hero">
   <div class="hero-copy">
     <p class="hello"><i>👋</i> {profile.name} · {profile.role} · {profile.base}</p>
-    <h1 class="display hero-line" use:split>I turn business problems into <span class="hl">apps</span> people use.</h1>
-    <p class="lead">Tell me what slows your team down. I design the app, build it and help keep it running.</p>
+    <h1 class="display hero-line" use:split>I help teams build the <span class="keep"><span class="hl">right app</span>,</span> then ship it.</h1>
+    <p class="lead">Tell me what slows your team down. We'll work out what is worth building before anyone writes code.</p>
     <div class="hero-cta">
       <a class="btn btn-ink" href="{profile.whatsapp}?text={encodeURIComponent('Hi Khoiron, here is what slows my team down: ')}" target="_blank" rel="noopener">Tell me your problem <span aria-hidden="true">↗</span></a>
       <a class="btn btn-line" href="#about">See my experience</a>
@@ -172,6 +172,7 @@
 
 <style>
   .hero-line { font-size: clamp(2.4rem, 5.6vw, 4.1rem); }
+  .keep { white-space: nowrap; }
   .hero-art { min-width: 0; padding: var(--space-5) var(--space-3) var(--space-8); }
   .hero-facts { display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-6); }
   .hero-facts div { display: flex; align-items: center; flex-direction: row-reverse; gap: var(--space-2); }
