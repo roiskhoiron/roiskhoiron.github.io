@@ -28,7 +28,7 @@
   .works { display: grid; gap: var(--space-5); }
   .work { display: grid; grid-template-rows: auto 1fr; border: var(--border-base) solid var(--fg); border-radius: var(--radius-card); background: var(--card); overflow: hidden; }
   .work-art { position: relative; display: grid; place-items: center; min-height: 120px; padding: var(--space-10) var(--space-4) var(--space-4); background: var(--a1); color: var(--ink); border-bottom: var(--border-base) solid var(--fg); }
-  .w1 .work-art { background: var(--a2); } .w2 .work-art { background: var(--a3); } .w3 .work-art { background: var(--a1); } .w4 .work-art { background: var(--a2); } .w5 .work-art { background: var(--a3); }
+  .w1 .work-art { background: var(--a2); } .w2 .work-art { background: var(--a3); } .w3 .work-art { background: var(--a1); } .w4 .work-art { background: var(--a2); } .w5 .work-art { background: var(--a3); } .w6 .work-art { background: var(--a1); }
   .work-art img { width: 80px; height: auto; border: var(--border-base) solid var(--ink); border-radius: var(--radius-lg); box-shadow: var(--lift-2) var(--ink); transition: transform var(--dur-5) var(--spring); }
   .work:hover .work-art img { transform: rotate(-6deg) scale(1.1); }
   .work-art .label { position: absolute; left: var(--space-4); top: var(--space-4); color: var(--ink); }
@@ -47,7 +47,7 @@
   .work-links { display: flex; flex-wrap: wrap; gap: 0 var(--space-5); font-size: var(--text-small); font-weight: 700; }
   .work-links a { display: inline-flex; align-items: center; min-height: 44px; }
   @media (min-width: 620px) { .work-art { min-height: 152px; } .work-art img { width: 104px; } }
-  @media (min-width: 620px) and (max-width: 959px) { .works { grid-template-columns: 1fr 1fr; } .w0, .w3 { grid-column: 1 / -1; } }
+  @media (min-width: 620px) and (max-width: 959px) { .works { grid-template-columns: 1fr 1fr; } .w0 { grid-column: 1 / -1; } }
   @media (min-width: 960px) {
     .works { grid-template-columns: repeat(6, 1fr); }
     .w0 { grid-column: 1 / -1; grid-template: 1fr / minmax(0, 0.8fr) minmax(0, 2fr); }
@@ -55,8 +55,9 @@
     .w0 .work-art img { width: 200px; border-radius: var(--radius-stage); }
     .w0 .work-body { gap: var(--space-6); padding: var(--space-8); } .w0 .work-name { max-width: 22ch; font-size: var(--text-h2); line-height: 1.1; }
     .w0 .steps { grid-auto-flow: column; grid-auto-columns: 1fr; gap: var(--space-8); }
-    .w1, .w2, .w3 { grid-column: span 2; }
-    .w4, .w5 { grid-column: span 3; grid-template: 1fr / 170px minmax(0, 1fr); }
-    .w4 .work-art, .w5 .work-art { border-bottom: 0; border-right: var(--border-base) solid var(--fg); } .w4 .work-art img, .w5 .work-art img { width: 88px; }
+    /* five missions: one lead, then two by two; the two small cards close the grid */
+    .work:not(.w0) { grid-column: span 3; }
+    .w5, .w6 { grid-template: 1fr / 170px minmax(0, 1fr); }
+    .w5 .work-art, .w6 .work-art { border-bottom: 0; border-right: var(--border-base) solid var(--fg); } .w5 .work-art img, .w6 .work-art img { width: 88px; }
   }
 </style>

@@ -43,6 +43,12 @@ export const products: Product[] = [
     text: 'Chat, groups and a forum made for Brighton property agents.',
     proof: [['1K+', 'downloads'], ['4.9★', '140+ ratings']], note: 'Google Play, Dec 2026',
     links: [['Google Play', 'https://play.google.com/store/apps/details?id=com.brighton.chat'], ['App Store', 'https://apps.apple.com/id/app/brighton-chat/id6819132822']] },
+  { name: 'Bright Staff', kind: 'HR & finance', by: 'Brighton', icon: 'bright-staff',
+    need: "Run a property company's HR and finance in one system.",
+    now: "Brighton's staff handle HR and finance work in one connected app.",
+    text: 'The internal app for HR and finance at Brighton.',
+    proof: [['500+', 'downloads']], note: 'Google Play, Dec 2026',
+    links: [['Google Play', 'https://play.google.com/store/apps/details?id=com.brighton.staff'], ['App Store', 'https://apps.apple.com/id/app/bright-staff/id1603758703']] },
   { name: 'Torcons Chat', kind: 'AI assistant', by: 'Torcons AI', icon: 'torcons',
     need: "Turn AI into an everyday helper.",
     now: "People ask questions, make images and think ideas through in one chat.",
@@ -99,7 +105,7 @@ export const skills: [string, string[]][] = [
   ['Mobile', ['Flutter', 'SwiftUI', 'Kotlin', 'Dart', 'C++', 'TypeScript']],
   ['Backend & APIs', ['REST APIs', 'Firebase', 'Node.js', 'System design', 'Scalability']],
   ['AI & data', ['AI integration', 'Data science', 'Performance', 'Clean architecture']],
-  ['Featured work', ['Torcons Chat', 'Brighton Chat', 'Torcons Notes', 'Callink', 'AI Care', 'Brighton Real Estate', 'HappyExpress Logistics', 'Nikah Saja']],
+  ['Featured work', ['Torcons Chat', 'Brighton Chat', 'Bright Staff', 'Torcons Notes', 'Callink', 'AI Care', 'Brighton Real Estate', 'HappyExpress Logistics', 'Nikah Saja']],
   ['Tools', ['Git', 'Figma', 'IntelliJ', 'Rive']],
   ['Certifications', ['IDCamp', 'BEKRAF', 'Dicoding MADE', 'SQL Sololearn']]
 ];
