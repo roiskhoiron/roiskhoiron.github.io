@@ -4,7 +4,7 @@
   // button, so the console works by tapping, by keyboard and by its own buttons.
   import { afterUpdate, onMount, tick } from 'svelte';
   import { buildFeed, kindRoute } from '../lib/feed';
-  import { products, missions } from '../lib/profile';
+  import { missions } from '../lib/profile';
   import { parts } from '../lib/packs/engineer-ai/meta';
   import { BUGS, dayNumber, solvedBugs, markSolved } from '../lib/bugs';
   import { allNotes } from '../lib/content';
@@ -107,7 +107,7 @@
       </div>
     {:else if screen === 1}
       <ul class="gb-list">
-        {#each products as p, i}
+        {#each missions as p, i}
           <li><button class="gb-row" class:on={sel === i} data-item on:focus={() => (sel = i)} on:click={() => openProduct(i)}><img src="/apps/{p.icon}.webp" alt="" width="28" height="28" /><b>{p.name}</b><span>{p.kind}</span></button></li>
         {/each}
       </ul>
@@ -146,7 +146,7 @@
   .gb-photo { flex: 1; min-height: 0; background: var(--a3); }
   .gb-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
   .gb-say { position: absolute; left: var(--space-3); right: var(--space-3); bottom: var(--space-3); display: grid; gap: var(--space-1); padding: var(--space-3); border: var(--border-base) solid var(--ink); border-radius: var(--radius-md); background: var(--a1); color: var(--ink); text-align: left; font-family: var(--mono); font-size: var(--text-small); line-height: 1.3; }
-  .gb-say small { font-size: var(--text-label); font-weight: 700; } .gb-say b { font-family: var(--body); }
+  .gb-say small { font-size: var(--text-label); font-weight: 700; } .gb-say b { font-family: var(--sans); }
   .gb-say span { animation: blink var(--dur-loop-fast) var(--sway) infinite; }
   @keyframes blink { 50% { opacity: 0.85; } }
   .gb-game { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-3) var(--space-2) var(--space-2); overflow-y: auto; }

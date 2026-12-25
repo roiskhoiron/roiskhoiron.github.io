@@ -1,7 +1,7 @@
 <script lang="ts">
   // The home page is an introduction that gets closer as you scroll:
   // what I solve → the missions → who I am → how I work → what I write → how to reach me.
-  import { onMount } from 'svelte';
+  import { onMount, tick } from 'svelte';
   import PickBadge from './PickBadge.svelte';
   import SeriesStack from './SeriesStack.svelte';
   import Console from './Console.svelte';
@@ -16,6 +16,7 @@
   import { profile, experience, stats } from '../lib/profile';
   import { resume, clearResume } from '../lib/resume';
   import { split, countUp } from '../lib/fx';
+  import { glideTo } from '../lib/scroll';
 
   const ticker = ['Product design', 'Product building', 'Product engineering', 'Product management', 'ngoding kuy!'];
   const minutes = (slug: string) => allNotes.find((n) => n.slug === slug)?.mins;
@@ -28,6 +29,14 @@
     const t = setInterval(tick, 15000);
     return () => { clearInterval(t); clearTimeout(copyTimer); };
   });
+  /** The link opens About; once that page is in place, land on the experience list itself. */
+  function toExperience(e: MouseEvent) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return; // opens in a new tab
+    window.addEventListener('hashchange', () => tick().then(() => {
+      const el = document.getElementById('experience');
+      glideTo(el, undefined, true); el?.focus({ preventScroll: true });
+    }), { once: true });
+  }
   async function copyEmail() {
     try { await navigator.clipboard.writeText(profile.email); } catch { location.href = `mailto:${profile.email}`; return; }
     copied = true; clearTimeout(copyTimer); copyTimer = window.setTimeout(() => (copied = false), 2500);
@@ -40,8 +49,8 @@
     <h1 class="display hero-line" use:split>I help teams build the <span class="keep"><span class="hl">right app</span>,</span> then ship it.</h1>
     <p class="lead">Tell me what slows your team down. We'll work out what is worth building before anyone writes code.</p>
     <div class="hero-cta">
-      <a class="btn btn-ink" href="{profile.whatsapp}?text={encodeURIComponent('Hi Khoiron, here is what slows my team down: ')}" target="_blank" rel="noopener">Tell me your problem <span aria-hidden="true">↗</span></a>
-      <a class="btn btn-line" href="#about">See my experience</a>
+      <a class="btn btn-ink" href="{profile.whatsapp}?text={encodeURIComponent('Hi Khoiron, here is what slows my team down: ')}" target="_blank" rel="noopener">Tell me your problem on WhatsApp <span aria-hidden="true">↗</span></a>
+      <a class="btn btn-line" href="#about" on:click={toExperience}>See my experience</a>
     </div>
     {#if $resume}
       <div class="resume">
@@ -75,7 +84,7 @@
 </div>
 
 <section class="section" id="products" aria-labelledby="products-h">
-  <div class="section-head"><span class="no">01</span><h2 class="h2" id="products-h">Every app here started with a need.</h2></div>
+  <div class="section-head"><span class="no">01</span><h2 class="h2" id="products-h">What each app is for.</h2></div>
   <Works />
   <p class="row shelf"><a class="btn btn-line" href={profile.links.projects} target="_blank" rel="noopener">More projects on LinkedIn ↗</a><a class="btn btn-line" href={profile.links.certifications} target="_blank" rel="noopener">Certificates on LinkedIn ↗</a></p>
 </section>

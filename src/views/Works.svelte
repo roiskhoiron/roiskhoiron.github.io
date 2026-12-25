@@ -9,7 +9,7 @@
     <li class="work w{i}" class:mission={p.need} id="work-{i}" tabindex="-1">
       <div class="work-art"><img src="/apps/{p.icon}.webp" alt="" width="384" height="384" loading="lazy" decoding="async" /><span class="label">{p.need ? `Mission ${i + 1}/${missions.length}` : p.kind}</span></div>
       <div class="work-body">
-        <h3 class="work-name">{#if p.need}<small>{p.name}</small> {p.need}{:else}{p.name}{/if}</h3>
+        <h3 class="work-name">{#if p.need}<small>{p.name}<span class="sr">:</span></small> {p.need}{:else}{p.name}{/if}</h3>
         <dl class="steps">
           {#if p.need}<div><dt>What people can do now</dt><dd>{p.now}</dd></div>{:else}<div><dt>What it does</dt><dd>{p.text}</dd></div>{/if}
           {#if p.proof.length}<div><dt>The proof</dt><dd class="work-proof">{#each p.proof as [n, l]}<span><b>{n}</b> {l}</span>{/each}</dd></div>{/if}
@@ -27,17 +27,18 @@
 <style>
   .works { display: grid; gap: var(--space-5); }
   .work { display: grid; grid-template-rows: auto 1fr; border: var(--border-base) solid var(--fg); border-radius: var(--radius-card); background: var(--card); overflow: hidden; }
-  .work-art { position: relative; display: grid; place-items: center; min-height: 120px; padding: var(--space-4); background: var(--a1); color: var(--ink); border-bottom: var(--border-base) solid var(--fg); }
+  .work-art { position: relative; display: grid; place-items: center; min-height: 120px; padding: var(--space-10) var(--space-4) var(--space-4); background: var(--a1); color: var(--ink); border-bottom: var(--border-base) solid var(--fg); }
   .w1 .work-art { background: var(--a2); } .w2 .work-art { background: var(--a3); } .w3 .work-art { background: var(--a1); } .w4 .work-art { background: var(--a2); } .w5 .work-art { background: var(--a3); }
   .work-art img { width: 80px; height: auto; border: var(--border-base) solid var(--ink); border-radius: var(--radius-lg); box-shadow: var(--lift-2) var(--ink); transition: transform var(--dur-5) var(--spring); }
   .work:hover .work-art img { transform: rotate(-6deg) scale(1.1); }
   .work-art .label { position: absolute; left: var(--space-4); top: var(--space-4); color: var(--ink); }
   .work-body { display: grid; grid-template-rows: auto 1fr auto; gap: var(--space-4); padding: var(--space-5); }
   .work-name { font-family: var(--display); font-weight: 800; font-size: var(--text-h3); line-height: 1.15; }
-  .work-name small { display: block; margin-bottom: var(--space-2); font-family: var(--body); font-size: var(--text-small); font-weight: 700; color: var(--soft); }
+  .work-name small { display: block; margin-bottom: var(--space-2); font-family: var(--sans); font-size: var(--text-small); font-weight: 700; color: var(--soft); }
   .steps { display: grid; gap: var(--space-4); align-content: start; }
   .steps dt { margin-bottom: var(--space-1); font-size: var(--text-small); font-weight: 700; color: var(--soft); }
   .steps dd { line-height: 1.5; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .mine { padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); background: var(--a3); color: var(--ink); }
   .steps .mine dt { color: var(--ink); }
   .work-proof { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-6); }

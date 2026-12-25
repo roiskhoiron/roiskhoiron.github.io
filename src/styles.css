@@ -105,12 +105,12 @@ kbd { font-family: var(--sans); font-weight: 700; font-size: 0.7rem; padding: 2p
 /* ── header: a floating pill ──────────────────────── */
 .site-head { position: relative; top: 12px; z-index: 40; padding: 0 var(--gutter); pointer-events: none; }
 .site-head .wrap { pointer-events: auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 62px; padding: 0 10px 0 14px; background: var(--card); border: var(--border-base) solid var(--fg); border-radius: var(--radius-pill); box-shadow: var(--lift-3) var(--fg); }
-.brand { display: flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 800; font-stretch: 110%; font-size: 1.1rem; }
+.brand { display: flex; align-items: center; gap: 10px; min-height: 44px; min-width: 44px; font-family: var(--display); font-weight: 800; font-stretch: 110%; font-size: 1.1rem; }
 .brand img { width: 36px; height: 36px; border-radius: 50%; border: var(--border-base) solid var(--fg); transition: rotate var(--dur-5) var(--spring), scale var(--dur-3) var(--spring); }
 .brand:hover img { rotate: -14deg; scale: 1.15; }
 .brand .glyph { display: none; font-family: var(--sans); font-weight: 800; font-size: 0.78rem; background: var(--a1); color: var(--ink); padding: 2px 6px; border-radius: var(--radius-sm); transition: rotate var(--dur-3) var(--spring); }
 .brand:hover .glyph { rotate: 8deg; }
-@media (max-width: 359px) { .brand span { display: none; } } /* the logo alone; its link keeps the full name */
+@media (max-width: 379px) { .brand span { display: none; } } /* the logo alone; its link keeps the full name */
 .nav { display: none; gap: 2px; }
 .nav a { font-weight: 600; font-size: 0.9rem; padding: 8px 14px; border-radius: var(--radius-pill); text-transform: capitalize; transition: background var(--dur-1) var(--ease), color var(--dur-1) var(--ease), transform var(--dur-2) var(--spring); }
 .nav a:hover { background: var(--a3); color: var(--ink); transform: translateY(-2px) rotate(-2deg); }
@@ -123,7 +123,7 @@ kbd { font-family: var(--sans); font-weight: 700; font-size: 0.7rem; padding: 2p
 .remix svg { transition: rotate var(--dur-6) var(--spring); }
 .remix:hover svg { rotate: 180deg; }
 .remix:active svg { rotate: 540deg; }
-.head-about { font-weight: 600; font-size: 0.9rem; padding: 8px 12px; border-radius: var(--radius-pill); }
+.head-about { font-weight: 600; font-size: 0.9rem; padding: 10px 12px; border-radius: var(--radius-pill); }
 .head-about[aria-current='page'] { background: var(--fg); color: var(--bg); }
 /* phones: floating tab bar within thumb reach */
 .tabbar { position: fixed; left: 12px; right: 12px; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 40; display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; padding: 6px; background: var(--card); border: var(--border-base) solid var(--fg); border-radius: var(--radius-pill); box-shadow: var(--lift-2) var(--fg); }
@@ -701,7 +701,7 @@ footer { padding-bottom: 96px; }
 }
 .series + .series { margin-top: var(--space-12); padding-top: var(--space-12); border-top: var(--border-base) dashed var(--line); }
 /* on accent layers the global --a1 ring and underline would vanish: use ink */
-#main:focus { outline: none; }
+#main:focus, #experience:focus { outline: none; }
 /* on accent fills the ring is ink, like the text: --fg is too light there on dark palettes */
 .tile:not(:nth-child(4n)) :focus-visible, .path :focus-visible, .stat-link:focus-visible, .climb-layer:not(.ground) :focus-visible { outline-color: var(--ink); }
 .climb-layer:not(.ground) .climb-alt .link { background-image: linear-gradient(var(--ink), var(--ink)); }

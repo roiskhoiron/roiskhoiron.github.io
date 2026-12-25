@@ -56,7 +56,7 @@
   </ol>
 </section>
 
-<section class="section" aria-labelledby="xp-h">
+<section class="section" id="experience" aria-labelledby="xp-h" tabindex="-1">
   <div class="section-head"><span class="no">02</span><h2 class="h2" id="xp-h">Experience.</h2></div>
   {#each experience as x}
     <article class="xp">
