@@ -34,7 +34,7 @@
     if (e.metaKey || e.ctrlKey || e.shiftKey) return; // opens in a new tab
     window.addEventListener('hashchange', () => tick().then(() => {
       const el = document.getElementById('experience');
-      glideTo(el, undefined, true); el?.focus({ preventScroll: true });
+      glideTo(el, -130, true); el?.focus({ preventScroll: true });
     }), { once: true });
   }
   async function copyEmail() {
