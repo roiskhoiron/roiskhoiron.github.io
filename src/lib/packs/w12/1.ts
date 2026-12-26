@@ -67,7 +67,8 @@ export const points: Point[] = [
         p('Jawaban terakhir itu lucu kalau dibaca ulang. Menyegarkan halaman tidak akan mengubah jenis keterangan yang ditampilkannya, tetapi jarimu sudah bergerak lebih dulu.') },
       { id: 'terjadi', title: 'Yang sebenarnya sedang terjadi', body:
         p('Rilis meninggalkan ruang kosong. Selama berminggu-minggu selalu ada tugas berikutnya, dan mendadak tidak ada yang mendesak. Tubuhmu masih memakai kecepatan kemarin, sedangkan pekerjaannya sudah berhenti. Dasbor mengisi ruang itu dengan sempurna karena selalu ada kemungkinan sesuatu berubah.',
-          'Ada satu hal teknis yang juga layak kamu tahu. Laporan dari toko aplikasi umumnya tidak diperbarui seketika. Sebagian baru muncul beberapa jam kemudian, sebagian lagi dihitung per hari. Jadi angka yang diam selama satu jam bisa berarti tidak ada orang baru, dan bisa juga berarti laporannya belum sampai giliran diperbarui. Kamu sedang gelisah pada jadwal pembaruan data.') },
+          'Ada satu hal teknis yang juga layak kamu tahu. Laporan dari toko aplikasi umumnya tidak diperbarui seketika. Sebagian baru muncul beberapa jam kemudian, sebagian lagi dihitung per hari. Jadi angka yang diam selama satu jam bisa berarti tidak ada orang baru, dan bisa juga berarti laporannya belum sampai giliran diperbarui. Kamu sedang gelisah pada jadwal pembaruan data.') +
+        p('Coba lihat keterangan kecil di sudut halamannya. Biasanya ada tulisan kapan data terakhir diperbarui. Kalau jamnya belum berubah sejak tadi pagi, tujuh kali menyegarkan tidak akan menghasilkan apa pun selain nasi yang dingin.') },
       { id: 'tanda', title: 'Tanda bahwa kamu mencari ketenangan', body:
         p('Melihat angka karena butuh informasi dan melihat angka karena cemas tampak sama dari luar. Dari dalam, perbedaannya cukup jelas:') +
         ul('Kamu membuka dasbor tanpa pertanyaan apa pun di kepala.',
@@ -87,7 +88,8 @@ export const points: Point[] = [
         quote('“Halo, terima kasih sudah mencoba. Tadi waktu memesan lapangan, ada langkah yang membuat kakak berhenti atau bingung?”') },
       { id: 'balik', title: 'Kalau tanganmu kembali ke sana', body:
         p('Ia akan kembali, mungkin sebelum makan siang. Perlakukan itu sebagai keterangan tentang keadaanmu. Barangkali kamu lelah, atau pekerjaan berikutnya belum jelas bentuknya.',
-          'Bila penyebabnya lelah, istirahatlah sungguhan, jauh dari layar. Bila penyebabnya pekerjaan yang kabur, tulis satu tugas kecil dengan kata kerja yang jelas, misalnya “uji pemesanan jam 21.00 untuk hari Minggu”. Kepala yang tahu harus ke mana lebih jarang mencari pelarian.') },
+          'Bila penyebabnya lelah, istirahatlah sungguhan, jauh dari layar. Bila penyebabnya pekerjaan yang kabur, tulis satu tugas kecil dengan kata kerja yang jelas, misalnya “uji pemesanan jam 21.00 untuk hari Minggu”. Kepala yang tahu harus ke mana lebih jarang mencari pelarian.') +
+        p('Bila penyebabnya orang lain, misalnya grup keluarga yang terus bertanya sudah berapa, beri mereka jadwal juga. “Nanti sore kukabari ya” menenangkan dua pihak sekaligus. Mereka tahu kapan mendapat kabar, dan kamu tidak perlu membuka dasbor setiap kali ada yang penasaran.') },
       { id: 'kecuali', title: 'Kapan diam sejam perlu dicurigai', body:
         p('Ada diam yang memang gawat. Kalau biasanya pesanan masuk terus pada malam hari lalu mendadak nol, kemungkinan ada yang patah. Perhatikan bedanya: yang berhenti adalah tindakan yang biasanya ramai, pada jam yang biasanya ramai.',
           'Di hari pertama kamu belum punya kata “biasanya”. Jadi cara paling jujur untuk memeriksa adalah mencobanya sendiri dari awal sampai akhir, memakai HP lain dan jaringan lain. Kalau pesanan percobaanmu masuk, jalannya terbuka. Sisanya tinggal menunggu orang datang, dan menunggu terasa lebih ringan sambil membalas pesan.') },
@@ -103,7 +105,8 @@ export const points: Point[] = [
       { id: 'prinsip', title: 'Dua pertanyaan sebelum melihat', body:
         p('Ada ujian pendek untuk angka apa pun di dasbormu. Sebelum membukanya, jawab dua pertanyaan: ' + b('kalau naik, apa yang akan kulakukan? Kalau turun?'),
           'Bila kedua jawabannya berbeda, angka itu membawa informasi. Bila jawabannya sama, misalnya “ya lanjut kerja seperti biasa”, kamu sedang mencari perasaan. Isinya boleh saja akurat dan grafiknya boleh cantik. Ia tetap tidak menggeser apa pun dalam harimu.',
-          'Ujian ini tidak menilai apakah sebuah angka penting secara umum. Ia menilai apakah angka itu penting untukmu, pada saat ini, dengan pilihan yang kamu punya.') },
+          'Ujian ini tidak menilai apakah sebuah angka penting secara umum. Ia menilai apakah angka itu penting untukmu, pada saat ini, dengan pilihan yang kamu punya.') +
+        p('Jawabannya juga boleh berubah. Jumlah anggota baru mungkin tidak menggerakkan apa pun pada bulan biasa, lalu mendadak penting ketika kamu harus memesan kartu anggota untuk sebulan ke depan. Karena itu ujiannya diulang, terutama setelah rencana kerjamu berganti.') },
       { id: 'contoh', title: 'Dicoba pada dasbor perpustakaan', body:
         p('Misalkan kamu mengelola aplikasi peminjaman buku untuk perpustakaan kota. Dasbornya menampilkan belasan angka. Ambil empat, lalu ajukan dua pertanyaan tadi.') +
         table(['Angka', 'Kalau memburuk', 'Hasil ujian'],
@@ -122,7 +125,8 @@ export const points: Point[] = [
       { id: 'domain', title: 'Prinsip yang sama di depot air', body:
         p('Pemilik depot air isi ulang memeriksa dua hal setiap pagi: sisa air di tandon dan umur saringan. Tandon hampir kosong berarti menelepon pemasok. Saringan melewati batas pakai berarti menggantinya sebelum depot buka.',
           'Ia mungkin juga tahu jumlah galon yang pernah terjual sejak depot berdiri. Angka itu enak diceritakan saat ada tamu. Tetapi ia tidak akan memeriksanya sebelum menyalakan pompa, karena tidak ada pompa yang perlu diatur berdasarkan angka tersebut.',
-          'Orang yang bekerja dengan benda nyata sering lebih jeli soal ini. Angka yang mereka pasang di dinding biasanya angka yang membuat seseorang berdiri dari kursi.') },
+          'Orang yang bekerja dengan benda nyata sering lebih jeli soal ini. Angka yang mereka pasang di dinding biasanya angka yang membuat seseorang berdiri dari kursi.') +
+        p('Perhatikan juga bahwa ia tidak memeriksa tandon setiap lima menit. Tandon sebesar itu tidak mungkin kosong mendadak, kecuali bocor, dan untuk bocor ia akan mendengar suara air. Seberapa sering sebuah angka dilihat mengikuti seberapa cepat keadaannya bisa berubah.') },
       { id: 'retak', title: 'Di mana prinsip ini retak', body:
         p('Jangan memakainya untuk menghapus semua angka yang belum punya tindakan. Ada tiga keadaan yang perlu ruang.',
           b('Sedang menjelajah.') + ' Kadang kamu belum tahu pertanyaannya. Melihat-lihat data selama satu jam bisa memunculkan dugaan baru. Beri waktu khusus, lalu akhiri dengan satu dugaan yang bisa diperiksa.',
@@ -166,7 +170,8 @@ export const points: Point[] = [
       { id: 'alarm', title: 'Peringatan juga perlu diuji', body:
         p('Pembagian tugas ini bertumpu pada satu syarat: peringatannya benar-benar berbunyi. Peringatan yang salah alamat lebih berbahaya daripada tidak ada, karena kamu menganggap diamnya sebagai kabar baik.',
           'Uji sekali sebelum mengandalkannya. Buat transaksi yang sengaja gagal di lingkungan uji, lalu lihat apakah pesannya sampai ke HP-mu. Periksa juga siapa penerimanya saat kamu tidur. Setelah itu barulah menutup dasbor menjadi keputusan yang bertanggung jawab.',
-          'Atur batasnya supaya tidak cengeng. Satu pembayaran gagal bisa jadi karena saldo kurang. Beberapa kegagalan beruntun dari orang berbeda jauh lebih mencurigakan.') },
+          'Atur batasnya supaya tidak cengeng. Satu pembayaran gagal bisa jadi karena saldo kurang. Beberapa kegagalan beruntun dari orang berbeda jauh lebih mencurigakan.') +
+        p('Setiap kali peringatan berbunyi tanpa ada yang perlu dikerjakan, longgarkan batasnya atau perjelas syaratnya. Alarm yang terlalu sering salah akan dibisukan, dan yang membisukannya biasanya kamu sendiri pada pukul dua pagi.') },
       { id: 'benar', title: 'Kapan mitos ini benar', body:
         p('Ada jam-jam ketika mata manusia memang harus menempel di layar. Saat kamu membuka versi baru ke sebagian kecil pengguna, saat penjualan tiket mudik dimulai, atau saat peringatan sedang berbunyi dan kamu menguji perbaikannya. Pada waktu itu setiap menit punya keputusan: lanjut, tahan, atau mundur.',
           'Ciri pembedanya sederhana. Kalau kamu bisa menyebut ' + b('keputusan yang akan diambil dalam lima menit') + ', silakan lihat setiap lima menit. Kalau keputusannya baru ada besok, melihatnya besok juga cukup. Goyangannya sudah sempat mengendap, dan kamu sempat menyelesaikan sesuatu di antaranya.') },
@@ -181,7 +186,8 @@ export const points: Point[] = [
     sections: [
       { id: 'contoh', title: 'Aplikasi yang kita pakai', body:
         p('Misalnya kamu merilis aplikasi untuk sebuah usaha laundry kiloan. Pelanggan memotret nota, lalu mendapat kabar ketika cuciannya siap diambil. Rilisnya Rabu sore. Kita akan menyusun hari Kamisnya.',
-          'Tujuan hari itu ada dua: kerusakan diketahui cepat, dan sebanyak mungkin pengguna awal didengar. Mengetahui jumlah unduhan tiap jam tidak masuk daftar, karena tidak ada keputusan hari Kamis yang bergantung padanya.') },
+          'Tujuan hari itu ada dua: kerusakan diketahui cepat, dan sebanyak mungkin pengguna awal didengar. Mengetahui jumlah unduhan tiap jam tidak masuk daftar, karena tidak ada keputusan hari Kamis yang bergantung padanya.') +
+        p('Rencana ini cocok untuk satu orang atau tim kecil. Alat yang dibutuhkan hanya layanan pelaporan kerusakan, HP yang bisa menerima pesan peringatan, dan selembar kertas.') },
       { id: 'alarm', title: 'Rabu: pasang dan uji alarmnya', body:
         p('Langkah ini dikerjakan sebelum rilis, saat kepalamu masih dingin. Pilih sedikit kejadian yang memang layak membangunkanmu.') +
         table(['Kejadian', 'Batas contoh', 'Yang kamu lakukan'],
@@ -198,11 +204,13 @@ export const points: Point[] = [
           { at: '11.00', title: 'Telepon pemilik laundry', text: 'Tanyakan apa yang ditanyakan pelanggan di meja depan.', mood: 'up' },
           { at: '13.30', title: 'Satu perbaikan kecil', text: 'Pilih yang aman dan sudah jelas sebabnya. Uji sampai tuntas.' },
           { at: '16.00', title: 'Kunjungan kedua', text: 'Lihat angka lagi, bandingkan dengan catatan pagi, tulis satu kalimat.', tag: 'dasbor 2' }) +
-        p('Dua jam kunjungan itu bebas kamu ganti. Yang penting jamnya ditulis malam sebelumnya. Kalau baru ditentukan saat penasaran, jawabannya selalu “sekarang”.') },
+        p('Dua jam kunjungan itu bebas kamu ganti. Yang penting jamnya ditulis malam sebelumnya. Kalau baru ditentukan saat penasaran, jawabannya selalu “sekarang”.') +
+        p('Kalimat setelah kunjungan kedua jangan dilewatkan. Contohnya: “41 orang memotret nota, tiga di antaranya gagal karena fotonya gelap.” Kalimat seperti itu memaksa angka berubah menjadi kejadian, dan besok pagi kamu tahu harus mulai dari mana.') },
       { id: 'pesan', title: 'Isi sela-selanya dengan orang', body:
         p('Waktu yang dibebaskan dari dasbor harus punya tujuan, sebab ruang kosong akan menarikmu kembali. Tujuan terbaik pada hari pertama adalah pesan yang masuk. Balas semuanya, termasuk yang hanya berisi jempol.',
           'Untuk pesan jempol, kirim satu pertanyaan ringan: “Nota yang tadi difoto terbaca benar?” Untuk keluhan, minta kejadiannya: sedang apa, di layar mana, HP apa. Tulis jawabannya di satu tempat. Kamu belum perlu memutuskan mana yang dikerjakan. Hari ini kamu baru mengumpulkan.',
-          'Kalau tidak ada pesan sama sekali, kamu yang menyapa. Lima pelanggan pertama laundry itu bisa dihubungi lewat pemiliknya, dengan izin mereka.') },
+          'Kalau tidak ada pesan sama sekali, kamu yang menyapa. Lima pelanggan pertama laundry itu bisa dihubungi lewat pemiliknya, dengan izin mereka.') +
+        p('Tutup setiap percakapan dengan ucapan terima kasih, tanpa menjanjikan tanggal perbaikan. Janji yang dibuat saat sedang bersemangat sering menjadi beban pada hari Jumat.') },
       { id: 'tanda', title: 'Kertas berisi tanda', body:
         p('Letakkan selembar kertas di samping laptop. Setiap kali tanganmu bergerak ingin membuka dasbor di luar jadwal, buat satu garis kecil, lalu lanjutkan pekerjaan. Kamu tidak sedang dihukum. Garis itu memindahkan dorongan dari jari ke kertas, dan sering kali itu cukup untuk melewatkannya.',
           'Sorenya, lihat persebarannya. Garis yang menumpuk setelah kejadian tertentu bercerita banyak. Mungkin muncul setiap kali kamu mentok pada satu pekerjaan, atau setiap kali seseorang bertanya “sudah berapa?”. ' + b('Itulah pemicu yang perlu diurus') + ', dan ia lebih mudah diurus daripada rasa ingin tahu secara umum.') },
@@ -228,7 +236,8 @@ export const points: Point[] = [
       { id: 'ingat', title: 'Pilih satu hari yang nyata', body:
         p('Ingat satu hal yang lama kamu kerjakan lalu akhirnya dilepas ke orang lain. Bisa aplikasi, situs untuk acara pernikahan saudara, sistem absensi di kantor, atau skripsi yang akhirnya dikumpulkan. Pilih satu saja, yang terakhir kalau bisa.',
           'Sekarang mundurkan ingatanmu ke esok harinya. Jam berapa kamu bangun? Benda apa yang pertama kali kamu pegang? Siapa yang kamu ajak bicara, dan tentang apa?',
-          'Tulis tiga atau empat kejadian, tanpa menilainya. Kalau ingatanmu kabur, buka riwayat pesan atau galeri foto pada tanggal itu. Tangkapan layar yang kamu kirim pagi itu biasanya jujur.') },
+          'Tulis tiga atau empat kejadian, tanpa menilainya. Kalau ingatanmu kabur, buka riwayat pesan atau galeri foto pada tanggal itu. Tangkapan layar yang kamu kirim pagi itu biasanya jujur.') +
+        p('Kalau kamu belum pernah merilis apa pun, pakai hari setelah ujian besar atau setelah acara yang kamu urus sampai malam. Rasa kosongnya mirip, dan caramu mengisinya mungkin juga mirip.') },
       { id: 'baca', title: 'Apa yang diceritakan pilihanmu', body:
         p('Tidak ada cara tunggal yang benar untuk menjalani hari itu. Setiap pilihan masuk akal, dan setiap pilihan menutupi sesuatu.') +
         table(['Yang kamu lakukan', 'Yang mungkin kamu butuhkan', 'Yang mungkin terlewat'],
@@ -237,7 +246,8 @@ export const points: Point[] = [
           ['Menulis kode lagi', 'Rasa memegang kendali', 'Kabar tentang kode yang kemarin'],
           ['Menghilang dari grup', 'Jarak dari penilaian', 'Bantuan dari tim'],
           ['Membalas semua pesan', 'Kedekatan dengan pemakai', 'Istirahatmu sendiri']) +
-        p('Lihat kolom tengah lebih lama. Kalau kamu langsung menulis kode, bisa jadi kamu tidak sedang rajin. Mungkin menunggu tanggapan terasa terlalu telanjang, dan menulis kode adalah tempat yang kamu kenal.') },
+        p('Lihat kolom tengah lebih lama. Kalau kamu langsung menulis kode, bisa jadi kamu tidak sedang rajin. Mungkin menunggu tanggapan terasa terlalu telanjang, dan menulis kode adalah tempat yang kamu kenal.') +
+        p('Kalau kamu menghilang, tanyakan dari siapa. Menghindari grup kerja mungkin berarti kamu takut ada keluhan. Menghindari keluarga mungkin berarti kamu lelah menjelaskan. Jawabannya menunjukkan percakapan mana yang perlu diringankan lebih dulu pada rilis berikutnya.') },
       { id: 'angka', title: 'Angka mana yang paling sering kamu buka?', body:
         p('Hampir selalu ada satu. Jumlah unduhan, jumlah tayangan, jumlah hati, atau nilai yang keluar di portal. Tulis nama angkanya, lalu jawab tiga pertanyaan berikut dengan cepat:') +
         ol('Apa yang kuharapkan muncul di sana?',

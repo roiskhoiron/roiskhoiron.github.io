@@ -22,7 +22,8 @@ export const points: Point[] = [
       { id: 'enak', title: 'Kenapa kesimpulannya terasa wajar', body:
         p('Unduhan muncul lebih dulu daripada bukti lain, mudah dibagikan, dan ukurannya besar. Orang di luar tim juga langsung paham. “Empat ratus unduhan” terdengar jelas, sedangkan “31 warung mencatat utang lebih dari satu hari” perlu dijelaskan dulu.',
           'Ada pula rasa lelah yang minta dibayar. Setelah berbulan-bulan bekerja, kamu ingin seseorang berkata bahwa semua itu tidak sia-sia. Grafik naik mengatakannya dengan sangat meyakinkan.',
-          'Keinginan itu manusiawi. Kesulitannya baru muncul saat kalimat penghibur berubah menjadi dasar anggaran, pembagian tugas, dan janji fitur.') },
+          'Keinginan itu manusiawi. Kesulitannya baru muncul saat kalimat penghibur berubah menjadi dasar anggaran, pembagian tugas, dan janji fitur.') +
+        p('Uji kecilnya begini. Bayangkan grafik itu mendatar selama sepekan, sementara tiga warung menelepon untuk berterima kasih karena utang lamanya tertagih. Apakah kamu akan menyebutnya gagal? Kalau tidak, berarti kamu sendiri sudah tahu bahwa ukuran berhasil ada di tempat lain.') },
       { id: 'ganti', title: 'Ganti kalimatnya', body:
         p('Coba tulis ulang kesimpulan tadi dengan kejadian yang benar-benar diketahui. Kalimatnya akan terdengar lebih rendah hati, dan lebih berguna.') +
         vs('Dari kesimpulan ke kejadian', 'Yang ditulis di grup', 'Yang sebenarnya diketahui',
@@ -55,7 +56,8 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Jumlah orang yang mengunduh aplikasiku.', me: true },
           { who: 'Bibi', text: 'Oh, banyak ya? Mereka jadi rajin belajar?' },
           { who: 'Kamu', text: 'Hmm. Belum tahu.', me: true }) +
-        p('Versi kantornya juga ada. Kamu memperlihatkan grafik di rapat, lalu orang dari bagian keuangan bertanya dengan tulus, “Itu artinya apa buat pelanggan?” Ruangan hening sebentar, dan seseorang mengganti salindia.') },
+        p('Versi kantornya juga ada. Kamu memperlihatkan grafik di rapat, lalu orang dari bagian keuangan bertanya dengan tulus, “Itu artinya apa buat pelanggan?” Ruangan hening sebentar, dan seseorang mengganti salindia.') +
+        p('Bentuknya bisa berbeda, tetapi rasanya sama. Ada jeda satu dua detik, lalu dorongan kuat untuk mengatakan sesuatu yang terdengar pasti.') },
       { id: 'terjadi', title: 'Yang sebenarnya sedang terjadi', body:
         p('Orang yang tidak ikut membangun punya satu kelebihan: ia masih ingat tujuannya. Baginya, aplikasi latihan soal adalah alat supaya anak-anak belajar. Karena itu ia langsung menanyakan ujungnya.',
           'Kamu sudah berbulan-bulan berada di tengah. Hari-harimu berisi layar daftar, ukuran berkas, dan proses peninjauan toko aplikasi. Bagimu, berhasil terbit sudah merupakan gunung. Unduhan terasa seperti puncaknya, padahal dari sudut pandang bibi itu baru pintu masuk.',
@@ -74,7 +76,8 @@ export const points: Point[] = [
           { at: 'Menit 1–3', title: 'Tulis kata-katanya', text: 'Salin persis: “Mereka jadi rajin belajar?” Jangan diterjemahkan ke istilah tim.', tag: 'kata aslinya' },
           { at: 'Menit 3–6', title: 'Tanya balik sedikit', text: '“Menurut Bibi, tandanya anak rajin belajar itu apa?”', mood: 'up' },
           { at: 'Menit 6–10', title: 'Cari jejaknya', text: 'Lihat apakah aplikasimu sudah mencatat latihan yang diselesaikan.', mood: 'up' }) +
-        p('Menit ketiga sering memberi hadiah. Bibi mungkin menjawab, “Kalau besoknya buka lagi tanpa disuruh.” Tanpa satu pun kata teknis, ia baru saja memberimu calon ukuran yang lebih baik daripada unduhan.') },
+        p('Menit ketiga sering memberi hadiah. Bibi mungkin menjawab, “Kalau besoknya buka lagi tanpa disuruh.” Tanpa satu pun kata teknis, ia baru saja memberimu calon ukuran yang lebih baik daripada unduhan.') +
+        p('Kalau setelah dicari ternyata aplikasimu belum mencatat latihan yang selesai, itu juga temuan. Kamu jadi tahu pekerjaan kecil pertama yang perlu dikerjakan besok, dan alasannya bisa kamu jelaskan kepada siapa pun dengan satu kalimat dari ruang tamu.') },
       { id: 'grafik', title: 'Lalu grafiknya diapakan?', body:
         p('Tidak perlu dicopot dengan rasa malu. Tambahkan satu baris di bawahnya dengan pulpen: “Yang sudah menyelesaikan latihan pertama: ___.” Biarkan kosong sampai kamu punya angkanya.',
           'Ruang kosong di samping garis yang menanjak itu bekerja lebih baik daripada pengingat di kalender. Setiap orang yang lewat akan bertanya kenapa belum diisi.',
@@ -118,7 +121,8 @@ export const points: Point[] = [
       { id: 'retak', title: 'Di mana prinsip ini retak', body:
         p('Angka yang dekat dengan hasil juga bisa menipu. Tombol “sudah diminum” dapat ditekan tanpa meminum obatnya, terutama kalau ada anak yang memantau dari jauh. Yang kamu catat tetap sebuah tindakan di layar. Sesekali kamu perlu bertanya langsung.',
           'Ada juga hasil yang terlalu lambat untuk dijadikan pegangan harian. Tekanan darah yang stabil baru terlihat setelah lama, dan dipengaruhi makan, tidur, serta dokter. Aplikasimu tidak pantas mengklaimnya sendirian. Pilih anak tangga yang cukup dekat dengan hasil dan cukup cepat terlihat.',
-          'Terakhir, jumlah kecil mudah bergoyang. Dengan sepuluh pengguna, perbedaan dua orang belum bercerita banyak. Pada tahap itu, menelepon mereka lebih menjelaskan daripada persentase.') },
+          'Terakhir, jumlah kecil mudah bergoyang. Dengan sepuluh pengguna, perbedaan dua orang belum bercerita banyak. Pada tahap itu, menelepon mereka lebih menjelaskan daripada persentase.') +
+        p('Keterbatasan itu tidak membatalkan tangganya. Ia hanya mengingatkan bahwa setiap anak tangga adalah wakil dari kenyataan, dan wakil perlu dicocokkan dengan orang aslinya dari waktu ke waktu.') },
       { id: 'pakai', title: 'Gambar tanggamu', body:
         p('Ambil kertas dan tulis hasil yang kamu inginkan di paling atas, memakai bahasa orang yang memakainya. Tulis “mengunduh” di paling bawah. Isi tiga atau empat anak tangga di antaranya.',
           'Lingkari anak tangga tertinggi yang sudah bisa kamu hitung hari ini. Itu angka terbaik yang kamu punya sekarang. Satu anak tangga di atasnya adalah hal berikutnya yang layak dicatat, tentu dengan memberi tahu penggunanya.',
@@ -148,7 +152,8 @@ export const points: Point[] = [
       { id: 'harga', title: 'Harga yang dibayar', body:
         p('Fitur besar menarik tenaga dari tempat yang sedang paling membutuhkannya. Saat kamu tenggelam di layar tabungan, pesan seperti “kok nama saya muncul dua kali di undian?” menunggu tanpa jawaban. Padahal orang yang baru kenal sedang membentuk kesan, dan jawaban yang cepat ikut menentukannya.',
           'Fitur itu juga menambah hal yang bisa rusak, tepat ketika paling banyak orang yang akan merasakannya. Menu bertambah, layar depan makin penuh, dan orang yang tadinya hanya bingung di satu tempat kini bisa tersesat di dua tempat.',
-          'Kerugian terakhir baru terasa belakangan. Kalau pekan berikutnya pengguna turun, kamu tidak tahu sebabnya. Apakah rombongan itu memang hanya penasaran, atau fitur barunya mengganggu? Dua kejadian besar bercampur di waktu yang sama.') },
+          'Kerugian terakhir baru terasa belakangan. Kalau pekan berikutnya pengguna turun, kamu tidak tahu sebabnya. Apakah rombongan itu memang hanya penasaran, atau fitur barunya mengganggu? Dua kejadian besar bercampur di waktu yang sama.') +
+        p('Ada pula harga untuk rekan setim. Mereka diminta berlari ke arah baru sebelum sempat membereskan yang baru saja diluncurkan, dan utang pekerjaan itu akan ditagih pada waktu yang tidak bisa dipilih.') },
       { id: 'ganti', title: 'Yang lebih layak dilakukan saat ramai', body:
         p('Anggap keramaian sebagai kesempatan belajar yang jarang datang. Biasanya kamu kekurangan orang baru untuk diamati, dan sekarang mereka datang sendiri.') +
         table(['Dorongan', 'Ganti dengan'],
@@ -163,7 +168,8 @@ export const points: Point[] = [
           'Apakah orang yang datang beberapa hari lalu masih memakai aplikasinya hari ini?',
           'Apakah masalah yang dilaporkan pengguna baru sudah ditangani?',
           'Kalau keramaian ini hilang besok, apakah aku tetap ingin membangunnya?') +
-        p('Empat kali “ya” adalah alasan yang bagus untuk mulai. Satu “tidak” pada pertanyaan kedua saja sudah cukup untuk menunda.') },
+        p('Empat kali “ya” adalah alasan yang bagus untuk mulai. Satu “tidak” pada pertanyaan kedua saja sudah cukup untuk menunda.') +
+        p('Pertanyaan keempat menguji dorongan yang lain. Kalau tanpa penonton idenya kehilangan daya tarik, mungkin yang kamu kejar adalah tepuk tangannya. Itu wajar, hanya saja tiga pekan kerja adalah harga yang mahal untuk sebuah tepuk tangan.') },
       { id: 'benar', title: 'Kapan mitos ini benar', body:
         p('Ada keramaian yang memang meminta fitur. Kalau puluhan orang datang karena mengira aplikasimu bisa mengirim pengingat setoran, dan ternyata belum bisa, mereka tersandung pada kekurangan yang nyata. Membangunnya cepat adalah jawaban atas kebutuhan yang mereka bawa sendiri.',
           'Ada pula musim yang tidak bisa digeser. Aplikasi zakat yang belum punya kalkulator menjelang akhir Ramadan kehilangan setahun kalau menunggu.',
@@ -204,10 +210,12 @@ export const points: Point[] = [
           ['180 orang', '27 orang'],
           ['Tautannya menyebar', 'Pos dan aplikasinya bekerja'],
           ['Enak dipajang', 'Bisa ditelepon satu per satu']) +
-        p('Angka 27 dari 180 berarti 15 persen. Jangan langsung menyebutnya buruk. Kamu belum punya pembanding, dan sebagian warga mungkin baru akan menyetor pada jadwal pos berikutnya.') },
+        p('Angka 27 dari 180 berarti 15 persen. Jangan langsung menyebutnya buruk. Kamu belum punya pembanding, dan sebagian warga mungkin baru akan menyetor pada jadwal pos berikutnya.') +
+        p('Tulis kedua angka itu di satu baris bersama tanggalnya. Lakukan lagi pekan berikutnya dengan cara hitung yang sama persis. Mulai baris kedua, kamu bisa bertanya apakah jaraknya menyempit, dan pertanyaan itu jauh lebih berguna daripada menebak apakah 15 persen terdengar bagus.') },
       { id: 'jarak', title: 'Langkah 5: telusuri jaraknya', body:
         p('Sekarang tanyakan apa yang terjadi pada 153 orang lainnya. Mulai dari dugaan yang paling murah diperiksa. Apakah mereka selesai mendaftar? Apakah ada pos di dekat rumah mereka? Apakah jadwal posnya terlihat di aplikasi?',
-          'Telepon lima orang di antaranya. Sangat mungkin kamu mendengar sesuatu yang tidak ada di data, misalnya warga mengira sampahnya akan dijemput. Kalau tiga dari lima berkata begitu, kalimat di layar depan perlu diubah, dan pekerjaannya bisa selesai dalam sehari.') },
+          'Telepon lima orang di antaranya. Sangat mungkin kamu mendengar sesuatu yang tidak ada di data, misalnya warga mengira sampahnya akan dijemput. Kalau tiga dari lima berkata begitu, kalimat di layar depan perlu diubah, dan pekerjaannya bisa selesai dalam sehari.') +
+        p('Kelompokkan alasannya menjadi tiga: belum paham, belum sempat, dan memang tidak butuh. Kelompok pertama tugasmu sepenuhnya. Kelompok kedua mungkin tertolong oleh pengingat jadwal pos. Kelompok ketiga boleh dilepas dengan tenang, dan mereka sebaiknya tidak membuatmu mengubah aplikasinya.') },
       { id: 'salin', title: 'Periksa pilihanmu', body:
         checks('Peristiwa yang layak dipakai',
           'Bisa ditunjuk saat terjadi di dunia nyata',
@@ -229,7 +237,8 @@ export const points: Point[] = [
       { id: 'cari', title: 'Temukan pertanyaannya', body:
         p('Coba ingat satu pertanyaan sederhana tentang pekerjaanmu yang datang dari orang di luar bidangmu. Mungkin dari orang tua saat makan malam, dari pasangan yang mendengar kamu mengeluh, atau dari sopir yang menemanimu dalam macet.',
           'Cirinya: kalimatnya pendek, tidak memakai istilah, dan kamu butuh beberapa detik sebelum menjawab. Bisa jadi jawabanmu waktu itu panjang sekali. Jawaban yang memanjang juga bentuk terdiam, hanya suaranya lebih ramai.',
-          'Tulis pertanyaannya persis seperti yang kamu ingat. Kalau ada beberapa, pilih yang masih mengganjal.') },
+          'Tulis pertanyaannya persis seperti yang kamu ingat. Kalau ada beberapa, pilih yang masih mengganjal.') +
+        p('Kalau tidak ada yang muncul, mungkin sudah lama kamu tidak menceritakan pekerjaanmu kepada orang luar. Itu juga jawaban, dan mudah diperbaiki malam ini saat makan.') },
       { id: 'tunjuk', title: 'Ke mana pertanyaan itu menunjuk?', body:
         p('Pertanyaan polos biasanya mengenai salah satu dari empat tempat. Cocokkan milikmu.') +
         table(['Bunyinya mirip', 'Tempat yang disentuh'],
@@ -245,7 +254,8 @@ export const points: Point[] = [
           b('Kamu tertawa lalu mengganti topik.') + ' Pertanyaannya terasa terlalu dekat, dan kamu butuh waktu.',
           b('Kamu berkata “ya memang diminta begitu”.') + ' Alasannya kamu titipkan kepada orang lain, bisa jadi sudah sejak awal proyek.',
           b('Kamu berkata “belum tahu”.') + ' Kamu memilih jujur. Lihat apakah setelah itu kamu benar-benar mencari tahu.') +
-        p('Jawaban mana pun yang muncul tidak menentukan mutu dirimu. Ia hanya memperlihatkan pintu mana yang biasa kamu pakai untuk keluar dari percakapan.') },
+        p('Jawaban mana pun yang muncul tidak menentukan mutu dirimu. Ia hanya memperlihatkan pintu mana yang biasa kamu pakai untuk keluar dari percakapan.') +
+        p('Coba tebak juga apa yang sebenarnya ingin diketahui penanyanya. Orang tua yang bertanya “itu laku nggak?” bisa jadi sedang menanyakan apakah kamu baik-baik saja. Pertanyaan yang terdengar seperti urusan produk kadang membawa kekhawatiran yang lebih dekat.') },
       { id: 'kenapa', title: 'Kenapa tim jarang menanyakannya', body:
         p('Rekan kerjamu mungkin pernah memikirkan hal yang sama. Mereka tidak mengucapkannya karena beberapa sebab yang bisa dimaklumi. Proyeknya sudah berjalan, anggarannya sudah keluar, dan mempertanyakan dasar terasa seperti menyalahkan seseorang. Ada juga yang mengira semua orang lain sudah tahu jawabannya.',
           'Orang luar tidak menanggung beban itu. Ia tidak ikut rapat, tidak tahu siapa yang mengusulkan, dan tidak akan kehilangan apa pun kalau terdengar bodoh. Posisi seperti itu langka di kantor, jadi sayang kalau suaranya dibuang.') +

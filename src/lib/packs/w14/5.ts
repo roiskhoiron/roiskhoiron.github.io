@@ -19,7 +19,8 @@ export const points: Point[] = [
           { name: 'Harapan', does: 'Apa yang seharusnya terjadi menurut pelapor.', without: 'kamu bisa memperbaiki hal yang keliru.' },
           { name: 'Kejadian', does: 'Apa yang ditekan dan apa yang muncul.', without: 'kamu tidak tahu harus mengulang apa.' },
           { name: 'Keadaan', does: 'Versi, tipe HP, bahasa, zona waktu, format jam, ukuran huruf.', without: 'kamu mengulang di keadaan yang berbeda.' }) +
-        p('Letakkan tombolnya di tempat orang mengalami masalah. Kalau pelapor harus keluar ke menu Profil, lalu Bantuan, lalu Hubungi Kami, banyak yang menyerah di tengah jalan dan memilih mengirim tangkapan layar lewat obrolan.') },
+        p('Letakkan tombolnya di tempat orang mengalami masalah. Kalau pelapor harus keluar ke menu Profil, lalu Bantuan, lalu Hubungi Kami, banyak yang menyerah di tengah jalan dan memilih mengirim tangkapan layar lewat obrolan.') +
+        p('Setelah laporan terkirim, beri tanda terima. Nomor laporan dan satu kalimat “kami baca dalam satu hari kerja” sudah cukup, asalkan benar. Tanpa itu, pelapor akan mengirim hal yang sama lewat jalur lain, dan kamu menerima dua laporan yang tidak saling mengenal.') },
       { id: 'menahan', title: 'Bagian yang sengaja tidak diambil', body:
         p('Begitu pintunya terbuka, daftarnya cenderung memanjang. Lokasi, nomor telepon, aplikasi lain yang terpasang. Semua terasa mungkin berguna suatu hari nanti.',
           'Ukur dengan satu pertanyaan: ' + b('bug seperti apa yang bisa dijelaskan oleh keterangan ini?') + ' Format jam lolos karena kamu baru saja mengalaminya. Ukuran huruf lolos karena bisa memotong tombol. Daftar aplikasi lain tidak lolos, sebab untuk absen yang ditolak ia tidak menjelaskan apa pun dan justru membuka kehidupan pribadi karyawan.',
@@ -64,7 +65,8 @@ export const points: Point[] = [
           'Isinya menunjuk ke orang, sedangkan yang rusak adalah tombol.',
           'Kamu berharap pelapor tidak terlalu memperhatikannya.',
           'Tidak ada bug lama yang bisa kamu sebut sebagai contoh kegunaannya.') +
-        p('Tanda keempat paling jujur. Kalau sebuah baris hanya nyaman selama tidak dibaca pemiliknya, kamu sudah tahu jawabannya.') },
+        p('Tanda keempat paling jujur. Kalau sebuah baris hanya nyaman selama tidak dibaca pemiliknya, kamu sudah tahu jawabannya.') +
+        p('Tanda-tanda ini juga berguna saat meninjau kode rekan. Daripada menulis “ini melanggar privasi”, tanyakan bug apa yang pernah dijelaskan oleh baris tersebut. Pertanyaannya konkret, dan jawabannya bisa dibahas tanpa ada yang merasa dituduh.') },
       { id: 'sepuluh', title: 'Sepuluh menit untuk menyelesaikannya', body:
         p('Jangan biarkan daftarnya menggantung sampai ada yang menggabungkan kodenya. Selesaikan sekarang dengan urutan ini:') +
         ol(b('Dua menit: tulis bug di samping setiap baris.') + ' Satu contoh nyata atau yang jelas mungkin terjadi. Baris tanpa contoh diberi tanda tanya.',
@@ -80,7 +82,8 @@ export const points: Point[] = [
         p('Perhatikan nomor telepon. Akun pelanggan mungkin sudah memilikinya, jadi menyalinnya ke setiap laporan hanya menambah tempat yang harus kamu jaga.') },
       { id: 'terlanjur', title: 'Kalau barisnya sudah telanjur dirilis', body:
         p('Hentikan pengumpulannya lebih dulu, lalu urus yang sudah tersimpan. Hapus data yang tidak diperlukan, termasuk salinannya di tempat lain seperti lembar kerja atau kanal obrolan tim. Ajak penanggung jawab data atau hukum bila organisasimu punya, karena mungkin ada kewajiban yang perlu diperiksa.',
-          'Setelah itu tulis satu kalimat di catatan proyek: kenapa kolom ini dihapus. Tanpa catatan, seseorang dengan niat baik akan menambahkannya lagi beberapa bulan kemudian.') },
+          'Setelah itu tulis satu kalimat di catatan proyek: kenapa kolom ini dihapus. Tanpa catatan, seseorang dengan niat baik akan menambahkannya lagi beberapa bulan kemudian.') +
+        p('Pertimbangkan pula memberi tahu pengguna dengan singkat. Kalimat “versi baru mengirim lebih sedikit keterangan saat kamu melapor” enak dibaca, dan menunjukkan bahwa kamu meninjau ulang pilihanmu sendiri.') },
       { id: 'wajar', title: 'Tidak semua keraguan harus berakhir dengan mencoret', body:
         p('Aplikasi navigasi yang salah menunjukkan posisi memang mungkin membutuhkan lokasi. Bedanya terletak pada cara meminta: ditanyakan saat melapor, dijelaskan gunanya, dan bisa ditolak tanpa kehilangan kesempatan melapor.',
           'Kalau rekanmu tetap ingin menambah satu baris yang kamu ragukan, ajak ia membaca daftar itu dari sudut pelanggan. Biasanya perdebatannya cepat selesai, karena yang dibicarakan sudah berupa orang yang konkret.',
@@ -105,7 +108,8 @@ export const points: Point[] = [
       { id: 'kenapa', title: 'Kenapa menyuruh orang mencari versi itu merugikan', body:
         p('Bayangkan calon penumpang kereta yang pembayarannya berhasil tetapi tiketnya tidak muncul. Ia cemas dan sedang berdiri di stasiun. Formulirmu meminta versi sistem operasi, tipe perangkat, dan nomor build.',
           'Ia harus keluar dari aplikasi, membuka Setelan, menebak menu mana yang benar, lalu mengingat angka sambil kembali. Tiga hal bisa terjadi. Ia menyerah, ia menulis asal, atau ia menulis angka yang benar dari menu yang salah, misalnya versi tampilan pabrikan yang disangka versi Android.',
-          'Yang terakhir paling mahal. Kolom kosong membuatmu bertanya lagi, sedangkan kolom yang terisi keliru membuatmu mencari di arah yang salah dengan penuh keyakinan.') },
+          'Yang terakhir paling mahal. Kolom kosong membuatmu bertanya lagi, sedangkan kolom yang terisi keliru membuatmu mencari di arah yang salah dengan penuh keyakinan.') +
+        p('Ada pula biaya yang tidak tercatat: orang yang gagal mengisi formulir jarang memberi tahu bahwa formulirnya sulit. Kamu hanya melihat jumlah laporan sedikit, lalu menyimpulkan aplikasinya baik-baik saja.') },
       { id: 'otomatis', title: 'Keuntungan yang tidak langsung kelihatan', body:
         p('Keterangan yang diisi mesin selalu ditulis dengan bentuk yang sama. Kamu bisa mengelompokkan laporan dan melihat pola: semua keluhan tiket hilang pekan itu datang dari versi 5.2, atau hanya dari HP berzona waktu Indonesia Timur.',
           'Dengan isian bebas, pola yang sama tersembunyi di antara “terbaru”, “5.2”, “v5”, dan “tidak tahu”. Jumlah laporannya sama, tetapi yang satu bisa dihitung dan yang lain harus dibaca satu per satu.',
@@ -147,7 +151,8 @@ export const points: Point[] = [
           ['Penjelasan ke pengguna', 3, 'Harus ditulis di kebijakan dan bisa ditanyakan.'],
           ['Kebisingan saat mencari bug', 4, 'Petunjuk tenggelam di antara puluhan baris.'],
           ['Akibat kalau bocor', 5, 'Data yang tidak kamu simpan tidak bisa bocor.']) +
-        p('Baris ketiga sering luput. Bayangkan laporan “saldo tidak muncul” dengan enam puluh kolom di bawahnya. Matamu akan mencari yang aneh, dan di antara enam puluh kolom selalu ada yang tampak aneh. Kamu lalu menghabiskan sore mengejar nama operator seluler, padahal penyebabnya bahasa HP.') },
+        p('Baris ketiga sering luput. Bayangkan laporan “saldo tidak muncul” dengan enam puluh kolom di bawahnya. Matamu akan mencari yang aneh, dan di antara enam puluh kolom selalu ada yang tampak aneh. Kamu lalu menghabiskan sore mengejar nama operator seluler, padahal penyebabnya bahasa HP.') +
+        p('Ada satu beban lagi yang muncul saat tim bertambah. Orang baru melihat enam puluh kolom dan menganggap semuanya penting, karena tentu ada alasannya. Ia menjaga semuanya dengan hati-hati, termasuk yang tidak pernah kamu lihat lagi sejak hari pertama.') },
       { id: 'orang', title: 'Data itu milik seseorang', body:
         p('Kontak di HP seorang pengguna berisi nama orang lain yang tidak pernah memasang aplikasimu. Lokasinya bisa menunjukkan rumah dan tempat ia berobat. Untuk mencari tahu kenapa satu tombol gagal, dua hal itu hampir tidak pernah dibutuhkan.',
           'Ada pula sisi hukumnya. Undang-Undang Pelindungan Data Pribadi di Indonesia menuntut pengumpulan data yang terbatas, spesifik, dan jelas tujuannya. “Siapa tahu berguna” sulit dijelaskan sebagai tujuan. Untuk kepastian pada kasusmu, tanyakan kepada orang yang memang mengurus bidang itu.',
@@ -186,11 +191,13 @@ export const points: Point[] = [
           ['5. Zona waktu', 'Jadwal bergeser satu dua jam'],
           ['6. Format jam', 'Teks waktu yang ditolak atau melebar'],
           ['7. Ukuran huruf', 'Tombol dan kolom yang terpotong']) +
-        p('Pada jadwal bimbel tadi, baris keenam dan ketujuh sudah menarik perhatian. Format 12 jam membutuhkan ruang lebih lebar, dan huruf besar memperparahnya.') },
+        p('Pada jadwal bimbel tadi, baris keenam dan ketujuh sudah menarik perhatian. Format 12 jam membutuhkan ruang lebih lebar, dan huruf besar memperparahnya.') +
+        p('Tujuh baris ini adalah titik awal. Kalau aplikasimu bergantung pada kamera, lokasi, atau notifikasi, status izinnya layak menjadi baris kedelapan. Kalau aplikasimu tidak pernah menampilkan waktu, format jam boleh kamu lepas. Sesuaikan dengan bug yang mungkin terjadi di tempatmu.') },
       { id: 'ambil', title: 'Langkah 2: ambil dari sumber yang tepat', body:
         p('Di Android, format jam bisa dibaca lewat ' + c('DateFormat.is24HourFormat(context)') + ' dan ukuran huruf lewat ' + c('fontScale') + ' pada konfigurasi aplikasi. Bahasa dan zona waktu tersedia dari ' + c('Locale') + ' dan ' + c('TimeZone') + '. Kerangka kerja lintas platform umumnya punya padanannya.',
           'Di web, kemampuannya lebih terbatas. ' + c('navigator.language') + ' memberi bahasa peramban, dan ' + c('Intl.DateTimeFormat().resolvedOptions().timeZone') + ' memberi nama zona waktu. Setelan 12 atau 24 jam milik sistem operasi belum tentu terbaca, dan versi sistemnya sering disamarkan. Lebih baik menulis “tidak diketahui” daripada menebak.',
-          'Ambil nilainya saat tombol lapor ditekan. Setelan bisa berubah sejak aplikasi dibuka.') },
+          'Ambil nilainya saat tombol lapor ditekan. Setelan bisa berubah sejak aplikasi dibuka.') +
+        p('Kumpulkan pengambilannya dalam satu fungsi, lalu pakai fungsi yang sama untuk layar pratinjau dan untuk pengiriman. Dengan begitu yang dibaca pelapor dijamin sama dengan yang terkirim. Kalau suatu hari ada kolom baru, keduanya berubah bersama.') },
       { id: 'tampilkan', title: 'Langkah 3: tampilkan, lalu minta persetujuan', body:
         screens('Alur tiga layar', 'Layar kedua adalah kuncinya: pelapor membaca apa yang ikut dikirim.',
           { name: 'Cerita', state: 'empty', text: 'Apa yang terjadi?', button: 'Lanjut' },
@@ -224,7 +231,8 @@ export const points: Point[] = [
     sections: [
       { id: 'kumpulkan', title: 'Siapkan bahannya', body:
         p('Refleksi ini lebih jujur kalau memakai bukti. Ambil lima percakapan bug yang sudah selesai, misalnya dari kanal bantuan sistem akademik kampus: mahasiswa gagal mengisi rencana studi, dosen tidak bisa mengunggah nilai, dan seterusnya.',
-          'Pada tiap percakapan, tandai dua titik. Titik pertama saat laporan masuk. Titik kedua saat kamu menerima keterangan yang akhirnya membuat penyebabnya jelas. Jarak di antara keduanya adalah wilayah yang akan kita periksa.') },
+          'Pada tiap percakapan, tandai dua titik. Titik pertama saat laporan masuk. Titik kedua saat kamu menerima keterangan yang akhirnya membuat penyebabnya jelas. Jarak di antara keduanya adalah wilayah yang akan kita periksa.') +
+        p('Kalau semua percakapanmu terjadi secara lisan, pakai ingatan dan akui bahwa bahannya lemah. Mulai sekarang, salin percakapan bug berikutnya ke satu catatan supaya refleksi ini bisa diulang dengan bahan yang lebih kuat.') },
       { id: 'berapa', title: 'Berapa kali kamu bertanya balik?', body:
         ul(b('Nol atau satu kali.') + ' Laporannya sudah baik, atau bugnya memang mudah. Pastikan kamu tidak langsung menutup laporan yang kurang jelas.',
           b('Dua sampai tiga kali.') + ' Lihat apakah pertanyaannya bisa digabung menjadi satu pesan.',
@@ -238,7 +246,8 @@ export const points: Point[] = [
           ['Langkah sebelumnya', 'Pertanyaanmu terlalu umum', 'Formulir, dengan contoh'],
           ['Yang diharapkan', 'Bug tercampur dengan permintaan fitur', 'Formulir'],
           ['Setelan HP', 'Kamu menganggap semua HP sama', 'Aplikasi']) +
-        p('Baris keempat sering mengejutkan. Seorang dosen melapor “nilai tidak tersimpan”, padahal nilainya tersimpan sebagai draf dan ia mengira akan langsung tampil bagi mahasiswa. Sistemnya bekerja sesuai rancangan, dan rancangannya yang membingungkan.') },
+        p('Baris keempat sering mengejutkan. Seorang dosen melapor “nilai tidak tersimpan”, padahal nilainya tersimpan sebagai draf dan ia mengira akan langsung tampil bagi mahasiswa. Sistemnya bekerja sesuai rancangan, dan rancangannya yang membingungkan.') +
+        p('Perhatikan juga keterangan yang selalu kamu minta tetapi tidak pernah kamu pakai. Itu kebalikan dari masalah tadi, dan sama melelahkannya bagi pelapor. Menghapus satu pertanyaan bisa sama berharganya dengan menambahkan satu.') },
       { id: 'kunci', title: 'Kapan satu keterangan kecil menjadi kunci?', body:
         p('Ingat satu kasus ketika semuanya buntu sampai seseorang menyebut hal sepele. “Oh iya, saya bukanya dari HP istri saya.” “Saya memang lagi di luar kota.” Tulis kasus itu dalam dua kalimat.') +
         chat('Keterangan yang hampir tidak disebut', 'Kuncinya datang di pesan terakhir, dan pengirimnya mengira itu tidak penting.',
