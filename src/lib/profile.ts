@@ -35,10 +35,11 @@ export const stats = [
  *  the first mission leads. Keep the three yellow Brighton icons apart when you reorder. `before` comes from Khoiron, told without blaming anyone or exposing internal data.
  *  `part` is Khoiron's own work: leave it out until it is confirmed, never guess it. Facts and numbers come from the public store pages
  *  (checked December 2026); `by` is the company that publishes the app;
+ *  `aiAssisted` marks apps Khoiron says were built with AI assistance (shown as "Engineered with AI", not "AI engineer": that is a job title for building AI systems); no flag means nothing is claimed either way.
  *  `icon` is its real store icon in public/apps/, owned by that company. */
-export type Product = { name: string; kind: string; by: string; need?: string; before?: string; now?: string; part?: string; text: string; proof: [string, string][]; note?: string; links: [string, string][]; icon: string };
+export type Product = { name: string; kind: string; by: string; need?: string; before?: string; now?: string; part?: string; aiAssisted?: boolean; text: string; proof: [string, string][]; note?: string; links: [string, string][]; icon: string };
 export const products: Product[] = [
-  { name: 'Brighton Chat', kind: 'Messaging', by: 'Brighton', icon: 'brighton-chat',
+  { name: 'Brighton Chat', kind: 'Messaging', by: 'Brighton', icon: 'brighton-chat', aiAssisted: true,
     need: "Give Brighton's property agents their own place to talk.",
     before: "Agents shared property details and arranged co-listings on WhatsApp, outside the company's own systems.",
     now: "They message across levels and units, share listings from Brighton Real Estate and swap tips, with encryption and role-based access.",
@@ -70,8 +71,8 @@ export const products: Product[] = [
     text: 'The internal app for HR and finance at Brighton.',
     proof: [['500+', 'downloads']], note: 'Google Play, Dec 2026',
     links: [['Google Play', 'https://play.google.com/store/apps/details?id=com.brighton.staff'], ['App Store', 'https://apps.apple.com/id/app/bright-staff/id1603758703']] },
-  { name: 'Torcons Notes', kind: 'AI notes', by: 'Torcons AI', icon: 'torcons',
-    text: 'Notes inside Torcons. Save and organise them, and AI sums up the key points.',
+  { name: 'Torcons Notes', kind: 'AI notes', by: 'Torcons AI', icon: 'torcons', aiAssisted: true,
+    text: 'A notes app connected to Torcons Chat. Save and organise notes, and AI sums up the key points.',
     proof: [], note: 'Part of Torcons', links: [['Website', 'https://torcons.ai/id/']] },
   { name: 'AI Care', kind: 'Health', by: 'PT Atmatech Global Informatika', icon: 'ai-care',
     part: "Mobile architecture, plus the backend systems and APIs behind the app.",

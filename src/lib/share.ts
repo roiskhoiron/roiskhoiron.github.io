@@ -51,11 +51,14 @@ export async function copy(text: string) {
 }
 
 // ── branded posting ──
-export type Platform = 'linkedin' | 'igstory' | 'fbstory' | 'threads' | 'x';
-export const platforms: { id: Platform; label: string; format: 'story' | 'post' | 'card'; limit?: number }[] = [
+export type Platform = 'linkedin' | 'igstory' | 'fbpost' | 'fbstory' | 'fbreels' | 'tiktok' | 'threads' | 'x';
+export const platforms: { id: Platform; label: string; format: 'story' | 'post' | 'card' | 'video'; limit?: number }[] = [
   { id: 'linkedin', label: 'LinkedIn', format: 'card', limit: 3000 },
   { id: 'igstory', label: 'IG Story', format: 'story' },
+  { id: 'fbpost', label: 'FB Post', format: 'post' },
   { id: 'fbstory', label: 'FB Story', format: 'story' },
+  { id: 'fbreels', label: 'FB Reels', format: 'video' },
+  { id: 'tiktok', label: 'TikTok', format: 'video', limit: 2200 },
   { id: 'threads', label: 'Threads', format: 'card', limit: 500 },
   { id: 'x', label: 'X', format: 'card', limit: 280 }
 ];
@@ -66,6 +69,12 @@ export const hashtags = (it: ShareItem, n: number) => [...new Set([...(it.tags ?
 /** A starting caption per platform; the reader edits it before posting. */
 export function caption(it: ShareItem, p: Platform) {
   const url = shareUrl(it);
+  if (p === 'fbpost' || p === 'fbreels' || p === 'tiktok') {
+    const head = it.quote ? `“${it.quote}”\n\nDari "${it.title}"` : it.block ? `${it.blockTitle || it.title}\n\nDari "${it.title}"` : `${it.title}\n\n${it.text}`;
+    // links in a TikTok caption can't be tapped: give an address short enough to type
+    const more = p === 'tiktok' ? `Selengkapnya di ${location.host}` : `Selengkapnya: ${url}`;
+    return `${head}\n\n${more}\n\n${hashtags(it, 3)}`;
+  }
   if (it.block) {
     const t = it.blockTitle || it.title;
     // code in an image can't be copied: point to the article, where it can
@@ -104,5 +113,9 @@ export function postUrl(it: ShareItem, p: Platform, text: string) {
   if (p === 'linkedin') return `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(shareUrl(it))}`;
   if (p === 'threads') return `https://www.threads.net/intent/post?text=${t}`;
   if (p === 'x') return `https://twitter.com/intent/tweet?text=${t}`;
+  // these take no text or file from a link: the caption is copied and the file downloaded first
+  if (p === 'fbpost') return 'https://www.facebook.com/';
+  if (p === 'fbreels') return 'https://www.facebook.com/reels/create';
+  if (p === 'tiktok') return 'https://www.tiktok.com/upload';
   return '';
 }

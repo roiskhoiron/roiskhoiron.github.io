@@ -26,14 +26,15 @@ export const LAYOUTS: { id: Layout; label: string }[] = [
 
 const DISPLAY = '"Anybody Variable", "Anybody", system-ui, sans-serif';
 const TEXT = '"Onest Variable", "Onest", system-ui, sans-serif';
-const display = (s: number) => `800 ${s}px ${DISPLAY}`;
-const bold = (s: number) => `700 ${s}px ${TEXT}`;
-const regular = (s: number) => `400 ${s}px ${TEXT}`;
+export const display = (s: number) => `800 ${s}px ${DISPLAY}`;
+export const bold = (s: number) => `700 ${s}px ${TEXT}`;
+export const regular = (s: number) => `400 ${s}px ${TEXT}`;
 
 let avatar: Promise<HTMLImageElement> | null = null;
-const loadAvatar = () => (avatar ??= new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = avatarUrl; }));
+export const loadAvatar = () => (avatar ??= new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = avatarUrl; }));
 
-type Ctx = CanvasRenderingContext2D;
+export type Ctx = CanvasRenderingContext2D;
+export const loadFonts = () => Promise.all([document.fonts.load(display(80)), document.fonts.load(bold(40)), document.fonts.load(regular(40))]).catch(() => {});
 type Box = { x: number; y: number; w: number; h: number };
 
 /** Greedy word wrap. Returns lines; a single word wider than `width` stays on its own line. */
@@ -49,7 +50,7 @@ function wrap(ctx: Ctx, text: string, width: number) {
   return out;
 }
 /** Wraps into at most `max` lines, ending the last with "…" when text is cut. */
-function clamp(ctx: Ctx, text: string, width: number, max: number) {
+export function clamp(ctx: Ctx, text: string, width: number, max: number) {
   const all = wrap(ctx, text, width);
   if (all.length <= max) return all;
   const kept = all.slice(0, max);
@@ -59,7 +60,7 @@ function clamp(ctx: Ctx, text: string, width: number, max: number) {
   return kept;
 }
 /** The largest size (from `max` down to `min`) at which `text` fits the box; at `min` it is clamped. */
-function fit(ctx: Ctx, text: string, font: (s: number) => string, w: number, h: number, max: number, min: number, lh: number) {
+export function fit(ctx: Ctx, text: string, font: (s: number) => string, w: number, h: number, max: number, min: number, lh: number) {
   for (let s = Math.round(max); s >= min; s -= 2) {
     ctx.font = font(s);
     const ls = wrap(ctx, text, w);
@@ -75,7 +76,7 @@ function fit(ctx: Ctx, text: string, font: (s: number) => string, w: number, h: 
   });
   return { size: min, lines: ls };
 }
-function drawLines(ctx: Ctx, ls: string[], x: number, y: number, size: number, lh: number) {
+export function drawLines(ctx: Ctx, ls: string[], x: number, y: number, size: number, lh: number) {
   ctx.textBaseline = 'alphabetic';
   ls.forEach((l, i) => ctx.fillText(l, x, y + size * 0.9 + i * size * lh));
   return y + ls.length * size * lh;
@@ -105,7 +106,7 @@ function fitWidth(ctx: Ctx, t: string, w: number) {
   while (t.length > 1 && ctx.measureText(t + '…').width > w) t = t.slice(0, -1);
   return t.trimEnd() + '…';
 }
-function pill(ctx: Ctx, x: number, y: number, label: string, size: number, fill: string, stroke: string, ink: string, rot = 0, maxW = Infinity) {
+export function pill(ctx: Ctx, x: number, y: number, label: string, size: number, fill: string, stroke: string, ink: string, rot = 0, maxW = Infinity) {
   ctx.save();
   ctx.font = bold(size);
   label = fitWidth(ctx, label, maxW - size * 1.6);
@@ -117,11 +118,14 @@ function pill(ctx: Ctx, x: number, y: number, label: string, size: number, fill:
   ctx.restore();
   return { w, h };
 }
-function blob(ctx: Ctx, x: number, y: number, r: number, color: string, alpha: number) {
+export function blob(ctx: Ctx, x: number, y: number, r: number, color: string, alpha: number) {
   ctx.save(); ctx.globalAlpha = alpha; ctx.fillStyle = color; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill(); ctx.restore();
 }
 async function author(ctx: Ctx, x: number, y: number, size: number, color: string, sub: string) {
-  const img = await loadAvatar().catch(() => null);
+  drawAuthor(ctx, await loadAvatar().catch(() => null), x, y, size, color, sub);
+}
+export function drawAuthor(ctx: Ctx, img: HTMLImageElement | null, x: number, y: number, size: number, color: string, sub: string) {
+  const alpha = ctx.globalAlpha;
   ctx.save();
   ctx.beginPath(); ctx.arc(x + size / 2, y + size / 2, size / 2, 0, Math.PI * 2); ctx.closePath();
   ctx.lineWidth = size / 18; ctx.strokeStyle = color; ctx.stroke(); ctx.clip();
@@ -129,7 +133,7 @@ async function author(ctx: Ctx, x: number, y: number, size: number, color: strin
   ctx.restore();
   ctx.fillStyle = color; ctx.textBaseline = 'alphabetic';
   ctx.font = bold(size * 0.4); ctx.fillText('Khoiron Rois', x + size * 1.25, y + size * 0.45);
-  ctx.globalAlpha = 0.8; ctx.font = regular(size * 0.3); ctx.fillText(sub, x + size * 1.25, y + size * 0.85); ctx.globalAlpha = 1;
+  ctx.globalAlpha = alpha * 0.8; ctx.font = regular(size * 0.3); ctx.fillText(sub, x + size * 1.25, y + size * 0.85); ctx.globalAlpha = alpha;
 }
 
 /**
@@ -149,7 +153,7 @@ function frame(format: Format) {
 }
 
 export async function render(it: PosterItem, p: Palette, format: Format, layout: Layout = 'kartu'): Promise<HTMLCanvasElement> {
-  await Promise.all([document.fonts.load(display(80)), document.fonts.load(bold(40)), document.fonts.load(regular(40))]).catch(() => {});
+  await loadFonts();
   const F = frame(format);
   const { W, H, s, area: A } = F;
   const cv = document.createElement('canvas'); cv.width = W; cv.height = H;

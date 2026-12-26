@@ -9,7 +9,8 @@
     <li class="work w{i}" class:story={p.before} id="work-{i}" tabindex="-1">
       <div class="work-art"><img src="/apps/{p.icon}.webp" alt="" width="384" height="384" loading="lazy" decoding="async" /><span class="label">{p.need ? `Mission ${i + 1}/${missions.length}` : p.kind}</span></div>
       <div class="work-body">
-        <h3 class="work-name">{#if p.need}<small>{p.name}<span class="sr">:</span></small> {p.need}{:else}{p.name}{/if}</h3>
+        <div class="work-head"><h3 class="work-name">{#if p.need}<small>{p.name}<span class="sr">:</span></small> {p.need}{:else}{p.name}{/if}</h3>
+          {#if p.aiAssisted}<p class="work-flag"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z" /></svg>Engineered with AI</p>{/if}</div>
         <dl class="steps">
           {#if p.before}<div><dt>Before</dt><dd>{p.before}</dd></div>{/if}
           {#if p.need}<div><dt>{p.before ? 'Now' : 'What people can do now'}</dt><dd>{p.now}</dd></div>{:else}<div><dt>What it does</dt><dd>{p.text}</dd></div>{/if}
@@ -36,6 +37,7 @@
   .work-body { display: grid; grid-template-rows: auto 1fr auto; gap: var(--space-4); padding: var(--space-5); }
   .work-name { font-family: var(--display); font-weight: 800; font-size: var(--text-h3); line-height: 1.15; }
   .work-name small { display: block; margin-bottom: var(--space-2); font-family: var(--sans); font-size: var(--text-small); font-weight: 700; color: var(--soft); }
+  .work-flag { display: inline-flex; align-items: center; gap: var(--space-2); margin-top: var(--space-3); padding: var(--space-1) var(--space-3); border: var(--border-base) solid var(--ink); border-radius: var(--radius-pill); background: var(--a2); color: var(--ink); font-size: var(--text-small); font-weight: 700; }
   .steps { display: grid; gap: var(--space-4); align-content: start; }
   .steps dt { margin-bottom: var(--space-1); font-size: var(--text-small); font-weight: 700; color: var(--soft); }
   .steps dd { line-height: 1.5; }

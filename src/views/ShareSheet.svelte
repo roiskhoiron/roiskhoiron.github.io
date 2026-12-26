@@ -28,7 +28,7 @@
     if (!it) return;
     if (e.key === 'Escape') { e.preventDefault(); close(); }
     if (e.key === 'Tab') { // keep focus inside the sheet
-      const f = [...panel.querySelectorAll<HTMLElement>('a, button')];
+      const f = [...panel.querySelectorAll<HTMLElement>('a, button:not(:disabled), textarea')];
       const i = f.indexOf(document.activeElement as HTMLElement);
       if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); }
       else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); }
@@ -77,7 +77,7 @@
         {/each}
       </div>
       <div class="sh-more">
-        <button class="sh-studio-cta" on:click={() => (tab = 'studio')}>Buat postingan LinkedIn, Story, Threads, X →</button>
+        <button class="sh-studio-cta" on:click={() => (tab = 'studio')}>Buat postingan, story, atau video →</button>
         {#if canNativeShare()}<button class="sh-native" on:click={() => it && nativeShare(it)}>Aplikasi lain…</button>{/if}
       </div>
       {/if}
