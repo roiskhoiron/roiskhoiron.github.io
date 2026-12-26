@@ -12,7 +12,8 @@ export const points: Point[] = [
       { id: 'tiga-minggu', title: 'Satu kalimat, tiga minggu', body:
         p('Sebuah apotek ingin potongan harga untuk pasien langganan berlaku juga ketika mereka memesan lewat telepon. Permintaannya muat dalam satu pesan. Kamu yang mengerjakannya, dan pekerjaan itu baru selesai tiga minggu kemudian.',
           'Penyebabnya mudah kamu sebutkan. Harga dihitung di empat tempat: halaman kasir, pesanan daring, cetak ulang struk, dan laporan bulanan. Mengubah satu berarti mengejar tiga lainnya. Nama kolomnya campuran dua bahasa. Setelah satu bagian dibetulkan, halaman yang tidak ada hubungannya ikut rusak.',
-          'Di rapat berikutnya kamu berkata, “Kita mulai dari nol saja.” Rekan di sebelahmu mengangguk cepat, seperti orang yang akhirnya diizinkan mengatakan hal yang sama. Pemilik apotek tidak ikut mengangguk.') },
+          'Di rapat berikutnya kamu berkata, “Kita mulai dari nol saja.” Rekan di sebelahmu mengangguk cepat, seperti orang yang akhirnya diizinkan mengatakan hal yang sama. Pemilik apotek tidak ikut mengangguk.',
+          'Perbedaan reaksi itu wajar. Kamu dan rekanmu baru saja merasakan sakitnya. Pemilik apotek mendengar bahwa alat yang dipakai pegawainya setiap hari akan diganti seluruhnya, karena satu potongan harga.') },
       { id: 'isi', title: 'Tiga hal di dalam satu usul', body:
         p('Kalimat itu terdengar seperti satu keputusan teknis. Kalau dibuka, isinya campuran dari hal yang sangat berbeda mutunya.') +
         anatomy('Membongkar satu kalimat usul', 'Potongan pertama adalah pengalaman. Dua potongan lainnya masih dugaan.',
@@ -36,7 +37,7 @@ export const points: Point[] = [
       { id: 'sakit', title: 'Cari tempat sakitnya dulu', body:
         p('Kembali ke tiga minggu tadi. Hampir semua waktunya habis di hitungan harga yang tersebar. Halaman stok tidak menyulitkanmu. Cetak label tidak menyulitkanmu. Daftar pasien malah belum pernah kamu buka.',
           'Jadi keluhan yang jujur berbunyi: “Harga dihitung di empat tempat, dan setiap perubahan harga jadi mahal.” Kalimat ini lebih sempit, bisa diperiksa, dan memberi pilihan obat yang jauh lebih kecil daripada mengganti seluruh aplikasi.',
-          'Pemilik usaha juga lebih mudah menilainya. Ia tidak paham kerangka kerja apa yang usang, tetapi ia paham bahwa empat tempat menghitung harga bisa menghasilkan empat angka berbeda.') },
+          'Pemilik usaha juga lebih mudah menilainya. Ia tidak paham kerangka kerja apa yang usang, tetapi ia paham bahwa empat tempat menghitung harga bisa menghasilkan empat angka berbeda. Mungkin ia malah punya ceritanya: pasien yang pernah protes karena angka di struk tidak sama dengan yang disebut lewat telepon.') },
       { id: 'boleh', title: 'Usulnya tetap boleh diajukan', body:
         p('Semua ini tidak berarti kamu harus diam dan bertahan. Rasa lelahmu adalah data yang berharga, karena orang di luar kode tidak bisa merasakannya. Kalau dipendam, tim akan mengira semuanya baik-baik saja sampai seseorang mengundurkan diri.',
           'Bisa juga ujungnya memang penulisan ulang. Untuk sampai ke sana dengan selamat, kamu perlu tahu apa yang ada di dalam kode lama, siapa yang bergantung padanya, dan berapa ongkos merawat dua versi sekaligus.',
@@ -51,13 +52,13 @@ export const points: Point[] = [
     lead: 'Di catatanmu ada gambar lima kotak yang rapi. Lalu seseorang bertanya apa yang dipakai usahanya selama kotak itu dibangun, dan kamu mencari jawabannya di kertas yang tidak memuatnya.',
     sections: [
       { id: 'ruangan', title: 'Yang terjadi di ruangan itu', body:
-        p('Aplikasi pengelola rumah kos sedang dibahas. Kamu mengusulkan menulis ulang karena hitungan tagihan bulanan sudah terlalu kusut. Percakapan sesudahnya berjalan cepat.') +
+        p('Aplikasi pengelola rumah kos sedang dibahas. Kamu mengusulkan menulis ulang karena hitungan tagihan bulanan sudah terlalu kusut. Percakapan sesudahnya berjalan cepat, lebih cepat daripada kemampuanmu berpikir.') +
         chat('Tiga puluh detik yang menentukan', 'Percakapannya contoh. Perhatikan bahwa pertanyaan kedua tidak ada di catatanmu.',
           { who: 'Pemilik kos', text: 'Berapa lama?' },
           { who: 'Kamu', text: 'Tiga bulan.', me: true },
           { who: 'Pemilik kos', text: 'Selama tiga bulan itu, tagihan penghuni keluar dari mana?' },
           { who: 'Kamu', text: 'Hmm. Sebentar.', me: true }) +
-        p('Hening di baris terakhir terasa memalukan. Padahal di situlah rapat mulai berguna. Pertanyaan pemilik kos memindahkan pembicaraan dari kode ke hal yang ia tanggung setiap tanggal satu.') },
+        p('Baris terakhir disusul hening yang terasa memalukan. Padahal di situlah rapat mulai berguna. Pertanyaan pemilik kos memindahkan pembicaraan dari kode ke hal yang ia tanggung setiap tanggal satu.') },
       { id: 'dorongan', title: 'Kenapa angkanya meluncur sendiri', body:
         p('Pertanyaan “berapa lama” menuntut bilangan. Diam sebentar saja terasa seperti mengaku tidak mampu, jadi otakmu mengambil bilangan yang paling mudah diterima. Bilangan itu sering bulat: satu bulan, tiga bulan, setengah tahun.',
           'Kamu juga baru saja meyakinkan orang. Menjawab “belum tahu” terasa akan merobohkan usulmu sendiri. Akhirnya angka dipakai sebagai alat untuk meyakinkan, padahal pendengarnya menerima angka itu sebagai hasil pengukuran.') },
@@ -80,6 +81,12 @@ export const points: Point[] = [
         quote('“Saya tarik dulu angka tiga bulannya, karena belum saya hitung. Saya butuh waktu sampai [hari] untuk memeriksa dua hal: bagian mana yang paling sering menghambat, dan bagaimana tagihan tetap keluar selama perbaikan. Setelah itu baru saya sebut lamanya.”') +
         p('Kalimat ini mempertahankan keluhanmu dan melepaskan janjimu. Pemilik kos mendapat dua hal yang ia butuhkan: tahu bahwa kekhawatirannya didengar, dan tahu kapan mendapat jawaban.',
           'Kalau rapat sudah bubar, kirim pesan yang sama pada hari itu juga. Koreksi yang datang beberapa jam kemudian masih dibaca sebagai ketelitian. Koreksi pada bulan kedua dibaca sebagai alasan.') },
+      { id: 'kembali', title: 'Apa yang kamu bawa saat kembali', body:
+        p('Janji memeriksa hanya berguna kalau hasilnya berbentuk. Kamu tidak perlu datang dengan rencana lengkap. Tiga hal sudah cukup untuk rapat kedua:') +
+        ol('Satu bagian yang paling sering menghambat, disertai dua atau tiga contoh pekerjaan yang macet di sana.',
+          'Jawaban untuk pertanyaan tagihan: versi mana yang mengeluarkannya, dan siapa yang menjaganya.',
+          'Rentang waktu untuk langkah pertama saja, bersama hal yang membuat rentang itu bisa melebar.') +
+        p('Dengan bahan itu, pembicaraan bergeser dari “percaya atau tidak” menjadi “mulai dari mana”. Bisa jadi pemilik kos justru setuju lebih cepat, karena yang ia setujui sekarang jauh lebih kecil dan tanggal satunya aman.') },
       { id: 'jangan', title: 'Yang sebaiknya tidak dilakukan', body:
         p('Jangan menjawab dengan menambah angka: “Kalau begitu empat bulan.” Kamu hanya mengganti tebakan lama dengan tebakan baru, dan sekarang ada dua angka yang harus dijelaskan.',
           'Jangan pula mengalihkan ke istilah teknis. Menjelaskan arsitektur kepada orang yang bertanya soal tagihan membuatnya merasa pertanyaannya bodoh, padahal pertanyaannya yang paling tajam di ruangan itu.',
@@ -109,12 +116,13 @@ export const points: Point[] = [
           ['Selalu ada bug baru', 'Dua bug terakhir muncul karena satu berkas terlewat'],
           ['Tidak ada yang berani menyentuh', 'Tidak ada tes untuk pesanan kue ulang tahun'],
           ['Teknologinya kuno', 'Versi pustaka cetak struk tidak lagi diperbarui']) +
-        p('Kolom kanan berisi empat pekerjaan yang ukurannya berbeda, dan masing-masing bisa selesai tanpa menunggu yang lain. Tiga baris pertama bahkan saling membantu: setelah ada tes, menyatukan hitungan harga menjadi jauh lebih aman.') },
+        p('Cara menelusurinya sederhana. Buka perubahan yang kamu buat pada tiap kejadian, lihat berkas mana saja yang tersentuh, lalu tanyakan bagian mana yang membuatmu berhenti paling lama. Sering kali berkas yang sama muncul lagi.',
+          'Kolom kanan berisi empat pekerjaan yang ukurannya berbeda, dan masing-masing bisa selesai tanpa menunggu yang lain. Tiga baris pertama bahkan saling membantu: setelah ada tes, menyatukan hitungan harga menjadi jauh lebih aman.') },
       { id: 'rumah', title: 'Prinsip yang sama pada rumah bocor', body:
         p('Setiap musim hujan, ruang tengah basah. Penghuninya mulai membicarakan pindah rumah. Tukang yang berpengalaman naik ke atap saat hujan, mencari titik masuk air, dan menemukan satu talang yang tersumbat daun. Air mengalir lewat rangka plafon, jadi yang basah tiga ruangan, sedangkan sumbernya satu.',
           'Kadang ia turun dengan kabar lain: rangka atapnya sudah lapuk dimakan rayap di banyak titik. Pada keadaan itu mengganti seluruh atap memang masuk akal. Kedua kesimpulan datang dari pemeriksaan yang sama, dan keduanya lebih bisa dipercaya daripada keputusan yang dibuat sambil mengepel lantai.') },
       { id: 'retak', title: 'Di mana prinsip ini melemah', body:
-        ul(b('Titik sakitnya memang di mana-mana.') + ' Kalau lima pekerjaan terakhir macet di lima tempat berbeda dengan sebab yang sama, sebabnya ada di fondasi. Sebut fondasinya.',
+        ul(b('Titik sakitnya memang di mana-mana.') + ' Kalau lima pekerjaan terakhir macet di lima tempat berbeda dengan sebab yang sama, sebabnya ada di fondasi. Sebut fondasinya, misalnya data yang tidak punya pemilik jelas.',
           b('Sakitnya belum terasa.') + ' Landasan yang segera kehilangan pembaruan keamanan tidak menghambat pekerjaan harian, sampai suatu hari ia menghambat semuanya.',
           b('Namanya dipakai untuk menghindar.') + ' Menunjuk satu titik kecil lalu tidak pernah mengobatinya sama saja dengan mengeluh.') +
         p('Jadi titik sakit adalah tempat mulai menyelidiki. Ia bisa mengecil menjadi satu perbaikan, dan bisa pula membuka masalah yang lebih besar dari dugaanmu.') },
@@ -142,7 +150,8 @@ export const points: Point[] = [
           'Pembagian hasil usaha tahunan', 'Anggota keluar di tengah tahun', 'Cetak kartu untuk anggota lansia', 'Berkas laporan untuk dinas', 'Pindah buku antarcabang') },
       { id: 'biaya', title: 'Apa yang dibayar karena mitos ini', body:
         p('Biaya pertamanya jelas: jadwal meleset. Yang lebih menyakitkan adalah waktunya. Bagian senyap cenderung ditemukan di akhir, ketika tanggal pindah sudah diumumkan. Laporan untuk dinas baru dicari sepuluh hari sebelum tenggat, dan saat itu tidak ada lagi ruang untuk bertanya.',
-          'Biaya kedua adalah kepercayaan diri yang menular. Kalimat “kita sudah tahu caranya” membuat orang lain berhenti memeriksa. Bendahara yang tadinya ingin bertanya soal pembulatan jadi diam, karena ia mengira kamu sudah memikirkannya.') },
+          'Biaya kedua adalah kepercayaan diri yang menular. Kalimat “kita sudah tahu caranya” membuat orang lain berhenti memeriksa. Bendahara yang tadinya ingin bertanya soal pembulatan jadi diam, karena ia mengira kamu sudah memikirkannya.',
+          'Ada juga biaya yang jarang diakui: penyelamatan di menit akhir. Karena bagian yang terlupa harus segera ada, ia ditulis tergesa-gesa dan ditempel di tempat yang tersedia. Versi baru yang dijanjikan rapi sudah punya pojok kusut sebelum hari pertama dipakai.') },
       { id: 'hitung', title: 'Ganti keyakinan dengan hitungan menu', body:
         p('Ada pemeriksaan murah yang bisa dilakukan sebelum menyebut angka. Buka aplikasi dengan akun yang aksesnya paling luas, lalu catat setiap menu, submenu, tombol cetak, dan pekerjaan terjadwal. Beri tanda berdasarkan hubunganmu dengan kodenya.') +
         table(['Tanda', 'Artinya', 'Perlakuan di taksiran'],
@@ -152,7 +161,7 @@ export const points: Point[] = [
         p('Hitung proporsinya. Kalau dari tiga puluh menu ada dua belas yang belum pernah dibuka siapa pun di tim, kamu baru mengenal sebagian dari yang akan kamu bangun. Angka itu contoh, tetapi menghitung milikmu sendiri hanya butuh sekitar setengah jam.',
           'Jangan lupa memeriksa hal yang tidak punya menu: pekerjaan yang berjalan tengah malam, surel otomatis, dan berkas yang diambil sistem lain. Bagian ini paling sering baru ketahuan setelah berhenti berjalan.') },
       { id: 'jebakan', title: 'Pengetahuan baru juga membawa godaan', body:
-        p('Orang yang merasa sudah tahu caranya cenderung ingin memperbaiki semua kekurangan versi pertama sekaligus. Sekalian buat bisa multicabang. Sekalian pakai rancangan yang lebih luwes. Setiap “sekalian” menambah hal yang justru belum pernah kamu buat.',
+        p('Orang yang merasa sudah tahu caranya cenderung ingin memperbaiki semua kekurangan versi pertama sekaligus. Sekalian dibuat untuk banyak cabang. Sekalian pakai rancangan yang lebih luwes. Setiap “sekalian” menambah hal yang justru belum pernah kamu buat.',
           'Akibatnya versi kedua berisi dua jenis ketidaktahuan: bagian lama yang belum kamu kenal, dan bagian baru yang belum pernah ada. Pilih satu. Kalau tujuannya mengganti, tahan dulu keinginan menambah.') },
       { id: 'kapan', title: 'Kapan kalimat itu memang boleh dipercaya', body:
         p('Mitos ini menjadi kenyataan pada sistem yang kecil dan utuh di kepala satu orang. Kalau kamu menulis versi pertamanya sendiri, masih merawatnya, dan bisa menyebut semua aturannya tanpa membuka berkas, taksiranmu punya pijakan.',
@@ -171,7 +180,7 @@ export const points: Point[] = [
         p('Siapkan satu jam, riwayat tiket atau catatan commit, dan satu rekan kalau ada. Lipat kertas menjadi empat bagian. Setiap bagian menampung satu pertanyaan.',
           'Contoh yang akan kita isi adalah aplikasi bengkel motor: menerima kendaraan, mencatat suku cadang, menghitung ongkos, dan mencetak nota. Kamu dan satu rekan merawatnya, dan kalian berdua ingin memulai dari awal.') },
       { id: 'satu', title: 'Kotak 1: tiga pekerjaan terlama', body:
-        p('Tulis tiga pekerjaan terakhir yang terasa jauh lebih lama dari seharusnya, lalu tempat macetnya. Ambil dari riwayat, jangan dari ingatan. Ingatan menyimpan yang paling menyebalkan, sedangkan riwayat menyimpan yang benar-benar memakan hari.') +
+        p('Tulis tiga pekerjaan terakhir yang terasa jauh lebih lama dari seharusnya, lalu tempat macetnya. Ambil dari riwayat, jangan dari ingatan. Ingatan menyimpan yang paling menyebalkan, sedangkan riwayat menyimpan yang benar-benar memakan hari. Hitung dari hari pekerjaan mulai disentuh sampai benar-benar dipakai, termasuk perbaikan susulannya.') +
         table(['Pekerjaan', 'Lama', 'Macet di mana'],
           ['Paket servis dengan potongan', '9 hari', 'Hitungan ongkos ada di nota dan di laporan'],
           ['Suku cadang titipan pemasok', '7 hari', 'Ongkos dan bagi hasil tercampur'],
@@ -183,13 +192,15 @@ export const points: Point[] = [
           'Kalau jawabannya “tidak”, periksa sebabnya. Tiga tempat berbeda dengan sebab yang sama, misalnya tidak ada tes sama sekali, masih menunjuk ke satu obat. Tiga tempat dengan tiga sebab yang berbeda berarti kamu punya tiga pekerjaan, dan menulis ulang tidak otomatis menyelesaikan ketiganya.') },
       { id: 'tiga', title: 'Kotak 3: siapa merawat versi lama?', body:
         p('Tulis satu nama dan jumlah hari per minggu. Bengkel tetap buka setiap hari, jadi nota yang salah cetak harus dibetulkan hari itu juga. Kalau kalian hanya berdua dan perawatan menghabiskan dua hari kerja per minggu, tenaga untuk versi baru tinggal delapan dari sepuluh hari orang.',
-          'Kotak ini sering dibiarkan kosong karena jawabannya tidak enak. Menulis “kami berdua, sambil jalan” sama dengan mengaku belum punya rencana. Biarkan saja tulisan itu di kertas supaya terlihat oleh yang membacanya.') },
+          'Kotak ini sering dibiarkan kosong karena jawabannya tidak enak. Menulis “kami berdua, sambil jalan” sama dengan mengaku belum punya rencana. Biarkan saja tulisan itu di kertas supaya terlihat oleh yang membacanya.',
+          'Pertimbangkan juga siapa yang akan merasa kebagian pekerjaan sisa. Kalau satu orang terus merawat yang lama sementara yang lain membangun yang baru, pengetahuan tentang bengkel berkumpul di orang pertama, dan rancangan baru ditulis oleh orang yang jarang mendengar keluhan. Bergiliran setiap dua pekan mengurangi masalah ini.') },
       { id: 'empat', title: 'Kotak 4: permintaan mana yang ditunda?', body:
         p('Buka daftar permintaan pengguna dan salin tiga teratas. Di sebelah masing-masing, tulis apa akibatnya kalau menunggu sampai versi baru selesai.') +
         ul('Pengingat servis berkala: pelanggan lama berhenti datang, tetapi masih bisa ditelepon manual.',
           'Pembayaran nontunai: antrean di kasir makin panjang setiap akhir pekan.',
           'Laporan pajak: ada tenggat, tidak bisa ditunda.') +
-        p('Baris terakhir langsung mengubah pembicaraan. Ada satu hal yang wajib dikerjakan di versi lama, apa pun keputusan kalian.') },
+        p('Tanyakan akibatnya kepada orang bengkel, jangan ditebak. Hal yang menurutmu bisa menunggu sering ternyata sedang ditutup dengan kerja tangan yang melelahkan.',
+          'Baris terakhir langsung mengubah pembicaraan. Ada satu hal yang wajib dikerjakan di versi lama, apa pun keputusan kalian.') },
       { id: 'baca', title: 'Membaca kertas yang sudah terisi', body:
         p('Sekarang lihat keempat kotak bersamaan. Untuk bengkel tadi, kesimpulannya cukup jelas: sakitnya di hitungan ongkos, tenaganya terbatas, dan ada laporan pajak yang tidak bisa menunggu. Usul yang masuk akal adalah memisahkan hitungan ongkos ke satu tempat, lalu mengerjakan laporan pajak di atasnya.') +
         checks('Kertasmu siap dibawa ke rapat kalau',
@@ -210,11 +221,12 @@ export const points: Point[] = [
     lead: 'Pilih satu hari saja. Hari ketika kamu menutup editor, bersandar, dan yakin bahwa semua ini lebih cepat dibuat ulang dari awal.',
     sections: [
       { id: 'jam', title: 'Pukul berapa pikiran itu datang?', body:
-        p('Mulai dari yang terdengar remeh. Pukul berapa? Hari ke berapa kamu mengerjakan hal yang sama? Kamu sedang sendirian atau baru saja ditanya, “Sudah selesai belum?”',
+        p('Mulai dari yang terdengar remeh. Pukul berapa? Sudah hari ke berapa hal yang sama belum beres? Kamu sedang sendirian atau baru saja ditanya, “Sudah selesai belum?”',
           'Kalau jawabannya larut malam di hari ketiga, sebagian dari keinginan itu datang dari badan yang lelah. Ini tidak membuat keluhanmu palsu. Artinya kamu perlu melihatnya sekali lagi di pagi hari sebelum menjadikannya usul.',
-          'Kalau pikiran itu datang pukul sepuluh pagi, saat kamu segar dan pekerjaannya biasa saja, perhatikan baik-baik. Kesimpulan yang tetap sama di jam terbaikmu lebih layak ditindaklanjuti.') },
+          'Kalau pikiran itu datang pukul sepuluh pagi, saat kamu segar dan pekerjaannya biasa saja, perhatikan baik-baik. Kesimpulan yang tetap sama di jam terbaikmu lebih layak ditindaklanjuti.',
+          'Lihat juga hari sebelumnya. Keinginan membuang sering datang setelah serangkaian gangguan: rapat mendadak, laporan salah, lalu berkas yang sulit dibaca. Kode menjadi sasaran karena ia satu-satunya yang bisa kamu hapus.') },
       { id: 'pemicu', title: 'Apa kalimat terakhir sebelum kamu menyerah?', body:
-        p('Biasanya ada satu temuan yang menjatuhkan semangat. Coba ingat kalimat yang kamu ucapkan dalam hati, lalu cocokkan dengan yang berikut.') +
+        p('Biasanya ada satu temuan yang menjatuhkan semangat. Coba ingat kalimat yang kamu ucapkan dalam hati, lalu cocokkan dengan yang berikut. Kalimat spontan biasanya lebih jujur daripada alasan yang kamu susun belakangan untuk rapat.') +
         table(['Yang kamu ucapkan', 'Yang mungkin sedang terjadi'],
           ['“Lho, dihitung di sini juga?”', 'Ada logika yang disalin. Obatnya menyatukan.'],
           ['“Ini maksudnya apa?”', 'Alasannya hilang. Obatnya bertanya dan mencatat.'],
@@ -222,7 +234,7 @@ export const points: Point[] = [
           ['“Siapa sih yang nulis begini?”', 'Kamu kesal. Istirahat dulu, lalu baca ulang.']) +
         p('Keempatnya bisa berujung pada keinginan yang sama, tetapi hanya sedikit yang menuntut kode dibuang seluruhnya. Baris terakhir sering berakhir lucu, karena riwayatnya kadang menunjuk ke namamu sendiri.') },
       { id: 'ujung', title: 'Lalu, jadi ditulis ulang?', body:
-        ul(b('Tidak jadi, dan pekerjaannya tetap selesai.') + ' Artinya kode itu masih bisa diubah, hanya mahal. Cari tahu berapa mahalnya, karena angka itu bahan usul yang bagus.',
+        ul(b('Tidak jadi, dan pekerjaannya tetap selesai.') + ' Artinya kode itu masih bisa diubah, hanya mahal. Cari tahu berapa mahalnya, karena angka itu bahan usul yang bagus. Tanpa angka, orang lain hanya melihat bahwa pekerjaannya toh selesai.',
           b('Tidak jadi, dan kamu menambalnya diam-diam.') + ' Tambalan itu akan menyambut orang berikutnya. Tinggalkan catatan tentang apa yang kamu tahu saat itu.',
           b('Jadi, dan berhasil.') + ' Ingat ukurannya. Kemungkinan besar bagiannya kecil dan kamu paham isinya.',
           b('Jadi, lalu berhenti di tengah.') + ' Sisa keduanya mungkin masih ada di proyek itu. Tulis apa yang membuatnya berhenti, karena sebab yang sama akan datang lagi.') },

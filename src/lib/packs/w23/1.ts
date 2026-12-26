@@ -24,7 +24,8 @@ export const points: Point[] = [
         p('Baris terakhir itu yang paling mahal. Pemeriksaan satu per satu mengandaikan penyebabnya sudah tertulis. Bug yang sudah menipumu sekali punya peluang besar berasal dari sesuatu yang belum terlintas. Kamu bisa sampai di baris keempat belas dan tetap tidak punya apa-apa selain papan yang penuh coretan.') },
       { id: 'urut', title: 'Mengurutkan ternyata menebak lagi', body:
         p('Reaksi yang wajar adalah memberi nomor: yang paling mungkin di atas. Kamu mulai menimbang. Rumus total rasanya lebih mencurigakan daripada tampilan. Retur tampaknya lebih mungkin daripada laporan lama.',
-          'Perhatikan kata “rasanya” dan “tampaknya”. Urutan itu lahir dari perasaan yang kemarin menunjuk pembulatan diskon. Tulisannya sekarang lebih rapi, tetapi dasarnya belum bertambah. Belum ada satu pun fakta baru di papan.') },
+          'Perhatikan kata “rasanya” dan “tampaknya”. Urutan itu lahir dari perasaan yang kemarin menunjuk pembulatan diskon. Tulisannya sekarang lebih rapi, tetapi dasarnya belum bertambah. Belum ada satu pun fakta baru di papan.') +
+        p('Urutan berdasarkan perasaan juga punya efek samping. Begitu satu baris diberi nomor satu, kamu mulai mencari bukti yang mendukungnya. Baris yang diberi nomor sebelas hampir tidak akan pernah dibuka, padahal posisinya di bawah hanya karena terasa membosankan.') },
       { id: 'balik', title: 'Balik arah: cari pemeriksaan, bukan penyebab', body:
         p('Jalan keluarnya datang ketika kamu berhenti menatap baris dan mulai melihat letaknya. Sebagian dugaan bercerita tentang apa yang terjadi sebelum struk tersimpan di server. Sebagian lagi tentang apa yang terjadi sesudahnya. Di antara keduanya ada satu tempat yang bisa dilihat isinya: data yang tersimpan.') +
         fig('Satu titik memisahkan dua kelompok', 'Satu nilai di tengah menggugurkan seluruh sisi kiri atau seluruh sisi kanan.',
@@ -56,14 +57,16 @@ export const points: Point[] = [
         p('Jawaban terakhir itu jujur, dan di situlah masalahnya terlihat. Urutan kerjamu ditentukan oleh urutan munculnya ide.') },
       { id: 'terjadi', title: 'Apa yang sedang terjadi di kepalamu', body:
         p('Menulis dugaan memberi rasa maju yang cepat. Setiap baris baru adalah bukti bahwa kamu berpikir. Memeriksa terasa lebih berat, karena hasilnya bisa “ternyata salah lagi”.',
-          'Maka tanpa sadar kamu memperpanjang bagian yang nyaman. Daftar bertambah dari enam menjadi sebelas, sementara pengetahuanmu tentang A-17 tidak bergerak. Mencatat pelan-pelan berubah menjadi cara yang rapi untuk menunda pemeriksaan pertama.') },
+          'Maka tanpa sadar kamu memperpanjang bagian yang nyaman. Daftar bertambah dari enam menjadi sebelas, sementara pengetahuanmu tentang A-17 tidak bergerak. Mencatat pelan-pelan berubah menjadi cara yang rapi untuk menunda pemeriksaan pertama.') +
+        p('Ada satu tekanan lagi yang jarang diakui. Orang lain sedang melihat. Catatan yang penuh tampak seperti kerja serius, sedangkan satu pertanyaan sederhana ke basis data tampak terlalu mudah. Padahal petugas klinik tidak akan menilai panjang catatanmu. Mereka menunggu kabar tentang nomor A-17.') },
       { id: 'tanda', title: 'Tanda bahwa kamu sudah cukup menulis', body:
         ul('Baris baru mulai mirip dengan baris lama, hanya kalimatnya berbeda.',
           'Kamu menulis kemungkinan yang kamu sendiri tidak percaya, supaya daftarnya terasa lengkap.',
           'Kamu merapikan tulisan, memberi warna, atau memindahkan urutan.',
           'Kamu tidak bisa menjawab “pemeriksaan pertamaku apa” dalam satu kalimat.',
           'Kamu menghitung sisa jam kerja, padahal belum memeriksa apa pun.') +
-        p('Dua tanda saja sudah cukup untuk meletakkan pena. Kalau nanti muncul ide baru yang bagus, daftarnya tidak ke mana-mana.') },
+        p('Dua tanda saja sudah cukup untuk meletakkan pena. Kalau nanti muncul ide baru yang bagus, daftarnya tidak ke mana-mana.') +
+        p('Perhatikan juga reaksimu saat ditanya tadi. Kalau pertanyaan “kenapa mulai dari situ” membuatmu kesal, kemungkinan besar kamu sendiri belum punya alasannya. Rasa kesal itu petunjuk yang bagus, asalkan kamu memakainya untuk berhenti sebentar dan memilih ulang.') },
       { id: 'sepuluh', title: 'Sepuluh menit pertama', body:
         story('Dari daftar ke pemeriksaan pertama', 'Pembagian menitnya contoh. Yang dijaga adalah urutannya.',
           { at: 'Menit 0–3', title: 'Tulis faktanya di atas daftar', text: 'Dua kertas bertuliskan A-17, tercetak kemarin sekitar pukul sembilan. Hanya itu yang benar-benar kamu tahu.' },
@@ -71,7 +74,8 @@ export const points: Point[] = [
           { at: 'Menit 5–7', title: 'Cari titik pemisah', text: 'Data pendaftaran di server ada di antara loket dan printer.', tag: 'titik tengah' },
           { at: 'Menit 7–10', title: 'Lihat nilainya', text: 'Berapa pendaftaran bernomor A-17 yang tersimpan kemarin pagi?', mood: 'up' }) +
         p('Jawaban menit kesepuluh langsung bermakna. Kalau tersimpan satu pendaftaran, server tidak menggandakan apa pun dan kertas kedua datang dari sisi cetak. Kalau tersimpan dua, printer boleh dilupakan, dan perhatianmu pindah ke cara nomor dibagikan saat dua loket menekan tombol berdekatan.',
-          'Kamu belum tahu penyebabnya pada menit kesepuluh. Kamu tahu sesuatu yang lebih berguna untuk saat ini: sisi mana yang tidak perlu disentuh.') },
+          'Kamu belum tahu penyebabnya pada menit kesepuluh. Kamu tahu sesuatu yang lebih berguna untuk saat ini: sisi mana yang tidak perlu disentuh.') +
+        p('Kalau ternyata data pendaftaran tidak bisa kamu buka dalam sepuluh menit, catat itu sebagai temuan. Cari orang yang punya akses, dan sebutkan persis apa yang kamu perlukan: semua pendaftaran bernomor A-17 pada tanggal kemarin, lengkap dengan jam dan loketnya. Permintaan sespesifik ini jauh lebih cepat dijawab daripada “boleh minta akses basis data?”') },
       { id: 'jawab', title: 'Jawaban baru untuk rekanmu', body:
         p('Sekarang pertanyaan tadi bisa dijawab dengan tenang.') +
         quote('“Tidak semuanya. Aku mau lihat dulu di data tersimpan ada satu A-17 atau dua. Dari situ separuh daftar ini hilang.”') +
@@ -97,11 +101,13 @@ export const points: Point[] = [
           ['Apakah alat pindai kurir rusak?', 'Hampir selesai', 'Satu baris gugur, tujuh tersisa'],
           ['Apakah zona waktunya keliru?', 'Hampir selesai', 'Satu baris gugur, tujuh tersisa'],
           ['Apakah pindaian terakhir ada di server?', 'Empat dugaan sebelum server gugur', 'Empat dugaan sesudah server menunggu']) +
-        p('Dua baris pertama adalah taruhan. Kamu menang besar kalau tebakannya tepat, dan hampir tidak mendapat apa-apa kalau meleset. Baris ketiga memberi kemajuan yang sama di kedua sisi.') },
+        p('Dua baris pertama adalah taruhan. Kamu menang besar kalau tebakannya tepat, dan hampir tidak mendapat apa-apa kalau meleset. Baris ketiga memberi kemajuan yang sama di kedua sisi.') +
+        p('Dari baris ketiga, langkah selanjutnya mengalir sendiri. Misalkan pindaian “diterima” memang ada di server. Berarti datanya sampai, dan pertanyaan berikutnya cukup melihat apa yang dikirim server ke aplikasi pengirim. Empat sisa dugaan terbelah lagi. Dalam dua pemeriksaan kamu sudah memegang satu atau dua baris, tanpa pernah menebak soal kurir.') },
       { id: 'kenapa', title: 'Kenapa pertanyaan seimbang lebih hemat', body:
         p('Permainan tebak benda menunjukkan alasannya. Temanmu memikirkan satu benda di rumah. “Apakah itu gunting?” mungkin saja benar, tetapi biasanya hanya membuang gunting. “Apakah benda itu ada di dapur?” membuang seluruh dapur atau seluruh sisa rumah.',
           'Selama kamu belum punya petunjuk, pertanyaan yang membagi kemungkinan kira-kira sama besar memberi informasi paling banyak per pertanyaan. Begitu pilihan tinggal sedikit, barulah pertanyaan tentang gunting masuk akal.',
-          'Ada keuntungan tambahan. Dugaan yang tidak kamu tulis ikut terbuang bersama wilayahnya. Kalau pindaian terbukti tiba di server dengan benar, semua kerusakan pada kurir, alat, dan sinyal gugur untuk kasus ini, juga yang belum pernah kamu bayangkan.') },
+          'Ada keuntungan tambahan. Dugaan yang tidak kamu tulis ikut terbuang bersama wilayahnya. Kalau pindaian terbukti tiba di server dengan benar, semua kerusakan pada kurir, alat, dan sinyal gugur untuk kasus ini, juga yang belum pernah kamu bayangkan.') +
+        p('Bayangkan dua orang mengerjakan kasus yang sama. Yang pertama menebak tepat pada percobaan ketiga. Yang kedua butuh tiga pemeriksaan tempat, lalu menemukan penyebabnya. Waktunya mirip, tetapi orang kedua bisa mengulang hasil itu pada bug berikutnya. Orang pertama harus berharap naluri baiknya datang lagi.') },
       { id: 'biaya', title: 'Masukkan ongkosnya', body:
         p('Daya coret hanya separuh hitungan. Separuh lainnya adalah biaya: waktu, akses, dan risiko mengganggu orang lain.') +
         quad('Memilih pemeriksaan berikutnya', 'Mulai dari kotak yang disorot. Kotak di bawahnya dipakai kalau memang semurah itu.',
@@ -143,7 +149,8 @@ export const points: Point[] = [
           ['Satu dugaan gugur', 'Satu kelompok dugaan gugur'],
           ['Letak bug belum diketahui', 'Letak bug tinggal separuh'],
           ['Tergoda membela tebakan', 'Tidak ada yang perlu dibela'],
-          ['Tebakan berikutnya mulai dari nol', 'Pertanyaan berikutnya lebih sempit']) },
+          ['Tebakan berikutnya mulai dari nol', 'Pertanyaan berikutnya lebih sempit']) +
+        p('Biaya ketiga ditanggung orang di sekitarmu. Setiap kali tebakan baru muncul, kabar yang kamu berikan ikut berganti: tadi antrean, sekarang jaringan, sebentar lagi penyedia pesan. Bagi yang mendengar, penyelidikan itu tampak berjalan tanpa arah, walaupun kamu bekerja tanpa henti.') },
       { id: 'ganti', title: 'Urutan yang lebih tahan salah', body:
         p('Ganti dasar pengurutannya. Mulailah dari pemeriksaan yang membuang paling banyak kemungkinan dengan ongkos wajar, walaupun dugaan di baliknya membosankan.',
           'Untuk notifikasi ganda tadi, pertanyaannya bisa begini: berapa banyak permintaan kirim yang tercatat untuk transaksi itu di layanan notifikasi? Kalau satu, penggandaan terjadi sesudahnya, entah di penyedia pesan atau di HP. Kalau dua, penggandaan terjadi sebelumnya, dan seluruh sisi pengiriman boleh ditinggalkan.',
@@ -154,10 +161,12 @@ export const points: Point[] = [
           'Pemeriksaannya sangat murah. Kalau cukup membuka satu halaman pengaturan, buka saja.',
           'Baru saja ada perubahan yang menyentuh bagian itu, dan gejalanya mulai muncul tepat sesudahnya.',
           'Pesan error menunjuk langsung ke satu tempat.') +
-        p('Semua keadaan itu punya bukti di belakangnya. Pengalaman yang panjang juga termasuk, asalkan kamu bisa menyebut kejadiannya dan tidak hanya merasakannya.') },
+        p('Semua keadaan itu punya bukti di belakangnya. Pengalaman yang panjang juga termasuk, asalkan kamu bisa menyebut kejadiannya dan tidak hanya merasakannya.') +
+        p('Dokter dan montir termasuk kelompok ini. Mereka melihat kasus serupa berulang kali dan segera tahu apakah dugaannya tepat. Bug di aplikasimu biasanya lebih beragam, dan setelah satu penyebab diperbaiki, ia jarang datang lagi dalam bentuk yang sama. Pengalaman tetap berguna di sana, tetapi angkanya tidak setegas yang dirasakan.') },
       { id: 'batas', title: 'Beri tebakan jatah waktu', body:
         p('Kamu tidak harus membuang naluri. Beri ia ruang yang jelas: satu tebakan, sepuluh menit. Tulis dugaannya, jalankan pemeriksaannya, catat hasilnya. Kalau tepat, selamat. Kalau tidak, tutup dan pindah ke titik tengah.',
-          'Jatah itu menghormati pengalamanmu tanpa menyerahkan seluruh hari kepadanya. Yang berbahaya dari tebakan adalah tebakan kedua, ketiga, dan keempat, yang masuk satu per satu dengan alasan “sebentar lagi pasti ketemu”.') },
+          'Jatah itu menghormati pengalamanmu tanpa menyerahkan seluruh hari kepadanya. Yang berbahaya dari tebakan adalah tebakan kedua, ketiga, dan keempat, yang masuk satu per satu dengan alasan “sebentar lagi pasti ketemu”.') +
+        p('Satu kebiasaan kecil membantu nalurimu tumbuh lebih baik. Setiap kali sebuah bug selesai, tulis dugaan pertamamu di samping penyebab sebenarnya. Setelah terkumpul belasan pasang, kamu akan tahu di wilayah mana tebakanmu layak dipercaya, dan di wilayah mana kamu sebaiknya langsung mencari titik tengah. Sejak saat itu “paling mungkin” punya catatan yang mendukungnya.') },
     ],
   },
   {
@@ -177,17 +186,20 @@ export const points: Point[] = [
         p('Sekarang baca ulang dan tandai di mana setiap dugaan terjadi. Pakai nama tempat yang nyata dalam sistemmu. Empat atau lima tempat biasanya cukup.') +
         table(['Tempat', 'Nomor dugaan', 'Jumlah'],
           ['Meja petugas', '1, 2', '2'], ['Jaringan', '3, 4', '2'], ['Server', '5, 6, 7', '3'], ['Aplikasi anggota', '8, 9', '2']) +
-        p('Kalau satu baris bisa terjadi di dua tempat, pecah menjadi dua baris. Kalau kamu tidak tahu tempatnya, tulis tanda tanya. Baris bertanda tanya sering menunjukkan bagian sistem yang belum kamu pahami, dan itu informasi tersendiri.') },
+        p('Kalau satu baris bisa terjadi di dua tempat, pecah menjadi dua baris. Kalau kamu tidak tahu tempatnya, tulis tanda tanya. Baris bertanda tanya sering menunjukkan bagian sistem yang belum kamu pahami, dan itu informasi tersendiri.') +
+        p('Lihat bagaimana daftar yang tadinya datar sekarang punya bentuk. Kamu bisa menunjuk server sebagai tempat paling ramai, dan melihat bahwa separuh dugaan berada di sebelum server mengambil keputusan. Tidak ada fakta baru yang ditemukan pada langkah ini. Kamu hanya mengubah susunannya, dan pertanyaan yang tepat mulai terlihat.') },
       { id: 'titik', title: 'Langkah 3: cari titik di antara dua kelompok besar', body:
         p('Susun tempat-tempat itu menurut perjalanan datanya: meja petugas, jaringan, server, aplikasi. Lalu cari tempat yang isinya bisa dilihat dan membagi daftar kira-kira di tengah.',
           'Di sini calonnya adalah catatan pinjaman di basis data. Dugaan 1 sampai 5 akan membuat catatan itu tidak berubah, karena pengembaliannya tidak pernah tiba atau tiba di salinan yang salah. Dugaan 6 meninggalkan jejak khas: bukunya tersedia, pinjamannya aktif. Dugaan 7 sampai 9 hanya mungkin kalau catatannya sudah benar.') +
         fig('Satu catatan, tiga kemungkinan bacaan', 'Setiap jawaban menunjuk kelompok yang berbeda.',
           row(node('Masih aktif, tanpa jejak kembali', 'Dugaan 1 sampai 5'), node('Buku tersedia, pinjaman aktif', 'Dugaan 6', true), node('Sudah ditutup hari Selasa', 'Dugaan 7 sampai 9'))) +
-        p('Tulis artinya ' + b('sebelum') + ' melihat hasil. Kalau tidak, kamu akan tergoda menafsirkan jawabannya supaya cocok dengan dugaan favorit.') },
+        p('Tulis artinya ' + b('sebelum') + ' melihat hasil. Kalau tidak, kamu akan tergoda menafsirkan jawabannya supaya cocok dengan dugaan favorit.') +
+        p('Bagaimana kalau titik tengahnya tidak bisa dilihat? Geser satu langkah ke tetangganya. Kalau catatan pinjaman tertutup bagimu, daftar permintaan yang diterima server mungkin masih terbuka. Pembagiannya sedikit kurang seimbang, tetapi pemeriksaan yang bisa dilakukan sekarang mengalahkan pemeriksaan sempurna yang menunggu izin sampai besok.') },
       { id: 'periksa', title: 'Langkah 4: periksa nilainya', body:
         p('Buka satu pinjaman itu lewat nomornya. Jangan mencari di seluruh tabel. Bandingkan dengan salinan buku yang dipegang petugas.',
           'Misalkan hasilnya: pinjaman masih aktif, tidak ada tanggal kembali, tetapi salinan lain dari judul yang sama tercatat kembali pada Selasa pukul 10.12. Satu tatapan, dan daftar sembilan baris tinggal dua: pindaian meleset ke buku lain, atau server memilih salinan yang salah. Langkah berikutnya jelas, yaitu mencocokkan kode batang di buku fisik dengan kode yang diterima server.',
-          'Tugas malam, simpanan lama, dan tampilan aplikasi tidak kamu sentuh sama sekali. Mereka hanya menampilkan data yang memang sudah keliru sebelumnya.') },
+          'Tugas malam, simpanan lama, dan tampilan aplikasi tidak kamu sentuh sama sekali. Mereka hanya menampilkan data yang memang sudah keliru sebelumnya.') +
+        p('Seandainya jawabannya lain, kamu tetap maju. Pinjaman yang sudah ditutup hari Selasa akan memindahkan perhatianmu ke tugas denda dan aplikasi anggota. Buku tersedia dengan pinjaman aktif akan menunjuk satu bagian kode, yaitu tempat dua catatan itu seharusnya berubah bersama. Catat hasilnya di kertas yang sama, lengkap dengan nomor pinjaman dan jamnya, supaya kamu tidak perlu mengulang pemeriksaan itu sore nanti.') },
       { id: 'pakai', title: 'Lembar untuk bugmu berikutnya', body:
         checks('Sebelum menjalankan pemeriksaan pertama',
           'Daftarnya selesai dalam sepuluh menit dan sudah kutinggalkan.',
@@ -220,7 +232,8 @@ export const points: Point[] = [
         ul(b('Hampir selalu ada.') + ' Pengetahuanmu tentang sistem ini bagus. Yang mungkin lambat adalah memilih urutannya. Latih pemeriksaan yang mencoret banyak baris.',
           b('Ada, tetapi kamu abaikan.') + ' Lihat alasan kamu melewatkannya. Biasanya ada kalimat seperti “itu tidak mungkin, kan sudah lama jalan”. Kalimat semacam itu layak dicurigai.',
           b('Sering tidak ada.') + ' Daftarmu dibatasi oleh imajinasi, dan itu normal. Andalkan pemeriksaan tempat, karena ia tetap bekerja walaupun penyebabnya belum terpikir.',
-          b('Tidak ingat.') + ' Mulai simpan. Satu foto papan sudah cukup sebagai arsip.') },
+          b('Tidak ingat.') + ' Mulai simpan. Satu foto papan sudah cukup sebagai arsip.') +
+        p('Kerjakan ini tanpa menghakimi diri sendiri. Tujuannya melihat pola. Tiga bug memang terlalu sedikit untuk menyimpulkan banyak hal, tetapi cukup untuk memunculkan satu kecurigaan yang bisa kamu amati berikutnya. Misalnya, kamu mungkin mendapati bahwa urusan waktu dan tanggal tidak pernah masuk daftarmu, atau bahwa data yang salah input selalu kamu anggap mustahil.') },
       { id: 'bentuk', title: 'Pertanyaan ketiga: bentuk catatanmu seperti apa?', body:
         p('Lihat bentuknya dari jauh, tanpa membaca isinya. Daftar lurus ke bawah menunjukkan kamu berpikir dalam “apa saja”. Kotak dan panah menunjukkan kamu berpikir dalam “di mana”. Keduanya berguna, dan yang sering hilang adalah yang kedua.') +
         iceberg('Selembar catatan bug', 'Bagian bawah jarang tertulis, padahal paling dibutuhkan saat kamu kembali besok pagi.', 'Daftar dugaan',
@@ -232,7 +245,8 @@ export const points: Point[] = [
           'Perhatikan juga coretan yang kamu buat atas nama orang lain, misalnya “kata tim sebelah sudah benar”. Itu keterangan, belum hasil pengamatan. Boleh dipakai sementara, asal diberi tanda.') },
       { id: 'orang', title: 'Pertanyaan kelima: siapa yang bisa membacanya?', body:
         p('Bayangkan kamu sakit besok dan seorang rekan melanjutkan. Dari catatan yang ada, tahukah ia apa yang sudah dibuktikan? Kalau jawabannya belum, catatanmu baru melayani dirimu yang hari ini.',
-          'Menulis untuk orang lain juga menguji pikiranmu sendiri. Banyak dugaan yang terasa kuat di kepala langsung goyah begitu harus dijelaskan dalam satu kalimat utuh.') },
+          'Menulis untuk orang lain juga menguji pikiranmu sendiri. Banyak dugaan yang terasa kuat di kepala langsung goyah begitu harus dijelaskan dalam satu kalimat utuh.') +
+        p('Kalau kamu bekerja sendirian, orang lain itu adalah dirimu tiga minggu lagi. Ia sudah lupa kenapa baris keempat dicoret, dan ia akan berterima kasih untuk dua kata yang kamu tulis di sampingnya.') },
       { id: 'langkah', title: 'Satu langkah untuk bug berikutnya', body:
         p('Jangan mengganti semua kebiasaan. Pilih yang paling dekat dengan jawabanmu tadi:') +
         checks('Pilih satu saja',

@@ -8,7 +8,7 @@ export const entries: PointEntry[] = [
   "slug": "w18-prolog-pesan-pertama-masuk",
   "title": "Pesan Pertama yang Masuk",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Insiden",
@@ -488,7 +488,7 @@ export const entries: PointEntry[] = [
   "slug": "w18-32-membuka-catatan-hari-itu",
   "title": "Membuka Lagi Catatan di Menit Kamu Berkata “Normal”",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Belajar",

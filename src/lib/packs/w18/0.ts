@@ -44,6 +44,9 @@ export const points: Point[] = [
         quote('“Mulai sekarang saya yang pegang kendali sampai ini selesai. Saya tidak akan membuka kode. Semua temuan ke saya, semua keputusan dari saya.”') +
         p('Lalu kamu membagi tugas dengan nama. Satu orang menghitung kendaraan yang kena. Satu orang mengumpulkan pesan, jam, dan gedungnya. Satu orang mendaftar apa saja yang berubah hari itu. Server jangan disentuh dulu.',
           'Ruangan lebih tenang, padahal belum ada yang diperbaiki. Kamu tidak dipilih karena paling pintar. Kamu hanya orang pertama yang bicara, dan rekanmu yang paling paham server justru lebih berguna di depan catatannya.') },
+      { id: 'luar', title: 'Sementara itu, di depan palang', body:
+        p('Mudah sekali lupa bahwa selama kamu mengatur tim, orang-orang di gerbang tidak tahu apa-apa. Bagi mereka tidak ada pemegang kendali, tidak ada pembagian tugas. Hanya ada palang yang diam dan petugas yang ikut bingung.',
+          'Karena itu salah satu tugas pertama pengatur adalah memberi petugas satu kalimat yang bisa diucapkan. “Pembayaran Bapak dan Ibu sudah tercatat, jangan bayar lagi, kami sedang siapkan jalan keluarnya.” Kalimat itu hanya boleh dikirim setelah seseorang memastikan pembayarannya benar tercatat. Di sinilah pekerjaan mengatur bertemu dengan gagasan kelima: untuk bisa berkata jujur kepada orang yang menunggu, kamu harus tahu apa yang masih bekerja.') },
       { id: 'ukur', title: '“Berapa yang kena?”', body:
         p('“Aku rasa aku tahu penyebabnya,” kata seorang rekan. Godaan untuk menjawab “coba perbaiki” besar sekali. Kamu memilih bertanya, “Tahan dulu. Berapa yang kena?”',
           'Enam menit kemudian ada empat jawaban di layar.') +
@@ -107,6 +110,10 @@ export const points: Point[] = [
           ['Penyebab tidak penting', 'Penting, dengan giliran dan pemilik yang jelas'],
           ['Harus ada tim besar', 'Sendirian pun bisa, langkah menunjuk nama dilewati']) +
         p('Daftar dan peran hanya alat. Kalau suatu hari kamu melihat cara yang lebih cepat dan aman untuk menolong orang di depan palang, pakailah, lalu perbarui daftarnya sesudah itu.') },
+      { id: 'cepat', title: 'Kalau kamu hanya ingat satu kebiasaan', body:
+        p('Pilih yang ini: sebelum membalas laporan, buka catatan kegagalan dan lihat apa yang ada di sekitar jamnya. Gerakan sekecil itu menjawab dua pertanyaan sekaligus, yaitu apakah pelapornya sendirian dan sejak kapan masalahnya muncul.',
+          'Kalau yang tampak hanya satu baris, kamu bisa membantu orangnya dengan tenang. Kalau yang tampak sebaris penuh kegagalan, kamu sudah tahu bahwa sore ini memerlukan lebih dari satu orang. Dalam dua keadaan itu, balasanmu berdiri di atas sesuatu yang kamu lihat sendiri.',
+          'Kebiasaan lain menyusul dengan mudah. Begitu kegagalannya terlihat banyak, pertanyaan tentang siapa yang mengatur dan apa yang masih jalan akan muncul tanpa perlu diingatkan.') },
       { id: 'periksa', title: 'Periksa kesiapanmu', body:
         p('Centang yang sudah ada hari ini. Yang kosong adalah daftar kerjamu, dan urutannya sudah disusun dari yang paling banyak menolong.') +
         checks('Siap untuk pesan pertama',

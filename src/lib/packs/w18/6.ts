@@ -27,6 +27,10 @@ export const points: Point[] = [
       { id: 'mengapa', title: 'Kenapa penyebab tidak masuk daftar', body:
         p('Kelihatannya aneh, daftar penanganan gangguan yang tidak menyebut mencari penyebab. Ketiadaannya disengaja. Pencarian penyebab tidak punya batas waktu yang bisa dijanjikan. Bisa dua menit, bisa sampai besok siang. Kalau ia ditaruh di menit kedua, langkah-langkah sesudahnya mungkin tidak pernah terjadi.',
           'Kelima langkah ini punya sifat berbeda: semuanya bisa selesai, dan semuanya berguna walaupun penyebabnya tidak pernah ditemukan malam itu. Setelah selesai, pencarian justru lebih mudah. Kamu sudah tahu kapan mulainya, siapa yang kena, dan orang yang terjebak sudah punya jalan.') },
+      { id: 'lewat', title: 'Kalau satu langkah macet', body:
+        p('Langkah kedua kadang tidak bisa dijalankan. Lokasinya jauh, perangkatnya tidak kamu miliki, atau satpam sedang berkeliling. Jangan berhenti di sana. Tulis “belum dicoba di loker asli” lalu lanjut ke langkah tiga, karena catatan sistem sering menjawab pertanyaan yang sama.',
+          'Langkah ketiga juga bisa menghasilkan nol. Tidak ada penolakan lain sejak sore, loker lain terbuka seperti biasa. Itu hasil yang bagus, dan kamu mendapatkannya dengan bukti. Bantu penghuni itu secara langsung, lalu lihat catatannya sekali lagi setengah jam kemudian untuk memastikan ia tetap sendirian.',
+          'Yang perlu dijaga hanyalah satu kebiasaan: setiap langkah yang dilewati ditulis sebagai dilewati. Langkah yang hilang tanpa jejak akan dikira sudah beres oleh orang yang membaca belakangan.') },
       { id: 'cocok', title: 'Untuk laporan seperti apa', body:
         p('Daftar ini dibuat untuk keadaan ketika seseorang tidak bisa menyelesaikan hal yang ia butuhkan saat itu juga.') +
         table(['Laporan', 'Lima langkah?'],
@@ -76,6 +80,10 @@ export const points: Point[] = [
           { at: '18.40', title: '“Cek folder spam”', text: 'Satu halaman jauhnya dari jawaban.', tag: 'titik balik', mood: 'down' },
           { at: '19.05', title: 'Laporan ketiga', text: 'Dibalas dengan saran yang sama.' },
           { at: '19.42', title: 'Tim sadar', text: 'Seseorang akhirnya membuka catatan.', mood: 'up' }) },
+      { id: 'bersama', title: 'Kalau orang lain ikut di sore itu', body:
+        p('Catatan sistem hanya menyimpan sisi mesin. Petugas loket bioskop mungkin punya sisi yang lain: antrean pembeli yang menunjukkan bukti bayar, cara mereka akhirnya mencari pesanan lewat nomor telepon, atau pesan yang sebenarnya sudah dikirim ke timmu pada 18.45 tetapi masuk ke grup yang salah.',
+          'Tanyakan dengan rasa ingin tahu, dan mulai dari pengakuanmu sendiri. “Aku waktu itu menyuruh orang cek spam, padahal catatannya sudah penuh kegagalan. Di tempatmu kelihatannya bagaimana?” Orang lebih mudah bercerita ketika kamu sudah lebih dulu menunjukkan kekeliruanmu.',
+          'Hindari melakukannya di kanal besar kalau ada yang masih merasa bersalah. Obrolan berdua sambil minum kopi sering menghasilkan rincian yang tidak pernah muncul di rapat. Minta izin sebelum mencantumkan ceritanya di catatan bersama, lalu tulis kejadiannya tanpa menempelkan nama pada kesalahan.') },
       { id: 'bawa', title: 'Bawa pulang satu daftar pendek', body:
         p('Hasil dari menengok ke belakang sebaiknya cukup kecil untuk dipakai. Dari kertas tadi, satu baris saja sudah berharga: “Sebelum membalas laporan kode tidak masuk, buka halaman pengiriman dan lihat sepuluh baris terakhir.”',
           'Tunjukkan kepada satu rekan dan ceritakan asalnya apa adanya, termasuk soal folder spam itu. Cerita jujur membuat aturan lebih mudah diingat daripada aturan yang muncul entah dari mana. Rekanmu juga mungkin akan membalas dengan menitnya sendiri.',
@@ -112,6 +120,10 @@ export const points: Point[] = [
           ['Apa yang masih bekerja', 4, 'Bahan untuk jalan sementara.'],
           ['Penyebab lengkap', 1, 'Naik ke puncak setelah reda.']) +
         p('Perbandingan ini punya batas. Aplikasi jarang menyangkut nyawa, dan kamu tidak perlu meniru ketegangannya. Yang layak dipinjam hanyalah keberanian untuk bertindak sebelum tahu semuanya.') },
+      { id: 'parkir', title: 'Beri tempat untuk rasa penasaran', body:
+        p('Menyuruh kepala berhenti bertanya “kenapa” hampir mustahil. Yang bisa kamu lakukan adalah menyediakan tempat parkirnya. Buka satu catatan berjudul “dugaan”, dan setiap kali muncul ide, tulis satu baris: jam, dugaan, bukti yang ada.',
+          'Pada kelas daring tadi isinya mungkin seperti ini. 19.05, ada pesan aneh soal koneksi habis. 19.07, siswa di aplikasi HP lebih banyak terkena. 19.09, sore tadi ada perubahan pengaturan. Ketiganya tidak dikejar saat itu juga, tetapi tidak ada yang hilang.',
+          'Begitu keadaan reda, kamu membuka catatan tersebut dan sering menemukan bahwa dugaan pertama tidak cocok dengan baris kedua. Memarkir dugaan memberi waktu bagi bukti lain untuk datang, sehingga penyelidikanmu mulai dari tiga petunjuk sekaligus.') },
       { id: 'patah', title: 'Ketika penyebab memang harus lebih dulu', body:
         p('Ada keadaan ketika menolong tanpa memahami penyebab malah menambah kerusakan. Kalau saldo siswa berkurang sendiri, mengembalikannya satu per satu tidak berguna selama prosesnya masih memotong. Kamu perlu tahu cukup banyak untuk menghentikan prosesnya. Perhatikan kata “cukup”: kamu mencari kerannya, belum mencari siapa yang memasang pipanya.',
           'Ada juga gangguan yang penyebabnya terpampang di depan mata. Sertifikat situs kedaluwarsa hari ini, peramban mengatakannya dengan jelas, dan memperbaruinya butuh lima menit. Tidak perlu upacara, perbarui saja lalu periksa siapa yang sempat kena.',
@@ -153,6 +165,9 @@ export const points: Point[] = [
       { id: 'ragu', title: 'Kalau kamu ragu', body:
         p('Sebagian laporan tidak mau masuk ke salah satu kotak. “Peta tidak muncul” bisa berarti merepotkan, bisa juga berarti seseorang sedang berdiri di jalan yang gelap mencari kosnya. Pada keadaan ragu, tanyakan satu hal kepada pelapor: “Apa yang sedang ingin Kakak lakukan sekarang?” Jawabannya biasanya langsung menentukan kotaknya.',
           'Kalau pelapor tidak bisa dihubungi, anggap mendesak selama beberapa menit pemeriksaan pertama, lalu turunkan kalau terbukti ringan. Satu orang yang memeriksa sudah cukup. Seluruh tim baru dipanggil sesudah ia menemukan orang yang terjebak.') },
+      { id: 'pindah', title: 'Keluar dari kebiasaan sirene', body:
+        p('Kalau timmu sudah telanjur di sana, jangan langsung menutup kanal darurat. Ambil laporan dua minggu terakhir, lalu tandai mana yang benar-benar berisi orang terjebak. Tunjukkan jumlahnya kepada tim, supaya keputusan memilah lahir dari catatan kalian sendiri.',
+          'Sesudah itu pisahkan kanalnya dan beri tahu siapa yang memeriksa antrean biasa, pada jam berapa. Tanpa pemeriksa tetap, orang akan kembali memakai kanal darurat karena hanya di sana mereka dibalas.') },
       { id: 'benar', title: 'Kapan semuanya memang darurat', body:
         p('Beberapa hari setelah peluncuran, ketika penggunanya masih sedikit dan kamu belum tahu mana yang rapuh, memperlakukan setiap laporan sebagai prioritas bisa masuk akal. Laporan sedikit, dan setiap laporan mengajarkan sesuatu. Tetapkan saja kapan masa itu berakhir.',
           'Begitu juga untuk sistem yang kesalahan kecilnya bisa melukai orang, seperti alat kesehatan. Di sana ambang “mendesak” memang harus lebih rendah. Untuk aplikasi lain, tanda kepedulian yang bisa diandalkan adalah sirene yang jarang berbunyi, dan ketika berbunyi, semua orang berdiri.') }
@@ -191,6 +206,9 @@ export const points: Point[] = [
           'Apakah HP cadangannya terisi daya dan aplikasinya sudah terbaru?',
           'Berapa menit sampai ia menyebut angka dampak pertama?') +
         p('Tahan keinginan untuk membantu. Setiap bantuanmu menutupi satu lubang di kartu, dan pada malam gangguan kamu mungkin sedang tidak ada di sana.') },
+      { id: 'jangan', title: 'Yang sebaiknya tidak masuk kartu', body:
+        p('Setelah uji coba, rekan-rekanmu akan mengusulkan tambahan. Cara memulihkan server, daftar kontak vendor, contoh kalimat untuk pelanggan. Semuanya berguna, dan semuanya membuat kartu bertambah panjang sampai tidak ada yang membacanya.',
+          'Pakai satu saringan: apakah hal ini dibutuhkan dalam lima menit pertama? Kalau tidak, taruh di halaman lain dan cantumkan tautannya di bagian paling bawah. Kata sandi juga jangan pernah ditulis di sana. Sebut saja di mana orang yang berhak bisa mengambilnya.') },
       { id: 'taruh', title: 'Menaruh dan merawatnya', body:
         p('Taruh kartu di tempat laporan datang, misalnya tersemat di kanal tim. Dokumen yang rapi di folder keempat tidak akan dibuka siapa pun. Simpan satu salinan yang tidak bergantung pada sistemmu sendiri, sebab kartu yang ikut mati bersama aplikasinya agak ironis.',
           'Kartu akan basi. Orang pindah tim, tautan berganti, HP cadangan dipinjam. Pasang jadwal pemeriksaan singkat, dan jadikan setiap gangguan sebagai kesempatan memperbaruinya selagi kekurangannya masih segar di ingatan.') +
@@ -242,6 +260,9 @@ export const points: Point[] = [
           '“Sebelum bertanya di grup, kubawa satu fakta: jam, tempat, atau jumlah.”',
           '“Sesudah mencoba di aplikasi, kutulis di server mana aku mencobanya.”') +
         p('Tulis kalimat pilihanmu di tempat yang dilewati gerakan pertamamu. Kalau kamu selalu lari ke editor, tempelkan catatannya di layar. Kalau larinya ke grup, jadikan pesan tersemat.') },
+      { id: 'rekan', title: 'Minta orang lain melihatnya', body:
+        p('Kebiasaan sendiri sulit dilihat dari dalam. Tanyakan kepada satu rekan yang sering menangani laporan bersamamu: “Kalau ada masalah, biasanya aku langsung ngapain?” Terima jawabannya tanpa membela diri, lalu bandingkan dengan yang kamu tulis di awal.',
+          'Selisihnya menarik. Kamu mungkin mengira selalu membalas dulu, sementara rekanmu mengingatmu sebagai orang yang menghilang sepuluh menit lalu muncul dengan perbaikan. Dua-duanya bisa benar pada hari yang berbeda. Yang ia ingat biasanya terjadi pada hari yang paling berat.') },
       { id: 'langkah', title: 'Satu perubahan, tiga laporan', body:
         p('Coba kalimat itu untuk tiga laporan berikutnya, termasuk yang ringan. Laporan ringan adalah tempat latihan terbaik karena tidak ada yang dirugikan ketika kamu lupa.',
           'Setelah yang ketiga, tanyakan apakah gerakannya mulai terasa wajar. Kalau masih harus dipaksa, mungkin kalimatnya terlalu panjang atau letaknya kurang pas, jadi ubah salah satunya. Kalau sudah keluar sendiri, kamu boleh memilih celah berikutnya. Suatu sore nanti, ketika sebuah laporan ternyata gawat, tanganmu akan bergerak ke tempat yang benar sebelum kamu sempat panik.') }

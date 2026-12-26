@@ -39,6 +39,10 @@ export const points: Point[] = [
         ol(b('Dari teknis ke layanan:') + ' apa yang sudah pasti, apa yang boleh dikatakan, dan apa yang bisa dilakukan pengguna sekarang.',
           b('Dari layanan ke teknis:') + ' pola yang berulang, misalnya “semua laporan sejam terakhir berasal dari satu cara bayar”. Kirim polanya, jangan meneruskan setiap pesan mentah.') +
         p('Kalau kamu programmer, langkah pertamanya ada padamu. Begitu gangguan dipastikan, kirim dua kalimat ke tim layanan sebelum mereka sempat berdiri menghampiri mejamu.') },
+      { id: 'siapa', title: 'Beri kursi itu wewenang, sedikit saja', body:
+        p('Bahan yang cukup belum menolong kalau setiap kalimat harus menunggu persetujuan. Bayangkan tim layanan sudah tahu petugas parkir siap membantu, lalu harus mencari seseorang yang sedang rapat untuk mengizinkan kalimat itu keluar. Pengemudi tetap duduk di mobilnya.',
+          'Kesepakatan kecil bisa dibuat pada hari biasa. Misalnya, siapa pun yang bertugas di layanan pelanggan boleh menyampaikan tiga hal tanpa bertanya lagi: bahwa gangguannya sudah diketahui, jalan sementara yang sudah berjalan di lapangan, dan jam kabar berikutnya. Penyebab, ganti rugi, dan perkiraan selesai tetap menunggu orang yang berwenang.',
+          'Dengan pagar seperti itu, orang di kursi tengah tidak perlu menebak batasnya sendiri. Ia bisa menolong lebih cepat, dan tim teknis tidak perlu cemas akan muncul janji yang tidak pernah mereka buat.') },
       { id: 'batas', title: 'Batas yang tetap perlu dijaga', body:
         p('Membuka aliran kabar tidak berarti semua percakapan internal boleh diteruskan. Catatan seperti “sepertinya gara-gara rilis tadi” masih berupa dugaan. Nama rekan, data pengguna lain, dan celah keamanan juga tidak pantas keluar dari ruangan.',
           'Ada pula laporan yang tidak cocok dijawab dengan kabar massal. Orang yang uangnya terpotong dua kali butuh dibalas satu per satu, dengan catatan yang bisa ditelusuri.',
@@ -74,6 +78,12 @@ export const points: Point[] = [
           { at: 'Menit 6–8', title: 'Balas semua', text: 'Teks yang sama untuk semua percakapan yang terbuka.', mood: 'up' },
           { at: 'Menit 8–10', title: 'Tandai kasus khusus', text: 'Pasien yang gawat atau sudah telanjur mendaftar dua kali dibalas sendiri.' }) +
         p('Langkah ketiga adalah kuncinya. Meminta orang yang sibuk untuk menyusun kalimat itu berat. Meminta mereka memeriksa kalimat yang sudah jadi jauh lebih ringan. Contoh drafnya: “Aku mau kirim ini: pendaftaran dari aplikasi belum terbaca di loket sejak sekitar pukul tujuh. Tunjukkan bukti pesanan ke petugas, tidak perlu daftar ulang. Ada yang salah?”') },
+      { id: 'jangan', title: 'Tiga hal yang sebaiknya kamu tahan', body:
+        p('Dalam keadaan terjepit, ada dorongan untuk mengucapkan apa saja supaya orang tenang. Beberapa ucapan justru memperpanjang masalah.') +
+        ul(b('“Sebentar lagi ya.”') + ' Kamu tidak tahu itu, dan sebentar menurut pasien yang demam hanya beberapa menit.',
+          b('“Coba daftar ulang saja.”') + ' Saran teknis yang belum diperiksa bisa menggandakan data. Tanyakan dulu, sependek apa pun pertanyaannya.',
+          b('“Itu bagian teknis, kami tidak tahu.”') + ' Mungkin benar, tetapi pasien mendengarnya sebagai pintu yang ditutup. Ia berbicara dengan satu klinik, tidak dengan bagian-bagiannya.') +
+        p('Kalau salah satunya sudah telanjur terkirim, ralat segera dengan kalimat pendek. Meralat pada menit kelima jauh lebih mudah daripada menjelaskan pada jam kedua.') },
       { id: 'kalau', title: 'Kalau izinnya tetap tidak datang', body:
         p('Kadang drafmu juga tidak dibaca. Kamu masih punya ruang gerak. Balas setiap orang dengan hal yang kamu saksikan sendiri: laporannya sudah masuk, ada orang lain yang mengalami hal serupa, dan kamu akan menulis lagi pada jam tertentu. Tidak ada satu pun yang membutuhkan persetujuan teknis.',
           'Setelah itu naikkan masalahnya ke orang yang berwenang di shift itu, dengan pertanyaan tertutup. “Belasan pasien menunggu. Kukirim kabar ini lima menit lagi kecuali ada yang keberatan” lebih mungkin mendapat jawaban daripada “ini gimana ya?”. Pakai cara ini hanya kalau aturan tempatmu memang memberimu ruang tersebut.',
@@ -83,7 +93,7 @@ export const points: Point[] = [
   },
   {
     no: 3, kind: 'Konsep', slug: 'w20-03-penjawab-butuh-bahan',
-    title: 'Orang yang Menjawab Butuh Bahan, Bukan Sekadar Semangat',
+    title: 'Orang yang Ramah Pun Butuh Bahan untuk Menjawab',
     excerpt: 'Layanan pelanggan yang ramah tetap tidak bisa menolong kalau bahannya kosong. Prinsip mengalirkan fakta ke orang yang berhadapan langsung dengan pengguna.',
     tags: ['Kerja tim', 'Komunikasi'],
     lead: 'Keramahan tidak bisa menggantikan fakta. Orang paling sabar di tim pun hanya bisa mengulang “mohon ditunggu” kalau tidak ada yang mengisi tangannya.',
@@ -111,6 +121,10 @@ export const points: Point[] = [
         p('Perhatikan apa yang terjadi ketika kereta tertahan. Masinis dan pengatur perjalanan tahu keadaan rel. Penumpang tidak bisa bertanya kepada mereka, jadi penumpang bertanya kepada petugas peron.',
           'Kalau petugas peron sudah menerima bahan, ia bisa berkata, “Kereta masih di stasiun sebelumnya. Kalau buru-buru, bus di pintu timur menerima tiket yang sama.” Penumpang mungkin kesal, tetapi mereka bisa memilih. Kalau ia tidak menerima apa-apa, ia hanya bisa mengangkat bahu, dan orang akan mengira ia tidak mau membantu.',
           'Petugasnya sama ramahnya di kedua keadaan. Yang membedakan hanyalah isi kepalanya, dan isi itu ditentukan oleh orang lain yang tidak terlihat di peron.') },
+      { id: 'bagaimana', title: 'Membuat aliran itu jadi kebiasaan', body:
+        p('Prinsip ini mudah disetujui dan mudah dilupakan, terutama saat semua orang tegang. Supaya tidak bergantung pada ingatan, ikat ia pada kejadian yang pasti berlangsung.',
+          'Contohnya, jadikan “tim layanan sudah tahu” sebagai bagian dari langkah memastikan gangguan. Begitu ada yang berkata “iya, ini memang rusak”, orang yang sama atau rekan di sebelahnya langsung mengirim satu baris ke tim layanan. Belum perlu lengkap. Baris itu hanya mengatakan apa yang gagal, siapa yang kena, dan jam berapa akan ditambah.',
+          'Libatkan juga penjawab setelah semuanya selesai. Mereka tahu pertanyaan mana yang paling sering muncul dan mana yang tidak bisa mereka jawab. Dua daftar itu menunjukkan bahan apa yang kurang, dengan jauh lebih jelas daripada perkiraan siapa pun di tim teknis.') },
       { id: 'batas', title: 'Kapan prinsip ini bisa keliru', body:
         p('Ada titik di mana terlalu banyak bahan justru menyulitkan. Kalau setiap perubahan kecil langsung disiarkan, penjawab harus memilah sendiri mana yang masih berlaku. Dua penjawab bisa memberi dua versi berbeda pada menit yang sama. Lebih baik satu sumber yang diperbarui daripada belasan pesan yang saling menimpa.',
           'Informasi sensitif juga perlu saringan. Dugaan kebocoran data, misalnya, harus melewati orang yang berwenang dahulu. Dalam keadaan itu penjawab tetap diberi bahan, isinya berupa batas: “Untuk pertanyaan soal data, catat dan teruskan ke alamat ini. Jangan menjelaskan apa pun.” Mengetahui apa yang tidak boleh dijawab juga termasuk bahan.',
@@ -147,6 +161,10 @@ export const points: Point[] = [
         p('Pertanyaan berulang adalah ukuran seberapa kosong kabarnya. Cara termurah untuk menghentikannya ialah menjawab sekali, di tempat yang bisa dilihat semua orang, lengkap dengan jam kabar berikutnya.',
           'Untuk kantin tadi, dua kalimat sudah cukup. “Pesanan makanan dari aplikasi belum tercetak di dapur sejak sekitar pukul dua belas. Tunjukkan layar pesananmu ke kasir, dapur akan mengerjakannya, kabar berikutnya pukul 12.30.” Kasir membacakannya, mahasiswa berhenti menebak, dan pengelola tidak perlu berburu nomor telepon.',
           'Pembagian perannya juga penting. Satu orang menjadi pintu masuk untuk semua pertanyaan, sementara yang memperbaiki tetap memperbaiki. Pintu itu menyaring: pertanyaan umum ia jawab dari kabar terakhir, petunjuk baru ia teruskan dalam satu baris. Dengan begitu kamu mendapat ketenangan yang tadinya dicari lewat tombol bisu, tanpa menjadi buta.') },
+      { id: 'coba', title: 'Cara membuktikannya di timmu', body:
+        p('Kamu tidak perlu percaya begitu saja. Pada gangguan berikutnya, lakukan percobaan kecil. Catat berapa pertanyaan serupa yang masuk dalam seperempat jam sebelum kabar dikirim, lalu hitung lagi pada seperempat jam sesudahnya.',
+          'Perhatikan juga jenisnya. Setelah kabar yang jelas, pertanyaan yang tersisa biasanya lebih spesifik: “kalau pesanan saya diambil teman bagaimana?” atau “yang sudah bayar tunai ikut antre lagi?”. Pertanyaan semacam ini berguna, karena menunjukkan keadaan yang belum tercakup oleh kabarmu.',
+          'Kalau jumlahnya tidak turun, jangan buru-buru menyimpulkan bahwa orang malas membaca. Periksa dulu tempatnya. Kabar yang dipasang di media sosial tidak menolong orang yang sedang menatap layar pesanan. Periksa pula isinya, siapa tahu jalan sementaranya tidak disebut.') },
       { id: 'benar', title: 'Saat mitosnya ada benarnya', body:
         p('Fokus tetap layak dilindungi. Kalau orang yang memegang perbaikan harus membalas sendiri setiap pesan, perbaikannya memang akan melambat. Mematikan notifikasi pada komputernya sah saja, asalkan sebelumnya sudah ada orang lain yang memegang pintu dan kabar pertama sudah terkirim.',
           'Kalau kamu bekerja sendirian, urutannya bergeser sedikit. Ambil dua menit untuk memasang kabar di tempat yang paling terlihat, lalu bisukan semuanya sampai jam yang kamu janjikan. Kabar itu bekerja menggantikanmu selama kamu tidak menoleh.',
@@ -184,6 +202,10 @@ export const points: Point[] = [
           ['Dipilah', 'Pasti atau dugaan?'],
           ['Dipakai', 'Tim layanan menjawab dari kolom satu dan tiga.'],
           ['Umpan balik', 'Pola baru dari pengguna masuk sebagai temuan.']) },
+      { id: 'dugaan', title: 'Kalimat aman saat ditanya isi kolom dua', body:
+        p('Cepat atau lambat penonton akan bertanya, “Kenapa bisa begini?” Petugas layanan tahu ada dugaan di kolom dua, dan godaan untuk membocorkannya besar sekali, karena menjawab terasa lebih sopan daripada mengelak.',
+          'Siapkan satu kalimat yang jujur untuk keadaan itu dan taruh di bagian atas catatan: “Penyebabnya masih diperiksa. Yang sudah pasti, kursi Anda akan kami carikan gantinya di meja tiket.” Kalimat pertama mengakui batasnya, kalimat kedua mengembalikan percakapan ke hal yang bisa menolong.',
+          'Dengan begitu petugas tidak perlu berbohong dengan berkata tidak tahu apa-apa. Ia juga tidak menyebarkan tebakan yang mungkin gugur lima belas menit lagi.') },
       { id: 'jebakan', title: 'Jebakan yang sering muncul', body:
         p('Jebakan pertama adalah kolom satu yang diam-diam berisi dugaan. Cirinya mudah dikenali: ada kata “sepertinya”, “harusnya”, atau “sebentar lagi”. Baris seperti itu pindah ke kolom dua, siapa pun yang menulisnya.',
           'Jebakan kedua adalah kolom tiga yang kosong dan tidak dijelaskan. Kalau belum ada jalan lain, tulis begitu: “Belum ada jalan sementara.” Petugas layanan perlu tahu bahwa kolomnya kosong karena memang kosong, dan tidak karena lupa.',
@@ -229,6 +251,13 @@ export const points: Point[] = [
           ['Aku belum tahu penyebabnya.', 'Jujur soal batas pengetahuanmu.'],
           ['Yang pasti, nilai yang sudah masuk tidak hilang.', 'Satu fakta yang boleh diteruskan.'],
           ['Jam dua kukabari lagi.', 'Ia tahu kapan bisa berhenti menebak.']) },
+      { id: 'contoh', title: 'Contoh pengisian', body:
+        p('Kalau masih bingung harus menulis sedalam apa, lihat contoh rekaan dari wali kelas tadi.') +
+        ul(b('Yang bertanya:') + ' belasan orang tua di grup kelas. ' + b('Yang diam:') + ' petugas sistem sekolah.',
+          b('Yang kuucapkan:') + ' “Mohon sabar, masih diproses.”',
+          b('Yang sebenarnya kutahu:') + ' semua nilai sudah diserahkan guru, dan rapor cetak tetap dibagikan hari Jumat.',
+          b('Yang kubutuhkan:') + ' kepastian bahwa aku boleh menyebut rapor cetak itu.') +
+        p('Baris ketiga langsung memperlihatkan jalan keluarnya. Orang tua yang cemas soal nilai anaknya akan jauh lebih tenang mendengar “nilainya lengkap, rapor cetak tetap Jumat” daripada diminta bersabar. Kabar itu sudah ada sejak awal, hanya kalah oleh rasa ragu untuk mengucapkannya.') },
       { id: 'langkah', title: 'Satu langkah berikutnya', body:
         p('Pilih satu orang yang sering berada di tengah antara kamu dan pengguna, pelanggan, atau keluarga. Tanyakan kepadanya: “Kalau ada masalah, bahan apa yang paling sering kamu tunggu dariku?”',
           'Dengarkan jawabannya tanpa membela diri. Kalau ia menyebut jam, mulai sebutkan jam. Kalau ia menyebut izin, tuliskan apa saja yang boleh ia katakan tanpa bertanya lagi. Satu kesepakatan sudah cukup untuk sekarang.',

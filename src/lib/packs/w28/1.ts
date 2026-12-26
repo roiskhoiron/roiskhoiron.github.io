@@ -26,7 +26,8 @@ export const points: Point[] = [
           ['Kedua', 'Rp440.000', 'Rp440.000', '0'],
           ['Ketiga', 'Rp440.000', 'Rp439.999', '−1']) +
         p('Angka di tabel ini contoh, tetapi polanya yang perlu dibaca. Selisihnya selalu sangat kecil dan arahnya bisa dua. Kesalahan ketik tidak berperilaku serapi itu. Ada orang yang sengaja menulis kode supaya uang makan boleh meleset satu rupiah.',
-          'Kata “sengaja” mengubah pekerjaanmu. Kamu sekarang berhadapan dengan sebuah keputusan yang alasannya belum kamu ketahui, dan itu diperlakukan berbeda dari bug.') },
+          'Kata “sengaja” mengubah pekerjaanmu. Kamu sekarang berhadapan dengan sebuah keputusan yang alasannya belum kamu ketahui, dan itu diperlakukan berbeda dari bug.',
+          'Bug boleh langsung dibetulkan begitu ditemukan. Keputusan perlu dipahami dulu, karena mungkin ada orang yang selama ini terbantu olehnya tanpa pernah tahu bahwa kode itu ada.') },
       { id: 'isi-nama', title: 'Yang bisa dan tidak bisa dibaca dari namanya', body:
         p('Nama buruk tetap menyimpan informasi, asal kamu tidak memaksanya menjawab hal yang tidak ia tahu.') +
         anatomy('Membedah satu nama', 'Setiap potongan memberi petunjuk tentang kejadian, bukan tentang rumus di dalamnya.',
@@ -37,7 +38,8 @@ export const points: Point[] = [
       { id: 'jebakan', title: 'Dua jalan pintas yang menggoda', body:
         p('Jalan pintas pertama adalah mengabaikan fungsi itu. Uang transpor ditambahkan di tempat lain, setelah ' + c('fixFinal2') + ' berjalan, supaya kamu tidak perlu menyentuhnya. Slip akan tampak benar pada beberapa contoh, lalu jumlahnya meleset pada sebagian karyawan karena komponen baru tidak ikut dihitung dalam pencocokan.',
           'Jalan pintas kedua adalah menghapusnya, karena uang makan yang meleset jelas terlihat salah. Kamu mungkin benar. Masalahnya, saat ini kamu baru bisa menunjukkan bahwa hasilnya janggal, dan belum bisa menunjukkan apa yang terjadi kalau kejanggalan itu hilang.',
-          'Kedua jalan itu punya sumber yang sama: ingin segera kembali ke tiket semula. Wajar sekali. Tetapi memahami fungsi ini sudah menjadi bagian dari tiketnya.') },
+          'Kedua jalan itu punya sumber yang sama: ingin segera kembali ke tiket semula. Wajar sekali. Tetapi memahami fungsi ini sudah menjadi bagian dari tiketnya.',
+          'Kalau ada yang bertanya kenapa belum ada kode baru sampai siang, kamu bisa menunjukkan tiga kalimat terjemahan tadi. Itu hasil kerja yang nyata, dan orang yang menangani slip berikutnya akan ikut memakainya.') },
       { id: 'mulai', title: 'Sebelum mengetik apa pun', body:
         p('Tutup bagian pertama ini dengan tiga catatan pendek di tiket: apa yang dikerjakan fungsinya dalam kalimat biasa, bukti dari hasil lama, dan hal yang belum kamu tahu. Lalu kabari bahwa perkiraan setengah hari sedang ditinjau ulang.',
           'Tidak semua fungsi bernama aneh butuh perlakuan ini. Kalau ia hanya mengatur warna baris tabel, coba ubah dan lihat hasilnya. Untuk kode yang menyentuh uang, stok, nilai, atau hak orang, luangkan waktu membacanya sampai kamu bisa menceritakannya kepada orang lain. ' + b('Kalau kamu belum bisa menceritakan apa yang dikerjakannya, kamu belum siap mengubahnya.')) },
@@ -52,7 +54,8 @@ export const points: Point[] = [
     sections: [
       { id: 'rasa', title: 'Rasa yakin yang datang mendadak', body:
         p('Momen ini punya rasa yang khas. Beberapa menit sebelumnya kamu bingung, lalu tiba-tiba semuanya jelas: oh, ini kode yang salah. Uang makan mestinya Rp440.000, di slip tertulis Rp440.001, dan fungsi inilah pelakunya.',
-          'Kebingungan yang berubah menjadi jawaban terasa menyenangkan. Karena itu, jarang ada yang memeriksa jawabannya dua kali. Kamu sudah lelah membaca variabel ' + c('tmp') + ', dan “hapus saja” adalah kalimat penutup yang sangat menarik.') },
+          'Kebingungan yang berubah menjadi jawaban terasa menyenangkan. Karena itu, jarang ada yang memeriksa jawabannya dua kali. Kamu sudah lelah membaca variabel ' + c('tmp') + ', dan “hapus saja” adalah kalimat penutup yang sangat menarik.',
+          'Ada juga sedikit rasa bangga di sana. Menemukan kesalahan yang dilewatkan semua orang membuatmu merasa teliti. Padahal kalau semua orang melewatinya selama bertahun-tahun, mungkin ada baiknya bertanya kenapa hal itu tidak pernah menjadi masalah.') },
       { id: 'terjadi', title: 'Yang sebenarnya baru kamu ketahui', body:
         p('Kalau ditulis jujur, pengetahuanmu saat itu lebih sedikit daripada rasa yakinmu.') +
         iceberg('Satu rupiah di slip gaji', 'Kamu baru melihat bagian atas. Keputusan menghapus butuh bagian bawah juga.', 'Uang makan meleset satu rupiah',
@@ -73,7 +76,8 @@ export const points: Point[] = [
           { at: 'Menit 4–7', title: 'Buka tiga hasil lama', text: 'Pilih yang lebih, yang pas, dan yang kurang. Jumlahkan semua rinciannya.', tag: 'petunjuk terbesar' },
           { at: 'Menit 7–9', title: 'Tulis satu pertanyaan', text: '“Apa yang rusak kalau selisih ini tidak ditaruh di mana pun?”', mood: 'up' },
           { at: 'Menit 10', title: 'Pilih tujuan berikutnya', text: 'Riwayat perubahan, pemanggil fungsi, atau orang yang memakai slipnya.', mood: 'up' }) +
-        p('Menit keempat sampai ketujuh paling sering dilompati. Padahal ketika rincian slip dijumlahkan, kamu akan melihat bahwa jumlahnya selalu cocok dengan angka di bawah. Kalau satu rupiah itu dibuang, kecocokannya ikut hilang. Alasannya mulai kelihatan tanpa perlu membuka apa pun lagi.') },
+        p('Menit keempat sampai ketujuh paling sering dilompati. Padahal ketika rincian slip dijumlahkan, kamu akan melihat bahwa jumlahnya selalu cocok dengan angka di bawah. Kalau satu rupiah itu dibuang, kecocokannya ikut hilang. Alasannya mulai kelihatan tanpa perlu membuka apa pun lagi.',
+          'Kalau temanmu lewat dan bertanya sedang apa, ceritakan pertanyaan di menit kesembilan itu. Orang yang sudah lama di tim sering bisa menjawabnya sambil berdiri, dan kamu menghemat satu jam pencarian.') },
       { id: 'terlanjur', title: 'Kalau sudah telanjur dihapus', body:
         p('Selama perubahan itu masih di laptopmu, tidak ada masalah. Kembalikan, lalu jalankan versi dengan dan tanpa fungsi itu pada data yang sama. Kesalahanmu justru menjadi percobaan yang berguna.',
           'Kalau sudah ikut dirilis, jangan menunggu ada yang mengeluh. Kabari orang yang memakai hasilnya sebelum mereka menemukannya sendiri:') +
@@ -96,7 +100,8 @@ export const points: Point[] = [
       { id: 'prinsip', title: 'Nama ditulis oleh keadaan', body:
         p('Sebuah aplikasi nilai sekolah punya fungsi ' + c('hitungRapor') + ', lalu di bawahnya ' + c('hitungRaporBaru') + ', dan di berkas lain ' + c('hitungRaporBaruFix') + '. Tidak ada orang yang merancang nama seperti itu di papan tulis. Nama-nama itu tumbuh satu per satu, setiap kali ada keadaan yang memaksa.',
           'Prinsipnya begini: ' + b('nama yang tidak menjelaskan fungsi biasanya menjelaskan kejadian.') + ' Kata seperti “fix”, “baru”, “temp”, dan “jangan dihapus” muncul ketika orang bekerja sambil menjaga sesuatu yang sudah berjalan. Mereka menambah di samping karena tidak yakin aman mengubah yang di tengah.',
-          'Ketidakyakinan itulah informasinya. Kalau penulis yang sedang memegang kodenya saja ragu, kamu yang baru datang punya alasan lebih besar untuk berjalan pelan.') },
+          'Ketidakyakinan itulah informasinya. Kalau penulis yang sedang memegang kodenya saja ragu, kamu yang baru datang punya alasan lebih besar untuk berjalan pelan.',
+          'Berjalan pelan di sini artinya konkret: baca satu kali lebih banyak, uji satu keadaan lebih banyak, dan jangan menggabungkan perubahan di area itu dengan pekerjaan lain.') },
       { id: 'kamus', title: 'Kamus kecil nama yang tumbuh', body:
         table(['Pola nama', 'Kejadian yang mungkin di baliknya', 'Yang perlu dicek'],
           [c('...Baru') + ' dan ' + c('...Lama'), 'Ada perpindahan yang belum tuntas', 'Apakah versi lama masih dipanggil'],
@@ -107,18 +112,21 @@ export const points: Point[] = [
         p('Kolom tengah berisi dugaan, dan kolom kanan mengubahnya menjadi pemeriksaan. Jangan berhenti di kolom tengah. Nama hanya menunjukkan arah untuk mulai mencari.') },
       { id: 'kenapa', title: 'Kenapa sinyalnya cukup bisa dipercaya', body:
         p('Memberi nama yang bagus butuh dua hal: pemahaman dan waktu. Saat salah satunya kurang, nama menjadi hal pertama yang dikorbankan, karena program tetap berjalan dengan nama apa pun. Jadi nama buruk menandai titik ketika pemahaman atau waktu sedang menipis.',
-          'Titik seperti itu juga yang rawan menyimpan kasus khusus. Rapor harus dibagikan besok, satu kelas ternyata punya bobot ujian berbeda, lalu seseorang menambah cabang baru dan memberinya nama seadanya. Aturan bobot itu nyata. Hanya namanya yang tidak sempat dibuat layak.') +
+          'Titik seperti itu juga yang rawan menyimpan kasus khusus. Rapor harus dibagikan besok, satu kelas ternyata punya bobot ujian berbeda, lalu seseorang menambah cabang baru dan memberinya nama seadanya. Aturan bobot itu nyata. Hanya namanya yang tidak sempat dibuat layak.',
+          'Karena itu, dugaan “ini pasti sampah” sering meleset. Semakin terdesak keadaannya, semakin besar kemungkinan yang ditambahkan adalah sesuatu yang benar-benar dibutuhkan orang pada hari itu.') +
         vs('Dua cara menanggapi nama yang sama', 'Reaksi pertama', 'Reaksi yang menolong',
           ['Penulisnya asal-asalan', 'Penulisnya sedang terdesak'], ['Ganti namanya sekarang', 'Cari tahu isinya, lalu ganti'], ['Lewati, bukan urusanku', 'Tandai sebagai area rawan']) },
       { id: 'domain-lain', title: 'Dapur, lemari arsip, dan stiker di pompa', body:
         p('Kamu pernah melihat hal serupa di luar kode. Di dapur sebuah warung ada toples berlabel “GARAM YANG BENAR”. Label itu tidak menjelaskan garamnya. Ia bercerita bahwa pernah ada garam yang salah, mungkin sampai masuk ke masakan.',
           'Di ruang mesin sebuah gedung, sakelar pompa ditempeli stiker “jangan dimatikan walau malam”. Orang baru bisa menganggapnya berlebihan. Orang yang bijak akan bertanya apa yang terjadi malam itu.',
-          'Label semacam ini lahir dari kejadian. Itulah sebabnya ia terdengar canggung, terlalu spesifik, dan tidak bisa ditebak dari benda yang ditempelinya.') },
+          'Label semacam ini lahir dari kejadian. Itulah sebabnya ia terdengar canggung, terlalu spesifik, dan tidak bisa ditebak dari benda yang ditempelinya.',
+          'Penjaga gedung yang mengganti stiker itu dengan tulisan “Sakelar Pompa” membuat ruangannya lebih rapi, sekaligus menghapus satu-satunya peringatan yang ada. Merapikan nama tanpa memindahkan ceritanya punya akibat yang sama.') },
       { id: 'retak', title: 'Kapan prinsip ini menipu', body:
         p('Ada nama buruk yang memang tidak menyimpan apa-apa. Kode hasil salinan contoh dari internet sering membawa nama ' + c('foo') + ' atau ' + c('test1') + ' yang tidak pernah diganti. Kode yang dihasilkan alat otomatis juga bisa bernama aneh tanpa cerita manusia di belakangnya.',
           'Arah sebaliknya lebih berbahaya. Nama yang rapi bisa menyembunyikan sejarah yang rumit. Fungsi bernama ' + c('hitungTotal') + ' terdengar bersih, padahal di dalamnya ada tujuh pengecualian. Ketiadaan nama aneh tidak berarti jalannya aman, jadi perlakukan nama sebagai satu rambu di antara rambu lain: panjang fungsi, banyaknya cabang, dan seberapa sering berkas itu diubah.') },
       { id: 'pakai', title: 'Memakainya di pekerjaan sehari-hari', body:
-        p('Saat memulai tiket di area yang belum kamu kenal, cari dulu kata-kata seperti fix, baru, lama, temp, dan khusus di folder yang akan kamu sentuh. Dalam satu menit kamu punya gambaran kasar tentang tempat orang pernah kesulitan.',
+        p('Saat memulai tiket di area yang belum kamu kenal, cari dulu kata-kata seperti fix, baru, lama, temp, dan khusus di folder yang akan kamu sentuh.',
+          'Pencarian teks biasa di editor sudah cukup, tanpa alat tambahan. Dalam satu menit kamu punya gambaran kasar tentang tempat orang pernah kesulitan.',
           'Setelah paham isinya, ganti nama itu dengan nama yang menjelaskan tugasnya, dan pindahkan sejarahnya ke komentar atau pesan perubahan. Nama untuk tugas, catatan untuk sejarah. Orang berikutnya tidak perlu lagi menebak dari label toples.') },
     ],
   },
@@ -132,7 +140,8 @@ export const points: Point[] = [
       { id: 'masuk-akal', title: 'Dugaan yang wajar', body:
         p('Mitos ini lahir dari pengalaman yang baik. Di proyek yang baru kamu buat sendiri, baris baru di layar memang setara dengan sedikit kode. Kamu tahu di mana letak semuanya, jadi waktu mengetik hampir sama dengan waktu kerja.',
           'Lalu kamu pindah ke aplikasi ojek yang sudah berjalan bertahun-tahun, dan aturan itu ikut terbawa. Layarnya sederhana. Struk hanya berisi tarif, biaya layanan, dan total. Ukuran pekerjaan pun dihitung dari jumlah hal yang terlihat berubah.',
-          'Yang tidak tampak di layar adalah pemahaman yang dulu kamu punya gratis. Di kode milik orang lain, pemahaman itu harus dibeli dengan waktu.') },
+          'Yang tidak tampak di layar adalah pemahaman yang dulu kamu punya gratis. Di kode milik orang lain, pemahaman itu harus dibeli dengan waktu.',
+          'Satu hal lagi membuat mitos ini awet: tiket kecil yang meleset jarang dibahas. Ia terlalu kecil untuk masuk evaluasi, jadi tidak ada yang sadar bahwa kejadiannya berulang setiap beberapa hari.') },
       { id: 'struk', title: 'Dua jam itu habis di mana', body:
         p('Mari bongkar tiket parkir tadi. Angkanya contoh, dan kamu bisa menyusun versi sendiri dari pekerjaan terakhirmu.') +
         receipt('Struk: “cuma tambah biaya parkir”', 'Mengetik adalah baris yang paling murah.', 'sekitar tiga hari',
@@ -145,7 +154,8 @@ export const points: Point[] = [
       { id: 'biaya', title: 'Kerugian yang tidak tampak di papan', body:
         p('Perkiraan yang terlalu kecil menekan bagian yang paling mudah dikorbankan, yaitu membaca. Mengetik tidak bisa dilewati karena fiturnya tidak akan ada. Membaca bisa, dan tidak ada yang tahu sampai sesuatu rusak.',
           'Akibatnya kamu menambah baris di tempat pertama yang tampak cocok. Struknya benar, tetapi laporan pendapatan pengemudi tidak memasukkan parkir karena dihitung di jalur lain. Perbaikannya datang sebagai tiket baru, dan ongkosnya tidak pernah tercatat pada tiket yang pertama.',
-          'Ada juga kerugian pada dirimu. Tiga hari untuk “tiket dua jam” terasa seperti ketidakmampuan, padahal yang keliru adalah angka dua jam itu.') },
+          'Ada juga kerugian pada dirimu. Tiga hari untuk “tiket dua jam” terasa seperti ketidakmampuan, padahal yang keliru adalah angka dua jam itu.',
+          'Kalau berulang, kamu mulai menambah angka diam-diam tanpa menjelaskan sebabnya. Timmu pun kehilangan kesempatan untuk tahu bagian kode mana yang paling mahal disentuh.') },
       { id: 'ganti', title: 'Hitung dari tetangganya', body:
         p('Gantinya: perkirakan dari tempat perubahan itu harus masuk. Sebelum menyebut angka, buka berkasnya selama lima belas menit dan jawab empat hal.') +
         ol('Pernahkah aku mengubah berkas ini sebelumnya?',
@@ -159,7 +169,8 @@ export const points: Point[] = [
       { id: 'benar', title: 'Saat mitosnya memang benar', body:
         p('Ada tiket kecil yang jujur. Mengganti teks “Biaya layanan” menjadi “Biaya aplikasi” di aplikasi yang teksnya terkumpul di satu berkas memang selesai dalam beberapa menit. Struktur yang rapi membuat ukuran di layar dan ukuran di kode saling mendekati.',
           'Kode yang baru kamu sentuh dua hari lalu juga termasuk. Pemahamannya masih hangat, jadi kamu tidak perlu membelinya lagi.',
-          'Bedakan dengan satu tanda: apakah kamu bisa menyebut nama berkas dan fungsi yang akan berubah sebelum membuka editor? Kalau bisa, angka kecilmu punya dasar. Kalau tidak, kamu sedang mengukur layar.') },
+          'Bedakan dengan satu tanda: apakah kamu bisa menyebut nama berkas dan fungsi yang akan berubah sebelum membuka editor? Kalau bisa, angka kecilmu punya dasar. Kalau tidak, kamu sedang mengukur layar.',
+          'Pertanyaan itu juga enak dipakai saat tim menaksir bersama. Orang yang bisa menyebut nama berkasnya sebaiknya bicara lebih dulu, karena angkanya berdasar pada tempat yang ia kenal.') },
       { id: 'sampaikan', title: 'Mengatakannya tanpa terdengar mengeluh', body:
         p('Peminta tidak perlu mendengar betapa berantakannya kode lama. Ia perlu tahu bagian mana yang belum pasti dan kapan akan pasti.') +
         quote('“Menampilkan barisnya sebentar. Yang belum kutahu, apakah parkir ikut dihitung di pendapatan pengemudi, karena hitungannya ada di dua tempat. Beri aku setengah hari untuk memeriksa, sesudah itu kusebutkan tanggalnya.”') +
@@ -182,7 +193,8 @@ export const points: Point[] = [
           b('Tulis nilainya di kertas.') + ' Misalnya 12 dan 7.',
           b('Jalankan baris demi baris.') + ' Setiap baris yang mengubah nilai mendapat satu baris di kertas.',
           b('Beri nama dengan katamu sendiri') + ' setiap kali nilainya berubah. Nama itu boleh panjang dan boleh canggung.') +
-        p('Kenapa kertas? Karena kertas memaksamu menulis nilai sebelum melompat ke baris berikutnya. Debugger juga bisa, asal kamu tetap menuliskan nama di langkah keempat. Tanpa nama, kamu hanya menonton angka lewat.') },
+        p('Kenapa kertas? Karena kertas memaksamu menulis nilai sebelum melompat ke baris berikutnya. Debugger juga bisa, asal kamu tetap menuliskan nama di langkah keempat. Tanpa nama, kamu hanya menonton angka lewat.',
+          'Untuk fungsi sepuluh baris seperti ini, satu putaran makan waktu sekitar lima menit. Itu lebih singkat daripada membaca ulang kode yang sama lima kali sambil berharap artinya muncul sendiri.') },
       { id: 'putaran', title: 'Putaran pertama, ditulis penuh', body:
         table(['Baris', 'Nilai tmp', 'Nama versi kamu'],
           [c('tmp = a - b'), '12 − 7 = 5', 'hari terlambat'],
@@ -223,7 +235,8 @@ export const points: Point[] = [
     sections: [
       { id: 'pilih', title: 'Pilih satu nama dulu', body:
         p('Jangan membuat daftar. Ambil satu yang langsung muncul di kepalamu: tabel ' + c('data_new_old') + ', berkas ' + c('utilsLagi.js') + ', atau kolom ' + c('status3') + '. Nama yang muncul pertama biasanya nama yang paling sering mengganggumu.',
-          'Tulis di kertas atau catatan. Lalu jawab pertanyaan berikut tanpa membuka editor. Yang ingin kamu lihat adalah apa yang sudah kamu ketahui sekarang, sebelum sempat mencari.') },
+          'Tulis di kertas atau catatan. Lalu jawab pertanyaan berikut tanpa membuka editor. Yang ingin kamu lihat adalah apa yang sudah kamu ketahui sekarang, sebelum sempat mencari.',
+          'Kalau kamu bekerja sendirian di proyek pribadi, latihan ini tetap berlaku. Nama aneh buatanmu enam bulan lalu sama misteriusnya dengan nama buatan orang lain, dan kamu tidak punya siapa pun untuk disalahkan selain dirimu yang waktu itu sedang mengantuk.') },
       { id: 'satu', title: 'Bisakah kamu menjelaskan gunanya dalam satu kalimat?', body:
         ul(b('Bisa, dan kamu yakin.') + ' Berarti kamu termasuk sedikit orang yang tahu, dan pengetahuan itu saat ini hanya tinggal di kepalamu. Satu komentar darimu bernilai lebih besar daripada yang kamu kira.',
           b('Bisa, tetapi diawali “kayaknya”.') + ' Kamu bekerja di atas dugaan. Mungkin selama ini tidak masalah karena kamu belum pernah harus mengubahnya.',
@@ -235,7 +248,8 @@ export const points: Point[] = [
           ['Menyalin isinya ke tempat baru', 'Sekarang ada dua salinan dengan nasib berbeda'],
           ['Menitipkan perubahan kepada satu rekan tertentu', 'Tim bergantung pada satu orang tanpa pernah memutuskannya'],
           ['Bercanda tentangnya, lalu lanjut', 'Semua sepakat ada masalah, belum ada yang memiliki masalahnya']) +
-        p('Tidak satu pun kebiasaan itu lahir dari kemalasan. Semuanya cara yang masuk akal untuk menyelesaikan pekerjaan hari ini. Harganya saja yang dibayar pelan-pelan oleh seluruh tim.') },
+        p('Tidak satu pun kebiasaan itu lahir dari kemalasan. Semuanya cara yang masuk akal untuk menyelesaikan pekerjaan hari ini. Harganya saja yang dibayar pelan-pelan oleh seluruh tim.',
+          'Coba perhatikan juga berapa kali kejadiannya. Memutar sekali setahun masih murah. Memutar setiap kali ada tiket baru berarti nama itu sudah menjadi biaya tetap, dan setengah jam untuk memahaminya akan cepat terbayar.') },
       { id: 'tiga', title: 'Kejadian apa yang bisa melahirkan nama itu?', body:
         p('Karang tiga kemungkinan, dan usahakan ketiganya masuk akal. Untuk tabel ' + c('data_new_old') + ' misalnya: ada pemindahan data yang berhenti di tengah, ada laporan yang hanya bisa membaca bentuk lama, atau ada percobaan yang lupa dibersihkan.',
           'Latihan ini punya dua manfaat. Pertama, tiga kemungkinan membuatmu sulit terlalu percaya pada satu cerita. Kedua, setiap kemungkinan menunjuk ke tempat pencarian yang berbeda. Yang pertama dijawab oleh riwayat perubahan, yang kedua oleh pemakai laporan, dan yang ketiga oleh pencarian pemanggil.',
@@ -244,7 +258,8 @@ export const points: Point[] = [
         ul(b('“Tidak ada apa-apa.”') + ' Dugaan yang bagus dan bisa diuji. Cari pemanggilnya, periksa pekerjaan terjadwal, lalu hapus dengan tenang.',
           b('“Ada yang rusak, tapi aku tidak tahu apa.”') + ' Inilah kandidat terbaik untuk dipelajari. Rasa takut tanpa rincian adalah tanda pengetahuan yang hilang dari tim.',
           b('“Aku tahu persis apa yang rusak.”') + ' Tuliskan kalimat itu di dekat kodenya hari ini juga. Kamu sudah punya isi komentarnya.') +
-        p('Perhatikan jawaban mana yang keluar paling cepat. Itulah yang sebenarnya kamu percaya, termasuk ketika kamu belum pernah memeriksanya.') },
+        p('Perhatikan jawaban mana yang keluar paling cepat. Itulah yang sebenarnya kamu percaya, termasuk ketika kamu belum pernah memeriksanya.',
+          'Kepercayaan seperti ini menentukan perilaku tim lebih kuat daripada dokumen mana pun. Kalau semua orang percaya sebuah tabel berbahaya, tabel itu akan hidup selamanya, entah kepercayaannya benar atau tidak.') },
       { id: 'langkah', title: 'Satu langkah untuk nama itu', body:
         p('Kamu tidak perlu membereskan semuanya. Pilih satu langkah sesuai jawabanmu, dan batasi setengah jam:') +
         checks('Pilih satu saja',
