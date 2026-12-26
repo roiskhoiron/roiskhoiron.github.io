@@ -61,7 +61,8 @@ export const points: Point[] = [
           { name: 'Kaget senang', state: 'ok', text: 'Lho, kok dia tahu', button: 'Catat' },
           { name: 'Curiga', state: 'error', text: 'Ini sudah tersimpan belum?', button: 'Kembali' },
           { name: 'Belum paham', state: 'empty', text: 'Ini iklan, atau pesan salah?' }) +
-        p('Kalau kamu langsung berkata “itu fitur baru, tinggal dipencet saja”, ketiga kemungkinan itu lenyap. Yang tersisa hanya orang yang menuruti pembuat aplikasinya. Kamu tidak akan tahu apa yang terjadi di warung lain, tempat tidak ada kamu yang berdiri di belakang.') },
+        p('Kalau kamu langsung berkata “itu fitur baru, tinggal dipencet saja”, ketiga kemungkinan itu lenyap. Yang tersisa hanya orang yang menuruti pembuat aplikasinya. Kamu tidak akan tahu apa yang terjadi di warung lain, tempat tidak ada kamu yang berdiri di belakang.') +
+        p('Ketiganya juga menuntut perbaikan yang berbeda. Rasa curiga diobati dengan kalimat yang lebih jelas. Ketidakpahaman mungkin butuh bentuk yang tidak menyerupai iklan. Kaget senang tidak butuh apa-apa selain ketepatan. Kalau kamu salah membaca jedanya, kamu akan memperbaiki hal yang keliru.') },
       { id: 'sinyal', title: 'Sinyal yang layak dicatat', body:
         ul(b('Matanya naik lagi ke tulisannya.') + ' Ia sedang mencocokkan tebakanmu dengan ketikannya. Artinya saran itu dianggap serius.',
           b('Jarinya menuju tombol kembali.') + ' Ia khawatir sesuatu sudah berubah tanpa izin. Kalimatmu perlu lebih jelas bahwa ini baru tawaran.',
@@ -75,7 +76,8 @@ export const points: Point[] = [
           { at: 'Menit 4–6', title: 'Buat tebakannya meleset', text: 'Minta ia menulis pelanggan dengan nama kembar. Lihat apakah salahnya ketahuan.', tag: 'jangan dilewat' },
           { at: 'Menit 6–8', title: 'Suruh ia membatalkan', text: 'Dari saran yang sudah diterima, bisakah ia kembali tanpa bantuan?' },
           { at: 'Menit 8–10', title: 'Baru bertanya', text: '“Tadi waktu berhenti pertama kali, apa yang terlintas?”', mood: 'up' }) +
-        p('Bagian ketiga dan keempat sering terlewat karena suasananya sedang gembira. Justru di sanalah kepercayaan diuji. Orang memaafkan tebakan yang salah kalau ia melihatnya sebelum tersimpan dan bisa membetulkannya sendiri.') },
+        p('Bagian ketiga dan keempat sering terlewat karena suasananya sedang gembira. Justru di sanalah kepercayaan diuji. Orang memaafkan tebakan yang salah kalau ia melihatnya sebelum tersimpan dan bisa membetulkannya sendiri.') +
+        p('Catat juga apa yang terjadi di sekelilingnya. Kalau saran itu muncul saat tiga pembeli menunggu dan ia melewatinya begitu saja, coba lihat lagi ketika warung sepi. Orang yang sama bisa menerima tawaran yang sama pada jam dua siang.') },
       { id: 'pujian', title: 'Hati-hati dengan “wah, canggih”', body:
         p('Pujian di hari pertama menyenangkan dan hampir tidak berguna sebagai bukti. Ia menilai kejutan. Kamu butuh menilai kebiasaan, dan kebiasaan baru terlihat setelah kejutannya habis.',
           'Karena itu, tetapkan sebelum pulang apa yang akan kamu lihat beberapa hari lagi. Misalnya berapa saran yang diterima, berapa yang diubah lebih dulu, dan apakah kolom keterangan masih dipakai untuk mencatat utang tanpa menyentuh sarannya. Beri tahu pemilik warung bahwa kamu akan menghitung hal itu.',
@@ -106,11 +108,13 @@ export const points: Point[] = [
       { id: 'kenapa', title: 'Kenapa jejak bisa dipercaya', body:
         p('Permintaan fitur adalah ramalan. Orang membayangkan apa yang akan ia pakai, dan ramalan sering meleset. Jejak adalah perbuatan yang sudah dibayar. Seseorang rela repot setiap hari melewati jalan yang tidak nyaman, dan kerepotan itu menunjukkan bahwa kebutuhannya nyata.',
           'Jejak juga sudah berisi rancangan. Dari “AA Kopi Susu” kamu tahu bahwa urutan penting, bahwa jumlahnya hanya beberapa, dan bahwa orang mau mengaturnya sendiri. Sebelum menggambar satu layar pun, kamu sudah punya tiga syarat.',
-          'Dan yang paling ringan: orang tidak perlu diajak pindah. Mereka sudah ada di sana.') },
+          'Dan yang paling ringan: orang tidak perlu diajak pindah. Mereka sudah ada di sana.') +
+        p('Hal ini tidak membuat permintaan orang menjadi sia-sia. Permintaan memberi tahu apa yang mereka harapkan, jejak memberi tahu apa yang mereka kerjakan. Kalau keduanya menunjuk arah yang sama, kamu bisa melangkah dengan jauh lebih tenang.') },
       { id: 'batu', title: 'Memasang batu tanpa membelokkan jalannya', body:
         p('Godaan terbesar datang setelah kamu menemukan jejak. Kamu melihat orang menamai tamu palsu, lalu merancang modul perawatan lengkap dengan jadwal teknisi dan persetujuan manajer. Batunya sudah terpasang, hanya saja di tempat lain.',
           'Batu yang baik mengikuti garis gundulnya. Di layar tempat petugas biasa membuat tamu palsu, sediakan satu pilihan “tutup kamar”, dengan alasan singkat. Langkahnya tidak boleh lebih banyak dari sebelumnya. Kalau lebih banyak, orang akan kembali menginjak rumput.',
-          'Manfaat tambahannya muncul sendiri. Laporan tamu kembali benar, dan daftar kamar rusak kini ada walau tidak pernah diminta.') },
+          'Manfaat tambahannya muncul sendiri. Laporan tamu kembali benar, dan daftar kamar rusak kini ada walau tidak pernah diminta.') +
+        p('Uji sederhananya: minta petugas menutup kamar tanpa kamu beri tahu ada yang baru. Kalau ia menemukannya di tengah kebiasaan lamanya, batunya terpasang di garis yang benar. Kalau kamu harus menunjuk, letaknya masih meleset.') },
       { id: 'pagar', title: 'Garis yang tidak layak diperkeras', body:
         p('Ada jalan setapak yang menyeberangi rel kereta. Banyak dilewati, cepat, dan mematikan. Popularitas saja tidak cukup sebagai alasan.') +
         quad('Jejak yang mana?', 'Mulailah dari kotak yang disorot, tetapi tangani dulu bila ada bahaya.',
@@ -138,7 +142,8 @@ export const points: Point[] = [
           ['Bsk', 'Besok dari kapan? Pesan yang ditulis pukul 00.20 biasanya berarti hari yang sama.'],
           ['2 dus', 'Dus kecil atau besar? Agen ini menjual keduanya.'],
           ['ke mawar', 'Jalan Mawar, Warung Mawar, atau Bu Mawar?'],
-          ['yg biasa', 'Biasa menurut pesanan terakhir, atau pesanan tersering?']) },
+          ['yg biasa', 'Biasa menurut pesanan terakhir, atau pesanan tersering?']) +
+        p('Pegawai baru di agen itu pun akan bingung membacanya. Ia butuh beberapa pekan untuk hafal siapa memesan apa. Kamu sedang meminta kode melakukannya di hari pertama.') },
       { id: 'biaya', title: 'Harga dari tebakan yang diam-diam', body:
         p('Tebakan yang gagal total tidak terlalu berbahaya, sebab orang langsung melihatnya. Yang merugikan adalah tebakan yang tampak masuk akal. Dua dus dikirim ke Jalan Mawar, padahal maksudnya Warung Mawar di ujung kota. Es mencair, ongkos dibayar dua kali, dan agen itu baru tahu setelah ditelepon.',
           'Lebih dalam lagi, kepercayaannya retak. Setelah satu kejadian semacam itu, ia akan memeriksa setiap pesanan satu per satu. Fitur yang dibuat untuk menghemat waktu berubah menjadi pekerjaan memeriksa.',
@@ -161,7 +166,8 @@ export const points: Point[] = [
       { id: 'uji', title: 'Uji dengan tulisan sungguhan', body:
         p('Kalimat contoh karanganmu selalu rapi. Kumpulkan beberapa puluh tulisan nyata dengan izin pemiliknya, hapus nama dan alamat asli, lalu baca satu per satu. Tandai tiga kelompok: jelas, punya dua arti, dan tidak bisa dibaca tanpa bertanya.',
           'Jangan hanya menghitung berapa yang terbaca benar. Hitung juga berapa yang ' + b('salah tetapi terlihat benar') + '. Itulah angka yang menentukan apakah fitur ini aman dirilis.',
-          'Kalau kelompok kedua besar, mungkin masalahnya lebih mudah diselesaikan dengan satu tombol “pesan seperti kemarin” daripada pembaca kalimat yang canggih.') },
+          'Kalau kelompok kedua besar, mungkin masalahnya lebih mudah diselesaikan dengan satu tombol “pesan seperti kemarin” daripada pembaca kalimat yang canggih.') +
+        p('Lakukan lagi beberapa pekan setelah dipakai. Orang akan mulai menulis dengan gaya baru begitu tahu aplikasinya mengerti, misalnya memendekkan nama atau menggabungkan dua pesanan dalam satu kalimat. Daftar singkatan yang lengkap di hari pertama akan tertinggal sendiri.') },
       { id: 'benar', title: 'Kapan memang gampang', body:
         p('Kalau bentuk tulisannya ketat, menebak bisa sepele. Nomor resi dengan panjang tetap, plat nomor, atau kode seperti ' + c('INV-0231') + ' dapat dikenali dengan aturan sederhana dan hasil yang nyaris selalu tepat. Bidang yang sempit dan pemakai yang sedikit juga menolong, karena semua singkatannya bisa kamu daftar.',
           'Tanyakan saja kepada diri sendiri: seandainya orang asing membaca kalimat ini tanpa penjelasan, apakah ia akan sampai pada arti yang sama? Kalau ya, silakan tulis kodenya hari ini. Kalau orang asing itu perlu bertanya, aplikasimu juga perlu.') },
@@ -193,7 +199,8 @@ export const points: Point[] = [
         p('Sekarang ubah urutannya. Penjaga mengetik nama atau tiga angka terakhir nomor HP, lalu layar menawarkan pesanan yang paling mungkin.') +
         quote('Tim Garuda, Lapangan 2, Selasa 20 Mei, 19.00 sampai 20.00. <strong>[Pesan]</strong> <strong>[Ubah]</strong>') +
         p('Tebakan harus terlihat sebagai tebakan. Tampilkan lengkap, sediakan tombol ubah di dekatnya, dan periksa dulu apakah lapangan itu memang kosong. Menawarkan jam yang sudah terisi lebih buruk daripada tidak menawarkan apa-apa.',
-          'Ada nilai yang sebaiknya tidak pernah ditebak. Jumlah uang yang sudah dibayar, persetujuan syarat, dan pilihan yang menguntungkanmu seperti langganan tambahan harus diisi sendiri oleh orangnya.') },
+          'Ada nilai yang sebaiknya tidak pernah ditebak. Jumlah uang yang sudah dibayar, persetujuan syarat, dan pilihan yang menguntungkanmu seperti langganan tambahan harus diisi sendiri oleh orangnya.') +
+        p('Kalau tebakannya dibuat dari pesanan terakhir, beri tahu asalnya dengan keterangan kecil seperti “sama seperti pekan lalu”. Penjaga jadi tahu kapan harus curiga, misalnya ketika tim itu baru saja pindah jadwal karena bulan puasa.') },
       { id: 'pindah', title: 'Langkah 4: pindahkan yang jarang disentuh', body:
         vs('Layar yang dilihat penjaga saat menelepon', 'Sebelum', 'Sesudah',
           ['Sebelas isian, delapan wajib', 'Satu kolom cari'],
@@ -204,7 +211,8 @@ export const points: Point[] = [
           'Bagian “lanjutan” harus tetap bisa ditemukan. Beri nama yang jelas, misalnya “Rompi, nama tim, catatan”, supaya orang tidak perlu membukanya hanya untuk tahu isinya.') },
       { id: 'ukur', title: 'Langkah 5: ukur ulang dengan orang yang sama', body:
         p('Kembali ke penjaga yang sama, pada jam telepon ramai, dan hitung lagi. Misalnya pelanggan tetap kini selesai dalam dua puluh detik dan pelanggan baru empat puluh lima. Periksa pula apakah kesalahan bertambah: tanggal keliru, lapangan tertukar, nomor kosong. Lebih cepat dengan lebih banyak salah pesan adalah kemunduran.',
-          'Beberapa hari kemudian, lihat seberapa sering tebakan diubah. Kalau separuh penjaga selalu mengganti lapangannya, tebakan itu tidak menolong dan sebaiknya dikosongkan.') },
+          'Beberapa hari kemudian, lihat seberapa sering tebakan diubah. Kalau separuh penjaga selalu mengganti lapangannya, tebakan itu tidak menolong dan sebaiknya dikosongkan.') +
+        p('Minta penjaga menerima satu telepon yang rumit juga, misalnya tim yang ingin dua jam di dua lapangan. Jalan singkat yang bagus tidak boleh membuat kasus panjang menjadi mustahil.') },
       { id: 'kecewa', title: 'Siapkan jawaban untuk yang kehilangan', body:
         p('Akan ada orang yang menyukai isian yang kamu pindahkan. Mungkin seorang penjaga selalu mengisi nama tim karena mencetaknya di papan. Tulis jawabannya sebelum rilis:') +
         quote('“Nama tim sekarang ada di bagian lanjutan, tidak dihapus. Kami memindahkannya supaya pesanan lewat telepon lebih cepat. Kalau Mas memakainya setiap hari, ceritakan untuk apa, mungkin ada cara yang lebih dekat.”') +
@@ -237,14 +245,16 @@ export const points: Point[] = [
           b('Pekerjaan siapa yang selesai lebih cepat karenanya?') + ' Kalau jawabannya “jadi lebih menarik”, tanyakan lagi.',
           b('Berapa langkah yang ia tambahkan untuk orang yang tidak memakainya?') + ' Ini ongkos yang paling sering disembunyikan.',
           b('Kalau orang lain yang membuatnya, apa pendapatku?') + ' Bayangkan melihatnya di aplikasi milik tim sebelah.',
-          b('Apa yang sebenarnya kutakutkan kalau ia dilepas?') + ' Tiga minggu yang terasa sia-sia? Komentar rekan? Rasa bahwa aplikasinya jadi biasa?') },
+          b('Apa yang sebenarnya kutakutkan kalau ia dilepas?') + ' Tiga minggu yang terasa sia-sia? Komentar rekan? Rasa bahwa aplikasinya jadi biasa?') +
+        p('Jawab secara tertulis. Di dalam kepala, pertanyaan keempat mudah dijawab dengan “ya, tapi keadaannya berbeda”. Di atas kertas, kalimat itu tampak seperti apa adanya, yaitu permintaan pengecualian untuk diri sendiri.') },
       { id: 'baca', title: 'Apa kata jawabanmu', body:
         table(['Pola jawaban', 'Kemungkinan', 'Tindakan'],
           ['Ada nama orang dan pekerjaan yang jelas', 'Fitur ini layak dibanggakan', 'Pertahankan, rapikan jalannya'],
           ['Sedikit pemakai, tetapi mereka sungguh bergantung', 'Berguna untuk sebagian', 'Pindahkan, sebutkan tempat barunya'],
           ['Tidak ada nama, ada ongkos untuk semua', 'Hanya kamu yang menikmatinya', 'Matikan untuk sebagian orang, lihat akibatnya'],
           ['Kamu tidak tahu', 'Belum pernah diukur', 'Cari datanya sebelum memutuskan']) +
-        p('Celengan bergoyang tadi mungkin masuk baris kedua. Beberapa anak yang lebih kecil sangat menyukainya. Jalan tengahnya: animasi hanya muncul saat target tabungan tercapai. Kegembiraannya tetap ada, dan setiap hari biasa berlalu lebih cepat.') },
+        p('Celengan bergoyang tadi mungkin masuk baris kedua. Beberapa anak yang lebih kecil sangat menyukainya. Jalan tengahnya: animasi hanya muncul saat target tabungan tercapai. Kegembiraannya tetap ada, dan setiap hari biasa berlalu lebih cepat.') +
+        p('Kalau kamu masuk baris terakhir, tahan keputusan ke dua arah. Hitung dulu berapa orang yang memakainya, lalu tanyai dua di antaranya. Pemakai yang diam sering lebih banyak daripada yang bersuara, dan kamu tidak ingin mengetahuinya setelah tombolnya hilang.') },
       { id: 'ongkos', title: 'Tentang tiga minggu yang sudah lewat', body:
         p('Pertanyaan kelima biasanya paling jujur. Kita mempertahankan sesuatu karena sudah membayar mahal, padahal pembayaran itu tidak bisa diambil kembali dengan cara apa pun. Yang masih bisa kamu pilih hanyalah ongkos mulai hari ini: detik yang dihabiskan pengguna, kode yang harus dijaga, layar yang makin sesak.',
           'Tiga minggu itu juga tidak hilang. Kamu belajar membuat animasi yang ringan, dan kamu belajar apa yang terasa menyenangkan pada hari pertama lalu mengganggu pada hari kesepuluh. Bekal itu ikut ke pekerjaan berikutnya walau kodenya dihapus.') +
@@ -259,7 +269,8 @@ export const points: Point[] = [
           'Jadi garis ujinya sederhana: apakah kebanggaanmu dibayar oleh waktu orang lain? Kalau tidak, silakan bangga.') },
       { id: 'langkah', title: 'Satu langkah dan satu salam perpisahan', body:
         p('Pilih satu fitur yang jawabannya paling membuatmu gelisah. Selama dua pekan, sembunyikan dari sebagian pengguna atau pindahkan satu lapis lebih dalam. Tentukan sebelumnya apa yang akan membuatmu mengembalikannya, misalnya tiga orang menanyakannya.',
-          'Kalau akhirnya dilepas, tulis perpisahan pendek di catatan tim: apa yang ingin ia lakukan, siapa yang sempat senang, dan apa yang kamu pelajari. Tiga kalimat cukup. Ada kepuasan tersendiri menutup sesuatu dengan rapi, dan rekan yang nanti mengusulkan celengan bergoyang versi kedua akan punya bahan bacaan.') },
+          'Kalau akhirnya dilepas, tulis perpisahan pendek di catatan tim: apa yang ingin ia lakukan, siapa yang sempat senang, dan apa yang kamu pelajari. Tiga kalimat cukup. Ada kepuasan tersendiri menutup sesuatu dengan rapi, dan rekan yang nanti mengusulkan celengan bergoyang versi kedua akan punya bahan bacaan.') +
+        p('Sebutkan juga siapa yang harus diberi tahu lebih dulu. Pemakai setia sebaiknya mendengar kabar itu darimu, sebelum menemukannya sendiri di layar yang tiba-tiba berubah.') },
     ],
   },
 ];

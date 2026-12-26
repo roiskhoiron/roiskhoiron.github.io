@@ -1,4 +1,4 @@
-import { p, ul, ol, b, h3, table, fig, node, arr, row, story, stack, vs, checks, chat, range, dots, quote, anatomy, hub } from '../../blog-html';
+import { p, ul, b, h3, table, fig, node, arr, row, story, stack, vs, checks, chat, range, dots, quote, anatomy, hub } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -20,7 +20,8 @@ export const points: Point[] = [
           { name: 'Satu masukan yang dikerjakan', does: 'Dari orang yang sudah memesan lapangan.', without: 'yang paling keras yang menang.' },
           { name: 'Tidak ada fitur besar', does: 'Tujuh hari menahan ide baru.', without: 'masalah lama tertimbun yang baru.' }) +
         p('Angka di atas hanya contoh. Yang penting, setiap baris bisa dilanggar dengan jelas. “Fokus pada pengguna” tidak bisa dilanggar siapa pun, jadi ia juga tidak menolong siapa pun.',
-          'Baris terakhir biasanya paling diperdebatkan. Bukankah momentum harus dimanfaatkan? Pertimbangkan bahwa orang yang datang karena keramaian sedang mencoba apa yang sudah ada. Turnamen tidak menolong orang yang gagal membayar uang muka.') },
+          'Baris terakhir biasanya paling diperdebatkan. Bukankah momentum harus dimanfaatkan? Pertimbangkan bahwa orang yang datang karena keramaian sedang mencoba apa yang sudah ada. Turnamen tidak menolong orang yang gagal membayar uang muka.') +
+        p('Supaya baris itu tidak terasa seperti larangan, sediakan tempat untuk ide yang ditahan. Satu catatan bernama “setelah hari ketujuh” sudah cukup. Tulis usulannya, siapa yang mengusulkan, dan masalah apa yang ingin diselesaikan. Banyak ide terlihat berbeda setelah tidur beberapa malam. Sebagian tetap bagus, dan sekarang kamu punya masukan sungguhan untuk membandingkannya.') },
       { id: 'jam', title: 'Jam-jam pertama punya aturan lain', body:
         p('Ada saat ketika menatap layar memang tugasmu. Beberapa jam setelah rilis, awasi hal yang bisa merugikan orang secara langsung. Untuk aplikasi futsal, itu berarti pembayaran yang gagal, aplikasi yang tertutup sendiri, dan satu lapangan yang terjual ke dua tim.') +
         table(['Kapan', 'Yang dilihat', 'Yang boleh menunggu'],
@@ -61,7 +62,8 @@ export const points: Point[] = [
       { id: 'mengena', title: 'Kenapa baris itu mengena', body:
         p('Empat baris pertama memosisikanmu sebagai orang yang mengamati. Kamu melihat, memilih, menahan. Baris kelima memintamu duduk di tepi kasur, lampu redup, dengan anak yang bertanya kenapa kelincinya sedih.',
           'Selama berbulan-bulan kamu membuka aplikasi itu ratusan kali. Kamu menguji tombol, memeriksa gambar, melompati halaman supaya cepat sampai ke bagian yang sedang dikerjakan. Kamu mungkin hafal setiap ceritanya tanpa pernah membacakan satu pun sampai selesai.',
-          'Orang yang menulis baris itu tidak tahu soal metrik. Justru karena itu ia melihat lubangnya. Ia menilai aplikasimu dengan satu pertanyaan yang wajar bagi siapa pun: sudah dipakai belum?') },
+          'Orang yang menulis baris itu tidak tahu soal metrik. Justru karena itu ia melihat lubangnya. Ia menilai aplikasimu dengan satu pertanyaan yang wajar bagi siapa pun: sudah dipakai belum?') +
+        p('Ada kemungkinan lain yang agak tidak nyaman. Kamu mungkin sudah tahu bahwa ada yang kurang enak, dan menghindari memakainya supaya tidak perlu melihatnya. Selama kamu hanya menguji potongan-potongan, setiap potongan tampak baik. Baru ketika satu cerita dibacakan dari awal sampai akhir, jeda dan gangguan kecilnya terasa menumpuk.') },
       { id: 'tanda', title: 'Tanda kamu sudah lama tidak memakainya', body:
         ul('Kamu selalu masuk dengan akun uji yang isinya tidak pernah berubah.',
           'Kamu tahu cara menghindari bagian yang mengganggu, dan sudah lupa bahwa itu mengganggu.',
@@ -79,7 +81,8 @@ export const points: Point[] = [
         p('Kalau penulisnya mau, ajak ia ikut. Orang yang berani menambahkan baris biasanya juga berani bilang, “Itu tombolnya di mana?”') },
       { id: 'batas', title: 'Kamu tetap satu orang', body:
         p('Memakai produk sendiri punya batas. Kamu tahu terlalu banyak, dan anakmu bukan semua anak. Kalau kamu menemukan aplikasi itu menyenangkan, jangan jadikan itu bukti bahwa orang lain juga merasakannya. Temuan yang paling bisa dipercaya dari latihan ini adalah hambatan yang kamu alami meskipun kamu yang membuatnya.',
-          'Ada juga produk yang memang tidak bisa kamu pakai sendiri. Pembuat aplikasi untuk perawat ruang gawat darurat tidak bisa pura-pura menjadi perawat. Untuk itu, ganti barisnya menjadi “dampingi satu orang selama satu giliran kerja”, dengan izin yang benar.') },
+          'Ada juga produk yang memang tidak bisa kamu pakai sendiri. Pembuat aplikasi untuk perawat ruang gawat darurat tidak bisa pura-pura menjadi perawat. Untuk itu, ganti barisnya menjadi “dampingi satu orang selama satu giliran kerja”, dengan izin yang benar.') +
+        p('Karena itu perlakukan hasilnya sebagai daftar pertanyaan. “Aku kesulitan membalik halaman dengan satu tangan” menjadi “apakah orang tua lain juga begitu?”. Dari sana kamu bisa mengamati satu atau dua keluarga lain sebelum mengubah apa pun yang besar.') },
       { id: 'undang', title: 'Sisakan ruang untuk pulpen', body:
         p('Baris kelima ada karena rencana itu ditempel di tempat yang dilihat orang lain, dan karena masih ada ruang kosong di bawahnya. Dua hal kecil itu bisa kamu sengaja. Tempel rencanamu, tinggalkan beberapa baris, dan letakkan pulpen di dekatnya.',
           'Lalu tahan keinginan membela diri kalau ada yang menulis sesuatu yang terasa terlalu sederhana. Orang di luar pekerjaanmu jarang memberi solusi teknis. Yang mereka berikan adalah pertanyaan yang sudah lama berhenti kamu ajukan. Malam ini jawab satu saja, sambil membacakan cerita tentang kelinci.') },
@@ -109,11 +112,13 @@ export const points: Point[] = [
           ['menyetor lagi dalam tujuh hari,', 'Tindakan dan batas waktunya.'],
           ['karena truk pengumpul datang tiap Sabtu.', 'Alasannya. Inilah yang sebenarnya diuji.'],
           ['Di bawah sepuluh, kita datangi warga.', 'Tindakan yang sudah disepakati.']) +
-        p('Bagian ketiga paling banyak mengajar. Kalau hasilnya sembilan, kamu tidak perlu menyimpulkan bahwa aplikasinya jelek. Mungkin satu karung baru penuh setelah dua atau tiga minggu, jadi warga memang belum punya bahan untuk disetor. Yang meleset adalah bayanganmu tentang karung.') },
+        p('Bagian ketiga paling banyak mengajar. Kalau hasilnya sembilan, kamu tidak perlu menyimpulkan bahwa aplikasinya jelek. Mungkin satu karung baru penuh setelah dua atau tiga minggu, jadi warga memang belum punya bahan untuk disetor. Yang meleset adalah bayanganmu tentang karung.') +
+        p('Kalau di timmu ada beberapa orang, minta semuanya menulis tebakan sendiri-sendiri sebelum saling melihat. Selisih di antara tebakan itu sering lebih menarik daripada rata-ratanya.') },
       { id: 'lain', title: 'Cara yang sama di tempat lain', body:
         p('Sebagian peneliti mendaftarkan dugaan dan rencana analisisnya sebelum data dikumpulkan, dengan alasan serupa: supaya mereka tidak menyesuaikan pertanyaan setelah melihat jawabannya.',
           'Guru juga bisa memakainya. Sebelum ujian, tulis nomor mana yang menurutmu paling banyak salah. Kalau ternyata murid jatuh di nomor lain, kamu menemukan bagian pelajaran yang selama ini kamu kira sudah jelas. Nilai rata-rata saja tidak akan memberi tahu hal itu.',
-          'Kamu bisa berlatih pada hal kecil. Sebelum kasir menyebut total belanja, tebak dulu. Setelah beberapa kali kamu akan tahu apakah kamu cenderung menebak terlalu rendah, dan barang apa yang selalu lupa kamu hitung.') },
+          'Kamu bisa berlatih pada hal kecil. Sebelum kasir menyebut total belanja, tebak dulu. Setelah beberapa kali kamu akan tahu apakah kamu cenderung menebak terlalu rendah, dan barang apa yang selalu lupa kamu hitung.') +
+        p('Kesamaannya ada pada urutan: tebakan, alasan, lalu hasil. Kalau urutannya dibalik, kamu tetap mendapat angka, tetapi kehilangan kesempatan untuk terkejut. Rasa terkejut itulah tanda bahwa ada sesuatu tentang dunia yang belum kamu pahami, dan ia hanya muncul kalau sebelumnya kamu berani menebak.') },
       { id: 'patah', title: 'Di mana prinsip ini berhenti menolong', body:
         ul(`${b('Saat harapan berubah menjadi target.')} Kalau orang dihukum karena meleset, mereka akan menulis tebakan rendah supaya aman. Pisahkan tebakan untuk belajar dari janji kepada atasan.`,
           `${b('Saat kamu benar-benar tidak punya pegangan.')} Produk pertama di tempat baru sulit ditebak. Tulis rentang lebar, misalnya 5 sampai 40, dan akui bahwa pekan pertama hanya untuk mencari garis awal.`,
@@ -133,7 +138,8 @@ export const points: Point[] = [
     sections: [
       { id: 'garis', title: 'Garis akhir yang meyakinkan', body:
         p('Aplikasi tiket museum yang kalian bangun akhirnya terbit. Berbulan-bulan semua percakapan mengarah ke tanggal itu. Wajar kalau tubuhmu membacanya sebagai garis akhir. Tidak banyak pekerjaan yang punya momen sejelas ini: ada tombol, ada tepuk tangan, ada sebelum dan sesudah.',
-          'Cara kita menulis rencana ikut menguatkannya. Rilis hampir selalu berada di baris paling bawah. Anggaran habis di sana, orang dipindahkan ke proyek lain keesokan harinya, dan cuti diajukan mulai tanggal itu. Semuanya mengatakan hal yang sama tanpa ada yang mengucapkannya.') },
+          'Cara kita menulis rencana ikut menguatkannya. Rilis hampir selalu berada di baris paling bawah. Anggaran habis di sana, orang dipindahkan ke proyek lain keesokan harinya, dan cuti diajukan mulai tanggal itu. Semuanya mengatakan hal yang sama tanpa ada yang mengucapkannya.') +
+        p('Mitos ini juga menghibur. Setelah berbulan-bulan menahan lelah, kita butuh percaya bahwa ada titik tempat semuanya boleh berhenti. Kebutuhan itu sah. Yang keliru hanya letak titiknya: ia dipasang tepat di saat orang lain baru mulai.') },
       { id: 'sebenarnya', title: 'Yang sebenarnya baru dimulai', body:
         p('Sebelum rilis, semua orang yang memakai aplikasi itu mengenalmu, atau setidaknya tahu bahwa mereka sedang menguji. Mereka sabar, tahu harus menekan apa, dan memberi kabar kalau macet. Sesudah rilis, datang rombongan sekolah dengan satu guru yang harus membeli empat puluh tiket sementara murid-muridnya berlarian.') +
         fig('Siapa yang memakai aplikasimu', 'Pertanyaan yang bisa dijawab berubah setelah rilis.',
@@ -155,7 +161,8 @@ export const points: Point[] = [
           ['Pesan masuk ke alamat umum', 'Ada satu nama yang membalas'],
           ['“Selesai” saat terbit', '“Selesai” saat satu masukan ditangani']) +
         p('Bagaimana kalau tanggalnya tidak bisa digeser? Kecilkan isinya. Lebih baik merilis pembelian tiket perorangan dan punya tenaga untuk melihatnya dipakai, daripada merilis perorangan, rombongan, dan keanggotaan sekaligus lalu semuanya tertidur.',
-          'Masukkan istirahat sebagai baris tersendiri. Tidur cukup setelah rilis adalah syarat supaya balasan pertamamu kepada orang asing itu terdengar manusiawi.') },
+          'Masukkan istirahat sebagai baris tersendiri. Tidur cukup setelah rilis adalah syarat supaya balasan pertamamu kepada orang asing itu terdengar manusiawi.') +
+        p('Jelaskan juga perubahan ini kepada orang yang memegang jadwal dan anggaran. Gunakan bahasa mereka: satu pekan penjagaan adalah cara termurah untuk mengetahui apakah biaya berbulan-bulan sebelumnya menghasilkan sesuatu. Kalau yang disetujui hanya tiga hari dengan satu orang, ambil. Tiga hari yang dijaga tetap jauh lebih baik daripada alamat email yang tidak dibuka siapa pun.') },
       { id: 'benar', title: 'Kapan mitos ini benar', body:
         p('Ada pekerjaan yang memang selesai saat diserahkan. Halaman undangan untuk satu acara tidak perlu dirawat setelah acaranya lewat. Laporan yang diminta satu kali boleh ditutup setelah diterima. Kalau kamu pekerja lepas dan kontraknya berakhir di hari penyerahan, melanjutkan tanpa bayaran juga tidak bijak.',
           'Untuk keadaan terakhir, tetap ada satu hal yang perlu diserahkan bersama kodenya: siapa yang akan membaca pesan pengguna mulai besok. Tulis namanya di dokumen serah terima. Kalau kolomnya kosong, bicarakan sebelum tanda tangan. Kamu juga bisa menawarkan sepekan pendampingan sebagai bagian terpisah dengan biaya yang jelas.',
@@ -177,7 +184,8 @@ export const points: Point[] = [
         h3('Hari 1: awasi yang merugikan orang') +
         p('Pasang peringatan untuk aplikasi yang tertutup sendiri dan pembayaran yang gagal. Cocokkan jumlah pesanan di aplikasi dengan jumlah kotak yang keluar dari dapur. Balas semua pesan, walau hanya “kami terima, sedang dicek”. Jangan memperbaiki hal kecil yang bisa menunggu, karena setiap perubahan di hari ini menambah satu kemungkinan sebab baru.') +
         h3('Hari 2: pakai sendiri') +
-        p('Pesan satu kotak dengan uangmu, dari kantor sungguhan, pada jam sibuk. Tunggu kurirnya. Kamu mungkin mendapati bahwa kurir menelepon dari lobi dan aplikasimu tidak pernah menanyakan lantai berapa. Catat saja dulu.') },
+        p('Pesan satu kotak dengan uangmu, dari kantor sungguhan, pada jam sibuk. Tunggu kurirnya. Kamu mungkin mendapati bahwa kurir menelepon dari lobi dan aplikasimu tidak pernah menanyakan lantai berapa. Catat saja dulu.') +
+        p('Bedakan dua catatan di hari ini. Yang pertama hal yang menghentikanmu, misalnya pembayaran yang harus diulang. Yang kedua hal yang hanya mengganggu, misalnya foto menu yang agak gelap. Pembagian sederhana ini akan mempercepat pilihan besok.') },
       { id: 'tengah', title: 'Hari 3 sampai 6: satu hal sampai selesai', body:
         p('Hari ketiga, kumpulkan masukan yang menyebut kejadian. Dalam contoh ini ada tiga: lantai kantor tidak ditanyakan, menu besok baru terlihat pukul sepuluh malam, dan pelanggan tidak bisa melewati satu hari ketika ia cuti.',
           'Pilih satu yang membuat orang berhenti memesan. Melewati satu hari tampak paling kuat, sebab orang yang tidak bisa menjeda mungkin memilih berhenti berlangganan. Hari keempat sampai keenam dipakai untuk mengerjakan, mencoba, merilis, dan memberi kabar. Dua masukan lainnya masuk antrean dengan nama pengirimnya.') +
@@ -186,7 +194,8 @@ export const points: Point[] = [
           { at: 'Hari 2', title: 'Pakai sendiri', text: 'Pesan, tunggu, terima, catat.' },
           { at: 'Hari 3', title: 'Pilih', text: 'Tiga kejadian, satu yang dikerjakan.' },
           { at: 'Hari 4–6', title: 'Kerjakan', text: 'Jeda langganan satu hari, lalu kabari.', mood: 'up' },
-          { at: 'Hari 7', title: 'Hitung', text: 'Bandingkan dengan harapan di hari 0.', mood: 'up' }) },
+          { at: 'Hari 7', title: 'Hitung', text: 'Bandingkan dengan harapan di hari 0.', mood: 'up' }) +
+        p('Kalau sampai hari keenam perbaikannya belum siap, jangan memaksakan rilis malam-malam demi menepati jadwal. Kecilkan dulu. Tombol jeda mungkin belum jadi, tetapi kamu bisa menulis di aplikasi bahwa pelanggan yang cuti cukup mengirim pesan sebelum pukul delapan pagi, lalu tim menjedanya dengan tangan. Cara itu sederhana dan sudah menolong orang hari itu juga. Kamu bahkan belajar seberapa sering jeda diminta sebelum menulis kodenya.') },
       { id: 'tujuh', title: 'Hari 7: hitung dan tulis', body:
         p('Ambil pelanggan yang memesan pertama kali di hari 1. Hanya mereka yang sudah melewati lima hari kerja penuh. Pelanggan yang datang di hari 5 belum punya kesempatan yang sama, jadi jangan dicampur.') +
         table(['Yang dicatat', 'Contoh isian'],
@@ -226,7 +235,8 @@ export const points: Point[] = [
         ul(`${b('“Membuka” atau “masuk”.')} Kamu menulis sesuatu yang mudah dihitung. Apa yang ingin ia dapat setelah membuka? Kata kerja sesudah itulah calon yang lebih baik.`,
           `${b('“Membayar”.')} Jujur dan penting untuk usahamu. Pastikan ada pula versi dari sisi orangnya, sebab langganan yang lupa dibatalkan juga menghasilkan pembayaran.`,
           `${b('Kata kerja dari hidupnya, seperti memasak atau menyetor.')} Kuat. Sekarang tanyakan apakah aplikasimu bisa mengetahuinya, atau kamu perlu bertanya langsung.`,
-          `${b('Beberapa kata kerja sekaligus.')} Kamu mungkin melayani dua kebutuhan. Mana yang dulu membuat orang pertama kali datang?`) },
+          `${b('Beberapa kata kerja sekaligus.')} Kamu mungkin melayani dua kebutuhan. Mana yang dulu membuat orang pertama kali datang?`) +
+        p('Periksa juga apakah kata kerja itu bisa gagal. “Merasa terbantu” hampir mustahil dibantah, jadi ia tidak akan pernah memberimu kabar buruk. “Memangkas rambut di tempat yang sama” bisa tidak terjadi, dan karena itulah ia berguna. Kalimat yang baik memberi kemungkinan bagimu untuk tahu bahwa kamu keliru.') },
       { id: 'kedua', title: 'Memeriksa titik kedua', body:
         p('Titik ini lebih sulit karena jawabannya tidak ada di dalam produkmu. Ia ada di kalender orang lain. Beberapa contoh untuk membandingkan:') +
         table(['Kebutuhan', 'Isian yang masuk akal'],
@@ -250,7 +260,8 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Memesan jadwal lagi dalam 45 hari.', me: true },
           { who: 'Rekan', text: 'Kalau aku: datang tepat waktu, dalam 45 hari.' },
           { who: 'Kamu', text: 'Oh. Banyak yang memesan lalu tidak datang, ya?', me: true }) +
-        p('Kalau isian kalian sama persis, coba tanya satu orang di luar tim. Kalau jauh berbeda, jangan buru-buru mencari pemenang. Tanyakan kejadian apa yang masing-masing bayangkan saat menulis.') },
+        p('Kalau isian kalian sama persis, coba tanya satu orang di luar tim. Kalau jauh berbeda, jangan buru-buru mencari pemenang. Tanyakan kejadian apa yang masing-masing bayangkan saat menulis.') +
+        p('Percakapan seperti ini biasanya singkat dan sangat berguna. Dalam contoh tadi, memesan tanpa datang ternyata merugikan pemangkas yang sudah mengosongkan jadwalnya. Kalau hanya pemesanan yang dihitung, kerugian itu tidak akan pernah terlihat di laporan mana pun.') },
       { id: 'langkah', title: 'Satu langkah berikutnya', body:
         p('Setelah kalimatnya terisi, cari tahu berapa orang yang melakukannya. Hitungan kasar sudah cukup, bahkan dari dua puluh orang pertama. Tulis tebakanmu dulu sebelum menghitung.',
           'Lalu beri tanggal pada kalimat itu. Ia boleh berubah setelah kamu lebih mengenal penggunamu, dan perubahan itu kabar baik. Yang patut dicurigai adalah kalimat yang berubah setiap kali hasilnya mengecewakan.',

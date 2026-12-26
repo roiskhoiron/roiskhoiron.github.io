@@ -30,7 +30,8 @@ export const points: Point[] = [
       { id: 'paham', title: 'Dugaan yang enak dipegang', body:
         p('Penjelasan pertama yang muncul biasanya begini: kalendernya kurang diperkenalkan. Kalau masalahnya pengetahuan, obatnya penjelasan, dan penjelasan bisa dibuat tanpa menyentuh kalendernya sama sekali.',
           'Maka kamu membuat tutorial. Delapan layar dengan panah, kotak sorot, dan tombol Lanjut. Beberapa hari kemudian kamu bertanya kepada seorang guru apakah ia sudah melihatnya. “Yang ada panahnya? Sudah. Saya pencet terus sampai hilang.”',
-          'Tutorial itu muncul tepat ketika orang membuka aplikasi untuk mengerjakan sesuatu, jadi ia berdiri di antara mereka dan tujuannya. Muncul godaan untuk menghapus tombol Lewati. Di titik itu, ada baiknya berhenti dan menghitung: selama tiga hari membuat panah, berapa pertanyaan yang sudah kamu ajukan kepada guru yang mengirim tangkapan layar tadi?') },
+          'Tutorial itu muncul tepat ketika orang membuka aplikasi untuk mengerjakan sesuatu, jadi ia berdiri di antara mereka dan tujuannya. Muncul godaan untuk menghapus tombol Lewati. Di titik itu, ada baiknya berhenti dan menghitung: selama tiga hari membuat panah, berapa pertanyaan yang sudah kamu ajukan kepada guru yang mengirim tangkapan layar tadi?') +
+        p('Dugaan itu berbahaya justru karena sopan. Tidak ada yang disalahkan dengan terang-terangan, dan rancanganmu tetap benar. Bandingkan dengan pertanyaan “kenapa mereka memilih menulis di situ?”, yang jawabannya mungkin memaksamu membongkar pekerjaan sebulan.') },
       { id: 'buku', title: 'Sebelas tahun lawan sepuluh detik', body:
         p('Kamu akhirnya bertanya, dan ia mengirim foto sebuah buku tulis. Satu murid satu halaman. Jadwal ditulis dari atas ke bawah, perubahan ditandai kata “ganti”, tunggakan ditulis di baris yang sama karena keduanya dibicarakan dengan orang tua yang sama. Buku semacam itu sudah menemaninya sebelas tahun.',
           'Bentuknya sama persis dengan isi kolom catatanmu. Ketika pindah ke aplikasi, ia mencari sesuatu yang mirip bukunya. Kalender tidak mirip. Kotak kosong di halaman murid mirip sekali.') +
@@ -42,13 +43,15 @@ export const points: Point[] = [
       { id: 'kursi', title: 'Setengah jam di kursi pojok', body:
         p('Pengetahuan tentang buku itu sudah banyak menolong. Masih ada satu hal yang belum terjawab: kenapa pengingat sebesar itu manfaatnya tetap tidak cukup menarik? Untuk itu kamu datang ke rumahnya dan duduk di pojok ruangan, dengan janji tidak membantu.',
           'Di tengah pelajaran, telepon berbunyi. Seorang ibu minta jadwal Rabu dipindah. Guru itu menjepit HP di bahu, mengetik “Rab 4 Rafi ganti Kam 5”, dan kembali ke soal pecahan. Sekitar lima belas detik. Setelah les selesai, ia mencoba hal yang sama lewat kalender: mencari, menghapus, meyakinkan, menambah, memilih murid, pelajaran, jam, dan warna. Hampir dua menit.',
-          'Kamu merancang kalender untuk orang yang duduk tenang dengan dua tangan bebas. Ia membutuhkannya sambil berdiri, dengan seseorang menunggu di telepon. Tidak ada formulir survei yang akan memberitahumu hal ini, sebab baginya menjepit HP di bahu adalah hal biasa yang tidak layak ditulis.') },
+          'Kamu merancang kalender untuk orang yang duduk tenang dengan dua tangan bebas. Ia membutuhkannya sambil berdiri, dengan seseorang menunggu di telepon. Tidak ada formulir survei yang akan memberitahumu hal ini, sebab baginya menjepit HP di bahu adalah hal biasa yang tidak layak ditulis.') +
+        p('Sejak sore itu, tolok ukurmu berubah. Rancangan yang baik adalah yang selesai sebelum ibu di ujung telepon bertanya, “Halo, Bu, masih di sana?”') },
       { id: 'jalan', title: 'Batu di atas jalan setapak', body:
         p('Sekarang pilihannya berubah. Kamu berhenti memikirkan cara memindahkan orang ke kalender, dan mulai memikirkan cara membawa kalender ke kotak catatan. Orang tetap mengetik seperti biasa. Di bawahnya muncul satu tawaran kecil.') +
         fig('Tetap mengetik di tempat yang sama', 'Kalau tawarannya diabaikan, tulisannya tetap tersimpan sebagai catatan.',
           row(node('Diketik', 'Rab 4 Rafi ganti Kam 5'), arr(), node('Ditawarkan', 'Pindahkan Rafi ke Kamis pukul 17.00?', true), arr('satu ketukan'), node('Kalender terisi', 'Pengingat ikut menyala'))) +
         p('Kedengarannya mulus, dan pengerjaannya tidak. Angka 4 bisa berarti pagi atau sore. Ada dua Rafi. Ada yang menulis “Jmt”, ada yang “Jum”. Pekerjaan yang diperkirakan dua hari bisa menjadi tiga minggu, dan sebagian tulisan tetap gagal dibaca. Karena itu aplikasi menawarkan, menunggu persetujuan, dan selalu menyimpan tulisan aslinya.',
-          'Ada juga yang harus mengalah. Pilihan warna, bagian yang paling kamu banggakan, pindah ke pengaturan. Seorang guru yang menyukainya akan mengeluh, dan keluhannya masuk akal. Kamu menjawab dengan jujur bahwa warnanya masih ada, sekarang dua ketukan lebih jauh, dan menjelaskan siapa yang tertolong oleh perubahan itu.') },
+          'Ada juga yang harus mengalah. Pilihan warna, bagian yang paling kamu banggakan, pindah ke pengaturan. Seorang guru yang menyukainya akan mengeluh, dan keluhannya masuk akal. Kamu menjawab dengan jujur bahwa warnanya masih ada, sekarang dua ketukan lebih jauh, dan menjelaskan siapa yang tertolong oleh perubahan itu.') +
+        p('Bagi guru itu, hampir tidak ada yang berubah. Ia masih mengetik singkatan yang sama di tempat yang sama. Bedanya, kini ia diingatkan sebelum murid datang, dan tahu lebih awal ketika dua jadwal bertabrakan.') },
       { id: 'tanya', title: 'Pertanyaan yang tersisa untuk dibawa', body:
         p('Kalau seluruh perjalanan ini diperas menjadi satu kebiasaan, bentuknya sebuah kalimat: ' + b('“Waktu itu sedang mencoba apa?”') + ' Pakai kalimat itu sebelum “caranya begini”. Orang akan bercerita tentang telepon yang masuk, murid yang menunggu, buku yang tertinggal di rumah. Dari cerita semacam itulah kelihatan apa yang perlu diperbaiki.',
           'Memahami alasannya tidak berarti menuruti semuanya. Ada tiga keadaan yang butuh jawaban lain:') +
@@ -92,7 +95,8 @@ export const points: Point[] = [
           b('Dilakukan banyak orang dengan pola serupa?') + ' Permudah di tempat mereka sudah melakukannya.',
           b('Baru dan jarang dipakai?') + ' Satu kalimat penjelasan di layar mungkin cukup.',
           b('Hanya satu orang dan aman?') + ' Bantu orangnya, catat kejadiannya, tunggu yang kedua.') +
-        p('Urutan tersebut mencegah dua kekeliruan yang berlawanan: menolak semua yang tidak sesuai rancangan, dan membangun fitur untuk setiap cerita yang mengharukan.') },
+        p('Urutan tersebut mencegah dua kekeliruan yang berlawanan: menolak semua yang tidak sesuai rancangan, dan membangun fitur untuk setiap cerita yang mengharukan.') +
+        p('Kalau dua orang di timmu memilih nasib yang berbeda untuk satu kejadian, biasanya keduanya membayangkan orang yang berbeda. Kembalilah ke ceritanya: siapa, sedang apa, dan siapa yang ikut terkena akibatnya.') },
       { id: 'periksa', title: 'Daftar periksa', body:
         checks('Sebelum mengubah atau menjelaskan apa pun',
           'Aku tahu bagian mana yang dipakai, tidak hanya seberapa sering aplikasinya dibuka.',
@@ -110,7 +114,8 @@ export const points: Point[] = [
         ul(b('“Aku langsung membuat panduan.”') + ' Refleks yang umum. Lain kali, hubungi satu orang sebelum menulis layar pertamanya.',
           b('“Aku bertanya, tetapi lewat formulir.”') + ' Bagus untuk menghitung. Tambahkan satu kunjungan supaya kamu tahu apa yang layak dihitung.',
           b('“Aku menuruti semua yang mereka minta.”') + ' Kepedulianmu sudah ada. Latih memisahkan kebutuhan dari cara, terutama kalau menyangkut data orang lain.',
-          b('“Aku tahu alasannya, tetapi sayang melepas buatanku.”') + ' Wajar. Coba pindahkan dulu, jangan langsung dihapus, dan lihat siapa yang mencarinya.') },
+          b('“Aku tahu alasannya, tetapi sayang melepas buatanku.”') + ' Wajar. Coba pindahkan dulu, jangan langsung dihapus, dan lihat siapa yang mencarinya.') +
+        p('Tidak ada titik yang memalukan di daftar itu. Semuanya berawal dari niat menolong. Yang membedakan hanyalah seberapa cepat kamu sampai ke orangnya, dan setiap percakapan membuat jarak itu lebih pendek.') },
       { id: 'langkah', title: 'Satu langkah saja', body:
         p('Pilih satu kolom yang isinya tidak cocok dengan namanya. Hubungi satu pengisinya dan minta dua puluh menit di jam tersibuknya. Bawa kertas, tinggalkan keinginan untuk menjelaskan.',
           'Sepulangnya, tulis satu kalimat yang berisi keadaan, tujuan, dan batas waktu, misalnya “mencatat titipan sambil melayani pembeli, dalam sepuluh detik”. Tempelkan di dekat layarmu. Saat rancangan berikutnya terasa sudah bagus, baca kalimat itu keras-keras dan periksa apakah rancanganmu masih muat di dalamnya.') },

@@ -36,7 +36,8 @@ export const points: Point[] = [
       { id: 'ember', title: 'Sembilan dari seratus', body:
         p('Hari kelima kamu membuka laporan yang belum pernah kamu lihat. Kamu mengambil seratus pengguna pertama dan mengikuti jejaknya. Hari pertama hampir semuanya membuka resep. Hari kedua tinggal belasan. Hari keempat, sembilan.',
           'Grafik di kulkas tetap naik karena orang baru terus berdatangan dan menutupi yang pergi. Seperti ember bocor di bawah keran yang deras, permukaan airnya tampak baik-baik saja.',
-          'Apakah sembilan itu buruk? Kamu tidak tahu. Orang memang tidak memasak resep baru setiap hari, jadi ukuran harian mungkin tidak adil. Kamu juga tidak pernah menentukan berapa kali seseorang seharusnya kembali. Tidak ada garis untuk membandingkan, dan angkanya tidak bercerita kenapa sembilan puluh satu orang lainnya berhenti.') },
+          'Apakah sembilan itu buruk? Kamu tidak tahu. Orang memang tidak memasak resep baru setiap hari, jadi ukuran harian mungkin tidak adil. Kamu juga tidak pernah menentukan berapa kali seseorang seharusnya kembali. Tidak ada garis untuk membandingkan, dan angkanya tidak bercerita kenapa sembilan puluh satu orang lainnya berhenti.') +
+        p('Yang bisa kamu lakukan hanyalah mengikuti kelompok berikutnya dengan cara yang sama, dengan batas waktu yang lebih masuk akal untuk urusan dapur. Kira-kira sepekan, sebab banyak orang mencoba resep baru saat libur. Setelah itu kamu punya dua kelompok untuk dibandingkan. Sebabnya harus dicari di tempat lain.') },
       { id: 'kunyit', title: 'Jari yang kuning', body:
         p('Alasannya ternyata sudah ditulis seseorang. Ada empat belas ulasan. Tiga belas bintang lima, hampir semuanya dari sepupu, teman, dan tetangga. Satu bintang dua dari orang asing, yang sejak kemarin sengaja tidak kamu buka.') +
         quote('“Resepnya enak, sotonya jadi. Tapi layar HP mati terus waktu saya masak. Tangan penuh kunyit, harus cuci tangan dulu buat nyalain. Tiga kali begitu saya pakai buku saja.”') +
@@ -85,7 +86,8 @@ export const points: Point[] = [
       { id: 'jejak', title: 'Perjalanan selembar kertas', body:
         p('Selembar kertas menempel di kulkas. Di satu sisinya ada grafik unduhan yang menanjak. Di sisi baliknya, beberapa hari kemudian, ada satu angka dan satu masukan. Seluruh pelajarannya terjadi di antara kedua sisi itu.') +
         fig('Membalik kertas', 'Yang berubah adalah pertanyaannya.',
-          row(node('Berapa yang datang?', 'Unduhan'), arr(), node('Siapa yang terbantu?', 'Jadi memasak'), arr(), node('Siapa yang kembali?', 'Dalam tujuh hari'), arr(), node('Kenapa ada yang berhenti?', 'Layar mati, tangan kunyit', true))) },
+          row(node('Berapa yang datang?', 'Unduhan'), arr(), node('Siapa yang terbantu?', 'Jadi memasak'), arr(), node('Siapa yang kembali?', 'Dalam tujuh hari'), arr(), node('Kenapa ada yang berhenti?', 'Layar mati, tangan kunyit', true))) +
+        p('Awalnya kamu menghitung orang yang datang dan merasa sudah tahu segalanya. Kemudian ada yang bertanya apakah mereka jadi memasak. Lalu kamu menemukan bahwa sebagian besar tidak kembali, dan satu ulasan yang kamu hindari ternyata sudah menuliskan sebabnya. Tidak ada satu pun langkah itu yang butuh alat mahal. Semuanya butuh kesediaan bertanya sekali lagi setelah angkanya terlihat bagus.') },
       { id: 'enam', title: 'Enam gagasan dalam enam baris', body:
         table(['Gagasan', 'Yang perlu diingat', 'Kalimat siap pakai'],
           ['Menyegarkan dasbor', 'Lihat angka yang bisa mengubah tindakanmu.', '“Kalau turun, aku akan apa?”'],
@@ -113,7 +115,8 @@ export const points: Point[] = [
           'Pengirim masukan sudah dikabari.') },
       { id: 'kecuali', title: 'Kapan aturan ini dilonggarkan', body:
         p('Pada jam-jam awal, tatap layar sesering yang diperlukan untuk menjaga pembayaran dan kerusakan. Kalau ada data yang bocor atau uang yang hilang, semua rencana di atas berhenti sampai masalahnya tertangani.',
-          'Kalau penggunamu masih segelintir, ganti semua hitungan dengan percakapan. Kalau kebutuhannya tahunan, jangan memaksa orang kembali dalam sepekan. Cari tanda lain bahwa mereka sudah terbantu.') },
+          'Kalau penggunamu masih segelintir, ganti semua hitungan dengan percakapan. Kalau kebutuhannya tahunan, jangan memaksa orang kembali dalam sepekan. Cari tanda lain bahwa mereka sudah terbantu.') +
+        p('Menahan fitur besar selama tujuh hari juga boleh dilanggar kalau ada kewajiban yang tidak bisa digeser, misalnya aturan yang mulai berlaku pekan itu. Tulis alasannya di lembar rencana. Pengecualian yang tertulis tetap menjaga rencana, sedangkan pengecualian yang diam-diam akan menghapusnya.') },
       { id: 'posisi', title: 'Sudah sampai mana kamu?', body:
         p('Ada yang bertanya, “Aplikasimu gimana setelah rilis?” Perhatikan jawaban pertamamu.') +
         ul(`${b('Kamu menyebut jumlah unduhan.')} Awal yang wajar. Langkah berikutnya adalah menemukan satu tindakan yang membuktikan orang terbantu.`,

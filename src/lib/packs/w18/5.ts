@@ -37,6 +37,9 @@ export const points: Point[] = [
         p('Ada godaan untuk menghitung sampai tepat. Lawan godaan itu. Keputusan yang akan kamu ambil sama saja untuk 58 atau 64 transaksi. Yang mengubah keputusan adalah perbedaan antara tiga, enam puluh, dan enam ribu.',
           'Tulis angkanya dengan tanda bahwa itu perkiraan dan sebutkan dari mana asalnya: “± 60, dari catatan kasir sejak 15.00, belum termasuk toko yang offline.” Orang yang membacanya nanti tahu seberapa jauh angka itu bisa dipercaya, dan siapa pun bisa memperbaruinya.',
           'Batasi waktunya juga. Kalau dalam sepuluh menit angkanya belum keluar, itu temuan tersendiri: catatanmu belum cukup untuk menjawab pertanyaan sepenting ini. Pakai perkiraan dari laporan toko, lanjutkan, dan simpan kekurangan itu untuk dibereskan setelahnya.') },
+      { id: 'ulang', title: 'Hitung lagi setelah bertindak', body:
+        p('Satu hitungan hanya memotret satu saat. Lima belas menit setelah instruksi dikirim ke toko, ulangi pencarian yang sama. Kalau jumlahnya naik dan muncul toko yang tadinya sehat, batas yang kamu gambar sudah tidak berlaku dan daftar penerima kabar harus ditambah.',
+          'Simpan juga cara menghitungnya. Tempel kuerinya di grup supaya orang lain bisa menjalankannya dengan cara yang sama. Dua orang yang menghitung dengan definisi berbeda akan menghasilkan dua angka, dan perdebatan tentang angka mana yang benar bisa menghabiskan waktu yang seharusnya dipakai menolong kasir.') },
       { id: 'kecuali', title: 'Kapan boleh langsung bertindak', body:
         p('Kalau rilis baru saja keluar lima menit lalu, kegagalan muncul tepat setelahnya, dan kamu punya cara mundur yang sudah teruji, mundurlah sekarang. Menghitung bisa dilakukan sambil menunggu versi lama kembali.',
           'Demikian pula ketika kerusakannya masih terus bertambah dan sulit dibalik, misalnya data pelanggan tertimpa setiap detik. Hentikan dulu alirannya, baru ukur seberapa jauh ia sudah berjalan. Di luar keadaan seperti itu, beberapa menit menghitung hampir selalu lebih murah daripada memperbaiki hal yang salah dengan penuh percaya diri.') }
@@ -71,6 +74,11 @@ export const points: Point[] = [
         p('Menahan diri lebih mudah kalau dugaanmu tetap dihargai. Coba balas begini:') +
         quote('“Dugaanku perubahan penyimpanan tiket kemarin, sudah kucatat. Kuhitung dulu yang kena, lima menit.”') +
         p('Kalau kamu yang bertanya, bantu rekanmu dengan cara yang sama. “Tahan dulu” saja terdengar seperti membungkam. Tambahkan alasannya: “Aku perlu tahu bus mana supaya bisa menelepon terminal yang benar.” Orang jauh lebih rela menunggu ketika ia tahu angkanya akan dipakai untuk apa.') },
+      { id: 'keliru', title: 'Kalau dugaanmu ternyata keliru', body:
+        p('Misalkan hitungannya membantah ceritamu. Tiket yang dibeli dua minggu lalu, jauh sebelum perubahan kemarin, juga gagal dibuka. Rasanya tidak enak, terutama setelah kamu mengucapkan “aku tahu” di depan semua orang.',
+          'Katakan saja: “Dugaanku gugur, tiket lama juga kena.” Kalimat pendek itu menyelamatkan rekan-rekanmu dari jalan buntu yang sama. Dugaan yang gugur dengan bukti adalah kemajuan, karena satu kemungkinan sudah dicoret dan tidak perlu diperiksa dua kali.',
+          'Sebaliknya, kalau angkanya cocok, kamu kembali ke kode dengan bekal lebih banyak: jam mulai yang jelas, daftar bus yang kena, dan satu contoh tiket gagal untuk dicoba berulang. Perbaikan yang kamu tulis sesudahnya bisa diuji dengan tiket itu, sebelum dilepas ke semua penumpang.',
+          'Dalam dua kemungkinan itu, lima menit tadi tidak hilang. Yang hilang hanya kesempatan untuk terlihat paling cepat.') },
       { id: 'dua', title: 'Kalau orangnya cukup, kerjakan berdampingan', body:
         p('Tahan dulu tidak selalu berarti semua orang berhenti. Bila ada dua orang yang memahami sistem, satu menghitung dan satu memeriksa dugaan, dengan batas yang jelas: membaca boleh, mengubah belum. Orang yang memeriksa dugaan cukup mencari bukti yang mendukung atau membantahnya.',
           'Yang perlu dihindari adalah perbaikan yang berangkat sebelum ukurannya diketahui. Perubahan di server mengaburkan hitungan. Kalau kegagalan mendadak turun pada 06.18, kamu tidak lagi tahu apakah itu karena tindakanmu, karena bus sudah berangkat, atau karena orang berhenti mencoba.',
@@ -104,6 +112,10 @@ export const points: Point[] = [
           ['Biasanya jalan', 'Dicek barusan, oleh seseorang yang disebut'],
           ['Kemarin rekapnya benar', 'Rekap hari ini dihitung ulang untuk satu regu']) +
         p('Kesalahan di sini mahal, sebab kamu mengalihkan beban ke bagian itu. Kalau ternyata ia ikut sakit, jalan daruratmu menjadi gangguan kedua.') },
+      { id: 'cari', title: 'Cara menemukan batasnya', body:
+        p('Mulailah dari tujuan pengguna, lalu berjalan mundur. Kepala regu ingin melihat siapa yang sudah hadir. Dari mana layar itu mengambil daftarnya? Dari penyimpanan. Apakah penyimpanan berisi data pagi ini? Buka dan lihat. Begitu kamu bertemu langkah yang benar, kamu berdiri tepat di perbatasan.',
+          'Periksa juga ke samping. Bagian lain yang memakai sumber yang sama bisa menjadi pembanding murah. Rekap gaji membaca penyimpanan yang sama dengan layar regu, jadi kalau rekapnya terisi, sumbernya hidup dan layarnya yang bermasalah.',
+          'Terakhir, tanyakan apakah ada kelompok yang tidak mengeluh. Kalau gudang malam bisa melihat daftarnya dan kantor pusat tidak, bandingkan kedua tempat itu: jaringan, versi layar, hak akses. Orang yang tidak mengeluh jarang ditanya, padahal mereka membawa separuh petunjuk.') },
       { id: 'lain', title: 'Prinsip yang sama di luar komputer', body:
         p('Ketika jembatan utama sebuah kota ditutup, petugas lalu lintas tidak memulai dengan membongkar beton. Mereka memetakan jalan mana yang masih bisa dilewati, kendaraan seberat apa yang boleh masuk, dan jam berapa jalan itu sanggup menampung. Insinyur memeriksa jembatannya di waktu yang sama, dan warga sudah bisa berangkat kerja.',
           'Perhatikan bahwa jalan alternatif punya kapasitas. Jalan kampung yang tiba-tiba dilewati semua truk akan ikut rusak. Begitu juga sistemmu: kalau semua orang diarahkan ke formulir manual, orang yang membaca formulir itu menjadi titik macet yang baru.') },
@@ -144,6 +156,13 @@ export const points: Point[] = [
       { id: 'ganti', title: 'Keyakinan penggantinya', body:
         p('Coba pegang ini: ' + b('hitungan pertama adalah bagian dari perbaikan') + '. Ia memilihkan kecepatan, jumlah orang, dan siapa yang harus diberi kabar. Ia juga menjadi pembanding. Setelah perbaikan dirilis, kamu bisa melihat apakah angkanya benar-benar turun, atau hanya laporannya yang berhenti datang.',
           'Tanpa angka awal, kalimat “sudah beres” tidak punya sandaran. Kamu hanya punya perasaan bahwa grup lebih sepi.') },
+      { id: 'siap', title: 'Supaya hitungan pertama benar-benar cepat', body:
+        p('Orang yang bisa menghitung dalam tiga menit biasanya sudah menyiapkan jalannya. Untuk aplikasi tagihan tadi, persiapannya cukup kecil:') +
+        ul('Satu pencarian tersimpan yang menampilkan tagihan bulan ini dengan nilai jauh di atas bulan lalu, dikelompokkan per wilayah.',
+          'Satu pencarian untuk pembayaran yang gagal, per jam.',
+          'Angka normalnya, supaya kamu tahu apakah 40 kegagalan itu banyak atau memang biasa terjadi setiap hari.') +
+        p('Butir ketiga sering terlupa. Kegagalan hampir tidak pernah nol, sebab selalu ada kartu yang ditolak atau saldo yang kurang. Tanpa angka hari biasa sebagai pembanding, kamu bisa mengumumkan darurat untuk hari yang sebenarnya normal.',
+          'Simpan ketiganya di satu tempat, lalu minta rekan yang jarang membuka basis data untuk mencobanya. Kalau ia berhasil, tim tidak bergantung padamu saat kejadian berikutnya.') },
       { id: 'jawab', title: 'Kalau ada yang berkata “kelamaan menghitung”', body:
         p('Kamu tidak perlu berdebat soal prinsip di tengah kejadian. Tawarkan batas waktu dan alasan yang konkret: “Beri aku lima menit. Aku mau tahu ini satu rumah atau satu wilayah, supaya kita tahu perlu menutup pembayaran atau tidak.”',
           'Sesudah lima menit, laporkan apa adanya, termasuk kalau hasilnya setengah jadi. “Minimal 200 rumah, semuanya di wilayah utara, sisanya belum kucek” sudah cukup untuk mengambil keputusan. Menepati batas waktu itu juga membuat orang lebih percaya saat kamu memintanya lagi lain kali.') },
@@ -195,6 +214,10 @@ WHERE status = 'gagal'
           'Jam mulai ditulis sebagai rentang, dengan zona waktu yang sama.',
           'Bagian yang masih sehat sudah kucoba sendiri.',
           'Angka kasar ditandai kasar, lengkap dengan sumbernya.') },
+      { id: 'pakai', title: 'Dari empat jawaban ke satu keputusan', body:
+        p('Jawaban yang tidak dipakai hanya menjadi hiasan. Setelah pesan terkirim, terjemahkan angkanya menjadi tindakan. Tiga puluh delapan orang di dua kursus berarti kamu bisa menghubungi mereka satu per satu lewat email, tanpa perlu memasang pengumuman untuk seluruh peserta. Kalau angkanya tiga ribu, pengumuman di halaman unduh jauh lebih masuk akal.',
+          'Karena nilai ujian aman, tidak ada alasan menghentikan ujian yang sedang berlangsung. Karena dua kursus lain berhasil, tombolnya tidak perlu dimatikan untuk semua orang. Cukup ganti halaman kosong pada dua kursus tadi dengan petunjuk menghubungi admin.',
+          'Tulis keputusan itu tepat di bawah angkanya. Orang yang membaca belakangan akan paham kenapa timmu bertindak sebesar itu, dan bisa mengubahnya kalau hitungan berikutnya berbeda.') },
       { id: 'macet', title: 'Kalau waktunya habis', body:
         p('Sepuluh menit lewat dan pertanyaan kedua belum terjawab? Kirim yang ada dan tulis “belum tahu” pada sisanya. Pesan dengan dua jawaban dan dua lubang masih lebih berguna daripada keheningan.',
           'Kalau catatannya sama sekali tidak ada, pakai pengganti: tanya layanan pelanggan, bandingkan jumlah unduhan jam ini dengan jam yang sama kemarin, atau minta dua orang mencoba dari tempat berbeda. Setelah reda, jadikan kekosongan itu pekerjaan pertama yang kamu masukkan ke daftar.') }
@@ -230,6 +253,10 @@ WHERE status = 'gagal'
           ['Ada, tapi datanya tercecer', 'Jalan masuk ada, jalan kembali belum', 'Siapkan formulir dengan kolom yang sama'],
           ['Ada, sampai jadi kebiasaan', 'Gangguannya tidak pernah selesai', 'Beri tanggal berakhir']) +
         p('Baris terakhir layak dicermati. Jalan darurat yang terlalu nyaman bisa menutupi kerusakan selama berbulan-bulan. Tim teknis merasa tenang karena tidak ada keluhan, sementara seseorang di belakang meja menyalin data dengan tangan setiap sore.') },
+      { id: 'adil', title: 'Siapa yang menanggung jalan darurat?', body:
+        p('Ada satu pertanyaan lagi yang jarang diajukan: siapa yang membayar ketika cara lama dipakai? Bagi tim teknis, nota tulis berarti waktu tambahan untuk memperbaiki. Bagi petugas puskesmas, nota yang sama berarti menulis ulang puluhan nama ke sistem setelah jam pulang.',
+          'Kalau jalan daruratmu selalu dibayar oleh orang yang sama, mereka akan pelan-pelan berhenti memakainya atau berhenti memberi tahu. Tanyakan berapa lama pekerjaan susulannya, lalu bantu meringankan. Kadang cukup dengan menyediakan cara memasukkan data sekaligus dari satu berkas, atau dengan ikut duduk mengetik sampai selesai.',
+          'Kebaikan sekecil itu punya akibat praktis. Orang yang merasa dibantu akan menelepon lebih awal pada gangguan berikutnya.') },
       { id: 'siap', title: 'Memilih satu untuk disiapkan', body:
         p('Kamu tidak perlu rencana cadangan untuk semua fitur. Pilih satu hal yang kalau berhenti selama sejam akan membuat orang terjebak: tidak bisa pulang, tidak bisa berobat, tidak bisa menerima barangnya. Untuk satu hal itu, tulis setengah halaman.') +
         ul('Tanda kapan jalan darurat mulai dipakai.', 'Siapa yang boleh memutuskannya, beserta satu cadangan.', 'Langkah untuk petugas, dengan bahasa petugas.', 'Apa yang harus dicatat supaya datanya bisa dimasukkan kembali.', 'Tanda kapan kembali ke cara biasa.') +

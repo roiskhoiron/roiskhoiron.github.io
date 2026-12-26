@@ -25,7 +25,8 @@ export const points: Point[] = [
         p('Mode gelap mungkin diminta lebih banyak orang. Namun, orang yang tidak menemukan bukunya tidak akan sempat menikmati mode apa pun. Pilih masukan yang menjelaskan mengapa seseorang berhenti sebelum sampai ke tujuannya.') +
         fig('Di mana orang berhenti', 'Masukan yang dipilih duduk tepat di jalur menuju angka yang dipilih.',
           row(node('Mencari buku', 'Judul tidak ketemu', true), arr(), node('Memesan', 'Mode gelap, huruf besar'), arr(), node('Mengambil', 'Pengingat'), arr(), node('Meminjam lagi', 'Angka yang dilihat'))) +
-        p('Perhatikan hubungan keduanya. Kalau pencarian diperbaiki dan dugaanmu benar, lebih banyak orang mendapat buku, lalu lebih banyak yang kembali. Angka dan masukan yang tidak punya hubungan seperti ini akan membuatmu bekerja di satu tempat sambil menonton tempat lain.') },
+        p('Perhatikan hubungan keduanya. Kalau pencarian diperbaiki dan dugaanmu benar, lebih banyak orang mendapat buku, lalu lebih banyak yang kembali. Angka dan masukan yang tidak punya hubungan seperti ini akan membuatmu bekerja di satu tempat sambil menonton tempat lain.') +
+        p('Kalau dua masukan sama-sama berada di jalur itu, pilih yang letaknya lebih awal. Memperbaiki pengingat pengembalian tidak akan terasa oleh orang yang sudah menyerah saat mencari judul. Hambatan di depan menyaring semua orang yang seharusnya sampai ke belakang.') },
       { id: 'harga', title: 'Pilihan ini ada tagihannya', body:
         p('Memilih satu berarti menunda sisanya, dan penundaan mengenai orang sungguhan. Rekan yang sudah dua malam mengerjakan halaman rekomendasi berhak kesal. Katakan alasannya, simpan hasil kerjanya di tempat yang jelas, dan sebutkan kapan keputusan itu ditinjau.',
           'Perbaikannya sendiri juga tidak gratis. Pencarian yang lebih longgar akan menemukan “Laskar Pelangi” walau hurufnya kurang satu. Ia juga akan menampilkan lebih banyak hasil yang meleset, sehingga urutannya harus diatur supaya judul yang paling cocok tetap di atas.') +
@@ -60,7 +61,8 @@ export const points: Point[] = [
       { id: 'dibalik', title: 'Apa yang sedang ditanyakan', body:
         p('“Separuh” adalah kabar tentang kemajuan sekaligus permintaan untuk dilihat. Di belakangnya ada beberapa pertanyaan yang jarang diucapkan: apakah kerjaku sia-sia, kenapa aku baru tahu sekarang, dan apakah hal yang sama akan terjadi lagi.',
           'Kamu mungkin tergoda menjawab dengan grafik. Datanya memang mendukung, tetapi data menjawab pertanyaan “mana yang penting”. Rekanmu sedang bertanya sesuatu yang lain, dan ia akan merasa diabaikan oleh jawaban yang sepenuhnya benar.',
-          'Ada tekanan lain yang bekerja diam-diam. Kerja yang sudah dikeluarkan terasa seperti alasan untuk meneruskan. Padahal dua malam itu tidak akan kembali, entah fiturnya selesai atau tidak. Yang bisa dipilih hanyalah malam-malam berikutnya.') },
+          'Ada tekanan lain yang bekerja diam-diam. Kerja yang sudah dikeluarkan terasa seperti alasan untuk meneruskan. Padahal dua malam itu tidak akan kembali, entah fiturnya selesai atau tidak. Yang bisa dipilih hanyalah malam-malam berikutnya.') +
+        p('Karena itu perhatikan jedanya. Kalau rekanmu diam beberapa detik setelah kamu bicara, jangan buru-buru mengisinya dengan alasan tambahan. Diam itu sering berarti ia sedang memindahkan rencana di kepalanya, dan ia butuh waktu untuk itu.') },
       { id: 'jebakan', title: 'Kalimat yang kelihatan baik', body:
         vs('Yang keluar pertama, dan gantinya', 'Terucap refleks', 'Lebih menolong',
           ['“Tenang, nggak kebuang kok.”', '“Dua malammu berhenti di sini dulu, dan itu nggak enak.”'],
@@ -106,7 +108,8 @@ export const points: Point[] = [
           'Dari sini tebakanmu bisa ke mana saja. Tombolnya kurang besar? Prosesnya lambat? Kamu bisa menghabiskan sepekan mencoba semuanya.',
           'Lalu satu ketua kelompok bercerita: “Undangannya minta alamat email. Ibu-ibu di gang saya nggak ada yang pakai email.” Sekarang ruangan itu terang. Tanpa angka, kamu tidak akan tahu bahwa ceritanya menyangkut layar tempat lebih dari separuh orang berhenti. Tanpa cerita, kamu masih mengganti ukuran tombol.') +
         fig('Dari luas ke dalam, lalu kembali', 'Angka memilih tempat bertanya. Cerita memberi dugaan. Angka memeriksa dugaan itu.',
-          row(node('Angka', '30 dari 50 berhenti di sini'), arr('tanya'), node('Cerita', '“Nggak ada yang pakai email”', true), arr('ubah'), node('Angka lagi', 'Berapa yang berhenti sekarang?'))) },
+          row(node('Angka', '30 dari 50 berhenti di sini'), arr('tanya'), node('Cerita', '“Nggak ada yang pakai email”', true), arr('ubah'), node('Angka lagi', 'Berapa yang berhenti sekarang?'))) +
+        p('Perhatikan bahwa cerita itu belum membuktikan apa pun untuk dua puluh sembilan orang lainnya. Mungkin sebagian berhenti karena alasan lain. Yang berubah adalah kualitas dugaanmu. Kamu sekarang bisa mencoba undangan lewat tautan yang dikirim di WhatsApp, lalu melihat apakah jumlah yang berhenti di layar itu berkurang.') },
       { id: 'sendiri', title: 'Akibatnya kalau dipakai sendirian', body:
         p(`${b('Hanya angka.')} Kamu menjadi pandai mengutak-atik. Setiap perubahan terasa ilmiah karena ada grafiknya, padahal dugaan yang diuji datang dari kepalamu sendiri. Kamu bisa menemukan warna tombol terbaik untuk layar yang seharusnya tidak meminta email.`,
           `${b('Hanya cerita.')} Kamu menjadi pelayan bagi suara yang paling keras. Seorang ketua kelompok yang fasih dan sering menelepon bisa membelokkan seluruh rencana untuk kebutuhan yang hanya ia miliki. Kamu merasa dekat dengan pengguna, sementara puluhan orang diam menghadapi masalah lain.`,
@@ -139,7 +142,8 @@ export const points: Point[] = [
           { at: 'Senin', title: 'Tanggal gajian', text: 'Banyak orang baru punya uang.' },
           { at: 'Selasa', title: 'Halaman pesanan baru', text: 'Lima langkah menjadi tiga.', tag: 'Perbaikanmu' },
           { at: 'Rabu', title: 'Tautan dibagikan', text: 'Seorang pelanggan memuji nastarmu di grup RT.', mood: 'up' },
-          { at: 'Jumat', title: 'Pesanan ramai', text: 'Dua pekan lagi hari raya.', mood: 'up' }) },
+          { at: 'Jumat', title: 'Pesanan ramai', text: 'Dua pekan lagi hari raya.', mood: 'up' }) +
+        p('Coba bayangkan sebaliknya. Seandainya pekan itu pesanan turun, apakah kamu akan bilang, “Turun karena perbaikanku”? Kemungkinan besar kamu akan menyebut hujan, tanggal tua, atau pesaing baru. Kalau penjelasan dari luar hanya dipanggil saat hasilnya buruk, kamu sedang memilih cerita yang enak didengar. Hujan dan tanggal gajian bekerja pada pekan yang baik maupun yang buruk.') },
       { id: 'kebetulan', title: 'Bahkan tanpa sebab, angka bergoyang', body:
         p('Ada penjelasan yang paling sering dilupakan: tidak ada yang berubah. Lempar koin sepuluh kali, lalu sepuluh kali lagi. Hasilnya jarang sama persis, padahal koinnya sama.',
           'Dengan hanya 60 orang, goyangan seperti itu besar. Rentang di bawah memperkirakan angka sebenarnya yang masih cocok dengan data setiap pekan.') +
@@ -176,7 +180,8 @@ export const points: Point[] = [
       { id: 'kumpul', title: 'Kumpulkan di satu tempat', body:
         p('Contohnya aplikasi pengelola kos. Pemilik mencatat kamar, penyewa, dan tagihan bulanan. Seminggu setelah rilis ada dua belas masukan yang tersebar: empat di toko aplikasi, lima di WhatsApp, dua di email, satu disampaikan langsung oleh pamanmu.',
           'Salin semuanya ke satu lembar, satu baris satu masukan, dengan kata-kata asli pengirimnya. Jangan diringkas dulu. “Susah nagih” dan “Tagihan nggak bisa dikirim ulang kalau penyewa ganti nomor” akan tampak sama kalau kamu meringkasnya menjadi “masalah tagihan”.',
-          'Catat pula siapa pengirimnya dan cara menghubunginya kembali. Kamu akan membutuhkannya di langkah terakhir.') },
+          'Catat pula siapa pengirimnya dan cara menghubunginya kembali. Kamu akan membutuhkannya di langkah terakhir.') +
+        p('Pasang batas waktu untuk mengumpulkan, misalnya sampai Rabu sore. Masukan yang datang setelahnya masuk putaran berikut. Tanpa batas, daftar itu akan terus tumbuh dan kamu selalu punya alasan untuk belum memilih.') },
       { id: 'saring', title: 'Tiga saringan berurutan', body:
         h3('Saringan 1: adakah kejadiannya?') +
         p('“Warnanya kurang segar” dan “semangat terus” disisihkan. Begitu juga “tambahin fitur dong”. Tidak dibuang selamanya, hanya tidak ikut diperebutkan hari ini. Tersisa tujuh.') +
@@ -189,7 +194,8 @@ export const points: Point[] = [
           [7, 'Menyebut kejadian'],
           [4, 'Datang dari pemakai sungguhan'],
           [2, 'Membuat orang berhenti'],
-          [1, 'Yang dikerjakan']) },
+          [1, 'Yang dikerjakan']) +
+        p('Tulis tanda di samping setiap baris yang gugur, berisi nomor saringannya. Kalau rekanmu tidak setuju, kalian bisa langsung membicarakan satu saringan untuk satu baris, tanpa mengulang semuanya.') },
       { id: 'pilih', title: 'Memutuskan di antara dua yang tersisa', body:
         p('Dua finalis sering sama-sama layak. Taruh berdampingan dan jawab pertanyaan yang sama untuk keduanya.') +
         table(['', 'Ganti nomor penyewa', 'Kamar diisi dua orang'],
@@ -246,7 +252,8 @@ export const points: Point[] = [
           ['Apakah kamu mengakui yang hilang?', 'Kamu mungkin terdengar enteng'],
           ['Apakah alasannya spesifik?', 'Ia mungkin mengira kerjanya buruk'],
           ['Apakah kamu mengabari kelanjutannya?', 'Ia masih menunggu sampai sekarang']) +
-        p('Satu “tidak” saja sudah cukup menjelaskan mengapa seseorang tampak kurang bersemangat pada tugas berikutnya. Ia tidak malas. Ia sedang menghitung kemungkinan bahwa tugas ini pun akan berakhir di laci.') },
+        p('Satu “tidak” saja sudah cukup menjelaskan mengapa seseorang tampak kurang bersemangat pada tugas berikutnya. Ia tidak malas. Ia sedang menghitung kemungkinan bahwa tugas ini pun akan berakhir di laci.') +
+        p('Coba pula pertanyaan yang lebih berat: apakah kamu akan mengambil keputusan yang sama kalau pekerjaan itu milikmu sendiri? Orang cenderung lebih mudah menghentikan kerja yang tidak pernah ia sentuh. Kalau jawabannya ragu, itu belum tentu berarti keputusanmu salah. Mungkin kamu hanya terlalu cepat melihatnya sebagai baris di daftar, padahal bagi seseorang itu dua pekan hidupnya.') },
       { id: 'pola', title: 'Lihat polanya', body:
         p('Satu laci terisi adalah hal biasa. Prioritas memang berubah ketika kabar baru datang, dan tim yang tidak pernah menghentikan apa pun mungkin tidak pernah mendengarkan. Yang perlu diperiksa adalah kebiasaan yang berulang.') +
         cycle('Lingkaran laci', 'Kalau putaran ini terasa akrab, perbaiki langkah pertamanya.', 'Laci',

@@ -55,7 +55,7 @@ export const points: Point[] = [
           'Perhatikan apa yang baru berubah. Sampai semenit lalu kamu menghadapi tombol yang rewel. Sekarang kamu menghadapi catatan penghasilan orang. Bug-nya sama, tetapi urutan pekerjaanmu harus lain.') },
       { id: 'sebenarnya', title: 'Apa yang sebenarnya sedang terjadi', body:
         p('Orang jarang melapor pada kegagalan pertama. Mereka mencoba lagi, menyalahkan sinyal, bertanya kepada teman, lalu mencari jalan memutar. Laporan datang ketika jalan memutarnya habis atau akibatnya mulai terasa.',
-          'Karena itu, laporan yang kamu baca pada malam ini biasanya adalah bab akhir dari cerita yang sudah berjalan. Pelapor membawa kelelahan yang tidak ia tulis. Ketika ia menerima jawaban “normal”, yang terdengar olehnya bisa jadi “masalahmu tidak ada”.',
+          'Karena itu, laporan yang kamu baca pada malam ini biasanya adalah ujung dari cerita yang sudah berjalan. Pelapor membawa kelelahan yang tidak ia tulis. Ketika ia menerima jawaban “normal”, yang terdengar olehnya bisa jadi “masalahmu tidak ada”.',
           'Kamu tentu tidak bermaksud begitu. Kamu hanya melaporkan hasil percobaan. Akan tetapi, pelapor tidak punya cara membedakan “aku belum menemukan sebabnya” dari “aku tidak percaya”. Kamu yang harus mengucapkannya dengan jelas.') },
       { id: 'tanda', title: 'Tanda awal yang sering lewat', body:
         p('Sebelum kalimat “sudah tiga hari” muncul, biasanya sudah ada petunjuk bahwa laporan ini lebih berat daripada kelihatannya:') +
@@ -215,7 +215,7 @@ export const points: Point[] = [
       { id: 'pilih', title: 'Pilih satu laporan yang nyata', body:
         p('Carilah yang spesifik. “Nilai ulangan anak saya berubah sendiri tiap malam,” misalnya, untuk aplikasi rapor sekolah. Atau “aplikasinya hanya rusak kalau saya di rumah ibu”. Laporan yang membuatmu mengangkat alis.',
           'Kalau tidak ingat, buka tiket lama dan cari yang dibuka kembali setelah ditutup. Di situ biasanya ada jejak keraguan. Sediakan lima belas menit dan jawab secara tertulis, karena ingatan yang hanya diputar di kepala cenderung merapikan diri.',
-          'Tujuannya bukan mencari siapa yang patut malu. Keraguan adalah alat kerja yang sah. Kamu hanya ingin tahu apakah selama ini kamu mengarahkannya ke tempat yang tepat.') },
+          'Tidak ada yang perlu dipermalukan di sini. Keraguan adalah alat kerja yang sah. Kamu hanya ingin tahu apakah selama ini kamu mengarahkannya ke tempat yang tepat.') },
       { id: 'pertanyaan', title: 'Lima pertanyaan untuk dijawab tertulis', body:
         ol(b('Kalimat mana yang membuatmu ragu?') + ' Kutip persis. Kadang yang janggal hanya satu kata, seperti “selalu” atau “sendiri”.',
           b('Apa isi keraguanmu?') + ' Kejadiannya kamu anggap mustahil, atau orangnya kamu anggap keliru?',

@@ -57,7 +57,8 @@ export const points: Point[] = [
       { id: 'terjadi', title: 'Apa yang sedang kamu lihat', body:
         p('Reaksi pertama yang wajar adalah kecewa, disusul keinginan menjelaskan. Mungkin petugasnya belum tahu ada tombol pelanggan lama. Mungkin ia malas.',
           'Coba lihat dari meja itu. Ada orang yang menunggu, ada timbangan yang harus dikosongkan, dan tangannya memegang kantong basah. Lakban kertas itu memenuhi semua kebutuhan sore tersebut: tahu milik siapa, berapa beratnya, kapan diambil. Labelnya bahkan menempel pada barangnya, hal yang tidak bisa dilakukan tabletmu.',
-          'Kamu sedang melihat patokan. Lima belas detik itu adalah kecepatan yang harus didekati rancanganmu, dan tiga keterangan di lakban itu adalah isi minimumnya.') },
+          'Kamu sedang melihat patokan. Lima belas detik itu adalah kecepatan yang harus didekati rancanganmu, dan tiga keterangan di lakban itu adalah isi minimumnya.') +
+        p('Bandingkan juga kapan masing-masing cara meminta perhatian. Lakban cukup disentuh sekali, lalu seluruh perhatian petugas kembali ke pelanggan. Aplikasimu meminta perhatian tujuh kali berturut-turut, dan setiap kali itu terjadi, pelanggan melihat dahi yang berkerut menatap layar.') },
       { id: 'tanda', title: 'Tanda bahwa kamu sedang di momen ini', body:
         ul('Orang yang kamu amati memakai alat lain tanpa ragu, seolah aplikasimu tidak ada di ruangan.',
           'Ia berkata “nanti saya masukkan” sambil menunjuk tablet. Artinya aplikasimu menjadi pekerjaan tambahan setelah pekerjaan aslinya selesai.',
@@ -75,7 +76,8 @@ export const points: Point[] = [
       { id: 'uji', title: 'Minta jalan resminya, setelah antrean habis', body:
         p('Ketika meja sudah sepi, minta petugas mencatat satu cucian lewat aplikasi dari awal sampai akhir. Hitung waktunya dengan cara yang sama. Kamu membutuhkan dua angka dari orang yang sama di meja yang sama, supaya perbandingannya adil.') +
         quote('“Boleh tolong masukkan yang terakhir tadi ke tablet? Saya mau tahu bagian mana yang bikin repot. Yang diuji aplikasinya, jadi kalau bingung itu salah kami.”') +
-        p('Tandai setiap tempat ia berhenti lebih dari beberapa detik. Pemberhentian itu lebih berguna daripada komentar umum seperti “agak ribet”, karena kamu bisa menunjuk layarnya.') },
+        p('Tandai setiap tempat ia berhenti lebih dari beberapa detik. Pemberhentian itu lebih berguna daripada komentar umum seperti “agak ribet”, karena kamu bisa menunjuk layarnya.') +
+        p('Jangan heran kalau ia lebih lambat karena diawasi, atau lebih cepat karena ingin menyenangkanmu. Minta dua kali dan perhatikan tempat berhentinya. Lamanya bisa berubah, sedangkan titik macetnya biasanya sama.') },
       { id: 'hindari', title: 'Dua kesimpulan yang terlalu cepat', body:
         p('Kesimpulan pertama: “berarti aplikasinya tidak dibutuhkan”. Belum tentu. Lakban tidak bisa memberi tahu berapa cucian yang menginap lebih dari seminggu, dan pemilik mungkin sangat membutuhkan itu. Yang gagal adalah waktunya, karena aplikasi meminta data di detik paling sibuk.',
           'Kesimpulan kedua: “berarti semua kolom harus dibuang”. Bisa jadi cukup tiga kolom diisi saat antre dan sisanya dilengkapi ketika meja sepi. Kamu belum tahu, dan memang belum perlu tahu sore itu.',
@@ -91,7 +93,8 @@ export const points: Point[] = [
     sections: [
       { id: 'tubuh', title: 'Tubuh ikut memakai aplikasi', body:
         p('Kita terbiasa menggambarkan pengguna lewat umur, pekerjaan, dan tujuan. Keterangan itu membantu menentukan isi. Untuk menentukan bentuk, ada keterangan lain yang lebih menentukan: di mana badannya, apa yang dipegang tangannya, dan ke mana matanya harus melihat.',
-          'Seorang kader posyandu yang mencatat berat bayi, misalnya, berdiri di samping timbangan. Satu tangan menahan bayi yang menggeliat supaya tidak jatuh. Matanya bergantian antara angka timbangan dan wajah bayi. Aplikasi yang meminta tanggal lahir lewat pemutar tahun, bulan, dan hari akan kalah oleh selembar kertas, sebagus apa pun grafik pertumbuhannya.') },
+          'Seorang kader posyandu yang mencatat berat bayi, misalnya, berdiri di samping timbangan. Satu tangan menahan bayi yang menggeliat supaya tidak jatuh. Matanya bergantian antara angka timbangan dan wajah bayi. Aplikasi yang meminta tanggal lahir lewat pemutar tahun, bulan, dan hari akan kalah oleh selembar kertas, sebagus apa pun grafik pertumbuhannya.') +
+        p('Kertas menang di sana karena alasan yang sangat fisik. Pulpen bisa dipakai tanpa membuka kunci, tulisan bisa miring, dan kalau bayi menangis di tengah angka, kertas itu tidak kembali ke halaman awal.') },
       { id: 'kenapa', title: 'Kenapa pengaruhnya begitu besar', body:
         p('Keadaan tubuh menentukan anggaran. Orang datang ke layarmu membawa sejumlah detik, sejumlah tangan, dan sejumlah perhatian. Fitur yang menghabiskan lebih dari itu akan ditinggalkan di tengah jalan, walau semua langkahnya benar.',
           'Anggaran ini juga jarang bisa dinaikkan dengan penjelasan. Kader tadi mungkin paham sepenuhnya cara memakai pemutar tanggal. Paham tidak menambah jumlah tangannya.',
@@ -102,7 +105,8 @@ export const points: Point[] = [
           ['Berapa detik yang ada?', 'Belasan', 'Isi dulu yang wajib, sisanya bisa menyusul'],
           ['Mata bebas atau tidak?', 'Hanya melirik', 'Huruf besar, satu angka penting, getar saat berhasil'],
           ['Siapa yang menunggu?', 'Orang di depan meja', 'Bisa ditinggal di tengah jalan tanpa hilang']) +
-        p('Pertanyaan terakhir sering dilupakan. Orang yang ditunggu akan memilih cara yang membuatnya tampak lancar. Kalau aplikasimu membuat petugas terlihat bingung di depan pelanggan, ia akan menghindarinya, dan ia jarang mengatakan alasan itu dengan terus terang.') },
+        p('Pertanyaan terakhir sering dilupakan. Orang yang ditunggu akan memilih cara yang membuatnya tampak lancar. Kalau aplikasimu membuat petugas terlihat bingung di depan pelanggan, ia akan menghindarinya, dan ia jarang mengatakan alasan itu dengan terus terang.') +
+        p('Jawab keempatnya untuk saat yang paling ramai, jangan untuk rata-rata hari. Fitur yang nyaman di jam sepi dan macet di jam ramai akan dikenang sebagai fitur yang macet.') },
       { id: 'banding', title: 'Satu tugas, tiga keadaan', body:
         p('Ambil tugas sederhana: menandai paket sudah diterima.') +
         dots('Seberapa longgar anggarannya?', 'Perbandingan kasar untuk membantu membayangkan, tanpa pengukuran.',
@@ -144,14 +148,16 @@ export const points: Point[] = [
           ['Menunggu jawaban terkumpul', 'Seminggu'],
           ['Merapikan tampilan yang dituduh', 'Dua minggu'],
           ['Rasa yakin yang salah alamat', 'Sulit ditagih kembali']) +
-        p('Baris terakhir paling mahal. Setelah punya diagram dari ratusan orang, tim akan sulit menerima cerita tentang laci dan loker. Angka yang banyak membuat dugaan yang keliru terdengar seperti fakta.') },
+        p('Baris terakhir paling mahal. Setelah punya diagram dari ratusan orang, tim akan sulit menerima cerita tentang laci dan loker. Angka yang banyak membuat dugaan yang keliru terdengar seperti fakta.') +
+        p('Ada pula biaya bagi yang mengisi. Setiap formulir menghabiskan sedikit kesediaan anggota untuk membantu. Kalau yang pertama tidak menghasilkan perubahan yang mereka rasakan, formulir berikutnya akan diisi asal selesai, dan angkanya makin jauh dari kenyataan.') },
       { id: 'urutan', title: 'Pakai keduanya, dengan urutan yang benar', body:
         p('Pegangan yang lebih tepat: ' + b('kunjungan untuk menemukan, formulir untuk menghitung') + '. Kunjungan memberimu dugaan yang sebelumnya tidak terpikir. Formulir memeriksa seberapa umum dugaan itu.') +
         ol('Datangi satu sampai tiga orang di tempat mereka memakai atau menghindari fiturnya.',
           'Tulis dugaan yang muncul, sebisa mungkin dalam bentuk kejadian. “Anggota memesan lewat petugas karena petugas langsung memberi kepastian.”',
           'Ubah dugaan itu menjadi pertanyaan tentang perbuatan. “Terakhir kali ingin buku yang sedang dipinjam, apa yang kamu lakukan?”',
           'Sebar formulir pendek, lalu lihat apakah polanya berulang.') +
-        p('Perhatikan bentuk pertanyaan pada langkah ketiga. Ia menanyakan kejadian terakhir, dan pilihan jawabannya berasal dari ruang baca. Formulir yang sama, dengan isi yang jauh lebih tajam.') },
+        p('Perhatikan bentuk pertanyaan pada langkah ketiga. Ia menanyakan kejadian terakhir, dan pilihan jawabannya berasal dari ruang baca. Formulir yang sama, dengan isi yang jauh lebih tajam.') +
+        p('Dalam contoh perpustakaan, urutan ini mungkin membawamu ke perbaikan yang tidak ada di pilihan formulir awal: pesanan online muncul di layar petugas, lalu anggota mendapat kepastian “sudah disisihkan, ambil hari Kamis”. Tampilannya boleh tetap sama. Yang ditambah adalah rasa pasti, yang selama ini hanya bisa diberikan oleh petugas dan lacinya.') },
       { id: 'benar', title: 'Kapan mitos ini ada benarnya', body:
         p('Kalau kamu sudah paham persoalannya dan hanya perlu mengetahui ukurannya, formulir atau data pemakaian memang alat yang tepat. Memilih jam buka tambahan di hari Sabtu, misalnya, lebih baik diputuskan dari jawaban banyak orang daripada dari satu anggota yang kebetulan kamu temui.',
           'Formulir juga berguna ketika topiknya sensitif dan orang lebih jujur saat namanya tidak tercantum, atau ketika penggunamu tersebar di tempat yang mustahil didatangi.',
@@ -172,7 +178,8 @@ export const points: Point[] = [
       { id: 'izin', title: 'Langkah 1: minta izin untuk jam yang sibuk', body:
         p('Orang cenderung mengundangmu di jam sepi karena sopan. Padahal di jam sepi semua aplikasi terlihat baik. Jelaskan alasannya sejak pesan pertama, dan minta izin kepada pemilik sekaligus kepada petugasnya.') +
         quote('“Boleh saya duduk di belakang konter hari Selasa jam 5 sampai 5.30? Saya ingin melihat cara mencatat stok saat ramai. Saya tidak akan memotret pasien atau resep, dan kalau mengganggu saya langsung keluar.”') +
-        p('Kalimat tentang pasien itu wajib di tempat seperti apotek atau klinik. Kamu akan melihat hal yang bersifat pribadi. Catat perbuatan petugas, jangan catat nama atau obat milik siapa pun.') },
+        p('Kalimat tentang pasien itu wajib di tempat seperti apotek atau klinik. Kamu akan melihat hal yang bersifat pribadi. Catat perbuatan petugas, jangan catat nama atau obat milik siapa pun.') +
+        p('Sebutkan pula apa yang akan terjadi pada catatanmu: siapa yang membacanya dan kapan dibuang. Petugas berhak menolak walau pemiliknya setuju. Kalau ia tampak keberatan, cari orang lain; pengamatan terhadap orang yang terpaksa tidak akan jujur.') },
       { id: 'pembuka', title: 'Langkah 2: buka dengan dua kalimat', body:
         p('Sesampai di sana, ucapkan dua hal sebelum duduk: yang sedang diuji adalah aplikasinya, dan kamu akan diam. Tanpa penjelasan kedua, diammu akan terasa dingin atau seperti penilaian.') +
         quote('“Yang saya periksa aplikasinya, jadi kalau ada yang bikin bingung, itu temuan bagus. Saya bakal diam saja ya, supaya Mbak bekerja seperti biasa. Pertanyaan saya simpan di akhir.”') },
@@ -188,7 +195,8 @@ export const points: Point[] = [
       { id: 'tanya', title: 'Langkah 4: satu pertanyaan di akhir', body:
         p('Pilih satu pemberhentian yang paling membuatmu penasaran, lalu tunjuk kejadiannya. “Tadi waktu berhenti di pilihan satuan, sedang memikirkan apa?”',
           'Jawabannya, misalnya: “Di rak saya hitung per strip, di situ minta tablet. Saya harus mengalikan dulu, keburu dipanggil. Jadi saya tulis di buku, malam baru dimasukkan. Kadang lupa.”',
-          'Satu jawaban itu menerangkan selisih stok lebih baik daripada seminggu membaca kode. Hitungan aplikasinya memang benar. Yang meleset adalah saat dan satuan pencatatannya.') },
+          'Satu jawaban itu menerangkan selisih stok lebih baik daripada seminggu membaca kode. Hitungan aplikasinya memang benar. Yang meleset adalah saat dan satuan pencatatannya.') +
+        p('Tahan keinginan untuk mengajukan sepuluh pertanyaan sekaligus. Petugas sudah meladeni pelanggan sepanjang sore, dan jawaban pertama yang diceritakan dengan tenang lebih berguna daripada sembilan jawaban pendek. Kalau masih ada yang mengganjal, minta izin mengirim pesan keesokan harinya.') },
       { id: 'temuan', title: 'Langkah 5: tulis temuan hari itu juga', body:
         p('Ingatan tentang suasana cepat pudar. Sebelum tidur, ubah catatanmu menjadi tiga baris yang memisahkan fakta, dugaan, dan langkah berikutnya.') +
         ul(b('Terlihat:') + ' tiga penjualan dicatat di buku, satu percobaan di aplikasi ditinggalkan pada pilihan satuan.',
@@ -227,7 +235,8 @@ export const points: Point[] = [
           ['Jarang datang', 'Pernah datang'], ['Banyak laporan', 'Sedikit laporan'],
           [['Tahu gejalanya', 'Keluhan terbaca, tempatnya belum'], ['Tahu sebabnya', 'Laporan dan ruangan saling menjelaskan'], ['Menebak', 'Rancangan bersandar pada mejamu'], ['Punya cerita', 'Perlu diperiksa ke orang lain']], 1) +
         p('Kotak kiri atas paling umum. Kamu menerima tangkapan layar setiap hari, sehingga merasa dekat dengan pengguna. Yang sampai kepadamu sebenarnya hanya bagian yang mereka anggap layak dilaporkan.',
-          'Kotak kanan bawah punya jebakan lain. Satu kunjungan yang berkesan bisa membuatmu menganggap semua pengguna seperti orang itu. Pegang ceritanya, lalu tanyakan kepada dua orang lagi.') },
+          'Kotak kanan bawah punya jebakan lain. Satu kunjungan yang berkesan bisa membuatmu menganggap semua pengguna seperti orang itu. Pegang ceritanya, lalu tanyakan kepada dua orang lagi.') +
+        p('Kalau kamu berada di kotak kanan atas, bagikan kelebihan itu. Ajak satu rekan yang belum pernah datang, sebab cerita yang kamu bawa pulang selalu kehilangan bau, suara, dan tekanan ruangannya.') },
       { id: 'contoh', title: 'Tiga benda dan artinya', body:
         p('Supaya matamu lebih siap ketika datang nanti, ini cara membaca beberapa benda. Bayangkan loket pembayaran di kantor sebuah koperasi simpan pinjam.') +
         table(['Yang terlihat', 'Kemungkinan arti', 'Tanyakan'],

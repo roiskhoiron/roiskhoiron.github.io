@@ -1,4 +1,4 @@
-import { p, ul, ol, b, h3, table, fig, node, arr, row, story, vs, checks, chat, iceberg, anatomy, quad, screens, dots, quote } from '../../blog-html';
+import { p, ul, b, h3, table, fig, node, arr, row, story, vs, checks, chat, iceberg, anatomy, quad, screens, dots, quote } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -22,7 +22,8 @@ export const points: Point[] = [
           ['“Keren, sukses!”', 1, 'Menambah semangat, tanpa petunjuk'],
           ['“Jelek, hapus.”', 1, 'Menyakitkan, juga tanpa petunjuk'],
           ['“Kurang fitur grafik”', 2, 'Ada keinginan, belum ada kejadian'],
-          ['“Salah pencet saat gendong bayi”', 5, 'Bisa diulangi sore ini juga']) },
+          ['“Salah pencet saat gendong bayi”', 5, 'Bisa diulangi sore ini juga']) +
+        p('Ada satu keuntungan lain. Orang asing tidak tahu apa yang ingin kamu buat, jadi ia hanya bisa menilai apa yang benar-benar ada di tangannya. Temanmu, yang sudah mendengar rencanamu berbulan-bulan, akan mengisi kekurangan aplikasi itu dengan penjelasanmu. Kader di balai desa tidak punya bekal tersebut.') },
       { id: 'meja', title: 'Meja kerjamu menyembunyikan masalahnya', body:
         p('Kenapa kolom kecil itu lolos selama berbulan-bulan? Karena kamu mengujinya sambil duduk, dengan dua tangan, pada HP yang tergeletak di meja. Kamu mengetik angka yang sudah kamu hafal. Tidak ada bayi, tidak ada antrean, tidak ada ibu yang bertanya.',
           'Tidak ada kode yang salah di sana. Angka 98 diterima karena kolom itu memang menerima angka. Yang keliru adalah anggapan tentang keadaan orang yang memegangnya, dan anggapan tidak pernah muncul di laporan kerusakan.') +
@@ -58,7 +59,8 @@ export const points: Point[] = [
       { id: 'hindari', title: 'Apa yang sebenarnya kamu hindari', body:
         p('Yang menakutkan jarang isi ulasannya. Kamu takut pada kesimpulan yang akan kamu tarik sendiri: berbulan-bulan kerja ternyata tidak cukup baik. Selama ulasan itu tertutup, kesimpulan itu belum resmi.',
           'Sayangnya, ulasan yang tertutup tidak benar-benar diam. Setengah kalimat memberi ruang bagi imajinasimu untuk mengisi sisanya, dan biasanya isian itu lebih buruk daripada aslinya. Kamu membayangkan “aplikasi sampah”. Aslinya mungkin berbunyi “ternyata jadwal hari libur beda”.',
-          'Ada harga lain yang lebih nyata. Selama kamu menunda, orang berikutnya juga lari ke halte.') },
+          'Ada harga lain yang lebih nyata. Selama kamu menunda, orang berikutnya juga lari ke halte.') +
+        p('Ada pula alasan yang lebih halus. Selama belum dibaca, keluhan itu belum menjadi tanggung jawabmu. Begitu kamu tahu jadwal hari libur keliru, kamu harus memutuskan apakah mau membetulkannya hari ini. Sebagian dari rasa enggan itu sebenarnya rasa enggan menambah pekerjaan saat kamu sudah lelah. Mengenali hal ini membantu, karena obatnya berbeda: kamu butuh tidur dan daftar tugas yang lebih pendek, dan ulasannya tetap bisa dibaca.') },
       { id: 'tanda', title: 'Tanda bahwa kamu sedang menghindar', body:
         ul('Kamu tahu persis berapa bintangnya, tetapi tidak tahu isinya.',
           'Kamu tiba-tiba rajin mengerjakan hal kecil yang tidak diminta siapa pun.',
@@ -74,7 +76,9 @@ export const points: Point[] = [
           { at: 'Menit 7', title: 'Salin satu kalimat', text: 'Fakta saja, tanpa kata sifat.', mood: 'up' },
           { at: 'Menit 10', title: 'Tutup', text: 'Tentukan jam untuk mencobanya sendiri.', mood: 'up' }) +
         p('Kalimat salinannya bisa seperti ini: “Hari libur nasional, aplikasi menampilkan jadwal hari kerja, orang itu lari dan busnya tidak ada.” Perhatikan bahwa penilaian tentang dirimu tidak ikut tersalin. Yang tersisa hanyalah pekerjaan.',
-          'Balasan bisa menunggu sampai kamu sudah mengulangi kejadiannya. Balasan yang ditulis pada menit kedua hampir selalu berisi penjelasan, dan orang yang berdiri di halte kosong tidak sedang mencari penjelasan.') },
+          'Balasan bisa menunggu sampai kamu sudah mengulangi kejadiannya. Balasan yang ditulis pada menit kedua hampir selalu berisi penjelasan, dan orang yang berdiri di halte kosong tidak sedang mencari penjelasan.') +
+        p('Kalau membaca sendirian terasa berat, minta seseorang membacakannya untukmu. Kalimat yang diucapkan dengan suara biasa terdengar jauh lebih datar daripada kalimat yang kamu bayangkan sedang diteriakkan. Setelah itu tukar peran: kamu yang membacakan, ia yang mencatat kejadiannya. Dua orang lebih sulit tergoda untuk langsung membela diri.',
+          'Jadikan jadwal tetap kalau ulasan mulai rutin datang, misalnya setiap selesai makan siang pada hari Senin dan Kamis. Kebiasaan yang punya jam tidak perlu ditopang keberanian. Kamu tinggal datang, membaca, menyalin, lalu pergi.') },
       { id: 'jangan', title: 'Kalau memang isinya cuma marah', body:
         p('Kadang kamu memberanikan diri, menekan “selengkapnya”, dan isinya benar-benar hanya makian. Itu juga jawaban. Kamu sekarang tahu tidak ada yang bisa dikerjakan darinya, dan kepalamu berhenti mengarang kelanjutannya.',
           'Laporkan kalau melanggar aturan toko aplikasi, lalu tinggalkan. Kamu tidak wajib menyerap semuanya demi terlihat dewasa. Kalau ulasan yang masuk memang banyak dan kasar, minta satu rekan menyaring lebih dulu dan meneruskan hanya yang menyebut kejadian.',
@@ -99,7 +103,8 @@ export const points: Point[] = [
           ['Tiap ada yang beli rokok eceran', 'Keadaannya. Kamu tahu kapan masalah ini muncul.'],
           ['saya bingung, stoknya per bungkus.', 'Hambatannya, disebut tanpa istilah teknis.'],
           ['Hari ketujuh balik ke buku.', 'Penggantinya. Inilah pesaingmu yang sebenarnya.']) +
-        p('Bagian terakhir sering diabaikan, padahal paling jujur. Pengganti memberi tahu standar yang harus kamu lampaui. Aplikasi kasirmu tidak sedang bersaing dengan aplikasi kasir lain. Lawannya buku tulis yang bisa mencatat “rokok 2 batang” tanpa bertanya apa-apa.') },
+        p('Bagian terakhir sering diabaikan, padahal paling jujur. Pengganti memberi tahu standar yang harus kamu lampaui. Aplikasi kasirmu tidak sedang bersaing dengan aplikasi kasir lain. Lawannya buku tulis yang bisa mencatat “rokok 2 batang” tanpa bertanya apa-apa.') +
+        p('Kamu juga bisa memakainya untuk melengkapi laporan yang belum utuh. Kalau seseorang hanya menulis “stoknya kacau”, balas dengan menanyakan bagian yang hilang. “Barang apa yang sedang dijual waktu itu?” mengisi keadaan. “Setelah itu dicatat di mana?” mengisi pengganti. Dua pertanyaan pendek sering cukup untuk mengubah keluhan yang kabur menjadi sesuatu yang bisa kamu ulangi.') },
       { id: 'alasan', title: 'Kenapa kedalaman pemakaian penting', body:
         p('Setiap aplikasi punya lapisan. Ada kesan pertama, ada percobaan pertama, ada pemakaian sehari-hari. Masalah pada setiap lapisan hanya bisa dilihat oleh orang yang sampai ke sana.') +
         fig('Siapa bisa melihat apa', 'Orang yang berhenti lebih awal tidak salah. Ia hanya tidak sempat melihat bagian yang lebih dalam.',
@@ -109,7 +114,8 @@ export const points: Point[] = [
       { id: 'penjahit', title: 'Penjahit sudah lama tahu', body:
         p('Seorang penjahit mendengar dua macam komentar tentang kebaya buatannya. Tamu pernikahan berkata, “Warnanya kurang cocok.” Pemakainya berkata, “Waktu saya angkat tangan untuk bersalaman, ketiaknya tertarik.”',
           'Komentar kedua hanya bisa datang dari orang yang memakai baju itu sampai acara selesai. Penjahit yang baik langsung minta pemakainya mengangkat tangan lagi di depan cermin. Ia tidak berdebat soal ukuran di catatannya. Ukurannya bisa benar dan bajunya tetap menarik.',
-          'Hal yang sama berlaku untukmu: catatanmu mungkin bilang semua fungsi berjalan. Ulangi gerakannya, lalu lihat apa yang tertarik.') },
+          'Hal yang sama berlaku untukmu: catatanmu mungkin bilang semua fungsi berjalan. Ulangi gerakannya, lalu lihat apa yang tertarik.') +
+        p('Perhatikan pula urutannya. Penjahit meminta gerakannya diulang dulu, baru mengambil jarum. Kalau ia langsung melonggarkan jahitan berdasarkan kata “tertarik”, mungkin yang dibuka adalah bagian yang salah. Kritik yang bagus pun hanya memberi tempat untuk mulai memeriksa. Pekerjaan menemukan sebabnya tetap ada di tanganmu.') },
       { id: 'patah', title: 'Di mana prinsip ini berhenti berlaku', body:
         p('Ada tiga keadaan yang perlu diwaspadai.') +
         ul(`${b('Orang yang tidak pernah sampai mencoba.')} Kalau pembaca layar tidak bisa membuka halaman pendaftaran, penyandang tunanetra tidak akan menulis ulasan pemakaian. Diamnya mereka adalah masalah yang lebih besar, dan harus kamu cari sendiri.`,
@@ -149,7 +155,9 @@ export const points: Point[] = [
           ['Hanya di HP dengan memori kecil', 'Hitung berapa penggunamu yang memakainya'],
           ['Terjadi kadang-kadang', 'Tambah catatan, minta keterangan lebih rinci'],
           ['Tidak pernah terjadi', 'Simpan, tandai, dan tunggu laporan kedua']) +
-        p('Kalau pengulangannya berhasil di keadaan yang umum, kamu tidak perlu menunggu orang kedua menelepon. Kamu sendiri sudah menjadi orang kedua.') },
+        p('Kalau pengulangannya berhasil di keadaan yang umum, kamu tidak perlu menunggu orang kedua menelepon. Kamu sendiri sudah menjadi orang kedua.') +
+        p('Pengulangan juga mengubah percakapan di rapat. Tanpa itu, semua orang bertukar perkiraan: yang satu bilang jarang, yang lain bilang banyak, dan yang jabatannya paling tinggi biasanya menang. Setelah seseorang menunjukkan formulir yang kosong di layar HP, perdebatan itu berakhir. Yang tersisa hanya pertanyaan tentang kapan dan siapa yang membetulkan.',
+          'Kamu juga bisa bertanya kepada petugas yang paling dekat dengan pengguna. Satpam atau staf tata usaha sering tahu berapa orang tua yang datang sambil membawa HP dengan wajah bingung. Mereka tidak melaporkannya karena tidak ada yang bertanya.') },
       { id: 'benar', title: 'Kapan mitos ini memang benar', body:
         p('Ada kalanya satu orang memang satu orang. Tandanya bisa dicari.') +
         ul('Masalahnya bergantung pada hal yang sangat khusus, seperti aplikasi pihak lain yang ia pasang sendiri.',
@@ -188,7 +196,8 @@ export const points: Point[] = [
           { at: '10.09', title: 'Kaca berembun', text: 'Kamera gagal membaca kode dua kali.', mood: 'down' },
           { at: '10.12', title: 'Menyerah', text: 'Menulis angka di kardus, persis seperti ulasannya.', mood: 'down' },
           { at: '10.20', title: 'Di luar', text: 'Memasukkan dua belas data. Satu angka tidak terbaca.' }) +
-        p('Pukul 10.12 adalah temuan utamanya. Kamu, yang membuat aplikasi ini, ikut memilih kardus. Sekarang kamu tidak perlu lagi meyakinkan siapa pun bahwa keluhannya nyata.') },
+        p('Pukul 10.12 adalah temuan utamanya. Kamu, yang membuat aplikasi ini, ikut memilih kardus. Sekarang kamu tidak perlu lagi meyakinkan siapa pun bahwa keluhannya nyata.') +
+        p('Kalau ada petugas yang bekerja di dekatmu, perhatikan caranya tanpa mengomentari. Mungkin ia menjepit pulpen di topi, atau menulis angka di punggung sarung tangan. Akal-akalan kecil semacam itu biasanya lahir dari masalah yang sudah lama ada, sampai pemiliknya tidak lagi menganggapnya masalah. Tanyakan setelah pekerjaannya selesai, dan minta izin sebelum memotret apa pun.') },
       { id: 'olah', title: 'Ubah catatan menjadi pilihan', body:
         p('Setelah hangat, pisahkan kejadian dari penyebab dan kemungkinan jawabannya. Tuliskan lebih dari satu jawaban untuk setiap baris supaya kamu tidak jatuh cinta pada ide pertama.') +
         table(['Kejadian', 'Dugaan sebab', 'Yang bisa dicoba'],
@@ -226,7 +235,8 @@ export const points: Point[] = [
         h3('4. Siapa yang mengatakannya, dan seberapa jauh ia mencoba?') +
         p('Orang yang membaca laporanmu sampai habis berhak didengar lebih lama daripada orang yang menilai sampulnya.') +
         h3('5. Kalau temanmu yang menerimanya, apa saranmu?') +
-        p('Kita biasanya jauh lebih adil kepada teman. Saran itu layak kamu pakai sendiri.') },
+        p('Kita biasanya jauh lebih adil kepada teman. Saran itu layak kamu pakai sendiri.') +
+        p('Kamu tidak perlu menjawab kelimanya dalam sekali duduk. Kalau satu pertanyaan membuatmu berhenti lama, tinggal saja di sana. Biasanya itulah yang paling perlu dijawab.') },
       { id: 'peta', title: 'Letakkan kritik itu di peta', body:
         p('Kritik punya dua sisi yang sering tercampur: seberapa berguna isinya, dan seberapa baik cara menyampaikannya. Pisahkan keduanya, lalu lihat kritikmu jatuh di mana.') +
         quad('Isi dan cara', 'Kotak kanan atas adalah tempat pelajaran paling sering terlewat, karena kita sibuk marah pada caranya.',
@@ -249,7 +259,8 @@ export const points: Point[] = [
         chat('Bentuk yang lebih menolong', 'Contoh. Kejadian dulu, pendapat belakangan.',
           { who: 'Rekan', text: 'Menurutmu presentasinya gimana?' },
           { who: 'Kamu', text: 'Di slide kelima aku kehilangan angkanya, terlalu cepat pindah.', me: true },
-          { who: 'Rekan', text: 'Oh, itu bisa kubagi dua. Makasih.' }) },
+          { who: 'Rekan', text: 'Oh, itu bisa kubagi dua. Makasih.' }) +
+        p('Perhatikan juga siapa yang tidak pernah kamu kritik. Kadang kita diam karena segan, lalu mengeluh kepada orang lain. Orang itu kehilangan kesempatan memperbaiki sesuatu yang semua orang tahu kecuali dirinya. Satu kejadian yang disampaikan baik-baik adalah bentuk perhatian juga.') },
       { id: 'langkah', title: 'Satu langkah kecil', body:
         p('Pilih satu kritik yang masih mengganjal dan belum pernah kamu periksa. Beri waktu lima belas menit untuk mengulangi keadaannya: buka laporan itu, jalankan aplikasinya, atau baca desainnya dari jarak yang sama dengan orang yang mengkritik.',
           'Lalu tulis satu putusan: benar, benar sebagian, atau tidak terbukti. Putusan apa pun lebih ringan dibawa daripada kalimat yang terus berputar tanpa pernah diperiksa. Kalau ternyata benar, dan orangnya masih bisa dihubungi, ceritakan apa yang akhirnya berubah. Mungkin ia sudah lupa pernah mengatakannya.') },

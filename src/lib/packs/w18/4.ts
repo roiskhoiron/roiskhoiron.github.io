@@ -34,6 +34,10 @@ export const points: Point[] = [
           ['Siapa membaca catatan server?', 'Dua orang, diam-diam', 'Satu orang, melapor 08.25'],
           ['Yang lain mengerjakan apa?', 'Ikut membaca', 'Mendaftar perubahan sejak kemarin']) +
         p('Perhatikan baris pertama. Menyalakan ulang server kadang menyelesaikan gejala, tetapi bisa menghapus jejak yang hanya ada di memori. Usul semacam itu perlu dijawab dengan tegas, ya atau tidak, oleh seseorang yang tahu konteksnya.') },
+      { id: 'putusan', title: 'Memutuskan dengan informasi setengah', body:
+        p('Bagian tersulit dari peran ini datang ketika dua temuan bertabrakan. Satu orang berkata basis data penuh, yang lain berkata jaringannya yang lambat. Pemegang kendali tidak perlu tahu siapa yang benar. Ia perlu memilih pemeriksaan mana yang paling cepat membedakan keduanya, lalu menyebut siapa yang melakukannya.',
+          'Ia juga menimbang usul dari sisi kemudahan membatalkannya. Mencatat pasien di kertas bisa dihentikan kapan saja, jadi boleh langsung disetujui. Menghapus antrean yang tersangkut tidak bisa ditarik kembali, jadi butuh bukti lebih kuat. Dengan ukuran itu, orang yang tidak hafal kodenya pun bisa mengambil keputusan yang masuk akal.',
+          'Setiap keputusan ditulis di grup yang sama, satu baris, dengan jamnya. Besok, baris-baris itu menjadi catatan kejadian yang tidak perlu disusun dari ingatan.') },
       { id: 'pindah', title: 'Kendali boleh berpindah tangan', body:
         p('Memegang kendali melelahkan. Setelah beberapa jam, penilaian orang yang sama menurun tanpa ia sadari. Maka sejak awal anggap peran ini seperti tongkat estafet: bisa diserahkan, asal serah terimanya terdengar.',
           'Saat menyerahkan, sebut keadaan terakhir, siapa sedang mengerjakan apa, dan keputusan apa yang masih menggantung. Penerimanya menulis di grup bahwa sekarang ia yang memegang. Tanpa kalimat penutup itu, selama beberapa menit tim punya dua pengatur, atau tidak punya sama sekali.') },
@@ -78,6 +82,10 @@ export const points: Point[] = [
           { at: 'Menit 6', title: 'Bagi tugas bernama', text: 'Satu orang satu hasil, dengan jam lapor.' },
           { at: 'Menit 10', title: 'Ringkas keadaan', text: 'Tulis yang sudah tahu dan yang belum.', tag: 'gambar utuh', mood: 'up' }) +
         p('Menit keempat sering dianggap bisa ditunda, padahal di luar sana pembeli terus menekan Bayar. Selama belum pasti apakah uang mereka terpotong, jawaban yang aman adalah meminta mereka menahan pembayaran dulu dan menyebut kapan kabar berikutnya datang. Setelah kamu yakin tidak ada tagihan ganda, kalimatnya boleh diganti.') },
+      { id: 'jebakan', title: 'Tiga jebakan saat merapikan', body:
+        p('Setelah peran diumumkan, kekacauan bisa kembali lewat jalan samping. Yang pertama adalah percakapan pribadi. Seseorang mengirim temuannya langsung kepadamu, kamu membalasnya di sana, dan orang lain tidak pernah tahu. Salin temuan itu ke grup, lalu minta kabar berikutnya dikirim ke tempat yang sama.',
+          'Yang kedua adalah panggilan suara. Berbicara memang lebih cepat, tetapi keputusan yang diucapkan akan hilang bagi orang yang bergabung lima menit kemudian. Tunjuk satu orang untuk menuliskan hasilnya selama panggilan berjalan.',
+          'Yang ketiga adalah penonton. Kabar gangguan menarik banyak orang yang ingin membantu, dan setiap orang membawa satu pertanyaan. Tulis ringkasan yang selalu diperbarui di pesan tersemat, supaya mereka bisa membaca tanpa bertanya. Kalau ada yang benar-benar ingin membantu, minta ia menunggu dipanggil. Terdengar kaku, tetapi orang yang sedang memeriksa pembayaran akan berterima kasih.') },
       { id: 'canggung', title: 'Kalau kamu anggota paling baru', body:
         p('Mengambil alih rapat dadakan terasa lancang bagi orang yang baru dua bulan bergabung. Ada jalan yang lebih ringan. Kamu bisa mulai dengan pertanyaan yang memaksa peran itu muncul: “Siapa yang mengatur? Kalau belum ada, saya bantu catat dan bagi tugas dulu, ya.”',
           'Kalimat itu memberi dua pilihan yang sama baiknya. Seseorang akan menjawab “aku saja”, atau tidak ada yang keberatan dan kamu mulai mencatat. Dalam dua keadaan itu, wilayah kosong tadi sudah terisi.',
@@ -112,6 +120,12 @@ export const points: Point[] = [
         fig('Satu titik temu', 'Kalau titik tengahnya ikut memasak, pesanan dan piring kehilangan penghubung.',
           row(node('Pelayan', 'membawa pesanan'), arr(), node('Pengatur', 'urutan dan waktu', true), arr(), node('Juru masak', 'fokus di kompor'))) +
         p('Ketika satu kompor keteteran, godaan untuk turun tangan pasti besar. Kalau ia turun, satu masakan selesai lebih cepat dan enam meja kehilangan urutannya. Karena itu ia lebih sering memindahkan orang daripada memegang wajan.') },
+      { id: 'bertanya', title: 'Pertanyaan yang menggantikan membongkar', body:
+        p('Kalau tangan pengatur bebas, apa yang ia sumbangkan pada pencarian? Pertanyaan. Orang yang sedang menatap satu berkas mudah terkunci pada dugaannya, dan pengatur melihat dari jarak yang cukup jauh untuk menyadarinya.') +
+        ul('“Kalau dugaanmu benar, apa lagi yang seharusnya ikut rusak?” Pertanyaan ini menguji dugaan tanpa menuduh.',
+          '“Apa yang akan membuatmu berhenti mencari di sini?” Batasnya disepakati sebelum waktunya habis.',
+          '“Siapa yang bisa memeriksa separuhnya?” Pencari sering lupa bahwa ia boleh dibantu.') +
+        p('Dalam contoh ujian tadi, pertanyaan pertama saja sudah menolong. Kalau penyebabnya memang potongan kode yang mencurigakan, semua ruang seharusnya gagal. Begitu pengawas ruang satu mengabarkan jawabannya tersimpan dengan baik, dugaan itu gugur dalam semenit. Pengatur menemukannya karena ia mendengar kabar dari semua ruang, sesuatu yang tidak bisa dilakukan orang yang sedang membaca kode.') },
       { id: 'patah', title: 'Di mana prinsip ini patah', body:
         p('Tim berisi dua orang tidak punya kemewahan ini. Kalau yang satu mengatur dan yang lain mencari, separuh tenaga tim memang tersita. Untuk tim sekecil itu, bagi waktunya, jangan orangnya: sepuluh menit mencari, dua menit berhenti untuk memberi kabar, pakai pengingat supaya jedanya sungguh terjadi.',
           'Ada juga keadaan ketika hanya pengatur yang punya akses atau pengetahuan tertentu. Ia boleh turun, dengan satu syarat: serahkan kendali lebih dulu, secara terbuka. “Aku perlu masuk ke basis data. Sejak sekarang kamu yang mengatur.” Setelah selesai, ia bisa mengambilnya kembali atau membiarkannya.',
@@ -131,7 +145,7 @@ export const points: Point[] = [
           'Kekeliruannya ada pada anggapan bahwa ketiga hal itu, pengalaman, wewenang, dan kemampuan mengatur, selalu tinggal di orang yang sama.') },
       { id: 'butuh', title: 'Keterampilan yang benar-benar dipakai', body:
         p('Lihat apa saja yang dilakukan seorang pengatur selama setengah jam pertama, lalu tanyakan mana yang memerlukan masa kerja panjang.') +
-        dots('Yang paling sering dipakai pengatur', 'Gambaran untuk membandingkan, bukan hasil pengukuran.',
+        dots('Yang paling sering dipakai pengatur', 'Gambaran untuk membandingkan, tanpa pengukuran.',
           ['Bertanya dengan jelas', 5, '“Apa buktinya? Kapan kamu lapor lagi?”'],
           ['Mencatat dan meringkas', 5, 'Supaya orang yang baru bergabung langsung paham.'],
           ['Berani berkata “tahan dulu”', 4, 'Termasuk kepada orang yang lebih senior.'],
@@ -150,6 +164,10 @@ export const points: Point[] = [
           ['Menutup fitur penarikan sementara', 'Sepakati sebelumnya, tulis namanya'],
           ['Menjanjikan ganti rugi ke anggota', 'Pimpinan yang berwenang']) +
         p('Tabel ini menjawab kekhawatiran soal wewenang. Pengatur yang masih muda tidak perlu nekat memutuskan segalanya. Ia perlu tahu pintu mana yang harus diketuk, dan boleh mengetuknya di tengah rapat.') },
+      { id: 'latih', title: 'Peran ini bisa dilatih sebelum dibutuhkan', body:
+        p('Orang ragu mengambil kendali karena belum pernah melakukannya, dan ia belum pernah melakukannya karena selalu ada yang lebih senior. Lingkaran ini diputus dengan kejadian kecil. Saat laporan bulanan terlambat keluar atau satu cabang tidak bisa mencetak bukti setoran, minta anggota yang jarang bicara untuk mengatur. Taruhannya rendah, langkahnya sama.',
+          'Peran orang senior di sini justru penting: duduk di sebelahnya, menjawab kalau ditanya, dan tidak memotong. Kalau pengatur baru lupa menyebut jam lapor, tunggu sebentar sebelum mengingatkan. Kesalahan kecil yang ia sadari sendiri akan lebih lama diingat.',
+          'Sesudahnya, luangkan beberapa menit untuk bertanya bagian mana yang membuatnya bingung. Jawabannya sering menunjuk ke sesuatu yang bisa langsung dibereskan, misalnya nomor telepon petugas cabang yang ternyata hanya ada di HP satu orang.') },
       { id: 'rapat', title: 'Cara mengetuk pintu rapat', body:
         p('Banyak orang menunggu karena takut mengganggu. Bantu dirimu dengan pesan yang bisa dijawab dalam sepuluh detik:') +
         quote('“Penarikan dana gagal untuk sebagian anggota sejak 13.05. Saya yang mengatur sekarang. Butuh izin menutup menu tarik selama 30 menit supaya saldo tidak tercatat dua kali. Ya atau tidak?”') +
@@ -183,13 +201,21 @@ export const points: Point[] = [
           b('Masalah.') + ' Tulis “kurir tidak bisa menandai paket terkirim”. Hindari “API status error 500” di baris ini, karena koordinator lapangan ikut membaca.',
           b('Dampak.') + ' Beri kepada orang yang paling cepat membuka data, belum tentu yang paling paham kodenya.',
           b('Laporan.') + ' Beri kepada layanan pelanggan. Mintanya spesifik: jam, kota, versi aplikasi.',
-          b('Perubahan.') + ' Beri kepada orang yang memegang jadwal rilis. Termasuk perubahan pengaturan, bukan hanya kode.',
+          b('Perubahan.') + ' Beri kepada orang yang memegang jadwal rilis. Perubahan pengaturan ikut dihitung.',
           b('Jam lapor.') + ' Pilih sepuluh menit untuk putaran pertama: 14.32.') +
         p('Hasilnya satu pesan yang bisa dibaca kurir, koordinator, dan programmer tanpa penjelasan tambahan.') },
       { id: 'putaran', title: 'Jaga putarannya tetap berjalan', body:
         p('Pesan pertama membuka peran, pesan-pesan berikutnya yang menjaganya hidup. Pukul 14.32 kumpulkan laporan, lalu tulis ringkasan tiga bagian: yang sudah diketahui, yang sedang dicoba, yang diputuskan. Tutup dengan jam lapor yang baru.',
           'Kalau tidak ada kemajuan, tetap kirim. “Belum ada temuan baru. Kurir mencatat penerima di kertas, foto paket tetap diambil. Kabar berikutnya 14.45” jauh lebih menenangkan daripada diam. Orang yang menunggu di lapangan butuh tahu apakah mereka dilupakan.',
           'Saat gangguan selesai, tutup juga dengan jelas: “15.10 kendali saya lepas, status paket normal kembali.” Tanpa penutup, ada yang akan terus menahan perubahan sampai besok karena mengira larangannya masih berlaku.') },
+      { id: 'jawaban', title: 'Kalau ada yang membantah di tengah jalan', body:
+        p('Template menolong di menit pertama. Beberapa menit kemudian biasanya datang keberatan, dan ada baiknya kamu punya kalimat untuk itu juga.') +
+        table(['Yang kamu dengar', 'Yang bisa kamu balas'],
+          ['“Aku sudah telanjur mengubahnya”', '“Oke, terima kasih kabarnya. Jam berapa, dan apa yang diubah?”'],
+          ['“Aku yakin penyebabnya ini”', '“Kucatat. Apa bukti tercepat yang bisa kamu tunjukkan?”'],
+          ['“Kapan beresnya?”', '“Belum tahu. Kabar berikutnya 14.45.”'],
+          ['“Biar aku saja yang atur”', '“Silakan. Kuserahkan sekarang, ini keadaannya.”']) +
+        p('Balasan pertama sengaja tidak memarahi. Kalau orang dimarahi karena mengaku, perubahan berikutnya akan disembunyikan. Balasan terakhir juga tidak perlu dipertahankan dengan gengsi. Kamu mengambil peran itu supaya kursinya terisi, dan sekarang ada orang lain yang mau mengisinya.') },
       { id: 'salah', title: 'Kesalahan yang paling sering', body:
         ul('Memberi dua tugas kepada satu orang di putaran pertama. Pilih satu, sisanya masuk putaran kedua.',
           'Memberi tugas mencari penyebab kepada semua orang. Ukuran dampak jadi tidak ada yang memegang.',
@@ -245,6 +271,11 @@ export const points: Point[] = [
           { who: 'Rekan', text: 'Hmm. Biasanya Kepala TI. Tapi Sabtu dia libur.' },
           { who: 'Kamu', text: 'Kita tulis dua nama cadangan sekarang, yuk.', me: true }) +
         p('Percakapan semacam ini sering selesai dalam beberapa menit. Hasilnya sederhana, dan nilainya baru kelihatan pada hari Sabtu yang salah.') },
+      { id: 'peta', title: 'Dua keadaan yang jarang dibayangkan', body:
+        p('Kebanyakan tim membayangkan gangguan pada jam kerja, dengan semua orang hadir. Uji jawabanmu dengan dua keadaan lain.',
+          b('Orangnya ada, tetapi dialah yang paling dibutuhkan untuk mencari.') + ' Kepala TI perpustakaan mungkin satu-satunya yang mengerti basis data katalog. Kalau ia juga yang biasa mengatur, kamu sudah punya masalah sebelum gangguannya datang. Siapa yang bisa menggantikannya di kursi pengatur supaya ia bebas bekerja?',
+          b('Gangguannya milik pihak lain.') + ' Layanan masuk akun kampus mati, dan perpustakaan ikut lumpuh. Tim lain sedang memperbaikinya. Tetap perlu ada satu orang di pihakmu yang memutuskan apa yang dilakukan petugas sirkulasi selama menunggu, dan siapa yang bertanya ke tim itu. Tanpa penunjukan, lima orang dari perpustakaan akan mengirim lima pertanyaan yang sama.',
+          'Kalau salah satu keadaan ini membuatmu terdiam, kamu baru saja menemukan bagian yang paling layak dibicarakan.') },
       { id: 'langkah', title: 'Satu langkah', body:
         p('Tulis dua nama di tempat yang bisa dibuka seluruh tim: siapa yang mengatur kalau gangguan terjadi pada jam kerja, dan siapa kalau di luar jam itu. Tanyakan dulu kepada orangnya, sebab nama yang ditulis tanpa persetujuan hanya memindahkan kebingungan.',
           'Kalau kamu bersedia, tulis namamu di salah satunya. Lalu pasang pengingat tiga bulan lagi untuk memeriksa apakah kedua nama itu masih bekerja di sana, masih bersedia, dan masih tahu di mana daftarnya disimpan.') }
