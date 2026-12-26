@@ -34,6 +34,10 @@ export const points: Point[] = [
       { id: 'harga', title: 'Siapa yang membayar selisihnya', body:
         p('Perhatikan siapa yang berdiri paling dekat dengan akibatnya. Di dalam tim, perbedaan gambar ini cuma selisih jadwal. Bagi pengelola lapangan, selisih itu berupa pengumuman yang harus dicabut di depan pelanggan. Bagi penyewa, bentuknya sepuluh menit mencari tombol yang belum ada.',
           'Polanya cukup umum. Makin jauh sebuah kabar berjalan, makin sedikit orang yang bisa mengoreksinya. Di ruang rapat, satu pertanyaan cukup untuk membetulkannya. Setelah kabar itu menjadi kertas di loket, pembetulannya butuh telepon, permintaan maaf, dan kepercayaan yang sedikit berkurang.') },
+      { id: 'pekerjaan', title: 'Arti kata mengikuti pekerjaan orangnya', body:
+        p('Kalau gambarnya berbeda-beda, dari mana asalnya? Biasanya dari apa yang dikerjakan orang itu sepanjang hari. Kamu hidup di antara kode, jadi akhir dari pekerjaanmu adalah kode yang masuk. Penguji hidup di antara kemungkinan gagal, jadi pekerjaan baru berakhir ketika kemungkinan itu sudah diperiksa. Orang produk hidup di antara telepon pelanggan, jadi pekerjaan berakhir ketika teleponnya berhenti berdering.',
+          'Ketiga ujung itu sama-sama sah. Karena itu perdebatan tentang siapa yang memakai kata “selesai” dengan benar tidak akan membawa kalian ke mana-mana. Yang perlu diketahui hanyalah ujung mana yang sedang dibicarakan pagi itu.',
+          'Ini juga menjelaskan mengapa tim yang anggotanya berasal dari bidang berbeda lebih sering tersandung. Tiga pengembang di satu meja mungkin tidak pernah punya masalah dengan kata itu. Begitu ada satu orang yang bekerja dengan pelanggan, kata yang sama tiba-tiba punya pintu keluar baru.') },
       { id: 'mulai', title: 'Yang bisa kamu ubah di rapat berikutnya', body:
         p('Perubahan pertamanya kecil sekali: ketika sebuah kesepakatan tercapai terlalu mulus, lihat kembali kata yang dipakai. Tanyakan dalam hati, “Kalau tiga orang di sini kuminta menggambar maksudnya, apakah gambarnya sama?”',
           'Kalau kamu ragu, sebutkan gambarmu lebih dulu. “Maksudku, kodenya sudah digabungkan. Penyewa belum bisa memakainya.” Dua kalimat itu memberi kesempatan kepada orang lain untuk berkata bahwa gambarnya berbeda, selagi semua orang masih duduk di ruangan yang sama.',
@@ -75,6 +79,13 @@ export const points: Point[] = [
           { who: 'Rekan produk', text: 'Menunya di mana? Klinik sudah umumkan.' },
           { who: 'Kamu', text: 'Belum tersedia untuk pasien. Tolong minta klinik pakai nomor manual malam ini dan cabut kertasnya dulu.', me: true },
           { who: 'Kamu', text: 'Besok jam 10 aku kabari urutan sisanya. Laporanku tadi pagi memang kurang jelas.', me: true }) },
+      { id: 'jangan', title: 'Tiga balasan yang memperburuk keadaan', body:
+        p('Ada jawaban yang terasa wajar saat jempolmu sudah di atas papan ketik, tetapi membuat malamnya lebih panjang.') +
+        ul('“Kan belum dirilis.” Benar, dan tidak menolong petugas yang sedang dikelilingi pasien. Ia sudah tahu menunya tidak ada.',
+          '“Siapa yang suruh diumumkan?” Pertanyaan ini mengubah rekanmu dari orang yang bisa mencabut pengumuman menjadi orang yang harus membela diri.',
+          '“Sebentar, kucoba rilis sekarang.” Kalimat ini membuat klinik menunggu, padahal mereka seharusnya langsung kembali ke nomor manual.') +
+        p('Kalau salah satunya sudah terkirim, tidak apa-apa. Susul dengan kalimat yang bisa dijalankan. Orang yang sedang panik akan mengikuti petunjuk terakhir yang jelas, dan segera melupakan kalimat yang kurang enak sebelumnya.',
+          'Kalau kamu sedang jauh dari laptop, itu pun tidak masalah. Semua langkah tadi bisa dikerjakan dari ponsel karena isinya kabar, dan tidak ada satu pun yang membutuhkan kode.') },
       { id: 'besok', title: 'Besok pagi, setelah tenang', body:
         p('Baru besoknya kamu membahas masalah kedua. Cukup satu pertanyaan kepada rekanmu: “Waktu aku bilang selesai kemarin, apa yang kamu bayangkan?” Dengarkan jawabannya tanpa membetulkan. Kamu akan mendapat bahan yang lebih berguna daripada permintaan maaf dari pihak mana pun.',
           'Godaan terbesar malam ini adalah merilis fiturnya buru-buru supaya pengumumannya menjadi benar. Hati-hati. Fitur yang belum diuji dan dipasang pukul sembilan malam bisa menukar satu kertas yang salah dengan antrean yang kacau. Mencabut selembar kertas hampir selalu lebih murah.') },
@@ -109,6 +120,10 @@ export const points: Point[] = [
           `${b('Kalimat balik.')} Bagaimana ia menceritakan keputusan ini kepada orang yang tidak hadir?`,
           `${b('Keberatan kecil.')} “Setuju, asal…” sangat berharga. Kata “asal” memperlihatkan batas yang ada di kepalanya.`) +
         p('Bandingkan dengan dokter yang meresepkan obat. “Paham, ya?” dijawab dengan anggukan. “Nanti di rumah, obat yang ini Bapak minum kapan?” dijawab dengan isi. Orangnya sama, tingkat pemahamannya sama, tetapi hanya pertanyaan kedua yang memperlihatkannya.') },
+      { id: 'dapur', title: 'Hal yang sama di dapur katering', body:
+        p('Supaya terlihat bahwa ini tidak khusus dunia aplikasi, pindahkan ke dapur katering. Kepala dapur berkata, “Nasinya sudah siap.” Orang yang menata kotak mengangguk, begitu pula sopir. Bagi kepala dapur, siap berarti sudah matang. Bagi penata kotak, siap berarti sudah cukup dingin untuk ditutup. Bagi sopir, siap berarti kotaknya tinggal diangkat ke mobil.',
+          'Sopir menyalakan mesin, lalu menunggu empat puluh menit. Ia kesal, dan kekesalannya mudah dimengerti. Tidak seorang pun memberi informasi yang salah kepadanya.',
+          'Kejadian itu tidak akan selesai dengan meminta sopir mendengarkan lebih baik. Kepala dapur cukup menambah satu keterangan: “Nasinya matang, setengah jam lagi bisa ditutup.” Penata kotak dan sopir sekarang bisa menghitung giliran masing-masing tanpa perlu bertanya.') },
       { id: 'batas', title: 'Kapan anggukan sudah cukup', body:
         p('Konsep ini punya batas yang wajar. Dua orang yang sudah lama bekerja berdampingan sering berbagi gambar yang sama karena puluhan kejadian sudah menyamakannya. Bagi mereka, anggukan benar-benar membawa isi, sebab isinya sudah dipindahkan jauh sebelum hari itu.',
           'Anggukan juga cukup untuk hal yang mudah dibetulkan. Kalau salah paham soal menu makan siang, kamu tinggal memesan lagi.',
@@ -144,6 +159,12 @@ export const points: Point[] = [
           ['Langkah pertama disebut', 4, 'Memperlihatkan bayangan tiap orang.'],
           ['Contohnya cocok', 5, 'Perbedaan sulit bersembunyi di sini.']) +
         p('Kabar baiknya, dua tanda terbawah tidak mahal. Untuk panitia rapor tadi cukup satu putaran: “Sebelum bubar, apa yang masing-masing kerjakan sebelum Jumat?” Wali kelas menyebut Jumat sore, admin menyela, dan perbedaannya ditemukan pada menit kesembilan.') },
+      { id: 'tegas', title: 'Kalau kamu yang memimpin rapatnya', body:
+        p('Pemimpin rapat punya pengaruh besar terhadap mitos ini, sering tanpa sadar. Kalimat “oke, ada pertanyaan? Tidak ada? Bagus” diucapkan dalam dua detik, dengan tangan sudah menutup laptop. Semua orang membaca isyarat tangannya, lalu memilih diam.',
+          'Coba geser sedikit urutannya. Sediakan dua menit terakhir untuk mendengar langkah masing-masing, dan umumkan sejak awal bahwa dua menit itu ada. Orang yang tahu akan diminta menyebut langkahnya akan menyimak dengan cara yang lain sejak menit pertama.',
+          'Ketika ada yang menemukan perbedaan di menit terakhir, tanggapi seperti kabar baik. “Untung ketahuan sekarang” membuat orang berani menyela lagi di rapat berikutnya. Helaan napas panjang membuat mereka berhenti mencoba.',
+          'Rapatmu mungkin bertambah dari delapan menjadi sepuluh menit. Kalau dua menit itu menemukan satu saja perbedaan tentang hari pengisian nilai, kamu sudah untung besar.') +
+        p('Kamu yang tidak memimpin pun bisa menolong. Sebutkan langkahmu sendiri tanpa diminta: “Berarti aku menyiapkan akunnya besok.” Sering kali orang di sebelahmu akan ikut menyebut langkahnya.') },
       { id: 'kapan', title: 'Kapan mitosnya ternyata benar', body:
         p('Ada rapat singkat yang memang singkat karena semua orang sepaham. Biasanya cirinya terlihat: topiknya sudah pernah dikerjakan bersama, langkahnya ditulis sebelumnya, atau keputusannya hanya memilih satu dari dua hal yang sama-sama konkret.',
           'Tim seperti itu tidak perlu ditambahi upacara. Kalau pembagian rapor semester lalu berjalan lancar dengan urutan yang sama, delapan menit sudah lebih dari cukup.',
@@ -180,6 +201,10 @@ export const points: Point[] = [
         p('Banyak orang tersendat di potong kedua. Menyebut yang belum terasa seperti mengurangi kabar baik, apalagi kalau atasan sedang mendengarkan. Coba ubah nadanya menjadi keterangan urutan. “Berikutnya diuji” terdengar lebih ringan daripada “belum diuji”, dan isinya sama.',
           'Kesulitan kedua muncul ketika kamu sendiri tidak yakin. Misalnya kamu tidak tahu apakah layanan pencariannya sudah ikut diperbarui. Katakan begitu saja: “Bagian pencarian belum kupastikan, siang ini kuperiksa.” Keraguan yang disebutkan masih bisa diurus. Keraguan yang disimpan akan ditemukan orang lain.',
           'Kesulitan ketiga adalah kebablasan. Kalau laporanmu menjadi dua menit penuh rincian teknis, orang akan berhenti menyimak tepat sebelum bagian yang mereka butuhkan. Batasi satu kalimat untuk setiap potong.') },
+      { id: 'terima', title: 'Kalau kamu yang menerima laporan pendek', body:
+        p('Kamu tidak bisa mengatur cara semua orang melapor, tetapi kamu bisa melengkapi laporannya. Saat rekan berkata “selesai”, tanyakan potong yang paling kamu butuhkan. Petugas perpustakaan bisa bertanya, “Anggota sudah bisa memakainya hari ini?” Penguji bisa bertanya, “Berarti aku boleh mulai?”',
+          'Pilih pertanyaan tentang pekerjaanmu sendiri. “Selesai yang mana maksudmu?” mudah terdengar seperti teguran, apalagi di depan banyak orang. “Aku boleh cetak posternya?” meminta informasi yang sama dan menjelaskan alasannya sekaligus.',
+          'Setelah beberapa kali ditanya hal yang sama, kebanyakan orang mulai menyebutkannya tanpa diminta. Kebiasaan ini lebih sering menular lewat contoh dan pertanyaan daripada lewat aturan.') },
       { id: 'cek', title: 'Periksa sebelum kamu bicara', body:
         checks('Laporan “selesai” yang utuh',
           'Ada satu keadaan yang bisa kutunjukkan sekarang juga.',
@@ -225,6 +250,10 @@ export const points: Point[] = [
           'Gambar yang tidak pernah disebut', 'Keraguan kecil yang ditahan', 'Pekerjaan yang membentuk arti kata itu', 'Tidak ada saat untuk membandingkan') +
         p('Kalau kejadianmu berat di keraguan yang ditahan, masalahnya lebih dekat ke suasana daripada ke pilihan kata. Orang perlu merasa boleh bertanya hal yang tampak sepele. Kalau berat di gambar yang tidak disebut, latihanmu adalah menambahkan satu contoh setiap kali memakai kata itu.',
           'Kalau kamu hanya menemukan kejadian yang salahnya selalu di pihak lain, ulangi dengan satu kejadian lagi. Kemungkinan itu ada, tetapi jarang terjadi terus-menerus. Bisa jadi kejadian yang melibatkan katamu sendiri tidak pernah kamu ketahui karena tidak ada yang memberi tahu.') },
+      { id: 'contoh', title: 'Contoh isian yang sudah dibaca', body:
+        p('Supaya lebih mudah dimulai, ini satu contoh isian dari urusan sehari-hari. Kata yang dipakai: “dekat”. Seseorang menulis di grup keluarga bahwa penginapannya dekat pantai. Satu orang membayangkan berjalan kaki sambil membawa ember pasir. Satu orang lagi membayangkan sepuluh menit naik mobil. Tidak ada yang bertanya karena semua senang.',
+          'Yang pertama sadar adalah orang yang membawa anak kecil, tepat setelah turun dari mobil. Yang sudah telanjur terjadi: kamar dibayar penuh dan tidak bisa dikembalikan.',
+          'Cara membacanya begini. Kata “dekat” termasuk keluarga ukuran, dan yang tidak disebut adalah pembandingnya. Tidak ada keraguan yang ditahan, sebab setiap orang yakin. Obatnya cukup satu angka: “delapan ratus meter dari gerbang”. Perhatikan bahwa obat itu tidak meminta siapa pun menjadi lebih teliti. Ia hanya mengganti satu kata dengan sesuatu yang bisa dibandingkan.') },
       { id: 'langkah', title: 'Satu langkah yang bisa dicoba', body:
         p('Ambil kata yang kamu temukan dan jadikan ia alarm pribadi selama beberapa hari. Setiap kali kata itu keluar dari mulutmu, tambahkan “maksudku…” dan sebutkan satu hal yang bisa dilihat. Setiap kali kamu mendengarnya, tanyakan satu hal: “Kalau sudah begitu, yang kelihatan apa?”',
           'Cukup satu kata dulu. Orang yang mencoba mengawasi semua kata sekaligus biasanya berhenti di hari kedua karena percakapannya menjadi kaku.',

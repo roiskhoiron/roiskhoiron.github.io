@@ -21,7 +21,8 @@ export const points: Point[] = [
           b('Alamatnya hidup, pembacanya tidak.') + ' Kata sandinya ada di berkas bersama, dan semua orang mengira orang lain yang membuka.',
           b('Terbaca sepintas.') + ' Judulnya resmi, isinya panjang, kalimat pentingnya ada di paragraf keempat.',
           b('Dipahami, lalu menguap.') + ' Orang yang membaca tahu itu penting, tetapi tidak menuliskannya di tempat tim bekerja.') +
-        p('Memperbaiki satu sambungan saja tidak cukup. Alamat baru tanpa pembaca hanya memindahkan tumpukan.') },
+        p('Memperbaiki satu sambungan saja tidak cukup. Alamat baru tanpa pembaca hanya memindahkan tumpukan.') +
+        p('Coba letakkan kasus perpustakaan di gambar tadi. Suratnya terkirim, jadi kotak pertama lolos. Kotak kedua gagal, dan karena itu dua kotak terakhir tidak pernah sempat diuji. Andaikan surat itu dibuka pun, belum tentu pembacanya tahu bahwa aplikasi masih memakai format lama. Pengetahuan itu ada di kepala orang lain.') },
       { id: 'rupa', title: 'Kenapa surat penting tampak seperti iklan', body:
         p('Pengirim yang sama biasanya mengirim dua jenis surat: ajakan membeli dan pemberitahuan wajib. Nama pengirimnya mirip, logonya sama, tata letaknya sama. Setelah puluhan kali menghapus ajakan, tanganmu terlatih menghapus keduanya.',
           'Bahasanya juga cenderung halus. “Kami melakukan pembaruan pada kebijakan kami” terdengar seperti kabar baik, padahal beberapa baris di bawahnya bisa tertulis bahwa pembaruan aplikasimu akan ditahan. Jadi jangan menilai dari nada. Cari tiga hal: ada tanggal atau tidak, ada tindakan yang diminta atau tidak, dan apa yang terjadi kalau didiamkan.') +
@@ -57,10 +58,12 @@ export const points: Point[] = [
           ['Perubahan aturan izin lokasi:', 'Topiknya. Periksa apakah aplikasimu menyentuhnya.'],
           ['mohon tindakan', 'Ada yang diminta darimu, jadi ini lebih dari sekadar kabar.'],
           ['sebelum tanggal yang tertera', 'Ada batas waktu, dan batas itu berjalan sejak surat dikirim.']) +
-        p('Lalu kamu melihat tanggal kirimnya. Hampir empat bulan lalu. Reaksi pertama biasanya rasa panas di wajah, disusul keinginan menutup surat itu dan berharap orang lain yang menemukannya.') },
+        p('Lalu kamu melihat tanggal kirimnya. Hampir empat bulan lalu. Reaksi pertama biasanya rasa panas di wajah, disusul keinginan menutup surat itu dan berharap orang lain yang menemukannya.') +
+        p('Kalau aplikasimu dipakai orang untuk bekerja, misalnya petugas parkir yang mencatat kendaraan sepanjang hari, bayangan akibatnya langsung ramai. Pembaruan tertahan, petugas menelepon, atasan bertanya. Bayangan itu wajar, tetapi belum tentu benar. Kamu baru membaca judulnya.') },
       { id: 'sedang', title: 'Yang sebenarnya sedang terjadi', body:
         p('Surat tadi memberimu dua kabar sekaligus. Yang pertama soal aturan. Yang kedua lebih besar: selama empat bulan, jalur kabar ke timmu putus. Kalau satu surat terlewat, sangat mungkin ada surat lain dari layanan lain yang bernasib sama.',
-          'Kabar kedua ini mudah luput karena tenggat di depan mata menyita semua perhatian. Catat saja dulu di kertas, “jalur surel putus”, dan kembali ke sana setelah api pertama terkendali.') },
+          'Kabar kedua ini mudah luput karena tenggat di depan mata menyita semua perhatian. Catat saja dulu di kertas, “jalur surel putus”, dan kembali ke sana setelah api pertama terkendali.') +
+        p('Ada satu pertanyaan yang membantu menenangkan: apakah keadaanmu sekarang lebih buruk daripada satu jam lalu? Tidak. Tenggatnya sudah berjalan sejak dulu, dan satu-satunya yang berubah adalah sekarang ada orang yang tahu. Kamu baru saja mendapatkan kembali sisa waktunya, berapa pun itu.') },
       { id: 'tanda', title: 'Tanda awal yang bisa dibaca sebelum kejadian', body:
         ul('Untuk masuk ke kotak surelnya, kamu harus bertanya kata sandi ke tiga orang.',
           'Kode verifikasi masuknya terkirim ke nomor HP yang tidak dikenali siapa pun.',
@@ -98,7 +101,8 @@ export const points: Point[] = [
         p('Alamat bersama biasanya lahir dari niat baik. Tim tidak ingin bergantung pada satu orang, jadi dibuatlah satu kotak yang bisa diakses semua anggota. Risiko “hanya si A yang tahu kata sandinya” memang hilang.',
           'Yang luput, akses dan tugas adalah dua hal berbeda. Akses menjawab siapa yang ' + b('boleh') + ' membuka. Tugas menjawab siapa yang ' + b('akan ditanya') + ' kalau kotak itu tidak dibuka. Alamat bersama membagikan yang pertama dan diam-diam menghapus yang kedua.') +
         vs('Dua cara membagi kotak surel', 'Akses saja', 'Akses dan nama',
-          ['Semua boleh membuka', 'Semua boleh, dua orang wajib'], ['Tidak dibuka, tidak terasa', 'Tidak dibuka, ada yang ditanya'], ['Orang pindah, tidak ada yang sadar', 'Orang pindah, namanya diganti'], ['Surat ditandai dibaca, lalu diam', 'Surat ditutup dengan catatan']) },
+          ['Semua boleh membuka', 'Semua boleh, dua orang wajib'], ['Tidak dibuka, tidak terasa', 'Tidak dibuka, ada yang ditanya'], ['Orang pindah, tidak ada yang sadar', 'Orang pindah, namanya diganti'], ['Surat ditandai dibaca, lalu diam', 'Surat ditutup dengan catatan']) +
+        p('Pemisahan ini juga menjelaskan kenapa menambah orang ke daftar akses hampir tidak pernah memperbaiki keadaan. Orang baru itu mendapat izin membuka. Tidak ada yang memberinya alasan untuk melakukannya pada hari tertentu.') },
       { id: 'mengapa', title: 'Mengapa orang baik pun melewatkannya', body:
         p('Bayangkan kamu membuka kotak itu dan melihat surat resmi dari penyedia domain. Kamu programmer tampilan. Pikiran yang muncul wajar sekali: pasti sudah ada yang mengurus, namaku juga tidak disebut, lagi pula suratnya sudah seminggu. Kamu menutupnya.',
           'Tujuh orang lain berpikir persis sama. Masing-masing mengambil keputusan yang masuk akal dari tempatnya berdiri, dan hasil gabungannya adalah tidak ada tindakan. Dorongan ini makin kuat ketika jumlah orangnya bertambah, karena makin mudah membayangkan seseorang yang lebih cocok.',
@@ -119,7 +123,8 @@ export const points: Point[] = [
         p('Ada satu keadaan lagi ketika dua nama pun tidak menolong: ketika pembacanya tidak punya wewenang memindahkan pekerjaan ke daftar tim. Ia membaca, mengabarkan, dan tidak digubris. Kalau itu yang terjadi, urusannya sudah berpindah ke cara tim menerima pekerjaan dari luar.') },
       { id: 'uji', title: 'Satu uji sederhana', body:
         p('Pilih alamat bersama yang dipakai timmu, lalu tanyakan di grup: “Siapa yang bertugas membaca alamat ini pekan ini?” Perhatikan jawabannya. Sebuah nama berarti aman. Penjelasan panjang, nama orang yang sudah keluar, atau hening berarti alamat itu sedang tidak punya pembaca.',
-          'Setelah dapat dua nama, tulis di tempat yang terlihat, misalnya di deskripsi grup atau halaman tim. Nama yang hanya disepakati lisan akan hilang bersama perpindahan orang berikutnya.') },
+          'Setelah dapat dua nama, tulis di tempat yang terlihat, misalnya di deskripsi grup atau halaman tim. Nama yang hanya disepakati lisan akan hilang bersama perpindahan orang berikutnya.') +
+        p('Lakukan pertanyaan yang sama untuk wadah bersama lain: grup pengaduan, formulir masukan, atau papan tugas tanpa kolom pemilik. Gejalanya serupa, dan obatnya juga.') },
     ],
   },
   {
@@ -139,7 +144,8 @@ export const points: Point[] = [
           { who: 'Penyedia', text: 'Kami sudah mengirim tiga surel dan memasang pemberitahuan di dasbor.' },
           { who: 'Kamu', text: 'Tapi tidak ada yang menghubungi kami.', me: true },
           { who: 'Penyedia', text: 'Itu tadi cara kami menghubungi.' }) +
-        p('Baris terakhir itulah inti salah pahamnya. Kamu menunggu suara, sementara bagi mereka suara itu sudah diperdengarkan berkali-kali.') },
+        p('Baris terakhir itulah inti salah pahamnya. Kamu menunggu suara, sementara bagi mereka suara itu sudah diperdengarkan berkali-kali.') +
+        p('Pikirkan pula apa yang mereka ketahui tentangmu. Bagi penyedia, akunmu adalah satu baris dengan alamat surel dan nomor yang mungkin sudah tidak aktif. Mereka tidak tahu bahwa kepala timmu yang lama sudah pindah, atau bahwa aplikasimu menopang antrean satu kantor. Orang yang bisa menghubungkan aturan baru dengan akibatnya hanya ada di pihakmu.') },
       { id: 'harga', title: 'Yang kamu bayar kalau percaya', body:
         p('Biayanya jarang langsung terlihat. Pada hari tenggat pun aplikasi sering masih berjalan, sehingga keyakinan tadi tampak terbukti benar. Baru saat kamu perlu merilis perbaikan, pintunya tertutup.',
           'Misalkan aplikasi antrean sebuah bank perkreditan kecil. Sertifikat, domain, dan akun tokonya terdaftar di satu alamat. Seseorang menemukan salah hitung bunga pada layar simulasi, dan perbaikannya selesai dalam sejam. Pembaruannya ditolak karena ada formulir kebijakan yang belum diisi sejak dua bulan sebelumnya. Sekarang ada dua pekerjaan yang saling menunggu: yang mendesak dan yang terlupakan.') +
@@ -160,7 +166,8 @@ export const points: Point[] = [
           'Kalau kamu berada dalam hubungan semacam itu, periksa kontraknya: apakah mengingatkan tenggat termasuk kewajiban mereka, atau sekadar kebaikan hati? Kebaikan hati bisa berhenti ketika orangnya pindah kerja.',
           'Hati-hati juga dengan arah sebaliknya. Telepon atau pesan mendadak yang mengaku dari penyedia layanan, mendesakmu bertindak saat itu juga, dan meminta kata sandi atau kode verifikasi adalah pola penipuan yang umum. Tutup, lalu masuk sendiri ke dasbor lewat alamat yang kamu ketik. Kabar yang asli akan menunggumu di sana.') },
       { id: 'coba', title: 'Buktikan sendiri', body:
-        p('Buka satu dasbor yang jarang kamu kunjungi, mungkin penyedia domain atau pengirim notifikasi. Lihat bagian pemberitahuannya dan hitung berapa yang belum pernah kamu baca. Tidak perlu semuanya penting. Satu saja yang memuat tanggal sudah cukup untuk mengubah cara pandangmu terhadap telepon yang diam.') },
+        p('Buka satu dasbor yang jarang kamu kunjungi, mungkin penyedia domain atau pengirim notifikasi. Lihat bagian pemberitahuannya dan hitung berapa yang belum pernah kamu baca. Tidak perlu semuanya penting. Satu saja yang memuat tanggal sudah cukup untuk mengubah cara pandangmu terhadap telepon yang diam.') +
+        p('Kalau ternyata semua sudah terbaca dan tidak ada tanggal yang terlewat, itu juga hasil yang baik. Sekarang kamu tahu keadaannya aman karena sudah memeriksa, dan keyakinan jenis ini jauh lebih kuat daripada sekadar tidak mendengar dering.') },
     ],
   },
   {
@@ -178,7 +185,8 @@ export const points: Point[] = [
         ul(b('Tagihan.') + ' Mutasi kartu atau catatan keuangan setahun terakhir menunjukkan layanan berbayar, termasuk yang ditagih setahun sekali.',
           b('Kode dan pengaturan server.') + ' Cari alamat layanan luar yang dipanggil aplikasi.',
           b('Alur pengguna.') + ' Ikuti satu pasien dari mengunduh sampai mendapat pengingat, lalu catat setiap layanan yang tersentuh.') +
-        p('Untuk klinik gigi, ingatan menghasilkan empat akun: dua toko aplikasi, server, dan domain. Setelah ditelusuri, muncul tiga lagi: pengirim SMS, layanan notifikasi, dan gerbang pembayaran uang muka.') },
+        p('Untuk klinik gigi, ingatan menghasilkan empat akun: dua toko aplikasi, server, dan domain. Setelah ditelusuri, muncul tiga lagi: pengirim SMS, layanan notifikasi, dan gerbang pembayaran uang muka.') +
+        p('Tiga akun tambahan itu punya kesamaan: dipasang sekali saat aplikasi dibangun, lalu bekerja diam-diam. Layanan yang paling lancar justru paling mudah terlupakan. Tambahkan juga akun yang tidak menagih, seperti layanan peta atau analitik gratis, karena aturan mereka ikut berubah meskipun kamu tidak membayar.') },
       { id: 'alamat', title: 'Langkah 2: catat alamat yang terdaftar', body:
         p('Masuk ke setiap akun dan buka pengaturannya. Banyak layanan menyimpan beberapa alamat: pemilik, teknis, penagihan. Catat semuanya apa adanya, termasuk yang membuatmu meringis.') +
         table(['Akun', 'Alamat terdaftar', 'Dibuka pekan lalu?'],
@@ -187,7 +195,8 @@ export const points: Point[] = [
           ['Server', 'admin@ klinik', 'Tidak ada yang yakin'],
           ['Pengirim SMS', 'surel pengelola', 'Ya'],
           ['Pembayaran', 'surel pengelola', 'Ya, hanya laporan harian']) +
-        p('Kolom ketiga harus diisi dengan bertanya langsung kepada orangnya. “Kayaknya sih dibuka” ditulis sebagai tidak ada yang yakin.') },
+        p('Kolom ketiga harus diisi dengan bertanya langsung kepada orangnya. “Kayaknya sih dibuka” ditulis sebagai tidak ada yang yakin.') +
+        p('Tabel ini sudah bercerita banyak. Dua akun paling vital bergantung pada kotak yang tidak diyakini siapa pun, sedangkan akun pembayaran dibuka hanya untuk angka hariannya. Pengelola klinik tentu tidak akan mengenali pemberitahuan teknis, jadi ia perlu tahu kepada siapa surat semacam itu diteruskan.') },
       { id: 'pembaca', title: 'Langkah 3: pasang pembaca', body:
         p('Mulai dari baris yang paling mengkhawatirkan. Domain di surel pribadi mantan rekan berada di urutan teratas, sebab orang itu bisa kehilangan akses kapan saja, dan domain yang lepas menyeret situs sekaligus surel klinik.') +
         ol('Ganti alamat yang memakai surel pribadi menjadi alamat milik klinik. Beberapa penyedia meminta persetujuan dari alamat lama, jadi hubungi pemiliknya baik-baik.',
@@ -220,7 +229,8 @@ export const points: Point[] = [
       { id: 'ingat', title: 'Mulai dari satu kejadian', body:
         p('Ambil kertas dan tulis satu surat, pesan, atau pemberitahuan yang terlambat kamu buka. Boleh urusan kerja, boleh urusan rumah. Pajak kendaraan, perpanjangan domain, jadwal imunisasi, perubahan aturan toko aplikasi, semuanya sah.',
           'Tulis tiga tanggal: kapan kabarnya dikirim, kapan kamu membukanya, dan kapan batasnya. Kalau tidak ingat persis, perkiraan saja. Jarak antara tanggal pertama dan kedua adalah bahan utama tulisan ini.',
-          'Menuliskannya penting, sebab ingatan cenderung memadatkan cerita menjadi “aku lupa”. Lupa jarang menjadi satu-satunya penyebab, dan “jangan lupa lagi” jarang menjadi perbaikan yang bertahan.') },
+          'Menuliskannya penting, sebab ingatan cenderung memadatkan cerita menjadi “aku lupa”. Lupa jarang menjadi satu-satunya penyebab, dan “jangan lupa lagi” jarang menjadi perbaikan yang bertahan.') +
+        p('Kalau yang muncul justru beberapa kejadian sekaligus, pilih yang paling mengganggu, lalu catat sisanya di pojok kertas. Nanti kamu bisa melihat apakah polanya sama. Seseorang yang selalu terlambat membuka surat resmi punya masalah yang berbeda dari orang yang terlambat hanya ketika pekerjaannya sedang menumpuk.') },
       { id: 'lima', title: 'Lima pertanyaan', body:
         ol(b('Apa yang sedang kamu cari ketika menemukannya?') + ' Kalau kamu menemukannya karena kebetulan, berarti belum ada kebiasaan yang akan menemukannya lagi.',
           b('Sudah berapa kali kamu melihat judulnya sebelum membukanya?') + ' Lebih dari sekali berarti kabarnya sampai ke matamu dan kalah oleh sesuatu.',
@@ -244,7 +254,8 @@ export const points: Point[] = [
         p('Melihat dari dua sisi membuatmu lebih lunak terhadap diri sendiri sekaligus lebih teliti sebagai pengirim. Taruh tanggal dan tindakan di judul. Orang yang membacanya sepintas di antrean kasir pun akan menangkap intinya.') },
       { id: 'jujur', title: 'Yang tidak perlu kamu sesali', body:
         p('Sebagian kabar memang boleh terlewat. Kalau akibatnya kecil dan mudah dibetulkan, mengejar semuanya akan menghabiskan perhatian yang lebih berguna di tempat lain. Tujuan telaah ini adalah menemukan kelas kabar yang tidak boleh terlewat, lalu memberinya jalur yang lebih baik.',
-          'Uji dengan satu pertanyaan: seandainya kabar itu terlewat dua kali, siapa yang rugi? Kalau jawabannya hanya kamu dan sedikit uang, biarkan. Kalau jawabannya pasien, pembeli, atau rekan yang tidak bisa bekerja, kabar itu perlu nama dan jadwal.') },
+          'Uji dengan satu pertanyaan: seandainya kabar itu terlewat dua kali, siapa yang rugi? Kalau jawabannya hanya kamu dan sedikit uang, biarkan. Kalau jawabannya pasien, pembeli, atau rekan yang tidak bisa bekerja, kabar itu perlu nama dan jadwal.') +
+        p('Lepaskan juga keinginan untuk membaca semuanya tepat waktu. Orang yang mencoba begitu biasanya bertahan beberapa hari, lalu kembali ke keadaan semula dengan rasa bersalah tambahan.') },
       { id: 'langkah', title: 'Satu langkah sebelum hari ini selesai', body:
         p('Pilih satu dari kolom kanan tabel tadi. Satu saja, yang bisa kamu lakukan dalam lima belas menit. Pasang pengingat mingguan, berhenti berlangganan dari sepuluh pengirim, atau kirim pesan ke rekan untuk menyepakati siapa pembaca kotak bersama.',
           'Lalu tulis di bawah tiga tanggal yang tadi kamu catat: “Kalau surat yang sama datang besok, aku akan menemukannya pada hari [nama hari], karena [sebabnya].” Kalau kalimat itu bisa kamu isi dengan yakin, jalurnya sudah tersambung. Kalau masih ragu, kamu tahu bagian mana yang perlu dibenahi berikutnya.') },
