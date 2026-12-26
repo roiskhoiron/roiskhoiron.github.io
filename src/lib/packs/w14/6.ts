@@ -17,7 +17,8 @@ export const points: Point[] = [
         p('Kata “di mana” memaksamu membayangkan tempat yang nyata. Ada tiga tempat yang biasanya tersedia, dari yang paling dekat ke yang paling jauh.') +
         fig('Dari meja ke layar pelapor', 'Mulai dari kiri. Pindah ke kanan hanya ketika tempat sebelumnya tidak menunjukkan masalahnya.',
           row(node('HP uji', 'Tiru setelannya', true), arr('belum muncul'), node('HP serupa', 'Pinjam rekan atau emulator'), arr('belum muncul'), node('HP pelapor', 'Lihat layarnya bersama'))) +
-        p('Untuk kasir tadi, kamu menanyakan dua hal: ukuran huruf dan jumlah barang saat totalnya hilang. Jawabannya, huruf besar dan belasan barang. Kamu menirunya di HP uji, dan baris total terdorong ke bawah tombol Bayar. Lima menit di meja, tanpa perjalanan.') },
+        p('Untuk kasir tadi, kamu menanyakan dua hal: ukuran huruf dan jumlah barang saat totalnya hilang. Jawabannya, huruf besar dan belasan barang. Kamu menirunya di HP uji, dan baris total terdorong ke bawah tombol Bayar. Lima menit di meja, tanpa perjalanan.') +
+        p('Ketiga tempat itu bisa dipakai bergantian. Kadang kamu perlu melihat layar pelapor selama satu menit, lalu kembali ke HP uji karena sekarang kamu tahu apa yang harus ditiru. Yang dihindari hanya satu: berhenti di tempat pertama dan menganggap pencariannya sudah lengkap.') },
       { id: 'lima', title: 'Lima baris untuk memulai', body:
         p('Kalau belum tahu harus meniru apa, buat dua kolom. Satu untuk HP-mu, satu untuk HP pelapor. Lima baris sudah cukup sebagai pembuka.') +
         table(['Baris', 'HP-mu', 'HP pelapor'],
@@ -27,7 +28,8 @@ export const points: Point[] = [
           ['Format jam', '24 jam', '24 jam'],
           ['Ukuran huruf', 'Biasa', 'Terbesar']) +
         p('Ada dua jenis baris yang menarik. Baris yang isinya berbeda adalah dugaan. Baris bertanda tanya adalah pengetahuan yang belum kamu punya, dan sering lebih berharga karena selama ini kamu mengisinya dengan anggapan “pasti sama”.',
-          'Coba satu baris pada satu waktu. Mulai dari yang bisa diubah dalam hitungan detik, seperti ukuran huruf, sebelum mencari HP dengan versi sistem tertentu.') },
+          'Coba satu baris pada satu waktu. Mulai dari yang bisa diubah dalam hitungan detik, seperti ukuran huruf, sebelum mencari HP dengan versi sistem tertentu.') +
+        p('Tulis juga hasil setiap percobaan, termasuk yang gagal memunculkan bug. Baris yang sudah dicoret melindungimu dari mengulang hal yang sama besok pagi.') },
       { id: 'lewati', title: 'Kapan pertanyaan ini boleh dilewati', body:
         p('Meniru keadaan adalah alat, dan alat punya tempatnya. Ada dua keadaan ketika kamu sebaiknya langsung mengerjakan hal lain.') +
         ul(b('Catatan error sudah menunjuk satu baris yang salah untuk semua orang.') + ' Perbaiki, tulis pengujiannya, selesai. Mencari HP serupa hanya menunda.',
@@ -53,21 +55,24 @@ export const points: Point[] = [
       { id: 'laporan', title: 'Tombol yang tinggal separuh', body:
         p('Sore menjelang tutup, masuk laporan dari petugas parkir sebuah gedung. Tombol Keluar di aplikasi parkirnya terpotong. Yang terlihat hanya “Kelu”, dan menekannya sulit karena separuh tombol berada di balik tepi layar.',
           'Kamu membuka aplikasi yang sama. Tombolnya utuh, rapi, dan langsung bereaksi. Jarimu mulai mengetik, “Di HP-ku nor...”',
-          'Lalu berhenti. Kalimat itu kamu hapus. Tidak ada yang melihat keputusan kecil tersebut, padahal di situlah nasib laporan ini ditentukan.') },
+          'Lalu berhenti. Kalimat itu kamu hapus. Tidak ada yang melihat keputusan kecil tersebut, padahal di situlah nasib laporan ini ditentukan.') +
+        p('Kalau kalimat itu terkirim, petugas akan menjawab “oh, ya sudah”, dan kamu akan merasa urusannya beres. Tidak ada pertengkaran, tidak ada keluhan lanjutan. Laporan yang hilang hampir selalu hilang dengan sopan.') },
       { id: 'terjadi', title: 'Apa yang hampir kamu kirim', body:
         p('Dorongan membalas cepat punya alasan yang baik. Kamu ingin petugas itu tahu laporannya dibaca. Kamu juga ingin menyampaikan fakta yang baru kamu lihat sendiri.',
           'Masalahnya, fakta itu tidak bisa ia gunakan. Di depannya ada mobil yang menunggu palang dibuka. Mendengar bahwa tombol di HP orang lain baik-baik saja tidak membuat palangnya terangkat.') +
         chat('Dua balasan untuk laporan yang sama', 'Balasan kedua hanya sedikit lebih panjang, dan memberi petugas sesuatu untuk dikerjakan.',
           { who: 'Petugas', text: 'Tombol Keluar kepotong, susah dipencet.' },
           { who: 'Draf pertama', text: 'Di HP-ku normal kok.', me: true },
-          { who: 'Yang dikirim', text: 'Makasih, lagi kucoba tiru. Sementara, coba putar HP-nya mendatar ya. Hurufnya di HP Bapak disetel besar?', me: true }) },
+          { who: 'Yang dikirim', text: 'Makasih, lagi kucoba tiru. Sementara, coba putar HP-nya mendatar ya. Hurufnya di HP Bapak disetel besar?', me: true }) +
+        p('Balasan kedua juga lebih mudah kamu tulis daripada kelihatannya. Kamu belum tahu penyebabnya dan tidak perlu berpura-pura tahu. Kamu cukup menyebut apa yang sedang kamu lakukan, satu hal yang bisa dicoba, dan satu hal yang ingin kamu ketahui.') },
       { id: 'tanda', title: 'Sinyal bahwa kamu perlu berhenti mengetik', body:
         ul('Balasanmu hanya bercerita tentang HP-mu, tanpa satu kata pun tentang HP pelapor.',
           'Kamu merasa lega ketika percobaanmu berhasil, seolah tugasnya berpindah ke orang lain.',
           'Kamu sudah mengarahkan kursor ke tombol Tutup Tiket.',
           'Laporannya menyebut hal yang berhubungan dengan tampilan, dan kamu mencobanya hanya di satu ukuran layar.',
           'Kalimatmu mengandung “kok” atau “harusnya”.') +
-        p('Tanda terakhir terdengar sepele. Dua kata itu biasanya muncul ketika kita sedang membela sesuatu, dan saat ini belum ada yang menyerang.') },
+        p('Tanda terakhir terdengar sepele. Dua kata itu biasanya muncul ketika kita sedang membela sesuatu, dan saat ini belum ada yang menyerang.') +
+        p('Satu tanda cukup untuk mengangkat tangan dari papan ketik. Kamu tidak harus langsung tahu balasan yang benar. Kamu hanya perlu menunda balasan yang salah.') },
       { id: 'sepuluh', title: 'Isi sepuluh menitnya', body:
         story('Dari kalimat terhapus ke balasan berguna', 'Pembagian menitnya contoh. Kabar singkat dikirim lebih dulu supaya pelapor tidak menunggu dalam gelap.',
           { at: 'Menit 0–1', title: 'Kirim tanda terima', text: '“Sudah kubaca, lagi kucoba tiru.”' },
@@ -76,7 +81,8 @@ export const points: Point[] = [
           { at: 'Menit 5–7', title: 'Buka layar yang sama', text: 'Tombol Keluar terdorong ke tepi.', tag: 'muncul', mood: 'up' },
           { at: 'Menit 7–9', title: 'Pastikan', text: 'Kembalikan ukuran huruf. Tombolnya utuh lagi.', mood: 'up' },
           { at: 'Menit 10', title: 'Kabari', text: 'Sebut penyebab, jalan sementara, dan waktu kabar berikutnya.' }) +
-        p('Kalau sampai menit kesepuluh bugnya belum muncul, kabari juga. “Sudah kucoba dengan huruf besar, belum muncul. Boleh minta tangkapan layar halaman setelan tampilan?” adalah balasan yang baik, walaupun belum berisi jawaban.') },
+        p('Kalau sampai menit kesepuluh bugnya belum muncul, kabari juga. “Sudah kucoba dengan huruf besar, belum muncul. Boleh minta tangkapan layar halaman setelan tampilan?” adalah balasan yang baik, walaupun belum berisi jawaban.') +
+        p('Simpan juga cara memunculkannya di tiket: tipe layar, ukuran huruf, dan langkah menuju tombol. Saat rekanmu yang mengerjakan perbaikannya besok, ia bisa melihat tombol terpotong itu dalam satu menit.') },
       { id: 'jalan-sementara', title: 'Petugas itu masih berdiri di palang', body:
         p('Sambil mencari penyebab, jangan lupa keadaan orangnya. Jalan sementara sering bisa ditemukan sebelum penyebabnya jelas: memutar layar, menggulir, memakai HP rekan, atau membuka palang secara manual sesuai aturan gedung.',
           'Pastikan jalan sementaranya aman. Meminta petugas mengecilkan huruf mungkin menyelesaikan tombolnya, tetapi ia memperbesar huruf karena suatu alasan. Kalau ia jadi kesulitan membaca nomor kendaraan, kamu baru saja memindahkan masalah. Tawarkan sebagai pilihan, dan katakan bahwa aplikasinya yang akan diperbaiki.') },
@@ -102,7 +108,8 @@ export const points: Point[] = [
       { id: 'kenapa', title: 'Kenapa penutup terasa seperti jawaban', body:
         p('Otak menyukai urusan yang selesai. Laporan datang sebagai pertanyaan, dan kamu punya sesuatu untuk dikatakan, jadi rasanya sudah dijawab. Padahal pelapor tidak bertanya apakah transfer berhasil di HP-mu. Ia ingin tahu kapan transfernya sendiri berhasil.',
           'Ada juga pembagian tanggung jawab yang terselip. “Di tempatku normal” diam-diam menaruh beban di pihak pelapor: sekarang giliran dia membuktikan. Sebagai nasabah bank, misalnya, ia tidak punya alat untuk itu. Ia tidak bisa membuka catatan server atau membandingkan dua versi.',
-          'Kamu juga kehilangan sesuatu. Kalimat penutup membuatmu berhenti belajar tepat di titik ketika kenyataan menunjukkan ada keadaan yang tidak kamu perhitungkan.') },
+          'Kamu juga kehilangan sesuatu. Kalimat penutup membuatmu berhenti belajar tepat di titik ketika kenyataan menunjukkan ada keadaan yang tidak kamu perhitungkan.') +
+        p('Karena itu, kalimat penutup sering dianggap kasar walaupun tidak ada kata yang kasar di dalamnya. Yang terasa oleh penerimanya adalah pintu yang dirapatkan, sedangkan pengirimnya merasa hanya menyampaikan keterangan.') },
       { id: 'ubah', title: 'Mengubah yang satu menjadi yang lain', body:
         p('Kamu tidak perlu menghafal kalimat baru. Ambil kalimat penutupnya, lalu tanyakan “jadi, apa berikutnya?” sampai ada tindakan yang muncul.') +
         vs('Fakta sama, akibat berbeda', 'Menutup', 'Membuka',
@@ -113,7 +120,8 @@ export const points: Point[] = [
         p('Perhatikan bahwa bentuk tanda tanya tidak wajib. Baris ketiga berupa pernyataan dan tetap membuka, sebab ada tindakan dan waktu di dalamnya. Sebaliknya, “sudah coba dipasang ulang?” berbentuk pertanyaan, tetapi sering hanya cara halus untuk mengembalikan pekerjaan.') },
       { id: 'lain', title: 'Contoh dari ruang kelas', body:
         p('Seorang murid berkata, “Bu, saya tidak mengerti pecahan.” Guru yang menjawab “kemarin sudah dijelaskan” menyampaikan fakta yang benar. Teman-temannya mungkin memang mengerti. Murid itu pulang dengan kebingungan yang sama, ditambah rasa malu.',
-          'Guru lain menjawab, “Coba kerjakan satu soal di sini, Ibu mau lihat berhentinya di langkah mana.” Ia tidak membantah bahwa materinya sudah dijelaskan. Ia mencari tempat untuk melihat kesulitan itu terjadi, persis seperti kamu mencari HP untuk memunculkan bug.') },
+          'Guru lain menjawab, “Coba kerjakan satu soal di sini, Ibu mau lihat berhentinya di langkah mana.” Ia tidak membantah bahwa materinya sudah dijelaskan. Ia mencari tempat untuk melihat kesulitan itu terjadi, persis seperti kamu mencari HP untuk memunculkan bug.') +
+        p('Kedua guru itu sama-sama tahu bahwa materinya sudah diberikan. Bedanya, guru kedua menganggap penjelasan kemarin sebagai satu percobaan yang belum berhasil pada satu anak. Ia masih punya percobaan berikutnya, dan muridnya bisa melihat itu.') },
       { id: 'batas', title: 'Saat menutup justru lebih baik', body:
         p('Percakapan yang selalu dibuka akan melelahkan semua orang. Ada kalanya kalimat penutup adalah bentuk hormat.') +
         ul('Permintaannya memang tidak akan dikerjakan. Katakan “tidak” dengan alasannya. Pertanyaan basa-basi hanya memberi harapan palsu.',
@@ -122,7 +130,8 @@ export const points: Point[] = [
         p('Pertanyaan pembuka juga menuntut tindak lanjut. Bertanya “bisa kucoba di mana?” lalu menghilang lebih mengecewakan daripada menutup sejak awal. Jadi buka hanya sebanyak yang sanggup kamu kerjakan.') },
       { id: 'uji', title: 'Uji satu kalimat', body:
         p('Sebelum menekan Kirim, baca balasanmu dan cari kata kerjanya. Siapa yang akan melakukan apa, dan kapan? Kalau tidak ada kata kerja yang mengarah ke depan, tambahkan satu. “Kucoba”, “kuteruskan”, “kukabari”, atau “tolong kirimkan” sudah mengubah arahnya.',
-          'Uji yang sama berlaku ketika kamu menerima jawaban. Bila rekan menulis “di laptopku jalan”, kamu bisa menolongnya membuka: “Oke, apa yang berbeda dari punyaku? Kita cocokkan versinya dulu?” Percakapan yang hampir berhenti pun bergerak lagi, tanpa ada yang perlu merasa kalah.') },
+          'Uji yang sama berlaku ketika kamu menerima jawaban. Bila rekan menulis “di laptopku jalan”, kamu bisa menolongnya membuka: “Oke, apa yang berbeda dari punyaku? Kita cocokkan versinya dulu?” Percakapan yang hampir berhenti pun bergerak lagi, tanpa ada yang perlu merasa kalah.') +
+        p('Kalimat pembuka yang baik juga pendek. Kalau kamu butuh satu halaman untuk menjelaskan langkah berikutnya, kemungkinan langkahnya terlalu besar. Kecilkan sampai muat dalam satu kalimat dan satu sore.') },
     ],
   },
   {
@@ -134,11 +143,13 @@ export const points: Point[] = [
     sections: [
       { id: 'asal', title: 'Dari kebiasaan baik menjadi syarat mutlak', body:
         p('Memunculkan bug sebelum memperbaikinya adalah kebiasaan yang sehat. Kamu tahu apa yang sedang kamu perbaiki, dan kamu bisa membuktikan bahwa perbaikannya bekerja. Dari situ mudah sekali melompat ke aturan yang lebih keras: kalau perangkatnya tidak sama, jangan disentuh.',
-          'Aturan keras itu terasa teliti. Ia juga nyaman, karena memberi alasan yang sopan untuk menunda. “Kami belum punya HP tipe itu” sulit dibantah siapa pun.') },
+          'Aturan keras itu terasa teliti. Ia juga nyaman, karena memberi alasan yang sopan untuk menunda. “Kami belum punya HP tipe itu” sulit dibantah siapa pun.') +
+        p('Lama-lama aturan itu ikut mengubah cara tim membaca laporan. Hal pertama yang dicari adalah tipe HP, dan begitu tipenya tidak ada di laci, pembacaannya berhenti. Keterangan lain di laporan yang sama tidak sempat dilihat.') },
       { id: 'harga', title: 'Yang terjadi selama menunggu', body:
         p('Ambil aplikasi tiket bioskop. Beberapa orang tidak bisa memilih kursi di baris belakang. Mereka kebetulan memakai tipe HP yang sama, jadi tim memesan HP itu dan menunggu.',
           'Selama menunggu, tidak ada yang membuka catatan error. Padahal di sana tertulis jelas bahwa denah kursi gagal digambar ketika lebar layarnya di bawah ukuran tertentu. Bugnya bisa dimunculkan di HP mana pun dengan memperbesar tampilan, atau di jendela peramban yang disempitkan.',
-          'Tipe HP itu memang petunjuk. Hanya saja, yang berperan adalah lebar layarnya, dan lebar layar bisa ditiru tanpa membeli apa-apa.') },
+          'Tipe HP itu memang petunjuk. Hanya saja, yang berperan adalah lebar layarnya, dan lebar layar bisa ditiru tanpa membeli apa-apa.') +
+        p('Bagi calon penonton, dua pekan itu berarti film yang sudah turun layar. Mereka membeli tiket di tempat lain, dan laporan yang tersisa hanya berasal dari orang yang paling sabar.') },
       { id: 'cukup', title: 'Tiru sifatnya, biarkan sisanya', body:
         p('Sebuah HP punya ratusan sifat. Bug umumnya bergantung pada satu atau dua di antaranya. Maka pertanyaan yang lebih berguna adalah sifat mana yang ikut campur, lalu di mana sifat itu bisa ditiru dengan murah.') +
         dots('Yang biasanya cukup ditiru', 'Titik menggambarkan betapa mudahnya, secara kasar dan tanpa pengukuran.',
@@ -147,7 +158,8 @@ export const points: Point[] = [
           ['Ukuran layar, versi sistem', 4, 'Emulator sering sudah memadai.'],
           ['Jaringan lambat', 3, 'Batasi lewat alat pengembang.'],
           ['Kamera, sensor, ubahan pabrikan', 1, 'Di sini HP aslinya berharga.']) +
-        p('Mulailah dari atas. Kalau bugnya muncul setelah satu setelan diganti, perangkat yang persis sama tidak lagi diperlukan untuk menemukan penyebabnya. Ia hanya berguna sebagai pemeriksaan terakhir, dan pemeriksaan itu bisa dilakukan oleh pelapornya sendiri.') },
+        p('Mulailah dari atas. Kalau bugnya muncul setelah satu setelan diganti, perangkat yang persis sama tidak lagi diperlukan untuk menemukan penyebabnya. Ia hanya berguna sebagai pemeriksaan terakhir, dan pemeriksaan itu bisa dilakukan oleh pelapornya sendiri.') +
+        p('Kalau setelah semua yang mudah dicoba bugnya belum juga muncul, gabungkan dua sifat sekaligus. Huruf besar saja mungkin aman, layar sempit saja mungkin aman, dan keduanya bersama-sama baru mendorong tombol keluar dari tempatnya.') },
       { id: 'tanpa', title: 'Dua keadaan yang tidak butuh tiruan', body:
         fig('Sebelum mencari HP', 'Dua pertanyaan ini hanya memakan waktu sebentar, dan bisa menghemat pencarian yang panjang.',
           row(ask('Semua orang terkena?'), arr('ya'), node('Periksa server', 'Rilis dan layanan luar')),
@@ -173,7 +185,8 @@ export const points: Point[] = [
       { id: 'pilih', title: 'Menit 0–3: pilih satu laporan', body:
         p('Cari dengan kata “tidak bisa ditiru”, “normal”, atau “tidak ada balasan”. Dahulukan yang memenuhi dua syarat: pelapornya masih bisa dihubungi, dan alur yang rusak masih ada di aplikasi.',
           'Untuk panduan ini kita memakai aplikasi pengelola rumah kos. Seorang penghuni pernah melapor, “Tagihan bulan Mei tidak bisa dibuka.” Jawaban saat itu: “Sudah dicek, normal.” Tiketnya ditutup dua hari kemudian.',
-          'Batasi diri pada satu laporan. Membuka dua puluh sekaligus akan terasa produktif selama sepuluh menit, lalu semuanya tertutup lagi.') },
+          'Batasi diri pada satu laporan. Membuka dua puluh sekaligus akan terasa produktif selama sepuluh menit, lalu semuanya tertutup lagi.') +
+        p('Pasang pengatur waktu. Batas lima belas menit membuat latihan ini mudah dimulai, dan mencegahnya menelan sore. Kalau waktunya habis di tengah jalan, tulis sampai mana kamu berhenti lalu lanjutkan besok.') },
       { id: 'baris', title: 'Menit 3–6: isi lima baris', body:
         p('Kumpulkan keterangan pelapor dari laporan, tangkapan layar, dan percakapan lama. Tulis hanya yang benar-benar tertulis di sana. Yang kamu kira-kira harus tetap kosong.') +
         table(['Keterangan', 'Pelapor', 'Sumber'],
@@ -182,7 +195,8 @@ export const points: Point[] = [
           ['Bahasa', 'Kosong', 'Tidak ada'],
           ['Format jam', '24 jam', 'Pojok gambar'],
           ['Ukuran huruf', 'Biasa', 'Dari gambar']) +
-        p('Kolom sumber mencegahmu menipu diri sendiri. Tanpa kolom itu, “bahasa Indonesia” akan terisi otomatis, karena penghuninya menulis laporan dalam bahasa Indonesia.') },
+        p('Kolom sumber mencegahmu menipu diri sendiri. Tanpa kolom itu, “bahasa Indonesia” akan terisi otomatis, karena penghuninya menulis laporan dalam bahasa Indonesia.') +
+        p('Tangkapan layar lama sering menolong lebih banyak daripada yang kamu kira. Lihat bahasa di menu sistem, bentuk angka, dan nama bulan yang tampil. Pada kasus kos ini gambarnya hanya memperlihatkan halaman kosong, jadi bahasa tetap belum diketahui.') },
       { id: 'tanya', title: 'Menit 6–8: tanyakan satu baris kosong', body:
         p('Pilih baris kosong yang paling mungkin berhubungan dengan gejalanya. Yang gagal adalah tagihan bulan tertentu, sedangkan bulan lain bisa dibuka. Nama bulan bergantung pada bahasa, jadi baris itu didahulukan.') +
         quote('“Halo [nama], saya membuka lagi laporan soal tagihan Mei. Maaf, waktu itu terlalu cepat kami tutup. Boleh tahu bahasa yang dipakai di HP-nya, Indonesia atau Inggris? Kalau lebih mudah, kirim saja tangkapan layar halaman tagihannya.”') +
@@ -204,7 +218,9 @@ export const points: Point[] = [
           'Setiap isian punya sumber.',
           'Aku mengubah satu setelan pada satu waktu.',
           'Yang sudah dicoba tertulis di tiket.',
-          'Pelapor mendapat kabar, apa pun hasilnya.') },
+          'Pelapor mendapat kabar, apa pun hasilnya.') +
+        p('Kabari penghuni itu dengan hasil yang ia rasakan: tagihannya bisa dibuka di versi berikutnya, dan sampai saat itu pengelola akan mengirim rinciannya lewat pesan. Penjelasan tentang nama bulan boleh disertakan dalam satu kalimat kalau ia tertarik.',
+          'Setelah selesai, catat berapa baris yang tadinya kosong. Kalau hampir semuanya kosong, persoalan yang lebih besar ada di cara laporan diterima. Keterangan dasar sebaiknya sudah ikut sejak awal, supaya latihan ini makin jarang diperlukan.') },
     ],
   },
   {
@@ -226,14 +242,16 @@ export const points: Point[] = [
           ['Merasa kodemu diserang', 'Kamu membela pekerjaan, belum membaca laporan'],
           ['Ragu pada pelapornya', 'Kamu menilai orangnya lebih dulu'],
           ['Tidak tahu harus apa', 'Kamu mengganti “belum tahu” dengan “normal”']) +
-        p('Baris kedua paling mudah diperbaiki. Kerjamu sudah ada, pelapor hanya tidak melihatnya. Baris terakhir paling umum, dan kita jarang mengakuinya karena “belum tahu” terasa seperti kelemahan.') },
+        p('Baris kedua paling mudah diperbaiki. Kerjamu sudah ada, pelapor hanya tidak melihatnya. Baris terakhir paling umum, dan kita jarang mengakuinya karena “belum tahu” terasa seperti kelemahan.') +
+        p('Kalau kamu menemukan lebih dari satu baris yang cocok, itu wajar. Lelah dan tidak tahu harus apa sering datang bersamaan, terutama pada laporan terakhir sebelum pulang.') },
       { id: 'butuh', title: 'Apa yang sebenarnya kamu butuhkan sebagai pelapor?', body:
         p('Kembali ke internet yang putus. Coba urutkan kebutuhanmu saat menelepon. Banyak orang akan menemukan bahwa perbaikan seketika tidak harus berada di urutan pertama.') +
         ul(b('Dipercaya.') + ' “Berarti ada gangguan di jam-jam itu.” Satu kalimat, dan kamu berhenti mengumpulkan bukti.',
           b('Tahu apa yang sudah diperiksa.') + ' Supaya kamu tidak disuruh mengulang hal yang sama.',
           b('Tahu apa yang terjadi berikutnya.') + ' Siapa yang bergerak dan kapan ada kabar.',
           b('Punya pegangan sementara.') + ' Sesuatu untuk malam ini, walaupun belum sempurna.') +
-        p('Kalau kebutuhan pertamamu berbeda, catat. Lalu periksa balasan yang biasa kamu kirim: apakah ia memenuhi kebutuhan yang kamu sendiri taruh di urutan teratas?') },
+        p('Kalau kebutuhan pertamamu berbeda, catat. Lalu periksa balasan yang biasa kamu kirim: apakah ia memenuhi kebutuhan yang kamu sendiri taruh di urutan teratas?') +
+        p('Tanyakan juga hal ini kepada satu orang di luar tim, misalnya anggota keluarga yang pernah mengeluh soal sebuah aplikasi. Jawabannya mungkin berbeda dari dugaanmu, dan biasanya lebih sederhana.') },
       { id: 'jujur', title: 'Bisakah jujur tanpa mengabaikan?', body:
         p('Sebagian orang khawatir kalimat yang lebih ramah berarti berpura-pura. Padahal kamu tidak diminta mengaku menemukan sesuatu yang belum ditemukan. Bandingkan tiga jawaban ini.') +
         chat('Satu laporan, tiga balasan', 'Yang pertama jujur tetapi menutup. Yang kedua ramah tetapi menjanjikan terlalu banyak. Yang ketiga jujur dan bergerak.',
