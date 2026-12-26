@@ -6,12 +6,13 @@
 
 <ul class="works">
   {#each products as p, i}
-    <li class="work w{i}" class:mission={p.need} id="work-{i}" tabindex="-1">
+    <li class="work w{i}" class:story={p.before} id="work-{i}" tabindex="-1">
       <div class="work-art"><img src="/apps/{p.icon}.webp" alt="" width="384" height="384" loading="lazy" decoding="async" /><span class="label">{p.need ? `Mission ${i + 1}/${missions.length}` : p.kind}</span></div>
       <div class="work-body">
         <h3 class="work-name">{#if p.need}<small>{p.name}<span class="sr">:</span></small> {p.need}{:else}{p.name}{/if}</h3>
         <dl class="steps">
-          {#if p.need}<div><dt>What people can do now</dt><dd>{p.now}</dd></div>{:else}<div><dt>What it does</dt><dd>{p.text}</dd></div>{/if}
+          {#if p.before}<div><dt>Before</dt><dd>{p.before}</dd></div>{/if}
+          {#if p.need}<div><dt>{p.before ? 'Now' : 'What people can do now'}</dt><dd>{p.now}</dd></div>{:else}<div><dt>What it does</dt><dd>{p.text}</dd></div>{/if}
           {#if p.proof.length}<div><dt>The proof</dt><dd class="work-proof">{#each p.proof as [n, l]}<span><b>{n}</b> {l}</span>{/each}</dd></div>{/if}
           {#if p.part}<div class="mine"><dt>My part</dt><dd>{p.part}</dd></div>{/if}
         </dl>
@@ -47,15 +48,17 @@
   .work-links { display: flex; flex-wrap: wrap; gap: 0 var(--space-5); font-size: var(--text-small); font-weight: 700; }
   .work-links a { display: inline-flex; align-items: center; min-height: 44px; }
   @media (min-width: 620px) { .work-art { min-height: 152px; } .work-art img { width: 104px; } }
-  @media (min-width: 620px) and (max-width: 959px) { .works { grid-template-columns: 1fr 1fr; } .w0 { grid-column: 1 / -1; } }
+  @media (min-width: 620px) and (max-width: 959px) { .works { grid-template-columns: 1fr 1fr; } .story, .w3 { grid-column: 1 / -1; } }
   @media (min-width: 960px) {
     .works { grid-template-columns: repeat(6, 1fr); }
-    .w0 { grid-column: 1 / -1; grid-template: 1fr / minmax(0, 0.8fr) minmax(0, 2fr); }
-    .w0 .work-art { border-bottom: 0; border-right: var(--border-base) solid var(--fg); }
-    .w0 .work-art img { width: 200px; border-radius: var(--radius-stage); }
-    .w0 .work-body { gap: var(--space-6); padding: var(--space-8); } .w0 .work-name { max-width: 22ch; font-size: var(--text-h2); line-height: 1.1; }
-    .w0 .steps { grid-auto-flow: column; grid-auto-columns: 1fr; gap: var(--space-8); }
-    /* one lead, then three by two */
-    .work:not(.w0) { grid-column: span 2; }
+    .story { grid-column: 1 / -1; grid-template: 1fr / minmax(0, 0.8fr) minmax(0, 2fr); }
+    .story .work-art { border-bottom: 0; border-right: var(--border-base) solid var(--fg); }
+    .story .work-art img { width: 200px; border-radius: var(--radius-stage); }
+    .story .work-body { gap: var(--space-6); padding: var(--space-8); } .story .work-name { max-width: 22ch; font-size: var(--text-h2); line-height: 1.1; }
+    .story .steps { grid-auto-flow: column; grid-auto-columns: 1fr; gap: var(--space-8); }
+    /* missions with a before and after take the full width */
+    .work:not(.story) { grid-column: span 2; }
+    .work.w5, .work.w6 { grid-column: span 3; grid-template: 1fr / 170px minmax(0, 1fr); }
+    .w5 .work-art, .w6 .work-art { border-bottom: 0; border-right: var(--border-base) solid var(--fg); } .w5 .work-art img, .w6 .work-art img { width: 88px; }
   }
 </style>

@@ -32,14 +32,16 @@ export const stats = [
 ];
 
 /** Products Khoiron worked on. The ones with a `need` are told as missions (need → what people can do → proof → my part);
- *  the first mission leads. Keep the three yellow Brighton icons apart when you reorder. `part` is Khoiron's own work: leave it out until it is confirmed, never guess it. Facts and numbers come from the public store pages
+ *  the first mission leads. Keep the three yellow Brighton icons apart when you reorder. `before` comes from Khoiron, told without blaming anyone or exposing internal data.
+ *  `part` is Khoiron's own work: leave it out until it is confirmed, never guess it. Facts and numbers come from the public store pages
  *  (checked December 2026); `by` is the company that publishes the app;
  *  `icon` is its real store icon in public/apps/, owned by that company. */
-export type Product = { name: string; kind: string; by: string; need?: string; now?: string; part?: string; text: string; proof: [string, string][]; note?: string; links: [string, string][]; icon: string };
+export type Product = { name: string; kind: string; by: string; need?: string; before?: string; now?: string; part?: string; text: string; proof: [string, string][]; note?: string; links: [string, string][]; icon: string };
 export const products: Product[] = [
   { name: 'Brighton Chat', kind: 'Messaging', by: 'Brighton', icon: 'brighton-chat',
     need: "Give Brighton's property agents their own place to talk.",
-    now: "Agents chat one to one, run groups and ask each other questions in a forum.",
+    before: "Agents shared property details and arranged co-listings on WhatsApp, outside the company's own systems.",
+    now: "They message across levels and units, share listings from Brighton Real Estate and swap tips, with encryption and role-based access.",
     text: 'Chat, groups and a forum made for Brighton property agents.',
     proof: [['1K+', 'downloads'], ['4.9★', '140+ ratings']], note: 'Google Play, Dec 2026',
     links: [['Google Play', 'https://play.google.com/store/apps/details?id=com.brighton.chat'], ['App Store', 'https://apps.apple.com/id/app/brighton-chat/id6819132822']] },
@@ -62,8 +64,9 @@ export const products: Product[] = [
     text: 'Team messaging, voice and video calls, and shared files in one place.',
     proof: [], links: [['Google Play', 'https://play.google.com/store/apps/details?id=chat.callink.id'], ['App Store', 'https://apps.apple.com/id/app/callink/id1551523355']] },
   { name: 'Bright Staff', kind: 'HR & finance', by: 'Brighton', icon: 'bright-staff',
-    need: "Run a property company's HR and finance in one system.",
-    now: "Brighton's staff handle HR and finance work in one connected app.",
+    need: "Put attendance, payslips and contracts in one app.",
+    before: "Staff at head office and branches in many cities sent dated, geotagged photos to HR on WhatsApp. Payslips and contracts were handled by hand.",
+    now: "They record attendance in the app, and open their own payslips, yearly tax slips and contracts there.",
     text: 'The internal app for HR and finance at Brighton.',
     proof: [['500+', 'downloads']], note: 'Google Play, Dec 2026',
     links: [['Google Play', 'https://play.google.com/store/apps/details?id=com.brighton.staff'], ['App Store', 'https://apps.apple.com/id/app/bright-staff/id1603758703']] },
