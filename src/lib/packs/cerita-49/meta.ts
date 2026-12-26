@@ -70,7 +70,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-49-hari-hari-ingin-berhenti-1",
   "title": "Minggu malam yang berat",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Minggu, pukul delapan malam. Baju kerja Aldi sudah tergantung rapi. Ia duduk di tepi kasur dan mengetik di HP: “cara menulis surat”. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -79,7 +79,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-49-hari-hari-ingin-berhenti-2",
   "title": "“Semua orang lebih cepat dariku”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Aldi menonton kursus di bus, kecepatannya dua kali lipat. Di layar, seseorang menjelaskan sesuatu dengan suara seperti tupai. Aldi mengangguk-angguk. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -88,7 +88,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-49-hari-hari-ingin-berhenti-3",
   "title": "Membandingkan dapur kita dengan etalase orang",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Laptop Aldi rusak. Ia menumpang di meja Wulan, orang yang menurutnya tidak pernah bingung. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -97,7 +97,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-49-hari-hari-ingin-berhenti-4",
   "title": "Jujur kepada satu orang",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "“Aman, Di?” tanya Mbak Retno sambil menuang kecap. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -106,7 +106,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-49-hari-hari-ingin-berhenti-5",
   "title": "Membedakan lelah dan tidak cocok",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Di buku Aldi ada garis lurus dari atas ke bawah. Kiri: yang membuat berat. Kanan: yang masih menyenangkan. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -115,7 +115,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-49-hari-hari-ingin-berhenti-6",
   "title": "Bertanya sebelum memutuskan",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Sabtu pagi, Aldi duduk di teras dengan teh yang masih mengepul. Di catatannya ada empat pertanyaan yang ia tulis sendiri. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

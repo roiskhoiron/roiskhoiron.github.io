@@ -70,7 +70,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-36-pustaka-yang-ditinggal-1",
   "title": "Komentar terakhir dua tahun lalu",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Vina menemukan bug di pustaka PDF yang dipakai aplikasinya. Ternyata sudah ada yang melaporkan, dan pembuatnya sudah membalas: “Terima kasih. Saya baru pindah kerja, nanti saya lihat.” (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -79,7 +79,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-36-pustaka-yang-ditinggal-2",
   "title": "“Yang penting masih bisa dipasang”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Pustaka PDF di aplikasi kartu nama salah menghitung tepi. Vina tidak menyentuhnya. Ia menggeser gambarnya tiga milimeter, dan hasilnya pas. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -88,7 +88,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-36-pustaka-yang-ditinggal-3",
   "title": "Celah yang tidak akan ditambal",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Seseorang melaporkan bahwa pustaka PDF yang dipakai Vina bisa dibujuk membaca berkas milik server, cukup lewat logo yang diunggah pengguna. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -97,7 +97,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-36-pustaka-yang-ditinggal-4",
   "title": "Membaca kesehatan sebuah pustaka",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Vina membuat tabel berisi empat belas pustaka di aplikasinya. Kolom tanggal rilis terisi dalam sepuluh menit. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -106,7 +106,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-36-pustaka-yang-ditinggal-5",
   "title": "Mengganti, merawat sendiri, atau membuang",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Pustaka PDF yang lama sudah diganti. Semua tes lulus. Vina tetap mencetak empat puluh templat kartu nama dan menjajarkannya di meja, versi lama di kiri, versi baru di kanan. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -115,7 +115,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-36-pustaka-yang-ditinggal-6",
   "title": "Pertanyaan sebelum menambah pustaka",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Seminggu setelah mengganti pustaka PDF yang ditinggal pembuatnya, Vina butuh kode QR di kartu nama. Ada pustakanya. Gratis, dokumentasinya bagus. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

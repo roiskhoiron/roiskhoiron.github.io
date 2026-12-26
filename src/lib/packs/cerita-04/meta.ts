@@ -70,7 +70,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-04-kapan-disebut-selesai-1",
   "title": "“Sudah selesai” yang kembali tiga kali",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Senin: fitur perpanjang buku selesai. Selasa: kembali. Tanggal di layar belum berubah. Diperbaiki, selesai. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -79,7 +79,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-04-kapan-disebut-selesai-2",
   "title": "Di laptopku jalan",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "“Aneh, di laptopku jalan,” tulis Nadia. Ia melampirkan rekaman layar: tombol ditekan, tanggal kembali buku berubah, semuanya mulus. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -88,7 +88,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-04-kapan-disebut-selesai-3",
   "title": "Selesai menurut siapa?",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Nadia berkeliling dengan satu pertanyaan: kapan fitur perpanjang buku ini disebut selesai? (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -97,7 +97,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-04-kapan-disebut-selesai-4",
   "title": "Menonton orang lain memakai fitur kita",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Nadia duduk di meja perpustakaan, menonton seorang mahasiswa memakai fitur buatannya. Ia sudah berjanji tidak memberi petunjuk. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -106,7 +106,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-04-kapan-disebut-selesai-5",
   "title": "Menyepakati definisi selesai",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Empat orang duduk mengelilingi satu meja: programmer, penguji, petugas perpustakaan, dan kepala perpustakaan. Mereka menulis semua yang harus benar sebelum fitur boleh disebut selesai. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -115,7 +115,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-04-kapan-disebut-selesai-6",
   "title": "Lima baris yang ditempel di setiap tiket",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Jumat, pukul empat sore. Nadia mengisi daftar di tiketnya. Baris satu, ya. Dua, ya. Tiga, ya. Empat, ya. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

@@ -11,6 +11,9 @@ export const STORIES = 'Cerita Programmer';
 const weekly = import.meta.glob<{ story: SeriesPart }>('./packs/cerita-*/meta.ts', { eager: true });
 export const stories: SeriesPart[] = Object.values(weekly).map((m) => m.story).sort((a, b) => Number(a.n) - Number(b.n));
 
+/** Any piece of the series (note, deck or carousel): fiction, and shown with that label. */
+export const isStory = (slug: string) => /^cerita-\d\d-/.test(slug);
+
 export const series: Series[] = [
   { id: 'engineer-ai', name: engineerAi.SERIES, parts: engineerAi.parts },
   { id: 'digitalisasi', name: digitalisasi.SERIES, parts: digitalisasi.parts.map((p, i) => ({ ...p, n: String(i + 1) })) },

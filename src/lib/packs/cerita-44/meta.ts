@@ -70,7 +70,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-44-dua-puluh-komentar-1",
   "title": "Notifikasi yang tidak berhenti",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Rio mengantre nasi bungkus. HP di sakunya bergetar untuk kesebelas kalinya. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -79,7 +79,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-44-dua-puluh-komentar-2",
   "title": "“Aku tidak cocok di sini”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "“Dua puluh komentar, Yan. Di kode pertama. Aku memang tidak cocok di sini.” Di ujung telepon, Yani diam sebentar. Lalu ia bertanya, “Isinya apa?” (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -88,7 +88,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-44-dua-puluh-komentar-3",
   "title": "Komentar kecil bercampur komentar penting",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Setengah jam, tujuh komentar review selesai. Rio merasa rajin. Spasi sudah rapi, nama variabel sudah jelas. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -97,7 +97,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-44-dua-puluh-komentar-4",
   "title": "Mengelompokkan komentar satu per satu",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Rio menyalin dua puluh komentar review ke kertas dan memilah semuanya ke dalam kolom. Harus diperbaiki. Pertanyaan. Kerapian. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -106,7 +106,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-44-dua-puluh-komentar-5",
   "title": "Bertanya, bukan membela diri",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "“Kenapa validasinya dijalankan setiap huruf diketik?” tanya Ratna di kolom review. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -115,7 +115,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-44-dua-puluh-komentar-6",
   "title": "Dua puluh komentar, tiga pelajaran",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Sebulan lalu, dua puluh komentar review membuat Rio kehilangan nafsu makan. Ia menutup lagi nasi bungkusnya dan menulis di HP: aku tidak cocok di sini. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

@@ -5,6 +5,7 @@
   import SeriesNav from './SeriesNav.svelte';
   import SeriesBoard from './SeriesBoard.svelte';
   import { parts } from '../lib/packs/digitalisasi/meta';
+  import { isStory } from '../lib/series';
   import { allNotes, loadNote } from '../lib/content';
   import { listHash } from '../lib/router';
   import type { Full } from '../lib/blog-html';
@@ -39,7 +40,7 @@
       </header>
       <SeriesNav {slug} />
       {#if slug === parts[0].slug}<div class="article-board"><SeriesBoard cta={false} /></div>{/if}
-      <div class="prose" bind:this={prose} use:blockShare={{ section: 'blog', slug, title: post.title, text: post.excerpt, tags: post.tags }}>
+      <div class="prose" lang={isStory(slug) ? 'id' : undefined} bind:this={prose} use:blockShare={{ section: 'blog', slug, title: post.title, text: post.excerpt, tags: post.tags }}>
         {#if !ready}
           <div class="slide-wait" role="status" aria-label="Memuat"><i></i><i></i><i></i></div>
         {:else if full}

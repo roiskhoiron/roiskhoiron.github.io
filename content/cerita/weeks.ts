@@ -53,6 +53,7 @@ export const edits: Record<number, [from: string, to: string][]> = {
   18: [['Yang tersisa dari minggu ini: pesan pertama', 'Yang tersisa dari pesan pertama']],
   23: [['Citra memulai minggu ini dengan', 'Citra memulai hari kedua dengan']],
   27: [['Tulis di bawah, lengkap dengan', 'Tuliskan, lengkap dengan']],
+  35: [['openssl s_client -connect contoh.id:443 -servername contoh.id 2>/dev/null | openssl', 'openssl s_client \\\n  -connect contoh.id:443 \\\n  -servername contoh.id \\\n  2>/dev/null \\\n  | openssl']], // fits a phone, still copies as one command
   36: [['Kalau ada komentarnya, kutip di sini.', 'Kalau ada komentarnya, apa bunyinya?']],
   40: [['Kan kemarin sudah sepakat', 'Kan tadi pagi sudah sepakat'], ['terlanjur', 'telanjur']], // the meeting was the same morning
   44: [['Tuliskan bunyinya di sini.', 'Tuliskan bunyinya.']],

@@ -70,7 +70,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-02-di-balik-tombol-1",
   "title": "Tombolnya ditekan, tidak terjadi apa-apa",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Seorang pasien mengirim video sebelas detik. Jempolnya menekan tombol Pesan Jadwal. Diam. Tekan lagi. Diam. Tekan ketiga kali, lebih keras. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -79,7 +79,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-02-di-balik-tombol-2",
   "title": "Menyalahkan server",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "“Servernya mati ya?” Yoga mengirim grafik. Sehat sepanjang pagi. Sari sudah siap membalas dengan kesal. Lalu masuk satu pesan lagi: (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -88,7 +88,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-02-di-balik-tombol-3",
   "title": "Perjalanan satu sentuhan sampai ke basis data",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Sari menggambar perjalanan satu sentuhan di kertas. Layar, jaringan, server, basis data. Empat kotak, tiga panah. Rapi. Ia menatapnya lama. Ada yang kurang. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -97,7 +97,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-02-di-balik-tombol-4",
   "title": "Pengguna menekan dua kali",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Sari sengaja memperlambat koneksinya, lalu menekan tombol buatannya sendiri. Satu detik. Tiga. Lima. Jempolnya sudah turun lagi sebelum ia sadar. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -106,7 +106,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-02-di-balik-tombol-5",
   "title": "Mencegah permintaan ganda",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Tombolnya sekarang terkunci setelah ditekan. Satu jam kerja. Sari hampir menutup tiketnya. Lalu ia mencoba satu hal: tekan, tutup aplikasi, buka lagi, tekan. Dua jadwal. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -115,7 +115,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-02-di-balik-tombol-6",
   "title": "Menggambar alur sebelum menulis kode",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Kertas coretan itu seharusnya dibuang setelah bug-nya beres. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

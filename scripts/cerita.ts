@@ -152,7 +152,7 @@ import type { SeriesPart } from '../../series';
 export const story: SeriesPart = ${js({ slug, n: String(w.n), short: w.short, who: `Cerita ${w.n}`, date: w.date, cards })};
 export const notes: BlogPost[] = ${js([{ slug, title, date: w.date, mins: Math.max(3, Math.round(words / 200)), tags: ['cerita-programmer', ...w.tags], excerpt: w.excerpt + FICTION }])};
 export const decks: Deck[] = ${js([{ slug, title, type: 'Story Deck', tags: ['cerita-programmer', ...w.tags], desc: w.excerpt + FICTION, lang: 'ID', slides: deck.length, color: '', date: w.date }])};
-export const posts: Post[] = ${js(chapters.map((c, i) => ({ slug: cards[i].slug, title: c.title, tag: 'cerita-programmer', desc: hook(c.posts[0]) + FICTION, date: w.date, color: '', accent: 'cerita-programmer' })))};
+export const posts: Post[] = ${js(chapters.map((c, i) => ({ slug: cards[i].slug, title: c.title, tag: 'cerita-ilustrasi', desc: hook(c.posts[0]) + FICTION, date: w.date, color: '', accent: 'cerita-programmer' })))};
 `;
   const content = HEAD + `import type { DeckSlide, PostSlide } from '../../data';
 import type { Full } from '../../blog-html';

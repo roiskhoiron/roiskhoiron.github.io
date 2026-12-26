@@ -70,7 +70,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-35-tidak-diubah-tetapi-rusak-1",
   "title": "Laporan rusak di aplikasi yang lama didiamkan",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Aplikasi pemantau suhu gudang bilang minus delapan belas derajat. Petugas yang memegang HP-nya berdiri di depan ruang dingin dengan sepatu basah. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -79,7 +79,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-35-tidak-diubah-tetapi-rusak-2",
   "title": "“Padahal tidak ada yang menyentuhnya”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Data suhu gudang berhenti masuk. Eko yakin sensornya bermasalah, karena kodenya tidak berubah hampir setahun. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -88,7 +88,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-35-tidak-diubah-tetapi-rusak-3",
   "title": "Sertifikat, layanan, dan OS yang berubah",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Penyebabnya ketemu: sertifikat server gudang habis masa berlakunya tepat tengah malam. Eko memasang yang baru. Setengah jam kemudian data suhu mengalir lagi. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -97,7 +97,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-35-tidak-diubah-tetapi-rusak-4",
   "title": "Membuat daftar ketergantungan luar",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Eko menulis semua hal di luar kodenya yang harus tetap hidup supaya aplikasi pemantau suhu itu jalan. Ia menebak empat. Kertasnya penuh di nomor sebelas. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -106,7 +106,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-35-tidak-diubah-tetapi-rusak-5",
   "title": "Pemeriksaan rutin setiap bulan",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Eko meminta satu jam setiap bulan untuk memeriksa aplikasi pemantau suhu yang tidak akan mendapat fitur baru. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -115,7 +115,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-35-tidak-diubah-tetapi-rusak-6",
   "title": "Diam juga punya biaya",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Aplikasi pemantau suhu gudang sudah normal lagi. Eko merapikan galeri HP-nya dan sampai pada satu foto layar: minus delapan belas derajat, hijau, rapi. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

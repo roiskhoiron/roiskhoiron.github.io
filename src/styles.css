@@ -409,7 +409,7 @@ footer { padding-bottom: 96px; }
 .frame.long h2 { font-size: clamp(1.3rem, 5vw, 1.75rem); overflow-wrap: break-word; hyphens: auto; }
 .frame.long .first h2 { font-size: clamp(1.4rem, 5.6vw, 2rem); }
 .frame .top, .frame .bottom { display: flex; justify-content: space-between; align-items: center; }
-.frame .label { color: inherit; opacity: 0.75; }
+.frame .label { color: inherit; opacity: 0.86; }
 .aside { display: none; gap: 14px; align-content: start; }
 @media (min-width: 860px) { .aside { display: grid; } }
 .outline { display: grid; gap: 6px; }

@@ -70,7 +70,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-40-satu-kata-tiga-arti-1",
   "title": "Tiga orang mengangguk pada kata yang sama",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Pagi: Doni bilang tombol batal di aplikasi futsal sudah selesai. Dua rekannya mengangguk. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -79,7 +79,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-40-satu-kata-tiga-arti-2",
   "title": "“Kan tadi pagi sudah sepakat”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "“Kan tadi pagi sudah sepakat selesai,” tulis Tika. Doni mengetik balasan panjang. Fitur itu jelas belum dirilis. Tika saja yang tidak mendengarkan. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -88,7 +88,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-40-satu-kata-tiga-arti-3",
   "title": "Selesai ditulis, selesai diuji, selesai dirilis",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Doni mengetik satu kata di kolom pencarian percakapan tim: selesai. Ia mulai mencatat siapa yang menulisnya dan apa yang terjadi sesudahnya. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -97,7 +97,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-40-satu-kata-tiga-arti-4",
   "title": "Meminta tiap orang memberi contoh",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "“Anggap fitur ini selesai,” kata Doni di rapat. “Ceritakan satu hal yang bisa kita lihat saat itu juga.” Tika membayangkan penyewa lapangan memakai HP di depan loket. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -106,7 +106,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-40-satu-kata-tiga-arti-5",
   "title": "Kamus kecil milik tim",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Minggu lalu laporan tim Doni memuat tujuh pekerjaan “selesai”. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -115,7 +115,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-40-satu-kata-tiga-arti-6",
   "title": "Mengulang kesepakatan dengan kata sendiri",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Laptop sudah ditutup. Kursi sudah digeser. Doni mengangkat tangan. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

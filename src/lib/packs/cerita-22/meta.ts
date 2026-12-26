@@ -68,7 +68,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-22-hari-pertama-menebak-1",
   "title": "Angka total yang selisih seribu",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Bu Ratna mengirim dua foto. Di buku tulisnya, penjualan hari Sabtu berjumlah 2.347.000. Di aplikasi pembukuan, 2.346.000. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -77,7 +77,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-22-hari-pertama-menebak-2",
   "title": "“Pasti pembulatannya”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Laporan toko kurang tepat seribu rupiah. Belum semenit melihatnya, Citra sudah berkata, “Pasti pembulatannya.” (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -86,7 +86,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-22-hari-pertama-menebak-3",
   "title": "Tujuh perubahan, tidak tahu mana yang berpengaruh",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Pagi tadi laporan toko kurang seribu rupiah. Pukul tiga sore, setelah tujuh perubahan kode, kurangnya tinggal 850. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -95,7 +95,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-22-hari-pertama-menebak-4",
   "title": "Mengembalikan semuanya ke awal",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Citra sudah mengubah tujuh hal demi mencari uang seribu yang hilang dari laporan toko. Tidak ada yang jelas hasilnya. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -104,7 +104,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-22-hari-pertama-menebak-5",
   "title": "Satu perubahan, satu pengamatan",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Laporan toko kurang seribu, dan Citra curiga pada pembulatan diskon. Kali ini ia tidak mengubah kodenya. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -113,7 +113,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-22-hari-pertama-menebak-6",
   "title": "Menulis dugaan sebelum mencobanya",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Kantor sudah sepi. Bug di laporan toko belum ketemu. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

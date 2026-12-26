@@ -242,7 +242,7 @@ export const postSlides: Record<string, PostSlide[]> = {
    "title": "Cek tanggal habis sertifikatmu sekarang",
    "body": "Di terminal, ganti contoh.id dengan alamat servermu:",
    "theme": "white",
-   "code": "echo | openssl s_client -connect contoh.id:443 -servername contoh.id 2>/dev/null | openssl x509 -noout -enddate",
+   "code": "echo | openssl s_client \\\n  -connect contoh.id:443 \\\n  -servername contoh.id \\\n  2>/dev/null \\\n  | openssl x509 -noout -enddate",
    "after": "Baris notAfter adalah tanggal habisnya. Lakukan untuk setiap server yang dihubungi aplikasimu, termasuk server uji. Catat tanggalnya di kalender tim, dua minggu lebih awal."
   },
   {

@@ -70,7 +70,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-08-mengabarkan-keterlambatan-1",
   "title": "Diam di rapat pagi",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Rapat pagi. Tika sudah tahu sejak kemarin sore bahwa fiturnya tidak akan selesai Jumat. “Gimana progresnya?” tanya manajernya. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -79,7 +79,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-08-mengabarkan-keterlambatan-2",
   "title": "“Nanti malam kukejar”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Tika menutup laptop pukul satu lewat. Satu masalah selesai malam ini, dua masalah baru muncul. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -88,7 +88,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-08-mengabarkan-keterlambatan-3",
   "title": "Orang lain sudah menyusun janji di atas janji kita",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Tika sedang mengisi gelas ketika mendengar rekannya menelepon pelanggan. “Bisa, Bu. Senin sudah bisa dipakai. Pengumuman ke karyawan silakan jalan besok sore.” (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -97,7 +97,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-08-mengabarkan-keterlambatan-4",
   "title": "Rekan yang bicara di hari kedua",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Tika sedang menyembunyikan keterlambatannya ketika ia menemukan pesan lama dari rekannya, Yusuf. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -106,7 +106,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-08-mengabarkan-keterlambatan-5",
   "title": "Datang membawa pilihan, bukan alasan",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "“Fiturnya tidak akan selesai besok,” kata Tika. “Aku sudah tahu sejak Selasa dan harusnya bilang saat itu.” Manajernya diam. Hari Senin sudah dijanjikan ke pelanggan. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -115,7 +115,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-08-mengabarkan-keterlambatan-6",
   "title": "Kalimat pembuka untuk kabar buruk",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Sebulan setelah kejadian yang memalukan itu, Tika kembali menemukan pekerjaan yang membengkak. Hari kedua, pukul tiga sore. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

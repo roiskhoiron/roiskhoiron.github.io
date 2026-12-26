@@ -68,7 +68,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-31-sementara-dulu-1",
   "title": "Komentar TODO yang berulang tahun",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Yusuf menemukan satu baris aneh di aplikasi pesan antar galon: nomor depot ditulis langsung, dengan komentar “TODO: sementara”. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -77,7 +77,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-31-sementara-dulu-2",
   "title": "“Minggu depan pasti sempat”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Yusuf yakin tiga tahun lalu ia lupa merapikan kode itu. Ia membuka buku catatan lamanya untuk memastikan. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -86,7 +86,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-31-sementara-dulu-3",
   "title": "Jalan pintas yang jadi fondasi",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "“Ganti saja angka satunya,” kata Rangga. Yusuf mengganti nomor depot dari 1 menjadi 2, lalu membuat satu pesanan percobaan. Ia membuka halaman stok. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -95,7 +95,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-31-sementara-dulu-4",
   "title": "Menghitung umur semua TODO",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Yusuf mengumpulkan semua TODO di aplikasinya. Ada 47. Ia mengurutkannya dari yang paling tua. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -104,7 +104,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-31-sementara-dulu-5",
   "title": "Memberi tanggal dan pemilik",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Tim Yusuf membuat aturan baru: setiap TODO wajib punya nama dan tanggal. Tanpa itu, build menolak. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -113,7 +113,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-31-sementara-dulu-6",
   "title": "Jalan pintas yang jujur",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Depot kedua baru saja beres ketika permintaan baru masuk: harga khusus untuk satu warung langganan, dipakai besok pagi. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

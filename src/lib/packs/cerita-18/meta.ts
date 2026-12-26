@@ -70,7 +70,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-18-pesan-pertama-yang-masuk-1",
   "title": "Jumat, pukul empat lewat sepuluh",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Jumat, 16.10. Bayu tinggal menutup laptop ketika satu pesan diteruskan ke grup tim. “Saya sudah bayar parkir, tapi palangnya tidak mau buka. Di belakang saya sudah ada tiga mobil.” (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -79,7 +79,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-18-pesan-pertama-yang-masuk-2",
   "title": "“Mungkin cuma satu orang”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Seorang pengguna melapor palang parkir tidak mau terbuka. Bayu mencoba di HP ujinya. Terbuka. Ia coba lagi. Terbuka lagi. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -88,7 +88,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-18-pesan-pertama-yang-masuk-3",
   "title": "Pesan kelima, kesepuluh, lalu telepon",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Laporan palang macet terus masuk. Untuk setiap pesan, Bayu punya alasan. HP lama. Salah pintu. Sinyal jelek. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -97,7 +97,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-18-pesan-pertama-yang-masuk-4",
   "title": "Menunjuk satu orang sebagai pemegang kendali",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Palang parkir macet di mana-mana. Mira dan Rendi membuka catatan server yang sama. Wulan mendapat dua jawaban berbeda untuk satu pertanyaan. Seseorang mengusulkan server dinyalakan ulang, dan tidak ada yang tahu apakah itu jadi dilakukan. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -106,7 +106,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-18-pesan-pertama-yang-masuk-5",
   "title": "Mengukur dampak sebelum mencari penyebab",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Antrean mobil sudah sampai jalan raya. Rendi berkata ia tahu penyebabnya. Tangannya sudah di atas papan ketik. “Tahan dulu,” kata Bayu. “Berapa yang kena?” (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -115,7 +115,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-18-pesan-pertama-yang-masuk-6",
   "title": "Lima menit pertama saat ada gangguan",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Beberapa hari setelah palang parkir macet, Bayu membuka catatan gerbang dan menggulirnya ke pukul 16.12. Itu menit ketika ia menulis “di sini normal”. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

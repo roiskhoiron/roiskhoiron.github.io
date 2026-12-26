@@ -70,7 +70,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-14-di-hp-ku-normal-1",
   "title": "Tangkapan layar dari HP orang lain",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Bu Ratna mengirim gambar dari sif malam. Kotak merah di aplikasi absen: “Jam masuk tidak valid.” Arif, pembuat aplikasinya, mencoba di HP sendiri. Centang hijau. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -79,7 +79,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-14-di-hp-ku-normal-2",
   "title": "“Coba dipasang ulang”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "“Coba dipasang ulang dulu, Bu.” (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -88,7 +88,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-14-di-hp-ku-normal-3",
   "title": "Dua HP sama, hasil berbeda",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Dua karyawan pabrik, dua HP bertipe sama. Versi sistem sama. Versi aplikasi absen sama. Pak Joni menekan tombol Masuk. Hijau. Bu Ratna menekan tombol yang sama. Merah. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -97,7 +97,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-14-di-hp-ku-normal-4",
   "title": "Meminjam HP si pelapor",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Arif naik motor empat puluh menit untuk melihat satu HP. Di kantin, ia meminta Bu Ratna membuka aplikasi absen seperti biasa. Ia tidak memegang apa-apa. Hanya menonton. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -106,7 +106,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-14-di-hp-ku-normal-5",
   "title": "Mencatat perangkat di setiap laporan",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Arif membuat tombol Laporkan Masalah di aplikasi absensi. Setiap laporan akan membawa keterangan HP pengirimnya. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -115,7 +115,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-14-di-hp-ku-normal-6",
   "title": "Mengganti “normal” dengan “bisa kucoba di mana?”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Laporan baru masuk: tombol Pulang di aplikasi absensi terpotong separuh. Arif membuka HP-nya. Tombolnya utuh. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

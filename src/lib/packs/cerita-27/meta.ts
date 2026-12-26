@@ -70,7 +70,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-27-setelah-serah-terima-1",
   "title": "Folder proyek dan ucapan “semoga lancar”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Hari pertama Anton memegang aplikasi rumah kos. Pengelola menelepon: semua penghuni sudah menerima tagihan, kecuali kamar 7. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -79,7 +79,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-27-setelah-serah-terima-2",
   "title": "“Tinggal baca dokumentasinya”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Anton membaca empat belas halaman dokumentasi. Tidak ada satu kata pun tentang kamar 7, kamar yang sengaja dilewati saat tagihan dikirim. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -88,7 +88,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-27-setelah-serah-terima-3",
   "title": "Dokumentasi menjelaskan apa, bukan mengapa",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Anton mencari asal satu baris aneh di aplikasi kos. Riwayatnya menunjuk ke empat belas bulan lalu. Pesan perubahannya dua kata: “update tagihan”. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -97,7 +97,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-27-setelah-serah-terima-4",
   "title": "Satu jam bersama pemilik lama",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Empat pertanyaan pertama dijawab Rendra sambil tertawa. Kamar 7, jadwal pukul empat, denda hari keenam. Semua ada ceritanya. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -106,7 +106,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-27-setelah-serah-terima-5",
   "title": "Menulis catatan untuk orang berikutnya",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Bu Ratih menunggu laporan bulanan. Anton malah sedang menulis berkas teks berisi alasan-alasan lama. “Ini lebih penting dari laporan saya, Mas?” tanya Bu Ratih di telepon. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -115,7 +115,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-27-setelah-serah-terima-6",
   "title": "Pertanyaan wajib saat serah terima",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Anton menaruh lima pertanyaan serah terima di depannya. Kali ini ia yang harus menjawab, seolah hari Jumat ia pindah. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

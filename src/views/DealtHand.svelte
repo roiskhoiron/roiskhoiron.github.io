@@ -1,6 +1,7 @@
 <script lang="ts">
   // Five pieces from the whole library, dealt like a hand of cards. A new hand on every visit
   // and on every press; recommended series are left out because they already have their place.
+  import { isStory } from '../lib/series';
   import { buildFeed, kindLabel, kindRoute, type FeedItem } from '../lib/feed';
 
   const seen = new Set<string>();
@@ -24,7 +25,7 @@
     {#each hand as it, i (it.kind + it.slug)}
       <li style="--i:{i}">
         <a class="hand-card t{i % 3}" href="#{kindRoute[it.kind]}/{it.slug}" data-cursor="take">
-          <span class="label">{kindLabel[it.kind]}</span><b lang="id">{it.title}</b><span class="hand-text" lang="id">{it.desc}</span><span class="hand-meta">{it.meta}<i aria-hidden="true">→</i></span>
+          <span class="label">{kindLabel[it.kind]}{isStory(it.slug) ? ' · cerita ilustrasi' : ''}</span><b lang="id">{it.title}</b><span class="hand-text" lang="id">{it.desc}</span><span class="hand-meta">{it.meta}<i aria-hidden="true">→</i></span>
         </a>
       </li>
     {/each}

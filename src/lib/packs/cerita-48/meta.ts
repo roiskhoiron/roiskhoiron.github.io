@@ -68,7 +68,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-48-program-pertama-1",
   "title": "Satu baris teks di layar hitam",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Bilik nomor tujuh, warnet dekat sekolah. Hana menyalin dua kata dari buku fotokopian, menyimpannya, lalu mengeklik dua kali. Jendela hitam muncul dan langsung lenyap. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -77,7 +77,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-48-program-pertama-2",
   "title": "“Aku bisa membuat apa saja”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "“Mas, sini sebentar,” panggil Hana dari bilik tujuh. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -86,7 +86,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-48-program-pertama-3",
   "title": "Kapan rasa itu mulai pudar",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Fitur yang dikerjakan tiga minggu akhirnya rilis. Hana memindahkan tiketnya ke kolom selesai, lalu membuka tiket berikutnya. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -95,7 +95,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-48-program-pertama-4",
   "title": "Membuat sesuatu yang tidak berguna",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Kamis malam, hujan. Hana membuat halaman web dengan satu tombol besar: LEWAT. Tombol itu ditekan setiap kali kucing tetangga melintas di pagar. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -104,7 +104,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-48-program-pertama-5",
   "title": "Menyisihkan ruang untuk bermain",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "“Ini lucu. Poles sedikit, masukkan portofolio,” kata teman Hana setelah melihat halaman pencatat kucing. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -113,7 +113,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-48-program-pertama-6",
   "title": "Menyimpan alasan pertama",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Di antara folder proyek dan tangkapan layar bug, ada satu berkas kecil di laptop Hana: alasan.txt. Isinya tiga kalimat. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

@@ -14,7 +14,7 @@
 {#if s && at?.cards}
   <nav class="series-nav" aria-label={s.name}>
     <p class="label">{s.name} · <a class="link tap" href="#decks/{slug}">versi deck</a> · carousel per bab:</p>
-    <ol>
+    <ol lang="id">
       {#each at.cards as c, n}
         <li><a href="#posts/{c.slug}"><span class="n">{n + 1}</span>{c.short}</a></li>
       {/each}

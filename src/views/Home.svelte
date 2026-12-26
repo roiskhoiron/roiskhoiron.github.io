@@ -20,7 +20,7 @@
   import { glideTo } from '../lib/scroll';
 
   const ticker = ['Product design', 'Product building', 'Product engineering', 'Product management', 'ngoding kuy!'];
-  // the newest stories first; the series grows every week, so the home page shows five
+  // newest date first, then in reading order; the series keeps growing, so the home page shows five
   const latest = [...stories].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')).slice(0, 5);
   const minutes = (slug: string) => allNotes.find((n) => n.slug === slug)?.mins;
 

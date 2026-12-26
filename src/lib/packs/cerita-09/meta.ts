@@ -70,7 +70,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-09-malam-sebelum-rilis-1",
   "title": "Pukul sebelas, satu perubahan lagi",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Pukul 23.04. Rilis tinggal menekan satu tombol. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -79,7 +79,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-09-malam-sebelum-rilis-2",
   "title": "“Ini kecil, pasti aman”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "“Cuma satu baris, pasti aman,” tulis Fajar pukul sebelas malam. Ia sudah mencobanya di laptop. Kursi yang tadinya abu-abu kini putih. Beres. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -88,7 +88,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-09-malam-sebelum-rilis-3",
   "title": "Tidak ada yang ingat cara mundur",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "“Kalau besok ternyata salah, cara mundurnya gimana?” tanya Lila, malam sebelum penjualan tiket dibuka. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -97,7 +97,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-09-malam-sebelum-rilis-4",
   "title": "Menunda sampai pagi",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Semalam Fajar hampir merilis satu baris perbaikan untuk aplikasi tiket bus. Rekannya memintanya tidur dulu. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -106,7 +106,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-09-malam-sebelum-rilis-5",
   "title": "Daftar periksa yang ditulis saat tenang",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Denah kursi batal rilis. Spanduknya sudah terpasang di terminal. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -115,7 +115,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-09-malam-sebelum-rilis-6",
   "title": "Rilis yang baik terasa membosankan",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Selasa pagi, pukul sepuluh. Lila membaca lima baris daftar periksa. Fajar menjawab satu per satu. Lalu tombol rilis ditekan. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

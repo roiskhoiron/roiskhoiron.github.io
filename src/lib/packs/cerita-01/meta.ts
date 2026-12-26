@@ -70,7 +70,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-01-cuma-tambah-tombol-1",
   "title": "Pesan singkat menjelang pulang",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Kamis, 16.47. Charger sudah masuk tas. Lalu satu pesan: “Tolong tambah tombol Batal ya. Cuma tombol kok. Besok bisa?” (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -79,7 +79,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-01-cuma-tambah-tombol-2",
   "title": "“Sejam juga jadi”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Dimas berjanji satu jam. Empat puluh menit kemudian tombolnya sudah jalan. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -88,7 +88,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-01-cuma-tambah-tombol-3",
   "title": "Tombol itu untuk siapa, dan boleh ditekan kapan?",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Tombol Batal siap dirilis. Dimas mencoba satu pesanan terakhir, kali ini yang sudah dibayar. Tekan. Status berubah menjadi “dibatalkan”. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -97,7 +97,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-01-cuma-tambah-tombol-4",
   "title": "Satu pertanyaan yang mengubah isi permintaan",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Dua belas pertanyaan sudah tertulis. Jempol Dimas sudah di atas tombol kirim. Ia menghapus semuanya dan mengetik satu: (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -106,7 +106,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-01-cuma-tambah-tombol-5",
   "title": "Fitur yang akhirnya dibuat lebih kecil",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Tombol Batal yang diminta hari Kamis tidak pernah dirilis. Sebagai gantinya muncul tombol Ubah Alamat. Hanya untuk pesanan yang belum dikemas. Hanya untuk kota yang sama. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -115,7 +115,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-01-cuma-tambah-tombol-6",
   "title": "Tiga pertanyaan sebelum berkata “bisa”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Di samping layar Dimas sekarang ada kertas kecil berisi tiga pertanyaan. Senin pagi pesan baru masuk: “Mas, cuma mau tambah satu kolom di laporan.” (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

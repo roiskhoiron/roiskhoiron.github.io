@@ -70,7 +70,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-23-hari-kedua-mempersempit-1",
   "title": "Papan tulis penuh kemungkinan",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Uang seribu rupiah hilang dari laporan sebuah toko. Citra berdiri di depan papan tulis dan menuliskan semua penyebab yang mungkin. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -79,7 +79,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-23-hari-kedua-mempersempit-2",
   "title": "“Baca semua kodenya saja”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "“Baca semua kodenya saja,” saran Hadi. “Nanti juga kelihatan yang aneh.” (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -88,7 +88,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-23-hari-kedua-mempersempit-3",
   "title": "Log yang terlalu banyak bicara",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Citra memasang log di setiap langkah, lalu menjalankan laporan toko yang selisih seribu rupiah. Ribuan baris lewat di layar. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -97,7 +97,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-23-hari-kedua-mempersempit-4",
   "title": "Membelah masalah menjadi dua",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Enam kotak di papan tulis menggambarkan jalan yang dilewati uang sebuah toko, dari struk di HP sampai laporan di layar. Di ujung kanan, angkanya kurang seribu. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -106,7 +106,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-23-hari-kedua-mempersempit-5",
   "title": "Mencari commit pertama yang rusak",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Versi dua minggu lalu menghitung laporan toko dengan benar. Versi hari ini kurang seribu. Di antaranya ada 64 commit. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -115,7 +115,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-23-hari-kedua-mempersempit-6",
   "title": "Selalu bertanya “di sebelah mana?”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Pagi tadi papan tulis Citra berisi empat belas kemungkinan penyebab bug. Sore ini hampir semuanya sudah dicoret, dan sebagian besar tidak pernah ia periksa sendiri-sendiri. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",

@@ -70,7 +70,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-03-layar-lupa-didesain-1",
   "title": "Layar putih di depan pengguna baru",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Bu Ratna memasang aplikasi kasir sebelum warungnya buka. Ia mendaftar, menekan menu Barang, dan mendapat layar putih. Ia menunggu. Keluar. Masuk lagi. Tetap putih. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -79,7 +79,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-03-layar-lupa-didesain-2",
   "title": "“Datanya memang belum ada”",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "“Layarnya kosong karena datanya memang belum ada,” kata Bima. “Tinggal ditambah.” “Menambahnya dari mana?” tanya Tari dari bagian dukungan pelanggan. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -88,7 +88,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-03-layar-lupa-didesain-3",
   "title": "Empat keadaan dari satu layar",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Bima membagi kertas menjadi empat kotak: terisi, kosong, memuat, gagal. Lalu ia mencari di kode, apa yang tampil di layar Barang pada tiap keadaan. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -97,7 +97,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-03-layar-lupa-didesain-4",
   "title": "Mencoba aplikasi dengan akun kosong",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Bima membuat akun baru di aplikasi kasir buatannya sendiri. Aturannya satu: kalau layar tidak memberi tahu, ia harus pura-pura tidak tahu. Menu Barang: putih. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -106,7 +106,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-03-layar-lupa-didesain-5",
   "title": "Memberi pesan yang menunjukkan langkah berikutnya",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Layar yang tadinya putih kini punya tulisan. Bima menunjukkannya dengan bangga: “Tidak ada data.” (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
@@ -115,7 +115,7 @@ export const posts: Post[] = [
  {
   "slug": "cerita-03-layar-lupa-didesain-6",
   "title": "Daftar periksa keadaan layar",
-  "tag": "cerita-programmer",
+  "tag": "cerita-ilustrasi",
   "desc": "Tiket baru masuk: buat layar Riwayat Utang. Desainnya sudah ada, lengkap dengan sepuluh nama pelanggan contoh. (Cerita ilustrasi)",
   "date": "2026-12-26",
   "color": "",
