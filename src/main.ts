@@ -8,8 +8,9 @@ import App from './App.svelte';
 // After a deploy, a tab opened earlier still asks for the old hashed chunks, which no
 // longer exist. Reload once to pick up the new build instead of leaving a dead page.
 addEventListener('vite:preloadError', (e) => {
-  // a share video can do without its music; a reload would throw away the reader's edited post
-  if (/\/(music|aac)-/.test(e.payload?.message ?? '')) return;
+  // while someone is writing a post, a reload would throw their text away; the studio copes without
+  // (Safari doesn't say which file failed, so this can't look at the message)
+  if (document.querySelector('.share-backdrop')) return;
   try {
     if (sessionStorage.getItem('kl-reloaded') === location.href) return; // already tried
     sessionStorage.setItem('kl-reloaded', location.href);
