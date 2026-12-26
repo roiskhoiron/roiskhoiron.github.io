@@ -84,6 +84,10 @@ export const points: Point[] = [
         p('Kalimat semacam ini sering keluar sambil tertawa. Tangkap dengan serius. Orang itu memberitahumu bahwa pintu yang kamu bangun terlalu berat untuk didorong.',
           'Jangan menjelaskan maksud baik aturanmu. Cukup jawab: “Wah, itu salah saya, syaratnya kebanyakan. Yang tadi macet, ceritakan sekarang saja, saya yang tulis.” Dalam satu menit kamu mendapat laporan sekaligus memperbaiki hubungan.',
           'Setelah itu, umumkan kelonggarannya di grup yang sama. Kalau hanya kamu sampaikan lewat telepon, kurir lain tetap memegang aturan lama.') },
+      { id: 'susulan', title: 'Menjemput yang sempat tertahan', body:
+        p('Selama grup sunyi, ada masalah yang telanjur dicatat di kardus dan telapak tangan. Catatan seperti itu cepat hilang, jadi jemput hari itu juga. Minta orangnya memotret catatan yang masih ada, atau membacakannya lewat telepon.',
+          'Cocokkan dengan data. Paket mana yang statusnya baru berubah pada malam hari? Alamat mana yang selesainya bersamaan padahal letaknya berjauhan? Dari sana kamu bisa menduga jam dan tempat tombolnya macet.',
+          'Terakhir, simpan tanggal kejadiannya. Lain kali kamu ingin mengubah cara melapor, bandingkan jumlah kurir yang bersuara seminggu sebelum dan sesudahnya. Perubahan yang baik seharusnya membuat lebih banyak orang berani berbicara.') },
       { id: 'jangan', title: 'Jangan pula panik pada setiap sunyi', body:
         p('Ada hari ketika tidak ada laporan karena memang tidak ada masalah, atau karena jumlah paket sedang sedikit. Kamu tidak perlu menelepon semua orang setiap kali grup diam selama tiga jam.',
           'Patokannya adalah perubahan mendadak yang berdekatan dengan sesuatu yang kamu lakukan. Kalau tidak ada yang kamu ubah dan data tetap mengalir pada jam yang biasa, nikmati saja kopinya. Kali ini barangkali memang masih hangat.') },
@@ -119,6 +123,9 @@ export const points: Point[] = [
       { id: 'jalan', title: 'Contoh lain: lubang di jalan', body:
         p('Warga yang mengirim pesan “jalannya bolong depan masjid” belum menyebut kedalaman, lebar, atau nama ruas jalan. Petugas tetap bisa datang dan mengukur sendiri. Kalau warga diwajibkan mengukur dulu, laporan akan berhenti, dan lubang itu baru diketahui setelah ada yang jatuh.',
           'Pembagian kerjanya wajar. Warga unggul dalam hal menemukan, karena mereka lewat setiap hari. Petugas unggul dalam hal mengukur, karena mereka punya alat dan pengetahuannya. Pengguna dan programmer berada dalam hubungan yang sama.') },
+      { id: 'naik', title: 'Menaikkan mutu tanpa menutup pintu', body:
+        p('Menerima laporan kasar tidak berarti berhenti berharap. Mutunya bisa naik lewat contoh, setelah laporannya diterima. Balas petugas gerbang dengan “sudah beres, ternyata palangnya terkunci oleh kartu yang kedaluwarsa”. Lain kali ia mungkin menulis “gak bisa, kartunya lama”.',
+          'Orang belajar dari akibat yang terlihat. Setiap kabar penutup menunjukkan keterangan mana yang ternyata berguna, tanpa satu pun aturan tertulis.') },
       { id: 'batas', title: 'Di mana prinsip ini mulai retak', body:
         p('Sinyal kasar punya biaya. Kalau setiap hari datang ratusan pesan pendek, kamu bisa tenggelam, dan laporan penting ikut terlewat. Pada titik itu yang kamu perlukan adalah pengelompokan: gabungkan laporan yang mirip, tandai yang berdampak, dan perbaiki sumber kebisingan terbesar lebih dulu.',
           'Ada pula laporan yang tidak bisa ditindaklanjuti sama sekali, misalnya pesan tanpa nama dari alamat yang tidak bisa dibalas. Simpan, catat jamnya, dan lihat apakah polanya berulang. Jangan habiskan sehari untuk mengejarnya.',
@@ -168,6 +175,10 @@ export const points: Point[] = [
         p('Mitos ini benar bila tiga hal terpenuhi. Orang tahu cara melapor dan pernah melakukannya. Laporan mereka dulu ditanggapi. Lalu ukuran pemakaian menunjukkan pekerjaan tetap selesai seperti biasa.',
           'Dalam keadaan itu, turunnya laporan setelah sebuah perbaikan adalah kabar baik yang layak dirayakan. Kamu tidak perlu mencurigainya hanya karena hatimu terbiasa cemas.',
           'Sebaliknya, sepi yang datang tepat setelah kamu mengubah cara melapor, mengganti nomor bantuan, atau menegur seseorang patut diperiksa. Curigai perubahan itu lebih dulu sebelum memuji aplikasinya.') },
+      { id: 'bicara', title: 'Saat atasan menyukai angka nolnya', body:
+        p('Mitos ini sering bertahan karena angka nol enak ditampilkan. Kamu tidak perlu membantahnya di depan orang banyak. Tambahkan saja satu kolom di sebelahnya: berapa pengajuan yang dimulai, dan berapa yang selesai.',
+          'Begitu dua angka itu berdampingan, pertanyaannya berubah sendiri. Orang berhenti bertanya “ada keluhan?” dan mulai bertanya “sisanya ke mana?” Pertanyaan kedua jauh lebih mudah ditindaklanjuti, karena ia menunjuk halaman tertentu.',
+          'Jangan jadikan jumlah keluhan sebagai target yang harus turun. Kalau orang dinilai dari sedikitnya laporan, cara termudah mencapainya adalah membuat orang enggan melapor.') },
       { id: 'uji', title: 'Uji jalurnya, sekali saja', body:
         p('Cara tercepat memeriksa sepi adalah menjadi pelapor. Minta seorang teman yang belum mengenal koperasi itu untuk melaporkan masalah kecil lewat aplikasi, tanpa petunjuk darimu. Perhatikan apakah ia menemukan tempatnya, dan catat berapa lama sampai ada balasan.',
           'Kalau ia menyerah sebelum pesannya terkirim, kamu sudah tahu dari mana angka nol itu berasal. Lain kali laporan bulananmu bisa berbunyi lebih jujur: “Nol keluhan, dan jalur lapornya baru saja kami uji.”') },
@@ -210,6 +221,9 @@ export const points: Point[] = [
           ['“Kadang kusimpan dua kali”', 'Menekan ulang', 'Apakah tercatat ganda'],
           ['“Pagi agak lama”', 'Membuka aplikasi sebelum toko buka', 'Waktu muat pukul tujuh']) +
         p('Kolom ketiga menjadi daftar pekerjaanmu. Jangan menjanjikan semuanya. Pilih satu yang paling berisiko, dan dalam contoh ini jelas baris pertama.') },
+      { id: 'sulit', title: 'Kalau jawabannya tetap “aman-aman saja”', body:
+        p('Sebagian orang akan tetap sopan. Jangan memaksa. Ganti cara masuknya dengan meminta urutan: “Pagi tadi, begitu toko buka, apa yang Ibu lakukan pertama kali?” Lalu ikuti sampai pembeli pertama pulang.',
+          'Dengarkan kata-kata seperti “biasanya”, “memang harus”, dan “nanti disalin”. Ketiganya sering menandai pekerjaan tambahan yang sudah tidak terasa sebagai gangguan. Kalau sepuluh menit berlalu tanpa temuan, ucapkan terima kasih dan tutup. Orang itu sekarang tahu siapa yang bisa dihubungi, dan itu sudah hasil yang baik.') },
       { id: 'daftar', title: 'Lembar panduan menelepon', body:
         checks('Sebelum, selama, dan sesudah',
           'Aku sudah minta waktu di jam sepi',
@@ -231,6 +245,7 @@ export const points: Point[] = [
     sections: [
       { id: 'ingat', title: 'Ambil satu kejadian dari ponselmu', body:
         p('Buka daftar aplikasi yang kamu pakai dalam tujuh hari terakhir. Cari satu yang pernah mengganggumu: tombol yang harus ditekan dua kali, notifikasi yang salah alamat, halaman yang selalu kembali ke atas. Pastikan ini masalah yang ' + b('tidak pernah kamu laporkan') + '.',
+          'Pilih yang kecil. Gangguan besar biasanya punya cerita yang sudah sering kamu ulang, sedangkan gangguan kecil menunjukkan kebiasaanmu yang sebenarnya ketika tidak ada yang memaksa.',
           'Tuliskan dalam satu kalimat apa yang terjadi, dan satu kalimat lagi tentang apa yang kamu lakukan sesudahnya. Kalimat kedua biasanya menarik. Kamu menutup aplikasi, mencoba lagi, bertanya pada teman, atau pindah ke aplikasi lain. Di antara semua itu, melapor hampir tidak terlintas.') },
       { id: 'kenapa', title: 'Pertanyaan pertama: apa yang menghentikanmu?', body:
         p('Pilih alasan yang paling jujur, lalu lihat pasangannya di kolom kanan. Pasangan itu adalah hal yang bisa kamu periksa di aplikasi buatanmu.') +

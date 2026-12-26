@@ -35,6 +35,9 @@ export const points: Point[] = [
           ['“Ada pesan error?”', '“Kotaknya merah, atau tidak muncul apa-apa?”'],
           ['“Pakai perangkat apa?”', '“Pakai ponsel yang biasanya?”']) +
         p('Kolom kanan memakai benda yang ada di dunia salon: pelanggan jam satu, kotak merah, ponsel yang biasa. Orang tidak perlu menerjemahkan apa pun. Ia tinggal mengingat, dan mengingat adalah bagian yang memang ia kuasai.') },
+      { id: 'urut', title: 'Mulai dari yang paling diingat', body:
+        p('Urutan bertanya ikut menentukan hasil. Mulailah dari benda atau orang yang paling membekas, misalnya pelanggan yang jadwalnya bergeser. Setelah gambarnya muncul, tanyakan apa yang dilakukan tepat sebelum dan sesudahnya. Keterangan tentang layar dan perangkat biasanya ikut terbawa.',
+          'Kalau kamu mulai dari sisi teknis, orang akan sibuk memikirkan istilah dan kehilangan alur ceritanya. Biarkan ia bercerita dengan urutannya sendiri, lalu kamu yang menyusunnya kembali menurut urutan sistem.') },
       { id: 'tinggal', title: 'Tinggalkan peta kecil untuk lain kali', body:
         p('Setelah masalahnya jelas, jawab pertanyaan yang tadi menggantung. Pilih dua hal saja yang paling sering kamu perlukan dari tempat itu.') +
         quote('“Kalau terjadi lagi, dua hal saja, Bu: tadi sedang apa, dan foto layarnya kalau tangan sedang bersih. Selebihnya biar saya yang tanya.”') +
@@ -63,7 +66,8 @@ export const points: Point[] = [
       { id: 'terjadi', title: 'Yang sedang terjadi di kepalanya', body:
         p('Ingatan tentang kejadian tersusun menurut makna bagi pemiliknya. Bagi resepsionis, tokoh utamanya adalah tamu. Aplikasi hanya perabot di latar belakang, seperti gagang telepon atau laci kunci.',
           'Karena itu “apa isi pesan errornya?” terasa seperti ditanya warna taplak meja di restoran kemarin. Ia melihatnya, tetapi tidak menyimpannya. Semakin kamu mendesak, semakin besar kemungkinan ia mengarang jawaban yang terdengar pantas.',
-          'Ingatan juga cepat bercampur. Tiga jam ini ia sudah melayani belasan tamu lain, dan sebagian detail mulai tertukar. Itu alasan untuk mendahulukan cerita sekarang dan menunda penjelasanmu.') },
+          'Ingatan juga cepat bercampur. Tiga jam ini ia sudah melayani belasan tamu lain, dan sebagian detail mulai tertukar. Itu alasan untuk mendahulukan cerita sekarang dan menunda penjelasanmu.',
+          'Satu hal lagi: ia sedang menilai apakah menelepon tadi keputusan yang tepat. Kalau percakapan ini terasa seperti ujian, kejadian berikutnya akan ia selesaikan sendiri dengan buku tamu dan pulpen.') },
       { id: 'tanda', title: 'Tanda percakapannya mulai melenceng', body:
         table(['Yang kamu dengar', 'Artinya', 'Yang bisa dilakukan'],
           ['“Kayaknya sih iya”', 'Ia menebak untukmu', 'Tawarkan “tidak ingat juga boleh”'],
@@ -124,6 +128,9 @@ export const points: Point[] = [
           ['Guru les', '“Tidak paham”', 'Soalnya, atau cara menghitungnya?'],
           ['Tukang ledeng', '“Airnya kecil”', 'Semua keran atau satu?']) +
         p('Pertanyaan tukang ledeng persis sama dengan sumbu “satu atau semua” tadi. Orang yang bekerja dengan sistem apa pun akhirnya menemukan sumbu yang serupa, karena sebab yang bersama meninggalkan gejala bersama.') },
+      { id: 'latih', title: 'Menyusun kartu pertanyaanmu sendiri', body:
+        p('Montir tidak lahir dengan pertanyaannya. Ia mengumpulkannya dari kasus yang sudah lewat, dan kamu bisa melakukan hal yang sama. Ambil lima laporan yang sudah selesai dari aplikasi kos tadi. Untuk masing-masing, tulis penyebab akhirnya di sebelah kiri dan satu pertanyaan yang seharusnya langsung mengarah ke sana di sebelah kanan.',
+          'Kamu akan melihat beberapa pertanyaan muncul berulang. Itulah kartumu. Taruh yang paling sering di urutan pertama, dan bagikan kepada rekan yang ikut menerima laporan supaya penyewa tidak ditanyai dengan cara berbeda setiap kali.') },
       { id: 'batas', title: 'Kapan cara montir tidak cukup', body:
         p('Montir punya keuntungan: motornya ada di depan mata. Kamu sering hanya punya suara di telepon. Kalau dua atau tiga pertanyaan belum memisahkan apa pun, berhenti bertanya dan minta melihat, lewat berbagi layar atau dengan datang langsung.',
           'Pengalaman juga bisa membuatmu terlalu yakin. Montir yang bulan ini menangani lima rem aus akan mendengar rem aus di setiap bunyi. Jaga satu pertanyaan yang bisa ' + b('membuktikan dugaanmu salah') + '. Kalau kamu curiga masalahnya di ponsel penyewa, tanyakan apakah lewat komputer berhasil.',
@@ -156,7 +163,8 @@ export const points: Point[] = [
       { id: 'ongkos', title: 'Ongkos menyimpan anggapan ini', body:
         p('Anggapan itu bocor ke nada bicaramu. “Tolong dijelaskan yang benar” akan dibaca oleh seluruh pelayan di grup. Besok, orang yang mengalami masalah serupa akan berpikir dua kali.',
           'Ia juga menghentikan penyelidikan terlalu dini. Begitu kesalahan diletakkan pada pelapor, kamu tidak lagi bertanya kenapa kotak pesannya cepat hilang. Padahal selama kotak itu tetap dua detik, setiap pelayan baru akan mengirim laporan yang sama kaburnya.',
-          'Uji sederhana: kalau tiga orang berbeda dari tiga tempat mengirim laporan yang sama-sama kabur, masuk akalkah ketiganya malas? Lebih mungkin mereka melihat layar yang sama.') },
+          'Uji sederhana: kalau tiga orang berbeda dari tiga tempat mengirim laporan yang sama-sama kabur, masuk akalkah ketiganya malas? Lebih mungkin mereka melihat layar yang sama.',
+          'Ada pula ongkos untukmu sendiri. Menganggap orang malas membuat setiap laporan pendek terasa seperti hinaan kecil, dan pekerjaan yang sudah berat menjadi lebih melelahkan daripada semestinya.') },
       { id: 'benar', title: 'Kapan orangnya memang tidak mau repot', body:
         p('Kadang tuduhan itu ada benarnya. Ada rekan yang duduk tenang di depan komputer, paham istilahnya, sudah berkali-kali diberi contoh, dan tetap menulis “rusak nih”. Di sini kamu berhak meminta lebih, karena waktu dan petunjuk sudah tersedia.',
           'Sampaikan secara pribadi, dengan akibat yang nyata: “Kalau kamu sertakan nomor pesanannya, aku bisa mulai tanpa bertanya. Kemarin kita kehilangan setengah hari karena itu.” Kamu membahas akibat dan permintaan, tanpa menyimpulkan sifatnya.',
@@ -208,6 +216,9 @@ export const points: Point[] = [
           b('Kabar sukses') + ' boleh lewat sebentar, asalkan hasilnya juga tampak di layar.') +
         p('Pikirkan pula orang yang memakai pembaca layar atau butuh waktu lebih untuk membaca. Pesan gagal yang muncul tiba-tiba perlu diumumkan oleh pembaca layar, di web misalnya dengan ' + c('role="alert"') + '. Pesan yang punya tombol tidak boleh lenyap sebelum tombolnya sempat dijangkau.',
           'Jangan berlebihan ke arah sebaliknya. Kotak yang menutup seluruh layar untuk setiap gangguan kecil akan membuat orang menekan “Tutup” tanpa membaca. Biarkan pesannya menetap tanpa menghalangi pekerjaan yang masih bisa dilanjutkan.') },
+      { id: 'ubah', title: 'Langkah 5: terapkan pada satu contoh', body:
+        p('Kembali ke pesan stok. Versi lama muncul di bawah layar selama tiga detik, dan jumlah barang di keranjang tetap seperti semula. Versi baru menempel di baris semen: “Stok tinggal 6, kamu memasukkan 10.” Pesannya bertahan sampai jumlahnya diubah, dan tombol simpan tetap di tempat yang sama.',
+          'Kasir boleh menoleh, mengangkat telepon, lalu kembali. Tulisannya masih menunggu.') },
       { id: 'daftar', title: 'Daftar periksa untuk setiap pesan gagal', body:
         checks('Lolos kalau semuanya tercentang',
           'Tetap terlihat sampai ditutup atau masalahnya selesai',
@@ -236,7 +247,8 @@ export const points: Point[] = [
         ul('Kalau malu, ingat apa yang membuatnya berkurang. Mungkin nada bicara, mungkin kalimat “biasanya orang juga bingung”.',
           'Kalau tergesa, perhatikan apa yang kamu lewatkan. Orang yang merasa waktunya sempit memotong ceritanya sendiri.',
           'Kalau kesal, cek kapan rasa itu muncul. Sering kali tepat setelah kamu ditanya hal yang tidak mungkin kamu tahu.') +
-        p('Penggunamu membawa salah satu perasaan itu ke setiap laporan. Mereka hanya tidak menuliskannya.') },
+        p('Penggunamu membawa salah satu perasaan itu ke setiap laporan. Mereka hanya tidak menuliskannya.',
+          'Perhatikan juga siapa yang mengurangi rasa itu. Kalau orangnya bertanya dengan tenang dan menunggu jawabanmu selesai, kamu mungkin mengingatnya sampai sekarang, bahkan setelah lupa apa kerusakannya.') },
       { id: 'tolong', title: 'Pertanyaan kedua: pertanyaan apa yang menolong?', body:
         p('Sekarang cari kalimat dari pihak mereka yang membuka ceritamu. Cocokkan dengan bentuk-bentuk di bawah, lalu lihat padanannya untuk laporan aplikasi.') +
         table(['Yang menolongmu', 'Cara kerjanya', 'Versi untuk aplikasi'],

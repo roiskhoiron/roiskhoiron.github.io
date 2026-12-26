@@ -24,7 +24,8 @@ export const points: Point[] = [
       { id: 'otomatis', title: 'Kebiasaan berjalan tanpa dipikirkan', body:
         p('Ada kekuatan lain yang tidak kelihatan di kertas. Setelah bertahun-tahun, menulis pesanan tidak lagi butuh perhatian. Tangannya bergerak sementara pikirannya menghitung ayam dan telinganya mendengarkan pelanggan.',
           'Cara baru mengambil kembali perhatian itu. Untuk beberapa waktu ia harus berpikir di mana letak tombolnya, apa arti isian ini, apakah sudah tersimpan. Pada hari yang ramai, perhatian adalah barang paling langka di dapur.',
-          'Itulah lawan panduanmu. Kamu punya sekitar sepuluh detik sebelum orang kembali bekerja, dan sepuluh detik itu berhadapan dengan sesuatu yang sudah dilakukan ribuan kali.') },
+          'Itulah lawan panduanmu. Kamu punya sekitar sepuluh detik sebelum orang kembali bekerja, dan sepuluh detik itu berhadapan dengan sesuatu yang sudah dilakukan ribuan kali.') +
+        p('Itu juga menjelaskan kenapa orang yang sudah berhasil mencoba formulirmu bisa kembali ke buku. Ia paham caranya. Saat dapur mulai panas, tangannya mengambil jalan yang tidak perlu dipikirkan, dan jalan itu masih buku yang sama.') },
       { id: 'untung', title: 'Lalu kenapa pengingat tidak cukup membujuk', body:
         p('Ini bagian yang mengganjal. Aplikasimu bisa mengingatkan pesanan besok, sedangkan buku hanya diam. Keuntungan sebesar itu semestinya membuat orang pindah.',
           'Coba lihat kapan masing-masing dirasakan.') +
@@ -39,7 +40,8 @@ export const points: Point[] = [
           b('Pertahankan kedekatannya.') + ' Hal yang ditulis bersebelahan di buku sebaiknya tetap bersebelahan di layar.',
           b('Terima data yang belum lengkap.') + ' Buku tidak pernah menolak baris yang jamnya masih kosong.',
           b('Beri manfaat kecil di hari pertama.') + ' Pilih yang langsung terasa, misalnya jumlah kotak untuk besok yang terhitung sendiri.') +
-        p('Biarkan keduanya berjalan berdampingan untuk sementara. Orang yang masih menulis di buku pada minggu-minggu awal sedang menjaga diri, dan itu keputusan yang bijak karena pesanan pelanggannya nyata.') },
+        p('Biarkan keduanya berjalan berdampingan untuk sementara. Orang yang masih menulis di buku pada minggu-minggu awal sedang menjaga diri, dan itu keputusan yang bijak karena pesanan pelanggannya nyata.') +
+        p('Beri tanda yang membuat mereka tahu kapan aman melepas cara lama. Misalnya, setelah dua minggu, cocokkan isi buku dengan isi aplikasi bersama-sama. Kalau semuanya sama, kepercayaan tumbuh dari bukti. Kalau ada yang berbeda, kamu menemukan kekurangan sebelum pesanan pelanggan yang menjadi korbannya.') },
       { id: 'batas', title: 'Kebiasaan lama juga punya lubang', body:
         p('Menghormati cara lama bukan berarti memujanya. Buku bisa hilang, tidak bisa dibaca dari dua tempat, dan tulisannya hanya dimengerti pemiliknya. Kalau pemilik katering sakit, tidak ada yang tahu “tnp” berarti apa.',
           'Lubang seperti itu adalah pintu masuk yang paling jujur. Tanyakan kapan bukunya pernah mengecewakan, lalu mulai dari sana. Di titik itu cara lama memang kalah, dan pemiliknya sendiri yang memberitahumu.') },
@@ -60,7 +62,8 @@ export const points: Point[] = [
         p('Foto itu menunjukkan satuan yang dipakai orang untuk berpikir. Kamu merancang dengan satuan jam. Mandor bekerja dengan satuan setengah hari. Ia lalu menerjemahkan setengah hari ke dalam jam supaya aplikasimu mau menerimanya.') +
         fig('Terjemahan yang tidak kelihatan', 'Kotak tengah adalah pekerjaan tambahan yang ditanggung mandor setiap sore.',
           row(node('Di buku', 'Dua garis miring'), arr(), node('Di kepala mandor', 'Dua kali setengah hari, tulis sebagai jam', true), arr(), node('Di aplikasi', 'Dua catatan absensi'))) +
-        p('Setiap kali pengguna harus menerjemahkan, ada tenaga yang terpakai dan peluang salah yang terbuka. Karena mereka melakukannya dengan patuh, tidak ada yang melaporkannya sebagai masalah.') },
+        p('Setiap kali pengguna harus menerjemahkan, ada tenaga yang terpakai dan peluang salah yang terbuka. Karena mereka melakukannya dengan patuh, tidak ada yang melaporkannya sebagai masalah.') +
+        p('Ini juga menerangkan kenapa peringatan “jam pulang sudah terisi” yang kamu pasang bulan lalu tidak menolong. Peringatan itu mengoreksi mandor menurut aturanmu, sementara ia sedang mengikuti aturan upah yang sudah disepakati dengan para tukangnya. Dari sisinya, aplikasinyalah yang rewel.') },
       { id: 'tanda', title: 'Tanda bahwa ada kertas di balik data', body:
         p('Kamu bisa menduga keberadaan kertas itu bahkan sebelum fotonya datang:') +
         ul('Data dimasukkan sekaligus pada sore hari atau akhir pekan, seperti orang menyalin.',
@@ -80,7 +83,8 @@ export const points: Point[] = [
           ['Semua tukang di satu halaman', 'Satu tukang satu layar', 'Harus bolak-balik'],
           ['Pinjaman ditulis di pinggir', 'Tidak ada', 'Belum terlayani'],
           ['Tidak ada', 'Foto wajah saat absen', 'Tidak pernah diminta']) +
-        p('Baris terakhir bisa terasa tidak enak. Jangan buru-buru menghapusnya. Mungkin bagian keuangan yang memintanya. Catat saja bahwa mandor tidak pernah membutuhkannya.') },
+        p('Baris terakhir bisa terasa tidak enak. Jangan buru-buru menghapusnya. Mungkin bagian keuangan yang memintanya. Catat saja bahwa mandor tidak pernah membutuhkannya.') +
+        p('Baris kedua layak diberi bintang. Mandor memeriksa kehadiran dengan sekali pandang, lalu langsung tahu siapa yang belum bergaris. Kalau ia harus membuka satu layar untuk tiap tukang, pekerjaan sepuluh detik itu berubah menjadi belasan ketukan. Perbedaan seperti ini sulit terlihat dari data, dan langsung terlihat saat dua gambar dijejerkan.') },
       { id: 'balas', title: 'Balasan yang membuka foto berikutnya', body:
         quote('“Terima kasih, Pak. Saya baru paham kalau hitungannya per setengah hari. Di aplikasi Bapak jadi harus mengisi dua kali, ya? Kalau ada tukang yang pulang jam tiga, biasanya ditulis bagaimana?”') +
         p('Pertanyaan di ujung menanyakan pengecualian. Aturan umum sudah terlihat di foto. Pengecualian hanya ada di kepala pemilik buku, dan di sanalah rancangan baru biasanya tersandung.',
@@ -100,7 +104,8 @@ export const points: Point[] = [
       { id: 'prinsip', title: 'Pesaing adalah hal yang ditinggalkan', body:
         p('Cara paling umum mencari pesaing adalah mencari produk yang mirip dengan produkmu. Hasilnya daftar aplikasi. Cara yang lebih berguna adalah bertanya: ' + b('kalau orang mulai memakai buatanku, apa yang berhenti ia pakai?'),
           'Untuk agen travel antarkota dengan enam mobil, jawabannya mungkin grup obrolan sopir, buku penumpang di loket, dan ingatan satu orang yang hafal semua pelanggan. Aplikasi manajemen armada terkenal tidak ada dalam ceritanya.',
-          'Satu pesaing lagi selalu hadir tanpa disebut, yaitu tidak melakukan apa-apa. Kalau masalahnya masih bisa ditahan, orang akan menahannya.') },
+          'Satu pesaing lagi selalu hadir tanpa disebut, yaitu tidak melakukan apa-apa. Kalau masalahnya masih bisa ditahan, orang akan menahannya.') +
+        p('Pesaing terakhir ini kuat karena gratis dan sudah dikuasai semua orang. Sopir yang sesekali lupa menjemput penumpang mungkin dianggap bagian dari pekerjaan. Selama kerugiannya terasa wajar, buatanmu dibandingkan dengan nol usaha, dan perbandingan itu berat.') },
       { id: 'kekuatan', title: 'Alat sederhana menang di tempat yang tidak dicentang', body:
         p('Tabel fitur membuat buku tulis terlihat lemah. Tidak ada laporan, tidak ada pencarian, tidak ada cadangan data. Tetapi tabel itu disusun dengan ukuran milik pembuat aplikasi. Ganti ukurannya, dan peringkatnya berubah.') +
         dots('Buku penumpang di loket travel', 'Penilaian contoh dalam titik, dari sudut pandang penjaga loket.',
@@ -123,7 +128,8 @@ export const points: Point[] = [
           ['Buku loket', 'Langsung bisa ditulis', 'Penumpang baru tercatat dalam satu layar'],
           ['Grup obrolan', 'Semua sopir sudah di sana', 'Daftar penumpang bisa dikirim ke grup'],
           ['Ingatan pegawai', 'Tahu pelanggan suka duduk depan', 'Ada tempat untuk kebiasaan pelanggan']) +
-        p('Baris kedua menunjukkan bahwa kamu tidak harus mengalahkan semuanya. Kadang lebih baik menumpang. Sopir boleh tetap di grup obrolan selama daftar yang mereka terima berasal dari satu sumber yang sama.') },
+        p('Baris kedua menunjukkan bahwa kamu tidak harus mengalahkan semuanya. Kadang lebih baik menumpang. Sopir boleh tetap di grup obrolan selama daftar yang mereka terima berasal dari satu sumber yang sama.') +
+        p('Syarat seperti ini juga memudahkan penolakan. Ketika ada usul menambah grafik okupansi kursi, kamu bisa bertanya apakah grafik itu membantu penumpang baru tercatat dalam satu layar. Kalau tidak, usulnya boleh menunggu. Tanpa pesaing yang jelas, setiap fitur terdengar sama pentingnya, dan urutan pengerjaannya ditentukan oleh orang yang berbicara paling keras di rapat.') },
       { id: 'retak', title: 'Di mana prinsip ini berhenti berlaku', body:
         p('Kalau calon penggunamu memang sudah memakai aplikasi sejenis, bandingkanlah dengan aplikasi itu. Toko yang tiga tahun memakai satu program kasir akan menilaimu dari kemudahan memindahkan data lamanya.',
           'Ada juga kebutuhan yang tidak bisa dilayani alat lama sama sekali. Tiket yang dijual serentak kepada ribuan orang tidak punya padanan buku tulis yang masuk akal. Di sana kamu memang membuat hal baru, dan ukuran lama hanya sedikit membantu.',
@@ -139,7 +145,8 @@ export const points: Point[] = [
     sections: [
       { id: 'terasa', title: 'Kenapa kita percaya kecanggihan', body:
         p('Kita sendiri sering pindah karena fitur. Orang yang senang mencoba aplikasi baru merasakan proses belajarnya sebagai hiburan. Dari sana mudah sekali menganggap semua orang membuat hitungan yang sama: kalau manfaatnya lebih besar, tinggal pindah.',
-          'Pembicaraan penjualan juga memperkuatnya. Pemilik apotek memang berkata “wah, bagus”. Pujian itu tulus dan ditujukan kepada barangnya. Kamu mendengarnya sebagai niat memakai.') },
+          'Pembicaraan penjualan juga memperkuatnya. Pemilik apotek memang berkata “wah, bagus”. Pujian itu tulus dan ditujukan kepada barangnya. Kamu mendengarnya sebagai niat memakai.') +
+        p('Uji sederhananya: setelah pujian itu, apakah ada pertanyaan tentang harga, cara mulai, atau siapa yang akan membantu? Orang yang berniat pindah mulai membayangkan hari pertamanya. Orang yang hanya kagum akan mengganti topik.') },
       { id: 'dua-sisi', title: 'Dua hitungan yang dilakukan bersamaan', body:
         p('Kamu menghitung keuntungan. Pemilik apotek menghitung ongkos, dan banyak barisnya tidak pernah masuk ke halaman promosimu.') +
         receipt('Ongkos pindah dari kartu stok', 'Contoh rincian. Semuanya harus dibayar sebelum manfaat pertama terasa.', 'dibayar di muka',
@@ -163,11 +170,13 @@ export const points: Point[] = [
           b('Salinkan data awalnya.') + ' Terima foto kartu atau lembar hitung, lalu bantu memasukkannya.',
           b('Sediakan jalan pulang.') + ' Tombol cetak kembali ke bentuk kartu membuat orang berani mencoba.',
           b('Beri hasil di hari yang sama.') + ' Daftar belanja untuk besok pagi langsung jadi dari rak itu.') +
-        p('Jalan pulang terdengar seperti mengundang orang pergi. Kenyataannya, orang lebih mudah melangkah masuk ke ruangan yang pintu keluarnya terlihat.') },
+        p('Jalan pulang terdengar seperti mengundang orang pergi. Kenyataannya, orang lebih mudah melangkah masuk ke ruangan yang pintu keluarnya terlihat.') +
+        p('Setelah rak pertama berjalan, jangan buru-buru menawarkan semuanya. Tunggu sampai pemiliknya sendiri bertanya, “Kalau rak vitamin bisa juga tidak?” Pertanyaan itu menandakan manfaatnya sudah terasa dan ongkosnya sudah dikenal. Rak kedua akan jauh lebih mudah karena tombolnya tidak asing lagi, dan kedua pegawai sudah bisa saling mengajari tanpa menunggumu datang.') },
       { id: 'salah-arah', title: 'Biaya yang kamu tanggung karena mitos ini', body:
         p('Tim yang percaya pada kecanggihan akan menjawab setiap penolakan dengan fitur baru. Pemilik apotek tidak jadi pindah? Tambahkan pemindai kode batang. Masih belum? Tambahkan ramalan penjualan.',
           'Setiap tambahan membuat layarnya lebih padat, sehingga ongkos belajar naik. Kamu mendorong orang menjauh dengan tenaga yang makin besar, dan catatan rilisnya terlihat mengesankan.',
-          'Pertanyaan yang lebih murah untuk diajukan kepada orang yang menolak: “Kalau harus mulai besok pagi, bagian mana yang paling merepotkan?” Jawabannya biasanya sudah menunjuk satu baris di struk tadi.') },
+          'Pertanyaan yang lebih murah untuk diajukan kepada orang yang menolak: “Kalau harus mulai besok pagi, bagian mana yang paling merepotkan?” Jawabannya biasanya sudah menunjuk satu baris di struk tadi.') +
+        p('Dengarkan jawabannya sebagai urutan kerja. Kalau yang disebut adalah menyalin nama obat, bantuan memasukkan data lebih berharga daripada tiga fitur baru. Kalau yang disebut adalah pegawai yang sering berganti, pikirkan layar yang bisa dipahami tanpa pelatihan.') },
       { id: 'benar', title: 'Kapan kecanggihan memang menang', body:
         p('Kalau cara lama sedang menyakiti, orang rela membayar mahal. Apotek yang baru saja merugi karena obat kedaluwarsa akan mencari peringatan otomatis dengan sendirinya. Rasa sakitnya sudah mengerjakan bagian tersulit untukmu.',
           'Lompatan yang sangat besar juga bisa mengalahkan ongkosnya. Mengirim pesan seketika jauh melampaui surat pos, dan orang mau mempelajarinya. Tanyakan dengan jujur apakah perbedaan yang kamu tawarkan sebesar itu, atau hanya sedikit lebih rapi.',
@@ -186,7 +195,8 @@ export const points: Point[] = [
           'Kamu butuh beberapa foto, selembar kertas, dan setengah jam bersama orang yang paling sering memegang spidol. Seluruh isi papan di bawah adalah contoh.') },
       { id: 'foto', title: 'Langkah 1: minta foto pada waktu berbeda', body:
         p('Satu foto memperlihatkan bentuk. Beberapa foto memperlihatkan gerak. Mintalah foto Senin pagi, Jumat sore, dan satu foto pada hari yang kacau. Papan yang rapi di awal minggu bisa penuh panah pada akhir minggu.',
-          'Jelaskan untuk apa fotonya, dan persilakan pengirim menutup nama serta nomor penyewa. Minta apa adanya. Kalau papannya dirapikan dulu supaya enak difoto, bagian yang paling berharga ikut terhapus.') },
+          'Jelaskan untuk apa fotonya, dan persilakan pengirim menutup nama serta nomor penyewa. Minta apa adanya. Kalau papannya dirapikan dulu supaya enak difoto, bagian yang paling berharga ikut terhapus.') +
+        p('Kalau alat lamanya berupa buku, minta beberapa halaman dari bulan yang berbeda. Kalau berupa lembar hitung, minta melihat berkas yang sedang dipakai, lengkap dengan warna dan kolom tambahannya, karena versi kosongnya tidak bercerita apa-apa.') },
       { id: 'tandai', title: 'Langkah 2: tandai singkatan yang berulang', body:
         p('Ambil satu baris dan bongkar. Tanyakan arti setiap potongan, termasuk yang kamu kira sudah jelas.') +
         anatomy('Satu baris di papan rental', 'Potongan ketiga dan keempat tidak ada di daftar fitur awal.',
@@ -202,7 +212,8 @@ export const points: Point[] = [
           ['Bensin di sebelah tanggal kembali', 'Satu layar untuk serah terima'],
           ['Tulisan merah', 'Tunggakan harus terlihat tanpa dibuka'],
           ['Satu minggu satu papan', 'Orang berpikir per minggu'],
-          ['Nomor derek selalu ada', 'Bantuan darurat jangan disembunyikan']) },
+          ['Nomor derek selalu ada', 'Bantuan darurat jangan disembunyikan']) +
+        p('Semua kolom kanan itu masih tafsiranmu. Bacakan kembali kepada pemegang spidol dan biarkan ia membetulkan. Mungkin warna merah ternyata dipakai karena spidol hitamnya habis, dan kamu baru saja selamat dari membangun aturan di atas kebetulan.') },
       { id: 'mendadak', title: 'Langkah 4: tanyakan perubahan mendadak', body:
         p('Alat lama paling jelas menunjukkan kekuatannya ketika rencana berantakan. Ajukan tiga pertanyaan, lalu minta orangnya menunjuk papan sambil menjawab:') +
         ol('“Kalau penyewa memperpanjang sehari, apa yang kamu tulis?”',
@@ -238,7 +249,8 @@ export const points: Point[] = [
         p(b('Pertanyaan kedua: apa yang dilakukan kertas itu dengan lebih baik?') + ' Jangan berhenti pada “lebih praktis”. Desak sampai kamu menemukan perbuatannya.') +
         iceberg('Buku utang di warung', 'Contoh jasa yang jarang terpikir ketika orang membuat aplikasi pencatat utang.', 'Nama, tanggal, dan jumlah',
           'Ditulis di depan mata yang berutang', 'Bisa dicoret bersama saat lunas', 'Siapa pun yang jaga bisa menulis', 'Malu yang halus saat halamannya penuh') +
-        p('Perhatikan butir pertama. Menulis di depan orangnya adalah bentuk persetujuan. Aplikasi yang mencatat diam-diam di ponsel pemilik warung kehilangan saksi, dan perselisihan justru bisa bertambah.') },
+        p('Perhatikan butir pertama. Menulis di depan orangnya adalah bentuk persetujuan. Aplikasi yang mencatat diam-diam di ponsel pemilik warung kehilangan saksi, dan perselisihan justru bisa bertambah.') +
+        p('Lakukan hal yang sama untuk kertasmu. Daftar belanja mungkin berjasa karena siapa pun yang menghabiskan kecap bisa langsung menulisnya. Jadwal pelajaran mungkin berjasa karena terlihat ketika anak mengambil seragam. Dalam keduanya, letaknya ikut bekerja. Tulisan yang sama di dalam ponsel kehilangan tempat, dan bersama tempat itu hilang pula pengingatnya.') },
       { id: 'mati', title: 'Bayangkan kertasnya diambil', body:
         p(b('Pertanyaan ketiga: kalau kertas itu hilang malam ini, apa yang pertama kali kacau besok pagi?') + ' Jawabannya membantu menilai seberapa dalam kertas itu tertanam.') +
         table(['Jawabanmu', 'Artinya'],
@@ -253,7 +265,8 @@ export const points: Point[] = [
           b('Minggu pertama.') + ' Mungkin ada satu keadaan yang tidak terlayani, misalnya tanganmu basah atau sinyal hilang di dalam pasar.',
           b('Setelah sebulan.') + ' Barangkali aplikasinya baik, tetapi hanya kamu yang memakainya, dan orang lain tetap menulis di kulkas.',
           b('Belum pernah berhenti.') + ' Catat apa yang membuatnya bertahan. Kasus berhasil lebih jarang diperiksa daripada kegagalan.') +
-        p('Ingat juga perasaanmu saat berhenti. Hampir tidak ada orang yang mengirim keluhan. Kamu kembali ke kertas dengan tenang, dan pembuat aplikasinya hanya melihat satu akun yang mendadak diam.') },
+        p('Ingat juga perasaanmu saat berhenti. Hampir tidak ada orang yang mengirim keluhan. Kamu kembali ke kertas dengan tenang, dan pembuat aplikasinya hanya melihat satu akun yang mendadak diam.') +
+        p('Kalau sempat, buka lagi aplikasi yang kamu tinggalkan dan lihat isian terakhirnya. Tanggalnya sering menunjukkan kejadian apa yang membuatmu menyerah.') },
       { id: 'buatanmu', title: 'Balikkan ke buatanmu', body:
         p(b('Pertanyaan kelima: kertas milik siapa yang sedang kamu coba gantikan, dan sudahkah kamu mengenal jasanya sebaik kertasmu sendiri?') + ' Lengkapi kalimat ini:') +
         quote('“Pengguna kami sekarang memakai [alat lama]. Alat itu unggul karena [jasa utamanya]. Di aplikasi kami, jasa itu [sudah ada / belum ada / sengaja dilepas karena ...].”') +

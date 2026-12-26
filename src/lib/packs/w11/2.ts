@@ -12,7 +12,8 @@ export const points: Point[] = [
       { id: 'dugaan', title: 'Dugaan yang nyaman dipegang', body:
         p('Misalkan kamu mengurus aplikasi iuran warga. Ada halaman Tagihan yang bisa mencatat siapa yang sudah membayar, lengkap dengan bukti dan rekap. Tiga bulan berjalan, sebagian besar bendahara RT tetap mengetik daftar pembayaran di kolom Pengumuman.',
           'Di rapat, seseorang berkata, “Mereka belum paham caranya. Halamannya kurang diperkenalkan.” Semua orang mengangguk, dan pekerjaan berikutnya langsung jelas.',
-          'Dugaan ini enak karena tiga hal. Ia menjelaskan keadaan dalam satu kalimat. Ia membuat rancanganmu tetap benar. Ia juga menawarkan pekerjaan yang bisa segera dimulai tanpa menelepon siapa pun.') },
+          'Dugaan ini enak karena tiga hal. Ia menjelaskan keadaan dalam satu kalimat. Ia membuat rancanganmu tetap benar. Ia juga menawarkan pekerjaan yang bisa segera dimulai tanpa menelepon siapa pun.') +
+        p('Perhatikan juga apa yang tidak terjadi di rapat itu. Tidak ada yang berkata, “Dari mana kita tahu?” Dugaan yang diucapkan dengan yakin dan disambut anggukan berubah menjadi fakta dalam hitungan detik, dan sejak saat itu semua orang bekerja di atasnya.') },
       { id: 'tiga-hari', title: 'Tiga hari yang terasa produktif', body:
         p('Maka lahirlah tutorial. Delapan layar dengan panah, kotak sorot, dan tombol Lanjut. Kalimat penutupnya riang: “Sekarang iuranmu rapi!” Kamu merilisnya, lalu bertanya kepada beberapa bendahara.') +
         chat('Kabar dari lapangan', 'Jawaban singkat seperti ini sering lebih jujur daripada nilai bintang lima.',
@@ -32,7 +33,8 @@ export const points: Point[] = [
       { id: 'beda', title: 'Mengajar atau mencari tahu', body:
         p('Ada satu pertanyaan yang membelokkan semua ini: ' + b('kamu ingin mengajari mereka, atau ingin tahu kenapa mereka menulis di sana?'),
           'Keduanya terdengar mirip karena sama-sama melibatkan pengguna. Arahnya berlawanan. Ketika mengajar, pengetahuan mengalir darimu kepada mereka, dan rancanganmu tidak ikut dipersoalkan. Ketika mencari tahu, pengetahuan mengalir ke arahmu, dan bisa jadi rancanganmu yang harus berubah.',
-          'Bendahara tadi mungkin punya alasan yang sederhana. Daftar di Pengumuman langsung terbaca seluruh warga, sehingga yang belum membayar tergerak sendiri. Halaman Tagihan hanya bisa dibuka olehnya. Ia paham betul cara kerja aplikasimu, dan memilih bagian yang menyelesaikan masalahnya.') },
+          'Bendahara tadi mungkin punya alasan yang sederhana. Daftar di Pengumuman langsung terbaca seluruh warga, sehingga yang belum membayar tergerak sendiri. Halaman Tagihan hanya bisa dibuka olehnya. Ia paham betul cara kerja aplikasimu, dan memilih bagian yang menyelesaikan masalahnya.') +
+        p('Untuk mendapat jawaban itu, kamu cukup bertanya, “Kenapa Bapak menulisnya di Pengumuman?” dengan nada ingin belajar. Lalu tahan diri untuk tidak menyela. Dorongan untuk menerangkan bahwa Tagihan sebenarnya lebih lengkap akan muncul di kalimat kedua, dan begitu kamu menurutinya, ceritanya berhenti. Ia akan mengangguk, berjanji mencoba, lalu kembali menulis di Pengumuman besok pagi.') },
       { id: 'pisah', title: 'Memisahkan tidak tahu dari tidak mau', body:
         p('Kadang orang memang belum tahu. Supaya tidak menebak, cari petunjuknya dari perilaku dan cerita mereka:') +
         table(['Yang kamu temukan', 'Kemungkinan', 'Langkah yang cocok'],
@@ -64,7 +66,8 @@ export const points: Point[] = [
           ['Cuma delapan layar', 'Teman-teman menunggu kabar di grup'],
           ['Fitur ini kubuat susah payah', 'Tombol tutupnya di mana?'],
           ['Kalau dibaca pasti suka', 'Nanti saja, kalau sempat']) +
-        p('Menekan Lewati adalah keputusan yang masuk akal dari kolom kanan. Pemain tidak menilai panduanmu buruk. Ia bahkan belum membacanya. Ia hanya menolak berhenti di tengah keperluannya.') },
+        p('Menekan Lewati adalah keputusan yang masuk akal dari kolom kanan. Pemain tidak menilai panduanmu buruk. Ia bahkan belum membacanya. Ia hanya menolak berhenti di tengah keperluannya.') +
+        p('Ada pula pemain yang membuka aplikasi sambil berjalan ke parkiran, atau di sela pertandingan dengan tangan berkeringat. Keadaan mereka tidak akan muncul di laporanmu. Yang tercatat hanyalah satu ketukan pada tombol Lewati, terlepas dari segala alasan di baliknya.') },
       { id: 'tanda', title: 'Tanda kamu mulai memaksa', body:
         p('Biasanya tandanya ada pada bahasa yang dipakai di ruang rapat:') +
         ul('Kata “supaya mereka terpaksa” muncul tanpa ada yang merasa janggal.',
@@ -80,7 +83,8 @@ export const points: Point[] = [
           b('Kirim satu pertanyaan ke satu pemain.') + ' “Biasanya kalau main rutin, pesannya bagaimana?”') +
         p('Langkah keempat kerap menghasilkan pengganti yang jauh lebih kecil:') +
         quote('“Kamu sudah tiga kali memesan Selasa pukul 19.00. Mau dipesankan otomatis tiap minggu?”') +
-        p('Kalimat itu datang ketika manfaatnya terasa, menyebut keadaan pemain sendiri, dan bisa diabaikan tanpa menghalangi apa pun.') },
+        p('Kalimat itu datang ketika manfaatnya terasa, menyebut keadaan pemain sendiri, dan bisa diabaikan tanpa menghalangi apa pun.') +
+        p('Tawaran semacam ini juga lebih mudah dinilai. Kamu tinggal melihat berapa orang yang menerimanya setelah tiga pesanan, dan berapa yang membatalkannya kemudian. Bandingkan dengan angka “selesai membaca delapan layar”, yang tidak memberi tahu apakah ada satu pun jam rutin yang akhirnya dipesan. Kalau tawarannya sering ditolak, itu pun kabar yang berguna: mungkin jadwal mereka memang berubah tiap minggu, dan pesanan rutin tidak dibutuhkan sebanyak yang kamu sangka.') },
       { id: 'terlanjur', title: 'Kalau tombolnya sudah telanjur hilang', body:
         p('Kembalikan secepatnya. Orang yang terkurung dalam panduan mencari pintu keluar yang tersisa, dan pintu itu bisa berupa menutup aplikasi. Untuk pengguna pembaca layar atau orang yang kesulitan memegang ponsel, delapan layar wajib jauh lebih berat daripada yang kamu bayangkan.',
           'Setelah tombolnya kembali, sediakan juga jalan untuk membuka panduan itu lagi, misalnya di menu Bantuan. Sebagian orang menekan Lewati dengan niat membaca nanti, lalu tidak pernah menemukannya.') },
@@ -107,7 +111,8 @@ export const points: Point[] = [
           ['Orang tua malas mengisi', 'Mengirim pengingat lebih sering'],
           ['Timbangan di rumah tidak ada', 'Mengakui fitur ini salah sasaran'],
           ['Mereka takut angkanya dinilai', 'Mengubah kata, warna, dan alur']) +
-        p('Dua baris atas menyimpan pekerjaanmu di luar rancangan. Dua baris bawah masuk ke dalamnya. Dengan menuliskan kolom kanan, kecondonganmu menjadi terlihat dan bisa dibicarakan tanpa menuduh siapa pun.') },
+        p('Dua baris atas menyimpan pekerjaanmu di luar rancangan. Dua baris bawah masuk ke dalamnya. Dengan menuliskan kolom kanan, kecondonganmu menjadi terlihat dan bisa dibicarakan tanpa menuduh siapa pun.') +
+        p('Tambahkan satu kolom lagi kalau perlu: siapa yang paling lega bila dugaan ini benar. Jawabannya sering menunjuk orang yang mengusulkannya. Hal itu manusiawi dan tidak perlu dipermalukan. Cukup diketahui bersama, supaya dugaan tersebut diuji oleh orang yang berbeda.') },
       { id: 'kenapa', title: 'Kenapa kita condong tanpa sadar', body:
         p('Sebagian karena rasa memiliki. Kamu mengingat malam-malam saat fitur itu dibuat, sedangkan pengguna hanya melihat hasilnya. Usaha yang besar membuat hasilnya terasa lebih berharga di mata pembuatnya.',
           'Sebagian lagi karena pengetahuanmu sendiri. Setelah tahu letak setiap tombol, kamu sulit membayangkan rasanya tidak tahu. Kebingungan orang lain lalu tampak sebagai kelalaian, karena bagimu semuanya sudah jelas.',
@@ -121,7 +126,8 @@ export const points: Point[] = [
         fig('Dari dugaan murah ke bukti', 'Pertanyaan di tengah harus dijawab sebelum kamu melihat datanya.',
           row(node('Dugaan', '“Belum tahu fiturnya”'), arr(), ask('Kalau ini salah, apa yang akan kulihat?'), arr(), node('Tanya satu orang', 'Ternyata tahu, tetapi tidak punya timbangan', true))) +
         p('Untuk posyandu tadi, dugaan “belum tahu” meramalkan bahwa orang tua akan terkejut saat ditunjukkan fiturnya, lalu memakainya. Kalau jawabannya “oh, yang itu, sudah pernah lihat”, dugaannya runtuh dalam satu percakapan.',
-          'Mintalah juga orang yang tidak ikut membuat fitur itu mengajukan satu dugaan tandingan. Ia tidak punya kenangan malam lembur yang harus dilindungi.') },
+          'Mintalah juga orang yang tidak ikut membuat fitur itu mengajukan satu dugaan tandingan. Ia tidak punya kenangan malam lembur yang harus dilindungi.') +
+        p('Usahakan dugaan tandingannya cukup kuat untuk bisa menang. Dugaan yang dibuat asal-asalan hanya menjadi hiasan supaya prosesnya tampak adil. Ukurannya mudah: kalau tandingan itu ternyata benar, apakah kamu tahu apa yang akan dikerjakan besok? Kalau belum, tajamkan dulu sampai ia menyebut orang, keadaan, dan akibat yang bisa dilihat.') },
       { id: 'retak', title: 'Jangan berbalik menghukum diri', body:
         p('Prinsip ini mudah disalahpahami menjadi “rancangan pasti salah”. Itu kecondongan baru dengan arah terbalik. Kadang orang benar-benar belum tahu. Fitur yang tersembunyi di menu ketiga dan tidak pernah diumumkan memang butuh diperkenalkan, dan membongkarnya hanya akan membuang tenaga.',
           'Ada pula dugaan murah yang layak dicoba langsung karena mencobanya pun murah. Mengganti label tombol selama satu hari lebih cepat daripada menyusun penelitian. Selama perubahan itu mudah dibatalkan dan kamu berjanji melihat hasilnya, silakan.',
@@ -145,14 +151,16 @@ export const points: Point[] = [
         receipt('Ongkos tutorial pembuka', 'Tidak ada baris yang muncul di laporan proyek, tetapi semuanya dibayar.', 'lebih mahal dari dugaan',
           ['Waktu membuat', 'beberapa hari'], ['Kesabaran pengguna baru', 'dipotong di awal'],
           ['Perawatan', 'tiap layar berubah'], ['Masalah aslinya', 'belum tersentuh']) +
-        p('Baris ketiga sering terlupa. Begitu tombolnya dipindah, panah lama menunjuk ruang kosong, dan panduan yang salah lebih membingungkan daripada tidak ada panduan.') },
+        p('Baris ketiga sering terlupa. Begitu tombolnya dipindah, panah lama menunjuk ruang kosong, dan panduan yang salah lebih membingungkan daripada tidak ada panduan.') +
+        p('Lalu ada beban pada orang yang paling membutuhkan pertolongan. Pengguna yang jarang memegang aplikasi cenderung takut salah tekan. Delapan layar istilah baru di menit pertama bisa meyakinkannya bahwa aplikasi ini rumit, padahal tugas yang ia bawa hanya membeli satu tiket pulang.') },
       { id: 'ganti', title: 'Letakkan petunjuk di tempat kejadian', body:
         p('Pegangan yang lebih tahan lama: petunjuk terbaik muncul ' + b('di tempat dan saat orang membutuhkannya') + ', lalu menghilang setelah tugasnya selesai. Bentuknya biasanya kecil.') +
         screens('Tiga petunjuk yang tidak menghadang', 'Contoh dari aplikasi tiket kereta. Setiap petunjuk menempel pada pekerjaan yang sedang dilakukan.',
           { name: 'Layar kosong', state: 'empty', text: 'Belum ada penumpang tersimpan. Simpan sekali, pesan lebih cepat.', button: 'Tambah' },
           { name: 'Kesalahan', state: 'error', text: 'NIK harus 16 angka. Kamu baru mengisi 15.', button: 'Perbaiki' },
           { name: 'Setelah jadi', state: 'ok', text: 'Tiket terbit. Simpan data ini untuk perjalanan berikutnya?', button: 'Simpan' }) +
-        p('Contoh di dalam kotak isian juga ampuh, misalnya “cth. 3171…”. Tambahkan label yang tetap terlihat, karena contoh di dalam kotak akan lenyap begitu orang mulai mengetik.') },
+        p('Contoh di dalam kotak isian juga ampuh, misalnya “cth. 3171…”. Tambahkan label yang tetap terlihat, karena contoh di dalam kotak akan lenyap begitu orang mulai mengetik.') +
+        p('Bandingkan ketiganya dengan panah pembuka. Layar kosong berbicara kepada orang yang baru saja mencari daftar penumpang. Pesan kesalahan berbicara kepada orang yang nomornya kurang satu angka. Tawaran di akhir berbicara kepada orang yang baru mengetik data panjang dan tahu betapa melelahkannya. Tidak ada yang harus mengingat apa pun, karena petunjuk dan pekerjaannya berada di layar yang sama.') },
       { id: 'tombol', title: 'Kalau satu tombol butuh satu paragraf', body:
         p('Kadang keinginan membuat tutorial adalah gejala. Kamu sedang menulis kalimat ketiga untuk menjelaskan satu ikon, dan itu pertanda ikonnya yang bermasalah. Coba kerjakan urutan ini sebelum menulis panduan:') +
         ol('Ganti namanya dengan kata yang dipakai pengguna. “Kelola entitas” menjadi “Daftar penumpang”.',
@@ -160,7 +168,8 @@ export const points: Point[] = [
           'Kurangi pilihan yang tampil bersamaan.',
           'Isi nilai awal yang masuk akal supaya orang bisa langsung melihat contohnya.',
           'Baru tulis petunjuk untuk bagian yang masih tersisa.') +
-        p('Setiap langkah yang berhasil menghapus satu layar tutorial. Kalau setelah langkah keempat tidak ada lagi yang perlu diterangkan, kamu menghemat perawatannya untuk seterusnya.') },
+        p('Setiap langkah yang berhasil menghapus satu layar tutorial. Kalau setelah langkah keempat tidak ada lagi yang perlu diterangkan, kamu menghemat perawatannya untuk seterusnya.') +
+        p('Uji hasilnya dengan cara sederhana: minta satu orang menebak apa yang akan terjadi sebelum ia menekan tombolnya.') },
       { id: 'benar', title: 'Kapan tutorial memang tepat', body:
         p('Ada keadaan ketika orang datang justru untuk belajar. Penyunting video, aplikasi akuntansi, atau alat gambar teknik punya kemampuan yang tidak bisa ditebak dari layarnya. Pemakainya bersedia meluangkan waktu karena imbalannya besar.',
           'Alat kerja wajib juga berbeda. Petugas rumah sakit yang akan memakai sistem baru pantas mendapat pelatihan sungguhan, dengan data latihan dan orang yang bisa ditanya. Delapan layar panah tidak cukup untuk itu.') +
@@ -183,7 +192,8 @@ export const points: Point[] = [
         ul('Satu orang yang tidak pernah membuka fiturnya.',
           'Satu orang yang membuka, lalu pergi tanpa menyalakan.',
           'Satu orang yang pernah memakai, kemudian berhenti.') +
-        p('Pastikan mereka memang punya kebutuhannya. Pasien yang tidak diminta kontrol tentu tidak perlu pengingat. Hubungi lewat saluran yang memang boleh dipakai klinik, dan jangan menyebut keadaan gigi mereka dalam pesan pembuka karena ponsel bisa dibaca orang lain.') },
+        p('Pastikan mereka memang punya kebutuhannya. Pasien yang tidak diminta kontrol tentu tidak perlu pengingat. Hubungi lewat saluran yang memang boleh dipakai klinik, dan jangan menyebut keadaan gigi mereka dalam pesan pembuka karena ponsel bisa dibaca orang lain.') +
+        p('Pakai data yang ada untuk menemukan ketiganya, lalu mintalah petugas yang mereka kenal untuk mengabari lebih dulu. Panggilan dari nomor asing sering tidak diangkat, dan orang yang mengira sedang ditawari sesuatu akan menjawab seperlunya.') },
       { id: 'naskah', title: 'Langkah 2: siapkan naskah pendek', body:
         p('Naskah menjagamu agar tidak tergelincir menjadi promosi. Tulis dan taruh di samping telepon.') +
         quote('“Halo [nama], saya dari [klinik]. Kami sedang memperbaiki cara mengingatkan jadwal, dan saya ingin belajar dari pengalaman [Ibu/Bapak]. Ada waktu sepuluh menit? Tidak ada jawaban benar atau salah.”') +
@@ -202,7 +212,8 @@ export const points: Point[] = [
       { id: 'baca', title: 'Langkah 4: cari kesamaan di kolom enaknya', body:
         p('Alatnya berbeda-beda: kartu, pesan, kalender. Kalau berhenti di kolom itu, tidak ada pola. Kolom berikutnya lebih berbicara. Ketiganya menyukai alat yang ' + b('bisa dilihat orang lain di rumah') + '.',
           'Pengingat Kontrol hanya berbunyi di ponsel satu orang. Sebagus apa pun panduannya, ia tidak memberi apa yang ketiga pasien ini sebut. Arah yang patut dicoba menjadi berbeda: tombol untuk mengirim jadwal ke anggota keluarga, misalnya, atau kartu kontrol yang mudah difoto.',
-          'Tiga orang cukup untuk membatalkan dugaan yang lemah dan menunjukkan arah. Jumlah itu belum cukup untuk menyatakan “kebanyakan pasien”. Kalau keputusanmu mahal, tambah percakapan atau periksa dengan data yang lebih luas.') },
+          'Tiga orang cukup untuk membatalkan dugaan yang lemah dan menunjukkan arah. Jumlah itu belum cukup untuk menyatakan “kebanyakan pasien”. Kalau keputusanmu mahal, tambah percakapan atau periksa dengan data yang lebih luas.') +
+        p('Periksa juga kolom gagalnya, karena di sana ada kesempatan. Kartu tertutup magnet, pesan tenggelam, kalender tertinggal di rumah. Ketiganya gagal ketika pengingatnya tidak muncul pada waktunya. Jadi gabungan yang menarik adalah sesuatu yang terlihat oleh keluarga dan muncul sendiri sehari sebelum jadwal. Kalimat itu sudah cukup jelas untuk digambar di kertas dan ditunjukkan kembali kepada tiga orang tadi.') },
       { id: 'simpul', title: 'Langkah 5: putuskan nasib tutorialnya', body:
         p('Sekarang panduan bergambar tadi bisa dinilai dengan tenang. Kalau dua dari tiga orang berkata, “Lho, memang ada?”, perkenalan yang lebih jelas mungkin cukup. Kalau jawabannya seperti tabel di atas, simpan dulu rancangannya.') +
         checks('Sebelum menulis panduan',
@@ -233,13 +244,15 @@ export const points: Point[] = [
           ['“Nanti juga ketemu”', 'Kamu percaya bisa belajar sambil jalan'],
           ['“Ini iklan ya?”', 'Bentuknya mirip hal yang biasa kamu tutup'],
           ['“Kok masih ada lagi?”', 'Kamu rela membaca sedikit, dan jatahnya habis']) +
-        p('Sekarang pindahkan kolom kiri ke mulut penggunamu. Baris ketiga patut mendapat perhatian khusus. Panduan yang tampil seperti spanduk promosi akan diperlakukan seperti spanduk promosi, seberapa pun tulus isinya.') },
+        p('Sekarang pindahkan kolom kiri ke mulut penggunamu. Baris ketiga patut mendapat perhatian khusus. Panduan yang tampil seperti spanduk promosi akan diperlakukan seperti spanduk promosi, seberapa pun tulus isinya.') +
+        p('Coba ingat juga apa yang terjadi sesudah kamu melewatinya. Apakah kamu berhasil sendiri, bertanya kepada teman, mencari videonya, atau meninggalkan aplikasinya? Jalan yang kamu pilih menunjukkan di mana pertolongan sebaiknya diletakkan. Kalau kamu hampir selalu bertanya kepada teman, mungkin penggunamu pun mengandalkan satu orang di kantornya yang tahu segalanya, dan orang itulah yang paling layak kamu beri panduan lengkap.') },
       { id: 'baca', title: 'Bongkar satu panduan yang berhasil', body:
         p(b('Pertanyaan ketiga: petunjuk apa yang pernah benar-benar kamu ikuti, dan apa yang sedang terjadi saat itu?') + ' Petunjuknya tidak harus berasal dari aplikasi. Lembar cara merakit rak, resep di balik bungkus tepung, atau stiker di mesin cuci umum juga boleh.',
           'Mungkin kamu akan menemukan kesamaan. Tanganmu sudah memegang sesuatu. Kamu punya masalah yang harus selesai saat itu. Petunjuknya pendek, dan setiap langkah bisa langsung dicoba.') +
         cycle('Kenapa petunjuk resep diikuti', 'Putarannya pendek, jadi orang tahu di mana ia salah sebelum melangkah jauh.', 'Resep',
           ['Butuh.', 'Adonannya sudah di mangkuk.'], ['Baca.', 'Satu langkah saja.'], ['Lakukan.', 'Tangan langsung bergerak.'], ['Lihat.', 'Hasilnya tampak, lanjut ke langkah berikutnya.']) +
-        p('Bandingkan dengan panduan terakhir yang kamu buat. Di bagian mana putarannya terputus? Sering kali terputus di awal: orang diminta membaca ketika mangkuknya masih kosong.') },
+        p('Bandingkan dengan panduan terakhir yang kamu buat. Di bagian mana putarannya terputus? Sering kali terputus di awal: orang diminta membaca ketika mangkuknya masih kosong.') +
+        p('Kalau kamu sama sekali tidak ingat petunjuk yang pernah diikuti, coba ingat orang yang pernah mengajarimu. Kemungkinan ia menunggu sampai kamu bertanya, lalu menunjukkan satu hal saja.') },
       { id: 'minta', title: 'Timbang permintaanmu', body:
         p(b('Pertanyaan keempat: berapa banyak perhatian yang diminta aplikasimu sebelum orang mendapat apa pun?') + ' Jalankan aplikasimu dengan akun baru. Catat setiap permintaan secara berurutan: izin notifikasi, izin lokasi, panduan, penilaian, tawaran langganan, isian profil.',
           'Lalu tandai titik ketika orang pertama kali mendapat manfaat. Pada aplikasi parkir, titik itu mungkin saat karcisnya muncul. Berapa permintaan yang berdiri di depannya?') +

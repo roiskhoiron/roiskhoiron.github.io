@@ -25,7 +25,8 @@ export const points: Point[] = [
           ['Mencatat hal campuran', 'Jadwal saja', 'Jadwal, tunggakan, dan adik yang ikut'],
           ['Data belum lengkap', 'Ditolak kalau jam kosong', 'Diterima apa adanya'],
           ['Mengingatkan', 'Bisa otomatis', 'Tidak bisa']) +
-        p('Tiga baris pertama terjadi beberapa kali sehari. Baris terakhir adalah keunggulan yang nyata, tetapi baru terasa setelah tiga baris di atasnya dilewati. Orang memilih alat dari pekerjaan yang paling sering ia ulang, dan di sana kotak kosong menang.') },
+        p('Tiga baris pertama terjadi beberapa kali sehari. Baris terakhir adalah keunggulan yang nyata, tetapi baru terasa setelah tiga baris di atasnya dilewati. Orang memilih alat dari pekerjaan yang paling sering ia ulang, dan di sana kotak kosong menang.') +
+        p('Perhatikan pula bahwa keunggulan kotak itu tidak pernah kamu rencanakan. Ia menang karena tidak menuntut apa-apa: tidak ada isian wajib, tidak ada urutan, tidak ada pesan galat. Setiap aturan yang kamu tambahkan ke kalender demi kerapian data ikut menambah alasan orang untuk menulis di sebelahnya.') },
       { id: 'tiga-kabar', title: 'Tiga kabar di dalam satu kotak', body:
         p('Isi kotak tadi bisa dibaca sebagai laporan kebutuhan yang belum pernah diucapkan. Potong per bagian dan perhatikan apa yang diungkapkannya.') +
         anatomy('Membaca satu baris catatan', 'Contoh isian. Setiap potongan menunjuk kebutuhan yang belum terlayani dengan baik oleh kalender.',
@@ -61,14 +62,16 @@ export const points: Point[] = [
       { id: 'terjadi', title: 'Yang sebenarnya sedang terjadi', body:
         p('Penjaga konter itu sudah menemukan cara kerja yang jalan. Ia menulis semua yang perlu diketahui rekannya pada giliran sore. Kolom Keterangan menjadi papan pesan antar giliran, dan satu-satunya keluhan adalah papannya kurang lebar.',
           'Ia menyampaikan kesulitan dengan ukuran karena ukuran itulah yang terlihat olehnya. Ia tidak tahu bahwa di sisi lain ada kolom Uang Muka dan Waktu Ambil yang sepi, dan ia tidak punya alasan untuk memberitahumu.',
-          'Jadi pesan ini sampai kepadamu dalam bentuk paling kecilnya. Kalau kamu hanya melihat bentuk itu, tiketnya selesai dalam sepuluh menit dan ceritanya ikut tertutup.') },
+          'Jadi pesan ini sampai kepadamu dalam bentuk paling kecilnya. Kalau kamu hanya melihat bentuk itu, tiketnya selesai dalam sepuluh menit dan ceritanya ikut tertutup.') +
+        p('Ada satu hal lagi yang mudah luput. Pesan ini datang dari orang yang peduli. Banyak pemakai lain yang tulisannya terpotong akan diam, menyingkat lebih pendek, atau pindah ke buku. Satu tangkapan layar bisa mewakili beberapa orang yang sudah menyerah tanpa kabar, dan itu alasan tambahan untuk membacanya dengan teliti.') },
       { id: 'tanda', title: 'Tanda bahwa kotaknya punya pekerjaan lain', body:
         p('Tidak semua kolom yang penuh menyimpan cerita. Orang yang menulis keluhan panjang tentang noda memang butuh ruang lebih. Yang perlu membuatmu berhenti adalah pola seperti berikut:') +
         ul(b('Ada singkatan yang konsisten.') + ' “Sm”, “hub dl”, dan “DP” berarti orang itu sudah sering menulis hal yang sama.',
           b('Ada angka dan hari.') + ' Jumlah, uang, dan waktu biasanya punya kolom sendiri di rancanganmu.',
           b('Isinya campuran.') + ' Beberapa urusan ditulis berurutan karena terjadi dalam satu percakapan.',
           b('Kolom resminya kosong.') + ' Data yang sama punya rumah, dan rumah itu tidak dihuni.') +
-        p('Dua tanda sekaligus sudah cukup untuk bertanya sebelum menutup permintaan.') },
+        p('Dua tanda sekaligus sudah cukup untuk bertanya sebelum menutup permintaan.') +
+        p('Kalau sempat, bandingkan juga dengan nota dari hari lain. Isi yang bentuknya berulang menunjukkan sebuah kebiasaan, sedangkan isi yang kebetulan ramai sekali saja biasanya hanya cerita tentang satu pelanggan yang repot.') },
       { id: 'sepuluh', title: 'Sepuluh menit pertama', body:
         p('Kamu belum perlu merancang apa pun. Targetnya dua: orang itu merasa ditanggapi, dan petunjuknya tidak hilang.') +
         story('Dari gambar ke satu pertanyaan', 'Pembagian waktunya contoh. Yang dijaga adalah urutannya.',
@@ -125,7 +128,8 @@ export const points: Point[] = [
         quad('Memilih tanggapan', 'Pertanyaan kedua dijawab dengan perkiraan. Kalau ragu, lihat contoh isi dari beberapa akun.', ['Tidak kembali', 'Akan kembali'], ['Isi lain', 'Isi sesuai'],
           [['Cari tahu dulu', 'Longgarkan, lalu tanyakan kebiasaannya'], ['Kebutuhan baru', 'Bicara dengan orangnya sebelum merancang'],
             ['Naikkan batas', 'Perkiraan awal terlalu kecil. Selesai.'], ['Tinjau bentuknya', 'Mungkin perlu lampiran atau daftar']], 1) +
-        p('Kotak kanan atas adalah tempat kebanyakan fitur berguna bersembunyi. Isinya sudah berubah fungsi, dan batas apa pun yang kamu pilih akan tertabrak lagi karena data yang disimpan terus bertambah.') },
+        p('Kotak kanan atas adalah tempat kebanyakan fitur berguna bersembunyi. Isinya sudah berubah fungsi, dan batas apa pun yang kamu pilih akan tertabrak lagi karena data yang disimpan terus bertambah.') +
+        p('Coba terapkan pada kos tadi. Isinya tidak sesuai nama kolomnya, dan tahun depan akan ada penyewa bernama lebih panjang dengan tambahan nomor kendaraan. Permintaannya pasti kembali. Bandingkan dengan nama jalan yang terpotong pada alamat: sekali dinaikkan ke ukuran yang wajar, urusannya selesai.') },
       { id: 'retak', title: 'Kapan prinsip ini menyesatkan', body:
         p('Ada permintaan ukuran yang memang hanya soal ukuran. Nama orang Indonesia bisa satu kata, bisa juga lima kata, dan kolom nama yang memotongnya adalah cacat yang harus dibetulkan sekarang. Menggelar wawancara untuk itu akan terlihat konyol.',
           'Prinsip ini juga bisa membuatmu terlalu cepat merasa pintar. Melihat pola di kolom orang lain lalu menyimpulkan kebutuhannya tanpa bertanya hanya mengganti satu tebakan dengan tebakan yang lebih menarik.',
@@ -151,7 +155,8 @@ export const points: Point[] = [
           ['Simulasi pinjaman', 1, 'Dicoba sekali, jarang diulang.'],
           ['Tabungan berjangka', 1, 'Dilihat, hampir tidak pernah selesai diisi.'],
           ['Laporan bulanan', 0, 'Belum ada yang mengunduh.']) +
-        p('Kalau kamu hanya melihat grafik paling atas, kelima baris itu tampak sama sehatnya.') },
+        p('Kalau kamu hanya melihat grafik paling atas, kelima baris itu tampak sama sehatnya.') +
+        p('Keramaian juga bisa datang dari kesulitan. Anggota yang membuka aplikasi lima kali sehari mungkin sedang gelisah karena setorannya belum tercatat. Di grafik, kegelisahannya terbaca sebagai kesetiaan. Hari dengan kunjungan tertinggi bisa saja adalah hari terburuk bagi pemakainya.') },
       { id: 'ongkos', title: 'Yang kamu bayar karena percaya', body:
         p('Fitur yang disangka laku akan terus diberi makan. Kamu menambah pilihan pada simulasi pinjaman, memperbaiki warnanya, menulis pengujiannya, dan menjaganya tetap jalan setiap kali ada perubahan. Semua itu untuk layar yang nyaris tidak dikunjungi.',
           'Sementara itu, layar saldo dibiarkan karena dianggap sudah beres. Padahal di sanalah orang menunggu tiga detik setiap pagi. Perbaikan kecil di tempat itu dirasakan semua anggota.',
@@ -170,7 +175,8 @@ export const points: Point[] = [
       { id: 'hasil', title: 'Angka tetap butuh pasangan', body:
         p('Hitungan per fitur memberi tahu di mana keheningannya. Alasannya tidak ikut terhitung. Tabungan berjangka yang tidak selesai diisi bisa berarti formulirnya membingungkan, bunganya kurang menarik, atau anggota lebih percaya mengurusnya di loket.',
           'Tiga alasan itu membutuhkan tiga tindakan berbeda. Karena itu, pakai angka untuk memilih siapa yang perlu diajak bicara, lalu biarkan percakapannya menjelaskan angkanya.',
-          'Perhatikan juga cara menghitungnya. Catat kejadian, seperti “formulir terkirim”, tanpa menyalin isi pribadi ke dalam catatan analitik. Kamu ingin tahu bahwa seseorang selesai mengisi. Kamu tidak perlu menyimpan berapa pinjamannya di sana.') },
+          'Perhatikan juga cara menghitungnya. Catat kejadian, seperti “formulir terkirim”, tanpa menyalin isi pribadi ke dalam catatan analitik. Kamu ingin tahu bahwa seseorang selesai mengisi. Kamu tidak perlu menyimpan berapa pinjamannya di sana.') +
+        p('Mulailah dari pertanyaan yang jawabannya akan mengubah keputusanmu. Kalau simulasi pinjaman ternyata hanya diselesaikan segelintir orang, apa yang akan kamu lakukan? Tanpa rencana itu, hitungan per fitur hanya menjadi grafik tambahan yang dilihat sebentar lalu dilupakan.') },
       { id: 'benar', title: 'Kapan mitos ini ada benarnya', body:
         p('Kalau aplikasimu hanya punya satu pekerjaan, kunjungan dan pemakaian hampir sama. Orang yang membuka aplikasi senter ingin menyalakan senter. Di sana satu angka sudah cukup jujur.',
           'Jumlah kunjungan juga berguna sebagai alarm. Kalau ia turun tajam pada hari biasa, sesuatu mungkin rusak, dan kamu ingin tahu secepatnya.',
@@ -187,7 +193,8 @@ export const points: Point[] = [
     sections: [
       { id: 'siapkan', title: 'Apa yang kamu cari', body:
         p('Kolom teks bebas adalah satu-satunya tempat di aplikasi yang tidak memaksa bentuk. Karena itu, kebutuhan yang belum kamu sediakan akan mengalir ke sana. Metode ini mencari kolom mana yang sudah menampung pekerjaan lain, lalu mengelompokkan isinya.',
-          'Agar jelas, seluruh langkah dikerjakan pada satu contoh: aplikasi untuk klinik hewan, dengan data pemilik, hewan, kunjungan, dan tagihan. Semua angkanya karangan.') },
+          'Agar jelas, seluruh langkah dikerjakan pada satu contoh: aplikasi untuk klinik hewan, dengan data pemilik, hewan, kunjungan, dan tagihan. Semua angkanya karangan.') +
+        p('Waktunya kira-kira setengah hari untuk mendaftar dan menghitung, lalu beberapa percakapan pendek pada hari berikutnya. Kalau kamu bukan orang yang memegang basis data, ajak rekan yang mengurusnya sejak awal, dan jelaskan bahwa yang kamu minta hanya hitungan.') },
       { id: 'daftar', title: 'Langkah 1: daftar semua kolom bebas', body:
         p('Buka struktur basis data atau telusuri setiap formulir. Cari kolom yang menerima teks apa saja. Di klinik hewan ini ada empat: ' + c('catatan') + ' pada hewan, ' + c('keterangan') + ' pada kunjungan, ' + c('alamat') + ' pada pemilik, dan ' + c('lain_lain') + ' pada tagihan.',
           'Jangan lupa kolom yang resminya terstruktur tetapi tetap menerima teks bebas, seperti nama. Orang sering menyisipkan penanda di sana, misalnya “Milo (galak)”.') },
@@ -212,7 +219,8 @@ export const points: Point[] = [
           ['Sifat hewan', '“gigit kalau dipegang kaki”', '4 dari 5 klinik'],
           ['Uang', '“kurang 50”', '1 dari 5 klinik']) +
         p('Sifat hewan adalah isi yang memang kamu harapkan. Jadwal kontrol adalah pendatang, dan ia hadir di semua klinik. Itulah calon terkuat untuk diperiksa lebih jauh.',
-          'Tahan diri sebelum membuat fitur Jadwal Kontrol. Bisa jadi fiturnya sudah ada dan terlalu jauh letaknya. Tanyakan dulu kapan mereka menulisnya, dan siapa yang membacanya kembali.') },
+          'Tahan diri sebelum membuat fitur Jadwal Kontrol. Bisa jadi fiturnya sudah ada dan terlalu jauh letaknya. Tanyakan dulu kapan mereka menulisnya, dan siapa yang membacanya kembali.') +
+        p('Bentuk pertanyaannya bisa seperti ini: “Waktu menulis vaksin lagi bulan enam, siapa yang nanti membacanya?” Kalau jawabannya petugas yang menelepon pemilik hewan setiap awal bulan, kamu baru menemukan pekerjaan utuh dengan pelaku, waktu, dan hasil. Kalau jawabannya “tidak ada, cuma biar ingat”, kebutuhannya jauh lebih ringan daripada yang tampak di tabel, dan mungkin cukup dilayani dengan membiarkan catatannya tetap seperti sekarang.') },
       { id: 'daftar-periksa', title: 'Sebelum kamu menyimpulkan', body:
         checks('Pemeriksaan kolom bebas',
           'Semua kolom teks bebas sudah terdaftar, termasuk nama dan alamat.',
@@ -243,7 +251,8 @@ export const points: Point[] = [
           ['Status pesanan', 'Status Batal dipakai untuk pesanan yang ditunda'],
           ['Foto profil', 'Foto kartu antrean atau nomor rekening'],
           ['Tanggal lahir', '1 Januari, karena kolomnya wajib dan datanya tidak ada']) +
-        p('Baris terakhir pantas direnungkan. Data yang tampak rapi di laporan bisa berasal dari orang yang hanya ingin melewati kolom wajib. Kalau banyak penggunamu lahir pada tanggal yang sama, formulirmu yang sedang berbicara.') },
+        p('Baris terakhir pantas direnungkan. Data yang tampak rapi di laporan bisa berasal dari orang yang hanya ingin melewati kolom wajib. Kalau banyak penggunamu lahir pada tanggal yang sama, formulirmu yang sedang berbicara.') +
+        p('Kalau tidak ada satu contoh pun yang terpikir, jangan langsung merasa aman. Bisa jadi fiturmu memang jelas, bisa juga kamu belum pernah melihat isinya. Tanyakan kepada orang yang menjawab keluhan pengguna. Ia biasanya punya dua atau tiga cerita yang selama ini hanya beredar sebagai lelucon di meja makan siang, dan salah satunya mungkin layak dibawa ke pembicaraan berikutnya.') },
       { id: 'reaksi', title: 'Perhatikan reaksi pertamamu', body:
         p(b('Pertanyaan ketiga: apa yang kamu rasakan ketika mengetahuinya?') + ' Jawab dengan kata pertama yang muncul, sebelum sempat dirapikan.') +
         ul(b('Kesal.') + ' Mungkin kamu merasa kerja kerasmu diabaikan. Periksa apakah kamu sedang membela rancangan atau membela pekerjaan pengguna.',
