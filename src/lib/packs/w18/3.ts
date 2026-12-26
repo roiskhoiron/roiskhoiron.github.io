@@ -20,7 +20,7 @@ export const points: Point[] = [
           { at: '19.24', title: 'Laporan kelima', text: 'Petugas mulai menyalin balasan yang sama.', tag: 'Tanda jelas' },
           { at: '19.31', title: 'Laporan kesepuluh', text: 'Empat kota. Baru sekarang seseorang menghitungnya.', mood: 'down' },
           { at: '19.33', title: 'Telepon berdering', text: 'Agen terbesar bertanya apakah kalian sudah tahu.', mood: 'down' }) +
-        p('Tidak ada satu titik yang terasa seperti ledakan. Setiap pesan hanya sedikit lebih buruk daripada sebelumnya, sehingga setiap pesan bisa ditoleransi. Ketika telepon datang, semua informasinya sudah ada di kotak masuk sejak tujuh belas menit sebelumnya, tersebar di beberapa percakapan.') +
+        p('Tidak ada satu titik yang terasa seperti ledakan. Setiap pesan hanya sedikit lebih buruk daripada sebelumnya, sehingga setiap pesan bisa ditoleransi. Ketika telepon datang, semua informasinya sudah ada di kotak masuk sejak enam belas menit sebelumnya, tersebar di beberapa percakapan.') +
         p('Coba bayangkan setiap pesan itu diterima orang yang berbeda, seperti yang umum terjadi pada pergantian giliran. Orang yang menerima laporan kesepuluh bisa saja dengan jujur menganggapnya sebagai laporan pertama. Baginya, malam itu baru dimulai.') },
       { id: 'celah', title: 'Tidak ada yang bertugas menjumlahkan', body:
         p('Kalau diusut, biasanya tidak ada orang yang lalai. Petugas pertama membalas tiga pesan, petugas kedua empat, akun media sosial menerima sisanya. Masing-masing melihat angka kecil. Pengembang mendengar ringkasan lisan: “Ada beberapa yang ngeluh token.”',
@@ -29,7 +29,7 @@ export const points: Point[] = [
           'Empat laporan di petugas sebelah', 'Tiga komentar di media sosial', 'Pembeli yang mencoba lagi dan membayar dua kali', 'Ratusan pembelian tertahan di catatan sistem') },
       { id: 'jajar', title: 'Cara menjajarkan dalam beberapa menit', body:
         p('Kamu tidak butuh alat khusus. Satu lembar bersama sudah cukup, dengan satu baris untuk satu laporan.') +
-        table(['Jam', 'Tempat', 'Keluhan asli', 'Bank'],
+        table(['Jam kejadian', 'Tempat', 'Keluhan asli', 'Bank'],
           ['19.02', 'Solo', '“Token ga keluar”', 'A'],
           ['19.14', 'Medan', '“Udah bayar, nomornya kosong”', 'B'],
           ['19.20', 'Solo', '“SMS token belum masuk”', 'C'],
