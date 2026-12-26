@@ -37,6 +37,10 @@ export const points: Point[] = [
           ['Baterai aplikasi', 'Tidak dibatasi', b('Dibatasi')]) +
         p('Baris terakhir menjelaskan gejalanya dengan rapi. Pada banyak HP Android, aplikasi yang penggunaan baterainya dibatasi tidak leluasa bekerja di latar belakang, sehingga kabarnya bisa tertunda sampai layarnya dibuka. Seseorang mungkin menyetujui saran “hemat baterai untuk aplikasi ini” tanpa tahu akibatnya.',
           'Jangan berhenti di “cocok”. Ubah setelan itu, kirim pesanan percobaan, lalu kembalikan dan kirim sekali lagi. Kalau gejalanya hilang dan muncul mengikuti setelan, dugaanmu punya kaki.') },
+      { id: 'urutan', title: 'Mengapa tidak langsung ke setelan baterai', body:
+        p('Setelah tahu jawabannya, langkah-langkah tadi tampak berputar. Orang yang pernah menemui kasus serupa mungkin langsung membuka pengaturan baterai, dan sering kali ia benar. Pengalaman memang memperpendek jalan.',
+          'Masalahnya muncul ketika pengalaman itu meleset. Tanpa pembanding, kamu mengubah setelan baterai, pesanan berikutnya kebetulan datang tepat waktu, lalu kamu menyatakan selesai. Besok HP itu diam lagi.',
+          'Dugaan cepat boleh didahulukan, asalkan diuji dengan cara yang sama ketatnya. Kirim beberapa pesanan percobaan dengan layar mati dan jarak waktu yang cukup, karena pembatasan latar belakang sering baru terasa setelah HP lama tidak disentuh.') },
       { id: 'milik-siapa', title: 'Setelan orang, tanggung jawab siapa?', body:
         p('Kamu bisa menyuruh rumah makan itu mengubah setelannya dan menganggap urusan selesai. Untuk malam itu, memang itulah yang harus dilakukan. Namun pemilik lain akan menyetujui saran penghemat baterai yang sama.',
           'Pilihan yang lebih awet adalah membuat aplikasinya ikut memeriksa. Tampilkan peringatan ketika pemberitahuan berisiko terlambat, sertai tombol menuju setelan yang tepat. Sediakan pula cadangan, misalnya daftar pesanan yang dimuat ulang setiap kali layar menyala.',
@@ -75,6 +79,10 @@ export const points: Point[] = [
           { at: 'Menit 8', title: 'Ubah satu hal', text: 'Coba, catat, lalu kembalikan.', tag: 'Hanya satu' }) +
         p('Foto dua layar itu sering memberi jawaban sebelum Setelan dibuka. Di layar yang gagal tertulis 87,5 dengan koma. Di layar yang berhasil tertulis 87.5 dengan titik. Kedua guru sama-sama yakin mengisi “delapan puluh tujuh setengah”, dan keduanya benar.',
           'Papan ketik mereka ternyata menyediakan tanda desimal yang berbeda, mengikuti setelan masing-masing. Kode yang membaca angka rupanya hanya menerima titik. Tidak ada yang salah mengetik.') },
+      { id: 'ramai', title: 'Mengurus orang di sekeliling meja', body:
+        p('Bagian tersulit dari sepuluh menit itu sering kali orang-orangnya. Semua sedang dikejar tenggat, dan menonton orang mengamati terasa lambat. Beri mereka peran. Satu orang memotret, satu orang mencatat, dan guru yang lain bisa meneruskan mengisi nilai.',
+          'Jelaskan juga alasannya dalam satu kalimat: “Kalau HP ini kita matikan sekarang, saya tidak bisa tahu bedanya.” Orang lebih mudah menahan diri ketika mengerti apa yang sedang dijaga.',
+          'Perhatikan pula rasa sungkan. HP berisi hal pribadi, jadi minta pemiliknya sendiri yang membuka Setelan dan membacakan baris yang kamu perlukan.') },
       { id: 'tutup', title: 'Selesaikan nilainya, lalu kodenya', body:
         p('Batas pengisiannya tetap sore ini. Beri jalan sementara yang aman: guru itu mengisi lewat HP rekannya memakai akun sendiri, lalu keluar setelah selesai. Atau tunjukkan cara mengetik titik pada papan ketiknya. Jangan menyarankan membulatkan nilai supaya lolos, karena itu mengubah hak murid.',
           'Setelah tenang, tulis temuan dengan kedua keadaannya:') +
@@ -112,6 +120,9 @@ export const points: Point[] = [
         p('Godaannya besar. Petugas gim menyarankan memakai HP lain, jaringan lain, dan akun baru sekalian supaya cepat. Pintu terbuka. Penyebabnya yang mana?',
           'Kamu kembali ke titik awal, hanya saja sekarang orangnya sudah masuk dan tidak mau mencoba lagi. Hasil “berhasil” yang diperoleh dari tiga perubahan nyaris tidak bisa dibaca. Hasil “tetap gagal” masih memberi sedikit keterangan, sebab ketiganya bersama-sama ternyata tidak cukup untuk menyembuhkan.',
           'Kebiasaan mengubah satu hal ini sama dengan yang dipakai orang saat mencoba pupuk di kebun. Dua petak ditanami bibit yang sama dan disiram sama banyak, lalu hanya pupuknya yang dibedakan. Kalau airnya ikut berbeda, panen yang bagus tidak menjelaskan apa-apa.') },
+      { id: 'catat', title: 'Tulis hasilnya dalam bentuk kalimat', body:
+        p('Hasil uji tukar cepat kabur kalau hanya diingat. Setelah tiga percobaan, orang mulai ragu mana yang tadi gagal. Catat setiap pertukaran dengan susunan yang sama: apa yang dipindahkan, apa yang tetap, dan apa yang terjadi.',
+          'Untuk kasus gim, catatannya berbunyi: “Akun anggota dipindah ke HP petugas. Pemindai, aplikasi, dan ruangan tetap. Pintu terbuka, dua kali dari dua percobaan.” Bagian “yang tetap” terasa cerewet, tetapi di situlah kekuatan kesimpulannya. Kalau ternyata versi aplikasi petugas berbeda, orang yang membaca bisa langsung melihat bahwa ada dua hal yang berpindah.') },
       { id: 'jebakan', title: 'Ketika pertukaran menipu', body:
         p('Pertukaran jarang sebersih kelihatannya. Ada empat jebakan yang patut diwaspadai.') +
         ul(b('Ada yang ikut terbawa.') + ' Masuk dengan akun di HP lain berarti sesi baru dan data yang baru dimuat. Kesembuhannya mungkin berasal dari sana.',
@@ -198,6 +209,9 @@ export const points: Point[] = [
         p('Dengan izin pemiliknya, ubah zona waktu ke otomatis dan buka pesanan itu lagi. Tampil 19.00. Kembalikan ke WITA manual. Tampil 20.00. Gejalanya patuh mengikuti satu baris, dan kamu mendapat sebabnya.',
           'Pelanggan itu ternyata baru pulang dari Makassar dan pernah menyetel jamnya dengan tangan. Aplikasimu menerjemahkan waktu pesanan ke zona HP. Untuk panggilan video antarkota itu tepat. Untuk lapangan futsal yang tidak bisa berpindah tempat, jam yang benar adalah ' + b('jam di lokasi lapangan') + '.',
           'Lihat bagaimana perbaikannya berubah. Kalau berhenti di setelan, kamu hanya akan menyuruh pelanggan membetulkan jam. Setelah tahu mekanismenya, kamu bisa menampilkan waktu menurut zona lapangan, dengan label “WIB” di sebelahnya, untuk semua orang.') },
+      { id: 'jauh', title: 'Kalau pemilik HP-nya jauh', body:
+        p('Tidak semua kolom bisa diisi sambil duduk bersama. Untuk pelanggan di kota lain, minta gambar halaman setelan yang relevan, satu per satu, dan mulai dari baris yang menurutmu paling menjelaskan gejala. Meminta sembilan gambar sekaligus biasanya berakhir dengan dua gambar dan percakapan yang berhenti.',
+          'Kolom pembandingnya bisa kamu buat sendiri. Isi HP uji dengan versi yang sama dan buka pesanan yang setara, lalu tiru satu baris dari kolom gagal. Pada kasus futsal, mengubah zona waktu HP uji ke WITA sudah cukup untuk memunculkan pukul 20.00 tanpa merepotkan siapa pun.') },
       { id: 'salin', title: 'Templat dan pemeriksaan akhir', body:
         pre('Gejala  : [satu kalimat]\n                 GAGAL        BERHASIL\nAplikasi       : [     ]      [     ]\nSistem         : [     ]      [     ]\nBahasa/wilayah : [     ]      [     ]\nZona waktu     : [     ]      [     ]\nFormat jam     : [     ]      [     ]\nUkuran huruf   : [     ]      [     ]\nIzin           : [     ]      [     ]\nHemat baterai  : [     ]      [     ]\nSisa ruang     : [     ]      [     ]\n\nDiuji: [baris] -> [hasil]\nDikembalikan: [hasil]') +
         checks('Sebelum menyebut sebabnya',
@@ -220,7 +234,7 @@ export const points: Point[] = [
     sections: [
       { id: 'cermin', title: 'Mulai dari HP-mu sendiri', body:
         p('Tulis lima setelan HP yang kamu pakai untuk mencoba aplikasi: bahasa, ukuran huruf, format jam, mode gelap atau terang, dan mode hemat baterai. Lakukan dari ingatan dulu, baru periksa. Kalau ada yang meleset, itu pertanda pertama. Kamu tidak menganggapnya sebagai pilihan.',
-          'Lima baris itu adalah pengguna yang paling teruji di dunia menurut aplikasimu. Setiap layar pernah dilihat dengan setelan tersebut, berulang-ulang. Orang yang setelannya jauh dari situ memakai versi aplikasi yang hampir belum pernah kamu lihat.') },
+          'Lima baris itu adalah pengguna yang paling teruji bagi aplikasimu. Setiap layar pernah dilihat dengan setelan tersebut, berulang-ulang. Orang yang setelannya jauh dari situ memakai versi aplikasi yang hampir belum pernah kamu lihat.') },
       { id: 'tanya', title: 'Lima pertanyaan, satu aplikasi', body:
         p('Pilih satu aplikasi yang kamu kerjakan. Sebagai bandingan, bayangkan aplikasi koperasi simpan pinjam yang anggotanya pedagang pasar dari berbagai usia.') +
         ol(b('Kalau huruf dibesarkan sampai maksimal, tombol mana yang pertama hilang?') + ' Tebak dulu sebelum mencoba.',
@@ -240,6 +254,9 @@ export const points: Point[] = [
         p('Jawaban kelima menunjukkan seberapa baik salurannya. Kalau kamu tahu dari pengguna yang sabar menjelaskan, kamu beruntung punya pengguna seperti itu. Kalau tahu dari catatan error, alatmu bekerja. Kalau tahu dari rekan yang kebetulan memakai huruf besar, pengetahuanmu bergantung pada siapa yang duduk di dekatmu.',
           'Kalau kamu tidak ingat satu pun, pikirkan dua penjelasan. Aplikasimu mungkin memang sudah tahan banting. Atau orang yang tersandung sudah pergi tanpa memberi tahu, dan kamu menyebut ketenangan itu sebagai kualitas.',
           'Cara membedakannya cukup sederhana: jalani aplikasimu sekali dengan setelan yang tidak biasa. Kalau dalam lima menit kamu menemukan satu kerusakan, penjelasan kedua lebih mungkin.') },
+      { id: 'siapa', title: 'Siapa yang ada di balik setelan itu', body:
+        p('Coba kembali ke anggota koperasi yang tadi kamu bayangkan. Pedagang yang matanya mulai rabun membesarkan huruf. Pedagang yang berjualan sejak subuh menyalakan penghemat baterai supaya HP bertahan sampai sore. Pedagang yang memakai HP lungsuran anaknya mewarisi bahasa dan setelan yang tidak ia pilih.',
+          'Untuk setiap setelan yang belum pernah kamu coba, tulis satu alasan mengapa orang waras memilihnya. Latihan ini mengubah nada pekerjaanmu. Setelan yang tadinya terasa sebagai kasus pinggiran menjadi kebutuhan seseorang, dan lebih mudah memutuskan mana yang layak didahulukan.') },
       { id: 'langkah', title: 'Satu langkah: setelan tamu', body:
         p('Pilih satu setelan dari daftar ini dan pakai di HP utamamu selama satu hari penuh, termasuk untuk hal di luar pekerjaan.') +
         ul('Huruf pada ukuran terbesar.', 'Bahasa HP yang berbeda dari bahasa kerjamu, asalkan kamu masih bisa menemukan jalan pulang ke menu Setelan.',

@@ -1,4 +1,4 @@
-import { p, ul, ol, b, c, quote, table, vs, checks, story, chat, iceberg, receipt, quad, dots, fig, node, arr, row } from '../../blog-html';
+import { p, ul, ol, b, quote, table, vs, checks, story, chat, iceberg, receipt, quad, dots, fig, node, arr, row } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -83,6 +83,10 @@ export const points: Point[] = [
           ['Buku keliru', 'Laporanmu benar', 'Tunjukkan baris yang berbeda dengan ramah, jangan hanya bilang “sudah benar”'],
           ['Definisinya beda', 'Keduanya menghitung hal lain', 'Perjelas label dan keterangannya']) +
         p('Pada jalan kedua, jaga nadanya. Orang yang malu setelah melapor akan berpikir dua kali sebelum melapor lagi, dan laporan berikutnya mungkin tentang bug yang sungguhan.') },
+      { id: 'pinggir', title: 'Baca juga yang ada di pinggir halaman', body:
+        p('Sebelum menutup foto itu, lihat bagian yang tidak ikut dijumlah. Buku tulis merekam hal yang tidak punya kolom di aplikasi: nota yang dicoret lalu ditulis ulang, tanda panah ke halaman sebelah, atau tulisan “retur” dengan huruf kecil.',
+          'Kamu tidak perlu menafsirkannya sekarang. Catat saja apa adanya, misalnya “ada dua nota dicoret, satu setelah pukul tujuh malam”. Nanti, ketika kamu mencari transaksi yang diperlakukan berbeda oleh aplikasi, coretan itu memberi daftar pendek untuk diperiksa.',
+          'Simpan foto aslinya di tiket. Rangkuman buatanmu sudah melewati saringan dugaanmu sendiri, sedangkan foto itu belum. Orang lain yang membukanya besok bisa melihat hal yang kamu lewatkan pagi ini.') },
       { id: 'kecuali', title: 'Kapan urutannya dibalik', body:
         p('Kalau banyak toko melapor bersamaan, atau transaksi baru terus tercatat salah, jangan menunggu sepuluh menit. Hentikan sumber kerusakannya dulu, misalnya dengan membatalkan rilis terakhir, lalu kumpulkan contohnya.',
           'Untuk satu toko dan satu tanggal yang sudah lewat, tidak ada yang bertambah parah selama kamu menghitung. Jadi habiskan kopimu, ambil kalkulator, dan mulai dari fotonya. Kode akan tetap ada di tempatnya setelah kamu tahu angka mana yang harus dituju.') },
@@ -120,6 +124,12 @@ export const points: Point[] = [
           b('Penjelasan yang spesifik.') + ' Sebutkan jenis transaksi apa yang terkena dan sejak kapan, dengan bahasa sehari-hari.',
           b('Daftar yang terdampak.') + ' Kalau tanggal lain ikut salah, kamu yang memberi tahu lebih dulu.',
           b('Kejujuran saat belum tahu.') + ' “Kami belum tahu penyebabnya, yang pasti buku Ibu benar” lebih menenangkan daripada alasan yang dikarang.') },
+      { id: 'terapkan', title: 'Memakai prinsip ini saat menilai bug', body:
+        p('Prinsipnya berguna ketika kamu harus menentukan mana yang dikerjakan lebih dulu. Selain bertanya berapa uangnya, ajukan tiga pertanyaan ini:') +
+        ol('Pekerjaan apa yang sekarang dilakukan orang dengan tangan karena angka kita meragukan?',
+          'Siapa yang bisa disalahkan orang lain kalau angka ini keliru?',
+          'Bisakah pemakai mengetahui sendiri mana angka yang masih aman dipercaya?') +
+        p('Misalkan ada dua laporan di antrean. Tombol cetak yang warnanya salah mengganggu semua toko, tetapi tidak ada yang bekerja dua kali karenanya. Laporan kas yang kurang seribu hanya terlihat di satu toko, dan pemiliknya sekarang menjumlah manual setiap malam. Kalau hanya melihat jumlah toko, kamu akan memilih yang pertama. Tiga pertanyaan tadi memindahkan pilihanmu ke yang kedua.') },
       { id: 'batas', title: 'Di mana prinsip ini berhenti berlaku', body:
         p('Tidak semua angka menuntut ketepatan mutlak. Jumlah penonton video, perkiraan waktu tiba ojek, dan jarak tempuh lari memang taksiran, dan orang menerimanya selama tampil sebagai taksiran. Kata “sekitar” di depan angka sudah mengatur harapannya.',
           'Masalah muncul ketika angka taksiran ditampilkan seperti angka pasti. Jadi sebelum menilai sebuah selisih, tanyakan janji apa yang dibuat layar itu. Laporan kas menjanjikan setiap rupiah. Kalau janjinya memang seketat itu, selisih seribu dan selisih sejuta melanggar hal yang sama, dan keduanya pantas dicari sampai ada penjelasannya.') },
@@ -150,6 +160,12 @@ export const points: Point[] = [
         quad('Menentukan urutan tanpa menebak', 'Yang menentukan letaknya adalah sebaran dan kemampuan menjelaskan. Nominal tidak ikut menjadi sumbu.',
           ['Satu tempat', 'Banyak tempat'], ['Belum bisa dijelaskan', 'Sudah bisa dijelaskan'],
           [['Selidiki', 'Beri waktu tetap hari ini untuk mencari sebarannya.'], ['Dahulukan', 'Tahan kerusakan dan kabari yang terdampak.'], ['Jadwalkan', 'Aman menunggu, asal ditulis penyebabnya.'], ['Perbaiki berurutan', 'Siapkan koreksi data bersama perbaikan kode.']], 1) },
+      { id: 'periksa', title: 'Tiga pemeriksaan untuk menaksir ukuran', body:
+        p('Kembali ke koperasi tadi. Tanpa mengetahui penyebabnya, kamu sudah bisa melakukan ini pada salinan data:') +
+        ol(b('Melebar ke samping.') + ' Hitung ulang saldo untuk akun lain di hari yang sama. Apakah hanya satu yang meleset?',
+          b('Mundur ke belakang.') + ' Hitung ulang akun yang sama untuk beberapa bulan. Sejak tanggal berapa selisihnya muncul?',
+          b('Cari yang paling parah.') + ' Urutkan selisihnya dari yang terbesar. Baris teratas adalah ukuran bug yang sebenarnya, setidaknya sejauh yang terlihat hari ini.') +
+        p('Pemeriksaan ketiga sering mengubah suasana. Tiket yang tadinya berbunyi “kurang lima ratus” bisa berubah menjadi “paling besar kurang dua ratus ribu, di sembilan akun”. Bugnya masih yang itu juga. Yang bertambah hanya pengetahuanmu, dan prioritasnya ikut bergeser dengan sendirinya.') },
       { id: 'benar', title: 'Kapan mitosnya ternyata benar', body:
         p('Ada selisih kecil yang memang kecil. Ciri utamanya: kamu bisa menjelaskan asalnya dan batas terbesarnya. Contohnya tagihan yang dibagi tiga orang. Sepuluh ribu dibagi tiga menghasilkan 3.333 per orang, dan satu rupiah tersisa. Untuk satu tagihan yang dibagi tiga, sisanya tidak pernah lebih dari dua rupiah. Batasnya jelas, jadi keputusan menundanya punya dasar.',
           'Perhatikan bahwa keputusan itu datang setelah penyebabnya diketahui. Urutannya penting. “Kecil karena sudah kuperiksa” dan “kecil karena angkanya kecil” terdengar mirip dalam rapat, padahal hanya yang pertama yang bisa dipertanggungjawabkan.') },
@@ -197,6 +213,9 @@ export const points: Point[] = [
           { at: 'Coba 2', title: 'Muncul 1.185.000', text: 'Sama persis dengan foto petugas kasir.', tag: 'bisa dicari', mood: 'up' },
           { at: 'Coba 3', title: 'Tutup, buka, ulangi', text: 'Angkanya tetap. Langkahnya ditulis di tiket.', mood: 'up' }) +
         p('Perhatikan coba pertama. Bug yang tidak muncul pun memberi bahan: perbedaan zona waktu itu menjadi catatan penting untuk pencarian berikutnya, walau belum tentu ia satu-satunya penyebab.') },
+      { id: 'alasan', title: 'Kenapa kode menunggu giliran', body:
+        p('Membuka kode lebih dulu terasa lebih cepat, dan kadang memang begitu. Kerugiannya muncul ketika kamu selesai mengubah sesuatu. Tanpa dua angka, kamu tidak tahu hasil yang harus dituju. Tanpa salinan yang memunculkan bug, kamu tidak tahu apakah perubahanmu berpengaruh atau bugnya hanya sedang tidak muncul.',
+          'Empat bekal ini juga membuat pekerjaannya bisa diserahkan. Kalau besok kamu sakit, rekanmu cukup membaca tiketnya dan melanjutkan dari titik yang sama. Laporan yang isinya hanya ada di kepalamu akan memaksa petugas kasir menjawab pertanyaan yang sama untuk kedua kalinya.') },
       { id: 'tiket', title: 'Rangkum menjadi satu tiket', body:
         p('Hasil akhirnya muat dalam beberapa baris yang bisa kamu salin dan isi:') +
         quote(b('Tampil:') + ' [angka di layar]. ' + b('Seharusnya:') + ' [angka benar]. ' + b('Selisih:') + ' [angka].',
@@ -249,6 +268,11 @@ export const points: Point[] = [
       { id: 'jaring', title: 'Pencocokan apa yang bisa mendahuluinya?', body:
         p('Pikirkan satu kalimat yang selalu benar kalau aplikasimu sehat. Untuk toko: total laporan sama dengan jumlah semua transaksi yang sah. Untuk absensi: hadir ditambah izin ditambah alpa sama dengan jumlah siswa. Untuk stok: stok kemarin ditambah masuk dikurangi keluar sama dengan stok hari ini.',
           'Kalimat seperti itu bisa dijadikan pemeriksaan terjadwal. Ia tidak akan memberi tahu penyebabnya, tetapi ia memberi tahu bahwa ada yang meleset sebelum seseorang membuka buku tulis. Seandainya pemeriksaan ini sudah ada, apakah selisih yang kamu ingat tadi akan tertangkap? Kalau tidak, kalimat apa yang kurang?') },
+      { id: 'penutup-pelapor', title: 'Apakah pelapornya tahu akhir ceritanya?', body:
+        p('Pertanyaan ini jarang diajukan, padahal jawabannya menentukan apakah kamu akan menerima laporan berikutnya. Ingat lagi orang yang dulu menyadari selisih itu. Setelah masalahnya selesai, apakah ada yang memberitahunya?') +
+        ul('Kalau ya, dan kamu menyebut penyebabnya dengan bahasa sehari-hari, orang itu sekarang tahu bahwa ketelitiannya berguna.',
+          'Kalau ya, tetapi hanya “sudah dibetulkan”, ia mungkin masih menghitung manual karena tidak tahu apa yang berubah.',
+          'Kalau tidak, ia mungkin menganggap laporannya menghilang. Kabar yang terlambat berbulan-bulan pun masih pantas dikirim.') },
       { id: 'langkah', title: 'Satu langkah berikutnya', body:
         p('Pilih satu angka di aplikasimu yang dipakai orang untuk mengambil keputusan. Hitung ulang secara manual untuk satu hari dan satu akun, memakai sumber yang berbeda dari laporan itu.') +
         checks('Selesai kalau',

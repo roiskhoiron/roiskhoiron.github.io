@@ -35,6 +35,9 @@ export const points: Point[] = [
           'Lihat apa yang terakhir berubah: rilis semalam, pengaturan harga, atau perangkat baru.',
           'Tentukan kapan kamu akan menelepon, misalnya setelah jam ramai lewat.') +
         p('Hati-hati dengan balasan “di sini aman” dari cabang lain. Itu informasi yang berguna, tetapi tidak membatalkan laporan pertama. Masalah yang hanya muncul di satu tempat tetap masalah bagi orang di tempat itu.') },
+      { id: 'asal', title: 'Kenapa pesannya berhenti di satu kata', body:
+        p('Kasir itu menimbang dengan cepat. Mengetik penjelasan butuh satu menit, sedangkan pembeli di depannya sudah membuka dompet. Satu kata adalah titik tengah antara diam dan meninggalkan pekerjaannya.',
+          'Ada juga alasan kedua: ia tidak tahu seberapa banyak yang kamu butuhkan. Dari tempatnya berdiri, kantormu tampak seperti ruang kendali yang bisa melihat semua layar. Wajar kalau ia mengira satu kata sudah cukup untuk membuatmu menoleh ke layar yang tepat.') },
       { id: 'sikap', title: 'Perlakukan sebagai ketukan pintu', body:
         p('Laporan satu kata paling enak dibaca sebagai ketukan pintu. Orang mengetuk untuk memberi tahu bahwa ia ada di sana dan butuh sesuatu. Kamu tidak marah karena ketukannya kurang rinci. Kamu membuka pintu, lalu bertanya.',
           'Sikap ini juga punya batas. Kalau orang yang sama selalu mengirim satu kata walaupun sedang longgar, dan kamu harus menelepon setiap kali, bicarakan caranya baik-baik. Tunjukkan satu contoh laporan yang cukup untukmu, yang panjangnya hanya satu baris.',
@@ -78,6 +81,10 @@ export const points: Point[] = [
           { at: 'Menit 4–8', title: 'Coba jalurnya sendiri', text: 'Pakai akun uji dengan peran yang sama. Ikuti pekerjaan yang paling umum di jam itu.' },
           { at: 'Menit 8–10', title: 'Tentukan langkah berikutnya', text: 'Telepon sekarang bila berdampak, atau tulis jam kamu akan menelepon.', mood: 'up' }) +
         p('Mencoba sendiri dengan akun berperan sama sering memberi hasil yang mengejutkan. Akun admin milikmu mungkin melihat menu dan izin yang tidak dimiliki petugas pendaftaran, sehingga “di tempatku bisa” tidak membuktikan apa-apa.') },
+      { id: 'temuan', title: 'Kalau kamu sudah menemukan sesuatu', body:
+        p('Di menit keenam kamu mungkin melihat hal yang mencurigakan, misalnya pencarian pasien lama berjalan sangat lambat. Tahan dulu keinginan untuk langsung memperbaikinya. Kamu baru menemukan ' + b('sebuah') + ' masalah, dan belum tentu masalah milik petugas itu.',
+          'Tulis temuan itu dalam satu baris beserta jamnya. Lalu jadikan bahan bertanya: “Apakah pencarian nama pasiennya lama sekali?” Kalau jawabannya ya, kamu menghemat banyak waktu. Kalau tidak, kamu punya dua masalah yang terpisah, dan keduanya tercatat.',
+          'Bila gangguannya dirasakan banyak orang, beri tahu satu rekan sejak awal. Yang satu mencari, yang lain menjawab pesan. Melakukan keduanya sendirian membuat penyelidikan terputus setiap kali ponselmu bergetar.') },
       { id: 'telepon', title: 'Kalau harus menelepon di tengah kesibukan', body:
         p('Buat teleponnya sangat pendek. Sebut nama, lalu langsung tanyakan satu hal yang menentukan: apakah pekerjaannya berhenti total atau masih bisa jalan.') +
         quote('“Saya dari tim aplikasi, sebentar saja. Pasien masih bisa didaftarkan atau berhenti sama sekali? Baik. Tulis di kertas dulu, nanti pukul sebelas saya telepon lagi.”') +
@@ -113,6 +120,10 @@ export const points: Point[] = [
           ['“Tadi pagi, pas buka”', 'Rentang jam buka, akun atau cabangnya'],
           ['“Waktu mau bayar”', 'Permintaan ke layanan pembayaran'],
           ['“Habis ganti HP”', 'Perangkat baru, sesi masuk yang baru']) },
+      { id: 'gabung', title: 'Contoh mempertemukan keduanya', body:
+        p('Seorang calon penumpang berkata, “Tadi pagi sekitar jam sembilan, waktu pilih kursi, kursinya tidak mau.” Kamu membuka catatan pukul 08.50 sampai 09.20 dan menyaring hanya permintaan pemesanan kursi. Tersisa beberapa baris, dan dua di antaranya ditolak untuk kursi 7A.',
+          'Baris pertama berasal dari orang lain yang berhasil lebih dulu. Baris kedua milik pelapormu, terpaut beberapa detik. Sekarang ceritanya utuh: kursi itu baru saja terjual, sementara denah di layarnya belum diperbarui.',
+          'Catatan saja hanya akan menunjukkan penolakan yang sah. Cerita saja hanya akan terdengar seperti tombol rusak. Setelah digabung, kamu tahu bagian yang perlu diperbaiki adalah denahnya.') },
       { id: 'parkir', title: 'Prinsip yang sama di ruang satpam', body:
         p('Kamera gedung merekam sepanjang hari. Ketika seseorang kehilangan helm, petugas keamanan tidak memutar rekaman dari tengah malam. Ia bertanya: parkir pukul berapa, di lantai mana, helmnya warna apa.',
           'Rekamannya lengkap sejak awal. Yang membuatnya berguna adalah tiga jawaban itu. Orang yang kehilangan juga tidak perlu paham cara kerja kamera. Ia cukup menceritakan harinya.') },
@@ -156,6 +167,10 @@ export const points: Point[] = [
           ['Ada jalan lain untuk sementara?', 'Tidak ada']) +
         p('Pertanyaan ketiga punya bobot khusus. Tombol yang mati terlihat oleh semua orang dan kerusakannya berhenti di situ. Data yang salah terus dipakai untuk mengambil keputusan, dan biaya pembetulannya naik setiap jam.',
           'Untuk laporan gudang, satu kalimat sudah cukup: “Angkanya beda untuk satu barang atau banyak? Truknya bisa jalan?” Dua jawaban pendek memberimu urutan yang lebih jujur daripada jumlah paragraf.') },
+      { id: 'rapat', title: 'Mitos ini juga hidup di rapat', body:
+        p('Perhatikan rapat pembagian tugas. Laporan yang punya gambar dan uraian lengkap mudah dibahas, karena semua orang bisa ikut berpendapat. Laporan dua kata dilewati dengan kalimat “ini belum jelas, nanti saja”.',
+          'Kata “nanti” di sana jarang punya pemilik. Laporan yang belum jelas tidak akan menjadi jelas dengan sendirinya, jadi ia turun terus ke dasar daftar sampai pelapornya mengeluh lagi, kali ini dengan nada berbeda.',
+          'Aturan kecil bisa mencegahnya: laporan yang belum jelas mendapat nama orang yang akan bertanya dan jam bertanyanya. Memperjelas laporan adalah pekerjaan tersendiri, biasanya beberapa menit saja, dan harus selesai sebelum urutan prioritas ditentukan.') },
       { id: 'kecuali', title: 'Kapan panjang memang berarti penting', body:
         p('Mitos ini tidak selalu keliru. Kalau seseorang yang biasanya menulis satu kata tiba-tiba mengirim setengah halaman, perubahan itu sendiri sinyal. Ada yang membuatnya berhenti bekerja demi menjelaskan.',
           'Laporan panjang juga layak dihargai ketika berisi pola yang dikumpulkan berhari-hari, misalnya daftar tanggal saat kas selalu selisih. Penulisnya sudah mengerjakan sebagian penyelidikanmu.',
@@ -197,6 +212,10 @@ export const points: Point[] = [
           ['Pengembalian', 'Tumpuk di satu meja', 'Nomor buku, jam'],
           ['Peminjaman', 'Tulis di kertas', 'Nama, kelas, nomor buku'],
           ['Pencarian', 'Cari langsung di rak', 'Tidak ada']) },
+      { id: 'lanjut', title: 'Langkah 4: siapkan cabang untuk tiap jawaban', body:
+        p('Sebelum mengirim, pikirkan apa yang akan kamu lakukan untuk setiap jawaban. Kalau ketiga pilihan berujung pada tindakan yang sama, pertanyaannya belum berguna dan sebaiknya diganti.',
+          'Untuk perpustakaan, jawaban “kembali” membawamu ke data pinjaman dan perhitungan denda. Jawaban “pinjam” membawamu ke batas jumlah buku per anak. Jawaban “cari” membawamu ke mesin pencarian dan data judul. Tiga arah yang berbeda, dari satu kata balasan.',
+          'Siapkan juga kemungkinan keempat, yaitu tidak ada balasan. Karena kamu sudah menyebut pukul sepuluh, diamnya tidak perlu dikejar. Kamu punya waktu untuk memeriksa sendiri, dan petugasnya punya waktu untuk melayani anak-anak.') },
       { id: 'templat', title: 'Templat yang bisa kamu simpan', body:
         quote('“Sudah saya baca, [Bu/Pak]. Tadi sedang [pekerjaan A], [pekerjaan B], atau [pekerjaan C]? Kalau sedang ramai, [cara sementara] dulu saja. Pukul [jam] saya hubungi lagi.”') +
         checks('Sebelum menekan kirim',
@@ -248,6 +267,10 @@ export const points: Point[] = [
       { id: 'keempat', title: 'Pertanyaan keempat: apa kabar pelapornya?', body:
         p('Setelah beres, apakah kamu memberi tahu orangnya? Dengan kalimat apa? Banyak percakapan berakhir begitu programmer paham, sementara pelapor dibiarkan menduga sendiri.',
           'Kalau kabar akhirnya tidak ada, kamu menemukan satu alasan kenapa laporan berikutnya tetap pendek. Untuk apa menulis panjang kalau ujungnya tidak terdengar? Kalau kabarnya ada, lihat apakah laporan orang itu sesudahnya berubah.') },
+      { id: 'balik', title: 'Pertanyaan kelima: apa titik baliknya?', body:
+        p('Hampir setiap penyelidikan punya satu pesan yang mengubah arah. Dalam contoh galon tadi, titik baliknya adalah pertanyaan soal ganti akun. Cari pesan serupa di percakapanmu, lalu perhatikan bentuknya.',
+          'Kalau titik baliknya berupa pertanyaan sempit, tanyakan kenapa kamu tidak mengajukannya sejak awal. Mungkin karena kamu belum terpikir, dan itu wajar. Mulai sekarang kamu sudah punya.',
+          'Kalau titik baliknya datang dari pelapor tanpa ditanya, misalnya “oh iya, tadi HP-nya sempat mati”, berarti ada keterangan yang sejak awal tersedia dan hanya menunggu kesempatan. Kalau datang dari orang ketiga, catat siapa orangnya. Ia mungkin mengenal pekerjaan di lapangan lebih baik daripada kamu dan pelapornya.') },
       { id: 'langkah', title: 'Satu langkah dari hasil bacaanmu', body:
         p('Pilih hanya satu perbaikan, yang paling cocok dengan pola yang kamu temukan. Kalau pertanyaan pertamamu terlalu lebar, tulis satu pertanyaan berpilihan dan simpan di catatan cepat ponselmu. Kalau jaraknya berjam-jam, tentukan kapan kamu beralih ke telepon. Kalau kabar penutupnya hilang, kirimkan sekarang, walaupun terlambat.') +
         checks('Lembar tinjauan satu laporan',

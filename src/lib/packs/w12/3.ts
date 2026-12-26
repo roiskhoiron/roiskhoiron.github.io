@@ -1,4 +1,4 @@
-import { p, ul, ol, b, c, pre, quote, table, vs, checks, story, chat, fig, row, node, arr, quad, dots, range, receipt } from '../../blog-html';
+import { p, ul, ol, b, c, pre, quote, table, vs, checks, story, chat, fig, row, node, arr, receipt } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -17,7 +17,8 @@ export const points: Point[] = [
         p('Jumlah pengguna adalah hasil dari dua arus: orang yang masuk dan orang yang berhenti. Kalau yang kamu lihat hanya jumlahnya, keduanya melebur. Dua ratus pengguna aktif bisa berarti dua ratus orang yang setia, bisa juga berarti rombongan yang hampir seluruhnya berganti setiap pekan.') +
         fig('Yang menyusun angka pengguna aktif', 'Arus masuk paling mudah dilihat. Arus keluar tidak meninggalkan pengumuman.',
           row(node('Orang baru', 'dari tautan, teman, promosi'), arr('masuk'), node('Pengguna aktif', 'angka yang biasa dipajang', true), arr('berhenti'), node('Menghilang', 'jarang menulis alasan'))) +
-        p('Perbedaannya baru terasa ketika sumber orang baru mengering. Tautan yang tadinya beredar berhenti dibagikan, promosi selesai, dan dalam beberapa hari angkanya jatuh. Kelihatannya mendadak. Sebenarnya kebocoran itu sudah berlangsung sejak pekan pertama, hanya tertutup oleh derasnya air yang masuk.') },
+        p('Perbedaannya baru terasa ketika sumber orang baru mengering. Tautan yang tadinya beredar berhenti dibagikan, promosi selesai, dan dalam beberapa hari angkanya jatuh. Kelihatannya mendadak. Sebenarnya kebocoran itu sudah berlangsung sejak pekan pertama, hanya tertutup oleh derasnya air yang masuk.') +
+        p('Itulah alasan kebocoran perlu diperiksa justru saat keadaan sedang ramai. Ketika sepi, semua orang sudah tahu ada masalah.') },
       { id: 'rombongan', title: 'Ikuti satu rombongan', body:
         p('Cara memisahkan kedua arus itu adalah berhenti melihat semua orang sekaligus. Pilih satu rombongan, yakni orang yang mulai pada tanggal atau pekan yang sama, lalu tanyakan berapa dari mereka yang masih memakai aplikasimu beberapa waktu kemudian. Dalam laporan analitik, rombongan ini sering disebut kohort, dan bagian yang kembali disebut retensi.',
           'Rombongan itu tidak bisa bertambah. Seratus orang yang mulai pada hari Senin akan tetap seratus sampai kapan pun. Karena itu angka mereka tidak bisa diselamatkan oleh promosi hari Kamis. Kalau turun, ya turun.') +
@@ -32,7 +33,8 @@ export const points: Point[] = [
           'Angka milik aplikasi lain jarang menolong. Kebutuhannya berbeda, penggunanya berbeda, cara hitungnya pun sering berbeda. Pembanding yang paling adil adalah ' + b('rombonganmu sendiri') + ', diukur dengan cara yang sama dari waktu ke waktu.') },
       { id: 'alasan', title: 'Angkanya tidak menyebutkan sebab', body:
         p('Laporan itu menunjukkan bahwa orang pergi dan kira-kira kapan. Ia tidak menjelaskan kenapa. Kamu bisa mengarang banyak alasan yang semuanya terdengar masuk akal: jarinya sakit, gitarnya fals, videonya boros kuota, tetangganya protes.',
-          'Pakai angkanya untuk mempersempit tempat mencari. Kalau kebanyakan berhenti setelah pelajaran kedua, buka pelajaran kedua. Lalu temui beberapa orang yang berhenti di sana dan tanyakan apa yang terjadi malam itu. Satu cerita tentang jari yang perih saat menekan kunci F bisa membuka jalan lebih cepat daripada seminggu menatap persentase.') },
+          'Pakai angkanya untuk mempersempit tempat mencari. Kalau kebanyakan berhenti setelah pelajaran kedua, buka pelajaran kedua. Lalu temui beberapa orang yang berhenti di sana dan tanyakan apa yang terjadi malam itu. Satu cerita tentang jari yang perih saat menekan kunci F bisa membuka jalan lebih cepat daripada seminggu menatap persentase.') +
+        p('Temui juga beberapa orang yang bertahan. Tanyakan kapan mereka biasanya berlatih dan apa yang membuat mereka membuka aplikasi lagi malam itu. Dari satu sisi kamu belajar apa yang menghalangi, dari sisi lain kamu belajar apa yang menolong.') },
       { id: 'mulai', title: 'Mulai dari yang kecil', body:
         p('Kalau penggunamu baru dua belas orang, lewati dulu persentasenya. Satu orang yang pulang kampung sudah menggeser angkamu delapan persen. Tulis nama mereka di kertas dan beri centang setiap kali kembali.',
           'Kalau sudah ratusan, hitung satu rombongan setiap pekan dan simpan barisnya. Tidak perlu alat mahal. Setelah beberapa baris terkumpul, kamu akan bisa menjawab pertanyaan yang selama ini hanya bisa ditebak: setelah semua yang kita ubah, apakah orang makin betah?') },
@@ -56,7 +58,8 @@ export const points: Point[] = [
       { id: 'terjadi', title: 'Yang sebenarnya sedang terjadi', body:
         p('Ada dua hal yang datang bersamaan. Yang pertama adalah keterangan baru: sebagian besar orang berhenti dalam beberapa hari. Yang kedua adalah rasa kehilangan. Selama ini kamu membayangkan seratus orang duduk menghafal setiap malam, dan bayangan itu baru saja bubar.',
           'Rasa kehilangan ingin segera ditutup dengan penjelasan. Karena itu kepalamu langsung memilih satu dari dua cerita, “ini wajar” atau “ini gagal”. Keduanya memberi ketenangan yang sama, yakni tidak perlu mencari tahu lagi.',
-          'Perlu kamu ingat, hilangnya sebagian besar pencoba baru adalah hal yang biasa pada aplikasi gratis. Memasang dan meninggalkan tidak memakan biaya apa pun. Jadi angka kecil itu belum menjadi vonis. Ia undangan untuk melihat lebih dekat.') },
+          'Perlu kamu ingat, hilangnya sebagian besar pencoba baru adalah hal yang biasa pada aplikasi gratis. Memasang dan meninggalkan tidak memakan biaya apa pun. Jadi angka kecil itu belum menjadi vonis. Ia undangan untuk melihat lebih dekat.') +
+        p('Orang yang tidak kembali pun beragam. Ada yang memasang karena ikut-ikutan, ada yang ternyata sudah lancar, ada yang tersandung di layar kedua. Satu kata “pergi” memuat semuanya, dan kamu baru bisa memilahnya setelah bertanya.') },
       { id: 'jebakan', title: 'Salah hitung yang sering terjadi', body:
         p('Kecurigaanmu pada laporan ada gunanya, asal dipakai dengan benar. Empat hal ini memang sering keliru:') +
         ul(b('Rombongannya belum genap waktunya.') + ' Orang yang mulai kemarin tidak mungkin sudah kembali pada hari kelima.',
@@ -74,7 +77,8 @@ export const points: Point[] = [
       { id: 'kabar', title: 'Cara mengabari rekanmu', body:
         p('Pesan yang dikirim saat kaget biasanya berisi angka dan emotikon menangis. Rekanmu akan ikut kaget tanpa tahu harus berbuat apa. Coba bentuk seperti ini:') +
         quote('“Aku baru lihat laporan per orang. Dari 100 pengguna pertama, 11 kembali di hari kelima. Paling banyak berhenti setelah kartu ke-20. Aku belum tahu ini buruk atau tidak. Besok aku mau menghubungi lima orang yang berhenti di sana. Kamu bisa bantu dua?”') +
-        p('Pesan itu memuat kejadian, batas pengetahuanmu, dan satu ajakan. Ia juga menahan rekanmu dari mulai merombak halaman depan malam itu juga.') },
+        p('Pesan itu memuat kejadian, batas pengetahuanmu, dan satu ajakan. Ia juga menahan rekanmu dari mulai merombak halaman depan malam itu juga.') +
+        p('Simpan juga pesan itu di catatan proyek. Beberapa pekan lagi, saat angkanya sudah bergerak, kamu akan ingin tahu persis apa yang kamu ketahui malam ini dan apa yang waktu itu masih berupa tebakan.') },
       { id: 'tidur', title: 'Yang boleh menunggu sampai pagi', body:
         p('Mengubah harga, menghapus fitur, dan menyalahkan promosi bisa menunggu. Tidak ada orang yang kembali lebih cepat karena kamu memutuskannya pukul sebelas malam.',
           'Pengecualiannya satu: kalau hampir semua orang berhenti pada titik yang sama persis, coba buka titik itu sekarang. Layar yang menutup sendiri pada kartu ke-20 adalah kerusakan, dan kerusakan layak dibetulkan segera. Selebihnya, sebelas orang tadi mungkin baru saja menyelesaikan hafalan malam ini. Tutup laptopmu dengan mengingat mereka juga.') },
@@ -90,7 +94,8 @@ export const points: Point[] = [
       { id: 'prinsip', title: 'Persediaan dan aliran', body:
         p('Ada dua jenis angka yang sering tertukar. Persediaan menunjukkan berapa banyak yang ada pada satu saat: air di bak, uang di rekening, pengguna aktif pekan ini. Aliran menunjukkan berapa yang masuk dan keluar dalam satu rentang waktu.',
           'Prinsipnya begini: ' + b('persediaan yang naik hanya membuktikan bahwa yang masuk lebih banyak daripada yang keluar.') + ' Ia tidak berkata apa-apa tentang seberapa besar yang keluar.',
-          'Jadi pengguna aktif bisa bertambah setiap pekan sementara sebagian besar orang meninggalkanmu. Kedua hal itu tidak bertentangan. Mereka hanya diukur pada pipa yang berbeda.') },
+          'Jadi pengguna aktif bisa bertambah setiap pekan sementara sebagian besar orang meninggalkanmu. Kedua hal itu tidak bertentangan. Mereka hanya diukur pada pipa yang berbeda.') +
+        p('Kesalahan yang sama bisa menimpa tabungan. Saldo yang bertambah setiap bulan terasa aman, sampai suatu hari bonus berhenti datang dan kamu baru sadar pengeluaran rutinmu lebih besar daripada gaji. Bonusnya menutupi kenyataan itu dengan sangat rapi.') },
       { id: 'hitung', title: 'Hitungan kecil yang menjelaskannya', body:
         p('Ambil contoh aplikasi penyewaan alat kemah. Misalkan setiap pekan ada orang baru, dan dari semua yang aktif pekan ini hanya 20 persen yang masih aktif pekan berikutnya. Angka ini dikarang supaya mudah dihitung.') +
         table(['Pekan', 'Orang baru', 'Tersisa dari lalu', 'Aktif'],
@@ -112,7 +117,8 @@ export const points: Point[] = [
       { id: 'domain', title: 'Contoh dari tempat kursus', body:
         p('Tempat kursus menjahit menerima dua puluh murid baru setiap bulan. Kelasnya selalu penuh, dan pemiliknya berencana menyewa ruko sebelah. Lalu pengajarnya menyebut satu hal kecil: hampir tidak ada murid yang lanjut ke tingkat dua.',
           'Kelas yang penuh ternyata berisi wajah yang terus berganti. Kalau ruko sebelah jadi disewa, tempat kursus itu harus mencari empat puluh murid baru setiap bulan dari kota yang sama. Cepat atau lambat orang yang belum pernah mencoba akan habis.',
-          'Pemilik yang jeli akan mengambil daftar murid bulan Maret dan bertanya ke mana mereka sekarang. Sebagian mungkin sudah bisa membuat kemeja dan memang selesai. Sebagian lain mungkin berhenti karena tingkat dua hanya ada pada pagi hari kerja.') },
+          'Pemilik yang jeli akan mengambil daftar murid bulan Maret dan bertanya ke mana mereka sekarang. Sebagian mungkin sudah bisa membuat kemeja dan memang selesai. Sebagian lain mungkin berhenti karena tingkat dua hanya ada pada pagi hari kerja.') +
+        p('Pertanyaannya jadi berbeda untuk tiap kelompok. Yang sudah selesai bisa diajak memberi testimoni. Yang terhalang jadwal bisa ditawari kelas malam. Dari angka kelas yang penuh, kedua peluang itu tidak kelihatan.') },
       { id: 'retak', title: 'Di mana prinsip ini retak', body:
         p('Contoh kursus tadi menunjukkan batas pertamanya. Orang yang pergi karena sudah selesai adalah keberhasilan. Aplikasi persiapan ujian SIM seharusnya ditinggalkan setelah pemakainya lulus. Memaksa mereka bertahan malah aneh.',
           'Batas kedua ada pada tahap paling awal. Dengan tiga puluh pengguna, satu keluarga yang berlibur bisa mengubah kesimpulan. Percakapan langsung lebih bisa dipegang.',
@@ -141,7 +147,8 @@ export const points: Point[] = [
           ['Servis motor', 'Tiap beberapa bulan', 'Servis berikutnya tepat waktu'],
           ['Imunisasi anak', 'Mengikuti jadwalnya', 'Tidak ada yang terlewat'],
           ['Lapor pajak', 'Setahun sekali', 'Selesai tanpa bantuan, tahun depan dipakai lagi']) +
-        p('Baris terakhir menarik. Orang yang menyelesaikan laporan pajak dalam lima belas menit lalu tidak membuka aplikasinya selama sebelas bulan adalah pengguna yang puas. Dalam laporan harian, ia tampak seperti orang yang hilang.') },
+        p('Baris terakhir menarik. Orang yang menyelesaikan laporan pajak dalam lima belas menit lalu tidak membuka aplikasinya selama sebelas bulan adalah pengguna yang puas. Dalam laporan harian, ia tampak seperti orang yang hilang.') +
+        p('Irama juga bisa berbeda di dalam satu aplikasi. Kasir membuka aplikasi toko sepanjang hari, sedangkan pemiliknya cukup melihat ringkasan setiap Senin. Kalau keduanya dihitung bersama, pemilik yang disiplin tampak seperti pengguna yang malas.') },
       { id: 'harga', title: 'Harga memakai ukuran yang salah', body:
         p('Begitu ukuran harian dipasang untuk kebutuhan berkala, semua orang tampak pergi. Tim mulai cemas, dan kecemasan itu mencari jalan keluar. Yang paling murah adalah notifikasi.') +
         receipt('Struk notifikasi yang tidak dibutuhkan', 'Tidak ada yang tercatat di laporan harian. Justru angkanya sempat naik.', 'Orang yang tidak bisa dihubungi lagi',
@@ -157,7 +164,8 @@ export const points: Point[] = [
           'Aplikasi berirama panjang memang membuatmu menunggu lama sebelum tahu hasilnya. Sambil menunggu, cari tanda yang datang lebih awal. Pada aplikasi servis motor, tandanya bisa berupa orang yang mengisi angka kilometer dan menyalakan pengingat. Ia sudah menitipkan jadwalnya kepadamu. ' + b('Kepercayaan seperti itu layak dihitung') + '.') },
       { id: 'alasan', title: 'Jangan jadikan irama sebagai alasan', body:
         p('Kalimat “memang jarang dipakai kok” juga bisa menjadi tempat bersembunyi. Kalau aplikasi belanja sayurmu ditinggalkan setelah satu pesanan, menyebut iramanya bulanan tidak akan menolong. Orang tetap makan sayur. Mereka hanya membelinya di tempat lain.',
-          'Cara membedakannya: periksa apakah kebutuhannya terjadi tanpa kamu. Kalau orang menyervis motornya bulan lalu di bengkel yang tidak terhubung denganmu, irama mereka baik-baik saja. Kamulah yang tidak diingat.') },
+          'Cara membedakannya: periksa apakah kebutuhannya terjadi tanpa kamu. Kalau orang menyervis motornya bulan lalu di bengkel yang tidak terhubung denganmu, irama mereka baik-baik saja. Kamulah yang tidak diingat.') +
+        p('Tanda lainnya ada pada cara orang kembali. Orang yang datang lagi setelah tiga bulan dan langsung menyelesaikan urusannya sedang menunjukkan irama. Orang yang datang lagi hanya untuk mencari tombol hapus akun sedang menunjukkan hal lain.') },
       { id: 'benar', title: 'Kapan mitos ini benar', body:
         p('Untuk kebutuhan yang memang terjadi setiap hari, ukuran harian tepat dan perlu. Aplikasi absensi karyawan, catatan gula darah, atau kunci pintu kos akan kehilangan gunanya kalau dibuka tiga hari sekali. Di sana, satu hari yang terlewat adalah kabar penting.',
           'Ujian akhirnya bisa kamu pakai untuk notifikasi apa pun yang akan dikirim. Bayangkan penerimanya sedang menyetrika. Apakah ia akan bersyukur berhenti sebentar untuk membaca pesan itu? Pengingat servis yang tepat waktu lolos dengan mudah. Pesan rindu dari sebuah aplikasi bengkel kemungkinan besar tidak.') },
@@ -216,7 +224,8 @@ group by 1 order by 1;`) +
           'Baris terbawah sengaja ditulis “tunggu”. Orang yang mulai pada hari terakhir pekan itu butuh tujuh hari lagi sebelum bisa dinilai. Menghitungnya terlalu cepat membuat pekan terbaru selalu tampak paling buruk, dan kepanikan karena hal itu lebih sering terjadi daripada yang diakui orang.') },
       { id: 'baca', title: 'Langkah 5: baca dengan hati-hati', body:
         p('Kenaikan dari 16 ke 22 persen terlihat menjanjikan. Pada rombongan sebesar ini, sebagian dari kenaikan itu masih mungkin berasal dari kebetulan. Tunggu satu atau dua baris lagi sebelum merayakan.',
-          'Jangan mengganti arti “kembali” di tengah jalan. Kalau memang harus, misalnya dari membuka menjadi memesan, hitung ulang semua baris lama dengan aturan baru. Tabel yang memakai dua aturan akan bercerita tentang perubahan yang tidak pernah terjadi.') },
+          'Jangan mengganti arti “kembali” di tengah jalan. Kalau memang harus, misalnya dari membuka menjadi memesan, hitung ulang semua baris lama dengan aturan baru. Tabel yang memakai dua aturan akan bercerita tentang perubahan yang tidak pernah terjadi.') +
+        p('Tabel ini juga tidak menunjukkan sebab. Pilihan jam di layar depan mungkin menolong, mungkin juga pekan itu banyak pelanggan lama tukang cukur yang baru memasang aplikasinya. Tulis kedua kemungkinan itu di bawah tabel, lalu tanyakan kepada beberapa orang yang kembali.') },
       { id: 'periksa', title: 'Daftar periksa', body:
         checks('Sebelum tabelnya dibagikan',
           'Arti mulai, kembali, dan hari tertulis di atas tabel',
@@ -238,7 +247,8 @@ group by 1 order by 1;`) +
       { id: 'pilih', title: 'Pilih satu ikon', body:
         p('Pilih aplikasi yang pernah membuatmu berharap. Mungkin pencatat keuangan yang dipasang setelah gajian, aplikasi olahraga pada awal tahun, pelacak tidur, atau aplikasi merajut yang direkomendasikan sepupu. Lewati aplikasi yang kamu pasang karena terpaksa.',
           'Kalau sudah dihapus, tidak apa-apa. Riwayat pemasangan di toko aplikasi biasanya masih menyimpannya. Melihat daftarnya saja sudah seperti membuka buku harian yang isinya niat-niat baik.',
-          'Tulis namanya, lalu lengkapi satu kalimat: “Waktu memasangnya, aku ingin menjadi orang yang ___.” Bagian kosong itu lebih penting daripada daftar fiturnya.') },
+          'Tulis namanya, lalu lengkapi satu kalimat: “Waktu memasangnya, aku ingin menjadi orang yang ___.” Bagian kosong itu lebih penting daripada daftar fiturnya.') +
+        p('Kalimat itu menunjukkan janji yang kamu dengar dari aplikasinya.') },
       { id: 'jejak', title: 'Susun ulang hari-harinya', body:
         p('Sekarang ingat perjalanannya. Kebanyakan perpisahan dengan aplikasi tidak punya adegan penutup. Kamu tidak pernah memutuskan berhenti. Kamu hanya tidak membukanya pada suatu malam, lalu malam berikutnya terasa lebih mudah.') +
         story('Kisah pencatat keuangan', 'Contoh perjalanan yang umum. Bandingkan dengan milikmu.',
@@ -246,7 +256,8 @@ group by 1 order by 1;`) +
           { at: 'Hari 3', title: 'Mulai menumpuk', text: 'Tiga belanja belum dicatat. Janji pada diri sendiri: nanti malam.' },
           { at: 'Hari 5', title: 'Datanya bolong', text: 'Saldo di aplikasi tidak cocok lagi dengan dompet.', mood: 'down' },
           { at: 'Hari 9', title: 'Pengingat berbunyi', text: 'Digeser tanpa dibaca, dengan sedikit rasa bersalah.', mood: 'down', tag: 'terakhir terlihat' }) +
-        p('Di hari keberapa jejakmu putus? Lalu mundur satu langkah: apa yang terjadi tepat sebelumnya? Sebab yang sebenarnya sering berada di sana, pada hari ketika kamu masih membukanya.') },
+        p('Di hari keberapa jejakmu putus? Lalu mundur satu langkah: apa yang terjadi tepat sebelumnya? Sebab yang sebenarnya sering berada di sana, pada hari ketika kamu masih membukanya.') +
+        p('Kalau ingatanmu berhenti di “pokoknya malas”, tarik sedikit lagi. Malas terhadap bagian yang mana? Membuka aplikasinya, mengetik angkanya, atau melihat hasil yang tidak enak dibaca? Ketiganya memerlukan perbaikan yang berbeda.') },
       { id: 'sebab', title: 'Sebab mana yang paling dekat?', body:
         p('Baca lima kemungkinan ini dan pilih yang paling mendekati. Boleh lebih dari satu.') +
         ul(b('Tidak langsung menolong.') + ' Kamu harus mengisi banyak hal sebelum mendapat sesuatu. Pembuatnya meminta terlalu awal.',
@@ -254,7 +265,8 @@ group by 1 order by 1;`) +
           b('Menambah satu tugas.') + ' Ia tidak menempel pada kebiasaan yang sudah ada, jadi harus diingat sendiri.',
           b('Kebutuhannya selesai.') + ' Kamu sudah mendapat yang dicari. Ini perpisahan yang baik.',
           b('Kamu yang berubah.') + ' Niatnya milik suasana awal tahun. Tidak ada tombol yang bisa menahannya.') +
-        p('Perhatikan bahwa dua sebab terakhir berada di luar jangkauan pembuatnya. Tiga yang pertama bisa diperbaiki, asal ia tahu. Masalahnya, dari laporannya kelima sebab itu terlihat persis sama.') },
+        p('Perhatikan bahwa dua sebab terakhir berada di luar jangkauan pembuatnya. Tiga yang pertama bisa diperbaiki, asal ia tahu. Masalahnya, dari laporannya kelima sebab itu terlihat persis sama.') +
+        p('Coba ingat juga apa yang kamu pakai sebagai pengganti. Buku kecil di dapur, catatan di aplikasi pesan, atau tidak ada sama sekali. Pengganti yang lebih sederhana sering menunjukkan bagian mana yang sebenarnya kamu butuhkan sejak awal.') },
       { id: 'jujur', title: 'Kalau pembuatnya bertanya', body:
         p('Bayangkan besok ada pesan masuk: “Halo, kami lihat kamu berhenti di hari kesembilan. Boleh tahu kenapa?” Apa yang akan kamu balas?',
           'Banyak orang akan menulis “lagi sibuk saja, aplikasinya bagus kok”. Kalimat itu sopan, hemat tenaga, dan tidak menyakiti siapa pun. Ia juga tidak menolong sedikit pun.',

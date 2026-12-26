@@ -38,6 +38,9 @@ export const points: Point[] = [
         pre('Bu, aplikasinya jangan dihapus dulu, ya. Ada kemungkinan\ncatatan timbang tadi masih tersimpan di HP.\n\nUntuk sekarang, tulis di buku dulu supaya antrean jalan.\nNanti kalau sudah ada sinyal, saya telepon dan kita lihat\nbersama apakah catatannya sudah terkirim.') +
         p('Pesan itu menghentikan kerugian dan membiarkan posyandu berjalan. Kamu pun masih memegang keadaan yang rusak untuk diperiksa. Setelah catatan terkirim atau tersalin, barulah langkah yang lebih keras boleh dicoba satu per satu.',
           'Pekerjaan berikutnya ada di pihakmu. Aplikasi yang menyimpan data belum terkirim sebaiknya memperlihatkannya dengan jelas, misalnya “20 catatan menunggu dikirim”. Tanpa keterangan itu, pengguna tidak tahu apa yang ia pertaruhkan ketika menghapus aplikasi, dan kamu pun hanya menebak.') },
+      { id: 'kebiasaan', title: 'Mengapa saran ini menular', body:
+        p('Saran memasang ulang mudah menyebar karena keberhasilannya terlihat dan kegagalannya tidak. Kader yang aplikasinya sembuh akan bercerita di grup, lalu semua orang mencobanya pada setiap gangguan kecil. Kader yang kehilangan catatan mungkin menganggap dirinya yang salah menekan.',
+          'Karena itu, perhatikan juga saran yang beredar di antara pengguna, terutama yang tidak datang darimu. Kalau panduan resmi atau obrolan grup memuat “hapus lalu pasang lagi”, sertakan peringatan tentang data yang belum terkirim. Satu kalimat di tempat yang tepat dapat mencegah kehilangan yang tidak akan pernah dilaporkan kepadamu.') },
       { id: 'pantas', title: 'Kapan saran ini memang tepat', body:
         p('Kamu boleh menyarankannya dengan tenang ketika tiga hal terpenuhi: tidak ada data yang hanya hidup di HP, buktinya sudah kamu simpan, dan kamu punya alasan yang bisa diucapkan. “Pemasangannya rusak karena unduhan terputus” adalah alasan. “Siapa tahu sembuh” masih berupa harapan.',
           'Kalau kemudian masalahnya hilang, jangan langsung tutup laporannya. Catat versi sebelum dan sesudah, serta apa saja yang ikut berubah. Kamu belum menemukan sebabnya. Kamu baru tahu di ruangan mana sebab itu dulu berada.') },
@@ -75,6 +78,9 @@ export const points: Point[] = [
         p('Ada godaan untuk mengaburkan apa yang terjadi: “Sepertinya ada kendala penyimpanan di HP Mas.” Jangan. Kurir itu menuruti saranmu, dan ia berhak tahu bahwa kehilangan ini tidak datang dari kecerobohannya.') +
         pre('Mas, saya keliru. Saya menyarankan hapus aplikasi tanpa\nmemastikan fotonya sudah terkirim. Kemungkinan [jumlah]\nbukti antar hari ini ikut terhapus.\n\nIni kesalahan saya. Saya sudah memberi tahu [atasan]\nsupaya paketnya tetap dihitung. Yang saya perlukan hanya\ndaftar alamat yang Mas ingat, seadanya saja.') +
         p('Kalimat tentang atasan itu penting. Bagi kurir, foto yang hilang bisa berarti paket dianggap tidak sampai. Kamu yang tahu penyebabnya, jadi kamu yang harus menjelaskannya kepada orang yang memutuskan upah atau sanksi.') },
+      { id: 'jumlah', title: 'Hitung kerugiannya sebelum menenangkan diri', body:
+        p('Setelah pesan jujur itu terkirim, godaan berikutnya adalah menganggap semuanya selesai. Cari dulu angkanya. Berapa paket yang seharusnya diantar hari itu? Berapa bukti yang sudah ada di server? Selisihnya adalah daftar yang harus dipulihkan, dan sekarang bentuknya jelas.',
+          'Bagi daftar itu menjadi tiga: yang bisa ditemukan di tempat lain, yang bisa dibuat ulang dengan persetujuan atasan, dan yang memang hilang. Kelompok ketiga perlu catatan tertulis supaya kurir tidak ditanya lagi pada akhir bulan. Simpan catatan itu di tempat yang bisa dibuka bagian upah, jangan hanya di obrolan pribadi kalian berdua.') },
       { id: 'cegah', title: 'Tanda yang bisa menahanmu lain kali', body:
         p('Sebelum saran seperti ini terkirim, biasanya ada tanda yang sempat terlihat. Pelapor bekerja di tempat bersinyal buruk. Aplikasinya bisa dipakai tanpa jaringan. Ada ikon awan atau tulisan “menunggu” di gambarnya. Pelapor menghasilkan data, seperti foto, catatan, dan tanda tangan, tidak sekadar membacanya.') +
         story('Setelah keadaan tenang', 'Mulai pada hari yang sama, selagi masih terasa.',
@@ -163,6 +169,10 @@ export const points: Point[] = [
           ['Kabari kalau masih', 'Aku yang akan mengabari']) +
         p('Untuk kasus dompet digital, ada pengamatan yang jauh lebih murah. Kamu bisa memeriksa server: apakah riwayat akunnya ada? Kalau ada, minta ia membuka halaman itu lewat jaringan lain. Kedua langkah itu tidak menghapus apa pun, dan masing-masing mempersempit dugaan.',
           'Kalau akhirnya memang perlu memasang ulang, sebutkan biayanya dengan terang: “Setelah ini Ibu harus masuk lagi, jadi siapkan PIN dan pastikan nomor yang terdaftar masih aktif. Lebih baik dikerjakan setelah toko tutup.” Pengguna yang tahu harganya bisa memilih waktunya sendiri.') },
+      { id: 'tebus', title: 'Kalau orangnya sudah terlanjur membayar', body:
+        p('Kadang kamu baru menyadari biayanya setelah saran itu dijalankan. Penjual kue tadi sudah kehilangan sesinya dan sedang menunggu verifikasi. Mengatakan “seharusnya bisa” tidak mengembalikan apa pun.',
+          'Yang menolong adalah mengambil alih sisa pekerjaannya. Cari tahu siapa yang bisa mempercepat verifikasi, hubungi mereka sendiri, dan jangan menyuruh ia mengantre di jalur bantuan biasa. Tanyakan pula apakah ia punya cara lain menerima pembayaran sampai besok.',
+          'Lalu tulis di panduan bantuan apa yang terjadi. Orang berikutnya yang hendak memberi saran serupa akan melihat harganya sebelum pelanggan yang membayarnya.') },
       { id: 'benar', title: 'Kapan mitos ini nyaris benar', body:
         p('Biayanya memang bisa mendekati nol. Aplikasi baca berita tanpa akun, misalnya. Tidak ada yang perlu diingat dan tidak ada data yang menunggu. Kalau orangnya sedang memakai Wi-Fi dan punya waktu luang, memasang ulang adalah saran yang wajar.',
           'Ada juga keadaan ketika biayanya nyata tetapi layak. Pemasangan yang rusak sampai aplikasi tidak bisa dibuka sama sekali mungkin tidak menyisakan pilihan lain. Begitu pula bila kamu sudah yakin data lokalnya cacat dan salinannya aman di server.',
@@ -207,6 +217,7 @@ export const points: Point[] = [
           'Aku tahu apa yang ingin kubuktikan') },
       { id: 'pangkas', title: 'Memendekkan tangganya', body:
         p('Kamu tidak harus selalu memanjat dari bawah. Kalau aplikasi tidak bisa dibuka sama sekali, muat ulang tidak mungkin dilakukan. Kalau gejalanya cocok dengan bug yang sudah diperbaiki, minta saja pengguna memperbarui aplikasinya.',
+          'Kamu juga boleh turun tangga. Kalau di tengah jalan muncul keterangan baru, misalnya pegawai lain mengalami hal yang sama, hentikan langkah di HP itu. Dua orang dengan gejala serupa lebih mungkin punya sebab bersama di server atau di versi aplikasinya.',
           'Yang tidak boleh dipangkas hanya gerbangnya. Dalam keadaan apa pun, pertanyaan tentang data yang belum terkirim selalu diajukan sebelum ada yang dihapus.',
           'Simpan tangga ini sebagai balasan siap pakai, dan sesuaikan nama menunya dengan aplikasimu. Setelah beberapa kali terpakai, perhatikan anak tangga mana yang paling sering menyembuhkan. Di situlah kodemu meminta diperbaiki, supaya lain kali tidak ada yang perlu naik tangga.') },
     ],
@@ -247,6 +258,10 @@ export const points: Point[] = [
           { name: 'Berisiko', state: 'loading', text: 'Masih mengirim', button: 'Tunggu' },
           { name: 'Merugikan', state: 'error', text: 'Belum disimpan', button: 'Jangan dulu' }) +
         p('Kalau kamu tidak ingat kejadian semacam itu, ada dua kemungkinan. Saranmu memang aman, atau orang yang dirugikan tidak pernah memberi tahu. Tanyakan kepada rekan yang paling sering berhadapan dengan pengguna. Bisa jadi ia punya versi ceritanya sendiri.') },
+      { id: 'luar', title: 'Tanyakan pada orang yang menerima saranmu', body:
+        p('Sampai di sini semua jawaban datang dari kepalamu. Sekarang minta satu sudut pandang lain. Pilih orang yang pernah menuruti saranmu, lalu tanyakan dengan ringan: “Waktu itu, setelah saya suruh matikan komputer, apa yang kamu kerjakan?”',
+          'Biarkan ia bercerita urut. Mungkin ia harus meminta kata sandi kepada rekan, menunggu pembaruan sistem selesai, atau mengetik ulang surat. Mungkin juga ia tidak pernah melakukannya dan hanya menjawab “sudah”, karena tidak sempat.',
+          'Kemungkinan terakhir itu penting. Kalau sebagian orang menjawab “sudah” tanpa mengerjakan, kesimpulan yang kamu tarik dari jawaban mereka selama ini berdiri di atas percobaan yang tidak pernah terjadi.') },
       { id: 'ubah', title: 'Beri pasangan pada kalimat lamamu', body:
         p('Membuang kebiasaan dengan tekad jarang bertahan lama. Lebih mudah menempelkan pertanyaan kecil di depannya, sehingga keduanya selalu keluar bersama:') +
         ul('“Matikan dulu komputernya” didahului “Ada berkas yang belum disimpan?”',

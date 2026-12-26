@@ -73,6 +73,10 @@ export const points: Point[] = [
           { at: 'Menit 9', title: 'Janji kabar', text: 'Sebut kapan kamu kembali memberi berita.', mood: 'up' }) +
         p('Menit keempat sering dilompati karena terasa bukan urusan programmer. Padahal jalan sementara membeli waktu untuk semua orang. Pengemudi bisa pulang tanpa cemas, dan kamu bisa menyelidiki dengan kepala dingin.',
           'Pada menit keenam, jangan mencari jawaban lengkap. Kamu hanya ingin tahu satu hal: apakah ketukan tombol dari akun itu pernah tiba di server? Kalau pernah dan ditolak, alasan penolakannya mungkin sudah tercatat. Kalau tidak pernah tiba, pencarianmu pindah ke HP atau jaringannya.') },
+      { id: 'jebakan', title: 'Tiga hal yang sebaiknya kamu tahan', body:
+        p('Pertama, tahan keinginan menanyakan mengapa ia baru melapor sekarang. Jawabannya mungkin menarik, tetapi pertanyaannya terdengar seperti teguran. Kalau kamu perlu tahu kapan gejalanya mulai, tanyakan tanggalnya saja.',
+          'Kedua, tahan dorongan untuk langsung membuka kode. Selama dua jam berikutnya kamu bisa tenggelam di sana, sementara pengemudi itu berangkat lagi besok pagi tanpa tahu harus mencatat antaran di mana. Jalan sementara selesai dulu, baru kodenya.',
+          'Ketiga, tahan janji yang belum bisa kamu pegang. “Malam ini pasti beres” terasa menenangkan ketika diketik, lalu menjadi laporan kedua ketika meleset. Orang yang sudah menunggu tiga hari lebih membutuhkan kabar yang bisa dipercaya daripada kabar yang menyenangkan.') },
       { id: 'pesan', title: 'Pesan yang bisa langsung kamu kirim', body:
         pre('Maaf, Pak, tiga hari itu lama. Saya tangani malam ini.\n\nSupaya antaran Bapak tetap terhitung, tolong kirim daftar\nnomor paket tiga hari ini ke admin. Saya sudah kabari admin.\n\nSaya perlu satu gambar lagi: halaman yang sama, layar penuh,\njangan dipotong. Aplikasinya jangan dihapus dulu, ya.\n\nBesok jam 9 saya kabari lagi, sudah ketemu atau belum.') +
         p('Janji di kalimat terakhir sengaja menyebut “sudah ketemu atau belum”. Kamu tidak bisa menjamin bug-nya selesai besok, tetapi kamu bisa menjamin kabarnya. Tepati walaupun isinya hanya “belum, yang sudah saya singkirkan adalah ini”.',
@@ -109,6 +113,9 @@ export const points: Point[] = [
           ['di versi terbaru', 'Versi berapa yang terpasang di HP-nya?'],
           ['untuk pertama kali', 'Sudah berapa kali buku itu diperpanjang?']) +
         p('Dari empat pertanyaan itu, tiga bisa kamu jawab dari data di server tanpa mengganggu siapa pun. Misalnya kamu menemukan bahwa bukunya sudah dua kali diperpanjang, dan aturan perpustakaan membatasi dua kali. Tombolnya ternyata menolak dengan benar, hanya saja penolakannya tidak ditampilkan. Bug-nya nyata, tetapi letaknya lain dari dugaan awal.') },
+      { id: 'cukup', title: 'Berapa percobaan sampai cukup?', body:
+        p('Tidak ada angka ajaibnya. Ukuran yang lebih berguna adalah harga kalau kamu keliru. Tombol Perpanjang yang gagal membuat orang terkena denda kecil dan sedikit kesal. Tombol yang menghapus riwayat pinjaman tidak bisa dibatalkan, jadi pantas diuji dengan keadaan yang lebih beragam.',
+          'Coba pula bertanya, “Hasil apa yang akan mengubah pikiranku?” Kalau kamu yakin tombolnya aman dan percobaan berikutnya hampir pasti berhasil, percobaan itu tidak banyak gunanya. Pilih keadaan yang menurutmu paling mungkin merusaknya: buku yang sudah lewat jatuh tempo, akun dengan denda, atau dua ketukan cepat berturut-turut. Kalau tombolnya bertahan di sana, keyakinanmu punya dasar yang lebih kokoh.') },
       { id: 'batas', title: 'Di mana prinsip ini berhenti membantu', body:
         p('Kalau ditarik terlalu jauh, prinsip ini melumpuhkan. Tidak ada tim yang bisa mencoba semua gabungan perangkat, akun, dan data. Kamu tetap harus merilis sesuatu dengan bukti yang tidak lengkap.',
           'Jalan tengahnya adalah memilih percobaan yang saling jauh. Lima percobaan dengan akun yang hampir sama memberi sedikit pengetahuan baru. Tiga percobaan dengan akun baru, akun lama yang penuh riwayat, dan akun yang masa aktifnya habis memberi jauh lebih banyak, karena masing-masing menguji syarat yang berbeda.',
@@ -152,6 +159,10 @@ export const points: Point[] = [
           'Kalau tetap berhasil, cek catatan server untuk akun itu pada jam yang ia sebut.',
           'Baru setelah itu bandingkan perangkat dan versinya.') +
         p('Langkah kedua sering menyelesaikan perkara dalam hitungan menit. Kita cenderung mengulang ' + b('tujuan') + ' pelapor, misalnya “menyetor uang”, padahal yang perlu diulang adalah ketukannya.') },
+      { id: 'kata', title: 'Kata yang dipakai di dalam tiket', body:
+        p('Mitos ini hidup dari bahasa sehari-hari di dalam tim. Alasan penutupan seperti “kesalahan pengguna” tampak netral, padahal ia menutup pertanyaan sebelum dijawab. Orang yang membacanya enam bulan kemudian tidak bisa tahu apa yang diperiksa.',
+          'Coba ganti dengan catatan yang memuat kejadian. “Anggota menulis titik ribuan, kolom hanya menerima angka polos” jauh lebih berguna. Dari kalimat itu orang lain bisa menilai sendiri apakah kolomnya perlu diperbaiki. Kalau penyebabnya memang belum ditemukan, tulis “belum bisa ditiru” beserta apa saja yang sudah dicoba.',
+          'Bedanya kecil di layar, tetapi besar bagi orang yang kelak menerima laporan serupa.') },
       { id: 'kadang-benar', title: 'Saat penggunanya memang keliru', body:
         p('Tentu ada laporan yang berakhir di situ. Orang masuk memakai akun anaknya, menekan tombol di aplikasi lain yang ikonnya mirip, atau menyetor ke rekening yang sudah ditutup. Kamu tidak perlu berpura-pura setiap laporan adalah bug.',
           'Bedanya terletak pada urutan. “Pengguna keliru” layak menjadi kesimpulan setelah kamu tahu persis kekeliruannya apa. Kalau kamu belum bisa menyebutkannya dalam satu kalimat, itu masih tebakan.',
@@ -192,6 +203,10 @@ export const points: Point[] = [
         pre('Pesan     : [teks persis di layar]\nJam layar : [jam, format 12/24]\nIkon      : [sinyal, baterai, VPN]\nTulisan   : [bahasa, ukuran huruf]\nData      : [tanggal, nominal, status]\nJanggal   : [yang saling bertentangan]\nBeda dari HP-ku: [satu atau dua hal]') +
         p('Baris “Janggal” adalah inti templat ini. Kalau kosong, tidak apa-apa. Mengosongkannya setelah memeriksa berbeda dengan tidak pernah memeriksa.',
           'Hati-hati dengan isi yang pribadi. Nama lengkap, nomor identitas, kode pemesanan, dan nomor kartu tidak perlu ikut disalin ke tiket yang dibaca banyak orang. Tutup bagian itu sebelum gambarnya diunggah.') },
+      { id: 'banding', title: 'Bandingkan dengan layarmu sendiri', body:
+        p('Bacaanmu menjadi lebih tajam kalau ada pembandingnya. Buka halaman yang sama di HP-mu, ambil tangkapan layar, lalu letakkan kedua gambar berdampingan. Mata manusia jauh lebih pandai menemukan perbedaan daripada mengingat seperti apa seharusnya sebuah layar.',
+          'Pada kasus tiket kereta, gambar milikmu memperlihatkan hitung mundur di atas tombol Bayar. Di gambar penumpang, tempat itu kosong. Tanpa pembanding, ruang kosong tersebut mudah dianggap bagian dari desain.',
+          'Gunakan data yang setara. Membandingkan halaman pesanan yang masih berlaku dengan pesanan yang sudah dibatalkan hanya menghasilkan perbedaan yang tidak ada hubungannya dengan bug.') },
       { id: 'batas', title: 'Kalau gambarnya tidak cukup', body:
         p('Tangkapan layar punya batas. Ia membeku pada satu detik, jadi langkah sebelum error tidak terlihat. Banyak orang juga memotong pinggirnya supaya rapi, atau mengirim foto layar dari HP lain yang buram.',
           'Minta ulang dengan alasan, misalnya: “Boleh kirim gambar satu layar penuh, termasuk baris jam di atas? Bagian itu membantu saya.” Untuk masalah yang melibatkan urutan, minta rekaman layar pendek. Ingatkan pelapor agar tidak merekam saat mengetik PIN atau kata sandi.') +
@@ -233,6 +248,10 @@ export const points: Point[] = [
         p('Lihat kembali jawaban keempat dan kelima. Bila bukti yang mengubah pikiranmu sudah ada sejak awal, misalnya tersimpan di catatan server, berarti kamu tidak kekurangan informasi. Kamu kekurangan alasan untuk membukanya. Kebiasaan yang cocok adalah memeriksa catatan ' + b('sebelum') + ' menilai masuk akal atau tidaknya cerita.',
           'Bila buktinya baru datang setelah ada pelapor kedua, tanyakan apakah pelapor pertama pernah kamu beri cara untuk membuktikannya. Banyak orang akan dengan senang hati merekam layar kalau diminta. Mereka hanya tidak tahu bahwa rekaman berguna.',
           'Bila kamu baru percaya setelah melihat sendiri, itu manusiawi, tetapi mahal. Tidak semua pengguna bisa kamu datangi. Cobalah menetapkan syarat yang lebih ringan, misalnya: dua gambar dari hari berbeda dengan gejala sama sudah cukup untuk mulai menyelidiki.') },
+      { id: 'sekarang', title: 'Uji pada laporan yang masih terbuka', body:
+        p('Ingatan tentang laporan lama berguna, tetapi hasilnya sudah kamu ketahui. Supaya latihan ini adil, terapkan juga pada satu laporan yang belum selesai dan yang diam-diam kamu ragukan.',
+          'Tulis tingkat keyakinanmu sekarang, dari “hampir pasti keliru” sampai “hampir pasti benar”, lalu tulis satu bukti yang akan mengubahnya. Misalnya: “Kalau catatan server menunjukkan nilai itu berubah pukul dua pagi, aku percaya.” Setelah itu carilah buktinya.',
+          'Yang menarik adalah apakah kamu sanggup menyebut buktinya. Kalau tidak ada satu pun yang akan membuatmu percaya, kamu sudah memutuskan sebelum memeriksa, dan laporan itu tidak pernah mendapat kesempatan.') },
       { id: 'langkah', title: 'Satu langkah setelah ini', body:
         p('Tulis satu aturan kecil untuk dirimu sendiri, berdasarkan laporan tadi. Bentuknya “kalau… maka…”. Contohnya:') +
         ul('Kalau sebuah laporan terdengar mustahil, aku membuka catatan server untuk akun itu sebelum membalas.',
