@@ -29,7 +29,7 @@ export async function nativeShare(it: ShareItem) {
   try { await navigator.share({ title: it.title, text: it.text, url: shareUrl(it) }); } catch {}
 }
 
-export function targets(it: ShareItem) {
+export function linkTargets(it: ShareItem) {
   const url = shareUrl(it), u = encodeURIComponent(url), t = encodeURIComponent(it.title);
   const msg = encodeURIComponent(`${it.title}\n${url}`);
   return [
@@ -51,71 +51,27 @@ export async function copy(text: string) {
 }
 
 // ── branded posting ──
-export type Platform = 'linkedin' | 'igstory' | 'fbpost' | 'fbstory' | 'fbreels' | 'tiktok' | 'threads' | 'x';
-export const platforms: { id: Platform; label: string; format: 'story' | 'post' | 'card' | 'video'; limit?: number }[] = [
-  { id: 'linkedin', label: 'LinkedIn', format: 'card', limit: 3000 },
-  { id: 'igstory', label: 'IG Story', format: 'story' },
-  { id: 'fbpost', label: 'FB Post', format: 'post' },
-  { id: 'fbstory', label: 'FB Story', format: 'story' },
-  { id: 'fbreels', label: 'FB Reels', format: 'video' },
-  { id: 'tiktok', label: 'TikTok', format: 'video', limit: 2200 },
-  { id: 'threads', label: 'Threads', format: 'card', limit: 500 },
-  { id: 'x', label: 'X', format: 'card', limit: 280 }
+// The studio asks where and what; which editor opens (feed, reel, story) is chosen in the app itself.
+export type Target = 'linkedin' | 'instagram' | 'facebook' | 'tiktok' | 'youtube' | 'threads' | 'x';
+export type Kind = 'video' | 'gambar' | 'teks';
+/** `kinds`: what the target can take from outside, best first. */
+export const targets: { id: Target; label: string; kinds: Kind[]; limit?: number }[] = [
+  { id: 'linkedin', label: 'LinkedIn', kinds: ['gambar', 'video', 'teks'], limit: 3000 },
+  { id: 'instagram', label: 'Instagram', kinds: ['gambar', 'video'], limit: 2200 },
+  { id: 'facebook', label: 'Facebook', kinds: ['gambar', 'video', 'teks'] },
+  { id: 'tiktok', label: 'TikTok', kinds: ['video', 'gambar'], limit: 2200 },
+  { id: 'youtube', label: 'YouTube Shorts', kinds: ['video'], limit: 100 }, // the title: the one field Shorts requires
+  { id: 'threads', label: 'Threads', kinds: ['teks', 'gambar', 'video'], limit: 500 },
+  { id: 'x', label: 'X', kinds: ['teks', 'gambar', 'video'], limit: 280 }
 ];
+export const KINDS: { id: Kind; label: string }[] = [{ id: 'video', label: 'Video' }, { id: 'gambar', label: 'Gambar' }, { id: 'teks', label: 'Teks' }];
 
 const hashtag = (t: string) => '#' + t.split(/[-\s]+/).filter(Boolean).map((w) => w[0].toUpperCase() + w.slice(1)).join('');
 export const hashtags = (it: ShareItem, n: number) => [...new Set([...(it.tags ?? []).slice(0, n).map(hashtag), '#CodingSkuy'])].join(' ');
 
-/** A starting caption per platform; the reader edits it before posting. */
-export function caption(it: ShareItem, p: Platform) {
-  const url = shareUrl(it);
-  if (p === 'fbpost' || p === 'fbreels' || p === 'tiktok') {
-    const head = it.quote ? `“${it.quote}”\n\nDari "${it.title}"` : it.block ? `${it.blockTitle || it.title}\n\nDari "${it.title}"` : `${it.title}\n\n${it.text}`;
-    // links in a TikTok caption can't be tapped: give an address short enough to type
-    const more = p === 'tiktok' ? `Selengkapnya di ${location.host}` : `Selengkapnya: ${url}`;
-    return `${head}\n\n${more}\n\n${hashtags(it, 3)}`;
-  }
-  if (it.block) {
-    const t = it.blockTitle || it.title;
-    // code in an image can't be copied: point to the article, where it can
-    const from = it.blockKind === 'code' ? `Kode lengkapnya, siap di-copy, ada di artikel "${it.title}"` : `Dari artikel "${it.title}"`;
-    if (p === 'linkedin') return `${t}\n\n${from}:\n${url}\n\n${hashtags(it, 3)} #khoirlabs`;
-    if (p === 'threads') return `${t}\n\n${from}\n${url}`;
-    if (p === 'x') return `${t}\n\n${it.blockKind === 'code' ? 'Kode lengkap: ' : ''}${url}\n${hashtags(it, 1)}`;
-    return url;
-  }
-  if (it.quote) {
-    const q = `“${it.quote}”`;
-    if (p === 'linkedin') return `${q}\n\nDari artikel "${it.title}":\n${url}\n\n${hashtags(it, 3)} #khoirlabs`;
-    if (p === 'threads') return `${q}\n\nDari "${it.title}"\n${url}`;
-    if (p === 'x') {
-      const tail = `\n\n${url}`;
-      const room = 280 - xLength(tail);
-      return (xLength(q) <= room ? q : [...q].slice(0, room - 2).join('').replace(/\s+\S*$/, '') + '…”') + tail;
-    }
-    return url;
-  }
-  if (p === 'linkedin') return `${it.title}\n\n${it.text}\n\nSelengkapnya di khoirlabs:\n${url}\n\n${hashtags(it, 3)} #khoirlabs`;
-  if (p === 'threads') return `${it.title}\n\n${it.text}\n\n${url}`;
-  if (p === 'x') {
-    const tail = `\n\n${url}\n${hashtags(it, 1)}`;
-    const room = 280 - xLength(tail);
-    const head = it.title.length + 2 + it.text.length <= room ? `${it.title}\n\n${it.text}` : it.title;
-    return head + tail;
-  }
-  return url; // stories: the link goes into a link sticker
-}
-/** X counts every link as 23 characters, whatever its real length. */
-export const xLength = (s: string) => s.replace(/https?:\/\/\S+/g, 'x'.repeat(23)).length;
-
-export function postUrl(it: ShareItem, p: Platform, text: string) {
-  const t = encodeURIComponent(text);
-  if (p === 'linkedin') return `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(shareUrl(it))}`;
-  if (p === 'threads') return `https://www.threads.net/intent/post?text=${t}`;
-  if (p === 'x') return `https://twitter.com/intent/tweet?text=${t}`;
-  // these take no text or file from a link: the caption is copied and the file downloaded first
-  if (p === 'fbpost') return 'https://www.facebook.com/';
-  if (p === 'fbreels') return 'https://www.facebook.com/reels/create';
-  if (p === 'tiktok') return 'https://www.tiktok.com/upload';
-  return '';
+/** Where a post starts on the web. Threads and X take the text; the others get it from the clipboard. */
+export function composeUrl(t: Target, text: string) {
+  const q = encodeURIComponent(text);
+  return { linkedin: 'https://www.linkedin.com/feed/?shareActive=true', instagram: 'https://www.instagram.com/', facebook: 'https://www.facebook.com/',
+    tiktok: 'https://www.tiktok.com/upload', youtube: 'https://www.youtube.com/upload', threads: `https://www.threads.net/intent/post?text=${q}`, x: `https://twitter.com/intent/tweet?text=${q}` }[t];
 }

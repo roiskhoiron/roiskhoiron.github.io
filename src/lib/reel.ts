@@ -1,18 +1,31 @@
-// Turns an item into a short vertical video (FB Reels, TikTok): a hook, up to three points
-// taken from the content itself, and a closing card. `drawReel` paints any moment of it, so
+// Turns an item into a short vertical video: a hook, then the content's own points told in one
+// of several ways (REEL_STYLES), and a closing card. `drawReel` paints any moment of it, so
 // the preview and the exported file are the same drawing. The export runs in the browser.
 import { INK, sectionLabel, type Palette } from './palettes';
 import { loadDeck, loadPost, loadNote } from './content';
-import { fit, clamp, wrap, drawLines, pill, blob, drawAuthor, loadFonts, loadAvatar, display, bold, regular, type Ctx } from './poster';
+import { fit, clamp, wrap, drawLines, pill, blob, drawAuthor, loadFonts, loadAvatar, display, bold, regular, mono, monoBold, bubble, terminal, paper, type Ctx } from './poster';
 import { mp4, type Frame } from './mp4';
 import type { ShareItem } from './share';
+import type { Point } from './post-text';
 
 export const REEL_W = 1080, REEL_H = 1920, FPS = 30;
 /** What stays visible under the apps' own buttons: caption below, like/share column on the right. */
 const SAFE = { x: 80, y: 300, w: 820, h: 940 };
 const IN = 0.5; // seconds a scene takes to slide over the previous one
 
-export type Scene = { kind: 'hook' | 'point' | 'quote' | 'block' | 'end'; label: string; title: string; text?: string; bullets?: string[]; n?: number; shot?: HTMLCanvasElement; dur: number };
+export type Scene = { kind: 'hook' | 'point' | 'quote' | 'block' | 'count' | 'word' | 'chat' | 'term' | 'end'; label: string; title: string; text?: string; bullets?: string[]; n?: number; shot?: HTMLCanvasElement; dur: number };
+export type ReelStyle = 'poin' | 'hitung' | 'kata' | 'obrolan' | 'terminal';
+const STYLES: { id: ReelStyle; label: string }[] = [
+  { id: 'poin', label: 'Poin' },
+  { id: 'hitung', label: 'Hitung mundur' },
+  { id: 'kata', label: 'Kata demi kata' },
+  { id: 'obrolan', label: 'Obrolan' },
+  { id: 'terminal', label: 'Terminal' }
+];
+/** The ways this item can be told: a block shows itself, a quote has no points to list. */
+export const reelStyles = (it: ShareItem, points: number) => it.block ? []
+  : it.quote ? STYLES.filter((s) => s.id === 'poin' || s.id === 'kata' || s.id === 'terminal').map((s) => (s.id === 'poin' ? { ...s, label: 'Kutipan' } : s))
+  : STYLES.filter((s) => (s.id === 'hitung' ? points > 1 : s.id === 'poin' ? points > 0 : true));
 export type Reel = { scenes: Scene[]; dur: number; avatar: HTMLImageElement | null };
 
 const words = (s: string) => s.split(/\s+/).filter(Boolean).length;
@@ -26,9 +39,8 @@ function short(s: string, max = 130) {
   for (const p of parts) { if (out && (out + p).length > max) break; out += p; }
   return out.trim();
 }
-type Point = Pick<Scene, 'title' | 'text' | 'bullets'>;
 
-async function points(it: ShareItem): Promise<Point[]> {
+async function all(it: ShareItem): Promise<Point[]> {
   if (it.section === 'decks') {
     return (await loadDeck(it.slug)).filter((s) => s.layout !== 'cover' && s.layout !== 'code').map((s) => ({
       title: clean(s.title), text: s.message ? short(s.message) : '', bullets: s.message ? undefined : (s.points ?? s.cards?.map((c) => c.title) ?? s.leftPoints)?.slice(0, 3).map(clean) }));
@@ -46,18 +58,47 @@ async function points(it: ShareItem): Promise<Point[]> {
   return [];
 }
 
-export async function buildReel(it: ShareItem, shot?: HTMLCanvasElement): Promise<Reel> {
+/** Up to three points worth showing, taken from the content. */
+export const contentPoints = async (it: ShareItem) => (await all(it).catch(() => [])).filter((p) => p.title && (p.text || p.bullets?.length)).slice(0, 3);
+/** Splits text into pieces short enough for one screen of big words. */
+function beats(s: string, max = 9) {
+  const out: string[] = [];
+  for (const q of clean(s).match(/\S.*?(?:[.!?,:;]+(?=\s|$)|$)/g) ?? []) {
+    const w = q.trim().split(/\s+/).filter(Boolean), last = out[out.length - 1];
+    if (last && words(last) + w.length <= max && !/[.!?]$/.test(last)) { out[out.length - 1] = last + ' ' + w.join(' '); continue; }
+    const parts = Math.ceil(w.length / max), size = Math.ceil(w.length / parts);
+    for (let i = 0; i < w.length; i += size) out.push(w.slice(i, i + size).join(' '));
+  }
+  return out;
+}
+
+export async function buildReel(it: ShareItem, style: ReelStyle, pts: Point[], shot?: HTMLCanvasElement): Promise<Reel> {
   const label = `${sectionLabel[it.section] ?? ''}${it.tags?.[0] ? ' · #' + it.tags[0] : ''}`;
   const scenes: Scene[] = [];
-  if (it.quote) scenes.push({ kind: 'quote', label, title: `“${it.quote}”`, text: `Dari: ${it.title}`, dur: Math.max(4, Math.min(12, 1.5 + words(it.quote) * 0.32)) });
-  else if (it.block) {
+  const about = short(it.text);
+  const typed = (t: string, d = '') => Math.min(14, 2 + (t.length + d.length) / 26);
+  if (it.block) {
     const t = it.blockTitle || it.title;
     scenes.push({ kind: 'hook', label, title: t, text: t === it.title ? '' : `Dari: ${it.title}`, dur: 3 });
     if (shot) scenes.push({ kind: 'block', label, title: t, shot, dur: Math.max(6, 4 + pan(shot).travel / 230) });
+  } else if (it.quote && style !== 'kata' && style !== 'terminal') {
+    scenes.push({ kind: 'quote', label, title: `“${it.quote}”`, text: `Dari: ${it.title}`, dur: Math.max(4, Math.min(12, 1.5 + words(it.quote) * 0.32)) });
   } else {
-    scenes.push({ kind: 'hook', label, title: it.title, text: short(it.text), dur: time(it.title, short(it.text)) });
-    const pts = (await points(it).catch(() => [])).filter((p) => p.title && (p.text || p.bullets?.length)).slice(0, 3);
-    pts.forEach((p, i) => scenes.push({ kind: 'point', label, n: i + 1, ...p, dur: time(p.title, p.text, ...(p.bullets ?? [])) }));
+    scenes.push({ kind: 'hook', label, title: it.title, text: it.quote ? '' : about, dur: it.quote ? 2.5 : time(it.title, about) });
+    // without points, the description (or the quote) is the story
+    const own: Point[] = it.quote ? [{ title: it.quote }] : pts.length ? pts : it.text ? [{ title: it.title, text: about }] : [];
+    if (style === 'kata') {
+      // whole points only, as many as fit in about half a minute
+      const said: string[] = it.quote ? beats(it.quote) : [];
+      if (!it.quote) for (const p of own) { const b = [...beats(p.title), ...(p.title === p.text ? [] : beats(p.text ? short(p.text, 60) : p.bullets?.[0] ?? ''))]; if (!said.length || said.length + b.length <= 13) said.push(...b); }
+      said.forEach((t, i) => scenes.push({ kind: 'word', label, title: t, n: i, dur: 0.9 + words(t) * 0.26 }));
+    } else if (style === 'hitung') {
+      [...pts].reverse().forEach((p, i) => scenes.push({ kind: 'count', label, n: pts.length - i, title: p.title, text: p.text || p.bullets?.[0], dur: time(p.title, p.text || p.bullets?.[0]) }));
+    } else if (style === 'obrolan') {
+      own.forEach((p, i) => scenes.push({ kind: 'chat', label, n: i, title: p.title, text: p.text || p.bullets?.join(' '), dur: time(p.title, p.text, ...(p.bullets ?? [])) + 1 }));
+    } else if (style === 'terminal') {
+      own.forEach((p, i) => { const d = p.text || p.bullets?.map((q) => '- ' + q).join('\n') || ''; scenes.push({ kind: 'term', label, n: i + 1, title: p.title, text: d, dur: typed(p.title, d) }); });
+    } else own.forEach((p, i) => scenes.push({ kind: 'point', label, n: i + 1, ...p, dur: time(p.title, p.text, ...(p.bullets ?? [])) }));
   }
   scenes.push({ kind: 'end', label, title: 'Baca lengkapnya', text: it.title, dur: 3.5 });
   const [avatar] = await Promise.all([loadAvatar().catch(() => null), loadFonts()]);
@@ -96,7 +137,8 @@ function scene(ctx: Ctx, s: Scene, t: number, p: Palette, avatar: Reel['avatar']
   const { x, y, w, h } = SAFE;
   const at = IN * 0.6;
   const accents = [p.a2, p.a3, p.a1];
-  const plain = s.kind === 'point' || s.kind === 'quote' || s.kind === 'block';
+  if (s.kind === 'word') return word(ctx, s, t, p);
+  const plain = s.kind !== 'hook' && s.kind !== 'end';
   const ink = plain ? p.fg : INK;
   ctx.fillStyle = plain ? p.bg : s.kind === 'end' ? p.a2 : p.a1; ctx.fillRect(0, 0, REEL_W, REEL_H);
   const sway = Math.sin(t * 0.8) * 30;
@@ -176,6 +218,59 @@ function scene(ctx: Ctx, s: Scene, t: number, p: Palette, avatar: Reel['avatar']
     }, 90);
   }
 
+  else if (s.kind === 'count') {
+    const c = accents[(s.n! - 1) % 3], k = back((t - at) / 0.5);
+    if (t > at) {
+      ctx.save(); ctx.translate(x + w / 2, y + 230); ctx.scale(k, k); ctx.rotate(-0.05 + Math.sin(t * 2) * 0.02);
+      ctx.font = display(560); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+      ctx.fillStyle = p.fg; ctx.fillText(String(s.n), 22, 42);
+      ctx.lineWidth = 26; ctx.strokeStyle = INK; ctx.strokeText(String(s.n), 0, 20); ctx.fillStyle = c; ctx.fillText(String(s.n), 0, 20); ctx.restore();
+    }
+    const f = fit(ctx, s.title, display, w, 230, 84, 44, 1.04);
+    ctx.fillStyle = p.fg; ctx.font = display(f.size);
+    const b = lines(ctx, t, at + 0.35, f.lines, x, y + 490, f.size, 1.04) + 26;
+    if (s.text) { const d = fit(ctx, s.text, regular, w, y + h - b, 44, 34, 1.34); enter(ctx, t, at + 0.7, () => { ctx.fillStyle = p.fg; ctx.font = regular(d.size); drawLines(ctx, d.lines, x, b, d.size, 1.34); }); }
+  }
+
+  else if (s.kind === 'chat') {
+    const pop = (from: number, ox: number, oy: number, f: () => void) => { const k = back((t - from) / 0.4); if (t <= from) return; ctx.save(); ctx.translate(ox, oy); ctx.scale(k, k); ctx.translate(-ox, -oy); f(); ctx.restore(); };
+    const pd = 46, f = fit(ctx, s.title, display, w * 0.92 - pd * 2, 330, 84, 44, 1.06);
+    ctx.font = display(f.size);
+    const bw = Math.max(...f.lines.map((l) => ctx.measureText(l).width)) + pd * 2, bh = f.lines.length * f.size * 1.06 + pd * 2;
+    pop(at, x, y + bh, () => { bubble(ctx, { x, y, w: bw, h: bh }, accents[s.n! % 3], 'l'); ctx.fillStyle = INK; ctx.font = display(f.size); drawLines(ctx, f.lines, x + pd, y + pd, f.size, 1.06); });
+    if (s.text) {
+      const y1 = y + bh + 84, d = fit(ctx, s.text, regular, w * 0.86 - pd * 2, y + h - y1 - pd * 2, 48, 36, 1.36);
+      ctx.font = regular(d.size);
+      const dw = Math.max(...d.lines.map((l) => ctx.measureText(l).width)) + pd * 2, dx = x + w - dw, dh = d.lines.length * d.size * 1.36 + pd * 1.8;
+      const c = accents[(s.n! + 1) % 3], reply = at + 1.5;
+      if (t < reply) pop(at + 0.6, x + w, y1 + 110, () => {
+        bubble(ctx, { x: x + w - 210, y: y1, w: 210, h: 110 }, c, 'r'); ctx.fillStyle = INK;
+        for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.arc(x + w - 155 + i * 50, y1 + 55 - Math.max(0, Math.sin(t * 9 - i)) * 14, 13, 0, Math.PI * 2); ctx.fill(); }
+      });
+      else pop(reply, x + w, y1 + dh, () => { bubble(ctx, { x: dx, y: y1, w: dw, h: dh }, c, 'r'); ctx.fillStyle = INK; ctx.font = regular(d.size); drawLines(ctx, d.lines, dx + pd, y1 + pd * 0.9, d.size, 1.36); });
+    }
+  }
+
+  else if (s.kind === 'term') {
+    const b = terminal(ctx, { x, y, w, h: h - 20 }, p, `khoirlabs: ~/${s.label.split(' ')[0].toLowerCase()}`);
+    ctx.textBaseline = 'alphabetic'; ctx.fillStyle = p.a3; ctx.font = mono(34); ctx.fillText(`$ poin --ke ${s.n}`, b.x, b.y + 34);
+    const f = fit(ctx, s.title, monoBold, b.w, s.text ? b.h * 0.5 : b.h - 110, 74, 34, 1.14);
+    // typed at a steady pace; the layout is fixed first, so nothing jumps
+    let left = Math.floor((t - at - 0.3) * 34), cx = b.x, cy = b.y + 90, ch = f.size;
+    const type = (ls: string[], font: (n: number) => string, size: number, lh: number, y0: number, color: string) => {
+      ctx.font = font(size); ctx.fillStyle = color; ctx.textBaseline = 'alphabetic';
+      ls.forEach((l, i) => { if (left <= 0) return; const q = l.slice(0, left); left -= l.length; ctx.fillText(q, b.x, y0 + size * 0.9 + i * size * lh); cx = b.x + ctx.measureText(q).width + 8; cy = y0 + i * size * lh; ch = size; });
+      return y0 + ls.length * size * lh;
+    };
+    const y1 = type(f.lines, monoBold, f.size, 1.14, b.y + 90, p.a1) + 40;
+    if (s.text) {
+      const rows = s.text.split('\n'); let ds = 42, ls: string[] = [];
+      do { ds -= 2; ctx.font = mono(ds); ls = rows.flatMap((q) => wrap(ctx, q, b.w)); } while (ds > 28 && ls.length * ds * 1.42 > b.y + b.h - y1);
+      type(ls.slice(0, Math.floor((b.y + b.h - y1) / (ds * 1.42))), mono, ds, 1.42, y1, paper(p));
+    }
+    if (left <= 0 || Math.floor(t * 2.5) % 2 === 0) { ctx.fillStyle = p.a2; ctx.fillRect(cx, cy + ch * 0.1, ch * 0.5, ch * 0.95); }
+  }
+
   else if (s.kind === 'end') {
     enter(ctx, t, at, () => pill(ctx, x, y, 'ngoding kuy!', 40, INK, INK, p.a2, -3, w));
     const f = fit(ctx, s.title.toUpperCase(), display, w, 330, 150, 60, 0.98);
@@ -187,6 +282,30 @@ function scene(ctx: Ctx, s: Scene, t: number, p: Palette, avatar: Reel['avatar']
     enter(ctx, t, at + 0.6, () => pill(ctx, x, uy, 'roiskhoiron.github.io', 50, INK, INK, p.a2, 0, w));
     enter(ctx, t, at + 0.8, () => drawAuthor(ctx, avatar, x, uy + 150, 120, INK, 'Product Engineer'));
   }
+}
+
+/** Big words, one after another, each landing on a coloured block. */
+function word(ctx: Ctx, s: Scene, t: number, p: Palette) {
+  const { x, y, w, h } = SAFE, grounds = [p.a1, p.bg, p.a2, p.bg, p.a3, p.bg], g = grounds[s.n! % 6];
+  const onBg = g === p.bg, ink = onBg ? p.fg : INK;
+  ctx.fillStyle = g; ctx.fillRect(0, 0, REEL_W, REEL_H); dots(ctx, ink, t);
+  const f = fit(ctx, s.title, display, w, h * 0.85, 170, 60, 1.06);
+  ctx.font = display(f.size); ctx.textBaseline = 'middle';
+  const sp = ctx.measureText(' ').width, top = y + (h - f.lines.length * f.size * 1.06) / 2;
+  let i = 0;
+  const now = Math.floor((t - IN * 0.5) / 0.22);
+  f.lines.forEach((l, row) => {
+    let cx = x; const cy = top + (row + 0.5) * f.size * 1.06;
+    for (const q of l.split(' ')) {
+      const wq = ctx.measureText(q).width, k = back((t - IN * 0.5 - i * 0.22) / 0.3);
+      if (i <= now) {
+        ctx.save(); ctx.translate(cx + wq / 2, cy); ctx.scale(k, k);
+        if (i === now) { ctx.fillStyle = onBg ? [p.a1, p.a2, p.a3][s.n! % 3] : INK; ctx.beginPath(); ctx.roundRect(-wq / 2 - 14, -f.size * 0.52, wq + 28, f.size * 1.04, 20); ctx.fill(); }
+        ctx.textAlign = 'center'; ctx.fillStyle = i === now ? (onBg ? INK : g) : ink; ctx.fillText(q, 0, f.size * 0.04); ctx.restore();
+      }
+      cx += wq + sp; i++;
+    }
+  });
 }
 
 /** Paints the reel at `t` seconds, in 1080×1920 units (scale the context for a smaller canvas). */

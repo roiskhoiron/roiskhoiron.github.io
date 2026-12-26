@@ -1,5 +1,5 @@
 // Draws branded share images in the browser: a 9:16 story, a 4:5 feed post and a 1.91:1 card,
-// each in one of several layouts. (The link-preview card that platforms fetch is rendered at
+// each in one of ten layouts. (The link-preview card that platforms fetch is rendered at
 // build time by scripts/share-pages.ts; the "card" format here is the downloadable image.)
 //
 // Every text block is fitted into a box: the font shrinks until the text fits both the width
@@ -12,30 +12,38 @@ import avatarUrl from '../assets/portrait-400.webp';
 export type Format = 'story' | 'post' | 'card';
 export const SIZES: Record<Format, [number, number]> = { story: [1080, 1920], post: [1080, 1350], card: [1200, 630] };
 /** `quote`: a passage the reader highlighted; it becomes the headline and the title becomes its source. */
-export type PosterItem = { section: string; title: string; text: string; tag?: string; quote?: string };
+export type PosterItem = { section: string; title: string; text: string; tag?: string; quote?: string; points?: string[] };
 
-export type Layout = 'kartu' | 'poster' | 'pita' | 'kutipan' | 'belah' | 'minimal';
+export type Layout = 'kartu' | 'poster' | 'pita' | 'kutipan' | 'belah' | 'minimal' | 'poin' | 'obrolan' | 'terminal' | 'konsol';
 export const LAYOUTS: { id: Layout; label: string }[] = [
   { id: 'kartu', label: 'Kartu' },
   { id: 'poster', label: 'Poster' },
   { id: 'pita', label: 'Pita' },
   { id: 'kutipan', label: 'Kutipan' },
   { id: 'belah', label: 'Belah' },
-  { id: 'minimal', label: 'Minimal' }
+  { id: 'minimal', label: 'Minimal' },
+  { id: 'poin', label: 'Poin' },
+  { id: 'obrolan', label: 'Obrolan' },
+  { id: 'terminal', label: 'Terminal' },
+  { id: 'konsol', label: 'Konsol' }
 ];
 
 const DISPLAY = '"Anybody Variable", "Anybody", system-ui, sans-serif';
+const MONO = '"JetBrains Mono Variable", "JetBrains Mono", ui-monospace, monospace';
 const TEXT = '"Onest Variable", "Onest", system-ui, sans-serif';
 export const display = (s: number) => `800 ${s}px ${DISPLAY}`;
 export const bold = (s: number) => `700 ${s}px ${TEXT}`;
 export const regular = (s: number) => `400 ${s}px ${TEXT}`;
 
+export const mono = (s: number) => `500 ${s}px ${MONO}`;
+export const monoBold = (s: number) => `800 ${s}px ${MONO}`;
+
 let avatar: Promise<HTMLImageElement> | null = null;
 export const loadAvatar = () => (avatar ??= new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = avatarUrl; }));
 
 export type Ctx = CanvasRenderingContext2D;
-export const loadFonts = () => Promise.all([document.fonts.load(display(80)), document.fonts.load(bold(40)), document.fonts.load(regular(40))]).catch(() => {});
-type Box = { x: number; y: number; w: number; h: number };
+export const loadFonts = () => Promise.all([document.fonts.load(display(80)), document.fonts.load(bold(40)), document.fonts.load(regular(40)), document.fonts.load(mono(40)), document.fonts.load(monoBold(40))]).catch(() => {});
+export type Box = { x: number; y: number; w: number; h: number };
 
 /** Greedy word wrap. Returns lines; a single word wider than `width` stays on its own line. */
 export function wrap(ctx: Ctx, text: string, width: number) {
@@ -134,6 +142,29 @@ export function drawAuthor(ctx: Ctx, img: HTMLImageElement | null, x: number, y:
   ctx.fillStyle = color; ctx.textBaseline = 'alphabetic';
   ctx.font = bold(size * 0.4); ctx.fillText('Khoiron Rois', x + size * 1.25, y + size * 0.45);
   ctx.globalAlpha = alpha * 0.8; ctx.font = regular(size * 0.3); ctx.fillText(sub, x + size * 1.25, y + size * 0.85); ctx.globalAlpha = alpha;
+}
+
+const lum = (hex: string) => { const n = parseInt(hex.slice(1), 16); return (n >> 16) * 0.3 + ((n >> 8) & 255) * 0.59 + (n & 255) * 0.11; };
+/** The palette's light colour, for text on ink. */
+export const paper = (p: Palette) => (lum(p.bg) > lum(p.fg) ? p.bg : p.fg);
+
+/** A speech bubble with ink text; `side` is where its tail points. */
+export function bubble(ctx: Ctx, b: Box, fill: string, side: 'l' | 'r', s = 1, stroke = INK) {
+  const r = 44 * s, tx = side === 'l' ? b.x + 46 * s : b.x + b.w - 46 * s, d = side === 'l' ? 1 : -1;
+  ctx.fillStyle = fill; ctx.strokeStyle = stroke; ctx.lineWidth = 7 * s; ctx.lineJoin = 'round';
+  ctx.beginPath(); ctx.roundRect(b.x, b.y, b.w, b.h, r); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(tx, b.y + b.h - 6 * s); ctx.lineTo(tx - 22 * s * d, b.y + b.h + 40 * s); ctx.lineTo(tx + 52 * s * d, b.y + b.h - 6 * s); ctx.stroke(); ctx.fill();
+  ctx.beginPath(); ctx.roundRect(b.x, b.y, b.w, b.h, r); ctx.fill();
+}
+/** A terminal window; returns the room for its text. */
+export function terminal(ctx: Ctx, b: Box, p: Palette, name: string, s = 1): Box {
+  const bar = 76 * s, r = 40 * s;
+  ctx.fillStyle = p.a1; ctx.beginPath(); ctx.roundRect(b.x + 16 * s, b.y + 16 * s, b.w, b.h, r); ctx.fill();
+  ctx.fillStyle = INK; ctx.beginPath(); ctx.roundRect(b.x, b.y, b.w, b.h, r); ctx.fill();
+  ctx.lineWidth = 6 * s; ctx.strokeStyle = p.fg; ctx.stroke();
+  [p.a1, p.a2, p.a3].forEach((c, i) => { ctx.fillStyle = c; ctx.beginPath(); ctx.arc(b.x + (48 + i * 44) * s, b.y + bar / 2 + 4 * s, 13 * s, 0, Math.PI * 2); ctx.fill(); });
+  ctx.save(); ctx.globalAlpha *= 0.7; ctx.fillStyle = paper(p); ctx.font = mono(26 * s); ctx.textBaseline = 'middle'; ctx.fillText(fitWidth(ctx, name, b.w - 230 * s), b.x + 190 * s, b.y + bar / 2 + 5 * s); ctx.restore();
+  return { x: b.x + 48 * s, y: b.y + bar + 34 * s, w: b.w - 96 * s, h: b.h - bar - 76 * s };
 }
 
 /**
@@ -254,6 +285,79 @@ export async function render(it: PosterItem, p: Palette, format: Format, layout:
     const n = Math.min(story ? 5 : 3, Math.floor(db.h / (ds * 1.38)));
     if (sub && n >= 1) { ctx.fillStyle = p.fg; ctx.font = regular(ds); ctx.globalAlpha = 0.88; drawLines(ctx, clamp(ctx, sub, db.w, n), db.x, db.y, ds, 1.38); ctx.globalAlpha = 1; }
     topInk = INK;
+  }
+
+  else if (layout === 'poin' && it.points?.length) {
+    blob(ctx, W, H * 0.2, 420 * s, p.a2, 0.28);
+    const pl = pill(ctx, A.x, A.y, label, 30 * s, p.a1, INK, INK, -2, A.w - 20 * s);
+    const ty = A.y + pl.h + 30 * s, wide = format === 'card';
+    // a wide card has no height to spare: title left, points right
+    const tb: Box = wide ? { x: A.x, y: ty, w: A.w * 0.44, h: A.h - pl.h - 30 * s } : { x: A.x, y: ty, w: A.w, h: A.h * 0.34 };
+    const t = fit(ctx, T, display, tb.w, tb.h, wide ? 74 : 104, 34 * s, 1.0);
+    ctx.fillStyle = p.fg; ctx.font = display(t.size); const b = drawLines(ctx, t.lines, tb.x, tb.y, t.size, 1.0);
+    const L: Box = wide ? { x: A.x + A.w * 0.49, y: A.y, w: A.w * 0.51, h: A.h } : { x: A.x, y: b + 44 * s, w: A.w, h: A.y + A.h - b - 44 * s };
+    const pts = it.points.slice(0, 3), gap = 26 * s, rh = Math.min((L.h - gap * (pts.length - 1)) / pts.length, 210 * s);
+    pts.forEach((q, i) => {
+      const y = L.y + i * (rh + gap), n = Math.min(rh, 110 * s);
+      ctx.fillStyle = p.fg; ctx.beginPath(); ctx.roundRect(L.x + 9 * s, y + 9 * s, L.w - 9 * s, rh, 34 * s); ctx.fill();
+      ctx.fillStyle = [p.a1, p.a2, p.a3][i]; ctx.beginPath(); ctx.roundRect(L.x, y, L.w - 9 * s, rh, 34 * s); ctx.fill(); ctx.lineWidth = 5 * s; ctx.strokeStyle = INK; ctx.stroke();
+      ctx.fillStyle = INK; ctx.font = display(n * 0.72); ctx.textBaseline = 'middle'; ctx.fillText(String(i + 1), L.x + 34 * s, y + rh / 2 + 4 * s);
+      const f = fit(ctx, q, bold, L.w - n - 80 * s, rh - 36 * s, wide ? 34 : 50, 24 * s, 1.2);
+      ctx.font = bold(f.size); drawLines(ctx, f.lines, L.x + n + 40 * s, y + (rh - f.lines.length * f.size * 1.2) / 2, f.size, 1.2);
+    });
+  }
+
+  else if (layout === 'obrolan') {
+    blob(ctx, 60, H * 0.75, 420 * s, p.a3, 0.25); blob(ctx, W, H * 0.12, 340 * s, p.a2, 0.25);
+    const pl = pill(ctx, A.x, A.y, label, 30 * s, p.fg, p.fg, p.bg, 0, A.w);
+    const y0 = A.y + pl.h + 34 * s, room = A.y + A.h - y0 - 90 * s, pd = 46 * s;
+    const t = fit(ctx, head, display, A.w * 0.9 - pd * 2, room * (sub ? 0.58 : 0.9) - pd * 2, format === 'card' ? 62 : 96, 34 * s, 1.06);
+    ctx.font = display(t.size);
+    const tw = Math.min(A.w * 0.9, Math.max(...t.lines.map((l) => ctx.measureText(l).width)) + pd * 2), th = t.lines.length * t.size * 1.06 + pd * 2;
+    bubble(ctx, { x: A.x, y: y0, w: tw, h: th }, p.a1, 'l', s);
+    ctx.fillStyle = INK; ctx.font = display(t.size); drawLines(ctx, t.lines, A.x + pd, y0 + pd, t.size, 1.06);
+    const y1 = y0 + th + 74 * s, rh = A.y + A.h - y1 - 44 * s;
+    if (sub && rh > ds * 3) {
+      const d = fit(ctx, sub, regular, A.w * 0.82 - pd * 2, rh - pd * 1.6, ds * 1.05, 24 * s, 1.36);
+      ctx.font = regular(d.size);
+      const dw = Math.max(...d.lines.map((l) => ctx.measureText(l).width)) + pd * 2, x = A.x + A.w - dw;
+      bubble(ctx, { x, y: y1, w: dw, h: d.lines.length * d.size * 1.36 + pd * 1.6 }, p.a3, 'r', s);
+      ctx.fillStyle = INK; ctx.font = regular(d.size); drawLines(ctx, d.lines, x + pd, y1 + pd * 0.8, d.size, 1.36);
+    }
+  }
+
+  else if (layout === 'terminal') {
+    blob(ctx, W, 0, 460 * s, p.a2, 0.3); blob(ctx, 0, H, 400 * s, p.a3, 0.3);
+    const b = terminal(ctx, { x: A.x, y: A.y, w: A.w - 16 * s, h: A.h - 16 * s }, p, 'khoirlabs: ~/' + (sectionLabel[it.section] ?? '').toLowerCase(), s);
+    const c = 30 * s;
+    ctx.textBaseline = 'alphabetic'; ctx.fillStyle = p.a3; ctx.font = mono(c); ctx.fillText(fitWidth(ctx, `$ baca ${it.tag ? '#' + it.tag : 'sekarang'}`, b.w), b.x, b.y + c);
+    const y = b.y + c * 2.3, t = fit(ctx, head, monoBold, b.w, (b.h - c * 2.3) * 0.62, format === 'card' ? 56 : 84, 30 * s, 1.14);
+    ctx.fillStyle = p.a1; ctx.font = monoBold(t.size); let q = drawLines(ctx, t.lines, b.x, y, t.size, 1.14) + 30 * s;
+    const d = fit(ctx, sub, mono, b.w, b.y + b.h - q, ds * 0.95, 24 * s, 1.42);
+    ctx.fillStyle = paper(p); ctx.font = mono(d.size); if (sub) q = drawLines(ctx, d.lines, b.x, q, d.size, 1.42) + 18 * s;
+    if (q + c < b.y + b.h) { ctx.fillStyle = p.a2; ctx.fillRect(b.x, q, c * 0.62, c * 1.1); }
+  }
+
+  else if (layout === 'konsol') {
+    // the site's own handheld console, with the title on its screen
+    blob(ctx, W, H, 480 * s, p.a3, 0.35); blob(ctx, 0, 0, 380 * s, p.a2, 0.35);
+    const wide = format === 'card', b: Box = { x: A.x, y: A.y, w: A.w - 16 * s, h: A.h - 16 * s };
+    ctx.fillStyle = p.fg; ctx.beginPath(); ctx.roundRect(b.x + 16 * s, b.y + 16 * s, b.w, b.h, 80 * s); ctx.fill();
+    ctx.fillStyle = p.a1; ctx.beginPath(); ctx.roundRect(b.x, b.y, b.w, b.h, 80 * s); ctx.fill(); ctx.lineWidth = 8 * s; ctx.strokeStyle = INK; ctx.stroke();
+    const m = 48 * s, sc: Box = wide ? { x: b.x + m, y: b.y + m, w: b.w * 0.7, h: b.h - m * 2 } : { x: b.x + m, y: b.y + m, w: b.w - m * 2, h: b.h - m * 2 - 230 * s };
+    ctx.fillStyle = p.bg; ctx.beginPath(); ctx.roundRect(sc.x, sc.y, sc.w, sc.h, 44 * s); ctx.fill(); ctx.stroke();
+    ctx.save(); ctx.clip(); ctx.fillStyle = INK; ctx.fillRect(sc.x, sc.y, sc.w, 66 * s); ctx.restore();
+    ctx.fillStyle = p.a1; ctx.font = bold(28 * s); ctx.textBaseline = 'middle'; ctx.fillText(fitWidth(ctx, label, sc.w - 80 * s), sc.x + 40 * s, sc.y + 35 * s);
+    ctx.lineWidth = 8 * s; ctx.strokeStyle = INK; ctx.beginPath(); ctx.roundRect(sc.x, sc.y, sc.w, sc.h, 44 * s); ctx.stroke();
+    titleAndText(ctx, T, sub, { x: sc.x + 40 * s, y: sc.y + 100 * s, w: sc.w - 80 * s, h: sc.h - 136 * s }, { max: wide ? 76 : 104, min: 34 * s, ds: ds * 0.95, color: p.fg, share: 0.66, dLines: story ? 6 : 4 });
+    // controls
+    const px = wide ? sc.x + sc.w + (b.x + b.w - sc.x - sc.w) / 2 : b.x + m + 110 * s, py = wide ? b.y + b.h * 0.3 : b.y + b.h - m - 100 * s;
+    const ax = wide ? px : b.x + b.w - m - 170 * s, ay = wide ? b.y + b.h * 0.72 : py;
+    ctx.fillStyle = INK; ctx.beginPath(); ctx.roundRect(px - 88 * s, py - 30 * s, 176 * s, 60 * s, 14 * s); ctx.roundRect(px - 30 * s, py - 88 * s, 60 * s, 176 * s, 14 * s); ctx.fill();
+    ([['B', -56, 34, p.a2], ['A', 66, -34, p.a3]] as const).forEach(([ch, dx, dy, c]) => {
+      ctx.fillStyle = c; ctx.beginPath(); ctx.arc(ax + dx * s, ay + dy * s, 54 * s, 0, Math.PI * 2); ctx.fill(); ctx.lineWidth = 7 * s; ctx.stroke();
+      ctx.fillStyle = INK; ctx.font = display(48 * s); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(ch, ax + dx * s, ay + dy * s + 3 * s); ctx.textAlign = 'left';
+    });
   }
 
   else {

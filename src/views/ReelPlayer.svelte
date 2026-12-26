@@ -13,10 +13,12 @@
   const SCALE = 0.5;
   let playing = !matchMedia('(prefers-reduced-motion: reduce)').matches;
   let cv: HTMLCanvasElement, t = 0, last = 0, raf = 0;
-  $: if (reel) t = 0;
+  $: rewind(reel);
   $: paint(cv, reel, palette);
   $: run(playing && !hold);
 
+  // while paused, rest where the first point has settled, so each way of telling shows itself
+  function rewind(r: Reel) { t = playing || r.scenes.length < 3 ? 0 : r.scenes[0].dur + r.scenes[1].dur * 0.8; }
   function paint(c: HTMLCanvasElement | undefined, r: Reel, p: Palette) {
     const ctx = c?.getContext('2d', { alpha: false });
     if (!ctx) return;

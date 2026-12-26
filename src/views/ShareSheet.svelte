@@ -2,7 +2,7 @@
   import { tick } from 'svelte';
   import { fade, fly } from 'svelte/transition';
   import { backOut } from 'svelte/easing';
-  import { sharing, shareUrl, targets, copy, sectionLabel, canNativeShare, nativeShare } from '../lib/share';
+  import { sharing, shareUrl, linkTargets, copy, sectionLabel, canNativeShare, nativeShare } from '../lib/share';
   import ShareStudio from './ShareStudio.svelte';
 
   let tab: 'link' | 'studio' = 'link';
@@ -20,6 +20,8 @@
     if (x) { lastFocus = document.activeElement as HTMLElement; lockScroll(true); await tick(); panel?.querySelector<HTMLElement>(x.quote || x.block ? '.sh-tabs [aria-selected="true"]' : '.sh-copy')?.focus(); }
     else { lockScroll(false); lastFocus?.focus?.(); lastFocus = null; }
   }
+  // the button disappears with its tab: focus moves to the tab it opened
+  async function toStudio() { tab = 'studio'; await tick(); panel?.querySelector<HTMLElement>('.sh-tabs [aria-selected="true"]')?.focus(); }
   const close = () => sharing.set(null);
   async function doCopy(e: MouseEvent) {
     if (await copy(url)) { copied = true; confetti(e.clientX || innerWidth / 2, e.clientY || innerHeight / 2, 24); setTimeout(() => (copied = false), 2200); }
@@ -28,11 +30,18 @@
     if (!it) return;
     if (e.key === 'Escape') { e.preventDefault(); close(); }
     if (e.key === 'Tab') { // keep focus inside the sheet
-      const f = [...panel.querySelectorAll<HTMLElement>('a, button:not(:disabled), textarea')];
+      const f = [...panel.querySelectorAll<HTMLElement>('a, button:not(:disabled), textarea, input')];
       const i = f.indexOf(document.activeElement as HTMLElement);
       if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); }
       else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); }
     }
+  }
+  // LinkedIn's share link always opens its website. On a phone the share sheet reaches the app
+  // instead, where the post can still be edited.
+  const viaApp = (id: string) => id === 'li' && canNativeShare() && matchMedia('(pointer: coarse)').matches;
+  function go(e: MouseEvent, id: string) {
+    if (it && viaApp(id)) { e.preventDefault(); nativeShare(it); }
+    else setTimeout(close, 150);
   }
   const icons: Record<string, string> = {
     wa: 'M4 20l1.3-4A8 8 0 1 1 8 18.7zM9 9.5c.4 2 2.1 3.9 4.5 4.5l1.2-1.2 2 .8-.4 1.6c-3.8.5-8-3.7-7.5-7.5l1.6-.4.8 2z',
@@ -69,15 +78,16 @@
         {#if copied}<span>Link tersalin ✓</span>{:else}<span>Salin link</span>{/if}
       </button>
       <div class="sh-grid">
-        {#each targets(it) as t, i}
-          <a class="sh-t sh-{t.id}" href={t.href} target={t.id === 'mail' ? undefined : '_blank'} rel="noopener" style="--i:{i}" on:click={() => setTimeout(close, 150)}>
+        {#each linkTargets(it) as t, i}
+          <a class="sh-t sh-{t.id}" href={t.href} target={t.id === 'mail' ? undefined : '_blank'} rel="noopener" style="--i:{i}" on:click={(e) => go(e, t.id)}>
             <span class="sh-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={icons[t.id]} /></svg></span>
             <span>{t.label}</span>
           </a>
         {/each}
       </div>
+      {#if viaApp('li')}<p class="sh-hint">LinkedIn dibuka lewat menu berbagi HP, supaya masuk ke aplikasinya. Pilih LinkedIn di menu itu.</p>{/if}
       <div class="sh-more">
-        <button class="sh-studio-cta" on:click={() => (tab = 'studio')}>Buat postingan, story, atau video →</button>
+        <button class="sh-studio-cta" on:click={toStudio}>Buat posting: video, gambar, atau teks →</button>
         {#if canNativeShare()}<button class="sh-native" on:click={() => it && nativeShare(it)}>Aplikasi lain…</button>{/if}
       </div>
       {/if}
@@ -91,6 +101,7 @@
   .sh-tabs { display: flex; gap: 4px; padding: 4px; border: var(--border-base) solid var(--fg); border-radius: var(--radius-pill); }
   .sh-tabs button { min-height: 40px; padding: 7px 14px; border-radius: var(--radius-pill); font-weight: 700; font-size: .85rem; transition: background var(--dur-1) var(--ease), color var(--dur-1) var(--ease); }
   .sh-tabs button[aria-selected='true'] { background: var(--fg); color: var(--bg); }
+  .sh-hint { font-size: .8rem; color: var(--soft); }
   .sh-more { display: flex; flex-wrap: wrap; gap: 8px; }
   .sh-studio-cta { flex: 1 1 100%; min-height: 48px; border-radius: var(--radius-pill); border: var(--border-base) solid var(--fg); font-weight: 800; background: conic-gradient(from 90deg, var(--a1), var(--a2), var(--a3), var(--a1)); color: var(--ink); transition: transform var(--dur-2) var(--spring); }
   .sh-studio-cta:hover { transform: translateY(-2px) rotate(-1deg); }

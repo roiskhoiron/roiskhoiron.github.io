@@ -14,12 +14,16 @@
   import SeriesBoard from './SeriesBoard.svelte';
   import SeriesStack from './SeriesStack.svelte';
   import Console from './Console.svelte';
+  import Choice from './Choice.svelte';
   import Craft from './Craft.svelte';
   import Works from './Works.svelte';
   import DealtHand from './DealtHand.svelte';
   import { parts } from '../lib/packs/digitalisasi/meta';
   import { fig, node, ask, arr, row, loop, story, stack, hub, vs, checks } from '../lib/blog-html';
 
+  const demoChoices = [{ id: 'kartu', label: 'Kartu' }, { id: 'poin', label: 'Poin' }, { id: 'konsol', label: 'Konsol' }];
+  let demoChoice = 'kartu';
+  const choiceLooks: ('solid' | 'segment' | 'sketch' | 'plain')[] = ['solid', 'segment', 'sketch', 'plain'];
   const VERSION = '2.0';
   const REPO = 'https://github.com/roiskhoiron/roiskhoiron.github.io/blob/master/';
 
@@ -316,9 +320,15 @@
       </div>
 
       <div class="ds-comp">
+        <header><h3 class="h3">Pilihan</h3><code>&lt;Choice look="solid|segment|sketch|plain"&gt;</code></header>
+        <div class="ds-demo row">{#each choiceLooks as look}<Choice label="Contoh {look}" {look} options={demoChoices} bind:value={demoChoice} />{/each}</div>
+        <p class="small muted">Satu pilihan dari beberapa. Pindah dengan tombol panah, satu kali Tab untuk masuk. <code>solid</code> untuk pilihan utama, <code>segment</code> untuk 2–3 opsi, <code>sketch</code> dengan gambar kecil tiap opsi.</p>
+      </div>
+
+      <div class="ds-comp">
         <header><h3 class="h3">Tombol share</h3><code>&lt;ShareButton variant="icon|pill|mini"&gt;</code></header>
         <div class="ds-demo row"><ShareButton item={demoItem} /><ShareButton item={demoItem} variant="pill" /><ShareButton item={demoItem} variant="mini" /></div>
-        <p class="small muted">Membuka sheet berbagi dengan tab Kirim link dan Studio posting. Di Studio, gambar bisa diganti layout-nya (Kartu, Poster, Pita, Kutipan, Belah, Minimal) dan warnanya, atau diacak dengan tombol Acak. Teks gambar selalu dipas ke kotaknya (font mengecil, lalu dipotong dengan elipsis), jadi tidak pernah keluar kartu. Aturannya ada di <code>src/lib/poster.ts</code>. FB Reels dan TikTok memakai video 9:16 tanpa suara (<code>src/lib/reel.ts</code>): pembuka, sampai tiga poin dari isi konten, lalu penutup, dibuat langsung di perangkat pembaca. Pratinjaunya bisa dijeda dan mulai dalam keadaan jeda saat <i>reduced motion</i> aktif. Di artikel blog, pembaca juga bisa memblok 12–280 karakter lalu menekan <b>Bagikan kutipan</b> (<code>&lt;HighlightShare&gt;</code>): Studio terbuka di layout Kutipan dengan teks pilihan sebagai judul. Setiap kotak bergaris (figur, story point, checklist, kutipan), tabel, blok kode, dan daftar bernomor minimal 3 langkah juga punya tombol stiker kecil di tepi atasnya untuk membagikan kotak itu sebagai gambar (<code>.blk-share</code>).</p>
+        <p class="small muted">Membuka sheet berbagi dengan tab Kirim link dan Studio posting. Di Studio, pembaca memilih tujuan, jenis konten (video, gambar, atau teks), lalu gayanya; urusan Feed, Reel, atau Story diserahkan ke aplikasinya. Pilihannya memakai <code>&lt;Choice&gt;</code>. Gambar punya 10 layout dan 3 ukuran, dan bisa diacak bersama warnanya dengan tombol Acak. Teks gambar selalu dipas ke kotaknya (font mengecil, lalu dipotong dengan elipsis), jadi tidak pernah keluar kartu. Aturannya ada di <code>src/lib/poster.ts</code>. Video 9:16 tanpa suara (<code>src/lib/reel.ts</code>) berisi pembuka, sampai tiga poin dari isi konten, lalu penutup, dengan lima gaya cerita, dan dibuat langsung di perangkat pembaca. Teksnya punya empat gaya (<code>src/lib/post-text.ts</code>) dan isinya selalu dari konten. Pratinjaunya bisa dijeda dan mulai dalam keadaan jeda saat <i>reduced motion</i> aktif. Di artikel blog, pembaca juga bisa memblok 12–280 karakter lalu menekan <b>Bagikan kutipan</b> (<code>&lt;HighlightShare&gt;</code>): Studio terbuka di layout Kutipan dengan teks pilihan sebagai judul. Setiap kotak bergaris (figur, story point, checklist, kutipan), tabel, blok kode, dan daftar bernomor minimal 3 langkah juga punya tombol stiker kecil di tepi atasnya untuk membagikan kotak itu sebagai gambar (<code>.blk-share</code>).</p>
       </div>
 
       <div class="ds-comp">
