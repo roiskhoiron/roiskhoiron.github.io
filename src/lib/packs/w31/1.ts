@@ -69,7 +69,8 @@ export const points: Point[] = [
       { id: 'tanda', title: 'Dua reaksi yang perlu ditahan', body:
         p('Reaksi pertama adalah ' + b('menghapus jejak') + '. Kamu cepat-cepat mengganti barisnya, sekalian merapikan format, dan mengirim commit bernama “perbaikan kecil”. Rasa malunya hilang, tetapi informasi bahwa seluruh alur antrean dibangun untuk satu loket ikut terkubur.',
           'Reaksi kedua adalah ' + b('menghukum diri') + '. Kamu berjanji akan membongkar semuanya malam ini. Keputusan yang lahir dari malu biasanya terlalu besar. Loket kedua baru dibuka bulan depan, dan tidak ada yang membutuhkanmu lembur.',
-          'Tandanya mudah dirasakan: kamu ingin bergerak sebelum tahu apa saja yang terkena.') },
+          'Tandanya mudah dirasakan: kamu ingin bergerak sebelum tahu apa saja yang terkena.') +
+        p('Dua reaksi itu sama-sama berpusat pada perasaanmu, sementara loket kedua butuh informasi.') },
       { id: 'sepuluh', title: 'Isi sepuluh menit pertama', body:
         ol(b('Tulis ingatanmu.') + ' Dua atau tiga kalimat tentang keadaan saat baris itu dibuat. Ingatan ini aset yang tidak dimiliki siapa pun, dan akan makin kabur.',
           b('Buka commit-nya.') + ' Jalankan ' + c('git show') + ' dengan kode commit tadi. Lihat apa saja yang berubah bersamaan. Sering ada saudara dari baris itu di berkas lain.',
@@ -133,7 +134,8 @@ export const points: Point[] = [
           'Tanggal juga tidak otomatis menyembuhkan. Di tim yang terbiasa melihat tanggal terlewat, ujung waktu akan kehilangan daya bangunnya, persis seperti kertas yang menguning. Ujung yang berbentuk kejadian sering lebih awet, sebab orang yang membuat kejadian itulah yang akan mencarinya.') },
       { id: 'pakai', title: 'Dipakai di luar kode', body:
         p('Begitu kamu peka terhadap kata ini, kamu akan menemukannya di mana-mana. “Untuk sementara absen lewat grup.” “Sementara kuncinya dititip di satpam.” “Laporan sementara pakai spreadsheet dulu.” Semuanya mungkin keputusan bagus, dan semuanya bisa hidup lebih lama daripada orang yang memutuskannya.',
-          'Kamu tidak perlu melarang kata itu. Setiap kali mendengarnya, cukup tanyakan dengan ramah, “Sampai apa?” Jawaban lima detik saat itu lebih murah daripada menyelidiki asal-usulnya dua tahun kemudian.') },
+          'Kamu tidak perlu melarang kata itu. Setiap kali mendengarnya, cukup tanyakan dengan ramah, “Sampai apa?” Jawaban lima detik saat itu lebih murah daripada menyelidiki asal-usulnya dua tahun kemudian.') +
+        p('Kalau jawabannya “belum tahu”, itu pun berguna. Setidaknya semua orang yang mendengar sekarang sadar bahwa belum ada ujungnya, dan salah satu dari mereka mungkin mau mencarikannya.') },
     ],
   },
   {
@@ -268,7 +270,8 @@ export const points: Point[] = [
         p('Tuliskan polanya dalam satu kalimat, misalnya “catatan kami menua kalau jawabannya harus datang dari vendor”. Kalimat seperti itu bisa dibawa ke obrolan tim tanpa menyinggung siapa pun, karena yang dibahas adalah alurnya.') },
       { id: 'langkah', title: 'Satu langkah', body:
         p('Pilih catatan tertua yang masih bisa kamu jangkau hari ini. Jangan memperbaikinya. Tambahkan satu kalimat di sampingnya: “Masih benar selama…”, lalu isi titik-titiknya.',
-          'Kalau kamu bisa mengisinya, pembaca berikutnya tidak lagi menghadapi teka-teki. Kalau tidak bisa, kamu tahu siapa yang harus kamu ajak bicara lebih dulu. Dua-duanya kemajuan, dan cukup untuk satu sore.') },
+          'Kalau kamu bisa mengisinya, pembaca berikutnya tidak lagi menghadapi teka-teki. Kalau tidak bisa, kamu tahu siapa yang harus kamu ajak bicara lebih dulu. Dua-duanya kemajuan, dan cukup untuk satu sore.') +
+        p('Lain kali kamu bertemu catatan legendaris berikutnya, coba perhatikan apakah reaksimu sudah berbeda. Dari tertawa lalu lanjut, menjadi berhenti semenit untuk menambah satu kalimat.') },
     ],
   },
 ];

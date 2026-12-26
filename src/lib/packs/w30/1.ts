@@ -61,7 +61,7 @@ export const points: Point[] = [
         p('Baris terakhir disusul hening yang terasa memalukan. Padahal di situlah rapat mulai berguna. Pertanyaan pemilik kos memindahkan pembicaraan dari kode ke hal yang ia tanggung setiap tanggal satu.') },
       { id: 'dorongan', title: 'Kenapa angkanya meluncur sendiri', body:
         p('Pertanyaan “berapa lama” menuntut bilangan. Diam sebentar saja terasa seperti mengaku tidak mampu, jadi otakmu mengambil bilangan yang paling mudah diterima. Bilangan itu sering bulat: satu bulan, tiga bulan, setengah tahun.',
-          'Kamu juga baru saja meyakinkan orang. Menjawab “belum tahu” terasa akan merobohkan usulmu sendiri. Akhirnya angka dipakai sebagai alat untuk meyakinkan, padahal pendengarnya menerima angka itu sebagai hasil pengukuran.') },
+          'Kamu juga baru saja meyakinkan orang. Menjawab “belum tahu” terasa akan merobohkan usulmu sendiri. Rekan yang duduk di sampingmu mungkin tahu angkanya meragukan, tetapi mengoreksimu di depan orang lain terasa tidak setia, jadi ia ikut diam. Akhirnya angka dipakai sebagai alat untuk meyakinkan, padahal pendengarnya menerima angka itu sebagai hasil pengukuran.') },
       { id: 'tanda', title: 'Tanda bahwa angkamu berupa harapan', body:
         ul('Kamu tidak bisa menyebut apa yang selesai di bulan pertama.',
           'Angkanya sama untuk siapa pun yang mengerjakan, satu orang atau tiga orang.',
@@ -120,7 +120,8 @@ export const points: Point[] = [
           'Kolom kanan berisi empat pekerjaan yang ukurannya berbeda, dan masing-masing bisa selesai tanpa menunggu yang lain. Tiga baris pertama bahkan saling membantu: setelah ada tes, menyatukan hitungan harga menjadi jauh lebih aman.') },
       { id: 'rumah', title: 'Prinsip yang sama pada rumah bocor', body:
         p('Setiap musim hujan, ruang tengah basah. Penghuninya mulai membicarakan pindah rumah. Tukang yang berpengalaman naik ke atap saat hujan, mencari titik masuk air, dan menemukan satu talang yang tersumbat daun. Air mengalir lewat rangka plafon, jadi yang basah tiga ruangan, sedangkan sumbernya satu.',
-          'Kadang ia turun dengan kabar lain: rangka atapnya sudah lapuk dimakan rayap di banyak titik. Pada keadaan itu mengganti seluruh atap memang masuk akal. Kedua kesimpulan datang dari pemeriksaan yang sama, dan keduanya lebih bisa dipercaya daripada keputusan yang dibuat sambil mengepel lantai.') },
+          'Kadang ia turun dengan kabar lain: rangka atapnya sudah lapuk dimakan rayap di banyak titik. Pada keadaan itu mengganti seluruh atap memang masuk akal. Kedua kesimpulan datang dari pemeriksaan yang sama, dan keduanya lebih bisa dipercaya daripada keputusan yang dibuat sambil mengepel lantai.',
+          'Perhatikan juga kapan ia naik: saat hujan, ketika airnya sedang mengalir. Padanannya di kode adalah mencatat hambatan ketika kamu sedang mengalaminya. Seminggu kemudian yang tersisa hanya rasa kesal, sedangkan jalur airnya sudah kering.') },
       { id: 'retak', title: 'Di mana prinsip ini melemah', body:
         ul(b('Titik sakitnya memang di mana-mana.') + ' Kalau lima pekerjaan terakhir macet di lima tempat berbeda dengan sebab yang sama, sebabnya ada di fondasi. Sebut fondasinya, misalnya data yang tidak punya pemilik jelas.',
           b('Sakitnya belum terasa.') + ' Landasan yang segera kehilangan pembaruan keamanan tidak menghambat pekerjaan harian, sampai suatu hari ia menghambat semuanya.',
@@ -159,7 +160,8 @@ export const points: Point[] = [
           ['Pernah kubaca', 'Kamu tahu bentuknya', 'Taksir longgar, tanyakan pemakainya'],
           ['Belum pernah kubuka', 'Kamu tidak tahu isinya', 'Baca dulu, jangan beri angka']) +
         p('Hitung proporsinya. Kalau dari tiga puluh menu ada dua belas yang belum pernah dibuka siapa pun di tim, kamu baru mengenal sebagian dari yang akan kamu bangun. Angka itu contoh, tetapi menghitung milikmu sendiri hanya butuh sekitar setengah jam.',
-          'Jangan lupa memeriksa hal yang tidak punya menu: pekerjaan yang berjalan tengah malam, surel otomatis, dan berkas yang diambil sistem lain. Bagian ini paling sering baru ketahuan setelah berhenti berjalan.') },
+          'Jangan lupa memeriksa hal yang tidak punya menu: pekerjaan yang berjalan tengah malam, surel otomatis, dan berkas yang diambil sistem lain. Bagian ini paling sering baru ketahuan setelah berhenti berjalan.',
+          'Hasil hitungannya sekaligus menjadi rencana baca. Ambil dua menu yang belum pernah dibuka, duduklah bersama bendahara yang memakainya, lalu lihat berapa aturan baru yang muncul. Dua contoh itu memberimu gambaran kasar tentang sepuluh menu lainnya.') },
       { id: 'jebakan', title: 'Pengetahuan baru juga membawa godaan', body:
         p('Orang yang merasa sudah tahu caranya cenderung ingin memperbaiki semua kekurangan versi pertama sekaligus. Sekalian dibuat untuk banyak cabang. Sekalian pakai rancangan yang lebih luwes. Setiap “sekalian” menambah hal yang justru belum pernah kamu buat.',
           'Akibatnya versi kedua berisi dua jenis ketidaktahuan: bagian lama yang belum kamu kenal, dan bagian baru yang belum pernah ada. Pilih satu. Kalau tujuannya mengganti, tahan dulu keinginan menambah.') },
@@ -185,7 +187,7 @@ export const points: Point[] = [
           ['Paket servis dengan potongan', '9 hari', 'Hitungan ongkos ada di nota dan di laporan'],
           ['Suku cadang titipan pemasok', '7 hari', 'Ongkos dan bagi hasil tercampur'],
           ['Garansi pengerjaan ulang', '6 hari', 'Ongkos nol membuat laporan salah']) +
-        p('Harinya contoh. Kolom ketiga yang paling berharga, jadi tulis sespesifik mungkin. “Kodenya ribet” belum boleh masuk ke sana.') },
+        p('Harinya contoh. Kolom ketiga yang paling berharga, jadi tulis sespesifik mungkin. “Kodenya ribet” belum boleh masuk ke sana. Kalau kamu dan rekanmu mengisi kolom itu secara terpisah lalu membandingkannya, perbedaan jawaban kalian juga layak dibicarakan.') },
       { id: 'dua', title: 'Kotak 2: apakah macet di tempat yang sama?', body:
         p('Baca kolom ketiga dari atas ke bawah dan lingkari kata yang berulang. Di contoh ini, kata “ongkos” muncul tiga kali. Jawabannya ya.',
           'Jawaban “ya” adalah kabar baik. Ia berarti sebagian besar rasa sakitmu punya satu alamat. Kamu bisa mengganti hitungan ongkos saja, sementara penerimaan kendaraan dan stok tetap berjalan seperti kemarin.',
@@ -196,7 +198,7 @@ export const points: Point[] = [
           'Pertimbangkan juga siapa yang akan merasa kebagian pekerjaan sisa. Kalau satu orang terus merawat yang lama sementara yang lain membangun yang baru, pengetahuan tentang bengkel berkumpul di orang pertama, dan rancangan baru ditulis oleh orang yang jarang mendengar keluhan. Bergiliran setiap dua pekan mengurangi masalah ini.') },
       { id: 'empat', title: 'Kotak 4: permintaan mana yang ditunda?', body:
         p('Buka daftar permintaan pengguna dan salin tiga teratas. Di sebelah masing-masing, tulis apa akibatnya kalau menunggu sampai versi baru selesai.') +
-        ul('Pengingat servis berkala: pelanggan lama berhenti datang, tetapi masih bisa ditelepon manual.',
+        ul('Pengingat servis berkala: pelanggan lama berhenti datang, tetapi masih bisa ditelepon satu per satu oleh petugas depan.',
           'Pembayaran nontunai: antrean di kasir makin panjang setiap akhir pekan.',
           'Laporan pajak: ada tenggat, tidak bisa ditunda.') +
         p('Tanyakan akibatnya kepada orang bengkel, jangan ditebak. Hal yang menurutmu bisa menunggu sering ternyata sedang ditutup dengan kerja tangan yang melelahkan.',
@@ -210,7 +212,7 @@ export const points: Point[] = [
           'Tiga permintaan yang tertunda ditulis beserta akibatnya.',
           'Ada satu usul yang lebih kecil daripada mengganti semuanya.') +
         p('Kertas ini tidak dirancang untuk mematikan usulmu. Kalau setelah terisi kamu tetap yakin perlu menulis ulang, kamu datang dengan empat jawaban yang pasti akan ditanyakan orang.',
-          'Batasnya juga perlu diketahui: tiga pekerjaan adalah contoh yang kecil. Kalau hasilnya meragukan, tambah menjadi enam sebelum mengambil kesimpulan.') },
+          'Batasnya juga perlu diketahui: tiga pekerjaan adalah contoh yang kecil. Kalau hasilnya meragukan, tambah menjadi enam sebelum mengambil kesimpulan. Simpan kertasnya, beri tanggal, dan ulangi beberapa bulan lagi untuk melihat apakah kata yang dilingkari masih sama.') },
     ],
   },
   {
@@ -239,7 +241,8 @@ export const points: Point[] = [
           b('Jadi, dan berhasil.') + ' Ingat ukurannya. Kemungkinan besar bagiannya kecil dan kamu paham isinya.',
           b('Jadi, lalu berhenti di tengah.') + ' Sisa keduanya mungkin masih ada di proyek itu. Tulis apa yang membuatnya berhenti, karena sebab yang sama akan datang lagi.') },
       { id: 'pola', title: 'Kejadian tunggal atau pola?', body:
-        p('Sekarang cari kejadian sebelumnya. Kalau kamu butuh waktu lama untuk mengingatnya, hari itu mungkin memang hari yang buruk. Kalau tiga kejadian langsung berbaris di kepala, periksa apakah semuanya terjadi di bagian yang sama.') +
+        p('Satu kejadian mudah dibesar-besarkan karena masih hangat, jadi beri ia pembanding.',
+          'Sekarang cari kejadian sebelumnya. Kalau kamu butuh waktu lama untuk mengingatnya, hari itu mungkin memang hari yang buruk. Kalau tiga kejadian langsung berbaris di kepala, periksa apakah semuanya terjadi di bagian yang sama.') +
         dots('Seberapa kuat kejadianmu sebagai alasan', 'Titik ini alat bantu membandingkan, tanpa pengukuran.',
           ['Satu malam yang melelahkan', 1, 'Tidur dulu, putuskan besok.'],
           ['Dua kejadian di tempat berbeda', 2, 'Catat, amati yang berikutnya.'],
@@ -247,7 +250,8 @@ export const points: Point[] = [
           ['Tiap permintaan kecil makan hari', 5, 'Bawa datanya ke tim.']) },
       { id: 'orang-lain', title: 'Bagaimana cerita itu terdengar dari luar?', body:
         p('Coba bayangkan menceritakan hari itu kepada orang yang menunggu fiturnya, misalnya petugas loket di sebuah puskesmas. Ia tidak melihat berkas yang kusut. Ia melihat perubahan kecil yang tidak kunjung datang dan mendengar bahwa solusinya adalah menunggu lebih lama lagi.',
-          'Kalau ceritamu masih masuk akal di telinganya, kamu punya alasan yang bisa diterima banyak orang. Kalau ceritamu hanya masuk akal bagi sesama programmer, ada bagian yang perlu diterjemahkan: berapa lama ia harus menunggu sekarang, dan berapa lama nanti setelah diperbaiki.') },
+          'Kalau ceritamu masih masuk akal di telinganya, kamu punya alasan yang bisa diterima banyak orang. Kalau ceritamu hanya masuk akal bagi sesama programmer, ada bagian yang perlu diterjemahkan: berapa lama ia harus menunggu sekarang, dan berapa lama nanti setelah diperbaiki.',
+          'Tanyakan pula pada dirimu apa yang ingin kamu dengar waktu itu. Kadang yang dibutuhkan hanya izin untuk memakai dua hari ekstra guna merapikan satu bagian, dan izin itu belum pernah kamu minta.') },
       { id: 'langkah', title: 'Satu langkah kecil', body:
         p('Tulis kejadianmu dalam empat baris: tanggal kira-kira, pekerjaan yang diminta, tempat kamu terhenti, dan kalimat yang kamu ucapkan. Simpan di catatan yang bisa kamu tambah.') +
         quote('Contoh isi: “Selasa sore. Diminta menambah satu jenis layanan di loket. Terhenti di hitungan nomor antrean yang ternyata disalin ke layar tunggu. Kukatakan: lho, dihitung di sini juga?”') +
