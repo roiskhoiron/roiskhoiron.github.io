@@ -37,7 +37,8 @@ export const points: Point[] = [
         p('Urutan ini sengaja dimulai dari yang murah. Mendahulukan teks kadang hanya soal memindahkan satu baris yang menunggu gambar. Menyimpan daftar di perangkat butuh pikiran lebih panjang, karena data yang disimpan bisa berubah di kantor setelah kurir berangkat.') },
       { id: 'harga', title: 'Harga yang tidak tampil di grafik server', body:
         p('Di sisi server, kejadian di tanjakan nyaris tidak meninggalkan bekas. Permintaan yang tidak pernah sampai tidak tercatat. Permintaan yang sampai dijawab dengan cepat, sehingga grafik waktu respons tampak sehat. Kelambatannya terjadi di perjalanan, di wilayah yang tidak dilihat siapa pun di kantor.',
-          'Harganya dibayar di lapangan. Alamat disalin tangan, dan salinan bisa keliru satu angka. Paket yang alamatnya belum sempat tersalin ikut pulang. Penerima yang sudah menunggu di rumah mengira kurirnya malas. Semua itu muncul sebagai keluhan pengiriman, jauh dari meja orang yang menulis kodenya.') },
+          'Harganya dibayar di lapangan. Alamat disalin tangan, dan salinan bisa keliru satu angka. Paket yang alamatnya belum sempat tersalin ikut pulang. Penerima yang sudah menunggu di rumah mengira kurirnya malas. Semua itu muncul sebagai keluhan pengiriman, jauh dari meja orang yang menulis kodenya.') +
+        p('Kalau kamu ingin melihatnya dari kantor, catat waktu di sisi perangkat: kapan layar dibuka dan kapan alamat pertama terbaca. Kirim catatan itu belakangan saat sinyal kembali. Dari sana kamu juga bisa menghitung layar yang dibuka lalu ditinggalkan sebelum isinya muncul, kejadian yang selama ini tidak punya jejak.') },
       { id: 'batas', title: 'Seberapa jauh kamu perlu melangkah', body:
         p('Tidak semua layar perlu bertahan di lereng gunung. Laporan bulanan untuk bagian keuangan boleh menunggu Wi-Fi. Pilih satu atau dua layar yang dibuka saat orang sedang berdiri dan bekerja, lalu rawat layar itu dengan serius.',
           'Kalau kamu belum tahu layar mana, tanyakan kepada pemakainya apa yang mereka siapkan sebelum berangkat. Orang yang memotret daftar, menyalin nomor, atau membuka halaman lebih dulu di tempat bersinyal sedang menunjukkan layar yang paling tidak bisa mereka tinggalkan.') },
@@ -59,7 +60,8 @@ export const points: Point[] = [
         p('Mudah sekali menganggapnya belum menjawab. Kamu minta angka detik, ia mengirim kardus. Lalu kamu menyiapkan pertanyaan yang sama dengan kalimat lebih sederhana. Tahan dulu.') },
       { id: 'arti', title: 'Apa yang sebenarnya ia sampaikan', body:
         p('Foto itu menjawab pertanyaan yang lebih penting daripada pertanyaanmu. Ia sudah berhenti menunggu. Baginya, jumlah detik tidak lagi relevan, sebab ia tidak pernah lagi membuka daftar di dalam perumahan.',
-          'Kalimat pendeknya juga memuat petunjuk teknis. Ada tempat yang masih bisa, yaitu pos satpam. Ada tempat yang tidak bisa, yaitu di dalam. Ada kata “dulu”, tanda bahwa menyalin sudah menjadi langkah tetap sebelum bekerja. Kalau kamu hanya mengejar angka, ketiganya lewat begitu saja.') },
+          'Kalimat pendeknya juga memuat petunjuk teknis. Ada tempat yang masih bisa, yaitu pos satpam. Ada tempat yang tidak bisa, yaitu di dalam. Ada kata “dulu”, tanda bahwa menyalin sudah menjadi langkah tetap sebelum bekerja. Kalau kamu hanya mengejar angka, ketiganya lewat begitu saja.') +
+        p('Ada satu hal lagi yang mudah terlewat: ia repot-repot memotret. Orang yang sudah menyerah sepenuhnya akan menjawab “lama, Mas” lalu selesai. Petugas ini ingin kamu melihat keadaannya. Perlakukan foto itu sebagai undangan untuk bertanya lebih jauh, selagi ia masih mau bercerita.') },
       { id: 'tanda', title: 'Tanda serupa yang datang lebih awal', body:
         p('Sebelum foto kardus, biasanya ada isyarat kecil yang terlewat:') +
         ul('Pengguna meminta fitur cetak atau unduh, padahal pekerjaannya selalu di luar ruangan.',
@@ -81,7 +83,8 @@ export const points: Point[] = [
         p('Kalimat ketiga penting. Jangan mencabut alat penggantinya sebelum aplikasimu benar-benar sanggup menggantikan. Pekerjaannya harus tetap jalan besok pagi.') },
       { id: 'hati-hati', title: 'Yang perlu dijaga', body:
         p('Satu foto berasal dari satu orang. Sebelum merombak layar, tanyakan kepada dua atau tiga petugas lain apakah mereka juga mencatat, dan di wilayah mana. Bisa jadi masalahnya hanya di satu perumahan, dan mengunduh daftar sebelum berangkat sudah cukup.',
-          'Perhatikan juga isi catatannya. Sobekan kardus berisi nama dan alamat pelanggan bisa tercecer di jalan. Itu alasan tambahan untuk memperbaiki aplikasi, dan alasan untuk tidak meneruskan foto aslinya ke grup yang anggotanya banyak.') },
+          'Perhatikan juga isi catatannya. Sobekan kardus berisi nama dan alamat pelanggan bisa tercecer di jalan. Itu alasan tambahan untuk memperbaiki aplikasi, dan alasan untuk tidak meneruskan foto aslinya ke grup yang anggotanya banyak.') +
+        p('Terakhir, tahan keinginan untuk langsung membuat fitur “unduh daftar”. Kamu tahu data apa yang dibutuhkan dan di mana, tetapi belum tahu apakah daftarnya berubah di tengah hari. Kalau ada pelanggan baru yang masuk pukul sepuluh, salinan dari pos satpam sudah ketinggalan. Tanyakan hal itu sebelum memilih cara. Satu kalimat jawaban bisa menghemat berhari-hari pekerjaan yang arahnya keliru.') },
     ],
   },
   {
@@ -98,7 +101,8 @@ export const points: Point[] = [
         p('Dalam survei, orang menjawab apa yang mereka ingat dan apa yang terdengar sopan. “Aplikasinya bagus, cuma kadang lama.” Membuat alat pengganti menuntut tenaga setiap hari. Tidak ada yang rela menyalin tiga puluh nama setiap pagi untuk menyenangkan pewawancara.',
           'Karena ada biayanya, alat pengganti juga menyaring yang penting. Buku di klinik tadi mungkin hanya memuat nomor antrean, nama, dan keluhan singkat. Formulir di layar meminta empat belas isian. Selisih antara tiga dan empat belas adalah bahan diskusi yang sangat baik.') +
         iceberg('Buku antrean di meja pendaftaran', 'Bukunya mudah disuruh singkirkan. Yang di bawahnya akan tetap ada.', 'Buku tulis di sebelah komputer',
-          'Halaman antrean terlambat terbuka saat pagi ramai', 'Petugas perlu melihat semua nama sekaligus', 'Dokter bertanya dari ruangan tanpa komputer', 'Pernah sekali data hilang, dan semua orang ingat') },
+          'Halaman antrean terlambat terbuka saat pagi ramai', 'Petugas perlu melihat semua nama sekaligus', 'Dokter bertanya dari ruangan tanpa komputer', 'Pernah sekali data hilang, dan semua orang ingat') +
+        p('Alat pengganti juga merekam perubahan dari waktu ke waktu. Halaman awal buku mungkin rapi dengan enam kolom, lalu makin ke belakang tinggal tiga. Kolom yang ditinggalkan adalah data yang ternyata tidak dibutuhkan siapa pun saat pendaftaran sedang ramai.') },
       { id: 'baca', title: 'Cara membaca sebuah alat pengganti', body:
         p('Bentuk bendanya memberi petunjuk tentang kekurangan yang ditutupnya. Tabel ini titik awal, dan tetap perlu dicocokkan dengan pemakainya.') +
         table(['Benda', 'Kemungkinan kebutuhannya'],
@@ -107,7 +111,8 @@ export const points: Point[] = [
           ['Kertas tempel', 'Ada kode atau aturan yang harus dihafal'],
           ['Tabel hitung pribadi', 'Laporan yang ada tidak menjawab pertanyaan harian'],
           ['Grup percakapan', 'Kabar perubahan tidak sampai lewat aplikasi']) +
-        p('Setelah menduga, ajukan dua pertanyaan: kapan mulai dipakai, dan untuk apa. Pertanyaan pertama sering menunjuk ke satu kejadian, misalnya rilis tertentu atau hari ketika sistem mati. Pertanyaan kedua mencegahmu salah mengira. Buku itu mungkin dibuat untuk serah terima antarpetugas, tanpa hubungan dengan kecepatan.') },
+        p('Setelah menduga, ajukan dua pertanyaan: kapan mulai dipakai, dan untuk apa. Pertanyaan pertama sering menunjuk ke satu kejadian, misalnya rilis tertentu atau hari ketika sistem mati. Pertanyaan kedua mencegahmu salah mengira. Buku itu mungkin dibuat untuk serah terima antarpetugas, tanpa hubungan dengan kecepatan.') +
+        p('Perhatikan pula siapa saja yang memegang benda itu. Buku yang hanya dibuka satu orang mungkin kebiasaan pribadi. Buku yang berpindah tangan setiap pergantian giliran sudah menjadi bagian dari cara kerja, dan aplikasi yang mengabaikannya akan selalu terasa kurang lengkap. Minta izin sebelum memotret isinya, terutama di klinik, karena halaman itu memuat keterangan pasien. Sering kali menyalin judul kolomnya saja sudah cukup untuk kebutuhanmu.') },
       { id: 'taman', title: 'Jalan tanah di tengah rumput', body:
         p('Pengelola taman mengenal gejala serupa. Mereka membangun jalan setapak yang rapi berbelok, lalu beberapa bulan kemudian muncul garis tanah gundul yang memotong rumput. Orang-orang memilih rute yang lebih pendek menuju gerbang.',
           'Pengelola bisa memasang pagar. Bisa juga memindahkan jalan setapaknya ke garis itu, karena ribuan kaki sudah menunjukkan arah yang dicari. Garis tanah tersebut tidak pernah ditulis sebagai saran, tetapi pesannya sulit dibantah.',
@@ -144,16 +149,18 @@ export const points: Point[] = [
       { id: 'biaya', title: 'Keputusan keliru yang lahir darinya', body:
         p('Mitos ini mahal karena menutup percakapan. Keluhan dijawab dengan “di sini lancar”, dan pelapor belajar bahwa melapor tidak ada gunanya. Tiketnya ditutup dengan catatan tidak bisa diulang.',
           'Ia juga merusak penambahan fitur. Setiap pustaka baru, huruf baru, atau gambar latar terasa gratis di mejamu. Satu per satu masuk tanpa ada yang keberatan. Ketika halaman akhirnya berat untuk semua orang, tidak ada satu perubahan yang bisa ditunjuk.',
-          'Guru di lapangan menanggung hasilnya. Ia menunggu nama siswa muncul sementara tiga puluh anak mulai berpencar, lalu memutuskan mengabsen nanti saja dari ingatan.') },
+          'Guru di lapangan menanggung hasilnya. Ia menunggu nama siswa muncul sementara tiga puluh anak mulai berpencar, lalu memutuskan mengabsen nanti saja dari ingatan.') +
+        p('Ada biaya lain yang lebih halus. Karena kecepatan tidak pernah dianggap masalah, tidak ada yang mencatatnya. Ketika suatu hari kepala sekolah bertanya apakah versi baru lebih lambat daripada versi lama, tim hanya bisa menjawab dengan perasaan masing-masing.') },
       { id: 'ganti', title: 'Yang lebih layak dipercaya', body:
         p('Gantilah keyakinan itu dengan kalimat yang lebih sempit: ' + b('“di keadaan terbaik, halaman ini cepat.”') + ' Pernyataan itu benar dan berguna. Ia memberi batas bawah. Pengguna sungguhan hampir selalu menunggu lebih lama dari itu, dan pertanyaannya tinggal seberapa lama.',
-          'Untuk mendekati jawabannya, sebutkan syarat setiap kali kamu mengucapkan angka. “Dua detik” belum cukup. “Dua detik di HP lama, data seluler, setelah data aplikasi dihapus, dengan tiga kelas” sudah bisa dibandingkan minggu depan.',
+          'Untuk mendekati jawabannya, sebutkan syarat setiap kali kamu mengucapkan angka. “Dua detik” belum cukup. “Dua detik di HP lama, data seluler, setelah data aplikasi dihapus, dengan tiga kelas” sudah bisa dibandingkan dengan pengukuran berikutnya.',
           'Kalau aplikasimu sudah dipakai banyak orang, kumpulkan waktu muat dari perangkat mereka dengan cara yang wajar dan diberitahukan. Lalu jangan berhenti di rata-rata. Contohnya, sembilan orang yang menunggu satu detik dan satu orang yang menunggu tiga puluh satu detik menghasilkan rata-rata empat detik. Tidak seorang pun mengalami empat detik itu. Lihat kelompok yang paling lambat secara terpisah.') },
       { id: 'kapan-benar', title: 'Kapan mejamu memang mewakili', body:
         p('Ada keadaan ketika ukuran dari meja sudah memadai. Aplikasi kepegawaian yang hanya dibuka staf dari laptop kantor memang hidup di lingkungan yang mirip mejamu. Mengukurnya di sana masuk akal, asal jumlah datanya setara dengan data sungguhan.',
           'Meja juga tempat yang baik untuk membandingkan. Kalau kemarin sebuah kueri butuh dua detik dan hari ini delapan detik pada mesin yang sama, ada yang memburuk, di mana pun pemakainya berada. Lebih lagi, sesuatu yang sudah lambat di kantor tidak mungkin membaik di lapangan. Perbaiki itu dulu sebelum pergi ke mana-mana.') },
       { id: 'uji-kalimat', title: 'Satu kebiasaan untuk rapat berikutnya', body:
-        p('Saat ada yang berkata “sudah cepat”, tambahkan pertanyaan ringan: “Cepat di mana?” Ajukan juga kepada dirimu sendiri. Kalau jawabannya hanya satu tempat dan tempat itu punya kursi empuk, kamu masih punya satu pengukuran yang belum dilakukan.') },
+        p('Saat ada yang berkata “sudah cepat”, tambahkan pertanyaan ringan: “Cepat di mana?” Ajukan juga kepada dirimu sendiri. Kalau jawabannya hanya satu tempat dan tempat itu punya kursi empuk, kamu masih punya satu pengukuran yang belum dilakukan.') +
+        p('Lalu lakukan satu hal kecil: pinjam HP paling tua di ruangan, matikan Wi-Fi-nya, dan buka halaman absensi dengan akun yang berisi kelas sungguhan. Taruh HP itu di tengah meja saat rapat. Beberapa detik menunggu bersama-sama biasanya lebih meyakinkan daripada sepuluh menit penjelasan tentang jaringan.') },
     ],
   },
   {
@@ -173,7 +180,8 @@ export const points: Point[] = [
           b('Pergi ke tempat yang buruk.') + ' Parkiran bawah tanah, tangga darurat, lift, atau pojok gudang. Cari yang sinyalnya masih ada tetapi payah.',
           b('Buka dan hitung.') + ' Mulai saat ikon ditekan. Hentikan ketika kode QR dan nomor gerbong terbaca. Rekam layar kalau bisa, supaya jarimu tidak perlu cekatan.',
           b('Ulangi tiga kali.') + ' Sinyal berubah-ubah, dan satu percobaan bisa kebetulan. Catat ketiganya.') +
-        p('Lima menit berlaku setelah persiapannya beres. Kalau unduhannya tidak kunjung selesai, berhenti pada menit kedua dan tulis “lebih dari 120 detik”. Itu juga hasil.') },
+        p('Lima menit berlaku setelah persiapannya beres. Kalau unduhannya tidak kunjung selesai, berhenti pada menit kedua dan tulis “lebih dari 120 detik”. Itu juga hasil.') +
+        p('Satu catatan tentang keselamatan dan sopan santun. Jangan menguji di jalur mobil, dan jangan memakai tiket sungguhan milik penumpang. Siapkan akun uji dengan tiket contoh yang datanya selengkap tiket asli, termasuk nama yang panjang dan perjalanan dengan dua kali pindah kereta.') },
       { id: 'catatan', title: 'Contoh catatan dan cara membacanya', body:
         p('Angka berikut contoh untuk halaman tiket tadi:') +
         table(['Tempat', 'Detik sampai QR terbaca', 'Yang terlihat selama menunggu'],
@@ -194,7 +202,8 @@ export const points: Point[] = [
           'Perekam layar atau penghitung waktu siap',
           'Tiga percobaan dicatat, termasuk yang gagal',
           'Tempat, HP, dan jam ikut ditulis',
-          'Satu perbaikan dipilih sebelum kembali ke meja') },
+          'Satu perbaikan dipilih sebelum kembali ke meja') +
+        p('Selama menunggu di parkiran, perhatikan juga apa yang kamu lakukan. Kalau tanganmu tergoda menekan layar berkali-kali atau menutup lalu membuka aplikasi, penumpang pasti melakukannya juga. Catat godaan itu. Mungkin tombol yang ditekan tiga kali mengirim tiga permintaan, dan itu temuan yang layak diperiksa sesudahnya.') },
       { id: 'batas', title: 'Yang tidak bisa dijawab parkiran', body:
         p('Uji ini memberi rasa dan angka awal. Ia sulit diulang persis, sebab sinyal parkiran berubah menurut jumlah mobil, pintu, dan jam. Untuk membandingkan dua versi kode dengan teliti, jaringan yang diperlambat lewat alat pengembang lebih cocok.',
           'Ia juga hanya mewakili satu operator dan satu gedung. Kalau penggunamu tersebar di kepulauan, parkiran adalah awal yang baik untuk menyadari masalah, dan mereka sendiri tetap sumber terbaik untuk mengetahui ukurannya. Simpan tabel pertamamu. Beberapa bulan lagi ia menjadi titik awal yang kamu syukuri.') },
@@ -210,7 +219,8 @@ export const points: Point[] = [
       { id: 'gambar', title: 'Gambar pertama di kepalamu', body:
         p('Saat merancang layar, kamu selalu membayangkan seseorang, walaupun tidak sadar. Biasanya orang itu mirip kamu: dua tangan bebas, perhatian penuh, lampu cukup terang.',
           'Sekarang pikirkan aplikasi pesanan katering. Pemakainya berdiri di dapur, tangannya basah, dan ia ingin tahu berapa porsi yang harus dibungkus sebelum pukul sebelas. Ia melihat layar dari jarak satu meter. Rancangan yang nyaman untuk orang pertama bisa gagal total untuk orang kedua.',
-          'Pertanyaan-pertanyaan di bawah ini dikerjakan paling baik dengan kertas. Jawab yang kamu tahu, dan tulis “belum tahu” dengan jujur untuk sisanya.') },
+          'Pertanyaan-pertanyaan di bawah ini dikerjakan paling baik dengan kertas. Jawab yang kamu tahu, dan tulis “belum tahu” dengan jujur untuk sisanya.') +
+        p('Sediakan sekitar lima belas menit. Kalau kamu mengerjakannya bersama rekan, isi kertas masing-masing dulu tanpa saling mengintip. Perbedaan jawaban antara perancang, programmer, dan orang layanan pelanggan sering lebih menarik daripada jawabannya sendiri.') },
       { id: 'tempat', title: 'Di mana, dan dari mana kamu tahu?', body:
         p('Tulis tiga tempat aplikasimu dibuka. Di samping masing-masing, tulis sumbernya: melihat sendiri, diberi tahu pengguna, membaca data, atau menebak.',
           'Kalau ketiganya “menebak”, kamu sedang merancang untuk tokoh rekaan. Itu keadaan awal yang umum dan mudah diperbaiki. Kalau sumbernya “data”, periksa apa yang data itu katakan. Kota dan jenis perangkat bisa terbaca, sedangkan tangan basah tidak. Kalau kamu pernah melihat sendiri, ingat kapan terakhir kalinya. Dapur yang kamu kunjungi dua tahun lalu mungkin sudah berganti orang.') },
@@ -221,7 +231,8 @@ export const points: Point[] = [
         p('Aplikasi yang sama bisa menempati beberapa kotak. Menyusun menu mingguan boleh memakai tabel padat, sedangkan daftar porsi pagi hari butuh angka besar dan sedikit tombol. Kalau semua layarmu dirancang untuk kotak kiri bawah, kamu sudah menemukan ketimpangannya.') },
       { id: 'kejutan', title: 'Tempat mana yang pernah mengejutkanmu?', body:
         p('Ingat satu kali kamu mengetahui aplikasimu dipakai di tempat yang tidak terduga: lorong rumah sakit, sawah, di atas perahu, di kasir saat listrik padam. Lalu jawab lanjutannya: apa yang berubah pada kodemu setelah itu?',
-          'Ada tiga jawaban yang sering muncul. Kalau ada yang berubah, tulis perubahannya, karena itu bukti bahwa kabar dari luar sampai ke meja kerjamu. Kalau tidak ada yang berubah, cari tahu di mana kabarnya berhenti. Mungkin menjadi bahan obrolan makan siang dan tidak pernah menjadi tiket. Kalau kamu tidak punya kejutan sama sekali, kemungkinan besar belum ada jalur bagi kejutan untuk sampai kepadamu.') },
+          'Ada tiga jawaban yang sering muncul. Kalau ada yang berubah, tulis perubahannya, karena itu bukti bahwa kabar dari luar sampai ke meja kerjamu. Kalau tidak ada yang berubah, cari tahu di mana kabarnya berhenti. Mungkin menjadi bahan obrolan makan siang dan tidak pernah menjadi tiket. Kalau kamu tidak punya kejutan sama sekali, kemungkinan besar belum ada jalur bagi kejutan untuk sampai kepadamu.') +
+        p('Kalau kamu punya beberapa kejutan, cari kesamaannya. Mungkin semuanya terjadi saat orang sedang berdiri, atau saat dua orang berbagi satu HP. Satu pola seperti itu lebih berguna bagi rancanganmu daripada sepuluh cerita lucu yang berdiri sendiri.') },
       { id: 'gangguan', title: 'Apa yang paling mungkin memutus pekerjaannya?', body:
         p('Pilih satu tugas penting, misalnya menandai pesanan sudah dikirim. Bayangkan gangguan yang wajar di tempat itu, lalu beri titik menurut dugaanmu. Contoh untuk dapur katering:') +
         dots('Gangguan di dapur pukul sepuluh', 'Titik ini dugaan untuk memulai percakapan. Biarkan pemakai mengoreksinya.',
@@ -229,7 +240,8 @@ export const points: Point[] = [
           ['Dipanggil orang', 4, 'Layar ditinggal di tengah isian'],
           ['Sinyal lemah', 3, 'Dapur ada di belakang tembok tebal'],
           ['Silau', 1, 'Ruangannya teduh']) +
-        p('Perhatikan bahwa sinyal hanya menempati urutan ketiga di sini. Untuk petugas ladang, urutannya bisa terbalik. Susunan inilah yang membedakan aplikasimu dari nasihat umum tentang aplikasi seluler.') },
+        p('Perhatikan bahwa sinyal hanya menempati urutan ketiga di sini. Untuk petugas ladang, urutannya bisa terbalik. Susunan inilah yang membedakan aplikasimu dari nasihat umum tentang aplikasi seluler.') +
+        p('Setelah titiknya terisi, ambil gangguan tertinggi dan buka layar yang bersangkutan. Tanyakan apa yang sudah kamu lakukan untuk menghadapinya. Kalau jawabannya kosong, kamu baru saja menemukan ketidakcocokan antara yang kamu tahu dan yang kamu buat. Temuan semacam ini sering murah diperbaiki, misalnya dengan memperbesar tombol atau meminta konfirmasi hanya pada tindakan yang sulit dibatalkan.') },
       { id: 'langkah', title: 'Satu langkah sesudah membaca', body:
         p('Lihat kembali jawabanmu dan cari “belum tahu” yang paling mengganggu. Kirim satu pesan kepada satu pemakai: “Boleh cerita, terakhir kali membuka aplikasi kami, sedang di mana dan sambil apa?”',
           'Pertanyaan tentang kejadian terakhir lebih mudah dijawab daripada pertanyaan tentang kebiasaan. Jawabannya juga lebih bisa dipercaya. Taruh balasannya di tempat kamu biasa membuat rancangan. Lain kali kamu menggeser sebuah tombol, orang di kepalamu sudah punya dapur, punya jam, dan tangannya basah.') },

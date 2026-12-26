@@ -33,7 +33,8 @@ export const points: Point[] = [
           ['Jeda ke server', 'Banyaknya bolak-balik'],
           ['Sinyal putus mendadak', 'Percobaan ulang dan pesan yang jelas'],
           ['Paket data pemakai yang terbatas', 'Unduhan yang hanya terjadi bila perlu']) +
-        p('Baris terakhir layak direnungkan. Sembilan puluh megabita setiap pagi memakan kuota orang yang menghitung pengeluarannya. Aplikasi yang akhirnya terbuka pun masih bisa merugikan.') },
+        p('Baris terakhir layak direnungkan. Sembilan puluh megabita setiap pagi memakan kuota orang yang menghitung pengeluarannya. Aplikasi yang akhirnya terbuka pun masih bisa merugikan.') +
+        p('Isi tabel seperti ini bersama rekan yang memegang server dan rekan yang memegang tampilan. Kolom kanan biasanya melintasi batas pekerjaan mereka: foto kecil disiapkan di server, sedangkan urutan tampil diatur di aplikasi. Kalau dikerjakan sendiri-sendiri, masing-masing mudah mengira bagian yang berat ada di pihak lain.') },
       { id: 'perbaiki', title: 'Urutan perbaikan yang masuk akal', body:
         ol('Tampilkan harga begitu tiba. Ini sering bisa selesai dalam waktu singkat dan langsung terasa.',
           'Sediakan foto kecil di server. Foto selebar perangko cukup beberapa puluh kilobita, bahkan kurang.',
@@ -61,7 +62,8 @@ export const points: Point[] = [
         p('Tiga kiriman itu berangkat dari tempat yang sama, hampir pada waktu yang sama. Kalau penjelasan rapat tadi lengkap, seharusnya tidak satu pun sampai kepadamu.') },
       { id: 'terjadi', title: 'Apa yang terjadi di ruang rapat', body:
         p('Tidak ada yang berbohong atau malas. Penjelasan “jaringan” punya tiga sifat yang membuatnya mudah diterima. Ia masuk akal, ia pernah benar sebelumnya, dan ia tidak menunjuk siapa pun di ruangan. Rapat pun bisa selesai tepat waktu.',
-          'Yang luput adalah satu pertanyaan pembanding: apa lagi yang seharusnya gagal kalau penjelasan ini benar? Dugaan yang baik punya akibat yang bisa diperiksa. Kalau jaringannya mati, pesan suara ikut mati. Pesan suaranya hidup, jadi dugaan itu setidaknya kurang satu bagian.') },
+          'Yang luput adalah satu pertanyaan pembanding: apa lagi yang seharusnya gagal kalau penjelasan ini benar? Dugaan yang baik punya akibat yang bisa diperiksa. Kalau jaringannya mati, pesan suara ikut mati. Pesan suaranya hidup, jadi dugaan itu setidaknya kurang satu bagian.') +
+        p('Coba perhatikan pula siapa yang tidak ada di ruangan. Petugas perpustakaan keliling tidak ikut rapat, sehingga tidak ada yang bisa berkata, “Tapi tadi saya baru kirim foto dari sana.” Satu kalimat dari orang lapangan bisa membatalkan kesimpulan yang disepakati lima orang di kantor.') },
       { id: 'adil', title: 'Bersikap adil pada pembandingnya', body:
         p('Sebelum terlalu bersemangat, ingat bahwa aplikasi pesan memang dirancang untuk keadaan sulit. Suaranya dimampatkan, fotonya dikecilkan sebelum dikirim, dan kiriman yang gagal dicoba lagi diam-diam di belakang layar. Pesan yang kamu terima bisa saja menunggu beberapa menit sebelum benar-benar berangkat.',
           'Jadi sampainya pesan tidak membuktikan bahwa jaringannya baik. Ia membuktikan bahwa ' + b('ada cara membawa informasi berguna lewat jaringan seburuk itu') + '. Aplikasimu belum memakai cara tersebut, dan itulah celah yang bisa dikerjakan.') },
@@ -72,11 +74,13 @@ export const points: Point[] = [
           { at: 'Menit 4–6', title: 'Bandingkan', text: 'Cek ukuran foto dan pesan suara yang kamu terima. Berapa kali lipat bedanya?', tag: 'pembanding' },
           { at: 'Menit 6–9', title: 'Cari yang terberat', text: 'Ternyata seluruh sampul buku ikut diunduh sebelum formulir muncul.' },
           { at: 'Menit 10', title: 'Kabari tim', text: 'Kirim angkanya beserta tangkapan layar.', mood: 'up' }) +
-        p('Kalau pada menit keempat totalnya ternyata kecil, itu juga berguna. Kamu bisa beralih memeriksa jumlah permintaan, batas waktu, atau galat di server, tanpa harus menebak dari nol.') },
+        p('Kalau pada menit keempat totalnya ternyata kecil, itu juga berguna. Kamu bisa beralih memeriksa jumlah permintaan, batas waktu, atau galat di server, tanpa harus menebak dari nol.') +
+        p('Jaga agar sepuluh menit ini tidak melebar menjadi perbaikan. Dorongan untuk langsung mengecilkan sampul buku akan kuat, karena kamu sudah melihat pelakunya. Tetapi kamu belum tahu kenapa sampul itu dimuat di sana. Barangkali petugas memakainya untuk mencocokkan buku di tangan anak. Kumpulkan angkanya dulu, tanyakan kegunaannya, baru sentuh kodenya.') },
       { id: 'membuka', title: 'Membuka lagi pembahasan yang sudah ditutup', body:
         p('Bagian tersulit sering kali sosial. Label sudah dipasang, orang sudah pindah topik, dan kamu tidak ingin tampak mengoreksi rapat. Datanglah dengan pengamatan dan beri ruang bagi penjelasan lama untuk tetap separuh benar.') +
         quote('“Soal perpustakaan keliling, sinyalnya memang lemah. Tapi fotonya sampai ke kita, ukurannya sekitar 200 KB. Halaman pinjam kita minta 18 MB sebelum menampilkan formulir. Aku mau coba dahulukan formulirnya, boleh pakai setengah hari?”') +
-        p('Angka di kutipan itu contoh. Susunannya yang bekerja: akui yang benar, tunjukkan pembandingnya, sebutkan satu tindakan dan harganya. Tidak ada kalimat yang memaksa siapa pun mengaku keliru.') },
+        p('Angka di kutipan itu contoh. Susunannya yang bekerja: akui yang benar, tunjukkan pembandingnya, sebutkan satu tindakan dan harganya. Tidak ada kalimat yang memaksa siapa pun mengaku keliru.') +
+        p('Pilih tempat bicara yang sesuai. Kalau temuannya menyangkut kode seseorang, kabari orang itu lebih dulu sebelum menulis di grup. Ia mungkin punya alasan yang belum kamu ketahui, dan ia lebih mudah membantu ketika tidak sedang ditonton banyak orang.') },
       { id: 'kapan-berhenti', title: 'Kapan membiarkan labelnya', body:
         p('Ganjalan tidak selalu berujung temuan. Kalau keluhan hanya datang sekali saat satu kota mengalami gangguan operator, halamanmu ringan, dan setelah itu tidak terulang, biarkan tiketnya beristirahat.',
           'Balas saja petugasnya dengan kabar yang jujur dan cara sementara yang bisa dipakai, misalnya membuka halaman pinjam sebelum mobil berangkat. Sepuluh menitmu tetap tidak sia-sia, karena label “jaringan” sekarang punya alasan yang tertulis di bawahnya.') },
@@ -99,7 +103,8 @@ export const points: Point[] = [
         vs('Dua dugaan, dua perlakuan', 'Yang biasa terjadi', 'Yang lebih adil',
           ['“Operatornya lambat” langsung diterima', 'Diminta satu bukti'],
           ['“Kode kita salah” diuji berhari-hari', 'Diuji dengan bukti yang setara'],
-          ['Tiket ditutup setelah ada penyebab', 'Ditutup setelah ada tindakan']) },
+          ['Tiket ditutup setelah ada penyebab', 'Ditutup setelah ada tindakan']) +
+        p('Kata yang dipakai ikut berperan. “Dari pihak luar” terdengar seperti akhir perkara, padahal kalimat itu hanya menyebut lokasi. Coba ganti dengan “dari pihak luar, dan akan terjadi lagi”. Tambahan pendek itu mengubah suasana, karena sesuatu yang pasti berulang terasa perlu dipersiapkan.') },
       { id: 'tanya', title: 'Satu pertanyaan sambungan', body:
         p('Setiap kali menemukan penyebab di luar kendali, tambahkan: “Mengingat itu akan terus terjadi, bagian mana yang masih di tanganku?” Pertanyaan ini sengaja menerima penyebabnya sebagai keadaan tetap. Kamu tidak perlu berdebat siapa yang salah.') +
         table(['Penyebab dari luar', 'Yang masih di tanganmu'],
@@ -107,7 +112,8 @@ export const points: Point[] = [
           ['Layanan pembayaran sering mati', 'Pesan yang jelas, pemeriksaan status susulan'],
           ['Pengguna salah ketik nomor', 'Format masukan, halaman konfirmasi'],
           ['HP pengguna sudah tua', 'Berat halaman, versi yang didukung']) +
-        p('Isian kolom kanan jarang menyelesaikan semuanya. Ia mengurangi berapa kali penyebab luar itu berubah menjadi kerugian bagi orang yang memakai aplikasimu.') },
+        p('Isian kolom kanan jarang menyelesaikan semuanya. Ia mengurangi berapa kali penyebab luar itu berubah menjadi kerugian bagi orang yang memakai aplikasimu.') +
+        p('Waktu bertanya juga penting. Ajukan setelah penyebab luarnya diakui bersama. Kalau kamu melemparkannya terlalu cepat, orang mendengarnya sebagai tuduhan bahwa mereka mencari alasan, dan pembahasan kembali ke soal siapa yang salah.') },
       { id: 'payung', title: 'Hujan, warung tenda, dan terpal', body:
         p('Penjual nasi goreng tenda tahu bahwa hujan mengurangi pembeli. Itu penjelasan yang benar untuk malam yang sepi, dan ia tidak bisa mengatur cuaca.',
           'Penjual yang berhenti di situ hanya bisa menunggu musim berganti. Penjual lain memperhatikan bahwa pembeli sebenarnya masih lewat, tetapi tidak mau turun karena kursinya basah. Ia menambah terpal samping dan menerima pesanan yang diambil dari dalam mobil. Hujannya tetap sama deras.',
@@ -132,7 +138,8 @@ export const points: Point[] = [
     sections: [
       { id: 'terasa', title: 'Mata menilai dari yang terlihat', body:
         p('Di dunia benda, yang kecil memang ringan. Prangko lebih ringan daripada poster. Wajar kalau gambar mungil di layar terasa hemat, apalagi kamu sendiri yang menulis ukurannya di kode.',
-          'Alat yang kita pakai ikut menguatkan kesan itu. Begitu lebarnya diatur 96 piksel, foto langsung menyusut rapi di layar. Tidak ada peringatan bahwa berkas aslinya tetap datang utuh, lalu dikecilkan oleh HP penerima setelah sampai.') },
+          'Alat yang kita pakai ikut menguatkan kesan itu. Begitu lebarnya diatur 96 piksel, foto langsung menyusut rapi di layar. Tidak ada peringatan bahwa berkas aslinya tetap datang utuh, lalu dikecilkan oleh HP penerima setelah sampai.') +
+        p('Toko kue juga jarang melihat akibatnya. Pemiliknya memeriksa katalog dari rumah, dengan Wi-Fi, setelah semua foto tersimpan di HP-nya dari kunjungan sebelumnya. Baginya, foto-foto itu memang muncul seketika.') },
       { id: 'dua-ukuran', title: 'Tiga ukuran yang sering tertukar', body:
         p('Bayangkan toko kue rumahan yang mengunggah foto langsung dari kamera. Satu foto punya tiga ukuran, dan masing-masing membebani hal yang berbeda.') +
         table(['Ukuran', 'Contoh', 'Yang dibebani'],
@@ -161,7 +168,8 @@ export const points: Point[] = [
           'Ada juga saat ketika berkas besar disengaja. Galeri fotografer atau hasil rontgen membutuhkan detail. Di sana, tampilkan versi kecil dulu dan minta persetujuan lewat ketukan sebelum mengambil yang utuh.') },
       { id: 'cek', title: 'Memeriksanya dalam satu menit', body:
         p('Buka katalogmu di peramban, klik kanan pada satu gambar, lalu pilih inspeksi. Bandingkan ukuran tampil dengan ukuran aslinya yang disebut di alat pengembang. Kalau aslinya lebih dari tiga atau empat kali lebar tampil, kamu menemukan bobot yang bisa dibuang tanpa seorang pun melihat bedanya.',
-          'Kerjakan mulai dari gambar yang paling sering muncul di daftar. Satu perbaikan di sana berlaku empat puluh kali pada setiap kunjungan.') },
+          'Kerjakan mulai dari gambar yang paling sering muncul di daftar. Satu perbaikan di sana berlaku empat puluh kali pada setiap kunjungan.') +
+        p('Lakukan juga dari sisi pengunggah. Coba unggah satu foto langsung dari kamera HP, lalu lihat berkas apa yang disajikan di katalog. Kalau berkasnya sama persis dengan yang diunggah, perbaikan di satu titik itu akan menolong semua foto yang datang sesudahnya. Foto lama perlu diolah ulang sekali, dan pekerjaan itu bisa berjalan bertahap pada malam hari tanpa mengganggu pembeli.') },
     ],
   },
   {
@@ -177,7 +185,8 @@ export const points: Point[] = [
           'Buka alat pengembang, lalu tab ' + b('Network') + '.',
           'Centang ' + b('Disable cache') + ' agar semua berkas diunduh ulang, seperti pada kunjungan pertama.',
           'Biarkan alatnya terbuka, lalu muat ulang halaman.') +
-        p('Untuk aplikasi HP, fungsinya sama dengan nama berbeda. Android Studio punya pemantau jaringan, Flutter dan alat lain juga menyediakan panel serupa. Cari daftar permintaan beserta ukuran dan waktunya.') },
+        p('Untuk aplikasi HP, fungsinya sama dengan nama berbeda. Android Studio punya pemantau jaringan, Flutter dan alat lain juga menyediakan panel serupa. Cari daftar permintaan beserta ukuran dan waktunya.') +
+        p('Pilih juga keadaan jaringannya. Menu pembatas laju di panel yang sama menyediakan beberapa pilihan lambat. Untuk urusan berat halaman, laju tidak mengubah angkanya. Namun ia membantumu merasakan urutan: apa yang muncul dulu, apa yang menunggu, dan berapa lama layar kosong dibiarkan tanpa penjelasan.') },
       { id: 'baca', title: 'Baca angka yang tepat', body:
         p('Di bagian bawah panel biasanya ada dua angka: jumlah yang dikirim lewat jaringan dan jumlah setelah dibuka. Yang pertama lebih kecil karena berkas teks dimampatkan dalam perjalanan. Untuk urusan sinyal dan kuota, pakai angka yang dikirim. Angka kedua berguna ketika kamu membahas kerja HP setelah berkas sampai.',
           'Klik judul kolom ukuran untuk mengurutkan dari yang terbesar. Misalkan halaman jadwal dokter menghasilkan ini:') +
@@ -241,13 +250,15 @@ export const points: Point[] = [
           ['Tim kami', 'Memeriksa berarti mengaku punya utang pekerjaan'],
           ['Satu orang', 'Ada bagian kode yang sungkan dibicarakan'],
           ['Aku', 'Kamu sudah punya dugaan tentang penyebab aslinya']) +
-        p('Jawaban terakhir paling berguna. Sering kali orang yang paling cepat menyebut jaringan adalah orang yang samar-samar ingat pernah menulis kueri tanpa batas jumlah. Rasa tidak enak itu petunjuk, dan kamu boleh menindaklanjutinya tanpa mengumumkan apa pun.') },
+        p('Jawaban terakhir paling berguna. Sering kali orang yang paling cepat menyebut jaringan adalah orang yang samar-samar ingat pernah menulis kueri tanpa batas jumlah. Rasa tidak enak itu petunjuk, dan kamu boleh menindaklanjutinya tanpa mengumumkan apa pun.') +
+        p('Jangan mengajukan pertanyaan ini di depan umum sebagai pembuka. Terdengar seperti interogasi, dan orang akan membela diri. Pakai dulu untuk membaca reaksimu sendiri ketika seseorang menyebut modul yang kamu tulis.') },
       { id: 'periksa', title: 'Pernahkah pemeriksaan membalik dugaanmu?', body:
         p('Ingat satu kejadian ketika kamu yakin penyebabnya di luar, lalu menemukan sebagiannya di kodemu sendiri. Tulis apa yang membuatmu memeriksa lebih jauh. Apakah ada orang yang bertanya, angka yang janggal, atau sekadar waktu luang?',
           'Kalau pemicunya selalu waktu luang, pemeriksaan di timmu bergantung pada kebetulan. Kalau pemicunya seseorang yang suka bertanya, jaga orang itu baik-baik. Kalau kamu tidak ingat satu pun kejadian, ada dua kemungkinan: dugaanmu selama ini selalu tepat, atau tidak pernah diuji. Kamu mungkin sudah tahu mana yang lebih masuk akal.') },
       { id: 'pengguna', title: 'Bagaimana kamu menyebut penggunanya?', body:
         p('Perhatikan juga kambing hitam yang berwujud manusia. “Tidak sabar”, “gaptek”, “malas baca”. Sebutan ini lebih merusak daripada menyalahkan peramban, karena ia mengubah cara kamu mendengar laporan berikutnya.',
-          'Coba terjemahkan setiap sebutan menjadi keadaan. “Tidak sabar” menjadi “menekan tombol lima kali karena tidak ada tanda bahwa pesanannya diproses”. “Gaptek” menjadi “tidak menemukan menu yang tersembunyi di balik ikon”. Setelah diterjemahkan, hampir semuanya berubah menjadi pekerjaan yang bisa dikerjakan. Kalau ada sebutan yang tidak bisa kamu terjemahkan, mungkin kamu belum tahu apa yang sebenarnya terjadi.') },
+          'Coba terjemahkan setiap sebutan menjadi keadaan. “Tidak sabar” menjadi “menekan tombol lima kali karena tidak ada tanda bahwa pesanannya diproses”. “Gaptek” menjadi “tidak menemukan menu yang tersembunyi di balik ikon”. Setelah diterjemahkan, hampir semuanya berubah menjadi pekerjaan yang bisa dikerjakan. Kalau ada sebutan yang tidak bisa kamu terjemahkan, mungkin kamu belum tahu apa yang sebenarnya terjadi.') +
+        p('Dengarkan sebutan itu selama beberapa hari, termasuk yang diucapkan sambil bercanda. Lelucon tentang pengguna sering menandai bagian aplikasi yang diam-diam sudah kalian anggap tidak perlu diperbaiki.') },
       { id: 'langkah', title: 'Beri kambing hitammu pengadilan yang layak', body:
         p('Langkah berikutnya cukup satu. Pilih penjelasan favorit timmu dan satu keluhan yang sedang terbuka. Sebelum menerima penjelasan itu, minta satu bukti yang bisa didapat dalam lima belas menit: ukuran halaman, waktu jawab server, atau percobaan di perangkat yang disalahkan.',
           'Kalau terbukti, tulis buktinya di tiket dan lanjutkan dengan tenang. Kalau tidak, sampaikan tanpa mencari pelaku: “Kukira jaringannya, ternyata kueri kita butuh enam detik.” Kalimat seperti itu, diucapkan oleh orang yang tadinya ikut menuduh, memberi izin kepada seluruh tim untuk keliru dengan jujur. Lama-lama penjelasan yang siap di ujung lidah berganti menjadi pertanyaan yang siap diajukan.') },

@@ -1,4 +1,4 @@
-import { p, ul, ol, b, quote, table, vs, checks, stack, hub, receipt, range, dots, cycle, chat, iceberg } from '../../blog-html';
+import { p, ul, ol, b, quote, table, checks, stack, hub, receipt, range, dots, cycle, chat, iceberg } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -32,7 +32,8 @@ export const points: Point[] = [
           'Forum tanya jawab juga membawa kewajiban. Begitu orang bisa menulis untuk dilihat orang lain, toko mengharapkan cara menyaring, melaporkan, dan memblokir. Fitur yang kamu kira selesai ternyata masih kurang separuh.') },
       { id: 'cara', title: 'Cukup baca di sekitar titiknya', body:
         p('Cara membaca yang hemat mirip mencari alamat. Kamu tidak menghafal seluruh peta kota. Kamu menuju satu jalan, lalu melihat gang di kiri dan kanannya. Cari kata kunci untuk satu kegiatan, baca bagiannya, dan lanjutkan ke paragraf tetangganya, sebab pengecualian sering diletakkan di sana.',
-          'Catat tiga hal: tautannya, kalimat yang menyangkut fiturmu dengan kata-katamu sendiri, dan tanggal kamu membacanya. Tanggal itu penting. Pedoman toko diperbarui dari waktu ke waktu, sehingga catatan tanpa tanggal pelan-pelan berubah menjadi kabar burung buatanmu sendiri.') },
+          'Catat tiga hal: tautannya, kalimat yang menyangkut fiturmu dengan kata-katamu sendiri, dan tanggal kamu membacanya. Tanggal itu penting. Pedoman toko diperbarui dari waktu ke waktu, sehingga catatan tanpa tanggal pelan-pelan berubah menjadi kabar burung buatanmu sendiri.') +
+        p('Mulailah dari sumber aslinya, lalu pakai terjemahan atau ringkasan sebagai pembantu. Ringkasan sering membuang kata “kecuali” dan “jika”, dua kata yang paling menentukan nasib fiturmu.') },
       { id: 'sekarang', title: 'Kalau aplikasinya sudah telanjur jadi', body:
         p('Membaca belakangan tetap lebih baik daripada menunggu ditolak. Hanya saja, tujuannya berganti. Kamu tidak lagi memilih rancangan. Kamu sedang mengukur jarak antara yang sudah dibuat dan yang diminta.') +
         table(['Jaraknya', 'Contoh', 'Langkah'],
@@ -63,7 +64,8 @@ export const points: Point[] = [
           ['Animasi hati saat menyukai', '1 hari'],
           ['Mengganti pustaka gambar', '4 hari'],
           ['Membaca pedoman toko', 'tidak ada']) +
-        p('Struk seperti ini jarang menandakan kemalasan. Tiga baris teratas punya hasil yang tampak dan orang yang menunggu. Baris terakhir tidak punya keduanya. Tidak ada tiket bernama “baca aturan”, jadi tidak ada yang mengingatkanmu, termasuk dirimu sendiri.') },
+        p('Struk seperti ini jarang menandakan kemalasan. Tiga baris teratas punya hasil yang tampak dan orang yang menunggu. Baris terakhir tidak punya keduanya. Tidak ada tiket bernama “baca aturan”, jadi tidak ada yang mengingatkanmu, termasuk dirimu sendiri.') +
+        p('Ada hal lain yang layak dilihat. Tombol lapor sebenarnya pernah terlintas di pikiran seseorang, mungkin saat pertama kali fitur pesan dibuat. Ide itu lewat begitu saja karena tidak ada yang bisa menjawab “memangnya wajib?”. Kalau halamannya sudah terbuka waktu itu, pertanyaannya selesai dalam dua menit dan tombolnya ikut dibuat bersama fiturnya.') },
       { id: 'tanda', title: 'Tanda yang bisa terlihat lebih awal', body:
         ul('Kamu bisa menyebut warna merek toko itu, tetapi tidak bisa menyebut satu pun pasal yang menyangkut fiturmu.',
           'Diskusi tentang aturan berakhir dengan “kayaknya aman”, lalu semua kembali bekerja.',
@@ -77,7 +79,8 @@ export const points: Point[] = [
           ['4–7', 'Bandingkan tiap syarat dengan aplikasimu', 'Ada, belum, atau ragu'],
           ['7–9', 'Cek apakah ada syarat lain di daftar yang sama', 'Temuan yang belum disebut peninjau'],
           ['9–10', 'Simpan tautan dan tanggal baca', 'Tiket baru']) +
-        p('Menit ketujuh sampai kesembilan paling sering dilewatkan. Peninjau melaporkan apa yang ia temui, dan belum tentu menyebut semua yang kurang. Kalau emailnya hanya menyinggung tombol lapor sementara daftarnya juga meminta cara memblokir pengguna, perbaiki keduanya sekarang. Ditolak lagi minggu depan karena baris di bawahnya akan terasa jauh lebih memalukan.') },
+        p('Menit ketujuh sampai kesembilan paling sering dilewatkan. Peninjau melaporkan apa yang ia temui, dan belum tentu menyebut semua yang kurang. Kalau emailnya hanya menyinggung tombol lapor sementara daftarnya juga meminta cara memblokir pengguna, perbaiki keduanya sekarang. Ditolak lagi minggu depan karena baris di bawahnya akan terasa jauh lebih memalukan.') +
+        p('Tulis hasilnya di tempat kerja bersama, jangan di kepala. Satu baris per syarat sudah cukup: “tombol lapor di halaman tanaman, belum ada”. Daftar pendek ini nanti memudahkanmu menjawab peninjau, karena kamu bisa menyebut letak setiap hal yang mereka minta.') },
       { id: 'kabar', title: 'Yang perlu kamu katakan kepada tim', body:
         p('Ada dorongan untuk menyamarkan penemuan ini. “Ternyata ada aturan baru” terdengar lebih enak daripada “aku belum pernah membacanya”. Kalau aturannya memang sudah lama ada, jangan memakai kalimat pertama. Seseorang di tim akan mengingatnya sebagai kenyataan dan belajar hal yang salah: bahwa aturan suka berubah mendadak, jadi percuma dibaca.') +
         quote('“Syarat ini sudah ada di pedoman dan terlewat olehku. Ada dua hal yang kurang, tombol lapor dan blokir. Kucatat tautannya di tiket. Untuk fitur berikutnya, kita cek pedomannya sebelum mulai.”') +
@@ -112,10 +115,12 @@ export const points: Point[] = [
           { name: 'Izin dan penjelasannya', does: 'Mengubah waktu dan kalimat permintaan', without: 'beberapa layar disusun ulang' },
           { name: 'Kiriman pengguna', does: 'Menuntut lapor, blokir, dan orang yang memeriksa', without: 'ada fitur dan pekerjaan baru' },
           { name: 'Akun, uang, dan data', does: 'Menentukan model bisnis dan bentuk data', without: 'fondasinya dibongkar' }) +
-        p('Dengan urutan itu, minggu pertama cukup dipakai untuk dua lapisan terbawah. Lapisan izin dibaca sebelum layarnya dibuat. Lapisan teratas bisa menunggu hingga menjelang pengiriman.') },
+        p('Dengan urutan itu, minggu pertama cukup dipakai untuk dua lapisan terbawah. Lapisan izin dibaca sebelum layarnya dibuat. Lapisan teratas bisa menunggu hingga menjelang pengiriman.') +
+        p('Kalau ragu sebuah aturan masuk lapisan mana, bayangkan kamu baru mengetahuinya seminggu sebelum terbit. Apa yang harus dibongkar? Kalau jawabannya satu berkas teks, tenang saja. Kalau jawabannya melibatkan data orang yang sudah tersimpan, pindahkan bacaan itu ke hari pertama.') },
       { id: 'domain', title: 'Dapur katering dan panggung konser', body:
         p('Orang yang hendak membuka katering rumahan bisa membeli kompor dulu, atau menanyakan syarat kelayakan dapur dulu. Kalau syaratnya meminta tempat cuci terpisah, jawaban itu menentukan letak kompor. Membelinya lebih awal hanya menghasilkan kompor yang salah tempat.',
-          'Penyelenggara konser melakukan hal serupa. Lebar jalur keluar darurat ditanyakan sebelum denah kursi dijual. Bayangkan mengetahuinya setelah tiga baris kursi terbeli. Aturannya masih sama masuk akalnya, dan sekarang ada orang yang harus ditelepon satu per satu.') },
+          'Penyelenggara konser melakukan hal serupa. Lebar jalur keluar darurat ditanyakan sebelum denah kursi dijual. Bayangkan mengetahuinya setelah tiga baris kursi terbeli. Aturannya masih sama masuk akalnya, dan sekarang ada orang yang harus ditelepon satu per satu.') +
+        p('Dua contoh itu berbagi satu ciri: orang yang mengetahui aturannya sebenarnya mudah dihubungi. Petugas perizinan bisa ditelepon, halaman toko aplikasi bisa dibuka siapa saja. Yang kurang hanya dorongan untuk bertanya pada saat jawabannya belum terasa mendesak. Itulah kenapa pertanyaan ini perlu punya tempat tetap di rancangan.') },
       { id: 'retak', title: 'Di mana prinsip ini retak', body:
         ul(b('Saat kamu masih mencari ide.') + ' Prototipe yang akan dibuang minggu depan tidak butuh telaah aturan. Tunggu sampai idenya terbukti layak dibangun.',
           b('Saat aturannya berubah di tengah jalan.') + ' Membaca di awal tidak menjamin apa pun setahun kemudian. Untuk proyek panjang, baca ulang sebelum rilis besar.',
@@ -153,7 +158,8 @@ export const points: Point[] = [
           'Temanmu tidak salah tentang aplikasinya. Kalimat “aman” hanya berhenti berlaku begitu pindah ke aplikasimu.') },
       { id: 'biaya', title: 'Biaya sebuah “katanya”', body:
         p('Kabar dari teman jarang tinggal di kepalamu saja. Kamu mengatakannya di rapat, rekanmu menuliskannya di tiket, dan sebulan kemudian ia sudah menjadi “keputusan tim”. Tidak ada lagi yang ingat bahwa asalnya obrolan sambil makan siang.',
-          'Ketika versinya dikembalikan, kerugiannya berlapis. Pelacakan harus dirancang ulang. Pemilik katering yang sudah dijanjikan peta langsung perlu dikabari. Hubungan dengan teman ikut kena sedikit, sebab ada bagian hatimu yang menyalahkannya, padahal ia hanya menjawab pertanyaan yang kamu ajukan.') },
+          'Ketika versinya dikembalikan, kerugiannya berlapis. Pelacakan harus dirancang ulang. Pemilik katering yang sudah dijanjikan peta langsung perlu dikabari. Hubungan dengan teman ikut kena sedikit, sebab ada bagian hatimu yang menyalahkannya, padahal ia hanya menjawab pertanyaan yang kamu ajukan.') +
+        p('Biaya berikutnya baru terasa pada proyek selanjutnya. Karena keputusan itu tidak punya sumber, tidak ada yang bisa memeriksanya lagi. Orang baru di tim akan menyalinnya dengan yakin, lengkap dengan kesalahannya. Satu tautan di tiket sudah cukup untuk memutus warisan seperti ini.') },
       { id: 'ganti', title: 'Pakai cerita sebagai peta, bukti dari sumbernya', body:
         p('Kamu tidak perlu berhenti bertanya kepada teman. Ubah saja pertanyaannya. “Boleh atau tidak?” meminta keputusan. Pertanyaan berikut meminta petunjuk:') +
         ol('Bagian aturan mana yang dulu kamu baca?',
@@ -161,7 +167,8 @@ export const points: Point[] = [
           'Kapan itu terjadi, dan di toko yang mana?',
           'Kalau mengulang dari awal, apa yang akan kamu ubah?') +
         p('Jawabannya menghemat waktumu saat membuka halaman resmi, karena kamu sudah tahu pintu mana yang harus diketuk. Setelah itu, cocokkan sendiri. Cari kalimat yang berlaku, lihat apakah halamannya mencantumkan kapan terakhir diperbarui, lalu simpan tautannya.',
-          'Sikap yang sama berlaku untuk artikel di internet, jawaban asisten AI, dan tulisan ini. Semuanya bisa benar pada saat dibuat dan sudah usang ketika kamu membacanya.') },
+          'Sikap yang sama berlaku untuk artikel di internet, jawaban asisten AI, dan tulisan ini. Semuanya bisa benar pada saat dibuat dan sudah usang ketika kamu membacanya.') +
+        p('Kalau halaman resmi dan cerita teman bertentangan, percayai yang tertulis untuk merancang, lalu catat ceritanya sebagai kemungkinan. Bisa jadi aturannya memang berubah setelah kejadian itu. Bisa juga aplikasinya lolos karena bagian tersebut kebetulan tidak diperiksa, dan kelak ia sendiri yang akan ditegur saat memperbarui.') },
       { id: 'benar', title: 'Kapan pengalaman teman boleh dipercaya', body:
         p('Ada wilayah tempat cerita orang lebih berharga daripada dokumen. Pedoman tidak akan memberi tahu bagian mana yang paling sering disalahpahami, seperti apa bunyi pertanyaan peninjau, atau berapa kali seseorang bolak-balik sebelum diterima. Untuk mempersiapkan diri, pengalaman adalah guru terbaik.',
           'Cerita teman juga cukup kalau taruhannya kecil dan mudah dibatalkan. “Tangkapan layarku pakai latar polos dan tidak masalah” boleh langsung ditiru. Kalau ternyata keliru, kamu mengganti gambar dalam satu jam.',
@@ -189,7 +196,8 @@ export const points: Point[] = [
           'Meminta lokasi pengasuh.',
           'Mengunggah foto hewan.',
           'Menulis ulasan yang dibaca orang lain.') +
-        p('Kalau daftarmu lebih dari lima, dahulukan yang menyentuh uang, data pribadi, dan tulisan pengguna. Sisanya untuk sesi berikutnya.') },
+        p('Kalau daftarmu lebih dari lima, dahulukan yang menyentuh uang, data pribadi, dan tulisan pengguna. Sisanya untuk sesi berikutnya.') +
+        p('Minta satu rekan yang tidak menulis kodenya untuk membaca daftar itu. Ia sering menambahkan kegiatan yang kamu lupa karena terlalu biasa, misalnya mengirim notifikasi promosi atau menampilkan nomor telepon pengasuh kepada pemilik hewan.') },
       { id: 'cari', title: 'Langkah 2: cari bagiannya (25 menit)', body:
         p('Berikan lima menit untuk tiap kegiatan. Pedoman utamanya umumnya berbahasa Inggris, jadi siapkan padanan kata sebelum memakai pencarian di halaman.') +
         table(['Kegiatan', 'Kata kunci', 'Yang kamu cari tahu'],
@@ -198,7 +206,8 @@ export const points: Point[] = [
           ['Lokasi', 'location, background', 'Kapan dan bagaimana alasannya dijelaskan?'],
           ['Foto', 'photos, permission', 'Perlukah akses ke seluruh galeri?'],
           ['Ulasan', 'user-generated', 'Cara melapor dan memblokir']) +
-        p('Baca paragraf yang ketemu, lalu satu paragraf sebelum dan sesudahnya. Kalau lima menit habis dan kamu masih bingung, tulis “belum paham” dan pindah. Tujuan jam ini adalah peta, belum jawaban lengkap.') },
+        p('Baca paragraf yang ketemu, lalu satu paragraf sebelum dan sesudahnya. Kalau lima menit habis dan kamu masih bingung, tulis “belum paham” dan pindah. Tujuan jam ini adalah peta, belum jawaban lengkap.') +
+        p('Jangan mencatat semua yang menarik. Pedoman penuh dengan hal yang bagus untuk diketahui dan tidak menyangkut aplikasimu hari ini. Kalau sebuah paragraf tidak bisa kamu hubungkan dengan salah satu dari lima kegiatan, lewati saja. Kamu selalu bisa kembali ketika aplikasinya bertambah besar.') },
       { id: 'salin', title: 'Langkah 3 dan 4: tempel ke tiket, beri tanda (20 menit)', body:
         p('Catatan yang tinggal di dokumen pribadi akan hilang. Tempelkan tautan dan satu kalimat ringkasan ke tiket fitur yang bersangkutan, sehingga orang yang mengerjakannya bertemu aturan itu tanpa mencarinya. Lalu beri salah satu tanda:') +
         table(['Kegiatan', 'Tanda', 'Isi tiket'],
@@ -207,7 +216,8 @@ export const points: Point[] = [
           ['Lokasi', 'Belum', 'Minta saat penjemputan dimulai saja'],
           ['Foto', 'Sudah', 'Memakai pemilih foto bawaan sistem'],
           ['Ulasan', 'Belum paham', 'Seberapa cepat laporan harus ditangani?']) +
-        p('Tabel ini contoh hasil, dan kamu tetap perlu memeriksa sumbernya untuk aplikasimu. Tanda “belum paham” sama sahnya dengan dua yang lain. Beri pemilik dan tenggat, sebab ketidaktahuan tanpa pemilik akan muncul kembali di email penolakan.') },
+        p('Tabel ini contoh hasil, dan kamu tetap perlu memeriksa sumbernya untuk aplikasimu. Tanda “belum paham” sama sahnya dengan dua yang lain. Beri pemilik dan tenggat, sebab ketidaktahuan tanpa pemilik akan muncul kembali di email penolakan.') +
+        p('Kalau tidak memakai tiket, satu tabel bersama sudah memadai. Yang penting, orang yang nanti menyentuh fitur lokasi akan menemukan catatannya tanpa harus bertanya kepadamu. Tulis ringkasannya dengan kata-kata sendiri, sebab menyalin kalimat aslinya mentah-mentah sering menandakan bahwa kamu belum benar-benar memahaminya.') },
       { id: 'tanggal', title: 'Langkah 5: catat kapan kamu membaca (5 menit)', body:
         p('Tutup dengan menulis tanggal dan toko yang kamu baca di bagian atas dokumen. Lalu pasang pengingat untuk membaca ulang sebelum rilis besar, atau saat aplikasimu mulai melakukan kegiatan baru, misalnya menambah obrolan antara pemilik dan pengasuh.',
           'Pembacaan kedua jauh lebih cepat. Kamu tinggal membuka tautan yang tersimpan dan melihat apakah kalimatnya masih sama. Toko juga biasanya mengumumkan perubahan kepada pengembang lewat situs atau email, jadi jangan masukkan email itu ke folder yang tidak pernah kamu buka.') +
@@ -254,10 +264,12 @@ export const points: Point[] = [
           ['Terkena', 'ada yang salah, dokumennya dibuka'],
           ['Berjanji', '“lain kali kubaca dulu”'],
           ['Lupa', 'proyek baru, dokumen baru']) +
-        p(b('Siapa di sekitarmu yang selalu sudah membaca?') + ' Hampir setiap tempat kerja punya satu orang seperti itu. Kalau jawabanmu langsung muncul, tanyakan kepadanya bagaimana ia tahu dokumen mana yang penting. Caranya biasanya sederhana, misalnya selalu mencari kata “tidak boleh” dan “batas”. Kalau tidak ada nama yang muncul, mungkin timmu sedang bergiliran terkena.') },
+        p(b('Siapa di sekitarmu yang selalu sudah membaca?') + ' Hampir setiap tempat kerja punya satu orang seperti itu. Kalau jawabanmu langsung muncul, tanyakan kepadanya bagaimana ia tahu dokumen mana yang penting. Caranya biasanya sederhana, misalnya selalu mencari kata “tidak boleh” dan “batas”. Kalau tidak ada nama yang muncul, mungkin timmu sedang bergiliran terkena.') +
+        p('Bandingkan juga dengan satu dokumen yang pernah kamu baca tepat waktu. Apa bedanya? Mungkin waktu itu ada orang yang memintanya, ada uang besar yang dipertaruhkan, atau dokumennya hanya satu halaman. Keadaan itu bisa kamu tiru. Meminta rekan menanyakan “sudah dibaca?” pada hari pertama, misalnya, sudah menghadirkan salah satunya.') },
       { id: 'sekarang', title: 'Pertanyaan 5: dokumen apa yang belum kamu baca hari ini?', body:
         p('Pertanyaan ini menghadap ke depan. Lihat pekerjaan yang sedang berjalan dan sebutkan satu dokumen yang mengikatnya, yang kamu tahu ada, dan belum kamu buka.',
-          'Perhatikan reaksimu saat namanya muncul. Kalau kamu segera mencari alasan kenapa ia tidak penting, coba uji alasannya: apa hal terburuk yang bisa tertulis di sana? Kalau hal terburuknya hanya merepotkan, biarkan. Kalau ia bisa menghentikan rilis, menarik uang, atau merugikan orang, kamu baru saja menemukan pekerjaan untuk sore ini.') },
+          'Perhatikan reaksimu saat namanya muncul. Kalau kamu segera mencari alasan kenapa ia tidak penting, coba uji alasannya: apa hal terburuk yang bisa tertulis di sana? Kalau hal terburuknya hanya merepotkan, biarkan. Kalau ia bisa menghentikan rilis, menarik uang, atau merugikan orang, kamu baru saja menemukan pekerjaan untuk sore ini.') +
+        p('Kalau tidak ada satu pun yang terpikir, cari di tiga tempat: perjanjian dengan orang yang membayarmu, syarat layanan pihak luar yang kamu pakai, dan aturan dari pihak yang berhak menolak hasil akhirmu. Hampir setiap pekerjaan punya setidaknya satu dari ketiganya.') },
       { id: 'langkah', title: 'Satu langkah lima belas menit', body:
         p('Buka dokumen tadi sekarang dan baca dengan cara yang sempit:') +
         ul('Cari kata yang menandai batas: “tidak boleh”, “wajib”, “maksimal”, “paling lambat”, “kecuali”.',

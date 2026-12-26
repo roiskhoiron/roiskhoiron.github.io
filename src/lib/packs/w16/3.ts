@@ -20,7 +20,8 @@ export const points: Point[] = [
       { id: 'memori', title: 'Memori: rumah yang kamarnya sedikit', body:
         p('Semua aplikasi yang terbuka berbagi memori. Kamera termasuk tamu yang rakus. Ketika kamera dibuka di HP dengan memori kecil, sistem mencari ruang, dan aplikasi yang sedang tidak terlihat menjadi calon pertama untuk ditutup.',
           'Begitu teknisi selesai memotret dan kembali, sistem menyalakan ulang aplikasimu. Kalau isian dan foto hanya hidup di memori, semuanya mulai dari nol. Tidak ada pesan galat, karena dari sudut pandang sistem tidak ada yang rusak.',
-          'Yang bisa kamu lakukan: simpan isian sedikit demi sedikit ke penyimpanan perangkat, dan kecilkan gambar sebelum ditampilkan. Dengan begitu aplikasimu lebih jarang ditutup, dan lebih tenang kalau tetap ditutup.') },
+          'Yang bisa kamu lakukan: simpan isian sedikit demi sedikit ke penyimpanan perangkat, dan kecilkan gambar sebelum ditampilkan. Dengan begitu aplikasimu lebih jarang ditutup, dan lebih tenang kalau tetap ditutup.') +
+        p('Pada HP dengan memori lega, kejadian ini bisa tidak pernah muncul. Itu sebabnya kalimat “di HP-ku aman” sering jujur sekaligus tidak menolong.') },
       { id: 'layar', title: 'Layar: ruang yang direbut papan ketik', body:
         p('Di monitor, formulirmu tampil utuh. Di HP kecil, papan ketik bisa mengambil hampir separuh tinggi layar. Tombol yang menempel di bawah lenyap di belakangnya. Sebagian orang juga memperbesar huruf sistem, sehingga judul yang tadinya satu baris menjadi tiga.') +
         screens('Formulir servis di tiga keadaan', 'Rancangan yang sama. Hanya yang pertama biasa terlihat saat rapat.',
@@ -30,13 +31,15 @@ export const points: Point[] = [
         p('Aturan sederhananya: layar yang berisi isian harus bisa digulir sampai ujung ketika papan ketik terbuka, dan tindakan utamanya harus tetap terjangkau.') },
       { id: 'baterai', title: 'Baterai: anggaran untuk satu hari kerja', body:
         p('Bagi teknisi, baterai adalah jatah sampai pulang. Colokan ada di rumah pelanggan, dan meminjamnya terasa sungkan. Aplikasi yang meminta lokasi terus-menerus, menyalakan layar tanpa henti, atau bertanya ke server setiap beberapa detik mengambil jatah itu tanpa izin.',
-          'Saat jatahnya menipis, orang memilih. Telepon ke pelanggan hampir pasti menang melawan aplikasimu. Maka tanyakan untuk setiap pekerjaan di belakang layar: siapa yang membutuhkannya, dan seberapa sering? Status kunjungan barangkali cukup dikirim saat tiba dan saat selesai.') },
+          'Saat jatahnya menipis, orang memilih. Telepon ke pelanggan hampir pasti menang melawan aplikasimu. Maka tanyakan untuk setiap pekerjaan di belakang layar: siapa yang membutuhkannya, dan seberapa sering? Status kunjungan barangkali cukup dikirim saat tiba dan saat selesai.') +
+        p('Layar yang terang juga memakan banyak daya, dan teknisi di atap rumah terpaksa menaikkan kecerahannya. Setiap langkah yang tidak perlu berarti layar menyala lebih lama. Memangkas tiga ketukan dari alur laporan bisa ikut menghemat baterai, tanpa kamu menyentuh satu pun pengaturan daya.') },
       { id: 'terhubung', title: 'Ketiganya saling menarik', body:
         p('Batas ini jarang datang sendirian. Foto yang hilang karena memori harus diulang, dan memotret ulang menguras baterai. HP yang dayanya menipis sering masuk mode hemat, yang membatasi pekerjaan di belakang layar, sehingga laporan tertunda terkirim. Laporan yang tertunda membuat admin menelepon, dan telepon itu memakan baterai yang tersisa.',
           'Karena saling menarik, satu perbaikan bisa menolong lebih dari satu tempat. Menyimpan foto begitu diambil menghemat pekerjaan ulang, daya, dan rasa malu di depan pelanggan.') },
       { id: 'mulai', title: 'Dari mana memulai', body:
         p('Ganti pertanyaan “lancar atau tidak” dengan “apa yang biasanya Bapak lakukan supaya aplikasinya tetap jalan?” Lalu diam dan catat. Jawabannya memuat daftar batas yang sudah lama dihafal orang.',
-          'Dahulukan yang menghilangkan pekerjaan pemakai, seperti foto dan isian. Berikutnya yang menghalangi tindakan utama, seperti tombol tertutup. Penghematan baterai menyusul, kecuali aplikasimu memang dipakai seharian penuh. Untuk aplikasi yang dibuka dua menit seminggu, urusan baterai mungkin tidak pernah terasa, dan waktumu lebih baik dipakai di tempat lain.') },
+          'Dahulukan yang menghilangkan pekerjaan pemakai, seperti foto dan isian. Berikutnya yang menghalangi tindakan utama, seperti tombol tertutup. Penghematan baterai menyusul, kecuali aplikasimu memang dipakai seharian penuh. Untuk aplikasi yang dibuka dua menit seminggu, urusan baterai mungkin tidak pernah terasa, dan waktumu lebih baik dipakai di tempat lain.') +
+        p('Setelah tahu daftarnya, coba sendiri setiap akalan yang disebutkan. Tekan kembali sebelum Selesai, potret dua kali, matikan pukul tiga. Rasa kesal pada percobaan kelima akan memberi urutan prioritas yang tidak bisa dihasilkan oleh diskusi di meja rapat.') },
     ],
   },
   {
@@ -55,7 +58,8 @@ export const points: Point[] = [
         p('Malamnya kamu mencari “isian hilang”, “kosong”, dan “telepon” di daftar laporan bug. Tidak ada hasil. Aplikasi itu sudah lama dipakai banyak kader, dan daftarnya bersih.') },
       { id: 'terjadi', title: 'Yang sedang kamu dengar', body:
         p('“Nggak apa-apa” di sini berarti masalahnya sudah dianggarkan. Kader itu tahu bahwa sesekali ia harus mengetik ulang berat, tinggi, dan nama anak. Ia sudah memasukkan pekerjaan tambahan itu ke dalam hitungan paginya.',
-          'Kesantunan ikut berperan. Kamu tamu, kamu tampak bersemangat dengan fitur baru, dan mengeluh terasa tidak enak. Jadi masalahnya dibungkus sebagai cerita ringan. Kalau kamu membalas “oh begitu” lalu kembali ke agenda, ia akan menyimpulkan bahwa memang begitulah seharusnya.') },
+          'Kesantunan ikut berperan. Kamu tamu, kamu tampak bersemangat dengan fitur baru, dan mengeluh terasa tidak enak. Jadi masalahnya dibungkus sebagai cerita ringan. Kalau kamu membalas “oh begitu” lalu kembali ke agenda, ia akan menyimpulkan bahwa memang begitulah seharusnya.') +
+        p('Ada akibat yang lebih jauh dari sekadar waktu terbuang. Berat anak yang diketik ulang dari ingatan bisa bergeser beberapa ons. Kader yang antreannya panjang mungkin memilih mengisi nanti, lalu lupa siapa yang tadi menangis paling keras. Kalimat ringan itu menutupi risiko terhadap mutu data yang dipakai orang lain untuk mengambil keputusan.') },
       { id: 'tanda', title: 'Kata-kata yang patut membuatmu berhenti', body:
         ul(b('“Biasanya saya…”') + ' lalu diikuti langkah yang tidak pernah kamu rancang.',
           b('“Asal jangan…”') + ' misalnya asal jangan ada telepon masuk, asal jangan terlalu cepat.',
@@ -77,7 +81,8 @@ export const points: Point[] = [
         p('Jangan menjanjikan tanggal kalau kamu belum tahu penyebabnya. Janjikan kabar. Lalu tepati, termasuk ketika kabarnya hanya “masih kami cari”.') },
       { id: 'sesudah', title: 'Setelah kembali ke meja', body:
         p('Tulis laporan bug atas nama kejadian itu, lengkap dengan kalimat aslinya. Kemudian tanyakan hal yang sama kepada dua kader dari tempat lain, tanpa mengarahkan: “Apa yang biasanya Ibu lakukan kalau ada telepon masuk saat mengisi?”',
-          'Tidak semua gumaman seperti ini layak menghentikan pekerjaan lain. Kalau hanya satu HP yang mengalaminya dan yang hilang satu angka, antrekan seperti biasa. Kalau tiga orang dari tiga tempat menceritakan ritual yang sama, kamu baru saja menemukan masalah lama yang umurnya setara dengan aplikasinya.') },
+          'Tidak semua gumaman seperti ini layak menghentikan pekerjaan lain. Kalau hanya satu HP yang mengalaminya dan yang hilang satu angka, antrekan seperti biasa. Kalau tiga orang dari tiga tempat menceritakan ritual yang sama, kamu baru saja menemukan masalah lama yang umurnya setara dengan aplikasinya.') +
+        p('Periksa juga kenapa masalah ini tidak pernah sampai. Barangkali tidak ada tombol lapor, atau tombolnya membuka formulir panjang yang meminta alamat surel. Barangkali ada yang pernah bercerita kepada pendamping lapangan, dan ceritanya berhenti di sana. Memperbaiki jalur itu akan menolongmu menemukan sepuluh gumaman berikutnya tanpa harus datang ke posyandu setiap kali.') },
     ],
   },
   {
@@ -97,7 +102,8 @@ export const points: Point[] = [
           ['Proses dihentikan sistem', 'Aplikasi menunggu di belakang'],
           ['Aplikasi dinyalakan dari awal', 'Kembali ke formulir yang sama'],
           ['Memori kosong', 'Sembilan isian masih ada'],
-          ['Posisi gulir hilang', 'Layar berhenti di isian kesepuluh']) },
+          ['Posisi gulir hilang', 'Layar berhenti di isian kesepuluh']) +
+        p('Ukuran keberhasilannya sederhana: pelamar itu tidak pernah tahu. Ia menyalin nomor ijazah, kembali, dan melanjutkan mengetik. Kerja yang baik di bagian ini tidak akan dipuji siapa pun, karena tidak ada kejadian yang bisa diceritakan.') },
       { id: 'laci', title: 'Tiga tempat menyimpan, tiga umur', body:
         p('Kesalahan umum adalah memakai satu tempat untuk semua hal. Pilih berdasarkan seberapa lama data itu harus bertahan.') +
         table(['Tempat', 'Bertahan sampai', 'Cocok untuk'],
@@ -105,7 +111,8 @@ export const points: Point[] = [
           ['Keadaan layar yang dititipkan ke sistem', 'Layar ditutup dengan sengaja oleh pengguna', 'Tab aktif, posisi gulir, isian pendek'],
           ['Penyimpanan perangkat', 'Dihapus aplikasi atau pengguna', 'Draf, foto, antrean kiriman']) +
         p('Di Android, baris kedua dikenal sebagai ' + c('SavedStateHandle') + ' atau ' + c('onSaveInstanceState') + '. Ia dibuat untuk data kecil dan ikut hilang ketika pengguna menggeser aplikasi dari daftar aplikasi terakhir. Draf lamaran sebaiknya masuk baris ketiga, sebab orang bisa melanjutkannya besok.',
-          'Simpanlah saat isian berubah, dengan jeda singkat supaya tidak menulis pada setiap huruf. Menunggu peristiwa “aplikasi akan ditutup” berisiko, karena peristiwa itu tidak dijamin datang.') },
+          'Simpanlah saat isian berubah, dengan jeda singkat supaya tidak menulis pada setiap huruf. Menunggu peristiwa “aplikasi akan ditutup” berisiko, karena peristiwa itu tidak dijamin datang.') +
+        p('Foto dan berkas perlu perhatian tersendiri. Ketika kamera dibuka dari aplikasimu, hasilnya bisa datang setelah prosesmu dinyalakan ulang. Tentukan lokasi berkasnya sebelum kamera dibuka, simpan lokasi itu, lalu periksa kembali saat aplikasi hidup lagi. Dengan begitu foto ijazah tetap ditemukan pemiliknya.') },
       { id: 'dapur', title: 'Kertas pesanan di dapur', body:
         p('Pelayan rumah makan yang hafal pesanan tampak mengesankan sampai seseorang menyenggol lengannya di tengah jalan. Karena itu banyak dapur memakai kertas. Pesanan ditulis di meja pelanggan, saat pelanggan masih bicara.',
           'Kertas itu membuat pelayannya boleh diganggu. Ia bisa membantu orang lain, menjawab telepon, bahkan bertukar giliran, dan pesanan meja tujuh tetap utuh. Penyimpanan perangkat memberi aplikasimu kebebasan yang sama. Tujuannya membuat gangguan menjadi murah, karena mencegah gangguan memang mustahil.') },
@@ -134,7 +141,8 @@ export const points: Point[] = [
         p('Orang yang memakai aplikasi setiap hari menyesuaikan diri dengan cepat. Hari pertama, tombol absen yang tidak bereaksi membuat jengkel. Hari ketiga, mereka tahu harus menekannya dua kali. Bulan berikutnya, menekan dua kali menjadi cara absen, dan karyawan baru diajari begitu oleh seniornya.',
           'Pada tahap itu tidak ada lagi yang bisa dilaporkan. Di kepala mereka, aplikasinya bekerja.') +
         iceberg('Satu laporan dan yang tidak sampai', 'Setiap baris di bawah air punya alasan yang masuk akal.', 'Satu orang mengirim keluhan',
-          'Yang tidak tahu harus melapor ke mana', 'Yang mengira dirinya salah tekan', 'Yang pernah melapor dan tidak dibalas', 'Yang takut dianggap mencari alasan terlambat', 'Yang sudah hafal cara mengakalinya') },
+          'Yang tidak tahu harus melapor ke mana', 'Yang mengira dirinya salah tekan', 'Yang pernah melapor dan tidak dibalas', 'Yang takut dianggap mencari alasan terlambat', 'Yang sudah hafal cara mengakalinya') +
+        p('Yang lebih rumit, akalan itu bisa ikut membentuk aturan. Bagian personalia mungkin sudah terbiasa menghapus absen ganda setiap akhir bulan. Kini ada dua kelompok orang yang bekerja tambahan karena satu tombol, dan keduanya menganggap itu bagian dari tugas.') },
       { id: 'harga', title: 'Harga melapor dari sisi pengguna', body:
         p('Coba lihat pekerjaannya. Pelapor harus menemukan formulir, menjelaskan kejadian dengan istilah yang tidak ia kuasai, menjawab pertanyaan susulan, lalu menunggu. Mengakalinya hanya butuh satu ketukan tambahan. Pada hampir semua pagi, mengakali lebih murah.') +
         dots('Kemungkinan orang melapor', 'Titik ini gambaran untuk membandingkan, tanpa pengukuran.',
@@ -154,7 +162,8 @@ export const points: Point[] = [
         p('Diam bisa dipercaya bila beberapa syarat terpenuhi: pemakainya tahu ke mana harus bicara, laporan lama mereka pernah dibalas, dan masalahnya mahal kalau dibiarkan. Tim kecil yang duduk satu ruangan dengan pemakainya sering berada dalam keadaan itu. Begitu ada yang aneh, seseorang akan menoleh dan berseru.',
           'Untuk pengguna yang bisa pindah ke aplikasi lain, diam mempunyai arti ketiga. Mereka tidak mengakali dan tidak melapor. Mereka pergi. Karena itu bacalah kotak laporan yang sepi bersama angka pemakaian. Laporan nol dengan pemakaian yang menurun layak membuatmu cemas.') },
       { id: 'coba', title: 'Satu percobaan kecil', body:
-        p('Pilih fitur yang paling lama tidak punya laporan. Minta satu pemakai memperagakannya, dan hitung langkah yang tidak pernah kamu rancang: ketukan kedua, tangkapan layar jaga-jaga, jeda menunggu yang sudah menjadi kebiasaan. Kalau hitunganmu nol, kamu boleh menikmati diam itu dengan tenang.') },
+        p('Pilih fitur yang paling lama tidak punya laporan. Minta satu pemakai memperagakannya, dan hitung langkah yang tidak pernah kamu rancang: ketukan kedua, tangkapan layar jaga-jaga, jeda menunggu yang sudah menjadi kebiasaan. Kalau hitunganmu nol, kamu boleh menikmati diam itu dengan tenang.') +
+        p('Sampaikan hasilnya kepada orang yang memperagakan, sekalipun perbaikannya baru bisa dikerjakan nanti. Karyawan yang melihat ceritanya berubah menjadi tindakan akan lebih mudah berbicara lagi. Kotak laporanmu mungkin menjadi lebih ramai setelah itu. Sambut keramaian tersebut sebagai tanda membaik, dan ingatkan atasanmu bahwa jumlah laporan yang naik bisa berarti orang mulai percaya.') },
     ],
   },
   {
@@ -173,13 +182,15 @@ export const points: Point[] = [
           'Kembali ke formulir lewat daftar aplikasi terakhir.',
           'Periksa empat hal: layarnya sama, uraiannya ada, fotonya ada, dan lokasinya tidak berubah.') +
         p('HP yang memorinya lega mungkin tidak menutup apa pun, sehingga hasilnya terlihat bagus. Di Android, kamu bisa memintanya dengan sengaja saat aplikasi sedang di belakang. Sambungkan HP ke laptop dan jalankan ' + c('adb shell am kill nama.paket.aplikasi') + ', lalu kembali lewat daftar aplikasi terakhir.',
-          'Jangan memakai tombol paksa berhenti untuk uji ini. Tombol itu meniru keadaan yang berbeda, karena sistem menganggap pengguna memang ingin mengakhiri aplikasinya.') },
+          'Jangan memakai tombol paksa berhenti untuk uji ini. Tombol itu meniru keadaan yang berbeda, karena sistem menganggap pengguna memang ingin mengakhiri aplikasinya.') +
+        p('Kalau fotonya hilang tetapi uraiannya selamat, catat perbedaan itu. Ia menunjukkan bahwa sebagian data sudah disimpan dengan benar, dan orang yang memperbaiki tinggal mengikuti pola yang sama.') },
       { id: 'layar', title: 'Uji kedua: perbesar huruf, buka papan ketik', body:
         ol('Masuk ke setelan tampilan HP dan naikkan ukuran huruf mendekati yang terbesar.',
           'Buka formulir dari awal. Cari label yang terpotong dan tombol yang tulisannya hilang.',
           'Ketuk isian uraian sampai papan ketik muncul.',
           'Tanpa menutup papan ketik, coba gulir ke tombol Kirim. Bisa dijangkau?') +
-        p('Perhatikan juga isian yang sedang diketik. Kadang tombolnya aman, tetapi kolomnya sendiri tertutup, sehingga orang mengetik tanpa melihat. Ulangi untuk isian paling bawah, sebab di sanalah masalah ini biasanya muncul.') },
+        p('Perhatikan juga isian yang sedang diketik. Kadang tombolnya aman, tetapi kolomnya sendiri tertutup, sehingga orang mengetik tanpa melihat. Ulangi untuk isian paling bawah, sebab di sanalah masalah ini biasanya muncul.') +
+        p('Setelah selesai, kembalikan ukuran huruf ke semula, atau lebih baik biarkan selama sehari. Banyak orang memakai huruf besar setiap hari, dan kamu akan menemukan layar-layar lain yang ikut berantakan tanpa sengaja mencarinya.') },
       { id: 'baterai', title: 'Uji ketiga: satu jam pemakaian wajar', body:
         p('Isi baterai sampai cukup, cabut kabelnya, lalu pakai aplikasi seperti warga atau petugas memakainya: buka, lapor, tutup, buka lagi. Setelah satu jam, buka setelan baterai dan lihat pemakaian per aplikasi. Cari dua hal, yaitu porsi aplikasimu dibanding layar dan aplikasi lain, serta waktu aktif di belakang layar.',
           'Untuk formulir pengaduan, aktivitas di belakang layar seharusnya nyaris tidak ada setelah laporan terkirim. Kalau tercatat puluhan menit, periksa apakah pencarian lokasi lupa dihentikan. Angka per aplikasi di setelan adalah perkiraan, jadi pakai sebagai petunjuk arah.') },
@@ -231,7 +242,8 @@ export const points: Point[] = [
         p('Kamu paham perangkat lunak, tahu cara menulis laporan bug yang baik, dan tetap diam. Bayangkan seorang nenek yang memakai aplikasi antrean rumah sakit buatanmu. Seberapa besar peluang ia akan melapor?') },
       { id: 'tahu', title: 'Menurutmu, apakah pembuatnya tahu?', body:
         p('Pilih satu ritual dan bayangkan tim di baliknya. Mungkin mereka tahu dan sedang menimbang prioritas. Mungkin mereka melihat angka janggal, seperti banyaknya tangkapan layar atau pembukaan berulang, tanpa mengerti artinya. Mungkin mereka sama sekali tidak tahu, dan di rapat mereka bangga karena tidak ada keluhan.',
-          'Kalau kamu condong ke kemungkinan pertama, pikirkan kenapa mereka tidak memberitahumu. Kalau condong ke yang ketiga, kamu baru saja menggambarkan posisi yang barangkali sedang kamu tempati terhadap penggunamu sendiri.') },
+          'Kalau kamu condong ke kemungkinan pertama, pikirkan kenapa mereka tidak memberitahumu. Kalau condong ke yang ketiga, kamu baru saja menggambarkan posisi yang barangkali sedang kamu tempati terhadap penggunamu sendiri.') +
+        p('Ada cara halus untuk memeriksanya. Buka catatan rilis aplikasi itu dan cari kata yang berkaitan dengan ritualmu, seperti “draf” atau “riwayat”. Kalau pernah disebut, seseorang di sana barangkali sudah mendengar cerita yang mirip dengan ceritamu.') },
       { id: 'balik', title: 'Sekarang balikkan arahnya', body:
         p('Ritual apa yang mungkin dilakukan orang untuk aplikasi buatanmu? Tulis tebakanmu sebelum bertanya. Mulailah dari tempat yang pernah kehilangan data, tombol yang lambat menjawab, dan layar yang jarang disentuh sejak rilis pertama.') +
         hub('Tempat ritual biasanya tumbuh', 'Periksa bagian aplikasimu yang mirip salah satu dari empat ini.', 'Rasa ragu', 'pengguna tidak yakin',
@@ -239,7 +251,8 @@ export const points: Point[] = [
           ['Isian panjang', 'Kalau hilang bagaimana?'],
           ['Uang', 'Buktinya mana?'],
           ['Tombol lambat', 'Tadi kena atau tidak?']) +
-        p('Hampir semua ritual lahir dari keraguan. Kabar baiknya, sebagian bisa diredakan tanpa perombakan besar. Tanda “Draf tersimpan pukul 10.14” yang jujur bisa menghentikan kebiasaan menyalin teks.') },
+        p('Hampir semua ritual lahir dari keraguan. Kabar baiknya, sebagian bisa diredakan tanpa perombakan besar. Tanda “Draf tersimpan pukul 10.14” yang jujur bisa menghentikan kebiasaan menyalin teks.') +
+        p('Ingat pula bahwa kepercayaan harus ditebus. Kalau kamu menulis “tersimpan” sebelum datanya benar-benar tersimpan, satu kejadian saja sudah cukup untuk melahirkan ritual baru yang lebih rumit dari sebelumnya.') },
       { id: 'langkah', title: 'Satu ritual, dua tindakan', body:
         p('Kerjakan dua hal kecil. Pertama, laporkan satu ritual dari daftarmu kepada pembuat aplikasinya, dengan susunan yang ingin kamu terima: apa yang kamu lakukan, sebelum langkah apa, dan karena kejadian apa. Rasakan sendiri seberapa repot prosesnya.',
           'Kedua, kirim pertanyaan ini kepada satu pemakai aplikasimu: “Ada nggak hal yang selalu kamu lakukan buat jaga-jaga waktu memakai aplikasi ini?” Kata “jaga-jaga” memberinya izin untuk bercerita tanpa merasa mengadu. Cocokkan jawabannya dengan tebakanmu. Selisih di antara keduanya menunjukkan seberapa jauh kamu dari meja, dapur, atau tepi jalan tempat aplikasimu hidup.') },

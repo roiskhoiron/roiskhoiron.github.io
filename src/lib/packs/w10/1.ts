@@ -66,7 +66,9 @@ export const points: Point[] = [
           'Kamu memakai kata yang tidak bisa diperiksa: “proses”, “sebentar”, “hampir”.',
           'Kamu menghitung apakah perbaikan bisa selesai sebelum ada yang sadar.',
           'Kamu mengabari orang yang paling pengertian, dan melewatkan orang yang paling terdampak.') +
-        p('Tanda ketiga paling licik karena terlihat seperti kerja keras. Kamu merasa sedang menyelamatkan keadaan, padahal sedang berjudi memakai waktu orang lain. Perbaikannya mungkin cepat. Peninjauan ulangnya di luar kendalimu.') },
+        p('Tanda ketiga paling licik karena terlihat seperti kerja keras. Kamu merasa sedang menyelamatkan keadaan, padahal sedang berjudi memakai waktu orang lain. Perbaikannya mungkin cepat. Peninjauan ulangnya di luar kendalimu.') +
+        p('Satu pertanyaan bisa memecah keadaan ini: kalau panitia melihat layarku sekarang, apakah ia akan tetap mencetak? Kalau jawabannya tidak, balasanmu yang tadi belum selesai. Kamu masih menyimpan keterangan yang akan mengubah tindakannya.',
+          'Ada juga godaan untuk menunggu sampai kamu paham penyebabnya. Pisahkan saja keduanya. Fakta bahwa tiket belum bisa dijual lewat HP pagi ini sudah pasti sejak kamu membaca baris pertama. Penyebabnya boleh menyusul.') },
       { id: 'sepuluh', title: 'Sepuluh menit pertama', body:
         table(['Menit', 'Yang dilakukan', 'Yang ditahan'],
           ['0–1', 'Balas satu kalimat: “Jangan dicetak dulu, belum lolos.”', 'Penjelasan panjang'],
@@ -80,7 +82,8 @@ export const points: Point[] = [
         p('Kalau pikiranmu masih buntu, pakai kerangka ini dan ganti isinya:') +
         quote('“Tolong tahan cetakannya dulu. Aplikasinya belum disetujui toko, jadi tiket belum bisa dibeli lewat HP hari ini. Aku sedang baca alasannya, jam sebelas kukabari lagi. Kalau mau tetap buka penjualan pagi ini, pakai daftar manual dulu.”') +
         p('Kalimat terakhir memberi panitia pilihan. Mereka boleh membuka meja penjualan, boleh juga menunda. Keputusan itu milik mereka, dan mereka baru bisa mengambilnya setelah tahu keadaannya.',
-          'Satu hal lagi: jangan menulis bahwa peninjaunya salah. Kamu belum memeriksa. Kalau nanti terbukti ada menu yang memang tersembunyi, kalimat itu akan kembali kepadamu.') },
+          'Satu hal lagi: jangan menulis bahwa peninjaunya salah. Kamu belum memeriksa. Kalau nanti terbukti ada menu yang memang tersembunyi, kalimat itu akan kembali kepadamu.') +
+        p('Kalau ia menelepon dan nadanya tinggi, dengarkan dulu sampai selesai. Ia sedang menghitung ulang paginya. Tanyakan satu hal, “Apa yang paling mendesak di sana?”, lalu bantu yang itu. Sering kali jawabannya sederhana, seperti siapa yang harus berdiri di gerbang dan apa yang harus dikatakannya.') },
       { id: 'kecuali', title: 'Saat boleh diam sebentar', body:
         p('Kalau tidak ada yang bertanya dan tidak ada yang bergantung pada hari ini, kamu boleh menghabiskan teh dulu. Penolakan untuk versi yang rilisnya bebas tidak membutuhkan siaran pagi.',
           'Ukurannya mudah: adakah orang yang dalam satu jam ke depan akan melakukan sesuatu berdasarkan anggapan bahwa aplikasimu sudah terbit? Kalau ada, ia berhak mendapat kabar sebelum kamu selesai merasa kecewa. Rasa kecewamu juga layak diurus, dan ia bisa menunggu sampai menit kesebelas.') },
@@ -111,11 +114,13 @@ export const points: Point[] = [
           { name: 'Diterima langsung', from: 1, to: 4, note: 'tanpa pertanyaan' },
           { name: 'Satu putaran perbaikan', from: 4, to: 9, note: 'ada temuan kecil' },
           { name: 'Perlu ubah rancangan', from: 9, to: 14, note: 'temuan besar' }) +
-        p('Rentang seperti ini mengubah percakapan. Pemilik bioskop kini bisa memilih risikonya sendiri. Acara kecil di lobi mungkin cukup aman dengan perkiraan tengah. Malam pembukaan dengan tamu undangan sebaiknya menunggu sampai statusnya benar-benar diterima.') },
+        p('Rentang seperti ini mengubah percakapan. Pemilik bioskop kini bisa memilih risikonya sendiri. Acara kecil di lobi mungkin cukup aman dengan perkiraan tengah. Malam pembukaan dengan tamu undangan sebaiknya menunggu sampai statusnya benar-benar diterima.') +
+        p('Sampaikan juga apa yang membuat perkiraan bergeser dari baris pertama ke baris kedua. Untuk bioskop, mungkin karena ada pembayaran baru yang belum pernah ditinjau. Orang lebih mudah menerima rentang yang lebar kalau tahu asalnya, dan mereka bisa membantu menyempitkannya, misalnya dengan menunda fitur yang paling berisiko ke versi berikutnya.') },
       { id: 'domain', title: 'Contoh di luar aplikasi', body:
         p('Orang yang mengadakan pernikahan di luar gedung mengenal pola ini. Ia memiliki tanggal pesan tenda, tetapi hujan tidak ikut rapat. Panitia yang bijak menjanjikan jam akad, lalu menyiapkan tempat berteduh.',
           'Mahasiswa yang menunggu sidang juga begitu. Tanggal menyerahkan naskah miliknya sendiri. Tanggal lulus milik para penguji. Orang tua yang sudah memesan hotel dari luar kota sebelum sidang selesai sedang meminjam tanggal yang belum diberikan siapa pun.',
-          'Restoran baru mengalaminya dengan izin usaha, pedagang mengalaminya dengan barang yang tertahan di pelabuhan. Dalam semua contoh itu, yang bermasalah jarang keputusannya. Yang bermasalah adalah orang ketiga yang bertindak sebelum keputusan keluar.') },
+          'Restoran baru mengalaminya dengan izin usaha, pedagang mengalaminya dengan barang yang tertahan di pelabuhan. Dalam semua contoh itu, yang bermasalah jarang keputusannya. Yang bermasalah adalah orang ketiga yang bertindak sebelum keputusan keluar.') +
+        p('Perhatikan juga siapa yang menanggung akibatnya. Mahasiswa hanya perlu sidang ulang. Orang tuanya kehilangan uang hotel. Pemilik tanggal hampir tidak pernah merasakan kerugian dari tanggal yang meleset, jadi jangan berharap ia ikut cemas. Tugas menjaga orang ketiga ada pada orang yang menyampaikan tanggalnya, yaitu kamu.') },
       { id: 'retak', title: 'Di mana prinsip ini berhenti berlaku', body:
         p('Pemilik tanggal bisa berpindah. Begitu versimu diterima, tanggal terbit umumnya bisa kembali ke tanganmu, sebab toko aplikasi besar menyediakan pilihan untuk menahan versi yang sudah disetujui dan menerbitkannya belakangan. Inilah cara paling aman mendapatkan tanggal pasti: minta keputusan jauh sebelum hari acara, lalu simpan hasilnya.',
           'Prinsip ini juga jangan dipakai sebagai tameng. “Itu urusan toko” tidak menjelaskan kenapa kamu mengirim tiga hari sebelum acara. Tanggal kirim tetap milikmu, begitu pula kelengkapan kirimannya. Kalau penolakan terjadi karena akun contoh tidak bisa dipakai masuk, bagian itu ada di mejamu.') },
@@ -142,7 +147,8 @@ export const points: Point[] = [
           ['Saat kami mengetuk Masuk,', 'Tempat kejadian: satu tombol di satu layar.'],
           ['muncul pesan galat dan kami tidak bisa melanjutkan.', 'Yang mereka lihat. Tidak ada pendapat tentang kualitas kamusnya.'],
           ['Mohon perbaiki lalu kirim kembali.', 'Yang diminta. Pintunya masih terbuka.']) +
-        p('Tidak ada kalimat yang menilai ribuan kata tadi. Peninjau bahkan belum sampai ke sana, karena tertahan di layar masuk. Peninjauan toko memeriksa hal seperti: apakah aplikasinya berjalan, apakah isinya sesuai dengan keterangan, apakah data orang diperlakukan sesuai aturan. Pertanyaan apakah idemu berharga lebih banyak dijawab oleh pemakainya.') },
+        p('Tidak ada kalimat yang menilai ribuan kata tadi. Peninjau bahkan belum sampai ke sana, karena tertahan di layar masuk. Peninjauan toko memeriksa hal seperti: apakah aplikasinya berjalan, apakah isinya sesuai dengan keterangan, apakah data orang diperlakukan sesuai aturan. Pertanyaan apakah idemu berharga lebih banyak dijawab oleh pemakainya.') +
+        p('Coba balik keadaannya. Kalau versi itu diterima, apakah artinya kamusmu bagus? Belum tentu juga. Ia hanya berarti tidak ada hal yang menghalanginya terbit. Banyak aplikasi yang lolos tanpa pertanyaan lalu tidak dipakai siapa pun. Kalau penerimaan tidak pernah kamu anggap sebagai piala, penolakan pun tidak perlu dianggap sebagai aib.') },
       { id: 'biaya', title: 'Yang hilang kalau kamu percaya mitos ini', body:
         ul(b('Kamu memperbaiki hal yang salah.') + ' Karena merasa semuanya jelek, kamu merombak tampilan selama dua minggu. Tombol Masuk tetap rusak.',
           b('Kamu menyembunyikan kabarnya.') + ' Orang yang malu akan berkata “ada sedikit kendala”, dan rekanmu kehilangan kesempatan membantu.',
@@ -155,7 +161,8 @@ export const points: Point[] = [
           ['Aplikasiku payah', 'Tombol Masuk gagal di perangkat mereka'],
           ['Mereka tidak suka ideku', 'Keterangan toko menjanjikan fitur yang belum ada'],
           ['Aku tidak becus', 'Alasan meminta kontak belum ditulis']) +
-        p('Kalau pagi ini kamu belum sanggup melakukannya, tunda. Kabari orang yang menunggu, makan dulu, baru buka lagi. Emailnya tidak akan berubah, dan kamu akan membacanya dengan kepala yang lebih lapang.') },
+        p('Kalau pagi ini kamu belum sanggup melakukannya, tunda. Kabari orang yang menunggu, makan dulu, baru buka lagi. Emailnya tidak akan berubah, dan kamu akan membacanya dengan kepala yang lebih lapang.') +
+        p('Kalau ada anggota tim yang sedang terpukul, bantu ia dengan pertanyaan yang sama sempitnya. “Berapa temuannya?” lebih menolong daripada “Sabar ya, aplikasimu bagus kok.” Hiburan yang umum masih membicarakan nilai keseluruhan karyanya. Pertanyaan tentang jumlah memindahkan pembicaraan ke sesuatu yang bisa diselesaikan sebelum sore.') },
       { id: 'benar', title: 'Kapan penolakan memang menyentuh inti', body:
         p('Ada penolakan yang lebih dalam dari sekadar tombol rusak. Pedoman toko bisa mempersoalkan aplikasi yang manfaatnya terlalu tipis, terlalu mirip dengan aplikasi lain, atau hanya membungkus sebuah situs web. Kalau temuanmu termasuk jenis ini, memindahkan satu menu tidak cukup. Kamu perlu bertanya apa yang bisa dilakukan orang di aplikasimu dan tidak bisa mereka lakukan di tempat lain.',
           'Penolakan berulang dengan temuan yang sama juga layak dibaca sebagai pola. Mungkin cara kerjamu melewatkan satu pemeriksaan, misalnya tidak pernah mencoba dengan akun kosong.',
@@ -178,7 +185,8 @@ export const points: Point[] = [
         p('Mulai dengan mendaftar nama, dalam satu menit, tanpa membuka email lagi. Pertanyaannya: siapa yang akan bertindak hari ini karena percaya aplikasinya terbit? Untuk lari amal, hasilnya mungkin ketua panitia, pengelola media sosial, dan perusahaan yang menyumbang kaus.',
           'Kirim pesan pendek yang sama kepada semuanya:') +
         quote('“Pendaftaran lewat aplikasi belum bisa dibuka hari ini. Versi kita dikembalikan toko untuk diperbaiki. Sebabnya kukabari siang ini, sebelum jam 12. Sementara itu tolong jangan umumkan apa pun dulu.”') +
-        p('Tahan godaan untuk menjelaskan teknisnya. Pada pukul 07.10 kamu memang belum tahu cukup banyak, dan tebakanmu akan diteruskan orang sebagai kenyataan.') },
+        p('Tahan godaan untuk menjelaskan teknisnya. Pada pukul 07.10 kamu memang belum tahu cukup banyak, dan tebakanmu akan diteruskan orang sebagai kenyataan.') +
+        p('Kirim lewat jalur yang paling cepat dibaca, walaupun kurang resmi. Pesan pribadi atau telepon lebih baik daripada email yang baru dibuka siang. Lalu tunggu tanda bahwa pesannya sampai. Kalau penyumbang kaus belum membaca dalam lima menit, telepon. Kabar yang terkirim dan kabar yang diterima adalah dua hal berbeda, terutama pada pukul tujuh pagi.') },
       { id: 'hentikan', title: 'Langkah 2: matikan yang berjalan sendiri', body:
         p('Pengumuman terjadwal tidak membaca pesan grup. Ia akan terbit tepat pukul sepuluh walaupun semua orang sudah tahu keadaannya. Telusuri satu per satu tempatnya:') +
         table(['Tempat', 'Tindakan'],
@@ -190,7 +198,8 @@ export const points: Point[] = [
         p('Baris terakhir hanya mungkin kalau kode QR-nya menuju alamat milikmu sendiri, bukan langsung ke halaman toko. Kalau telanjur langsung, catat ini untuk cetakan berikutnya.') },
       { id: 'simpan', title: 'Langkah 3: simpan, jangan balas', body:
         p('Teruskan atau salin isi email ke catatan pekerjaan tim, lengkap dengan tangkapan layar yang dilampirkan peninjau dan nomor versi yang dikirim. Cek juga halaman pengelola aplikasinya, sebab rincian kadang lebih lengkap di sana daripada di email pemberitahuan.',
-          'Lalu tutup kotak balasan. Pada menit ke-30 kamu belum memeriksa apa pun, sehingga semua yang kamu tulis akan berisi pembelaan. Balasan yang baik butuh bukti, dan bukti butuh waktu.') },
+          'Lalu tutup kotak balasan. Pada menit ke-30 kamu belum memeriksa apa pun, sehingga semua yang kamu tulis akan berisi pembelaan. Balasan yang baik butuh bukti, dan bukti butuh waktu.') +
+        p('Kalau ada rekan yang ikut memegang akun pengelola, beri tahu bahwa balasan akan ditulis satu orang. Dua orang yang sama-sama panik bisa mengirim dua jawaban yang bertentangan, dan peninjau harus menebak mana yang berlaku. Cukup tulis di grup: “Balasan ke toko kupegang, jangan ada yang menjawab dulu.”') },
       { id: 'baca', title: 'Langkah 4: baca dari awal sampai akhir', body:
         p('Sekarang tidak ada lagi yang mengejarmu, setidaknya sampai pukul dua belas. Baca emailnya sekali penuh tanpa berhenti. Setelah itu tulis tiga baris:') +
         ol('Berapa temuan yang disebut, dengan kata-kata mereka.',
@@ -228,7 +237,8 @@ export const points: Point[] = [
         p('Memperbaiki terasa produktif, tetapi orang yang menunggu tetap tidak tahu apa-apa. Membeku sering berarti kamu butuh jeda sebelum bisa berpikir. Menutupi biasanya menandakan bahwa kabar buruk terasa berbahaya untuk disampaikan, dan itu layak ditelusuri: berbahaya karena siapa?') },
       { id: 'siapa', title: 'Pertanyaan 2 dan 3: siapa yang tahu, dan kapan?', body:
         p(b('Siapa orang pertama yang kamu kabari?') + ' Kalau ia sahabat atau pasangan, kamu sedang mencari sandaran. Itu manusiawi. Periksa saja apakah setelahnya kamu juga mengabari orang yang jadwalnya ikut runtuh. Kalau yang pertama adalah atasan, mungkin kamu lebih takut dinilai daripada takut merugikan orang.') +
-        p(b('Berapa lama jarak antara kamu tahu dan mereka tahu?') + ' Tulis angkanya, perkiraan saja. Lalu bayangkan apa yang sempat mereka kerjakan dalam jarak itu. Pemilik warung mungkin sudah belanja bahan, pembicara mungkin sudah naik kereta. Kerugian yang lahir di celah ini sepenuhnya berada dalam jangkauanmu, sedangkan penolakannya tidak.') },
+        p(b('Berapa lama jarak antara kamu tahu dan mereka tahu?') + ' Tulis angkanya, perkiraan saja. Lalu bayangkan apa yang sempat mereka kerjakan dalam jarak itu. Pemilik warung mungkin sudah belanja bahan, pembicara mungkin sudah naik kereta. Kerugian yang lahir di celah ini sepenuhnya berada dalam jangkauanmu, sedangkan penolakannya tidak.') +
+        p('Tambahkan satu pertanyaan kecil: apa kata-kata persis yang kamu pakai? Kalau kamu masih ingat “ada sedikit kendala” atau “lagi dicek”, coba tulis ulang sekarang dengan kejadian yang sebenarnya. Bandingkan panjangnya. Biasanya versi jujur hanya beda beberapa kata, dan ketakutan yang dulu terasa besar ternyata muat dalam satu kalimat pendek.') },
       { id: 'makna', title: 'Pertanyaan 4: apa arti penolakan itu bagimu?', body:
         p('Lengkapi kalimat ini dengan jawaban pertama yang muncul: “Waktu itu ditolak, artinya aku …”') +
         table(['Kalau jawabanmu mirip…', 'Kemungkinan yang bisa kamu periksa'],
@@ -236,7 +246,8 @@ export const points: Point[] = [
           ['“…dicurangi”', 'Kamu belum memisahkan isi temuan dari rasa kesal'],
           ['“…kurang satu dokumen”', 'Kamu membacanya sebagai pekerjaan'],
           ['“…salah pilih hari”', 'Masalah utamanya ada pada jadwal']) +
-        p('Sekarang bandingkan dengan isi penolakannya. Baca lagi kalau masih kamu simpan. Banyak orang menemukan bahwa ingatannya jauh lebih kejam daripada kalimat aslinya. Ada juga yang menemukan sebaliknya: catatannya memang berat, dan dulu ia terlalu cepat mengabaikannya. Kedua temuan itu berguna.') },
+        p('Sekarang bandingkan dengan isi penolakannya. Baca lagi kalau masih kamu simpan. Banyak orang menemukan bahwa ingatannya jauh lebih kejam daripada kalimat aslinya. Ada juga yang menemukan sebaliknya: catatannya memang berat, dan dulu ia terlalu cepat mengabaikannya. Kedua temuan itu berguna.') +
+        p('Kalau tidak ada baris yang mirip dengan jawabanmu, tulis versimu sendiri dan tanyakan dari mana kalimat itu berasal. Kadang ia lebih tua daripada kejadiannya. Ia sudah ada sejak nilai ujian, sejak lamaran pertama, atau sejak komentar seseorang yang dulu kamu hormati. Penolakan hari itu hanya membunyikannya lagi. Mengetahui asalnya tidak langsung menghapusnya, tetapi membuatmu lebih mudah berkata, “Ini suara lama, sekarang kita lihat temuannya.”') },
       { id: 'hari', title: 'Pertanyaan 5: siapa yang membuat harinya salah?', body:
         p('Penolakan yang datang pada Selasa biasa mungkin sudah kamu lupakan. Yang satu ini menempel karena harinya. Jadi tanyakan: siapa yang meletakkan keputusan orang lain sedekat itu dengan hari pentingmu?',
           'Kalau jawabannya kamu sendiri, itu kabar baik, karena bisa kamu ubah. Mungkin kamu mengirim terlalu mepet, atau menyebut tanggal sebelum ada kepastian. Kalau jawabannya orang lain, misalnya klien yang menetapkan acara tanpa bertanya, kamu punya bahan percakapan untuk proyek berikutnya. Kalau benar-benar tidak ada yang bisa mengaturnya, terimalah bagian itu sebagai nasib buruk dan jangan memaksakan pelajaran darinya.') },

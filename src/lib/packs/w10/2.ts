@@ -35,7 +35,8 @@ export const points: Point[] = [
         ul(b('Menunya memang tidak ada.') + ' Peninjau benar. Kamu punya perbaikan yang juga menolong semua pengguna baru.',
           b('Menunya ada, tetapi butuh beberapa ketukan yang tidak tertebak.') + ' Peninjau benar tentang pengalamannya. Pertimbangkan memindahkannya, dan sertakan langkahnya saat menjawab.',
           b('Menunya langsung terlihat.') + ' Sekarang kamu punya alasan untuk mengatakan ada kekeliruan, berikut tangkapan layar sebagai buktinya.') +
-        p('Percobaan ini memakan waktu lebih singkat daripada menulis dua paragraf pembelaan. Apa pun hasilnya, balasanmu akan lebih kuat.') },
+        p('Percobaan ini memakan waktu lebih singkat daripada menulis dua paragraf pembelaan. Apa pun hasilnya, balasanmu akan lebih kuat.') +
+        p('Kalau memungkinkan, minta satu orang yang belum pernah melihat aplikasinya untuk mencoba, lalu diamlah. Mulutmu akan gatal ingin berkata “coba geser sedikit”. Setiap petunjuk yang hampir kamu ucapkan adalah petunjuk yang tidak dimiliki peninjau, jadi catat saja.') },
       { id: 'kalimat', title: 'Kalau memang mereka yang keliru', body:
         p('Peninjau juga manusia, dan kekeliruan bisa terjadi. Kamu berhak meminta mereka melihat lagi. Toko aplikasi menyediakan jalur untuk membalas, dan umumnya juga jalur banding kalau kamu yakin aturannya diterapkan secara tidak tepat.',
           'Yang membuat permintaan itu berhasil adalah bahan yang mudah diperiksa.') +
@@ -63,14 +64,16 @@ export const points: Point[] = [
         p('Draf ini terasa adil karena kamu menilainya dari posisi penulis. Orang yang membacanya akan mencari jalan menuju fitur pembayaran dan tidak menemukannya di sini.') },
       { id: 'terjadi', title: 'Apa yang sedang kamu cari', body:
         p('Pada menit-menit ini ada dua kebutuhan yang bertumpuk. Kamu butuh aplikasinya diterima. Kamu juga butuh seseorang mengakui bahwa kerjamu tidak sembarangan. Draf tadi melayani kebutuhan kedua sambil mengaku melayani yang pertama.',
-          'Kebutuhan kedua itu sah. Hanya saja alamatnya keliru. Peninjau tidak punya wewenang untuk memulihkan rasa bangga, dan tidak ada tombol untuk itu di layarnya. Rekan yang tahu perjuanganmu jauh lebih cocok menerimanya.') },
+          'Kebutuhan kedua itu sah. Hanya saja alamatnya keliru. Peninjau tidak punya wewenang untuk memulihkan rasa bangga, dan tidak ada tombol untuk itu di layarnya. Rekan yang tahu perjuanganmu jauh lebih cocok menerimanya.') +
+        p('Lihat juga harga dari satu putaran percakapan. Balasan yang berisi penilaian akan dijawab dengan pengulangan temuan, sebab memang tidak ada keterangan baru di dalamnya. Kamu lalu menunggu, membaca hal yang sama, dan makin kesal. Balasan yang berisi langkah menuju halaman kamar bisa menyelesaikan urusan dalam putaran yang sama.') },
       { id: 'tanda', title: 'Tanda balasanmu belum siap', body:
         dots('Seberapa kuat tandanya', 'Titik untuk membandingkan secara kasar, tanpa pengukuran.',
           ['Ada pertanyaan sindiran', 5, '“Apakah sudah dibaca?”'],
           ['Kamu ingin melihat reaksinya', 5, 'Kamu membayangkan ia malu.'],
           ['Tidak ada langkah bernomor', 3, 'Penerima tidak tahu harus mengetuk apa.'],
           ['Isinya lebih panjang dari temuan', 2, 'Bisa wajar, sering kali pembelaan.']) +
-        p('Ada satu tanda lagi yang datang dari luar: seseorang berkata, “Kirim saja, siapa tahu langsung diterima.” Dorongan itu biasanya tulus. Ia ingin masalahnya cepat lewat. Ia juga belum membaca drafnya.') },
+        p('Ada satu tanda lagi yang datang dari luar: seseorang berkata, “Kirim saja, siapa tahu langsung diterima.” Dorongan itu biasanya tulus. Ia ingin masalahnya cepat lewat. Ia juga belum membaca drafnya.') +
+        p('Kalau kamu ragu apakah sebuah kalimat termasuk sindiran, baca keras-keras dengan suara datar. Kalimat yang tetap terdengar wajar boleh tinggal. Kalimat yang hanya enak didengar dengan nada tertentu sebaiknya pergi, karena nada tidak ikut terkirim lewat tulisan.') },
       { id: 'sepuluh', title: 'Sepuluh menit yang menyelamatkan', body:
         story('Dari draf ke pemeriksaan', 'Pembagian menitnya contoh. Yang penting, kiriman tidak terjadi di dalamnya.',
           { at: 'Menit 0–1', title: 'Pindahkan drafnya', text: 'Potong dari kotak balasan, tempel di catatan pribadi. Kotak balasan harus kosong.' },
@@ -82,7 +85,8 @@ export const points: Point[] = [
       { id: 'telanjur', title: 'Kalau sudah telanjur terkirim', body:
         p('Tidak semua orang berhenti tepat waktu. Kalau balasan pedasnya sudah masuk, jangan menumpuk penjelasan di atasnya. Periksa dulu seperti di atas, lalu kirim satu susulan yang pendek.') +
         quote('“Mohon maaf atas nada pesan kami sebelumnya. Setelah kami coba dengan akun baru, tombolnya memang tidak terlihat sebelum ada kamar. Kami perbaiki dan kirim versi baru.”') +
-        p('Peninjau menangani banyak kiriman dan kecil kemungkinannya menyimpan dendam. Yang lebih sering terganggu adalah alur kerjanya: satu putaran balasan terpakai tanpa informasi baru, dan kamu menunggu lebih lama untuk sampai ke titik yang sama.') },
+        p('Peninjau menangani banyak kiriman dan kecil kemungkinannya menyimpan dendam. Yang lebih sering terganggu adalah alur kerjanya: satu putaran balasan terpakai tanpa informasi baru, dan kamu menunggu lebih lama untuk sampai ke titik yang sama.') +
+        p('Kabari juga rekan yang tadi menyuruhmu mengirim. Ceritakan apa yang terlihat di akun baru. Lain kali, dorongan “kirim saja” bisa berubah menjadi “sudah dicoba pakai akun kosong?”, dan kamu mendapat rem tambahan tanpa perlu membuat aturan apa pun.') },
       { id: 'kecuali', title: 'Tegas tetap boleh', body:
         p('Menahan diri tidak berarti menulis lembek. Kalau setelah diperiksa fiturnya memang tampak di layar pertama, katakan begitu. Sebut letaknya, lampirkan gambarnya, minta ditinjau ulang. Balasan yang tegas dan balasan yang pedas bisa memuat kesimpulan yang sama. Bedanya, yang tegas tetap masuk akal ketika dibaca oleh orang yang tidak ikut kesal.',
           'Coba ujian terakhir ini: bayangkan balasanmu dibacakan di depan tim bulan depan, setelah semua tenang. Kalau ada kalimat yang ingin kamu loncati, coret sekarang.') },
@@ -111,7 +115,8 @@ export const points: Point[] = [
           ['Sudah jelas untuk apa', 'Izin ini dipakai saat memindai struk'],
           ['Tinggal geser saja', 'Geser baris ke kiri, muncul Hapus'],
           ['Semua orang tahu', 'Dua dari tiga orang kemarin menemukannya']) +
-        p('Kolom kanan lebih panjang karena ia memuat keterangan yang selama ini tersimpan di kepalamu. Kadang, saat menulis versi kanan, kamu sadar bahwa langkahnya memang aneh. Itu hasil yang bagus.') },
+        p('Kolom kanan lebih panjang karena ia memuat keterangan yang selama ini tersimpan di kepalamu. Kadang, saat menulis versi kanan, kamu sadar bahwa langkahnya memang aneh. Itu hasil yang bagus.') +
+        p('Alarm ini juga berbunyi di dalam rapat. Kalau seseorang berkata “ini sudah jelas, lanjut ya” dan tidak ada yang bertanya, minta satu orang mengulang keputusannya dengan kalimat sendiri. Sering muncul dua versi yang berbeda dalam waktu kurang dari satu menit.') },
       { id: 'domain', title: 'Bengkel, rumah sakit, dan jalan pulang', body:
         p('Montir berkata, “Jelas kampas remnya habis, bunyinya begitu.” Pelanggan mendengar bunyi, tidak mendengar kampas. Montir yang baik menunjukkan kampas lama di samping yang baru, dan pelanggan langsung mengerti kenapa ia harus membayar.',
           'Rumah sakit besar menghadapi hal serupa dengan petunjuk arah. Petugas yang bekerja di sana bertahun-tahun menganggap jalur ke laboratorium mudah. Pengunjung yang cemas dan membawa berkas tersesat di persimpangan yang sama setiap hari. Garis warna di lantai lahir karena seseorang berhenti berkata “kan sudah ada papannya” dan mulai memperhatikan di mana orang berhenti melangkah.') },
@@ -121,7 +126,8 @@ export const points: Point[] = [
           'Terakhir, hati-hati menjawab kebingungan dengan menambah teks. Layar yang penuh keterangan bisa menjadi sama membingungkannya. Memindahkan tombol atau mengganti namanya sering lebih manjur daripada menulis paragraf di bawahnya.') },
       { id: 'pakai', title: 'Latihan lima menit', body:
         p('Buka balasan, komentar, atau dokumen terakhir yang kamu tulis untuk membela sebuah hasil kerja. Cari kata “jelas” dan saudara-saudaranya. Untuk tiap temuan, tulis kalimat pengganti yang bisa diperiksa oleh orang yang belum pernah melihat layarnya.',
-          'Kalau kamu tidak bisa menulis penggantinya, kemungkinan besar bagian itu memang belum jelas bagi siapa pun, termasuk kamu.') },
+          'Kalau kamu tidak bisa menulis penggantinya, kemungkinan besar bagian itu memang belum jelas bagi siapa pun, termasuk kamu.') +
+        p('Lakukan juga saat bertukar peran. Ketika kamu yang menerima kalimat “kan sudah jelas”, tahan rasa bodohnya dan jawab dengan keterangan: “Aku mencarinya di menu Pengaturan dan tidak menemukannya.” Kamu sedang memberi pembuatnya sesuatu yang tidak bisa ia peroleh sendiri, yaitu mata yang belum terlatih.') },
     ],
   },
   {
@@ -143,7 +149,8 @@ export const points: Point[] = [
           ['Ditinjau', 'orang lain membuka halaman yang sama kosongnya'],
           ['Ditolak', 'temuannya mirip, sabarmu berkurang']) +
         p('Biaya pertama adalah waktu. Biaya kedua lebih halus: kamu berhenti mencari sebab. Setelah dua putaran, yang kamu pikirkan tinggal kapan nasib membaik. Halaman kosongnya sendiri tidak lagi dibicarakan.',
-          'Mengirim ulang secara berulang tanpa menanggapi temuan juga tidak menolong nama baikmu. Riwayat pesan antara kamu dan toko tersimpan, dan orang berikutnya bisa membacanya.') },
+          'Mengirim ulang secara berulang tanpa menanggapi temuan juga tidak menolong nama baikmu. Riwayat pesan antara kamu dan toko tersimpan, dan orang berikutnya bisa membacanya.') +
+        p('Hitung juga orang yang ikut menunggu. Pemilik laundry sudah menyiapkan kartu kecil berisi kode unduhan. Setiap putaran kosong membuatnya bertanya lagi, dan kamu menjawab “masih ditinjau” untuk ketiga kalinya. Jawaban itu benar, tetapi menyembunyikan bagian terpenting: tidak ada yang sedang diperbaiki.') },
       { id: 'lolos', title: 'Bagaimana kalau ternyata lolos', body:
         p('Inilah bagian yang jarang dihitung. Misalkan undiannya berpihak kepadamu dan versi itu diterima. Aplikasinya terbit, dan pelanggan laundry pertama membukanya. Ia mengetuk Lacak Cucian, melihat halaman putih, dan mengira aplikasinya rusak.',
           'Peninjau yang bingung menulis email dan memberitahumu tempat ia tersandung. Pelanggan yang bingung menghapus aplikasi dan kembali menelepon. Kamu kehilangan orangnya tanpa pernah tahu sebabnya.',
@@ -156,7 +163,8 @@ export const points: Point[] = [
           ['Keterangan toko berlebihan', 'Teks halaman yang disesuaikan'],
           ['Temuannya tidak kamu mengerti', 'Satu pertanyaan spesifik sebelum mengirim'],
           ['Kamu yakin mereka keliru', 'Bukti, lalu balasan atau banding']) +
-        p('Untuk laundry tadi, perbaikannya mungkin setengah hari: halaman kosong diberi kalimat “Belum ada cucian. Pesanan pertamamu akan tampil di sini” dan satu contoh status. Peninjau terbantu, pelanggan baru juga.') },
+        p('Untuk laundry tadi, perbaikannya mungkin setengah hari: halaman kosong diberi kalimat “Belum ada cucian. Pesanan pertamamu akan tampil di sini” dan satu contoh status. Peninjau terbantu, pelanggan baru juga.') +
+        p('Kebiasaan ini juga membuat catatanmu rapi. Setelah tiga kiriman, kamu bisa membaca deretan perubahan dan melihat temuan mana yang hilang dan mana yang bertahan. Tanpa itu, yang tersisa hanya deretan tanggal dan rasa kesal, dan tidak ada yang bisa kamu pelajari untuk aplikasi berikutnya.') },
       { id: 'benar', title: 'Kapan mengirim ulang memang tepat', body:
         p('Ada beberapa keadaan ketika versi yang sama layak dikirim atau ditinjau lagi:') +
         ul('Server-mu sedang mati saat mereka mencoba, dan sekarang sudah pulih. Jelaskan itu di balasan.',
@@ -197,14 +205,16 @@ export const points: Point[] = [
           'Ubah keduanya menjadi pertanyaan yang bisa dijawab layar:') +
         ol('Apakah warga yang baru mendaftar bisa tahu bahwa pencairan dilakukan lewat petugas?',
           'Apakah saat kotak izin lokasi muncul, warga bisa tahu lokasi itu untuk apa?') +
-        p('Bandingkan dengan pertanyaan yang tadi menguasai kepalamu, yaitu “kenapa mereka begitu ceroboh?” Pertanyaan itu tidak punya jawaban yang bisa kamu kerjakan.') },
+        p('Bandingkan dengan pertanyaan yang tadi menguasai kepalamu, yaitu “kenapa mereka begitu ceroboh?” Pertanyaan itu tidak punya jawaban yang bisa kamu kerjakan.') +
+        p('Kalau yang tersisa lebih dari tiga, periksa lagi. Mungkin ada pendapat yang menyamar sebagai fakta, seperti “alurnya sudah standar”. Ujiannya mudah: bisakah orang asing membuktikannya dengan membuka aplikasi? “Alurnya standar” tidak bisa dibuktikan begitu. “Tombol Cairkan ada di halaman Saldo” bisa.') },
       { id: 'periksa', title: 'Langkah 4: periksa dengan akun baru', body:
         p('Daftar dengan nomor yang belum pernah dipakai, lalu jawab kedua pertanyaan hanya dari yang terlihat. Untuk bank sampah, misalnya, hasilnya begini:') +
         table(['Pertanyaan', 'Yang tampak', 'Keputusan'],
           ['Pencairan', 'Tombol Cairkan abu-abu, tanpa keterangan', 'Tambah teks: “Tunjukkan ke petugas pos”'],
           ['Lokasi', 'Izin muncul di layar pertama, sebelum ada peta', 'Minta saat tombol “Cari pos” ditekan']) +
         p('Dua-duanya ternyata punya dasar. Kalau salah satunya terbukti baik-baik saja, kamu juga untung, sebab sekarang kamu bisa menunjukkannya dengan gambar.',
-          'Setelah ini, balasan yang kamu butuhkan hampir menulis dirinya sendiri: apa yang ditemukan, apa yang diubah, di mana melihatnya.') },
+          'Setelah ini, balasan yang kamu butuhkan hampir menulis dirinya sendiri: apa yang ditemukan, apa yang diubah, di mana melihatnya.') +
+        p('Simpan tangkapan layarnya sebelum kamu memperbaiki apa pun. Begitu kodenya berubah, keadaan lama sulit dimunculkan lagi, dan kamu kehilangan pembanding. Gambar itu nanti berguna dua kali, untuk menjelaskan perubahan kepada peninjau dan untuk menunjukkan kepada tim kenapa perbaikannya diperlukan.') },
       { id: 'pakai', title: 'Dipakai di luar toko aplikasi', body:
         p('Urutan yang sama bekerja untuk komentar tajam saat peninjauan kode, ulasan pelanggan, atau catatan dari guru anakmu. Waktunya bisa menyesuaikan. Untuk kritik ringan, langkah satu cukup semenit. Untuk yang benar-benar menyakitkan, simpan semalam di antara langkah dua dan tiga.',
           'Ada satu keadaan ketika cara ini jangan dipakai: kritik yang isinya hinaan pribadi atau ancaman. Setelah dicoret, tidak ada fakta yang tersisa. Itu jawabannya. Kamu tidak berutang balasan, dan kamu boleh meminta bantuan orang yang berwenang.') +
@@ -235,21 +245,24 @@ export const points: Point[] = [
           b('Terbayang pembacanya.') + ' Kamu tiba-tiba melihat orang sungguhan di ujung sana. Rem terkuatmu adalah wajah, jadi membayangkan penerima layak dijadikan kebiasaan.',
           b('Seseorang membaca lebih dulu.') + ' Kamu punya teman yang jujur. Tanyakan apakah ia bersedia menjadi pembaca pertama lagi.',
           b('Takut akibatnya.') + ' Kamu menahan diri karena posisi, belum karena isi. Periksa apakah kepada orang yang lebih lemah kedudukannya kamu juga menahan diri.') +
-        p('Jawaban terakhir kadang tidak nyaman. Banyak orang sangat sabar kepada klien dan jauh lebih ketus kepada pegawai magang, padahal kesalahannya setara.') },
+        p('Jawaban terakhir kadang tidak nyaman. Banyak orang sangat sabar kepada klien dan jauh lebih ketus kepada pegawai magang, padahal kesalahannya setara.') +
+        p('Kalau kamu tidak ingat apa yang menghentikanmu, itu juga petunjuk. Artinya kamu selamat karena kebetulan, dan kebetulan tidak bisa dijadwalkan. Beri perhatian lebih pada langkah terakhir nanti.') },
       { id: 'benar', title: 'Apa yang ternyata benar?', body:
         p('Sekarang lihat kritiknya, terpisah dari caranya disampaikan. Letakkan di peta ini.') +
         quad('Isi dan cara penyampaian', 'Kotak yang disorot paling sering kamu tolak mentah-mentah, padahal ada yang bisa dipakai.',
           ['Isinya keliru', 'Isinya benar'], ['Caranya kasar', 'Caranya baik'],
           [['Lepaskan', 'Tidak ada yang perlu dikerjakan'], ['Ambil isinya', 'Abaikan nadanya'], ['Jelaskan', 'Ia mau mendengar'], ['Berterima kasih', 'Lalu perbaiki']], 1) +
         p('Pada contoh struk, isinya benar. Tulisan memang pudar, entah karena panas atau tinta. Pembeli tetap butuh bukti beli yang terbaca. Draf tadi menjawab pertanyaan “salah siapa”, sementara ia hanya memerlukan struk baru.',
-          'Kalau kritikmu jatuh di kotak “keliru”, jangan buru-buru puas. Tanyakan satu hal lagi: apa yang membuatnya sampai mengira begitu? Kekeliruan yang rapi sering berawal dari keterangan yang memang kurang.') },
+          'Kalau kritikmu jatuh di kotak “keliru”, jangan buru-buru puas. Tanyakan satu hal lagi: apa yang membuatnya sampai mengira begitu? Kekeliruan yang rapi sering berawal dari keterangan yang memang kurang.') +
+        p('Kadang isinya hanya benar sebagian, dan itu yang paling sulit diakui. Rekan yang berkata “desainmu membingungkan” mungkin keliru soal warnanya dan tepat soal urutannya. Pisahkan menjadi dua kalimat, lalu tandai masing-masing. Kamu boleh menolak separuh kritik tanpa harus membuang semuanya.') },
       { id: 'andai', title: 'Bayangkan draf itu terkirim', body:
         p('Teruskan ceritanya tiga langkah ke depan. Apa balasan yang mungkin datang? Apa yang kemudian harus kamu tulis? Di mana percakapan itu berakhir?') +
         table(['Kalau bayanganmu…', 'Kemungkinan artinya'],
           ['Berakhir dengan permintaan maafmu', 'Isinya memang tidak bisa dipertahankan'],
           ['Berakhir dengan diam-diaman', 'Hubungannya lebih berharga dari pokok soalnya'],
           ['Orangnya mengerti dan setuju', 'Mungkin ada pesan penting yang belum pernah kamu sampaikan']) +
-        p('Baris ketiga layak diperhatikan. Tidak semua balasan yang ditahan adalah kemenangan. Ada yang ditahan karena takut, dan masalahnya terus berulang sampai hari ini. Kalau drafmu termasuk jenis itu, yang perlu dibuang hanya sengatannya. Isinya masih menunggu untuk disampaikan dengan cara yang lebih baik.') },
+        p('Baris ketiga layak diperhatikan. Tidak semua balasan yang ditahan adalah kemenangan. Ada yang ditahan karena takut, dan masalahnya terus berulang sampai hari ini. Kalau drafmu termasuk jenis itu, yang perlu dibuang hanya sengatannya. Isinya masih menunggu untuk disampaikan dengan cara yang lebih baik.') +
+        p('Bandingkan pula dengan satu balasan pedas yang pernah benar-benar terkirim. Di mana hubungan itu sekarang? Banyak yang pulih, sebagian tidak. Biasanya yang tertinggal di ingatan orang adalah satu kata yang paling tajam, sementara pokok persoalannya sudah lama dilupakan kedua pihak.') },
       { id: 'langkah', title: 'Satu langkah untuk kritik berikutnya', body:
         p('Pilih satu pengaman yang cocok dengan jawabanmu tadi, dan pasang sekarang:') +
         ul('Rem terbaikmu adalah jeda: aktifkan fitur batal kirim di emailmu dengan waktu tunggu terpanjang.',
