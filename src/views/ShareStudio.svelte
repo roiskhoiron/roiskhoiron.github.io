@@ -119,16 +119,21 @@
   /** Phone: hand the file to the app, with the caption on the clipboard. */
   async function shareFile(file: File) {
     const copied = copy(text); // started, not awaited, so the tap still counts for the share sheet
-    try { await navigator.share({ files: [file] }); } catch {}
+    const data: ShareData = { files: [file] };
+    // Android can hand the caption over with the file; an app that ignores it still has the clipboard.
+    // Not on iOS, where a second item can hide "Save Video" and some apps from the sheet.
+    if (platform === 'tiktok' && !isIOS) data.text = text;
+    try { await navigator.share(data); } catch {}
     if (await copied) say('Caption tersalin, tempel di ' + app);
   }
   const shareClip = () => clip && shareFile(new File([clip.blob], clipName(), { type: 'video/mp4' }));
-  // The receiving app decides which editor opens, and a website can't change that: TikTok's share target
-  // offers only a message or a story, and Facebook may reopen the editor used last. So on a phone these
+  // The receiving app decides which editor opens, and a website can't change that. TikTok asks (Video, then
+  // Next, is a profile post), but Facebook may reopen the editor used last. So on a phone its story and reel
   // start inside the app: save the file, copy the text, open the app. The share sheet stays as a second way.
-  const guided: Platform[] = ['tiktok', 'fbreels', 'fbstory'];
+  const guided: Platform[] = ['fbreels', 'fbstory'];
   const isIOS = typeof navigator !== 'undefined' && (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
-  $: postGuide = onPhone && guided.includes(platform);
+  $: postGuide = onPhone && (guided.includes(platform) || (platform === 'tiktok' && !canShareClip));
+  $: tiktokShare = platform === 'tiktok' && canShareClip;
   // "saved" holds for one platform and one file: new colours or another platform start over
   let savedKey = '';
   $: fileKey = `${platform} ${video ? clip?.url : img}`;
@@ -340,12 +345,18 @@
                 <div class="st-making" role="progressbar" aria-label="Membuat video" aria-valuemin="0" aria-valuemax="100" aria-valuenow={Math.round(progress * 100)}><i style="transform:scaleX({progress})"></i><span>Membuat video… {Math.round(progress * 100)}%</span></div>
               {:else}<button class="st-go" on:click={makeVideo} disabled={!ready || !canVideo}>Buat video</button>{/if}
               <button class="st-alt" on:click={copyCaption}>Salin caption</button>
-              {#if clip && postGuide && canShareClip}<button class="st-alt" on:click={shareClip}>{platform === 'tiktok' ? 'Kirim ke Story atau pesan' : 'Pakai menu berbagi'}</button>{/if}
+              {#if clip && postGuide && canShareClip}<button class="st-alt" on:click={shareClip}>Pakai menu berbagi</button>{/if}
               {#if clip && postGuide && isIOS && canShareClip}{#if saved}<button class="st-alt" on:click={shareClip}>Simpan lagi</button>{/if}
               {:else if clip && (!postGuide || saved)}<button class="st-alt" on:click={downloadClip}>Unduh video ({mb(clip.blob.size)} MB)</button>
               {:else if progress >= 0}<button class="st-alt st-cancel" on:click={cancel}>Batal</button>{/if}
             </div>
-            {#if clip && postGuide}
+            {#if clip && tiktokShare}
+              <ol class="st-steps" aria-label="Cara posting ke profil TikTok">
+                <li>Ketuk tombol di atas, lalu pilih <b>TikTok</b>. Caption dan hashtag ikut tersalin.</li>
+                <li>Di TikTok, pilih <b>Video</b>, lalu ketuk <b>Berikutnya</b> (bukan Story).</li>
+                <li>Kalau deskripsinya kosong, tekan lama kolomnya, lalu pilih <b>Tempel</b>.</li>
+              </ol>
+            {:else if clip && postGuide}
               <ol class="st-steps" aria-label="Cara posting di {app}">
                 <li>{saved ? (isIOS ? 'Pastikan kamu sudah memilih Simpan Video.' : 'Video sudah tersimpan.') : isIOS && canShareClip ? 'Ketuk tombol di atas, lalu pilih Simpan Video.' : 'Ketuk tombol di atas untuk menyimpan video.'} Caption dan hashtag {saved ? 'sudah' : 'ikut'} tersalin.</li>
                 <li>{#if platform === 'tiktok'}Di TikTok, ketuk <b>+</b>, buka galeri, lalu pilih video ini.{:else}Di Facebook, ketuk <b>+</b>, pilih <b>Reel</b>, lalu pilih video ini.{/if}</li>
