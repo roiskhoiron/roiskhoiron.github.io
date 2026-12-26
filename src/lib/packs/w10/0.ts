@@ -28,7 +28,8 @@ export const points: Point[] = [
         p('Begitu kabar terkirim, kesalnya datang. Menurut email, peninjau tidak menemukan daftar belanja bersama. Padahal fiturnya jelas ada, kamu memakainya setiap hari. Peninjau juga bertanya untuk apa mikrofon. Padahal sudah jelas, untuk mencatat belanjaan lewat suara.',
           'Dua kali kata “jelas” muncul, dan kamu tidak menyadarinya. Draf balasanmu dua paragraf. Yang pertama menyebut betapa mudahnya menemukan menu itu. Yang kedua bertanya apakah aplikasinya benar-benar sudah dicoba. Dibaca ulang, setiap kalimatnya terasa adil.',
           'Sebelum menekan kirim, bayangkan pembacanya. Ia membuka aplikasimu untuk pertama kali. Ia tidak pernah melihat brosurnya, tidak tahu siapa yang biasa berbagi daftar denganmu, dan hanya punya apa yang tampak di layar. “Jelas” adalah pengalaman orang yang sudah melihat layar itu ratusan kali.',
-          'Ada godaan lain yang lebih malas: kirim saja lagi, siapa tahu bertemu peninjau yang berbeda. Kalaupun berhasil, masalahnya ikut terbit. Pengguna baru akan mengalaminya juga, dan mereka tidak mengirim email. Mereka menghapus aplikasinya.') },
+          'Ada godaan lain yang lebih malas: kirim saja lagi, siapa tahu bertemu peninjau yang berbeda. Kalaupun berhasil, masalahnya ikut terbit. Pengguna baru akan mengalaminya juga, dan mereka tidak mengirim email. Mereka menghapus aplikasinya.',
+          'Kalau memang perlu melampiaskan kesal, tulis versi paling tajamnya di catatan pribadi. Coret semua kalimat tentang orangnya, lalu lihat sisanya. Biasanya tinggal satu atau dua fakta, dan fakta itulah yang layak diperiksa sebelum kamu membalas apa pun.') },
       { id: 'aturan', title: 'Halaman yang belum pernah dibuka', body:
         p('Email itu menyertakan tautan ke pedoman resmi. Kamu mengekliknya, dan warna tautannya menunjukkan bahwa ini kunjungan pertama. Berbulan-bulan membuat aplikasi untuk sebuah toko, dan aturannya baru dibuka setelah dilanggar.',
           'Pengetahuanmu selama ini datang dari obrolan. Kata teman, peninjauan hanya formalitas. Kata forum, kirim ulang saja. Kabar seperti itu berguna sebagai petunjuk arah, dan lemah sebagai dasar keputusan. Aplikasinya berbeda, waktunya berbeda, dan pedoman bisa berubah.',
@@ -78,7 +79,7 @@ export const points: Point[] = [
     sections: [
       { id: 'jejak', title: 'Yang terjadi, dalam satu tarikan napas', body:
         p('Sebuah aplikasi catatan belanja ditolak pada hari pengumumannya. Pembuatnya merasa peninjau keliru, karena di ponselnya sendiri semua fitur ada. Di ponsel pinjaman, menu yang dipersoalkan ternyata tersembunyi sampai seseorang menerima undangan pertama, dan izin mikrofon muncul tanpa alasan.',
-          'Yang mengubah keadaan bukan kemampuan berdebat. Satu ponsel yang belum mengenal aplikasi itu sudah cukup. Setelah melihat layar yang sama dengan peninjau, perbaikannya selesai dalam hitungan jam, dan jawabannya bisa ditulis tanpa satu pun kalimat pembelaan.',
+          'Keadaannya berubah oleh satu ponsel yang belum mengenal aplikasi itu, tanpa perdebatan apa pun. Setelah melihat layar yang sama dengan peninjau, perbaikannya selesai dalam hitungan jam, dan jawabannya bisa ditulis tanpa satu pun kalimat pembelaan.',
           'Bagian yang tidak bisa diperbaiki dalam hitungan jam adalah tanggal di brosur. Kesalahan itu dibuat jauh sebelum email datang, saat “selesai” dan “bisa diunduh” dianggap satu peristiwa.') },
       { id: 'enam', title: 'Enam gagasan dan kalimat siap pakai', body:
         table(['Gagasan', 'Yang diingat', 'Kalimat siap pakai'],
@@ -107,6 +108,10 @@ export const points: Point[] = [
           `${b('Jawab')} dengan langkah, akun, dan rekaman. Coba sendiri dulu sebelum dikirim.`) +
         p('Dua langkah pertama tidak menyentuh aplikasi sama sekali, dan justru paling sering dilewati. Kalau hanya sempat melakukan dua hal pagi itu, lakukan yang dua itu.') +
         quote('Orang pertama yang tidak mengerti aplikasimu sedang memberimu kabar yang berharga.') },
+      { id: 'tunggu', title: 'Selama menunggu dan setelah diterima', body:
+        p('Selama kiriman diperiksa, jangan mengganti versi hanya demi tambahan kecil. Masuklah ke akun uji sekali sehari untuk memastikan isinya masih utuh. Kabari orang yang menunggu pada jam yang sama, termasuk ketika belum ada perkembangan.',
+          'Setelah diterima, periksa dulu bahwa aplikasinya benar-benar bisa diunduh dari ponsel lain. Baru setelah itu cetak, tempel, dan umumkan. Catat tanggal kirim, tanggal keputusan, dan pertanyaan yang muncul. Catatan tiga baris ini akan menolongmu menjawab dengan tenang ketika kiriman berikutnya ditanyakan.',
+          'Terakhir, simpan jawaban yang kamu kirim beserta akun ujinya di tempat yang bisa dibuka tim. Rilis berikutnya mungkin dikerjakan saat kamu sedang libur.') },
       { id: 'tanya', title: 'Tiga pertanyaan untuk dibawa', body:
         p('Jawab untuk aplikasi yang sedang kamu kerjakan sekarang, walaupun belum pernah ditolak siapa pun.') +
         ul(`${b('Kapan terakhir kali kamu mendaftar sebagai orang baru?')} Kalau sudah lupa, layar pertama aplikasimu mungkin sudah berubah tanpa kamu lihat.`,

@@ -75,7 +75,8 @@ export const points: Point[] = [
       { id: 'susah', title: 'Kenapa jujur terasa lebih berat daripada menebak', body:
         p('Mengatakan “aku belum tahu” di depan orang yang sedang memegang lem terasa seperti menambah bebannya. Maka kita menawarkan tebakan sebagai hiburan. Niatnya baik.',
           'Masalahnya, panitia akan bertindak berdasarkan tebakan itu. Ia menyampaikan “besok” ke wali kelas, wali kelas meneruskannya ke grup orang tua, dan besok sore ada tiga lapis orang yang harus meminta maaf. Setiap tanggal karangan menggandakan jumlah orang yang ikut menanggung.',
-          'Ada cara melihat yang lebih ringan. Kamu tidak sedang mengaku gagal. Kamu sedang memberi tahu batas pengetahuanmu, sama seperti petugas stasiun yang berkata, “Keretanya tertahan, kami belum dapat kabar. Pengumuman berikutnya pukul lima.” Penumpang mungkin mengeluh, tetapi mereka tahu apakah sempat makan dulu.') },
+          'Ada cara melihat yang lebih ringan. Kamu tidak sedang mengaku gagal. Kamu sedang memberi tahu batas pengetahuanmu, sama seperti petugas stasiun yang berkata, “Keretanya tertahan, kami belum dapat kabar. Pengumuman berikutnya pukul lima.” Penumpang mungkin mengeluh, tetapi mereka tahu apakah sempat makan dulu.',
+          'Jujur seperti ini juga menjaga kabar baikmu nanti. Saat kamu akhirnya menulis “sudah bisa diunduh”, panitia langsung percaya tanpa bertanya “beneran?”.') },
       { id: 'sepuluh', title: 'Sepuluh menit pertama setelah pertanyaan itu', body:
         story('Sebelum kembali ke layar', 'Contoh urutan. Lakukan ini dulu, baru periksa email.',
           { at: '2 menit', title: 'Akui bebannya', text: '“Maaf, kamu jadi menempel ulang semua poster.” Tanpa penjelasan teknis.' },
