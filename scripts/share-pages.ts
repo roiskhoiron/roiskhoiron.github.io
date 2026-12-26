@@ -32,6 +32,9 @@ for (const id of existsSync(packsDir) ? readdirSync(packsDir) : []) {
     ...m.posts.map((p: any) => ({ section: 'posts' as const, slug: p.slug, title: p.title, text: p.desc, tag: p.tag })),
     ...m.notes.map((n: any) => ({ section: 'blog' as const, slug: n.slug, title: n.title, text: n.excerpt, tag: n.tags[0] ?? '' }))
   );
+  // articles inside a week (its prologue is already in meta.notes)
+  const index = join(packsDir, id, 'index.ts');
+  if (existsSync(index)) items.push(...(await import(index)).entries.slice(1).map((e: any) => ({ section: 'blog' as const, slug: e.slug, title: e.title, text: e.excerpt, tag: e.tags[1] ?? e.tags[0] })));
 }
 
 // ── the preview card ──

@@ -5,11 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "bun scripts/design-check.ts --strict && vite build && bun scripts/share-pages.ts",
+    "build": "bun scripts/points.ts --check && bun scripts/design-check.ts --strict && vite build && bun scripts/share-pages.ts",
     "preview": "vite preview",
     "check": "svelte-check --tsconfig ./tsconfig.json",
-    "cerita": "bun scripts/cerita.ts",
     "tokens": "bun scripts/tokens.ts",
+    "points": "bun scripts/points.ts",
     "design:check": "bun scripts/design-check.ts",
     "design:shots": "node scripts/design-shots.cjs"
   },

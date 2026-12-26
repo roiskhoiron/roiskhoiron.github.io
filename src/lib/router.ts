@@ -2,6 +2,7 @@
 // and the command palette share one code path.
 import { writable } from 'svelte/store';
 import { videosData } from './data';
+import { isPoint } from './points';
 import { findDeck, findPost, findNote } from './content';
 import { toTop } from './scroll';
 
@@ -11,13 +12,22 @@ export type Route = { view: View; slug: string; page: number };
 export const pages = ['home', 'about', 'decks', 'videos', 'posts', 'blog'] as const;
 export const parentOf: Record<string, string> = { deck: 'decks', post: 'posts', article: 'blog', video: 'videos' };
 
+/** The first version of the journey had one page per plan week ("cerita-08-…"); those links open the part that replaced it. */
+const moved = (slug: string) => {
+  const week = +(/^cerita-(\d\d)-/.exec(slug)?.[1] ?? 0);
+  if (!week) return slug;
+  return ['membangun-1-kebutuhan', 'membangun-2-estimasi', 'membangun-3-rilis', 'memperbaiki-1-reproduksi', 'memperbaiki-2-insiden', 'memperbaiki-3-debugging',
+    'merawat-1-warisan', 'merawat-2-utang', 'merawat-3-menua', 'bertumbuh-1-bahasa', 'bertumbuh-2-review', 'bertumbuh-3-bertahan'][[5, 9, 14, 18, 22, 27, 31, 35, 40, 44, 48, 53].findIndex((w) => week < w)] ?? slug;
+};
+
 export function parse(hash: string): Route {
-  const [head, slug = ''] = (hash.replace(/^#/, '') || 'home').split('/');
+  const [head, raw = ''] = (hash.replace(/^#/, '') || 'home').split('/');
+  const slug = moved(raw);
   const paged = /^page-(\d+)$/.exec(slug);
   if (slug && !paged) {
     if (head === 'decks' && findDeck(slug)) return { view: 'deck', slug, page: 1 };
     if (head === 'posts' && findPost(slug)) return { view: 'post', slug, page: 1 };
-    if (head === 'blog' && findNote(slug)) return { view: 'article', slug, page: 1 };
+    if (head === 'blog' && (findNote(slug) || isPoint(slug))) return { view: 'article', slug, page: 1 };
     if (head === 'videos' && videosData.some((v) => v.id === slug)) return { view: 'video', slug, page: 1 };
   }
   // /designsystem is also served as a real path (see scripts/share-pages.ts)

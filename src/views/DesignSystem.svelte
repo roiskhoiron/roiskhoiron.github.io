@@ -10,7 +10,6 @@
   import Pager from './Pager.svelte';
   import ShareButton from './ShareButton.svelte';
   import PickBadge from './PickBadge.svelte';
-  import { stories } from '../lib/series';
   import SeriesNav from './SeriesNav.svelte';
   import SeriesBoard from './SeriesBoard.svelte';
   import SeriesStack from './SeriesStack.svelte';
@@ -20,7 +19,9 @@
   import Works from './Works.svelte';
   import DealtHand from './DealtHand.svelte';
   import { parts } from '../lib/packs/digitalisasi/meta';
-  import { fig, node, ask, arr, row, loop, story, stack, hub, vs, checks } from '../lib/blog-html';
+  import WeekNav from './WeekNav.svelte';
+  import { entries as week } from '../lib/packs/w01/index';
+  import { fig, node, ask, arr, row, loop, story, stack, hub, vs, checks, chat, iceberg, screens, range, halve, quad, cycle, anatomy, receipt, dots } from '../lib/blog-html';
 
   const demoChoices = [{ id: 'kartu', label: 'Kartu' }, { id: 'poin', label: 'Poin' }, { id: 'konsol', label: 'Konsol' }];
   let demoChoice = 'kartu';
@@ -93,6 +94,18 @@
   // keep in step with the component table in docs/design/DESIGN_SYSTEM.md
   const components = ['Button', 'Tab / filter', 'Field', 'Tag', 'Highlighter, link', 'Section head', 'Deck card', 'Carousel tile', 'List entry', 'Door', 'Stats', 'Sticker', 'Pager', 'Share', 'Player', 'Pick badge', 'Article figure', 'Story points', 'Series nav', 'Series board', 'Series stack', 'Console', 'Craft cards', 'Product card', 'Dealt hand', 'Highlight share', 'Block share'];
   const demoItem = { section: 'decks' as const, slug: 'sejarah-apollo-11', title: 'Apollo 11: Alarm 1202 dan Software yang Tidak Panik', text: 'Contoh item untuk tombol share di halaman design system.', tags: ['sejarah'] };
+  const scenes = [
+    chat('Permintaan kecil', 'Peran, bukan nama orang.', { who: 'Pemilik produk', text: 'Bisa tambah satu tombol?' }, { who: 'Kamu', text: 'Untuk siapa, dan ditekan kapan?', me: true }),
+    iceberg('Di bawah satu tombol', 'Tiga sampai enam hal.', 'Satu tombol', 'Hak akses', 'Koneksi putus', 'Data kosong', 'Ditekan dua kali'),
+    screens('Empat keadaan layar', 'Dua sampai empat layar.', { name: 'Memuat', state: 'loading', text: 'Mengambil data…' }, { name: 'Kosong', state: 'empty', text: 'Belum ada barang', button: 'Tambah' }, { name: 'Gagal', state: 'error', text: 'Koneksi terputus', button: 'Coba lagi' }, { name: 'Terisi', state: 'ok', text: 'Tiga barang' }),
+    range('Contoh rentang', 'Angka contoh.', 'hari', 10, { name: 'Tampilan', from: 1, to: 2 }, { name: 'Integrasi', from: 3, to: 8, note: 'belum pernah dicoba' }),
+    halve('Membelah kemungkinan', 'Tiap langkah membuang separuh.', [16, 'semua commit'], [8, 'versi tengah masih benar'], [4, 'yang ini rusak'], [1, 'ketemu']),
+    quad('Mana dulu?', 'Kotak berwarna: mulai di sini.', ['jarang disentuh', 'sering disentuh'], ['mahal', 'murah'], [['Jadwalkan', 'Tunggu pemicunya.'], ['Kerjakan', 'Terasa tiap minggu.'], ['Biarkan', 'Catat saja.'], ['Sambil lewat', 'Rapikan di tiket.']]),
+    cycle('Satu putaran', 'Tiga sampai enam langkah.', 'Dugaan', ['Tulis', 'apa yang seharusnya terlihat.'], ['Ubah', 'satu hal saja.'], ['Amati', 'lalu kembalikan.']),
+    anatomy('Bedah kabar', 'Potongan kalimat dan gunanya.', ['Pembayaran gagal sejak 16.10.', 'Dampak'], ['Kami kembali ke versi lama.', 'Tindakan'], ['Kabar berikutnya 16.40.', 'Waktu']),
+    receipt('Biaya jalan pintas', 'Harga dalam kata.', 'lebih dari lima detik', ['Menulis angka 1', 'lima detik'], ['Mencari siapa yang memakainya', 'dua hari']),
+    dots('Kekuatan bukti', 'Nol sampai lima titik.', ['Dugaan', 1, 'Belum diuji.'], ['Bisa diulang', 5, 'Muncul setiap kali.'])
+  ].join('');
 </script>
 
 <header class="page-head ds-hero">
@@ -351,9 +364,21 @@
       </div>
 
       <div class="ds-comp">
+        <header><h3 class="h3">Scene</h3><code>chat · iceberg · screens · range · halve · quad · cycle · anatomy · receipt · dots</code></header>
+        <div class="ds-demo prose" style="font-size:inherit">{@html scenes}</div>
+        <p class="small muted">Sepuluh ilustrasi untuk artikel (<code>blog-html.ts</code>, kelas <code>.sc-*</code>), semuanya teks asli dan bisa dibagikan sebagai gambar. Pilih menurut isinya: percakapan, hal yang tersembunyi, keadaan layar, rentang, belah dua, peta keputusan, siklus, bedah kalimat, biaya, atau perbandingan tanpa angka karangan. Angka di dalamnya selalu contoh. Satu artikel memakai jenis yang berbeda-beda.</p>
+      </div>
+
+      <div class="ds-comp">
+        <header><h3 class="h3">Isi satu minggu</h3><code>WeekNav.svelte</code></header>
+        <div class="ds-demo"><WeekNav entries={week} slug={week[2].slug} /></div>
+        <p class="small muted">Daftar isi untuk satu minggu titik: prolog, enam bab yang bisa dibuka (artikel utama dan lima pendamping), lalu penutup. Bab yang sedang dibaca terbuka sendiri, artikel yang sedang dibaca berwarna <code>--a1</code>.</p>
+      </div>
+
+      <div class="ds-comp">
         <header><h3 class="h3">Navigasi seri</h3><code>&lt;SeriesNav slug&gt;</code></header>
-        <div class="ds-demo"><SeriesNav slug={parts[1].slug} /><SeriesNav slug={stories[1].slug} /></div>
-        <p class="small muted">Muncul di atas dan bawah artikel seri. Part aktif ditandai <code>aria-current="page"</code>, bukan warna saja. Untuk “Cerita Programmer” (contoh kedua), chip berisi enam carousel milik cerita itu, ditambah tautan ke cerita sebelum dan sesudahnya.</p>
+        <div class="ds-demo"><SeriesNav slug={parts[1].slug} /></div>
+        <p class="small muted">Muncul di atas dan bawah artikel seri. Part aktif ditandai <code>aria-current="page"</code>, bukan warna saja.</p>
       </div>
 
       <div class="ds-comp">

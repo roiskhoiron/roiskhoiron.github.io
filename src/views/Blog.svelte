@@ -3,6 +3,7 @@
   import Library from './Library.svelte';
   import PickBadge from './PickBadge.svelte';
   import { allNotes } from '../lib/content';
+  import { allPoints, type PointEntry } from '../lib/points';
   import { fmtDate } from '../lib/feed';
   import type { BlogPost } from '../lib/data';
 
@@ -12,7 +13,11 @@
   const filters = [...freq].sort((x, y) => y[1] - x[1]).slice(0, 7).map(([t]) => t);
   let filter = 'all', query = '';
   $: q = query.trim().toLowerCase();
-  $: found = allNotes.filter((b) => (filter === 'all' || b.tags.includes(filter)) && (!q || (b.title + b.excerpt + b.tags.join(' ')).toLowerCase().includes(q)));
+  // articles inside the weeks join in once the reader searches
+  let points: PointEntry[] = [], asked = false;
+  $: if (q && !asked) { asked = true; allPoints().then((l) => { const listed = new Set(allNotes.map((n) => n.slug)); points = l.filter((e) => !listed.has(e.slug)); }); }
+  $: pool = q && points.length ? [...allNotes, ...points] : allNotes;
+  $: found = pool.filter((b) => (filter === 'all' || b.tags.includes(filter)) && (!q || (b.title + b.excerpt + b.tags.join(' ')).toLowerCase().includes(q)));
   // a recommended note leads page 1, then the featured one
   $: lead = found.find((b) => b.pick) ?? found.find((b) => b.featured) ?? found[0];
   $: list = lead ? [lead, ...found.filter((b) => b !== lead)] : [];

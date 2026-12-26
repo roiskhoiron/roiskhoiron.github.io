@@ -5,6 +5,7 @@
 import { decksData, postsData, blogData, deckSlides, postsSlides, blogFull } from './data';
 import type { Deck, Post, BlogPost, DeckSlide, PostSlide } from './data';
 import type { Full } from './blog-html';
+import { isPoint, loadPoint, extraPoints } from './points';
 
 type Meta = { decks: Deck[]; posts: Post[]; notes: BlogPost[] };
 type Body = { deckSlides: Record<string, DeckSlide[]>; postSlides: Record<string, PostSlide[]>; noteBodies: Record<string, Full> };
@@ -56,7 +57,11 @@ export async function loadDeck(slug: string): Promise<DeckSlide[]> {
 export async function loadPost(slug: string): Promise<PostSlide[]> {
   return postsSlides[slug] ?? (await pack('post', slug))?.postSlides[slug] ?? [];
 }
+/** Everything readable as an article: the listed notes plus the points inside each week. */
+export const noteCount = allNotes.length + extraPoints;
+
 export async function loadNote(slug: string): Promise<Full | undefined> {
+  if (isPoint(slug)) return loadPoint(slug);
   return blogFull[slug] ?? (await pack('note', slug))?.noteBodies[slug];
 }
 
@@ -64,5 +69,6 @@ export async function loadNote(slug: string): Promise<Full | undefined> {
 export function prefetch(hash: string) {
   const [head, slug] = hash.replace(/^#/, '').split('/');
   const kind = head === 'decks' ? 'deck' : head === 'posts' ? 'post' : head === 'blog' ? 'note' : '';
+  if (kind === 'note' && isPoint(slug)) { loadPoint(slug).catch(() => {}); return; }
   if (kind && slug) pack(kind, slug).catch(() => {});
 }

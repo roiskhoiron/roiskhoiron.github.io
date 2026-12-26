@@ -10,9 +10,10 @@
   import DealtHand from './DealtHand.svelte';
   import { parts, SERIES } from '../lib/packs/digitalisasi/meta';
   import { SERIES as AI_SERIES, parts as aiParts } from '../lib/packs/engineer-ai/meta';
-  import { stories, STORIES } from '../lib/series';
+  import { weeks } from '../lib/points';
+  import { journey, JOURNEY } from '../lib/series';
   import { videosData } from '../lib/data';
-  import { allDecks, allPosts, allNotes } from '../lib/content';
+  import { allDecks, allPosts, allNotes, noteCount } from '../lib/content';
   import { kindRoute } from '../lib/feed';
   import { profile, experience, stats } from '../lib/profile';
   import { resume, clearResume } from '../lib/resume';
@@ -20,8 +21,6 @@
   import { glideTo } from '../lib/scroll';
 
   const ticker = ['Product design', 'Product building', 'Product engineering', 'Product management', 'ngoding kuy!'];
-  // newest date first, then in reading order; the series keeps growing, so the home page shows five
-  const latest = [...stories].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')).slice(0, 5);
   const minutes = (slug: string) => allNotes.find((n) => n.slug === slug)?.mins;
 
   let time = '', copied = false, copyTimer = 0;
@@ -97,7 +96,7 @@
   <div class="two who">
     <div class="who-text">
       <p class="lead">I build mobile apps for a living, and I care about everything around them: why a product exists, how it feels, the systems behind it, and whether a team can keep it running.</p>
-      <p class="muted">I also teach. CodingSkuy is where I share what I learn, in {allNotes.length} notes, {allDecks.length} decks and {videosData.length} videos.</p>
+      <p class="muted">I also teach. CodingSkuy is where I share what I learn, in {noteCount} notes, {allDecks.length} decks and {videosData.length} videos.</p>
       <div class="row">
         <a class="btn btn-ink" href="#about">My full story <span aria-hidden="true">→</span></a>
         <a class="btn btn-line" href={profile.links.recommendations} target="_blank" rel="noopener">What colleagues say ↗</a>
@@ -145,16 +144,17 @@
     </ol>
   </div>
   <div class="writing-block">
-    <div class="chart-head"><h3 class="h3" lang="id">{STORIES}</h3></div>
-    <ol class="chart" lang="id">
-      {#each latest as p, i}
-        <li><a href="#blog/{p.slug}" data-cursor="read"><span class="chart-n" aria-hidden="true">{i + 1}</span><span class="chart-t"><b>{p.short}</b><small>Cerita ilustrasi{minutes(p.slug) ? ` · ${minutes(p.slug)} menit` : ''}</small></span></a></li>
+    <div class="chart-head"><h3 class="h3" lang="id">{JOURNEY}</h3><p class="muted" lang="id">Menulis kode baru sebagian dari pekerjaan. Empat seri untuk sisanya, masing-masing prolog dan tiga part.</p></div>
+    <ol class="chart four" lang="id">
+      {#each journey as s, i}
+        <li><a href="#blog/{s.parts[0].slug}" data-cursor="read"><span class="chart-n" aria-hidden="true">{i + 1}</span><span class="chart-t"><b>{s.name.replace('Seri ', '')}</b><small>{s.parts.slice(1).map((p) => p.short).join(' · ')}</small></span></a></li>
       {/each}
     </ol>
+    <p class="row shelf" lang="id">{#each weeks as w}<a class="btn btn-line" href="#blog/{w.notes[0].slug}">Lebih dalam: {w.notes[0].title} · {w.total} artikel</a>{/each}</p>
   </div>
   <div class="writing-block">
     <DealtHand />
-    <p class="row shelf"><a class="btn btn-line" href="#blog">All {allNotes.length} notes</a><a class="btn btn-line" href="#decks">{allDecks.length} decks</a><a class="btn btn-line" href="#posts">{allPosts.length} carousels</a><a class="btn btn-line" href="#videos">{videosData.length} videos</a></p>
+    <p class="row shelf"><a class="btn btn-line" href="#blog">All {noteCount} notes</a><a class="btn btn-line" href="#decks">{allDecks.length} decks</a><a class="btn btn-line" href="#posts">{allPosts.length} carousels</a><a class="btn btn-line" href="#videos">{videosData.length} videos</a></p>
   </div>
 </section>
 
@@ -218,6 +218,7 @@
   .chart small { display: block; margin-top: var(--space-1); font-size: var(--text-small); color: var(--soft); }
   @media (min-width: 900px) {
     .chart { grid-template-columns: repeat(5, 1fr); gap: var(--space-5); }
+    .chart.four { grid-template-columns: repeat(4, 1fr); }
     .chart a { flex-direction: column; align-items: flex-start; gap: var(--space-3); height: 100%; padding-top: var(--space-4); }
     .chart a:hover { translate: 0 -6px; }
     .chart-n { font-size: var(--text-display); }

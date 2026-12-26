@@ -2,7 +2,6 @@
   import ShareButton from './ShareButton.svelte';
   import { onDestroy, onMount } from 'svelte';
   import type { PostSlide } from '../lib/data';
-  import { isStory } from '../lib/series';
   import { findPost, loadPost } from '../lib/content';
   import { lockScroll } from '../lib/scroll';
   import { sharing } from '../lib/share';
@@ -24,8 +23,6 @@
   onMount(() => lockScroll(true));
   onDestroy(() => lockScroll(false));
   $: s = slides[i];
-  // story cards hold whole paragraphs, or a title word too wide for the big heading
-  $: long = !!s && isStory(slug) && (/\S{14,}/.test(s.title) || (s.body + (s.bullets ?? []).join('') + (s.after ?? '') + (s.code ?? '')).length > 230);
   $: if (post && ready && slides.length) saveResume({ kind: 'post', slug, title: post.title, idx: i, total: slides.length });
 
   const next = () => { if (i < slides.length - 1) { back = false; i++; } };
@@ -57,14 +54,13 @@
     <div class="swipe-stage">
       {#if !ready}<div class="slide-wait" role="status" aria-label="Memuat"><i></i><i></i><i></i></div>{:else if s}
         {#key i}
-          <div class="frame c{i % 4}" class:long lang={isStory(slug) ? 'id' : undefined} data-cursor="swipe" use:swipe={{ left: next, right: prev }}>
+          <div class="frame c{i % 4}" data-cursor="swipe" use:swipe={{ left: next, right: prev }}>
             <div class="top label"><span>khoirlabs</span><span>{s.label}</span></div>
             <div class="body" class:first={i === 0}>
               <h2>{s.title}</h2>
-              {#each s.body.split('\n\n') as t}<p>{t}</p>{/each}
+              <p>{s.body}</p>
               {#if s.code}<pre>{s.code.replace(/\\n/g, '\n')}</pre>{/if}
-              {#if s.bullets}<svelte:element this={s.ordered ? 'ol' : 'ul'}>{#each s.bullets as b}<li>{b}</li>{/each}</svelte:element>{/if}
-              {#if s.after}{#each s.after.split('\n\n') as t}<p>{t}</p>{/each}{/if}
+              {#if s.bullets}<ul>{#each s.bullets as b}<li>{b}</li>{/each}</ul>{/if}
             </div>
             <div class="bottom label"><span>@codingskuy_</span><span>{i < slides.length - 1 ? 'swipe →' : 'end'}</span></div>
           </div>
