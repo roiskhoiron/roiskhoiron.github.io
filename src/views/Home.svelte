@@ -150,7 +150,12 @@
         <li><a href="#blog/{s.parts[0].slug}" data-cursor="read"><span class="chart-n" aria-hidden="true">{i + 1}</span><span class="chart-t"><b>{s.name.replace('Seri ', '')}</b><small>{s.parts.slice(1).map((p) => p.short).join(' · ')}</small></span></a></li>
       {/each}
     </ol>
-    <p class="row shelf" lang="id">{#each weeks as w}<a class="btn btn-line" href="#blog/{w.notes[0].slug}">Lebih dalam: {w.notes[0].title} · {w.total} artikel</a>{/each}</p>
+    <h4 class="label deeper" lang="id">Lebih dalam, satu masalah satu minggu</h4>
+    <ul class="weeks" lang="id">
+      {#each weeks.slice(-8) as w}
+        <li><a href="#blog/{w.notes[0].slug}" data-cursor="read"><b>{w.notes[0].title}</b><small>{w.total} artikel</small></a></li>
+      {/each}
+    </ul>
   </div>
   <div class="writing-block">
     <DealtHand />
@@ -208,6 +213,11 @@
   .who-more { padding: var(--space-3) 0 0 26px; font-size: var(--text-small); font-weight: 700; }
   .who-more a { display: inline-block; padding-block: var(--space-2); }
   .writing-block { margin-top: var(--space-16); }
+  .deeper { margin: var(--space-8) 0 var(--space-3); }
+  .weeks { display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+  .weeks a { display: grid; align-content: space-between; gap: var(--space-2); height: 100%; min-height: 72px; padding: var(--space-3) var(--space-4); border: var(--border-base) solid var(--fg); border-radius: var(--radius-lg); background: var(--card); color: var(--fg); transition: transform var(--dur-3) var(--spring); }
+  .weeks a:hover { transform: translateY(-4px) rotate(-0.6deg); }
+  .weeks small { font-size: var(--text-label); font-weight: 700; letter-spacing: 0.04em; }
   .chart-head { display: grid; gap: var(--space-3); margin-bottom: var(--space-5); }
   .chart { display: grid; }
   .chart a { display: flex; align-items: center; gap: var(--space-4); min-height: 72px; padding: var(--space-2) 0; border-top: var(--border-base) solid var(--fg); transition: translate var(--dur-3) var(--spring); }

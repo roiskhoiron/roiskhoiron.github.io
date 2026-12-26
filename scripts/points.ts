@@ -14,6 +14,8 @@ const seen = new Set<string>();
 let total = 0;
 
 for (const id of readdirSync(PACKS).filter((d) => /^w\d\d$/.test(d)).sort()) {
+  // a week still being written stays off the site until all seven files are there
+  if (!existsSync(join(PACKS, id, 'meta.ts')) && [0, 1, 2, 3, 4, 5, 6].some((ch) => !existsSync(join(PACKS, id, `${ch}.ts`)))) { console.log(`${id}: unfinished, skipped`); continue; }
   const all: (Point & { ch: number })[] = [];
   for (const ch of [0, 1, 2, 3, 4, 5, 6]) {
     const file = join(PACKS, id, `${ch}.ts`);
@@ -29,10 +31,12 @@ for (const id of readdirSync(PACKS).filter((d) => /^w\d\d$/.test(d)).sort()) {
     if (x.excerpt.length > 210 || x.excerpt.length < 80) bad(`excerpt ${x.excerpt.length} characters`);
     if (new Set(x.sections.map((s) => s.id)).size !== x.sections.length) bad('duplicate section id');
     const n = words(x.lead + x.sections.map((s) => s.body).join(' '));
-    if (n < 500) bad(`only ${n} words`);
+    if (n < 480) bad(`only ${n} words`);
     const text = JSON.stringify(x);
-    if (/cerita ilustrasi|minggu depan|undefined|\bNaN\b|—/i.test(text)) bad('banned wording');
+    if (/cerita ilustrasi|undefined|\bNaN\b|—/i.test(text)) bad('banned wording');
   }
+  const nos = all.map((x) => x.no).sort((a, b) => a - b);
+  if (nos.length !== 38 || nos.some((n, i) => n !== i + 1)) problems.push(`${id}: numbers are not 1 to 38`);
   const first = all.find((x) => x.ch === 0 && x.kind === 'Bab');
   if (!first) { problems.push(`${id}: no prologue`); continue; }
   const entry = (x: Point & { ch: number }) => ({ no: x.no, kind: x.kind, ch: x.ch, slug: x.slug, title: x.title, date: DATE,

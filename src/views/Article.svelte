@@ -6,7 +6,7 @@
   import SeriesBoard from './SeriesBoard.svelte';
   import { parts } from '../lib/packs/digitalisasi/meta';
   import { allNotes, loadNote } from '../lib/content';
-  import { isPoint, weekOf, type PointEntry } from '../lib/points';
+  import { isPoint, weekOf, nextWeek, type PointEntry } from '../lib/points';
   import WeekNav from './WeekNav.svelte';
   import { listHash } from '../lib/router';
   import type { Full } from '../lib/blog-html';
@@ -27,7 +27,7 @@
   let full: Full | undefined;
   let ready = false;
   $: { const want = slug; ready = false; loadNote(want).then((f) => { if (want === slug) { full = f; ready = true; } }); }
-  $: newer = list[i - 1];
+  $: newer = list[i - 1] ?? (week.length ? nextWeek(slug) : undefined);
   $: older = list[i + 1];
   $: if (post) saveResume({ kind: 'blog', slug, title: post.title, idx: 0, total: 1 });
   let prose: HTMLElement;

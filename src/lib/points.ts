@@ -24,6 +24,9 @@ export const extraPoints = weeks.reduce((n, w) => n + w.total - 1, 0);
 const packOf = (slug: string) => /^(w\d\d)-/.exec(slug)?.[1];
 export const isPoint = (slug: string) => { const id = packOf(slug); return !!id && `./packs/${id}/index.ts` in indexes; };
 
+/** The prologue of the week after this one, so the closing leads on. */
+export const nextWeek = (slug: string) => weeks[weeks.findIndex((w) => w.notes[0].slug.slice(0, 4) === slug.slice(0, 4)) + 1]?.notes[0];
+
 export async function weekOf(slug: string): Promise<PointEntry[]> {
   const id = packOf(slug);
   return (id && (await indexes[`./packs/${id}/index.ts`]?.())?.entries) || [];
