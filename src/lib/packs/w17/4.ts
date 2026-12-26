@@ -90,7 +90,8 @@ panggil(daftarTampil[barisTerpilih])`) +
       { id: 'jebakan', title: 'Tiga jebakan setelah merasa menemukan', body:
         p(`${b('Langsung membuka kode.')} Kamu sudah punya petunjuk, tangan gatal. Kalau tiruan belum berhasil beberapa kali, kamu bisa menghabiskan sore untuk membetulkan bagian yang tidak bersalah.`,
           `${b('Mengira hanya cubitan yang memicu.')} Memutar ponsel, membuka panel promo, atau mengganti ukuran huruf mungkin menggambar ulang denah juga. Coba satu dua saudaranya sebelum menulis kesimpulan.`,
-          `${b('Menghapus rekaman.')} Setelah langkahnya diketahui, video terasa tidak perlu. Simpan sampai perbaikannya dirilis, karena ia bukti seperti apa keadaan sebelum diperbaiki.`) },
+          `${b('Menghapus rekaman.')} Setelah langkahnya diketahui, video terasa tidak perlu. Simpan sampai perbaikannya dirilis, karena ia bukti seperti apa keadaan sebelum diperbaiki.`,
+          'Ketiganya datang dari rasa lega yang sama. Kamu sudah lama mencari, jadi petunjuk pertama terasa seperti jawaban terakhir. Beri jarak lima menit, ambil minum, lalu baca lagi dua baris yang kamu tulis tadi.') },
       { id: 'kalau-kosong', title: 'Kalau tidak ada yang aneh di video', body:
         p('Kadang kamu menonton sampai mata pegal dan setiap sentuhan cocok dengan catatan. Itu juga hasil. Pemicunya kemungkinan berada di luar layar: jaringan, waktu, akun, atau orang lain yang memesan kursi di saat yang sama.',
           'Catat jam kejadiannya sampai ke detik, lalu cari di catatan server pada jam itu. Kursi yang diambil dua orang bersamaan punya jejak di sana, dan tidak akan pernah terlihat di ponselmu.',
@@ -139,7 +140,8 @@ if (buku) pinjam(buku)`) +
         p('Titipan di stasiun memakai karcis bernomor. Petugas tidak mengingat “koper milik orang yang berdiri kedua di antrean”, sebab antrean bergerak. Di rumah sakit, identitas pasien dicocokkan lewat gelang, tidak cukup lewat nomor ranjang, karena pasien bisa dipindahkan.') +
         vs('Cara menunjuk yang sama maksudnya', 'Menurut tempat', 'Menurut bendanya',
           ['Pasien di ranjang 4', 'Nama dan nomor di gelang'], ['Mobil di petak B12', 'Nomor polisi'], ['Koper paling atas', 'Karcis titipan'], ['Baris kedua', 'ID data']) +
-        p('Di semua contoh itu, tempat tetap berguna untuk menemukan bendanya dengan cepat. Kepastiannya datang dari pencocokan identitas sebelum bertindak.') },
+        p('Di semua contoh itu, tempat tetap berguna untuk menemukan bendanya dengan cepat. Kepastiannya datang dari pencocokan identitas sebelum bertindak.',
+          'Aplikasi bisa meniru pembagian kerja itu. Biarkan orang menunjuk baris dengan jarinya, lalu begitu ditunjuk, segera terjemahkan menjadi ID sebelum disimpan ke mana pun.') },
       { id: 'batas', title: 'Kapan posisi justru benar', body:
         p('Posisi tidak selalu salah. Tombol “foto berikutnya” memang bicara tentang urutan. “Tiga teratas” di papan peringkat memang tentang tempat, siapa pun yang mengisinya. Dan pada daftar tetap yang tidak pernah berubah selama layar terbuka, angka urutan sama amannya.',
           'ID pun punya batas. Ia menjamin orangnya sama, bukan jaminan isinya masih sama. Harga buku bisa berubah di antara memilih dan membayar. Server tetap perlu memeriksa ulang harga, stok, dan hak akses ketika tindakan sampai.',
@@ -166,6 +168,7 @@ if (buku) pinjam(buku)`) +
       { id: 'harga', title: 'Harga dari percaya pada ingatan', body:
         p(`${b('Pelapor tersinggung.')} Kamu mengikuti langkahnya, tidak terjadi apa-apa, lalu menulis “di sini normal”. Di telinga pelapor itu terdengar seperti tuduhan mengarang.`,
           `${b('Waktu habis di jalur yang salah.')} Kamu mengulang empat langkah itu dengan berbagai ponsel, berbagai akun, dan berbagai nominal, sementara pemicunya ada pada langkah kelima yang tidak tertulis.`,
+          `${b('Pembetulan salah alamat.')} Setelah lama tidak ketemu, orang mulai menambal apa saja yang terlihat mencurigakan. Bugnya kebetulan tidak muncul selama beberapa hari, tambalannya mendapat pujian, dan penyebab aslinya tetap tinggal di sana.`,
           `${b('Tiket ditutup dengan alasan keliru.')} “Tidak bisa ditiru” lalu dibaca orang sebagai “tidak ada”. Padahal yang terbukti hanya bahwa daftar langkahnya belum lengkap.`) +
         dots('Seberapa lengkap tiap sumber', 'Gambaran kasar untuk membandingkan, tidak diukur.',
           ['Ingatan setelah sehari', 1, 'Tujuan ingat, gerakan hilang.'],
@@ -183,7 +186,8 @@ if (buku) pinjam(buku)`) +
         p('Kalau bugnya muncul setiap kali tombol ditekan, tidak perlu ritual apa pun. Tombol Simpan yang selalu menampilkan error bisa dilaporkan dalam satu kalimat, dan kamu akan melihatnya di percobaan pertama.',
           'Begitu juga ketika pesan errornya sudah menyebut baris kode yang bermasalah. Mengejar rekaman di situ hanya menunda pekerjaan.',
           'Rekaman mulai sepadan pada saat langkah tertulis diikuti dan hasilnya tidak sama. Ketidakcocokan itu tanda yang jelas. Daripada mengulang daftar yang sama lebih keras, cari dari mana daftar itu berasal, lalu ganti sumbernya dengan yang tidak punya kebiasaan melupakan.',
-          'Sebagai latihan ringan, rekam dirimu sendiri memakai fitur yang baru kamu buat selama satu menit. Tulis langkahnya dari ingatan lebih dulu, baru putar videonya. Selisih di antara keduanya adalah ukuran seberapa banyak yang bisa hilang dari laporan orang lain.') },
+          'Sebagai latihan ringan, rekam dirimu sendiri memakai fitur yang baru kamu buat selama satu menit. Tulis langkahnya dari ingatan lebih dulu, baru putar videonya. Selisih di antara keduanya adalah ukuran seberapa banyak yang bisa hilang dari laporan orang lain.',
+          'Lakukan latihan itu bersama satu rekan kalau bisa. Orang yang menonton videomu akan menunjuk gerakan yang bahkan setelah diputar ulang pun masih kamu anggap biasa.') },
     ],
   },
   {
@@ -195,7 +199,8 @@ if (buku) pinjam(buku)`) +
     sections: [
       { id: 'contoh', title: 'Bahan uji: layar stok toko kelontong', body:
         p('Kita pakai layar stok sebuah toko kelontong sebagai contoh. Isinya daftar barang, kotak pencarian, pilihan urutan (nama atau stok), dan dua tombol: Ubah Harga dan Hapus.',
-          'Pertanyaan yang ingin dijawab hanya satu: setelah daftar berubah bentuk, apakah tombol masih mengenai barang yang tadi dipilih? Kalau tidak, pemilik toko bisa menaikkan harga gula padahal yang ia pilih adalah garam.') },
+          'Pertanyaan yang ingin dijawab hanya satu: setelah daftar berubah bentuk, apakah tombol masih mengenai barang yang tadi dipilih? Kalau tidak, pemilik toko bisa menaikkan harga gula padahal yang ia pilih adalah garam.',
+          'Kesalahan seperti itu jarang langsung dilaporkan. Harganya tersimpan tanpa pesan error, dan baru ketahuan ketika pembeli memprotes di kasir beberapa hari kemudian. Saat itu tidak ada lagi yang ingat pernah menyentuh kotak pencarian.') },
       { id: 'siapkan', title: 'Langkah 1: siapkan data yang menjebak', body:
         p('Daftar tiga barang tidak cukup. Buat sekitar tiga puluh barang di lingkungan uji, dengan sifat berikut:') +
         ul('Beberapa nama mengandung potongan kata yang sama, misalnya “Gula Pasir”, “Gula Merah”, “Gula Batu”.',
@@ -207,7 +212,8 @@ if (buku) pinjam(buku)`) +
         ol('Ketik “gula” di kotak pencarian.', 'Pilih Gula Merah, yang tampil di baris kedua.', 'Hapus tulisan di kotak pencarian.', 'Tekan Ubah Harga.', 'Baca nama barang di jendela yang terbuka.') +
         fig('Titik rawannya ada di tengah', 'Contoh. Daftar berganti isi di antara memilih dan menekan tombol.',
           row(node('Cari', '3 barang tampil'), arr(), node('Pilih', 'Gula Merah, baris 2'), arr(), node('Hapus pencarian', '30 barang tampil', true), arr(), node('Ubah Harga', 'Barang yang mana?'))) +
-        p('Jangan berhenti di jendela yang terbuka. Isi harga baru, simpan, muat ulang halaman, lalu periksa barang mana yang harganya berubah. Kadang judul jendelanya benar sementara data yang dikirim ke server salah.') },
+        p('Jangan berhenti di jendela yang terbuka. Isi harga baru, simpan, muat ulang halaman, lalu periksa barang mana yang harganya berubah. Kadang judul jendelanya benar sementara data yang dikirim ke server salah.',
+          'Kalau urutan dasar ini sudah gagal, catat dan tetap lanjutkan ke langkah berikutnya. Kamu perlu tahu seluas apa kerusakannya sebelum mulai membetulkan. Kalau lulus, jangan buru-buru tenang, karena baru satu cara daftar berubah yang kamu coba.') },
       { id: 'variasi', title: 'Langkah 3: ganti satu hal', body:
         p('Pencarian hanya salah satu cara daftar berubah. Ulangi pola yang sama, dengan langkah ketiga diganti. Catat hasilnya seperti ini.') +
         table(['Setelah memilih', 'Seharusnya', 'Hasil contoh'],
@@ -273,6 +279,7 @@ if (buku) pinjam(buku)`) +
         p('Saat mengamati, tahan keinginan untuk membantu. Begitu kamu berkata “tekan yang biru”, kebiasaan aslinya hilang dan yang tersisa adalah kepatuhan.') },
       { id: 'baca', title: 'Membaca jawabanmu', body:
         p('Kalau jawabanmu penuh trik kecil, aplikasimu sedang dititipi beban yang seharusnya ia tanggung sendiri. Setiap trik adalah calon perbaikan, atau paling tidak calon catatan.',
+          'Urutkan trik itu dari yang paling sering kamu ajarkan kepada orang baru. Yang berada di urutan pertama biasanya sudah menghabiskan waktu paling banyak orang, hanya saja tidak pernah tercatat sebagai masalah.',
           'Kalau kamu sulit menemukan contoh, jangan simpulkan bahwa semuanya mulus. Rekam satu menit pemakaian biasa, lalu hitung sentuhan yang tidak akan kamu sebut kalau diminta bercerita. Angkanya hampir tidak pernah nol.',
           'Ada juga batas yang wajar. Tidak semua kebiasaan harus dilayani, dan tidak semua gerakan aneh berujung bug. Yang layak diperiksa lebih dulu adalah kebiasaan yang terjadi tepat sebelum tindakan penting: menyimpan nilai, mengirim pesan ke orang tua murid, menghapus data.') },
       { id: 'langkah', title: 'Satu langkah untuk hari ini', body:

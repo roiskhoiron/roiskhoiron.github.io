@@ -45,7 +45,8 @@ test(nama, () => {
           ['Membetulkan satu baris', '10 menit'], ['Menulis tes pertama', 'Dua jam'], ['Menelusuri pola yang sama', 'Setengah hari'], ['Dua tombol lain', 'Setengah hari'], ['Memeriksa data yang telanjur salah', 'Setengah hari']) },
       { id: 'data', title: 'Yang tidak bisa diperbaiki oleh kode', body:
         p('Kode yang benar mulai berlaku sejak dirilis. Pesanan yang kemarin salah ditandai tetap salah. Ada pelanggan yang mendapat pesan “cucian siap diambil” padahal belum dicuci, dan ada cucian yang terlewat karena dianggap selesai.',
-          'Cari data yang mungkin terkena, betulkan yang bisa dibetulkan, dan hubungi orang yang dirugikan. Cukup jelaskan apa yang terjadi, apa akibatnya bagi mereka, dan apa yang sudah kamu lakukan. Tes hijau tidak menggantikan percakapan itu.') },
+          'Cari data yang mungkin terkena, betulkan yang bisa dibetulkan, dan hubungi orang yang dirugikan. Cukup jelaskan apa yang terjadi, apa akibatnya bagi mereka, dan apa yang sudah kamu lakukan. Tes hijau tidak menggantikan percakapan itu.',
+          'Kerjakan ini sebelum merayakan tes yang hijau. Data yang salah terus menua, dan pelanggan yang datang untuk mengambil cucian tidak peduli apakah kodenya sudah dijaga.') },
       { id: 'harga', title: 'Harga yang terus dibayar', body:
         p('Tes juga kode. Ia harus dibaca, dirawat, dan kadang patah tanpa ada bug, misalnya karena tulisan tombolnya diganti. Tes yang menekan layar sungguhan juga lebih lambat daripada tes yang memanggil satu fungsi.',
           'Kurangi bebannya dengan menulis di lapisan serendah mungkin yang masih bisa memunculkan bug. Kalau kesalahannya ada di fungsi pemilih, uji fungsinya. Kalau kesalahannya ada di pertemuan antara pencarian, daftar, dan tombol, tes layar memang diperlukan.',
@@ -70,6 +71,7 @@ test(nama, () => {
       { id: 'sebenarnya', title: 'Apa yang sedang ditawar', body:
         p('Di permukaan, kalian berbicara tentang waktu. Di bawahnya, kalian memegang dua pengertian berbeda tentang “sudah ketemu”. Bagi rekanmu, penyebab yang masuk akal sudah cukup. Bagimu, penyebab itu masih dugaan sampai ada yang membuktikannya.',
           'Keduanya punya alasan. Voucher yang terpotong dua kali berarti toko rugi setiap jam, sehingga dorongan untuk segera menutupnya sehat. Di sisi lain, penjelasan yang masuk akal sering ternyata hanya sebagian dari cerita. Bisa saja mengganti kurir juga memotong dua kali, lewat jalur kode yang berbeda.',
+          'Ada pula perbedaan yang tidak terucap. Rekanmu mungkin pernah melihat “mau bikin tes dulu” berubah menjadi tiga hari tanpa kabar. Kamu mungkin pernah membetulkan bug yang sama dua kali. Masing-masing membawa pengalaman yang masuk akal, dan sebutan waktu yang jelas menenangkan keduanya.',
           'Jadi sambutlah pertanyaan itu. Ia mengingatkanmu bahwa ada orang yang menunggu, dan bahwa langkah ini perlu dibatasi waktunya.') },
       { id: 'tanda', title: 'Tanda kamu perlu melihat merah dulu', body:
         ul('Bugnya pernah “dibetulkan” sebelumnya, lalu kembali.',
@@ -85,7 +87,8 @@ test(nama, () => {
           { at: 'Menit 3–7', title: 'Tulis tes kecil', text: 'Ongkir 20.000, voucher 5.000, ganti alamat, periksa totalnya.' },
           { at: 'Menit 8', title: 'Jalankan', text: 'Harus merah dengan angka 10.000 padahal mestinya 15.000.', mood: 'down' },
           { at: 'Menit 10', title: 'Betulkan', text: 'Sekarang tiga baris itu punya sasaran.', mood: 'up' }) +
-        p('Baca angka pada pesan kegagalannya, jangan hanya warnanya. Angka 10.000 berarti voucher memang dipotong dua kali. Kalau pesannya “alamat tidak ditemukan”, tesmu merah karena persiapannya kurang, dan itu belum membuktikan apa-apa.') },
+        p('Baca angka pada pesan kegagalannya, jangan hanya warnanya. Angka 10.000 berarti voucher memang dipotong dua kali. Kalau pesannya “alamat tidak ditemukan”, tesmu merah karena persiapannya kurang, dan itu belum membuktikan apa-apa.',
+          'Kalau di menit kesepuluh tesnya masih belum berjalan, jangan diam-diam menambah waktu. Kabari, lalu pilih: lanjut sepuluh menit lagi, atau betulkan dulu dan coba dengan tangan. Batas yang kamu sebut di awal baru berguna kalau kamu sendiri yang menjaganya.') },
       { id: 'jawab', title: 'Kalimat yang bisa kamu pakai', body:
         table(['Situasi', 'Kalimat'],
           ['Rekan heran', '“Mau lihat dia gagal dulu, supaya tahu obatnya kena.”'],
@@ -96,6 +99,7 @@ test(nama, () => {
       { id: 'sesudah', title: 'Setelah hijau', body:
         p('Tunjukkan hasilnya kepada rekan yang bertanya tadi. Niatnya berbagi pemandangan: ini tesnya sebelum dibetulkan, ini sesudahnya. Melihat satu contoh lebih meyakinkan daripada mendengar penjelasan panjang tentang pentingnya pengujian.',
           'Mungkin ia lalu bertanya, “Kalau voucher diskonnya bagaimana?” Pertanyaan itu bagus dan sekarang murah dijawab. Salin tesnya, ganti jenis vouchernya, jalankan.',
+          'Simpan juga hasil percobaan itu di keterangan perubahan: jalur yang sudah diperiksa, dan jalur yang belum. Peninjau tidak perlu menebak, dan rekan yang tadi bertanya punya jawaban tertulis kalau suatu hari ia yang ditanya.',
           'Lain kali kamu yang berada di posisi melihat orang lain menunda pembetulan, coba tanyakan, “Sudah kelihatan gagalnya?” Pertanyaan itu membantu lebih banyak daripada “kapan selesai?”, dan jawabannya akan memberitahumu keduanya.') },
     ],
   },
@@ -164,7 +168,8 @@ test(nama, () => {
       { id: 'harga', title: 'Harga dari berhenti terlalu cepat', body:
         p(`${b('Akibatnya bisa lebih berat di tempat kedua.')} Jam yang salah di halaman tiket masih mungkin dicek ulang ke petugas. Pengingat yang datang terlambat satu jam berarti orangnya sudah ketinggalan.`,
           `${b('Aplikasi jadi tidak kompak.')} Setelah satu tempat dibetulkan, halaman tiket dan email kini menyebut jam berbeda. Sebelum dibetulkan, setidaknya keduanya salah bersama-sama. Penumpang sekarang tidak tahu mana yang harus dipercaya.`,
-          `${b('Tiketnya datang lagi dengan nama lain.')} Orang berikutnya menerima laporan “email salah jam”, tidak tahu ada hubungannya dengan tiketmu, dan memulai pencarian dari nol.`) },
+          `${b('Tiketnya datang lagi dengan nama lain.')} Orang berikutnya menerima laporan “email salah jam”, tidak tahu ada hubungannya dengan tiketmu, dan memulai pencarian dari nol.`,
+          'Untuk penumpang, semua itu terlihat sebagai satu hal saja: aplikasi ini tidak bisa dipercaya soal jam. Setelah sekali ketinggalan, ia akan menelepon terminal setiap kali bepergian, walaupun kodenya sudah benar.') },
       { id: 'cari', title: 'Cara mencari saudaranya', body:
         ol(`${b('Tulis anggapannya dalam satu kalimat.')} Jangan menulis “salah di TicketPage”. Tulis “jam ditampilkan tanpa menyebut zona waktu kota”.`,
           `${b('Cari bentuk kodenya.')} Telusuri nama fungsi, nama kolom, dan potongan yang mirip. Cari ${c('toLocaleString')} tanpa pilihan ${c('timeZone')}, misalnya.`,
