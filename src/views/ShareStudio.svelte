@@ -84,7 +84,7 @@
   // new colours need a new clip
   let clipPal = -1;
   $: if (pal !== clipPal) { clipPal = pal; dropClip(); }
-  function dropClip() { job?.abort(); job = null; progress = -1; if (clip) URL.revokeObjectURL(clip.url); clip = null; saved = false; videoError = ''; }
+  function dropClip() { job?.abort(); job = null; progress = -1; if (clip) URL.revokeObjectURL(clip.url); clip = null; videoError = ''; }
   function cancel() { dropClip(); status = 'Dibatalkan'; keepFocus(); }
   // the button that was pressed is replaced: hand focus to its successor
   let acts: HTMLElement;
@@ -123,20 +123,32 @@
     if (await copied) say('Caption tersalin, tempel di ' + app);
   }
   const shareClip = () => clip && shareFile(new File([clip.blob], clipName(), { type: 'video/mp4' }));
-  // TikTok's share target offers only a message or a story, and a website can't change that. A post on
-  // the profile starts inside TikTok, so on a phone: save the video, copy the caption, open the app.
-  let saved = false;
+  // The receiving app decides which editor opens, and a website can't change that: TikTok's share target
+  // offers only a message or a story, and Facebook may reopen the editor used last. So on a phone these
+  // start inside the app: save the file, copy the text, open the app. The share sheet stays as a second way.
+  const guided: Platform[] = ['tiktok', 'fbreels', 'fbstory'];
   const isIOS = typeof navigator !== 'undefined' && (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
-  $: postGuide = platform === 'tiktok' && onPhone;
+  $: postGuide = onPhone && guided.includes(platform);
+  // "saved" holds for one platform and one file: new colours or another platform start over
+  let savedKey = '';
+  $: fileKey = `${platform} ${video ? clip?.url : img}`;
+  $: saved = savedKey === fileKey;
   async function saveForPost(e: MouseEvent) {
-    if (!clip) return;
-    if (saved) { window.open('https://www.tiktok.com/', '_blank', 'noopener'); return; }
-    const copied = copy(text);
-    if (isIOS && canShareClip) { // a download lands in Files there; the share sheet can save to Photos
-      try { await navigator.share({ files: [new File([clip.blob], clipName(), { type: 'video/mp4' })] }); } catch { return; }
-    } else save(clip.url, clipName());
-    saved = true; burst(e);
-    say((await copied) ? 'Video tersimpan, caption dan hashtag tersalin' : 'Video tersimpan. Salin caption-nya dengan tombol di bawah');
+    if (saved) {
+      copy(video ? text : link); // again: the caption may have been edited since
+      window.open(platform === 'tiktok' ? 'https://www.tiktok.com/' : 'https://www.facebook.com/', '_blank', 'noopener'); return;
+    }
+    const file = video ? clip && new File([clip.blob], clipName(), { type: 'video/mp4' }) : blob && asFile();
+    if (!file) return;
+    const key = fileKey, thing = video ? 'Video' : 'Gambar', words = video ? 'caption dan hashtag' : 'link stiker';
+    const copied = copy(video ? text : link);
+    if (isIOS && (video ? canShareClip : canShareFile)) { // a download lands in Files there; the share sheet can save to Photos
+      try { await navigator.share({ files: [file] }); } catch { return; }
+    } else save(video ? clip!.url : img, file.name);
+    savedKey = key; burst(e);
+    // on iOS the page can't tell whether "save" was the choice made in the share sheet
+    const done = isIOS ? '' : `${thing} tersimpan. `;
+    say(done + ((await copied) ? `${words[0].toUpperCase() + words.slice(1)} tersalin` : `Salin ${words} dengan tombol di bawah`));
   }
   function downloadClip(e: MouseEvent) { if (clip) { save(clip.url, clipName()); say('Video diunduh'); burst(e); } }
   /** Computer: download the file, copy the caption, open the upload page. */
@@ -167,7 +179,7 @@
   }
   async function shareImage() {
     if (!blob) return;
-    try { await navigator.share({ files: [asFile()], title: item.title }); } catch {}
+    try { await navigator.share({ files: [asFile()] }); } catch {}
   }
   async function publish(e: MouseEvent) {
     // LinkedIn's share link only takes a URL, so the caption travels on the clipboard
@@ -273,19 +285,30 @@
     <div class="st-side">
       {#if story}
         <ol class="st-steps">
+          {#if postGuide}
+            <li>{saved ? (isIOS ? 'Pastikan kamu sudah memilih Simpan Gambar.' : 'Gambar sudah tersimpan.') : isIOS && canShareFile ? 'Ketuk tombol di bawah, lalu pilih Simpan Gambar.' : 'Ketuk tombol di bawah untuk menyimpan gambar.'} Link untuk stiker {saved ? 'sudah' : 'ikut'} tersalin.</li>
+            <li>Di Facebook, ketuk <b>+</b>, pilih <b>Cerita</b> (Story), lalu pilih gambar ini.</li>
+            <li>Tambahkan stiker <b>Link</b>, lalu tempel alamatnya: <code>{host}/s/…</code></li>
+          {:else}
           <li>{canShareFile ? 'Ketuk tombol di bawah, pilih ' + (platform === 'igstory' ? 'Instagram' : 'Facebook') + ', lalu Story.' : 'Unduh gambarnya, lalu kirim ke HP-mu.'}</li>
           <li>Di editor story, tambahkan stiker <b>Link</b>.</li>
           <li>Tempel alamat ini: <code>{host}/s/…</code></li>
+          {/if}
         </ol>
         <div class="st-actions">
-          {#if canShareFile}
+          {#if postGuide}
+            <button class="st-go" on:click={saveForPost} disabled={busy}>{saved ? 'Buka Facebook' : 'Simpan gambar untuk Story'}</button>
+          {:else if canShareFile}
             <button class="st-go" on:click={shareImage} disabled={busy}>Bagikan ke {platform === 'igstory' ? 'Instagram' : 'Facebook'}</button>
           {:else}
             <button class="st-go" on:click={download} disabled={busy}>Unduh gambar story</button>
           {/if}
           <button class="st-alt" on:click={copyLink}>Salin link stiker</button>
-          {#if canShareFile}<button class="st-alt" on:click={download} disabled={busy}>Unduh</button>{/if}
+          {#if postGuide && canShareFile}<button class="st-alt" on:click={shareImage} disabled={busy}>Pakai menu berbagi</button>{/if}
+          {#if postGuide && isIOS && canShareFile}{#if saved}<button class="st-alt" on:click={shareImage} disabled={busy}>Simpan lagi</button>{/if}
+          {:else if canShareFile && (!postGuide || saved)}<button class="st-alt" on:click={download} disabled={busy}>Unduh</button>{/if}
         </div>
+        {#if postGuide}<p class="st-hint">Lewat menu berbagi, Facebook memilih sendiri editornya, jadi yang terbuka bisa saja Feed.</p>{/if}
       {:else}
         <label class="st-caption">
           <span class="label">Caption {conf.label}</span>
@@ -299,7 +322,7 @@
             <button class="st-alt" on:click={copyCaption}>Salin caption</button>
             <button class="st-alt" on:click={download} disabled={busy}>Unduh gambar</button>
           </div>
-          <p class="st-hint">Facebook tidak menerima teks dari situs lain, jadi caption-nya disalin otomatis. Tempel saat membuat posting.</p>
+          <p class="st-hint">Facebook tidak menerima teks dari situs lain, jadi caption-nya disalin otomatis. Tempel saat membuat posting.{#if canShareFile && onPhone} Kalau Facebook membuka editor yang salah, tutup dulu aplikasinya lalu coba lagi.{/if}</p>
         {:else if video}
           {#if canVideo === false}
             <p class="st-hint">Browser ini belum bisa membuat video MP4. Buka halaman ini di Chrome, Edge, atau Safari versi baru, atau pakai gambar tegaknya.</p>
@@ -310,22 +333,23 @@
           {:else}
             <div class="st-actions" bind:this={acts}>
               {#if clip}
-                {#if postGuide}<button class="st-go" on:click={saveForPost} disabled={over}>{saved ? 'Buka TikTok' : 'Simpan video untuk diposting'}</button>
+                {#if postGuide}<button class="st-go" on:click={saveForPost} disabled={over}>{saved ? `Buka ${app}` : 'Simpan video untuk diposting'}</button>
                 {:else if canShareClip}<button class="st-go" on:click={shareClip} disabled={over}>Bagikan ke {app}</button>
                 {:else}<button class="st-go" on:click={(e) => clip && openWith(e, clip.url, clipName(), 'Video')} disabled={over}>Unduh video dan buka {app}</button>{/if}
               {:else if progress >= 0}
                 <div class="st-making" role="progressbar" aria-label="Membuat video" aria-valuemin="0" aria-valuemax="100" aria-valuenow={Math.round(progress * 100)}><i style="transform:scaleX({progress})"></i><span>Membuat video… {Math.round(progress * 100)}%</span></div>
               {:else}<button class="st-go" on:click={makeVideo} disabled={!ready || !canVideo}>Buat video</button>{/if}
               <button class="st-alt" on:click={copyCaption}>Salin caption</button>
-              {#if clip && postGuide && canShareClip}<button class="st-alt" on:click={shareClip}>Kirim ke Story atau pesan</button>{/if}
-              {#if clip && (!postGuide || saved)}<button class="st-alt" on:click={downloadClip}>Unduh video ({mb(clip.blob.size)} MB)</button>
+              {#if clip && postGuide && canShareClip}<button class="st-alt" on:click={shareClip}>{platform === 'tiktok' ? 'Kirim ke Story atau pesan' : 'Pakai menu berbagi'}</button>{/if}
+              {#if clip && postGuide && isIOS && canShareClip}{#if saved}<button class="st-alt" on:click={shareClip}>Simpan lagi</button>{/if}
+              {:else if clip && (!postGuide || saved)}<button class="st-alt" on:click={downloadClip}>Unduh video ({mb(clip.blob.size)} MB)</button>
               {:else if progress >= 0}<button class="st-alt st-cancel" on:click={cancel}>Batal</button>{/if}
             </div>
             {#if clip && postGuide}
-              <ol class="st-steps" aria-label="Cara posting ke profil TikTok">
-                <li>{isIOS && canShareClip ? 'Ketuk tombol di atas, lalu pilih Simpan Video.' : 'Ketuk tombol di atas untuk menyimpan video.'} Caption dan hashtag ikut tersalin.</li>
-                <li>Di TikTok, ketuk <b>+</b>, buka galeri, lalu pilih video ini.</li>
-                <li>Ketuk Berikutnya, tempel caption, lalu <b>Posting</b>. Videonya masuk ke grid profilmu.</li>
+              <ol class="st-steps" aria-label="Cara posting di {app}">
+                <li>{saved ? (isIOS ? 'Pastikan kamu sudah memilih Simpan Video.' : 'Video sudah tersimpan.') : isIOS && canShareClip ? 'Ketuk tombol di atas, lalu pilih Simpan Video.' : 'Ketuk tombol di atas untuk menyimpan video.'} Caption dan hashtag {saved ? 'sudah' : 'ikut'} tersalin.</li>
+                <li>{#if platform === 'tiktok'}Di TikTok, ketuk <b>+</b>, buka galeri, lalu pilih video ini.{:else}Di Facebook, ketuk <b>+</b>, pilih <b>Reel</b>, lalu pilih video ini.{/if}</li>
+                <li>Ketuk Berikutnya, tempel caption, lalu <b>{platform === 'tiktok' ? 'Posting' : 'Bagikan'}</b>.{platform === 'tiktok' ? ' Videonya masuk ke grid profilmu.' : ''}</li>
               </ol>
             {/if}
             {#if videoError}<p class="st-error" role="alert">{videoError}</p><button class="st-alt" on:click={download} disabled={busy}>Unduh gambar 9:16</button>{/if}
