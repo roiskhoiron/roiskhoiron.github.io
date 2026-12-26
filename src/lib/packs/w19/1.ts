@@ -57,6 +57,7 @@ export const points: Point[] = [
           { at: '10.07', title: '“Lihat sebentar saja”', text: 'Kamu membuka daftar perubahan, lalu satu berkas.', tag: 'titik luntur', mood: 'down' },
           { at: '10.15', title: 'Pesan dari cabang', text: '“Ada kabar?” Tidak ada yang melihatnya.', mood: 'down' }) +
         p('Pukul 10.15 timmu punya tiga pencari dan nol pengatur. Peran itu masih tercatat atas namamu, sehingga orang lain juga tidak merasa perlu mengambilnya.',
+          'Yang membuatnya sulit disadari: hasilnya tidak langsung buruk. Tidak ada alarm yang berbunyi ketika pengatur berhenti mengatur. Kasir di cabang hanya merasakan bahwa ruang tim mendadak sepi, lalu mulai menyuruh pembeli pulang.',
           'Kursi yang kosong tetapi bertuliskan nama lebih berbahaya daripada kursi yang jelas-jelas kosong. Yang kedua setidaknya akan memancing pertanyaan, “siapa yang mengatur?”') },
       { id: 'kenapa', title: 'Kenapa kursi pengatur terasa tidak nyaman', body:
         p('Mengatur gangguan menghasilkan sedikit hal yang bisa ditunjuk. Kamu bertanya, mencatat, menunggu. Di sebelahmu orang lain mengetik cepat dan tampak berguna. Rasa tidak enak itu mendorongmu mencari sesuatu yang bentuknya mirip kerja.',
@@ -83,6 +84,7 @@ export const points: Point[] = [
         p('Tidak perlu upacara. Tutup layarnya dan katakan apa adanya.') +
         quote('“Barusan aku ikut membaca kode, jadi tidak ada yang mengatur beberapa menit terakhir. Aku kembali. Dugaanku ada di bagian pembulatan total, tolong salah satu periksa. Sekarang masing-masing satu kalimat: apa yang sudah terbukti?”') +
         p('Kadang kamu memang satu-satunya yang paham bagian yang rusak, dan timmu membutuhkanmu di sana. Itu sah. Serahkan dulu perannya kepada orang lain dengan menyebut namanya, tunggu sampai ia menjawab “ya, aku pegang”, baru buka kodenya.',
+          'Setelah bagianmu selesai, jangan otomatis mengambil perannya kembali. Tanyakan dulu, karena penggantimu sekarang lebih tahu keadaan daripada kamu.',
           'Kalau timmu hanya berdua atau kamu sendirian, pakai alarm sebagai pengganti. Setiap lima menit ia memaksamu mengangkat kepala, melihat keadaan kasir, dan bertanya apakah sudah waktunya berhenti mencari.') },
     ],
   },
@@ -119,6 +121,7 @@ export const points: Point[] = [
           'Setelah prioritasnya berubah, solusi pertama bahkan tidak menyentuh kode. Petugas menaruh keranjang di depan perpustakaan dan mencatat pengembalian dengan foto sampul. Tim mendapat napas, dan mahasiswa tidak lagi terjepit di pintu.') },
       { id: 'batas', title: 'Di mana prinsip ini berhenti berlaku', body:
         p('Kalau kamu sendirian, tidak ada orang yang bisa disisakan. Gantinya adalah waktu yang disisakan: berhenti tiap beberapa menit, lihat keadaan pengguna, balas satu pesan, lalu masuk lagi. Hasilnya lebih lemah daripada dua orang, tetapi jauh lebih baik daripada tenggelam setengah jam.',
+          'Kamu juga bisa meminjam mata orang lain. Minta satu orang di lapangan mengirim angka terbaru setiap sepuluh menit. Pesannya memaksamu melihat keluar, meskipun kamu tidak sempat ingat untuk bertanya.',
           'Kalau gangguannya kecil dan tidak ada yang menunggu, peran ini boleh dilepas. Memisahkan satu orang untuk memantau halaman laporan internal yang dibuka sebulan sekali hanya akan membuat orang malas mengikuti prosedur saat benar-benar dibutuhkan.',
           'Ada pula batas dari arah lain. Penghadap luar yang terus-menerus menagih kabar setiap menit akan merusak konsentrasi pencari. Sepakati jadwal, misalnya satu kalimat tiap sepuluh menit. Di antara jadwal itu, ia menahan pertanyaan orang lain supaya tidak langsung menghujani mereka.',
           'Jadi tugasnya dua arah: membawa keadaan luar ke dalam ruangan, dan menjaga pintu ruangan supaya orang di dalam bisa berpikir.') },
@@ -179,6 +182,7 @@ export const points: Point[] = [
     sections: [
       { id: 'kasus', title: 'Kasusnya: kursi yang tidak bisa dipilih', body:
         p('Sabtu sore, aplikasi tiket bioskop menampilkan denah kursi yang seluruhnya abu-abu. Penonton tidak bisa memilih. Loket masih melayani, tetapi antreannya sudah melewati pintu masuk, dan film paling ramai mulai dua jam lagi.',
+          'Dugaan sudah beterbangan. Ada yang menyebut denah studio, ada yang menyebut gambar kursi yang gagal dimuat. Semuanya mungkin benar, dan justru karena itu tidak satu pun layak diikuti dulu.',
           'Kamu memegang kendali. Dua rekan sudah membuka laptop. Sebelum ada yang masuk ke kode, kamu mengajukan tiga pertanyaan secara berurutan dan menulis jawabannya di tempat yang terlihat semua orang.',
           'Menulisnya penting. Jawaban yang hanya diucapkan akan ditanyakan lagi oleh orang yang baru bergabung lima menit kemudian, dan kamu akan mengulang percakapan yang sama.') },
       { id: 'satu', title: 'Pertanyaan pertama: apa yang berubah?', body:
