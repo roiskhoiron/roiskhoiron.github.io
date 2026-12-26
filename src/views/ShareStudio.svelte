@@ -1,7 +1,7 @@
 <script lang="ts">
   // Branded posting: a ready-made image and caption per platform, shown inside a
   // mock of that platform so the reader sees the post before publishing it.
-  import { onDestroy } from 'svelte';
+  import { onDestroy, tick } from 'svelte';
   import ReelPlayer from './ReelPlayer.svelte';
   import { buildReel, exportReel, videoCodec, type Reel } from '../lib/reel';
   import { platforms, caption, postUrl, xLength, copy, shareUrl, type ShareItem, type Platform } from '../lib/share';
@@ -59,10 +59,10 @@
     if (img) URL.revokeObjectURL(img);
     blob = b; img = URL.createObjectURL(b); busy = false;
   }
-  onDestroy(() => { if (img) URL.revokeObjectURL(img); dropClip(); });
+  onDestroy(() => { token++; if (img) URL.revokeObjectURL(img); dropClip(); });
 
   // ── video (FB Reels, TikTok): both use the same clip ──
-  let reel: Reel | null = null, reelKey = '', canVideo: boolean | null = null, videoError = '';
+  let reel: Reel | null = null, reelKey = '', ready = false, canVideo: boolean | null = null, videoError = '';
   let clip: { blob: Blob; url: string } | null = null, progress = -1, job: AbortController | null = null;
   $: if (video) prepare(pal);
   async function prepare(pi: number) {
@@ -71,28 +71,41 @@
     if (canVideo === null) videoCodec().then((c) => (canVideo = !!c));
     if (reelKey === key) return;
     reelKey = key;
+    ready = false;
     let shot: HTMLCanvasElement | undefined;
-    if (item.block) shot = await (shots[`${pi}-story`] ??= snap(item.block, PALETTES[pi], { ...blockRoom('story').room, tall: true })).catch(() => undefined);
+    if (item.block) {
+      const src = await (shots[`${pi}-story`] ??= snap(item.block, PALETTES[pi], { ...blockRoom('story').room, tall: true })).catch(() => undefined);
+      // the reel keeps its own copy: draw() empties the shared snapshot when the colours change
+      if (src?.width) { shot = Object.assign(document.createElement('canvas'), { width: src.width, height: src.height }); shot.getContext('2d')!.drawImage(src, 0, 0); }
+    }
     const r = await buildReel(item, shot);
-    if (reelKey === key) reel = r;
+    if (reelKey === key) { reel = r; ready = true; }
   }
   // new colours need a new clip
   let clipPal = -1;
   $: if (pal !== clipPal) { clipPal = pal; dropClip(); }
-  function dropClip() { job?.abort(); job = null; progress = -1; if (clip) URL.revokeObjectURL(clip.url); clip = null; }
+  function dropClip() { job?.abort(); job = null; progress = -1; if (clip) URL.revokeObjectURL(clip.url); clip = null; videoError = ''; }
+  function cancel() { dropClip(); status = 'Dibatalkan'; keepFocus(); }
+  // the button that was pressed is replaced: hand focus to its successor
+  let acts: HTMLElement;
+  async function keepFocus() {
+    await tick();
+    if (document.activeElement === document.body) (acts?.querySelector<HTMLElement>('.st-go') ?? acts?.querySelector<HTMLElement>('.st-cancel'))?.focus({ preventScroll: true });
+  }
   async function makeVideo() {
-    if (!reel || job) return;
+    if (!reel || !ready || job) return;
     const my = (job = new AbortController());
-    videoError = ''; progress = 0; status = 'Membuat video';
+    videoError = ''; progress = 0; status = 'Membuat video'; keepFocus();
     try {
       const b = await exportReel(reel, PALETTES[pal], (k) => { if (job === my) progress = k; }, my.signal);
       if (job !== my) return;
       clip = { blob: b, url: URL.createObjectURL(b) }; status = 'Video siap';
     } catch (e) {
       if (job !== my) return;
+      status = '';
       if ((e as Error).name !== 'AbortError') videoError = 'Video belum berhasil dibuat di browser ini. Coba lagi, atau unduh gambarnya saja.';
     }
-    job = null; progress = -1;
+    job = null; progress = -1; keepFocus();
   }
   const clipName = () => `khoirlabs-${item.slug}${item.quote ? '-kutipan' : ''}${item.block ? '-blok' : ''}.mp4`;
   const mb = (n: number) => (n / 1e6).toLocaleString('id-ID', { maximumFractionDigits: 1 });
@@ -222,7 +235,7 @@
       {#if item.block && !video}
         <p class="st-blocknote">{failed ? 'Kotak ini belum bisa dijadikan gambar di browser ini, jadi dipakai kartu judul biasa.' : item.blockNote ? item.blockNote : small ? 'Kotaknya cukup tinggi, jadi tulisannya mengecil di format ini. Format Story paling terbaca.' : 'Layout mengikuti bentuk kotaknya. Ganti warnanya di bawah.'}</p>
       {:else if video}
-        <p class="st-blocknote">{item.block ? 'Kotak yang tinggi bergulir pelan' : 'Naskahnya diambil dari isi konten'}{reel ? `, ${Math.round(reel.dur)} detik` : ''}. Tanpa suara: tambahkan musik di {app}.</p>
+        <p class="st-blocknote">{item.block && failed ? 'Kotak ini belum bisa dijadikan gambar di browser ini, jadi videonya hanya berisi judul' : item.block ? 'Kotak yang tinggi bergulir pelan' : 'Naskahnya diambil dari isi konten'}{reel ? `, ${Math.round(reel.dur)} detik` : ''}. Tanpa suara: tambahkan musik di {app}.</p>
       {:else}
       <div class="st-layouts" role="radiogroup" aria-label="Layout gambar">
         {#each LAYOUTS as l, i}
@@ -280,16 +293,16 @@
               <button class="st-alt" on:click={copyCaption}>Salin caption</button>
             </div>
           {:else}
-            <div class="st-actions">
+            <div class="st-actions" bind:this={acts}>
               {#if clip}
                 {#if canShareClip}<button class="st-go" on:click={shareClip} disabled={over}>Bagikan ke {app}</button>
                 {:else}<button class="st-go" on:click={(e) => clip && openWith(e, clip.url, clipName(), 'Video')} disabled={over}>Unduh video dan buka {app}</button>{/if}
               {:else if progress >= 0}
                 <div class="st-making" role="progressbar" aria-label="Membuat video" aria-valuemin="0" aria-valuemax="100" aria-valuenow={Math.round(progress * 100)}><i style="transform:scaleX({progress})"></i><span>Membuat video… {Math.round(progress * 100)}%</span></div>
-              {:else}<button class="st-go" on:click={makeVideo} disabled={!reel || !canVideo}>Buat video</button>{/if}
+              {:else}<button class="st-go" on:click={makeVideo} disabled={!ready || !canVideo}>Buat video</button>{/if}
               <button class="st-alt" on:click={copyCaption}>Salin caption</button>
               {#if clip}<button class="st-alt" on:click={downloadClip}>Unduh video ({mb(clip.blob.size)} MB)</button>
-              {:else if progress >= 0}<button class="st-alt" on:click={dropClip}>Batal</button>{/if}
+              {:else if progress >= 0}<button class="st-alt st-cancel" on:click={cancel}>Batal</button>{/if}
             </div>
             {#if videoError}<p class="st-error" role="alert">{videoError}</p><button class="st-alt" on:click={download} disabled={busy}>Unduh gambar 9:16</button>{/if}
             <p class="st-hint">{clip ? 'Satu video ini bisa dipakai untuk FB Reels dan TikTok.' : 'Videonya dibuat langsung di perangkatmu, tidak dikirim ke server.'} Caption disalin otomatis saat kamu membagikan.</p>

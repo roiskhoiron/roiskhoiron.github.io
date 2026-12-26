@@ -372,7 +372,7 @@
       <div class="ds-comp">
         <header><h3 class="h3">Kartu misi</h3><code>&lt;Works&gt;</code></header>
         <div class="ds-demo"><Works /></div>
-        <p class="small muted">Label <code>.work-flag</code> (Engineered with AI) hanya untuk aplikasi yang dibuat dengan bantuan AI. Judulnya kebutuhan bisnis, lalu cara lamanya (kalau ada ceritanya), apa yang kini bisa dilakukan, bukti, dan bagian saya. Bagian yang belum ada faktanya tidak ditampilkan. Datanya di <code>products</code> (<code>src/lib/profile.ts</code>). Angka hanya dari halaman store publik, selalu dengan tanggalnya. Produk tanpa halaman store tampil tanpa tautan. Ikonnya ikon asli dari store (<code>public/apps/</code>, 384 px) dan tidak diubah warna atau bentuknya.</p>
+        <p class="small muted">Bendera <code>.work-flag</code> (Engineered with AI) di pojok kanan atas hanya untuk aplikasi yang dibuat dengan bantuan AI. Judulnya kebutuhan bisnis, lalu cara lamanya (kalau ada ceritanya), apa yang kini bisa dilakukan, bukti, dan bagian saya. Bagian yang belum ada faktanya tidak ditampilkan. Datanya di <code>products</code> (<code>src/lib/profile.ts</code>). Angka hanya dari halaman store publik, selalu dengan tanggalnya. Produk tanpa halaman store tampil tanpa tautan. Ikonnya ikon asli dari store (<code>public/apps/</code>, 384 px) dan tidak diubah warna atau bentuknya.</p>
       </div>
 
       <div class="ds-comp">

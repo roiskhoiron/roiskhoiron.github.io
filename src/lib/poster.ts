@@ -38,7 +38,7 @@ export const loadFonts = () => Promise.all([document.fonts.load(display(80)), do
 type Box = { x: number; y: number; w: number; h: number };
 
 /** Greedy word wrap. Returns lines; a single word wider than `width` stays on its own line. */
-function wrap(ctx: Ctx, text: string, width: number) {
+export function wrap(ctx: Ctx, text: string, width: number) {
   const out: string[] = [];
   let cur = '';
   for (const w of text.split(/\s+/).filter(Boolean)) {

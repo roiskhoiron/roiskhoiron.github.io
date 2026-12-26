@@ -89,7 +89,7 @@
   .share-backdrop { position: fixed; inset: 0; z-index: 95; display: grid; place-items: center; padding: 16px; background: var(--scrim); }
   .sheet.wide { width: min(100%, 940px); }
   .sh-tabs { display: flex; gap: 4px; padding: 4px; border: var(--border-base) solid var(--fg); border-radius: var(--radius-pill); }
-  .sh-tabs button { padding: 7px 14px; border-radius: var(--radius-pill); font-weight: 700; font-size: .85rem; transition: background var(--dur-1) var(--ease), color var(--dur-1) var(--ease); }
+  .sh-tabs button { min-height: 40px; padding: 7px 14px; border-radius: var(--radius-pill); font-weight: 700; font-size: .85rem; transition: background var(--dur-1) var(--ease), color var(--dur-1) var(--ease); }
   .sh-tabs button[aria-selected='true'] { background: var(--fg); color: var(--bg); }
   .sh-more { display: flex; flex-wrap: wrap; gap: 8px; }
   .sh-studio-cta { flex: 1 1 100%; min-height: 48px; border-radius: var(--radius-pill); border: var(--border-base) solid var(--fg); font-weight: 800; background: conic-gradient(from 90deg, var(--a1), var(--a2), var(--a3), var(--a1)); color: var(--ink); transition: transform var(--dur-2) var(--spring); }
@@ -97,7 +97,7 @@
   .sh-native { flex: 1 1 auto; min-height: 44px; border-radius: var(--radius-pill); border: var(--border-base) solid var(--line); font-weight: 700; }
   .sheet { width: min(100%, 460px); max-height: calc(100vh - 32px); overflow: auto; display: grid; gap: 16px; padding: 22px; background: var(--card); color: var(--fg); border: var(--border-base) solid var(--fg); border-radius: var(--radius-card); box-shadow: var(--lift-5) var(--a1); }
   .sh-head { display: flex; justify-content: space-between; align-items: center; }
-  .sh-x { width: 36px; height: 36px; border-radius: 50%; border: var(--border-base) solid var(--fg); transition: transform var(--dur-2) var(--spring), background var(--dur-1) var(--ease); }
+  .sh-x { width: 40px; height: 40px; border-radius: 50%; border: var(--border-base) solid var(--fg); transition: transform var(--dur-2) var(--spring), background var(--dur-1) var(--ease); }
   .sh-x:hover { transform: rotate(90deg); background: var(--a2); color: var(--ink); }
   .sh-preview { position: relative; display: grid; gap: 6px; padding: 18px; border-radius: var(--radius-xl); background: var(--a1); color: var(--ink); border: var(--border-base) solid var(--ink); rotate: -1.2deg; animation: sh-tilt var(--dur-5) var(--spring) var(--dur-1) both; }
   @keyframes sh-tilt { from { rotate: 4deg; scale: .92; } }

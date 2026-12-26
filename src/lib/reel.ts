@@ -3,7 +3,7 @@
 // the preview and the exported file are the same drawing. The export runs in the browser.
 import { INK, sectionLabel, type Palette } from './palettes';
 import { loadDeck, loadPost, loadNote } from './content';
-import { fit, clamp, drawLines, pill, blob, drawAuthor, loadFonts, loadAvatar, display, bold, regular, type Ctx } from './poster';
+import { fit, clamp, wrap, drawLines, pill, blob, drawAuthor, loadFonts, loadAvatar, display, bold, regular, type Ctx } from './poster';
 import { mp4, type Frame } from './mp4';
 import type { ShareItem } from './share';
 
@@ -142,16 +142,18 @@ function scene(ctx: Ctx, s: Scene, t: number, p: Palette, avatar: Reel['avatar']
       const by = b; enter(ctx, t, at + 0.55, () => { ctx.fillStyle = p.fg; ctx.font = regular(d.size); drawLines(ctx, d.lines, x, by, d.size, 1.36); });
       b += d.lines.length * d.size * 1.36 + 28;
     }
-    (s.bullets ?? []).forEach((q, i) => {
-      ctx.font = regular(44);
-      const room = Math.floor((y + h - b) / (44 * 1.3));
-      if (room < 1) return;
-      const ls = clamp(ctx, q, w - 60, Math.min(2, room)), by = b;
+    // one size for all bullets, small enough that every one of them fits
+    const bullets = s.bullets ?? [], room = y + h - b;
+    let bs = 46, rows: string[][] = [];
+    do { bs -= 2; ctx.font = regular(bs); rows = bullets.map((q) => wrap(ctx, q, w - 60)); }
+    while (bs > 30 && rows.reduce((n, r) => n + r.length * bs * 1.3 + 20, -20) > room);
+    rows.forEach((ls, i) => {
+      const by = b;
       enter(ctx, t, at + 0.75 + i * 0.35, () => {
-        ctx.fillStyle = c; ctx.beginPath(); ctx.roundRect(x, by + 12, 30, 30, 8); ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = p.fg; ctx.stroke();
-        ctx.fillStyle = p.fg; ctx.font = regular(44); drawLines(ctx, ls, x + 60, by, 44, 1.3);
+        ctx.fillStyle = c; ctx.beginPath(); ctx.roundRect(x, by + bs * 0.27, 30, 30, 8); ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = p.fg; ctx.stroke();
+        ctx.fillStyle = p.fg; ctx.font = regular(bs); drawLines(ctx, ls, x + 60, by, bs, 1.3);
       });
-      b += ls.length * 44 * 1.3 + 20;
+      b += ls.length * bs * 1.3 + 20;
     });
   }
 
