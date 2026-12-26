@@ -23,3 +23,27 @@ example numbers are marked as examples. Correct technical claims. Warm, sharp, p
 - Pertanyaan: "Refleksi": a guided self-review: questions with what different answers reveal, and one next step.
 Each article has 1-3 illustrations (scenes, vs, table, story, fig...) and siblings use different kinds. Illustration text stays
 short (360px phone). Helper text is HTML: escape < and &.
+
+## Output
+One TypeScript file per chapter exporting
+`import { p, ul, ol, b, ... } from '../../blog-html'; import type { Point } from '../../points';`
+`export const points: Point[] = [ { no, kind: 'Bab'|'Situasi'|'Konsep'|'Mitos'|'Praktik'|'Refleksi', slug: 'wNN-<2-digit no>-kebab-title', title, excerpt, tags: [..2 plain topics], lead, sections: [{id,title,body}] }, ... ]`
+Helpers are in `src/lib/blog-html.ts` (read it: signatures matter). Titles fresh, specific, ≤ 70 characters, unique, no word over
+16 letters. Excerpt 110-170 characters. Story labels (`at`) ≤ 12 characters.
+
+`1.ts`..`6.ts`: six articles each in source order (Bab, Situasi, Konsep, Mitos, Praktik, Refleksi). `0.ts`: prologue and closing.
+`no` is the position in the week, NOT the global Konten number: chapter 1 = 1-6, 2 = 7-12, ... 6 = 31-36, prologue 37, closing 38.
+Prologue: slug `wNN-prolog-...`, kind 'Bab', 1100-1400 words, 3-4 illustrations, introduces the six ideas as one journey.
+Closing: kind 'Refleksi', 600-800 words, one-page summary with `checks`. Other articles: 650-850 words of section text with tags
+stripped, never below 580.
+
+Everyday examples differ between articles: vary the domain (warung, klinik, sekolah, ojek, perpustakaan, bank, tiket...). Do not
+repeat a definition or anecdote in sibling articles; mention an idea covered elsewhere in half a sentence. Do not open every
+article with a figure, nor with "Kamu membuat aplikasi…", "Kamu mengerjakan…" or "Contoh kita adalah…"; those are used up.
+Brackets such as [nama] in message templates are for the reader; keep them.
+
+## Working in halves
+Half A = 1.ts, 2.ts, 3.ts. Half B = 4.ts, 5.ts, 6.ts, then 0.ts. Another writer does the other half at the same time: read their
+chapters in the source and touch those ideas only in passing (except in the prologue and closing). One file per Write, fast. Do not
+start servers, install, commit, run `bun run points`, edit other files or spawn agents. Skim `w01/0.ts` and `w01/1.ts` for tone and
+shape without copying their openings or examples. Finish by importing your files with bun to check them; report in ≤ 4 lines.
