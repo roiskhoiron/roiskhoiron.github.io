@@ -23,6 +23,8 @@
   onMount(() => lockScroll(true));
   onDestroy(() => lockScroll(false));
   $: s = slides[i];
+  // a long text, or a title word too wide for the big heading
+  $: long = !!s && (/\S{14,}/.test(s.title) || (s.body + (s.bullets ?? []).join('') + (s.after ?? '') + (s.code ?? '')).length > 230);
   $: if (post && ready && slides.length) saveResume({ kind: 'post', slug, title: post.title, idx: i, total: slides.length });
 
   const next = () => { if (i < slides.length - 1) { back = false; i++; } };
@@ -54,13 +56,14 @@
     <div class="swipe-stage">
       {#if !ready}<div class="slide-wait" role="status" aria-label="Memuat"><i></i><i></i><i></i></div>{:else if s}
         {#key i}
-          <div class="frame c{i % 4}" data-cursor="swipe" use:swipe={{ left: next, right: prev }}>
+          <div class="frame c{i % 4}" class:long data-cursor="swipe" use:swipe={{ left: next, right: prev }}>
             <div class="top label"><span>khoirlabs</span><span>{s.label}</span></div>
             <div class="body" class:first={i === 0}>
               <h2>{s.title}</h2>
-              <p>{s.body}</p>
+              {#each s.body.split('\n\n') as t}<p>{t}</p>{/each}
               {#if s.code}<pre>{s.code.replace(/\\n/g, '\n')}</pre>{/if}
-              {#if s.bullets}<ul>{#each s.bullets as b}<li>{b}</li>{/each}</ul>{/if}
+              {#if s.bullets}<svelte:element this={s.ordered ? 'ol' : 'ul'}>{#each s.bullets as b}<li>{b}</li>{/each}</svelte:element>{/if}
+              {#if s.after}{#each s.after.split('\n\n') as t}<p>{t}</p>{/each}{/if}
             </div>
             <div class="bottom label"><span>@codingskuy_</span><span>{i < slides.length - 1 ? 'swipe →' : 'end'}</span></div>
           </div>

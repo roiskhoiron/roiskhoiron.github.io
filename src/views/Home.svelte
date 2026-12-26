@@ -10,6 +10,7 @@
   import DealtHand from './DealtHand.svelte';
   import { parts, SERIES } from '../lib/packs/digitalisasi/meta';
   import { SERIES as AI_SERIES, parts as aiParts } from '../lib/packs/engineer-ai/meta';
+  import { stories, STORIES } from '../lib/series';
   import { videosData } from '../lib/data';
   import { allDecks, allPosts, allNotes } from '../lib/content';
   import { kindRoute } from '../lib/feed';
@@ -19,6 +20,8 @@
   import { glideTo } from '../lib/scroll';
 
   const ticker = ['Product design', 'Product building', 'Product engineering', 'Product management', 'ngoding kuy!'];
+  // the newest stories first; the series grows every week, so the home page shows five
+  const latest = [...stories].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')).slice(0, 5);
   const minutes = (slug: string) => allNotes.find((n) => n.slug === slug)?.mins;
 
   let time = '', copied = false, copyTimer = 0;
@@ -138,6 +141,14 @@
     <ol class="chart" lang="id">
       {#each parts as p, i}
         <li><a href="#blog/{p.slug}" data-cursor="read"><span class="chart-n" aria-hidden="true">{i + 1}</span><span class="chart-t"><b>{p.short}</b><small>{p.who}{minutes(p.slug) ? ` · ${minutes(p.slug)} menit` : ''}</small></span></a></li>
+      {/each}
+    </ol>
+  </div>
+  <div class="writing-block">
+    <div class="chart-head"><h3 class="h3" lang="id">{STORIES}</h3></div>
+    <ol class="chart" lang="id">
+      {#each latest as p, i}
+        <li><a href="#blog/{p.slug}" data-cursor="read"><span class="chart-n" aria-hidden="true">{i + 1}</span><span class="chart-t"><b>{p.short}</b><small>Cerita ilustrasi{minutes(p.slug) ? ` · ${minutes(p.slug)} menit` : ''}</small></span></a></li>
       {/each}
     </ol>
   </div>

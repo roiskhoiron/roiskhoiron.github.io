@@ -390,15 +390,24 @@ footer { padding-bottom: 96px; }
 .frame h2 { font-family: var(--display); font-size: clamp(1.5rem, 5.4vw, 2.2rem); line-height: 0.98; font-weight: 850; text-transform: uppercase; }
 .frame .first h2 { font-size: clamp(2rem, 7.4vw, 3rem); font-stretch: 85%; }
 .frame p { font-size: 0.96rem; line-height: 1.45; opacity: 0.86; }
-.frame ul { display: grid; gap: 6px; font-size: 0.92rem; line-height: 1.4; }
+.frame ul, .frame ol { display: grid; gap: 6px; font-size: 0.92rem; line-height: 1.4; }
 .frame li { padding-left: 20px; position: relative; }
 .frame li::before { content: '✦'; position: absolute; left: 0; font-size: 0.8em; top: 0.15em; }
+.frame ol { counter-reset: step; }
+.frame ol li { padding-left: 24px; }
+.frame ol li::before { counter-increment: step; content: counter(step) '.'; font-size: 1em; font-weight: 700; top: 0; }
 .frame pre { font-family: var(--mono); font-size: 0.72rem; line-height: 1.55; background: var(--ink); color: var(--code-ink); padding: 12px; border-radius: var(--radius-md); white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; overflow: hidden; }
 /* horizontal drags belong to the swipe handler, even over code blocks and scrollable slides */
 .frame, .frame *, .player-stage, .slide, .slide * { touch-action: pan-y; }
 .frame .body { display: grid; gap: 12px; align-content: center; flex: 1; min-height: 0; }
 .frame .body > * { animation: rise var(--dur-5) var(--spring) both; }
 .frame .body > :nth-child(2) { animation-delay: 80ms; } .frame .body > :nth-child(3) { animation-delay: 160ms; }
+/* a card with a long text (the story carousels) grows past 4:5 instead of running into its footer */
+.frame.long { aspect-ratio: auto; min-height: calc(min(420px, 62vh * 0.8, 100vw - 40px) * 1.25); }
+.frame.long .body { grid-template-columns: minmax(0, 1fr); flex: 1 0 auto; min-height: auto; }
+.frame.long pre { overflow: visible; }
+.frame.long h2 { font-size: clamp(1.3rem, 5vw, 1.75rem); overflow-wrap: break-word; hyphens: auto; }
+.frame.long .first h2 { font-size: clamp(1.4rem, 5.6vw, 2rem); }
 .frame .top, .frame .bottom { display: flex; justify-content: space-between; align-items: center; }
 .frame .label { color: inherit; opacity: 0.75; }
 .aside { display: none; gap: 14px; align-content: start; }

@@ -7,7 +7,7 @@ export type DeckSlide = {
   gradient?: string;
 };
 export type Post = { title:string; slug:string; tag:string; date:string; desc:string; color:string; accent:string; pick?:boolean };
-export type PostSlide = { num:string; label:string; title:string; subtitle?:string; body:string; theme:'white'|'black'; bullets?:string[]; code?:string|null };
+export type PostSlide = { num:string; label:string; title:string; subtitle?:string; body:string; theme:'white'|'black'; bullets?:string[]; ordered?:boolean; after?:string; code?:string|null };
 export type BlogPost = { title:string; slug:string; date:string; mins:number; tags:string[]; excerpt:string; featured?:boolean; pick?:boolean };
 export { blogData, blogFull } from './blog';
 import { moreDecks, moreDeckSlides, morePosts, morePostSlides } from './library';

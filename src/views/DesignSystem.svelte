@@ -10,6 +10,7 @@
   import Pager from './Pager.svelte';
   import ShareButton from './ShareButton.svelte';
   import PickBadge from './PickBadge.svelte';
+  import { stories } from '../lib/series';
   import SeriesNav from './SeriesNav.svelte';
   import SeriesBoard from './SeriesBoard.svelte';
   import SeriesStack from './SeriesStack.svelte';
@@ -351,8 +352,8 @@
 
       <div class="ds-comp">
         <header><h3 class="h3">Navigasi seri</h3><code>&lt;SeriesNav slug&gt;</code></header>
-        <div class="ds-demo"><SeriesNav slug={parts[1].slug} /></div>
-        <p class="small muted">Muncul di atas dan bawah artikel seri. Part aktif ditandai <code>aria-current="page"</code>, bukan warna saja.</p>
+        <div class="ds-demo"><SeriesNav slug={parts[1].slug} /><SeriesNav slug={stories[1].slug} /></div>
+        <p class="small muted">Muncul di atas dan bawah artikel seri. Part aktif ditandai <code>aria-current="page"</code>, bukan warna saja. Untuk “Cerita Programmer” (contoh kedua), chip berisi enam carousel milik cerita itu, ditambah tautan ke cerita sebelum dan sesudahnya.</p>
       </div>
 
       <div class="ds-comp">
