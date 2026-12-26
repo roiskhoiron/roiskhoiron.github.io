@@ -84,7 +84,7 @@
   // new colours need a new clip
   let clipPal = -1;
   $: if (pal !== clipPal) { clipPal = pal; dropClip(); }
-  function dropClip() { job?.abort(); job = null; progress = -1; if (clip) URL.revokeObjectURL(clip.url); clip = null; videoError = ''; }
+  function dropClip() { job?.abort(); job = null; progress = -1; if (clip) URL.revokeObjectURL(clip.url); clip = null; saved = false; videoError = ''; }
   function cancel() { dropClip(); status = 'Dibatalkan'; keepFocus(); }
   // the button that was pressed is replaced: hand focus to its successor
   let acts: HTMLElement;
@@ -123,6 +123,21 @@
     if (await copied) say('Caption tersalin, tempel di ' + app);
   }
   const shareClip = () => clip && shareFile(new File([clip.blob], clipName(), { type: 'video/mp4' }));
+  // TikTok's share target offers only a message or a story, and a website can't change that. A post on
+  // the profile starts inside TikTok, so on a phone: save the video, copy the caption, open the app.
+  let saved = false;
+  const isIOS = typeof navigator !== 'undefined' && (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
+  $: postGuide = platform === 'tiktok' && onPhone;
+  async function saveForPost(e: MouseEvent) {
+    if (!clip) return;
+    if (saved) { window.open('https://www.tiktok.com/', '_blank', 'noopener'); return; }
+    const copied = copy(text);
+    if (isIOS && canShareClip) { // a download lands in Files there; the share sheet can save to Photos
+      try { await navigator.share({ files: [new File([clip.blob], clipName(), { type: 'video/mp4' })] }); } catch { return; }
+    } else save(clip.url, clipName());
+    saved = true; burst(e);
+    say((await copied) ? 'Video tersimpan, caption dan hashtag tersalin' : 'Video tersimpan. Salin caption-nya dengan tombol di bawah');
+  }
   function downloadClip(e: MouseEvent) { if (clip) { save(clip.url, clipName()); say('Video diunduh'); burst(e); } }
   /** Computer: download the file, copy the caption, open the upload page. */
   async function openWith(e: MouseEvent, href: string, name: string, what: string) {
@@ -295,15 +310,24 @@
           {:else}
             <div class="st-actions" bind:this={acts}>
               {#if clip}
-                {#if canShareClip}<button class="st-go" on:click={shareClip} disabled={over}>Bagikan ke {app}</button>
+                {#if postGuide}<button class="st-go" on:click={saveForPost} disabled={over}>{saved ? 'Buka TikTok' : 'Simpan video untuk diposting'}</button>
+                {:else if canShareClip}<button class="st-go" on:click={shareClip} disabled={over}>Bagikan ke {app}</button>
                 {:else}<button class="st-go" on:click={(e) => clip && openWith(e, clip.url, clipName(), 'Video')} disabled={over}>Unduh video dan buka {app}</button>{/if}
               {:else if progress >= 0}
                 <div class="st-making" role="progressbar" aria-label="Membuat video" aria-valuemin="0" aria-valuemax="100" aria-valuenow={Math.round(progress * 100)}><i style="transform:scaleX({progress})"></i><span>Membuat video… {Math.round(progress * 100)}%</span></div>
               {:else}<button class="st-go" on:click={makeVideo} disabled={!ready || !canVideo}>Buat video</button>{/if}
               <button class="st-alt" on:click={copyCaption}>Salin caption</button>
-              {#if clip}<button class="st-alt" on:click={downloadClip}>Unduh video ({mb(clip.blob.size)} MB)</button>
+              {#if clip && postGuide && canShareClip}<button class="st-alt" on:click={shareClip}>Kirim ke Story atau pesan</button>{/if}
+              {#if clip && (!postGuide || saved)}<button class="st-alt" on:click={downloadClip}>Unduh video ({mb(clip.blob.size)} MB)</button>
               {:else if progress >= 0}<button class="st-alt st-cancel" on:click={cancel}>Batal</button>{/if}
             </div>
+            {#if clip && postGuide}
+              <ol class="st-steps" aria-label="Cara posting ke profil TikTok">
+                <li>{isIOS && canShareClip ? 'Ketuk tombol di atas, lalu pilih Simpan Video.' : 'Ketuk tombol di atas untuk menyimpan video.'} Caption dan hashtag ikut tersalin.</li>
+                <li>Di TikTok, ketuk <b>+</b>, buka galeri, lalu pilih video ini.</li>
+                <li>Ketuk Berikutnya, tempel caption, lalu <b>Posting</b>. Videonya masuk ke grid profilmu.</li>
+              </ol>
+            {/if}
             {#if videoError}<p class="st-error" role="alert">{videoError}</p><button class="st-alt" on:click={download} disabled={busy}>Unduh gambar 9:16</button>{/if}
             <p class="st-hint">{clip ? 'Satu video ini bisa dipakai untuk FB Reels dan TikTok.' : 'Videonya dibuat langsung di perangkatmu, tidak dikirim ke server.'} Caption disalin otomatis saat kamu membagikan.</p>
           {/if}
