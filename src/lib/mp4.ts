@@ -38,6 +38,8 @@ export function mp4(frames: Frame[], avcC: Bytes, w: number, h: number, fps: num
     return { samples, sizes: samples.map((s) => s.length), perChunk: ends.map((e, i) => e - (ends[i - 1] ?? 0)) };
   };
   const video = track(frames.map((f) => f.data), fps), audio = sound?.length ? track(sound, RATE / PACKET) : null;
+  const rate = (bytes: number, packets: number) => Math.round((bytes * 8 * RATE) / (packets * PACKET));
+  const mean = audio ? rate(audio.sizes.reduce((s, x) => s + x, 0), audio.sizes.length) : 0, peak = audio ? rate(audio.sizes.reduce((m, x) => Math.max(m, x), 0), 1) : 0;
   const ftyp = box('ftyp', enc.encode('isom'), u32(512), enc.encode('isomiso2avc1mp41'));
   const dinf = box('dinf', box('dref', u32(0, 1), box('url ', u32(1))));
   const moov = (vAt: number[], aAt: number[]) => box('moov',
@@ -64,7 +66,7 @@ export function mp4(frames: Frame[], avcC: Bytes, w: number, h: number, fps: num
           box('smhd', zero(8)), dinf,
           box('stbl',
             box('stsd', u32(0, 1), box('mp4a', zero(6), u16(1), zero(8), u16(2, 16, 0, 0), u32(RATE * 65536),
-              box('esds', u32(0), descr(3, u16(2), zero(1), descr(4, new Uint8Array([0x40, 0x15, 0, 0x18, 0]), u32(256000, 160000), descr(5, CONFIG)), descr(6, new Uint8Array([2])))))),
+              box('esds', u32(0), descr(3, u16(2), zero(1), descr(4, new Uint8Array([0x40, 0x15, 0, 0x18, 0]), u32(peak, mean), descr(5, CONFIG)), descr(6, new Uint8Array([2])))))),
             box('stts', u32(0, 1, audio.samples.length, PACKET)),
             ...layout(audio, aAt)))))] : []));
   // a second of picture, a second of sound, and so on, so a player never has to look far ahead

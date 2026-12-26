@@ -1,6 +1,6 @@
 // A small AAC-LC encoder (44.1 kHz, stereo). Browsers can't be relied on for one: Firefox, Linux
 // and older iPhones have none, and the social apps want AAC. Long blocks only, mid/side stereo,
-// about 160 kbps; plenty for the soft music in music.ts, which is all it is used for.
+// about 200 kbps; plenty for the soft music in music.ts, which is all it is used for.
 import { PACKET } from './mp4';
 
 // Huffman tables of ISO/IEC 14496-3, each entry "length << 20 | code" in base 36

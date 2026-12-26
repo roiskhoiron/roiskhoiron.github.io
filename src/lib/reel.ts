@@ -357,7 +357,7 @@ export async function exportReel(r: Reel, p: Palette, onProgress: (k: number) =>
   // a video without music beats no video: every step of the sound may fail on its own
   const sound = (async () => {
     const [{ compose }, { encodeAac }] = await Promise.all([import('./music'), import('./aac')]);
-    const pause = () => new Promise<void>((ok) => setTimeout(ok));
+    const pause = () => new Promise<void>((ok, stop) => setTimeout(() => (signal.aborted ? stop(new Error('stopped')) : ok())));
     const b = await compose(r, pause);
     return encodeAac(b.left, b.right, pause);
   })().catch(() => null);

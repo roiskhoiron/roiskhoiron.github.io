@@ -96,7 +96,7 @@
 
   // ── video ──
   let reel: Reel | null = null, reelKey = '', ready = false, videoError = '';
-  let clip: { blob: Blob; url: string } | null = null, progress = -1, job: AbortController | null = null;
+  let clip: { blob: Blob; url: string; music: boolean } | null = null, progress = -1, job: AbortController | null = null;
   $: if (video && loaded) prepare(pal, told);
   async function prepare(pi: number, style: ReelStyle) {
     const key = item.block ? `block-${pi}` : style; // only a block's snapshot depends on the colours
@@ -124,7 +124,7 @@
     try {
       const { blob: b, music } = await exportReel(reel, PALETTES[pal], (k) => { if (job === my) progress = k; }, my.signal);
       if (job !== my) return;
-      clip = { blob: b, url: URL.createObjectURL(b) }; status = music ? 'Video siap' : 'Video siap, tanpa musik'; if (!music) say('Musiknya belum bisa dibuat di browser ini. Tambahkan dari aplikasinya, ya.');
+      clip = { blob: b, url: URL.createObjectURL(b), music }; status = music ? 'Video siap' : 'Video siap, tanpa musik';
     } catch (e) {
       if (job !== my) return;
       status = '';
@@ -223,7 +223,7 @@
     <div class="st-look">
       {#if clipOk}
         {#if stories.length}<div class="st-row"><span class="label">Gaya cerita</span><Choice label="Gaya cerita" look="sketch" options={stories} bind:value={told} /></div>{/if}
-        <p class="st-hint">{item.block && failed ? failNote + ' ' : item.block ? 'Kotak yang tinggi bergulir pelan. ' : ''}{reel ? `${Math.round(reel.dur)} detik, dengan musik latar yang mengikuti gaya ceritanya. ` : ''}Bisa kamu timpa dengan lagu lain di aplikasinya.</p>
+        <p class="st-hint">{item.block && failed ? failNote + ' ' : item.block ? 'Kotak yang tinggi bergulir pelan. ' : ''}{reel ? `${Math.round(reel.dur)} detik` : 'Video'}{clip && !clip.music ? ' tanpa musik, karena musiknya belum berhasil dibuat. Kamu bisa menambahkannya dari aplikasinya.' : ', dengan musik latar yang mengikuti gaya ceritanya. Bisa kamu timpa dengan lagu lain di aplikasinya.'}</p>
       {:else}
         {#if video}<p class="st-hint">Browser ini belum bisa membuat video MP4{isTitle ? '' : ', jadi dipakai gambar tegak'}. Coba Chrome, Edge, atau Safari versi baru.</p>{/if}
         {#if noFile}<!-- nothing to style -->

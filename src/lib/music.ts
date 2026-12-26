@@ -169,6 +169,7 @@ export async function compose(r: Reel, pause: () => Promise<void> = async () => 
       [0, 1, 2, 3].forEach((j) => bell(t + (j + 1) * B * 0.5, up[j] + 12, 0.06, j * 0.15 - 0.2));
     } else for (let b = 0, len = 0; b < beats; b += len) {
       len = beats - b > 5 ? 4 : beats - b;
+      await pause();
       const last = i === parts - 1 && b + len >= beats;
       bar(t + b * B, len, last && i ? C.V : song[turn++ % song.length], parts > 1 ? i / (parts - 1) : 0.5, s, b === 0);
     }
@@ -176,8 +177,8 @@ export async function compose(r: Reel, pause: () => Promise<void> = async () => 
   }
 
   // ── the room: echoes that feed themselves and lose their top, then two smears per side ──
-  await pause();
-  [left, right].forEach((o, side) => {
+  for (const [side, o] of [left, right].entries()) {
+    await pause();
     const comb = [1557, 1617, 1491, 1422, 1277, 1356].map((d) => ({ b: new Float32Array(d + side * 23), p: 0, low: 0 })), all = [556, 441].map((d) => ({ b: new Float32Array(d + side * 23), p: 0 }));
     for (let i = 0; i < n; i++) {
       let y = 0;
@@ -185,7 +186,8 @@ export async function compose(r: Reel, pause: () => Promise<void> = async () => 
       for (const a of all) { const z = a.b[a.p]; a.b[a.p] = y + z * 0.5; y = z - y * 0.5; if (++a.p === a.b.length) a.p = 0; }
       o[i] += y * 0.09;
     }
-  });
+  }
+  await pause();
   // tuned for phone speakers: less of the lowest notes, more presence and air
   for (const d of [left, right]) {
     let deep = 0, mid = 0, top = 0;
