@@ -43,7 +43,7 @@ export const points: Point[] = [
         p('Mikrofonnya sama saja. Kotak izin muncul begitu aplikasi dibuka, dengan tulisan “Aplikasi membutuhkan mikrofon”. Untuk apa? Tidak disebut. Tombol suaranya bahkan belum kelihatan.',
           'Peninjau tidak salah paham. Ia melaporkan dengan tepat apa yang dilihat setiap orang yang baru datang. Draf dua paragraf tadi boleh dihapus.') },
       { id: 'bukti', title: 'Jawaban yang bisa dicoba', body:
-        p('Perbaikannya selesai sore itu. Menu selalu tampak, dan mengajak mengundang seseorang kalau masih kosong. Izin mikrofon baru diminta saat tombol suara ditekan, dengan keterangan untuk apa. Tinggal menulis jawaban.') +
+        p('Perbaikannya selesai sore itu. Menu selalu tampak, dan mengajak mengundang seseorang kalau masih kosong. Izin mikrofon baru diminta saat tombol suara ditekan, dengan keterangan untuk apa. Tinggal menulis jawaban, dan kali ini kamu sudah tahu persis apa yang dilihat pembacanya.') +
         vs('Dua balasan untuk temuan yang sama', 'Membela', 'Memperlihatkan',
           ['Fiturnya jelas ada', 'Langkah bernomor dari layar pertama'],
           ['Silakan dicoba lagi', 'Dua akun yang sudah saling terhubung'],

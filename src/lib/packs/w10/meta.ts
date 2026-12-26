@@ -9,7 +9,7 @@ export const notes: BlogPost[] = [
   "slug": "w10-prolog-ditolak-app-store",
   "title": "Ditolak App Store, Tepat di Pagi Hari Rilis",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Rilis",

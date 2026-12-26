@@ -12,7 +12,8 @@ export const points: Point[] = [
       { id: 'layar', title: 'Mulai dari layar yang gagal', body:
         p('Godaan pertama adalah langsung membuat formulir. Tahan sebentar. Sebagian laporan ada karena layar tidak menjelaskan apa-apa, dan formulir hanya akan mengumpulkan akibatnya.',
           'Lihat kasus kurir tadi. Fotonya ditolak karena ukurannya melewati batas, sedangkan layar menulis “Upload gagal”. Kalau kalimatnya diganti menjadi “Foto terlalu besar. Kami kecilkan otomatis, coba kirim lagi”, dan aplikasinya memang melakukan itu, laporan semacam ini berhenti datang.',
-          'Jadi, urutannya: kurangi dulu alasan orang melapor, kemudian mudahkan laporan yang tersisa. Ambil beberapa laporan terakhir dan tandai mana yang sebenarnya bisa dijawab oleh satu kalimat di layar.') },
+          'Jadi, urutannya: kurangi dulu alasan orang melapor, kemudian mudahkan laporan yang tersisa. Ambil beberapa laporan terakhir dan tandai mana yang sebenarnya bisa dijawab oleh satu kalimat di layar.',
+          'Biasanya ada beberapa yang langsung gugur. Setiap laporan yang gugur berarti satu kurir tidak perlu berhenti di pinggir jalan untuk mengetik, dan satu pesan berkurang dari daftar yang harus kamu balas.') },
       { id: 'tiga', title: 'Tiga pertanyaan, selebihnya otomatis', body:
         p('Untuk laporan yang tersisa, formulirnya cukup memuat hal yang hanya diketahui manusia. Semua yang bisa dibaca mesin diisi oleh mesin.') +
         fig('Isi formulir di aplikasi kurir', 'Kotak yang disorot diisi orang. Kotak di bawahnya terisi sendiri.',
@@ -54,7 +55,8 @@ export const points: Point[] = [
     sections: [
       { id: 'momen', title: 'Lima detik yang paling jujur', body:
         p('Ia mengisi yang pertama. Mengisi yang kedua. Lalu ia menggulir ke bawah, sekadar ingin tahu masih seberapa panjang. Ada helaan napas pendek, senyum sopan, dan pertanyaan yang sudah kamu duga: “Kalau lewat grup saja, boleh?”',
-          'Momen itu mudah sekali ditepis. Kamu bisa menjelaskan kenapa setiap isian penting. Kamu bisa bilang nanti juga terbiasa. Padahal orang di depanmu baru saja memberi hasil uji paling murah yang bisa kamu dapat, sebelum satu baris pun dirilis.') },
+          'Momen itu mudah sekali ditepis. Kamu bisa menjelaskan kenapa setiap isian penting. Kamu bisa bilang nanti juga terbiasa. Padahal orang di depanmu baru saja memberi hasil uji paling murah yang bisa kamu dapat, sebelum satu baris pun dirilis.',
+          'Helaan napas itu juga lebih berharga daripada pendapatnya. Kalau kamu bertanya “formulirnya bagaimana?”, ia hampir pasti menjawab “bagus kok”. Tubuhnya sudah lebih dulu menjawab ketika jarinya berhenti.') },
       { id: 'terjadi', title: 'Yang sedang ia hitung', body:
         p('Saat menggulir ke bawah, orang menimbang tenaga yang dibutuhkan dengan manfaat yang ia harapkan. Di sisi tenaga ada isian yang tidak ia mengerti. Di sisi manfaat ada pengalaman lama: laporan yang pernah ia kirim dan tidak pernah dijawab.') +
         chat('Isi pikiran di balik senyum sopan', 'Percakapan batin yang jarang diucapkan kepada pembuat formulir.',
@@ -89,7 +91,8 @@ export const points: Point[] = [
           'Isian yang benar-benar dibutuhkan akan menampakkan dirinya. Kamu akan mendapati dirimu menanyakan hal yang sama kepada tiga pelapor berturut-turut. Saat itulah ia layak masuk, dan kamu tahu persis bagaimana menanyakannya dengan bahasa mereka.') },
       { id: 'kecuali', title: 'Kalau orangnya diam saja', body:
         p('Tidak semua orang menghela napas di depanmu. Ada yang mengisi semuanya sampai selesai karena sungkan, apalagi kalau kamu dianggap tamu atau atasan. Hati-hati dengan hasil yang terlalu mulus.',
-          'Tanyakan apakah ia akan mengisinya saat posyandu sedang ramai. Lalu perhatikan jeda sebelum jawabannya. Jeda itu bicara lebih jujur daripada kata “bisa kok”.') },
+          'Tanyakan apakah ia akan mengisinya saat posyandu sedang ramai. Lalu perhatikan jeda sebelum jawabannya. Jeda itu bicara lebih jujur daripada kata “bisa kok”.',
+          'Cara lain adalah menitipkan formulirnya selama satu hari kegiatan, lalu datang lagi tanpa bertanya. Lihat berapa laporan yang masuk, dan bandingkan dengan apa yang ia ceritakan sambil mengobrol. Selisih antara keduanya adalah masalah yang ia alami tetapi tidak sanggup ia tuliskan. Dari sana kamu tahu apakah versi tiga isianmu sudah cukup ringan, atau masih ada satu pertanyaan yang diam-diam membuat orang menunda.') },
     ],
   },
   {
@@ -105,7 +108,8 @@ export const points: Point[] = [
       { id: 'mengapa', title: 'Kenapa pembagian ini bekerja', body:
         p('Alasan pertama adalah ketelitian. Orang yang diminta menulis jam kejadian akan membulatkannya, atau menuliskan jam saat ia melapor. Mesin mencatatnya sampai detik. Untuk mencari satu baris di catatan server, selisih seperempat jam sangat terasa.',
           'Alasan kedua adalah tenaga. Perhatian seseorang yang sedang kesal itu terbatas. Kalau habis untuk mencari nomor versi di menu Tentang, tidak ada sisa untuk mengingat bahwa tadi ada orang lain yang memakai perangkatnya. Kamu menukar keterangan langka dengan keterangan yang sebenarnya gratis.',
-          'Alasan ketiga adalah rasa hormat. Formulir yang menanyakan hal yang sudah jelas ia ketahui memberi pesan bahwa waktunya tidak dihitung.') },
+          'Alasan ketiga adalah rasa hormat. Formulir yang menanyakan hal yang sudah jelas ia ketahui memberi pesan bahwa waktunya tidak dihitung.',
+          'Ketiganya saling menguatkan. Isian yang diisi mesin menjadi lebih akurat, dan orang yang tidak dibebani menjawab sisanya dengan lebih sungguh-sungguh.') },
       { id: 'peta', title: 'Empat jenis keterangan', body:
         p('Tidak semua isian jatuh rapi ke dua kubu. Peta berikut membantu saat kamu ragu, dengan contoh aplikasi sewa sepeda.') +
         quad('Siapa yang tahu?', 'Kotak yang disorot layak ditanyakan kepada orang. Tiga lainnya punya jalan yang lebih baik.',
@@ -127,7 +131,8 @@ export const points: Point[] = [
           'Kadang kamu juga sengaja meminta orang mengetik ulang sesuatu yang sudah diketahui sistem, misalnya nama proyek sebelum menghapusnya. Di sana, rasa repot itu disengaja sebagai rem. Laporan bug tidak membutuhkan rem seperti itu.') },
       { id: 'pakai', title: 'Pertanyaan untuk setiap isian', body:
         p('Prinsip ini berguna di luar laporan bug. Coba baca formulir pendaftaran atau pengajuan cuti di aplikasimu, dan untuk tiap isian tanyakan dua hal: apakah sistem sudah tahu jawabannya, dan apakah orang ini memang yang paling tahu?',
-          'Isian yang gagal di pertanyaan pertama bisa diisi otomatis. Isian yang gagal di pertanyaan kedua perlu dikirim ke orang lain. Yang tersisa biasanya jauh lebih pendek, dan justru di situlah jawaban yang layak dibaca pelan-pelan.') },
+          'Isian yang gagal di pertanyaan pertama bisa diisi otomatis. Isian yang gagal di pertanyaan kedua perlu dikirim ke orang lain. Yang tersisa biasanya jauh lebih pendek, dan justru di situlah jawaban yang layak dibaca pelan-pelan.',
+          'Garis ini juga akan bergeser. Hari ini aplikasi sewa sepeda belum tahu bahwa rantai lepas. Kalau suatu saat ada pemeriksaan berkala yang dicatat petugas bengkel, sebagian jawabannya sudah tersedia sebelum pelapor membuka formulir. Tinjau ulang pembagiannya setiap kali sistemmu belajar mengetahui hal baru.') },
     ],
   },
   {
@@ -139,7 +144,8 @@ export const points: Point[] = [
     sections: [
       { id: 'masuk-akal', title: 'Kenapa bintang merah terasa aman', body:
         p('Kamu pernah menerima laporan bolong dan harus mengejar orangnya. Rasanya wajar kalau kemudian semua isian diberi bintang merah. Secara teknis, hasilnya pun langsung tampak: kolom kosong di basis data menghilang.',
-          'Yang membuat keyakinan ini bertahan adalah laporannya memang terlihat lengkap. Persentase isian penuh naik sampai seratus. Angka itu mengukur apakah kotaknya berisi, dan diam soal apakah isinya benar.') },
+          'Yang membuat keyakinan ini bertahan adalah laporannya memang terlihat lengkap. Persentase isian penuh naik sampai seratus. Angka itu mengukur apakah kotaknya berisi, dan diam soal apakah isinya benar.',
+          'Ada pula rasa adil yang ikut bermain. Kamu akan bekerja keras memperbaiki masalahnya, jadi sudah sepantasnya pelapor meluangkan dua menit untuk mengisi semuanya. Perasaan itu bisa dimengerti. Sayangnya, formulir tidak bisa menagih kesungguhan. Ia hanya bisa menagih karakter di dalam kotak.') },
       { id: 'lolos', title: 'Orang selalu menemukan jalan lewat', body:
         p('Coba berdiri di posisi petugas gudang yang pemindai barangnya macet. Truk menunggu di pintu muat. Formulir menolak dikirim sebelum isian “langkah untuk mengulang” diisi. Ia punya beberapa pilihan, dan jujur adalah yang paling mahal.') +
         table(['Yang ia lakukan', 'Yang kamu terima'],
@@ -170,7 +176,8 @@ export const points: Point[] = [
       { id: 'uji', title: 'Periksa formulirmu dari datanya', body:
         p('Kamu tidak perlu berdebat soal selera. Ambil beberapa puluh laporan terakhir dan baca kolom yang wajib. Hitung berapa yang berisi tanda baca saja, kata yang terlalu pendek, atau pilihan pertama dari daftar.',
           'Kalau sebuah kolom wajib banyak berisi titik, kolom itu sudah menjadi opsional sejak lama. Orang-orang memutuskannya tanpa memberitahumu. Mengubahnya di formulir hanya mengakui kenyataan, dan sebagai gantinya kamu mendapat ruang kosong yang jujur.',
-          'Beri waktu beberapa minggu, lalu baca lagi. Cari dua hal: apakah laporan yang masuk bertambah, dan apakah kalimat-kalimatnya mulai terdengar seperti orang bercerita.') },
+          'Beri waktu beberapa minggu, lalu baca lagi. Cari dua hal: apakah laporan yang masuk bertambah, dan apakah kalimat-kalimatnya mulai terdengar seperti orang bercerita.',
+          'Kalau atasanmu khawatir datanya menjadi bolong, tunjukkan beberapa isian lama yang berisi titik di samping satu laporan pendek yang jujur. Tanyakan mana yang lebih membantu kalau truk berikutnya datang sore ini. Perbandingan nyata seperti itu lebih cepat meyakinkan daripada perdebatan tentang prinsip.') },
     ],
   },
   {
@@ -187,7 +194,8 @@ export const points: Point[] = [
           ['Nomor tujuan tidak ditemukan', 'Tetap di rekening', 'Periksa nomornya'],
           ['Bank tujuan sedang pemeliharaan', 'Tetap di rekening', 'Coba lagi nanti'],
           ['Jawaban server tidak kunjung datang', 'Belum diketahui', 'Tunggu, periksa riwayat']) +
-        p('Baris keempat berbeda dari yang lain. Untuk tiga yang pertama, server menolak dengan jelas. Untuk yang terakhir, kamu sendiri tidak tahu hasilnya. Satu pesan tidak mungkin jujur untuk keempatnya.') },
+        p('Baris keempat berbeda dari yang lain. Untuk tiga yang pertama, server menolak dengan jelas. Untuk yang terakhir, kamu sendiri tidak tahu hasilnya. Satu pesan tidak mungkin jujur untuk keempatnya.',
+          'Kalau server belum membedakan alasannya, selesaikan itu lebih dulu. Mintalah kode penolakan yang tetap untuk tiap kejadian, dan biarkan aplikasi yang memilih kalimatnya.') },
       { id: 'tiga', title: 'Langkah 2: tulis tiga bagian', body:
         p('Mulai dari kejadian yang jelas, misalnya nomor tujuan tidak ditemukan. Jawab tiga hal secara berurutan.') +
         anatomy('Pesan untuk nomor yang tidak ditemukan', 'Bagian kedua paling sering dilupakan, padahal itulah yang membuat orang tenang.',
@@ -240,7 +248,8 @@ export const points: Point[] = [
           ['Memeriksa apakah uang atau datamu aman', 'Keadaan datanya tidak disebut'],
           ['Menyalahkan diri sendiri', 'Nadanya menuduh, atau terlalu kabur'],
           ['Pindah ke aplikasi lain', 'Tidak ada jalan keluar yang terlihat']) +
-        p('Beri tanda pada baris yang paling sering kamu alami. Itu kekesalan yang kamu kenal dari dalam, jadi kamu akan peka terhadapnya saat menulis.') },
+        p('Beri tanda pada baris yang paling sering kamu alami. Itu kekesalan yang kamu kenal dari dalam, jadi kamu akan peka terhadapnya saat menulis.',
+          'Perhatikan pula seberapa cepat kamu bertindak. Pesan yang buruk biasanya menyisakan jeda: kamu membaca ulang, menggulir ke atas, atau bertanya kepada orang di sebelah. Pesan yang baik nyaris tidak memberi jeda, sehingga kamu lupa pernah membacanya.') },
       { id: 'cermin', title: 'Sekarang baca tulisanmu sendiri', body:
         p('Bagian ini agak tidak nyaman. Buka aplikasi yang kamu kerjakan dan kumpulkan lima pesan gagal yang pernah kamu tulis atau setujui. Bacalah seolah kamu sedang berdiri di peron dan keretanya berangkat sebentar lagi.') +
         ul(b('Apakah pesannya mirip dengan kolom kananmu?') + ' Kalau ya, kamu tidak sendirian. Kita menulis pesan error saat sudah lelah, sebagai baris terakhir sebelum fiturnya jadi. Penyebabnya lebih sering soal waktu daripada kemampuan.',

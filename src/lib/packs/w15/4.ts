@@ -18,7 +18,8 @@ export const points: Point[] = [
           { who: 'Petugas', text: 'Tombol Kembalikan. Muncul tulisan Error. Memang cuma itu.' },
           { who: 'Kamu', text: 'Ada yang berbeda dari biasanya sebelum itu?', me: true },
           { who: 'Petugas', text: 'Hmm. Oh, bukunya tadi pagi sempat masuk kotak pengembalian di depan.' }) +
-        p('Kalimat terakhir membuka semuanya. Rekannya sudah memproses isi kotak itu dari komputer lain. Buku tersebut sudah kembali, sementara daftar di layar petugas belum dimuat ulang. Server menolak pengembalian kedua, dan penolakannya benar.') },
+        p('Kalimat terakhir membuka semuanya. Rekannya sudah memproses isi kotak itu dari komputer lain. Buku tersebut sudah kembali, sementara daftar di layar petugas belum dimuat ulang. Server menolak pengembalian kedua, dan penolakannya benar.',
+          'Lihat apa yang tidak terjadi dalam percakapan itu. Tidak ada istilah teknis, tidak ada tuduhan, dan tidak ada permintaan mengulang dari awal. Petugas hanya menceritakan paginya, sementara kamu memungut bagian yang bisa dicocokkan dengan sistem.') },
       { id: 'peran', title: 'Tiap pertanyaan mencari hal yang berbeda', body:
         p('Ketiganya terdengar seperti obrolan biasa. Kalau diperhatikan, masing-masing mengisi satu bagian yang kamu butuhkan untuk mencari penyebab.') +
         table(['Pertanyaan', 'Yang kamu dapat', 'Gunanya'],
@@ -34,7 +35,8 @@ export const points: Point[] = [
         p('Cerita manusia belum menjadi bukti. Ia menjadi alat pencari. Dengan perkiraan jam, nama cabang, dan aksi yang ditekan, kamu bisa membuka catatan server dan mencari satu permintaan yang cocok.') +
         fig('Cerita menuntun, catatan memastikan', 'Kotak yang disorot berasal dari manusia. Sisanya bisa kamu periksa sendiri.',
           row(node('Cerita', 'Kembalikan buku, sekitar pukul 9', true), arr(), node('Catatan server', 'Satu permintaan ditolak'), arr(), node('Alasan', 'Buku sudah kembali'), arr(), node('Kode layar', 'Alasan dibuang, tampil “Error”'))) +
-        p('Kalau cerita dan catatan bertentangan, jangan buru-buru memenangkan salah satunya. Pelapor bisa keliru soal jam. Catatanmu juga bisa bolong, misalnya karena permintaannya tidak pernah sampai ke server. Pertentangan itu sendiri adalah petunjuk.') },
+        p('Kalau cerita dan catatan bertentangan, jangan buru-buru memenangkan salah satunya. Pelapor bisa keliru soal jam. Catatanmu juga bisa bolong, misalnya karena permintaannya tidak pernah sampai ke server. Pertentangan itu sendiri adalah petunjuk.',
+          'Catat hasil pencocokan itu di samping ceritanya, lengkap dengan jam yang benar menurut server. Kalau besok ada perpustakaan lain yang mengalami hal serupa, kamu tinggal membandingkan dua kejadian. Dua cerita dengan alasan penolakan yang sama jauh lebih meyakinkan daripada satu, dan pola semacam itu sulit terlihat bila keterangannya hanya tinggal di ingatanmu.') },
       { id: 'batas', title: 'Kapan tiga pertanyaan tidak cukup', body:
         p('Masalah yang muncul sesekali kadang butuh beberapa cerita sebelum polanya terlihat. Satu orang ingat jaringannya lambat, orang lain ingat baru berganti giliran jaga. Kumpulkan jawabannya berdampingan, lalu cari yang sama.',
           'Ada pula kerusakan yang memang tidak terlihat dari depan layar, seperti angka laporan yang meleset sejak beberapa hari lalu. Pelapor hanya bisa mengatakan kapan ia menyadarinya. Untuk kasus semacam ini, penelusuran data lebih berguna daripada wawancara panjang.',
@@ -51,7 +53,8 @@ export const points: Point[] = [
       { id: 'momen', title: 'Diam sebentar di depan kode', body:
         p('Sejak pagi kamu menunggu keterangan yang lebih panjang dari loket di terminal. Kamu sudah sempat mengeluh kepada rekan sebelah. Lalu kamu mencari teks itu di dalam kode aplikasi tiket, dan menemukan bagian yang kira-kira berbunyi begini:') +
         pre('try {\n  await cetakTiket(kursi);\n} catch (e) {\n  tampilkanPesan("Error");\n}') +
-        p('Apa pun yang terjadi di dalam sana, layar hanya punya satu kata untuk diucapkan. Kursi sudah terjual, jadwal dibatalkan, jaringan putus, printer tidak terhubung: semuanya keluar sebagai lima huruf yang sama. Penjaga loket meneruskan seluruh informasi yang ia terima.') },
+        p('Apa pun yang terjadi di dalam sana, layar hanya punya satu kata untuk diucapkan. Kursi sudah terjual, jadwal dibatalkan, jaringan putus, printer tidak terhubung: semuanya keluar sebagai lima huruf yang sama. Penjaga loket meneruskan seluruh informasi yang ia terima.',
+          'Ingat lagi pesan-pesanmu sejak pagi. “Error yang bagaimana, Pak?” “Tulisannya apa persisnya?” Ia sudah menjawab dua kali dengan benar. Dari tempat duduknya, kamulah yang tampak tidak menyimak, dan calon penumpang di depannya ikut menunggu.') },
       { id: 'terjadi', title: 'Yang sebenarnya hilang, dan di mana', body:
         p('Keterangan yang kamu cari sebenarnya pernah ada. Server tahu bahwa kursi 7 sudah dijual dari loket sebelah. Ia bahkan mengirimkan alasannya. Alasan itu tiba di aplikasi, masuk ke variabel ' + c('e') + ', lalu tidak pernah dipakai.') +
         story('Perjalanan sebuah alasan', 'Informasinya tidak hilang di tangan pelapor. Ia hilang satu langkah sebelumnya.',
@@ -78,7 +81,9 @@ export const points: Point[] = [
         quote('“Tiket belum tercetak. Coba lagi, atau sebutkan kode K7-204 kepada tim aplikasi.”') +
         p('Kode rujukan memberi pelapor sesuatu yang konkret untuk disebut. Hindari menampilkan pesan mentah dari server apa adanya. Isinya bisa berupa istilah basis data yang menakutkan, atau rincian sistem yang tidak pantas dilihat orang di depan loket.') },
       { id: 'kecuali', title: 'Kalau ternyata layarnya sudah jelas', body:
-        p('Kadang pemeriksaanmu menunjukkan sebaliknya. Pesannya lengkap, dan pelapor memang hanya menulis ringkasannya karena terburu-buru. Tidak masalah. Kamu tetap mendapat hal berharga: kepastian bahwa pesan itu terlalu panjang untuk diingat, atau terlalu cepat hilang untuk dibaca. Dua-duanya bisa kamu perbaiki dari sisi layar, tanpa meminta penjaga loket berubah.') },
+        p('Kadang pemeriksaanmu menunjukkan sebaliknya. Pesannya lengkap, dan pelapor memang hanya menulis ringkasannya karena terburu-buru. Tidak masalah. Kamu tetap mendapat hal berharga: kepastian bahwa pesan itu terlalu panjang untuk diingat, atau terlalu cepat hilang untuk dibaca. Dua-duanya bisa kamu perbaiki dari sisi layar, tanpa meminta penjaga loket berubah.',
+          'Setelah urusan loketnya selesai, luangkan beberapa menit untuk mencari teks “Error” di seluruh kode. Jumlah tempat yang muncul adalah gambaran kasar dari banyaknya laporan kabur yang masih akan datang. Tandai yang berada di jalur penjualan tiket sebagai yang pertama dirapikan, karena di sanalah orang melapor sambil dikejar antrean.',
+          'Kalau rekan yang tadi mendengarmu mengeluh masih duduk di sebelah, ceritakan juga temuannya. Keluhan yang sudah telanjur diucapkan layak dibetulkan dengan suara yang sama jelasnya, supaya penjaga loket itu tidak dikenal sebagai pelapor yang asal.') },
     ],
   },
   {
@@ -102,7 +107,8 @@ export const points: Point[] = [
         p('Perhatikan baris terakhir. Laporan itu sudah menyebut keadaan data dan pertentangannya dengan kenyataan. Kamu hampir tidak perlu bertanya lagi.') },
       { id: 'dua-hasil', title: 'Pesan yang jelas punya dua hasil baik', body:
         p('Hasil pertama tampak di baris ketiga: laporannya tidak pernah ada, karena orangnya bisa menyelesaikan sendiri. Hasil kedua muncul saat masalahnya memang perlu bantuan. Laporannya datang membawa petunjuk.',
-          'Ini juga memberi cara membaca tumpukan laporan yang masuk. Kalau separuhnya berisi kalimat yang sama persis, periksa apakah kalimat itu menutupi beberapa kejadian berbeda. Pesan yang terlalu umum menggabungkan masalah yang seharusnya terpisah, sehingga kamu mengira sedang mengejar satu bug, padahal ada empat.') },
+          'Ini juga memberi cara membaca tumpukan laporan yang masuk. Kalau separuhnya berisi kalimat yang sama persis, periksa apakah kalimat itu menutupi beberapa kejadian berbeda. Pesan yang terlalu umum menggabungkan masalah yang seharusnya terpisah, sehingga kamu mengira sedang mengejar satu bug, padahal ada empat.',
+          'Coba pula arah sebaliknya. Ketika sebuah pesan baru saja kamu perjelas, bandingkan laporan sebelum dan sesudahnya. Kata-kata pengguna akan bergeser mengikuti kalimat barumu, dan pergeseran itu memberi tahu bagian mana yang benar-benar dibaca orang.') },
       { id: 'domain-lain', title: 'Lampu di dasbor mobil', body:
         p('Hal serupa terjadi di kendaraan. Satu lampu mesin yang menyala kuning membuat pemilik mobil berkata, “Lampunya nyala.” Ia tidak bisa berkata lebih banyak, karena lampu itu mewakili sangat banyak kemungkinan. Bandingkan dengan indikator tekanan ban yang menunjukkan ban kiri belakang. Pemilik mobil yang sama kini datang dan berkata, “Ban kiri belakang kurang angin.”',
           'Pabrik mobil punya jawaban untuk lampu yang umum itu: ada kode yang bisa dibaca dengan alat di bengkel. Aplikasi bisa meniru susunan tersebut. Kalimat sederhana untuk pengguna, kode rujukan untuk dicatat, dan rincian teknis yang tersimpan di server.') +
@@ -115,7 +121,8 @@ export const points: Point[] = [
           'Ada juga keterangan yang memang tidak boleh terlalu terbuka. Halaman masuk sebaiknya menulis “Email atau kata sandi salah” tanpa menunjuk yang mana, karena jawaban rinci membantu orang yang sedang menebak akun milik orang lain. Kejelasan di sini berarti memberi langkah berikutnya, seperti tautan atur ulang kata sandi.',
           'Terakhir, jangan mengarang kepastian. Kalau aplikasi tidak tahu penyebabnya, tulislah bahwa penyebabnya belum diketahui. Pesan yang terdengar yakin tetapi keliru akan dikutip juga, lalu mengirimmu mencari di tempat yang salah.') },
       { id: 'pakai', title: 'Satu kebiasaan untuk memakainya', body:
-        p('Sebelum menyimpan sebuah pesan error, bacalah keras-keras seolah kamu petugas yang mendengarnya lewat radio. Kalau kamu harus bertanya “error yang mana?”, kalimatnya belum selesai. Perbaikan paling murah untuk laporan bulan depan ada di baris yang sedang kamu ketik sekarang.') },
+        p('Sebelum menyimpan sebuah pesan error, bacalah keras-keras seolah kamu petugas yang mendengarnya lewat radio. Kalau kamu harus bertanya “error yang mana?”, kalimatnya belum selesai. Perbaikan paling murah untuk laporan bulan depan ada di baris yang sedang kamu ketik sekarang.',
+          'Ujian radio ini bekerja karena menghapus semua bantuan yang biasanya kamu punya: tangkapan layar, catatan server, dan pengetahuanmu tentang kode. Yang tersisa hanya kalimatnya, persis seperti yang akan dibawa pengemudi kepada petugas parkir.') },
     ],
   },
   {
@@ -127,7 +134,8 @@ export const points: Point[] = [
     sections: [
       { id: 'masuk-akal', title: 'Kenapa pertanyaan ini terasa wajar', body:
         p('Kamu butuh penyebab. Orang yang mengalami kejadiannya ada di ujung telepon. Menanyakan penyebab kepada saksi terdekat rasanya efisien, dan dalam percakapan sehari-hari memang begitulah kita bicara. Gelas pecah, kita bertanya “kok bisa?”',
-          'Untuk gelas, pertanyaan itu berhasil karena sebabnya terlihat oleh mata. Untuk aplikasi stok toko bangunan, sebabnya berada di balik layar. Penjaga gudang melihat jumlah semen berubah menjadi nol. Ia tidak melihat dua proses yang menulis angka pada saat bersamaan.') },
+          'Untuk gelas, pertanyaan itu berhasil karena sebabnya terlihat oleh mata. Untuk aplikasi stok toko bangunan, sebabnya berada di balik layar. Penjaga gudang melihat jumlah semen berubah menjadi nol. Ia tidak melihat dua proses yang menulis angka pada saat bersamaan.',
+          'Ada juga harapan yang lebih manusiawi. Kalau pelapor menyebut sebabnya, pekerjaanmu terasa sudah setengah jalan. Kamu tidak perlu memulai dari halaman kosong. Karena itulah jawaban yang terdengar yakin begitu menggoda untuk langsung dipercaya, terutama pada hari ketika tiga pekerjaan lain sedang menunggumu.') },
       { id: 'harga', title: 'Harga sebuah tebakan', body:
         p('Orang yang ditanya “kenapa” merasa wajib menjawab, karena diam terasa tidak sopan. Maka ia menyusun sebab dari bahan yang ia punya: sinyal, server, hujan, pembaruan ponsel. Jawabannya tulus. Masalahnya ada pada apa yang terjadi di kepalamu setelah itu.') +
         story('Satu tebakan, setengah hari', 'Contoh alur. Tebakannya masuk akal, dan di situlah bahayanya.',
@@ -151,7 +159,8 @@ export const points: Point[] = [
           { who: 'Gudang', text: 'Kayaknya servernya penuh.' },
           { who: 'Kamu', text: 'Bisa jadi, nanti saya cek. Apa yang Bapak lihat sampai mengira begitu?', me: true },
           { who: 'Gudang', text: 'Setelah ganti satuan, layarnya lama sekali. Terus stoknya nol.' }) +
-        p('Sekarang kamu punya aksi, gejala, dan urutannya. Catat tebakannya juga, di tempat terpisah dengan label “dugaan pelapor”. Kadang ia benar, dan kamu tidak ingin membuangnya.') },
+        p('Sekarang kamu punya aksi, gejala, dan urutannya. Catat tebakannya juga, di tempat terpisah dengan label “dugaan pelapor”. Kadang ia benar, dan kamu tidak ingin membuangnya.',
+          'Beri juga batas waktu untuk dugaan mana pun, termasuk dugaanmu sendiri. Misalnya, kamu memeriksa soal kapasitas server selama lima belas menit. Kalau tidak ada bukti yang langsung berhubungan dengan stok semen, kembali ke ceritanya dan ajukan satu pertanyaan lagi. Batas ini mencegah sebuah kalimat sopan di telepon menghabiskan setengah harimu.') },
       { id: 'benar', title: 'Kapan “kenapa” boleh ditanyakan', body:
         p('Ada pelapor yang memang bisa menjawab. Rekan sesama programmer, admin sistem, atau pengguna yang sudah menguji beberapa kemungkinan sering datang dengan dugaan yang beralasan. Kepada mereka, “menurutmu kenapa?” adalah pertanyaan bagus. Lanjutkan dengan “apa yang sudah kamu coba untuk memastikannya?”',
           '“Kenapa” juga berguna untuk memahami keputusan orang. “Kenapa Bapak mengganti satuannya?” bisa menyingkap bahwa pemasok mengirim semen dengan kemasan baru. Itu alasan kerja, dan hanya dia yang tahu. Sampaikan dengan nada ingin mengerti, misalnya “apa yang membuat satuannya perlu diganti?”',
@@ -168,7 +177,8 @@ export const points: Point[] = [
       { id: 'siapkan', title: 'Langkah 1: siapkan kertas dan waktu', body:
         p('Tulis kartu kecil berikut dan tempel di pinggir monitor. Kamu akan membutuhkannya justru ketika sedang panik, saat kepala lebih suka melompat ke dugaan.') +
         pre('1. Tadi sedang mau mengerjakan apa?\n2. Yang terakhir ditekan apa,\n   lalu apa yang muncul?\n3. Ada yang berbeda dari biasanya\n   sebelum itu?  (tunggu)') +
-        p('Lalu pilih waktunya. Guru itu harus masuk kelas, jadi kirim pesan yang menghormati jamnya: “Sudah saya terima, Bu. Boleh saya telepon sebentar saat istirahat, sekitar lima menit? Untuk sekarang absennya dicatat di kertas dulu, nanti kita masukkan bersama.”') },
+        p('Lalu pilih waktunya. Guru itu harus masuk kelas, jadi kirim pesan yang menghormati jamnya: “Sudah saya terima, Bu. Boleh saya telepon sebentar saat istirahat, sekitar lima menit? Untuk sekarang absennya dicatat di kertas dulu, nanti kita masukkan bersama.”',
+          'Pesan itu melakukan dua hal sekaligus. Guru tersebut tahu bahwa keluhannya sampai, dan data hari itu tidak hilang selama kamu mencari penyebabnya. Selagi menunggu jam istirahat, buka halaman absensi yang ia pakai supaya kamu bisa membayangkan layarnya saat ia bercerita.') },
       { id: 'tanya', title: 'Langkah 2: ajukan berurutan, catat kata aslinya', body:
         p('Saat menelepon, tulis jawaban dengan kata yang ia pakai. Jangan menerjemahkannya ke istilah teknis selagi mendengarkan. Terjemahan yang terlalu dini membuatmu kehilangan rincian.') +
         table(['Pertanyaan', 'Jawaban guru, apa adanya'],
@@ -190,7 +200,8 @@ export const points: Point[] = [
         p('Barulah sekarang giliran kepalamu bekerja. Tulis satu dugaan beserta cara membantahnya:') +
         quote('Dugaan: absensi disimpan atas nama guru yang mengisi, sedangkan halaman kelas hanya membaca absensi milik guru yang terjadwal.',
           'Cara menguji: simpan absensi 8B dengan akun guru pengganti di server uji, lalu buka dengan akun guru terjadwal. Kalau hadirnya tetap tampil, dugaan ini gugur.') +
-        p('Dugaan yang punya cara gugur mencegahmu mempertahankannya terlalu lama. Kalau meleset, kamu masih memegang cerita yang utuh dan bisa menyusun dugaan kedua tanpa menelepon lagi.') },
+        p('Dugaan yang punya cara gugur mencegahmu mempertahankannya terlalu lama. Kalau meleset, kamu masih memegang cerita yang utuh dan bisa menyusun dugaan kedua tanpa menelepon lagi.',
+          'Anggaplah dugaan ini lolos dalam pengujian: hadirnya memang hilang saat dibuka dari akun guru terjadwal. Kamu kini tahu bahwa datanya aman dan hanya tidak ditampilkan. Kabar itu layak disampaikan lebih dulu daripada rencana perbaikannya, karena hal yang paling dicemaskan guru adalah harus mengabsen ulang satu kelas.') },
       { id: 'periksa', title: 'Periksa sebelum menutup catatan', body:
         checks('Percakapanku sudah cukup kalau…',
           'Aku bisa menyebut tujuan pelapor tanpa menyebut nama tombol.',
@@ -212,7 +223,8 @@ export const points: Point[] = [
     sections: [
       { id: 'ingat', title: 'Pilih satu kasus, lalu mundur', body:
         p('Ambil satu bug yang pernah membuatmu buntu, kemudian terbuka secara tiba-tiba. Jangan pilih yang paling hebat. Pilih yang paling kamu ingat percakapannya.',
-          'Tulis tiga hal di kertas: apa yang kamu yakini sebelum pertanyaan itu, bunyi pertanyaannya sedekat mungkin, dan apa yang berubah sesudahnya. Kalau kamu lupa siapa yang bertanya, itu pun menarik. Sering kali orangnya adalah rekan yang tidak tahu apa-apa tentang kasusnya.') +
+          'Tulis tiga hal di kertas: apa yang kamu yakini sebelum pertanyaan itu, bunyi pertanyaannya sedekat mungkin, dan apa yang berubah sesudahnya. Kalau kamu lupa siapa yang bertanya, itu pun menarik. Sering kali orangnya adalah rekan yang tidak tahu apa-apa tentang kasusnya.',
+          'Beri jarak sejenak antara menulis dan menilai. Kasus yang sudah selesai terasa sederhana jika dilihat dari ujungnya, dan kamu mudah tergoda berkata “ya jelas saja”. Pada hari itu, tentu tidak jelas. Justru rasa buntu itulah yang membuat pertanyaannya bernilai.') +
         fig('Tiga catatan untuk satu kasus', 'Yang di tengah biasanya hilang dari ingatan. Tulislah lebih dulu.',
           row(node('Keyakinan awal', '“Pasti dari pembaruan”'), arr(), node('Pertanyaannya', '“Kamar mana saja yang kena?”', true), arr(), node('Yang berubah', 'Hanya kamar yang pernah dipindah'))) },
       { id: 'jenis', title: 'Pertanyaanmu termasuk jenis yang mana?', body:
@@ -241,7 +253,8 @@ export const points: Point[] = [
       { id: 'langkah', title: 'Satu langkah: buat laci pertanyaan', body:
         p('Buka catatan baru dan tulis pertanyaan tadi di baris pertama. Tambahkan situasinya dalam satu kalimat, supaya kelak kamu tahu kapan memakainya. Contoh: “Kamar mana yang baik-baik saja? Dipakai saat hanya sebagian data yang rusak.”',
           'Setiap kali sebuah kasus terbuka, tambahkan satu baris. Jangan mengejar jumlah. Lima atau enam pertanyaan yang lahir dari kasus nyata di tempat kerjamu lebih berguna daripada daftar panjang hasil menyalin, karena pertanyaan itu sudah tahu bentuk masalah yang sering kamu temui.',
-          'Laci ini paling terasa gunanya ketika kamu membukanya sebelum buntu. Saat laporan baru datang dan kamu merasa sudah tahu jawabannya, ambil satu pertanyaan secara acak dan ajukan. Kalau dugaanmu memang benar, kamu hanya kehilangan semenit. Kalau keliru, kamu baru saja menghemat sore harimu.') },
+          'Laci ini paling terasa gunanya ketika kamu membukanya sebelum buntu. Saat laporan baru datang dan kamu merasa sudah tahu jawabannya, ambil satu pertanyaan secara acak dan ajukan. Kalau dugaanmu memang benar, kamu hanya kehilangan semenit. Kalau keliru, kamu baru saja menghemat sore harimu.',
+          'Kalau kamu bekerja bersama tim, bacakan satu isi lacimu saat makan siang dan minta satu dari mereka. Orang yang mengurus basis data menyimpan pertanyaan yang berbeda dari orang yang setiap hari berbicara dengan resepsionis, dan keduanya jarang saling mendengar.') },
     ],
   },
 ];
