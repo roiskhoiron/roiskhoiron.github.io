@@ -34,6 +34,11 @@ export const points: Point[] = [
       { id: 'sebelum', title: 'Persiapan sebelum masuk kolom', body:
         p('Supaya kartu tidak bolak-balik, beri syarat masuk. Aplikasi dicoba di perangkat yang belum pernah mengenalnya, setiap fitur di halaman toko ditemukan tanpa bantuan, dan akun uji siap untuk fitur yang butuh lebih dari satu orang.',
           'Bagian aturan yang menyangkut fitur itu juga dibaca ulang dari sumber resminya. Pedoman toko berubah, dan pengetahuan dari rilis lalu bisa sudah kedaluwarsa.') },
+      { id: 'pantau', title: 'Apa yang dilakukan selama kartu berada di sana', body:
+        p('Kolom Ditinjau mudah berubah menjadi laci: kartu masuk, lalu dilupakan sampai ada yang bertanya. Beri ia pekerjaan kecil.',
+          'Tunjuk satu orang yang menerima email dari toko dan membukanya setiap pagi. Pastikan alamat email itu bukan milik rekan yang sedang cuti. Pertanyaan peninjau yang mengendap dua hari di kotak masuk yang salah adalah penundaan yang sepenuhnya buatan sendiri.',
+          'Sementara itu, siapkan hal yang akan dibutuhkan setelah diterima: teks pengumuman, jawaban untuk pertanyaan peserta, dan pemeriksaan bahwa server sanggup melayani pendaftaran. Untuk acara lari, siapkan pula formulir cadangan yang bisa dibuka panitia kalau tanggal 1 datang lebih dulu daripada kabar baik.',
+          'Dengan begitu, ketika kartunya akhirnya bergeser, yang tersisa hanya menekan satu tombol dan mengirim satu pesan.') },
       { id: 'tak-perlu', title: 'Kalau tidak ada yang menunggu', body:
         p('Aplikasi web yang kamu pasang sendiri tidak punya kolom ini. Begitu juga alat internal yang dibagikan langsung ke rekan kantor, selama tidak lewat pihak ketiga. Menambahkannya hanya akan membuat papan penuh hiasan.',
           'Kalau aplikasimu lewat toko tetapi tanggalnya bebas, kolomnya tetap boleh ada, hanya suasananya berbeda. Penolakan berarti memperbaiki dan mengirim lagi. Tidak ada spanduk yang harus ditutup kertas.',
@@ -71,6 +76,12 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Kapan surat itu paling lambat dicetak? Kalau tanggal 20 belum diterima, suratnya pakai cara pesan yang lama dulu.', me: true }) +
         p('Pertanyaan balik itu membalik keadaan. Sekarang kalian membahas tanggal 20, yaitu batas yang nyata, dan apa yang terjadi kalau batas itu lewat. Penanya mendapat sesuatu yang bisa ditulis: “Tanggal 20, putuskan pakai surat versi mana.”') +
         ol('Sebut tanggal yang kamu pegang: kapan mengirim.', 'Sebut yang tidak kamu pegang, dengan nama pemegangnya.', 'Tanyakan keputusan apa yang bergantung pada tanggal itu.', 'Sepakati satu tanggal putusan beserta rencana cadangannya.', 'Tulis keempatnya di papan, tepat di bawah kolom baru.') },
+      { id: 'catat', title: 'Lima menit setelah pertemuan bubar', body:
+        p('Percakapan yang baik di depan papan bisa luntur dalam perjalanan pulang. Pengurus koperasi mengingat “Rabu”, dan lupa bahwa itu hari pengiriman. Besoknya wali murid sudah mendengar bahwa aplikasi terbit hari Rabu.',
+          'Kirim satu pesan pendek selagi semuanya masih segar:') +
+        quote('Ringkasan tadi: hari Rabu kami mengirim aplikasinya untuk diperiksa toko. Belum terbit. Tanggal 20 kita putuskan surat memakai cara pesan yang baru atau yang lama. Aku yang menghubungi lebih dulu.') +
+        p('Dua kata di tengah, “belum terbit”, terasa mengulang. Biarkan. Justru bagian itulah yang paling sering salah didengar.',
+          'Kalimat terakhir juga punya tugas. Ia memindahkan kewajiban bertanya dari pengurus kepadamu. Orang yang tahu akan dikabari tidak perlu mengejar, dan kamu tidak perlu menjawab pertanyaan yang sama empat kali.') },
       { id: 'desak', title: 'Kalau mereka tetap meminta angka', body:
         p('Kadang penanya memang wajib mengisi kolom tanggal. Berikan rentang dengan syaratnya: “Kalau lancar, bisa pekan ini. Kalau ada satu kali perbaikan, pekan depan. Tolong tulis yang kedua.” Kalimat terakhir penting, karena orang cenderung mengingat ujung yang lebih enak.',
           'Halaman resmi toko kadang memberi gambaran lama peninjauan yang umum. Kamu boleh mengutipnya sebagai gambaran, lengkap dengan tanggal kamu membacanya, dan tetap memisahkannya dari janji.',
@@ -106,6 +117,14 @@ export const points: Point[] = [
           { at: 'H-31', title: 'Selesai', text: 'Tanggal inilah yang kamu kejar.', mood: 'up' }) +
         p('Hasilnya sering mengejutkan. Tanggal “selesai” ternyata sebulan sebelum hari besar, jauh lebih awal daripada bayangan semua orang. Lebih baik terkejut di atas kertas.',
           'Kamu juga bisa mengirim versi yang lebih kecil lebih dulu. Aplikasi yang sudah lolos dengan fitur dasar memberi pegangan, sementara fitur tambahannya menyusul lewat pembaruan. Pembaruan tetap ditinjau, tetapi orang setidaknya sudah punya sesuatu yang bisa dipakai. Pastikan versi kecil itu benar-benar berguna, karena toko bisa menolak aplikasi yang belum lengkap.') },
+      { id: 'papan', title: 'Mengubah satu kata di papan pengumuman', body:
+        p('Pemisahan ini paling cepat terasa pada kalimat yang dibaca orang luar. Ambil pengumuman masjid tadi dan lihat apa yang terjadi kalau peristiwanya disebut.') +
+        vs('Pengumuman kurban', 'Peristiwanya kabur', 'Peristiwanya jelas',
+          ['Aplikasi kurban selesai Jumat', 'Pendaftaran lewat aplikasi belum dibuka'],
+          ['Segera hadir', 'Daftar dulu di meja panitia'],
+          ['Tunggu tanggal mainnya', 'Kami umumkan di sini begitu bisa diunduh']) +
+        p('Versi kanan terdengar kurang meriah. Ia memberi jamaah sesuatu yang bisa dilakukan hari ini, dan tidak meninggalkan tanggal yang harus ditarik kembali.',
+          'Di dalam tim, kamu masih boleh merayakan selesainya pekerjaan. Itu pencapaian nyata dan pantas dihargai. Cukup jaga supaya perayaannya tidak bocor keluar sebagai janji.') },
       { id: 'lain', title: 'Gerbang serupa di bidang lain', body:
         p('Penerbit buku mengenalnya sebagai jarak antara naskah rampung dan buku di rak. Pemilik katering mengenalnya saat dapur siap tetapi izin belum keluar. Orang yang mengurus paspor tidak memesan tiket pada hari berkasnya diserahkan, setidaknya yang pernah kapok.',
           'Polanya selalu sama. Ada karya yang jadi, ada pihak lain yang berwenang, dan ada orang ketiga yang rencananya bergantung pada keduanya. Orang ketiga itulah yang paling perlu tahu peristiwa mana yang sedang kamu bicarakan.') },
@@ -152,6 +171,10 @@ export const points: Point[] = [
           ['Fitur baru semuanya', 'Fitur berisiko dikirim lebih awal']) +
         p('Kalau aplikasinya sudah terbit, kirim bagian yang paling mungkin dipertanyakan lebih awal, misalnya pembayaran atau izin baru. Jangan menumpuk semuanya di kiriman terakhir sebelum hari ramai.',
           'Buat pula catatan kecil: tanggal kirim, tanggal keputusan, isi perubahan, dan pertanyaan yang muncul. Setelah beberapa kiriman, kamu punya rentang milikmu sendiri. Pakai ujung terburuknya untuk janji, dan nikmati ujung terbaiknya sebagai kejutan.') },
+      { id: 'jawab', title: 'Menjawab rekan yang masih yakin', body:
+        p('Mitos ini jarang datang dari dirimu sendiri. Biasanya ada rekan yang mengucapkannya dengan santai di rapat, tepat ketika loket travel meminta tanggal. Membantahnya dengan “belum tentu” hanya akan menghasilkan adu perasaan.',
+          'Lebih baik ajak ia menghitung bersama. “Oke, anggap sehari. Kalau mereka bertanya satu hal saja, kita masih sempat tidak?” Pertanyaan ini tidak menyalahkan pengalamannya. Ia hanya menaruh pengalaman itu di samping kemungkinan lain, lalu membiarkan jadwalnya yang berbicara.',
+          'Kalau jawabannya “masih sempat”, bagus, kalian bisa berhenti membahasnya. Kalau jawabannya “nggak”, kalian baru saja menemukan risikonya lima hari lebih awal, saat loket belum menempelkan apa pun. Dua hasil itu sama-sama lebih berguna daripada mengetahui siapa yang ingatannya lebih baik.') },
       { id: 'benar', title: 'Kapan pengalaman lalu boleh dipercaya', body:
         p('Kalau tidak ada yang rugi saat meleset, silakan berpatokan pada pengalaman terakhir. Perbaikan salah ketik di aplikasi resep keluarga tidak butuh rencana cadangan.',
           'Pengalaman juga berguna untuk hal selain lama waktu. Ia mengajarimu pertanyaan apa yang sering muncul, bagian mana dari aplikasimu yang membingungkan orang baru, dan akun uji mana yang sering rusak. Pelajaran itu berpindah dengan baik dari satu kiriman ke kiriman berikutnya.',
@@ -189,6 +212,10 @@ export const points: Point[] = [
         p('Setelah diperbaiki, ulangi hanya baris yang gagal, dengan akun baru lagi. Akun yang tadi sudah tidak polos.') +
         fig('Tiga tempat perbaikan', 'Tiap temuan masuk ke salah satu kotak. Banyak yang tidak butuh kode sama sekali.',
           row(node('Aplikasi', 'Menu dan layar kosong'), node('Akun uji', 'Fitur dua pihak'), node('Halaman toko', 'Janji yang usang'))) },
+      { id: 'pemilik', title: 'Kalau pemilik ponselnya mau ikut', body:
+        p('Hasil terbaik datang ketika kamu melepaskan ponselnya. Duduk di samping pemilik ponsel, bacakan janji dari halaman toko, dan minta ia mencarinya. “Katanya di sini bisa membagikan nota. Coba cari.”',
+          'Beri tahu dulu bahwa yang sedang diuji adalah aplikasinya. Orang mudah merasa bodoh di depan pembuat aplikasi, dan orang yang merasa bodoh akan berhenti mencoba atau meminta maaf. Kalau ia bertanya “ini di mana, ya?”, jawab dengan “menurutmu di mana?”, lalu catat tempat pertama yang ia ketuk.',
+          'Tempat pertama itu sangat berharga. Kalau dua orang berbeda sama-sama mencari nota di halaman riwayat servis, barangkali di sanalah nota seharusnya berada. Kamu tidak perlu menambah petunjuk apa pun, cukup memindahkan tombolnya ke tempat yang sudah ditebak orang.') },
       { id: 'lembar', title: 'Lembar ritual', body:
         checks('Sebelum tombol kirim',
           'Versi yang diuji sama dengan versi yang dikirim.',
@@ -230,7 +257,16 @@ export const points: Point[] = [
           ['Permintaannya kabur', 'Tulis apa yang diputuskan dan paling lambat kapan'],
           ['Selalu diminta di akhir', 'Pindahkan permintaannya ke hari pertama'],
           ['Penantiannya wajar dan rutin', 'Beri kolom di papan, berhenti menganggapnya kejutan']) +
-        p('Tujuannya bukan menunjuk siapa yang lambat. Orang yang kamu tunggu punya antreannya sendiri, dan sering kali permintaanmu hanya kurang terlihat.') },
+        p('Jangan pakai tabel ini untuk menunjuk siapa yang lambat. Orang yang kamu tunggu punya antreannya sendiri, dan sering kali permintaanmu hanya kurang terlihat.') },
+      { id: 'contoh', title: 'Contoh jawaban yang jujur', body:
+        p('Supaya terbayang, begini kira-kira hasil untuk proyek spanduk digital tadi.') +
+        story('Dua pekan, dilihat ulang', 'Contoh. Perhatikan berapa banyak hari yang benar-benar dipakai bekerja.',
+          { at: 'Hari 1-2', title: 'Membuat rancangan', text: 'Dikerjakan.' },
+          { at: 'Hari 3-6', title: 'Menunggu foto', text: 'Pelanggan tidak tahu fotonya ditunggu.', mood: 'down' },
+          { at: 'Hari 7', title: 'Memasang foto', text: 'Dikerjakan.' },
+          { at: 'Hari 8-11', title: 'Menunggu persetujuan', text: 'Pesannya berbunyi “kalau sempat”.', mood: 'down' },
+          { at: 'Hari 12', title: 'Terbit', text: 'Dikerjakan malam hari, terburu-buru.' }) +
+        p('Empat hari bekerja, delapan hari menunggu. Kalau taksiran berikutnya hanya memperbaiki empat hari yang pertama, misalnya dengan bekerja lebih cepat, hasilnya hampir tidak berubah. Dua pesan yang lebih jelas bisa menghemat jauh lebih banyak daripada satu malam lembur.') },
       { id: 'langkah', title: 'Satu langkah: beri nama pada penantian', body:
         p('Pilih satu pekerjaan yang sedang diam. Tambahkan satu baris di kartunya: menunggu siapa, untuk keputusan apa, sejak kapan, dan apa yang terjadi kalau belum ada jawaban sampai tanggal tertentu.') +
         quote('Menunggu [nama] memilih foto depan. Sejak Selasa. Kalau Jumat belum ada, kami pakai foto lama dan bisa diganti setelah terbit.') +

@@ -10,31 +10,36 @@ export const points: Point[] = [
     lead: 'Di dalam email penolakan ada seseorang yang mencoba aplikasimu dan mencatat apa yang ia lihat. Catatan itu mudah tenggelam di antara kalimat resmi dan perasaan kesalmu sendiri. Tugas pertamamu adalah menemukannya kembali.',
     sections: [
       { id: 'saksi', title: 'Ada saksi di balik bahasa resminya', body:
-        p('Ambil contoh aplikasi antrean klinik. Halaman tokonya menjanjikan “daftarkan anak dan orang tua dari satu akun”. Lalu datang email: peninjau tidak menemukan fitur pendaftaran keluarga, dan ia mempertanyakan mengapa aplikasi meminta akses kamera.',
+        p('Ambil contoh aplikasi iuran RT. Halaman tokonya menjanjikan “bayar iuran beberapa rumah dari satu akun”. Lalu datang email: peninjau tidak menemukan fitur untuk rumah lain, dan ia mempertanyakan mengapa aplikasi meminta akses kamera.',
           'Reaksi pertama kebanyakan orang adalah menguji isi email dengan ingatan. “Fiturnya ada, saya sendiri yang buat.” Ingatan itu tidak salah, tetapi ia menjawab pertanyaan lain. Peninjau tidak menyatakan fiturnya tidak pernah dibuat. Ia menyatakan tidak menemukannya.',
           'Perbedaan itu menentukan seluruh langkah berikutnya. Kalimat pertama membuatmu membuktikan bahwa kodenya ada. Kalimat kedua membuatmu bertanya, apa yang tampak di layar orang ini sampai ia tidak menemukannya?') },
       { id: 'tiga-isi', title: 'Tiga jenis kalimat dalam satu email', body:
         p('Hampir semua isi email penolakan bisa dimasukkan ke salah satu dari tiga jenis. Mencampurnya membuat email terasa berat, memisahkannya membuat pekerjaannya kelihatan.') +
         anatomy('Contoh email yang dibedah', 'Contoh rekaan yang disingkat. Kalimat aslinya akan berbeda.',
-          ['Kami tidak menemukan fitur pendaftaran keluarga.', 'Kejadian: apa yang dilakukan dan dilihat peninjau.'],
+          ['Kami tidak menemukan fitur bayar beberapa rumah.', 'Kejadian: apa yang dilakukan dan dilihat peninjau.'],
           ['Mohon jelaskan cara menemukannya.', 'Permintaan: apa yang ia butuhkan darimu.'],
           ['Lihat bagian kelengkapan aplikasi.', 'Rujukan aturan: dasar yang ia pakai.']) +
         p(`${b('Kejadian')} adalah bagian paling berharga karena bisa diperiksa. Kamu bisa mengulanginya dan melihat hasilnya sendiri.`,
           `${b('Permintaan')} memberi tahu bentuk jawaban yang diharapkan: penjelasan, rekaman, akun, atau perubahan di aplikasi.`,
           `${b('Rujukan aturan')} memberi konteks. Buka bagian yang disebut dan baca langsung dari halaman resminya, karena isinya bisa berubah.`) },
       { id: 'ulangi', title: 'Ulangi kejadiannya, jangan membantahnya', body:
-        p('Sekarang ambil perangkat yang belum pernah memasang aplikasimu. Pasang, daftar dengan akun baru, lalu cari menu keluarga seperti orang yang baru membaca halaman tokomu.',
-          'Di contoh klinik ini, menunya memang tidak ada. Dulu kamu menyembunyikannya sampai pengguna mengisi nomor kartu keluarga di halaman profil, supaya layar depan tidak ramai. Akunmu sendiri sudah mengisi nomor itu sejak pertama kali menguji, jadi di ponselmu menunya selalu tampak.',
-          'Lalu kameranya. Kotak izin muncul begitu aplikasi terbuka, sebelum ada satu tombol pun yang berhubungan dengan foto. Kamera sebenarnya dipakai untuk memindai kartu berobat, tetapi tidak ada yang mengatakan itu.') +
+        p('Sekarang ambil perangkat yang belum pernah memasang aplikasimu. Pasang, daftar dengan akun baru, lalu cari menu Rumah Lain seperti orang yang baru membaca halaman tokomu.',
+          'Di contoh iuran ini, menunya memang tidak ada. Dulu kamu menyembunyikannya sampai pengguna mengisi nomor rumah di halaman profil, supaya layar depan tidak ramai. Akunmu sendiri sudah mengisi nomor itu sejak pertama kali menguji, jadi di ponselmu menunya selalu tampak.',
+          'Lalu kameranya. Kotak izin muncul begitu aplikasi terbuka, sebelum ada satu tombol pun yang berhubungan dengan foto. Kamera sebenarnya dipakai untuk memotret bukti transfer, tetapi tidak ada yang mengatakan itu.') +
         fig('Dari kalimat ke keputusan', 'Kotak yang disorot paling sering dilewati, padahal ia yang mengubah pendapat menjadi pengetahuan.',
-          row(node('Kejadian', 'Menu tidak ditemukan'), arr(), node('Diulang', 'Perangkat dan akun baru', true), arr(), node('Sebab', 'Menunggu kartu keluarga'), arr(), node('Putusan', 'Tampilkan sejak awal'))) },
+          row(node('Kejadian', 'Menu tidak ditemukan'), arr(), node('Diulang', 'Perangkat dan akun baru', true), arr(), node('Sebab', 'Menunggu nomor rumah'), arr(), node('Putusan', 'Tampilkan sejak awal'))) },
       { id: 'dua-hasil', title: 'Dua hasil, dua jenis jawaban', body:
         p('Setelah diulang, hanya ada dua kemungkinan besar.') +
         table(['Hasil pengulangan', 'Artinya', 'Yang kamu kerjakan'],
           ['Kejadiannya muncul lagi', 'Setiap pengguna baru mengalaminya', 'Perbaiki aplikasinya, lalu jelaskan perubahannya'],
           ['Kejadiannya tidak muncul', 'Ada keadaan yang berbeda, atau jalannya kurang terlihat', 'Tulis langkah, beri rekaman, dan tanyakan keadaannya']) +
-        p('Hasil pertama terasa pahit, dan nilainya paling besar. Peninjau adalah satu dari sedikit orang yang memberitahumu. Pasien yang tidak menemukan menu keluarga akan kembali menelepon klinik, dan kamu tidak pernah tahu sebabnya.',
+        p('Hasil pertama terasa pahit, dan nilainya paling besar. Peninjau adalah satu dari sedikit orang yang memberitahumu. Warga yang tidak menemukan menu itu akan kembali menitipkan uang ke bendahara, dan kamu tidak pernah tahu sebabnya.',
           'Hasil kedua jangan langsung dirayakan. Coba dulu bahasa perangkat lain, ukuran layar lain, dan semua izin ditolak. Baru setelah itu kamu boleh yakin bahwa yang kurang adalah petunjuk.') },
+      { id: 'sebab', title: 'Temuan dan sebabnya jangan ditulis serumah', body:
+        p('Ada satu jebakan setelah pengulangan berhasil. Kamu melihat menunya tidak ada, langsung ingat kode yang menyembunyikannya, lalu menulis “menu Rumah Lain tersembunyi karena nomor rumah kosong”. Kalimat itu mencampur dua hal: yang dilihat peninjau, dan dugaanmu tentang penyebabnya.',
+          'Pisahkan menjadi dua baris. Baris pertama: “Akun baru tidak melihat menu Rumah Lain.” Baris kedua: “Dugaan: syaratnya nomor rumah.” Baris pertama sudah pasti, karena kamu merekamnya. Baris kedua masih harus dibuktikan, misalnya dengan mengisi nomor rumah lalu melihat apakah menunya muncul.',
+          'Pemisahan ini terasa berlebihan sampai dugaanmu ternyata salah. Mungkin menunya juga menunggu persetujuan pengurus, atau hanya tampil di layar yang cukup lebar. Kalau temuan dan dugaan sudah melebur menjadi satu kalimat, kamu akan memperbaiki satu syarat, mengirim ulang, dan mendapat email yang sama.',
+          'Peninjau sendiri biasanya hanya memberi baris pertama. Ia memang tidak tahu isi kodemu. Mengisi baris kedua adalah bagianmu.') },
       { id: 'batas', title: 'Peninjau juga bisa keliru', body:
         p('Membaca dengan pelan tidak sama dengan selalu mengalah. Kadang peninjau memang melewatkan sesuatu, dan kadang aturan yang dirujuk ditafsirkan berbeda. Toko aplikasi menyediakan cara membalas, dan App Store juga punya jalur banding.',
           'Pengulangan di perangkat bersih justru membuat bantahanmu kuat. Kamu datang dengan langkah dan rekaman, sehingga orang lain bisa melihat hal yang sama tanpa harus memercayaimu.') +
@@ -75,6 +80,12 @@ export const points: Point[] = [
           { at: 'Menit 9', title: 'Tulis satu kalimat', text: '“Tombol hanya muncul kalau ada pinjaman aktif.”', mood: 'up' }) +
         p('Kalimat terakhir itu hasil kerjamu. Ia jauh lebih berguna daripada “ternyata ada bug”, karena siapa pun di tim bisa langsung mengusulkan perbaikan.',
           'Sebelum ponselnya dikembalikan, minta izin menghapus rekaman dari galerinya setelah kamu salin, dan keluarkan akun ujimu. Kamu akan perlu meminjamnya lagi.') },
+      { id: 'jangan', title: 'Tiga gerakan yang sebaiknya ditunda', body:
+        p('Selain masuk dengan akun sendiri, ada tiga hal yang terasa wajar pada menit-menit itu dan biasanya merugikan.') +
+        ul(`${b('Meminjam buku untuk memunculkan tombolnya.')} Tombol akan muncul, rekamanmu terlihat bagus, dan peninjau tetap tidak akan menemukannya. Kamu hanya membuktikan bahwa jalannya ada bagi orang yang sudah tahu.`,
+          `${b('Menjelaskan panjang lebar kepada pemilik ponsel.')} Begitu ia paham alasannya, ia bukan lagi orang yang baru pertama kali melihat aplikasimu. Kamu kehilangan satu-satunya penguji polos di ruangan itu.`,
+          `${b('Memperbaiki kodenya saat itu juga.')} Kemungkinan besar ada layar lain dengan syarat serupa. Kalau kamu langsung pulang ke laptop setelah temuan pertama, sisanya ditemukan peninjau berikutnya.`) +
+        p('Jadi selesaikan dulu penelusurannya. Di aplikasi perpustakaan ini, menu Denda dan Riwayat mungkin juga menunggu pinjaman pertama. Lebih baik pulang membawa tiga temuan daripada satu temuan dan rasa lega.') },
       { id: 'setelah', title: 'Memilih perbaikan tanpa panik', body:
         p('Ada beberapa jalan, dan semuanya sah tergantung fiturnya.') +
         table(['Pilihan', 'Cocok kalau'],
@@ -109,6 +120,14 @@ export const points: Point[] = [
         p('Lapis paling bawah tidak punya tombol hapus. Setelah melihat layar yang sama ratusan kali, matamu langsung menuju tempat yang benar, dan kamu tidak merasakan usaha apa pun. Usaha yang tidak terasa mudah dikira tidak ada.',
           'Kejadian serupa ada di gedung tua. Pegawai lama rumah sakit tidak membaca papan petunjuk, karena kakinya sudah hafal jalan ke laboratorium. Ia akan berkata petunjuknya cukup. Untuk tahu apakah papannya bekerja, perhatikan orang yang baru pertama kali datang sambil membawa surat rujukan.',
           'Karena itu perangkat bersih saja belum lengkap. Pasangan terbaiknya adalah orang yang belum tahu jawabannya.') },
+      { id: 'resep', title: 'Contoh kecil: satu laporan, empat pemeriksaan', body:
+        p('Kembali ke dompet digital tadi. Seorang pengguna baru melapor, “Tombol kirim uang tidak bisa ditekan.” Di ponselmu tombolnya baik-baik saja. Turunkan lapisnya satu per satu, dan berhenti di lapis yang mengubah hasil.') +
+        ol('Keluar lalu masuk lagi dengan akunmu. Masih bisa ditekan, berarti sebabnya bukan sisa sesi.',
+          'Hapus dan pasang ulang aplikasinya. Masih bisa.',
+          'Masuk dengan akun yang baru dibuat. Tombolnya mati.',
+          'Masuk dengan akun baru itu di ponsel lain. Tombolnya juga mati.') +
+        p('Langkah ketiga sudah memberi tahu lapis mana yang menentukan: data akun di server. Sekarang pencarianmu jauh lebih sempit. Apa yang dimiliki akunmu dan tidak dimiliki akun baru? Barangkali PIN yang belum dibuat, atau identitas yang belum diperiksa.',
+          'Langkah keempat berjaga-jaga. Kalau di ponsel lain hasilnya berbeda, berarti lapis perangkat ikut bermain, dan kamu tidak boleh berhenti di dugaan pertama.') },
       { id: 'tingkat', title: 'Tidak setiap uji perlu sebersih itu', body:
         p('Kebersihan punya ongkos. Pilih sesuai pertanyaan yang ingin dijawab.') +
         table(['Pertanyaan', 'Tingkat kebersihan'],
@@ -146,6 +165,11 @@ export const points: Point[] = [
         p('Baca sekali lagi dengan satu tujuan sempit: mencari kata kerja. Peninjau membuka, mengetuk, memilih, mencari, menunggu. Setiap kata kerja adalah langkah yang bisa kamu tiru.',
           'Setelah kata kerjanya habis, tulis ulang sebagai kalimat biasa: “Ia mendaftar, memilih alamat, mengetuk Pesan, dan tidak terjadi apa-apa.” Kalau kalimat ini bisa ditulis, emailnya cukup jelas untuk mulai bekerja, walaupun gaya bahasanya kaku.',
           'Periksa juga lampiran. Kadang ada tangkapan layar, jenis perangkat, dan versi sistem yang terlewat karena letaknya di bagian bawah atau hanya tampak di halaman pengelolaan aplikasi.') },
+      { id: 'coba', title: 'Latihan dua menit untuk kalimat yang kaku', body:
+        p('Ambil kalimat baku yang sering bikin kening berkerut: “Aplikasi tidak menyediakan informasi yang cukup mengenai penggunaan data lokasi.” Tidak ada kata kerja yang jelas milik peninjau di situ. Apakah berarti kosong?',
+          'Tanyakan tiga hal kepada kalimat itu. Di layar mana informasi semacam ini seharusnya tampak? Apa yang tertulis di sana sekarang? Kalau kamu orang baru, apakah tulisan itu menjawab “untuk apa”?',
+          'Buka kotak izin lokasi di aplikasi antar makananmu. Tulisannya mungkin “Aplikasi ingin memakai lokasi Anda.” Kalimat itu hanya mengulang bahwa lokasi diminta. Tidak ada kabar bahwa lokasi dipakai untuk menampilkan dapur terdekat dan menghitung ongkos kirim.',
+          'Dalam dua menit, kalimat kaku tadi berubah menjadi satu tugas yang konkret. Yang kurang sejak awal adalah kesediaan untuk membawa kalimat itu ke layar yang dibicarakannya.') },
       { id: 'bertanya', title: 'Kalau masih ada yang bolong, tanyakan satu hal', body:
         p('Kadang setelah dibaca pelan tetap ada bagian yang tidak kamu mengerti. Bertanyalah. Yang membuat pertanyaan cepat dijawab adalah ukurannya.') +
         chat('Dua cara bertanya', 'Pesan pertama meminta penjelasan ulang. Pesan kedua bisa dijawab dengan satu kata.',
@@ -196,6 +220,12 @@ export const points: Point[] = [
           ['Peninjau memakai akun kosong', 'Ya', 'Jelaskan. Sertakan akun guru yang sudah berisi kelas']) +
         p('Aturan praktisnya: kejadian yang bisa kamu ulangi diperbaiki di aplikasi, walaupun menjelaskan lewat pesan terasa lebih cepat. Penjelasanmu hanya dibaca satu peninjau. Guru yang baru mendaftar tidak pernah menerima pesan itu.',
           'Ada pengecualian. Fitur yang memang hanya terbuka untuk pihak tertentu, misalnya kepala sekolah yang akunnya dibuat oleh dinas, cukup dijelaskan dan diberi akun.') },
+      { id: 'tim', title: 'Membagi hasilnya tanpa membagi kepanikan', body:
+        p('Kalau kamu bekerja bersama orang lain, jangan teruskan email mentahnya ke grup dengan pesan “kita ditolak”. Setiap orang akan membaca bagian yang berbeda dan mulai memperbaiki hal yang berbeda pula.',
+          'Kirim tabel keputusannya, didahului satu kalimat keadaan:') +
+        quote('Ada dua temuan dari peninjau, dua-duanya bisa diulang. Izin lokasi dikerjakan [nama], tab Kelas dikerjakan [nama]. Akun guru kusiapkan. Kita coba bersama di ponsel bersih [hari, jam], baru dikirim.') +
+        p('Pesan itu memberi tahu jumlah pekerjaan, siapa memegang apa, dan kapan semuanya bertemu lagi. Email aslinya tetap ditautkan supaya siapa pun bisa memeriksa apakah kamu salah menandai.',
+          'Minta satu rekan membaca ulang tandamu. Orang yang tidak ikut membuat fiturnya sering menemukan K yang kamu kira salam pembuka.') },
       { id: 'periksa', title: 'Sebelum daftar kerjanya dibagikan', body:
         checks('Bedah emailmu selesai kalau',
           'Setiap kalimat punya tanda K, P, atau A, atau sengaja dicoret.',
@@ -237,6 +267,10 @@ export const points: Point[] = [
           ['Bedanya soal suasana', 'Pengujianmu selalu di meja', 'Coba sekali di tempat pemakaian aslinya'],
           ['Tidak pernah melihat ponsel lain', 'Kamu belum punya data', 'Pinjam satu ponsel pekan ini']) +
         p('Jangan jadikan daftar ini alasan untuk mendukung semua perangkat yang pernah dibuat. Memilih batas itu wajar. Yang penting batasnya dipilih dengan sadar dan diketahui penggunanya, misalnya versi sistem paling rendah yang masih dilayani.') },
+      { id: 'pemilik', title: 'Dari sudut pemilik ponselnya', body:
+        p('Sekarang ulangi kejadiannya dari kursi seberang. Pemilik warung itu melihatmu terkejut. Selama ini ia mengira angka utang memang tidak ditampilkan, lalu mencatatnya lagi di buku tulis sebagai cadangan. Ia tidak marah. Ia hanya menyesuaikan diri.',
+          'Tanyakan pada dirimu: penyesuaian apa yang mungkin sedang dilakukan penggunamu tanpa pernah memberi tahu? Memiringkan ponsel supaya tombol terlihat. Mengecilkan huruf setiap kali membuka aplikasimu, lalu membesarkannya lagi. Meminta anaknya yang mengetuk.',
+          'Kalau kamu bisa menyebut satu, bagus, berarti kamu pernah memperhatikan. Kalau tidak bisa, jangan simpulkan bahwa tidak ada. Penyesuaian seperti itu memang tidak terlihat dari angka unduhan. Ia hanya terlihat dari kursi di sebelah orangnya.') },
       { id: 'lanjut', title: 'Satu langkah kecil', body:
         p('Pinjam satu ponsel milik orang yang benar-benar akan memakai aplikasimu, atau seseorang yang keadaannya mirip. Minta izin dulu, dan jangan membuka hal lain di dalamnya. Lima menit cukup.') +
         ol('Buka tiga layar yang paling sering dipakai.', 'Foto setiap layar, termasuk yang tampak baik.', 'Taruh fotonya bersebelahan dengan tangkapan dari ponselmu.', 'Lingkari satu beda yang paling mengganggu, lalu perbaiki itu saja.') +

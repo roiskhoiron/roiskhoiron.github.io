@@ -27,9 +27,14 @@ export const points: Point[] = [
       { id: 'tempat', title: 'Taruh di tempat yang akan dibuka', body:
         p('Sebagian jawaban gagal karena salah tempat. Toko aplikasi menyediakan kolom khusus untuk keterangan peninjauan dan data masuk akun uji, terpisah dari teks yang dibaca umum. Isi kolom itu juga, jangan hanya membalas pesan, karena kiriman berikutnya bisa diperiksa orang yang berbeda.',
           'Jangan pernah menaruh kata sandi akun uji di deskripsi toko. Pakai juga akun yang hanya punya hak secukupnya dan tidak menyentuh data orang sungguhan. Kalau fiturnya melibatkan uang, siapkan cara mencobanya tanpa transaksi nyata, dan tulis caranya.') },
+      { id: 'coba', title: 'Jalani jawabanmu sendiri', body:
+        p('Sebelum dikirim, pindah kursi. Keluar dari semua akun, buka draf jawabanmu, dan lakukan persis yang tertulis. Jangan mengisi celah dengan pengetahuanmu.',
+          'Pada aplikasi arisan, celah yang sering muncul kira-kira begini. Langkah pertama berbunyi “buka kelompok Melati”, padahal setelah masuk ada layar perkenalan tiga halaman yang harus dilewati. Langkah ketiga berbunyi “ketuk Undi”, padahal undiannya sudah kamu tekan saat mencoba tadi pagi, sehingga yang tampak sekarang adalah nama pemenang.',
+          'Celah kedua mengajarkan sesuatu tentang akun uji. Fitur yang hanya bisa dipakai sekali perlu lebih dari satu contoh. Siapkan tiga kelompok yang siap diundi, supaya peninjau boleh salah tekan, mencoba lagi, atau datang kembali besok.',
+          'Percobaan ini memakan waktu sepuluh menit. Kalau kamu melewatinya, orang pertama yang menemukan celahnya adalah orang yang paling ingin kamu yakinkan.') },
       { id: 'tunggu', title: 'Setelah tombol kirim', body:
         p('Lalu kamu menunggu, dan tidak ada yang bisa dipercepat dengan membuka email setiap sepuluh menit. Gunakan waktunya untuk hal yang masih di tanganmu: kabari orang yang bergantung pada tanggal rilis, periksa bahwa akun uji masih bisa masuk, dan jangan mengubah data di dalamnya.') +
-        fig('Putaran jawaban', 'Kalau ditolak lagi, kamu kembali dengan temuan baru, bukan dari nol.',
+        fig('Putaran jawaban', 'Kalau ditolak lagi, kamu kembali dengan temuan baru dan bahan yang sudah siap.',
           row(node('Perbaiki', 'Per temuan'), arr(), node('Coba sendiri', 'Ikuti langkahmu', true), arr(), node('Kirim', 'Empat bahan'), arr(), node('Tunggu', 'Akun tetap hidup')),
           loop('Ada temuan baru: ulangi dari Perbaiki')) },
       { id: 'ongkos', title: 'Ongkos yang datang belakangan', body:
@@ -67,6 +72,10 @@ export const points: Point[] = [
           'Kamu tergoda mengirim versi baru dengan tambahan kecil “sekalian”.',
           'Kamu memakai kata “tinggal” untuk sesuatu yang tidak kamu kendalikan.') +
         p('Tanda ketiga paling mahal. Mengganti kiriman yang sedang menunggu dengan versi lain dapat membuatnya diperiksa dari awal. Simpan tambahan kecil itu untuk pembaruan berikutnya, kecuali kamu menemukan kerusakan yang serius.') },
+      { id: 'susah', title: 'Kenapa jujur terasa lebih berat daripada menebak', body:
+        p('Mengatakan “aku belum tahu” di depan orang yang sedang memegang lem terasa seperti menambah bebannya. Maka kita menawarkan tebakan sebagai hiburan. Niatnya baik.',
+          'Masalahnya, panitia akan bertindak berdasarkan tebakan itu. Ia menyampaikan “besok” ke wali kelas, wali kelas meneruskannya ke grup orang tua, dan besok sore ada tiga lapis orang yang harus meminta maaf. Setiap tanggal karangan menggandakan jumlah orang yang ikut menanggung.',
+          'Ada cara melihat yang lebih ringan. Kamu tidak sedang mengaku gagal. Kamu sedang memberi tahu batas pengetahuanmu, sama seperti petugas stasiun yang berkata, “Keretanya tertahan, kami belum dapat kabar. Pengumuman berikutnya pukul lima.” Penumpang mungkin mengeluh, tetapi mereka tahu apakah sempat makan dulu.') },
       { id: 'sepuluh', title: 'Sepuluh menit pertama setelah pertanyaan itu', body:
         story('Sebelum kembali ke layar', 'Contoh urutan. Lakukan ini dulu, baru periksa email.',
           { at: '2 menit', title: 'Akui bebannya', text: '“Maaf, kamu jadi menempel ulang semua poster.” Tanpa penjelasan teknis.' },
@@ -106,6 +115,12 @@ export const points: Point[] = [
           ['Tim backend', '“API-nya error”', '“Permintaan ini, jam 10.12, balasannya 500”'],
           ['Pelanggan yang melapor', '“Coba lagi ya”', '“Buka Pengaturan, ketuk Versi, kirim angkanya”']) +
         p('Di luar perangkat lunak pun sama. Bayangkan mengajukan penggantian uang perjalanan dinas. Tumpukan struk acak akan mengendap di meja bagian keuangan. Struk yang diurutkan per tanggal, dengan totalnya di halaman depan, biasanya lebih cepat selesai. Uang yang diminta sama, yang berbeda adalah siapa yang mengurutkan.') },
+      { id: 'contoh', title: 'Satu permintaan yang diperbaiki', body:
+        p('Lihat bagaimana sebuah pesan berubah ketika persiapannya dipindah. Awalnya kamu menulis kepada penguji: “Halaman mutasi rekening sudah bisa dites ya.” Ia akan bertanya akun mana, di lingkungan mana, dan apa yang berubah. Tiga pertanyaan, mungkin setengah hari kalau kalian tidak sedang duduk bersama.',
+          'Versi kedua:') +
+        quote('Mutasi rekening siap dites di server uji. Pakai akun B, isinya 40 transaksi dari tiga bulan. Yang berubah hanya saringan tanggal. Coba pilih rentang yang melewati pergantian bulan, di situ aku paling ragu.') +
+        p('Panjangnya bertambah tiga kalimat. Setiap kalimat menghapus satu pertanyaan: di mana, pakai apa, bagian mana. Kalimat terakhir mengerjakan sesuatu yang lebih halus. Ia mengarahkan pikiran segar milik penguji ke tempat yang paling membutuhkan.',
+          'Perhatikan bahwa pesan itu tidak berkata “harusnya aman”. Kata semacam itu tidak menghemat tenaga siapa pun, dan bisa membuat pemeriksa menurunkan kewaspadaannya.') },
       { id: 'jujur', title: 'Meringankan tidak sama dengan menggiring', body:
         p('Ada garis yang perlu dijaga. Kalau kamu menunjukkan jalan yang mulus dan diam soal bagian yang rapuh, kamu tidak sedang membantu pemeriksa. Kamu sedang mengarahkan pandangannya.',
           'Jadi sertakan juga titik lemahnya. “Langkah 1 sampai 4 sudah kucoba di dua ponsel. Yang belum kucoba: koneksi lambat.” Kalimat seperti ini membuat bantuannya tertuju ke tempat yang paling berguna.') +
@@ -149,6 +164,10 @@ export const points: Point[] = [
         p('Tulis urutannya: ubah penjemput di akun pertama, lalu buka akun kedua dan lihat perubahannya. Pakai nama dan foto rekaan, jangan data murid sungguhan.',
           'Untuk kode sekali pakai, sediakan jalan khusus yang aman, misalnya kode tetap yang hanya berlaku untuk akun uji itu. Batasi haknya, catat keberadaannya, dan pastikan jalan itu tidak bisa dipakai akun lain. Kelonggaran untuk penguji tidak boleh menjadi pintu belakang bagi semua orang.',
           'Terakhir, perhatikan waktu. Daftar “jemputan hari ini” yang kamu isi hari Senin akan kosong pada hari Kamis. Data yang bergantung pada tanggal perlu dibuat ulang otomatis, atau diberi contoh yang tidak punya tanggal.') },
+      { id: 'jadwal', title: 'Akun yang siap hari ini belum tentu siap besok', body:
+        p('Kamu tidak tahu kapan akunnya akan dibuka. Mungkin beberapa jam lagi, mungkin beberapa hari, mungkin pada jam ketika kamu tidur. Karena itu akun uji perlu tahan ditinggal.',
+          'Bayangkan perjalanan akun guru gerbang tadi. Hari pertama daftar jemputannya terisi. Hari kedua, rekanmu memakai akun yang sama untuk mencoba hal lain dan mengetuk Serahkan pada semua anak. Hari ketiga, peninjau masuk dan melihat daftar yang sudah habis. Tidak ada yang salah dengan aplikasinya, dan ia tetap tidak bisa memeriksa apa pun.',
+          'Dua kebiasaan mencegahnya. Pertama, pisahkan akun untuk peninjau dari akun yang dipakai tim sehari-hari, lalu beri nama yang membuat orang segan menyentuhnya. Kedua, buat cara cepat untuk mengembalikan isinya ke keadaan awal, entah lewat skrip kecil atau catatan lima langkah. Selama kiriman masih menunggu, masuklah sekali sehari dan pastikan layarnya masih bercerita.') },
       { id: 'benar', title: 'Kapan akun saja memang cukup', body:
         p('Kalau aplikasimu langsung berguna sejak akun pertama dibuka, misalnya buku catatan pribadi atau pemutar radio, sepasang nama pengguna dan kata sandi sudah memadai. Pengguna baru dan peninjau sama-sama bisa mulai dari kosong tanpa bantuan.',
           'Cara mengetahuinya mudah. Keluar dari akunmu, ambil perangkat bersih, lalu masuk dengan data yang akan kamu kirim. Letakkan tanganmu di pangkuan dan lihat layarnya. Kalau dalam satu menit kamu tidak tergoda menjelaskan apa pun, akunnya siap. Kalau kamu sudah membuka mulut untuk berkata “jadi begini”, kalimat itulah yang belum ada di sana.') },
@@ -184,6 +203,11 @@ export const points: Point[] = [
       { id: 'uji', title: 'Uji baca oleh satu orang', body:
         p('Kirim draf itu ke rekan yang tidak ikut mengerjakan fiturnya, beserta ponsel bersih. Minta ia mengikuti langkahnya sementara kamu diam. Setiap kali ia berhenti lebih dari beberapa detik, beri tanda di langkah itu.',
           'Misalkan ia berhenti di langkah ketiga karena ada dua pesanan bernama Lapangan A. Perbaikannya bisa di teks, dengan menulis jamnya, atau di akun, dengan menghapus pesanan yang tidak perlu. Pilih yang kedua kalau bisa. Akun yang bersih mengurangi kalimat yang harus dibaca.') },
+      { id: 'kaya', title: 'Kalau temuannya lebih dari satu', body:
+        p('Misalkan peninjau aplikasi futsal juga menulis bahwa tautan kebijakan privasinya tidak terbuka. Jangan menggabungkannya ke blok patungan. Buat blok kedua yang jauh lebih pendek:') +
+        pre('TEMUAN\n"Tautan kebijakan privasi tidak terbuka."\n\nPERUBAHAN\nTautan diperbaiki di aplikasi dan di\nhalaman toko.\n\nLANGKAH\n1. Ketuk tab Akun\n2. Ketuk Kebijakan Privasi\n3. Yang tampak: halaman kebijakan') +
+        p('Blok ini tidak butuh akun khusus atau rekaman, jadi keduanya dihapus. Kerangkanya adalah alat bantu mengingat, dan bagian yang tidak menambah apa pun boleh pergi.',
+          'Urutkan blok sesuai urutan di email mereka, supaya pembaca bisa mencocokkan satu per satu. Kalau ada temuan yang belum kamu perbaiki, tulis juga dengan jujur beserta alasannya. Temuan yang diam-diam dilewati akan kembali sebagai penolakan berikutnya, dan kali itu kepercayaannya sudah berkurang.') },
       { id: 'periksa', title: 'Sebelum menekan kirim', body:
         checks('Balasan siap kalau',
           'Setiap temuan dalam email punya satu blok jawaban.',
@@ -228,6 +252,10 @@ export const points: Point[] = [
       { id: 'hati', title: 'Rekaman pun bisa menipu', body:
         p('Sebuah video memperlihatkan satu kejadian, di satu perangkat, pada satu waktu. Ia membuktikan bahwa sesuatu bisa terjadi. Ia tidak membuktikan seberapa sering, dan tidak menunjukkan apa yang terjadi sebelum tombol rekam ditekan.',
           'Jadi pakai rekaman untuk menyepakati kejadiannya, lalu teruskan ke pertanyaan sebabnya. Kalau rekaman itu memuat data pelanggan, potong atau samarkan sebelum disebarkan ke grup.') },
+      { id: 'ulang', title: 'Menulis ulang adegannya', body:
+        p('Sekarang bayangkan perdebatan laundry itu berjalan sekali lagi, dengan dirimu yang hari ini. Kasir menulis, “Struknya dobel lagi.” Kamu masih yakin tombolnya terkunci. Apa pesan pertamamu?',
+          'Bandingkan dua pilihan. “Nggak mungkin, sudah dikunci” menutup pintu dan menantang kasir untuk membuktikan dirinya. “Dobelnya setelah menekan apa? Kalau sempat, rekam layarnya sekali” membuka pintu yang sama tanpa mengorbankan pendapatmu. Kamu tetap boleh yakin. Kamu hanya tidak memintanya menerima keyakinan itu.',
+          'Kalau kalimat kedua terasa berat diketik, cari tahu bagian mana yang berat. Bagi sebagian orang itu takut terlihat tidak menguasai pekerjaannya sendiri. Padahal orang yang meminta bukti lebih dulu biasanya justru terlihat paling tenang di ruangan.') },
       { id: 'langkah', title: 'Satu perjanjian untuk percakapan berikutnya', body:
         p('Tetapkan batas kecil bersama rekan yang paling sering kamu ajak berdebat: setelah dua kali saling membantah soal fakta, orang ketiga pesannya harus berupa rekaman, tangkapan layar, atau langkah yang bisa dicoba.') +
         story('Bentuknya dalam obrolan', 'Contoh. Tidak perlu ada yang mengalah untuk sampai ke bukti.',
