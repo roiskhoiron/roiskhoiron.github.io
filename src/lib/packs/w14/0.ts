@@ -50,11 +50,13 @@ export const points: Point[] = [
           ['Teks layar dikirim ke server', 'Nilai waktu dikirim terpisah'],
           ['Bentuknya ikut selera HP', 'Satu format baku'],
           ['Tanpa zona waktu', 'Zona waktu disertakan'],
-          ['Layar dan data menjadi satu', 'Layar bebas, data tetap']) },
+          ['Layar dan data menjadi satu', 'Layar bebas, data tetap']) +
+        p('Perjalanan ke pabrik terasa seperti langkah mundur bagi orang yang terbiasa menyelesaikan segalanya dari meja. Nyatanya sepuluh menit itu menghasilkan lebih banyak daripada malam yang kamu habiskan membaca kode.') },
       { id: 'laporan', title: 'Supaya tidak perlu naik motor lagi', body:
         p('Perbaikan kodenya kecil. Sekelilingnya lebih mahal: server harus mau membaca format lama sampai semua orang memperbarui aplikasi, dan absen yang ditolak harus dimasukkan ulang dengan tangan.',
           'Yang lebih mengganggu adalah pertanyaan ini: kenapa butuh berhari-hari untuk mengetahui satu setelan? Karena pelapor tidak tahu bahwa itu penting, dan aplikasimu tahu tetapi diam. Maka kamu menambahkan tombol lapor yang menyertakan tujuh keterangan: versi aplikasi, tipe HP, versi sistem, bahasa, zona waktu, format jam, dan ukuran huruf.',
-          'Kamu juga menahan diri. Lokasi, nomor telepon, dan daftar aplikasi lain tidak ikut, sebab tidak menjelaskan bug seperti ini. Isinya ditampilkan sebelum terkirim, dan pelapor boleh membatalkan. Orang yang membantumu mencari bug pantas tahu apa yang ia serahkan.') },
+          'Kamu juga menahan diri. Lokasi, nomor telepon, dan daftar aplikasi lain tidak ikut, sebab tidak menjelaskan bug seperti ini. Isinya ditampilkan sebelum terkirim, dan pelapor boleh membatalkan. Orang yang membantumu mencari bug pantas tahu apa yang ia serahkan.') +
+        p('Daftar tujuh baris itu juga harus dirawat. Setiap kali ada bug yang bergantung pada setelan baru, kamu perlu memutuskan apakah setelan tersebut layak ikut dicatat. Patokannya sederhana: ia masuk kalau bisa menjelaskan sebuah bug yang nyata.') },
       { id: 'pengganti', title: 'Kalimat yang kamu bawa pulang', body:
         p('Aplikasimu akan tetap sering normal di HP sendiri. Yang berubah adalah sambungannya. Setiap kali kalimat lama muncul, teruskan dengan pertanyaan ' + b('“keadaan ini bisa kucoba di mana?”') + '. Jawabannya bisa berupa setelan di HP uji, HP milik rekan, atau layar pelapor yang kalian lihat bersama.',
           'Pakai pada tempatnya. Kalau catatan error menunjuk baris yang jelas salah untuk semua orang, perbaiki saja. Kalau semua pengguna terkena sekaligus, periksa server lebih dulu. Pertanyaan ini dibuat untuk bug yang hanya menimpa satu dua orang, yaitu jenis yang paling mudah diabaikan.') +
@@ -81,7 +83,8 @@ export const points: Point[] = [
         ol('Berhasil di HP-mu baru membuktikan satu HP.',
           'Dua HP bertipe sama bisa berbeda karena setelan pemiliknya.',
           'Aplikasi bisa mencatat keterangan perangkat sendiri, secukupnya dan dengan sepengetahuan pelapor.') +
-        p('Perhatikan urutan kejadiannya. Petunjuknya sudah ada di gambar pertama, dan baru terbaca setelah beberapa hari, satu pemasangan ulang yang sia-sia, dan satu perjalanan ke pabrik. Halaman ini dibuat supaya jarak itu lebih pendek.') },
+        p('Perhatikan urutan kejadiannya. Petunjuknya sudah ada di gambar pertama, dan baru terbaca setelah beberapa hari, satu pemasangan ulang yang sia-sia, dan satu perjalanan ke pabrik. Halaman ini dibuat supaya jarak itu lebih pendek.') +
+        p('Kalau hanya satu kebiasaan yang sempat kamu ambil, ambil yang ini: bandingkan pinggir tangkapan layar pelapor dengan pinggir layarmu sendiri sebelum membalas apa pun.') },
       { id: 'enam', title: 'Enam gagasan dan kalimatnya', body:
         table(['Gagasan', 'Yang diingat', 'Kalimat siap pakai'],
           ['Gambar dari HP lain', 'Baca sampai ke pinggir.', '“Boleh kirim gambar utuh, termasuk jam di atas?”'],
@@ -89,7 +92,8 @@ export const points: Point[] = [
           ['HP kembar', 'Tukar satu hal saja.', '“Bisa coba masuk dari HP rekan?”'],
           ['Di sampingnya', 'Tonton, jangan pegang.', '“Kerjakan seperti biasa saja ya.”'],
           ['Isi laporan', 'Ambil yang bisa menjelaskan bug.', '“Ini keterangan yang ikut terkirim.”'],
-          ['Kalimat pengganti', 'Sertakan langkah berikutnya.', '“Kucoba tiru dulu, sore ini kukabari.”']) },
+          ['Kalimat pengganti', 'Sertakan langkah berikutnya.', '“Kucoba tiru dulu, sore ini kukabari.”']) +
+        p('Kalimat di kolom kanan boleh kamu ubah sesuka hati. Yang perlu dijaga adalah isinya: pelapor tahu bahwa ia dipercaya, tahu apa yang diminta, dan tahu apa yang sedang kamu kerjakan.') },
       { id: 'putaran', title: 'Putaran kerjanya', body:
         cycle('Dari laporan ke bukti', 'Kalau dugaan pertama meleset, putar lagi dari langkah kedua dengan baris yang lain.', 'Bukti',
           ['Percaya.', 'Anggap laporannya benar sampai terbukti lain.'],
@@ -97,7 +101,8 @@ export const points: Point[] = [
           ['Tiru.', 'Ubah satu setelan di HP uji.'],
           ['Bolak-balik.', 'Hilangkan bugnya, lalu munculkan lagi.'],
           ['Kabari.', 'Sebut temuan dan waktu kabar berikutnya.']) +
-        p('Sebelum masuk putaran, luangkan satu menit untuk dua pertanyaan. Apakah semua orang terkena? Apakah catatan error sudah menunjuk baris yang jelas salah? Kalau salah satunya “ya”, kerjakan itu dulu dan lewati putarannya.') },
+        p('Sebelum masuk putaran, luangkan satu menit untuk dua pertanyaan. Apakah semua orang terkena? Apakah catatan error sudah menunjuk baris yang jelas salah? Kalau salah satunya “ya”, kerjakan itu dulu dan lewati putarannya.') +
+        p('Tuliskan setiap putaran di tiket, termasuk yang tidak menghasilkan apa-apa. Orang yang membuka tiket itu setelahmu akan memulai dari dugaan yang belum dicoba.') },
       { id: 'periksa', title: 'Daftar periksa', body:
         checks('Saat laporan masuk',
           'Balasan pertamaku memuat langkah berikutnya.',

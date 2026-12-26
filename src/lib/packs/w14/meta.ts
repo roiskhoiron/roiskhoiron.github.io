@@ -9,7 +9,7 @@ export const notes: BlogPost[] = [
   "slug": "w14-prolog-di-hp-ku-normal",
   "title": "“Di HP-ku Normal”",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Debugging",
