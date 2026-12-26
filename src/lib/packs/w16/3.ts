@@ -65,7 +65,8 @@ export const points: Point[] = [
           b('“Asal jangan…”') + ' misalnya asal jangan ada telepon masuk, asal jangan terlalu cepat.',
           b('“Kadang-kadang saja.”') + ' Tanyakan berapa kali pagi ini. Jawabannya bisa mengejutkan kalian berdua.',
           b('“Sudah hafal, kok.”') + ' Yang dihafal biasanya sebuah lubang.') +
-        p('Perhatikan juga tangannya. Kalau ia mencatat berat anak di kertas sebelum mengetik, kertas itu bekerja sebagai cadangan. Orang membuat cadangan karena pernah kehilangan.') },
+        p('Perhatikan juga tangannya. Kalau ia mencatat berat anak di kertas sebelum mengetik, kertas itu bekerja sebagai cadangan. Orang membuat cadangan karena pernah kehilangan.') +
+        p('Tidak perlu menyela di tengah kalimat. Tulis kata-katanya apa adanya, tunggu jeda, lalu kembali ke sana: “Tadi Ibu bilang asal jangan ada telepon. Itu bagaimana ceritanya?” Mengulang kata mereka sendiri memberi tanda bahwa cerita kecil itu memang kamu dengar.') },
       { id: 'sepuluh', title: 'Sepuluh menit di tempat', body:
         p('Kamu sedang berada di lokasi yang tepat, bersama orang yang tepat. Itu lebih berharga daripada agenda semula, jadi pinjam sepuluh menit.') +
         story('Dari obrolan ke laporan', 'Waktunya contoh. Pakai data karangan, jangan data anak sungguhan.',
@@ -115,7 +116,8 @@ export const points: Point[] = [
         p('Foto dan berkas perlu perhatian tersendiri. Ketika kamera dibuka dari aplikasimu, hasilnya bisa datang setelah prosesmu dinyalakan ulang. Tentukan lokasi berkasnya sebelum kamera dibuka, simpan lokasi itu, lalu periksa kembali saat aplikasi hidup lagi. Dengan begitu foto ijazah tetap ditemukan pemiliknya.') },
       { id: 'dapur', title: 'Kertas pesanan di dapur', body:
         p('Pelayan rumah makan yang hafal pesanan tampak mengesankan sampai seseorang menyenggol lengannya di tengah jalan. Karena itu banyak dapur memakai kertas. Pesanan ditulis di meja pelanggan, saat pelanggan masih bicara.',
-          'Kertas itu membuat pelayannya boleh diganggu. Ia bisa membantu orang lain, menjawab telepon, bahkan bertukar giliran, dan pesanan meja tujuh tetap utuh. Penyimpanan perangkat memberi aplikasimu kebebasan yang sama. Tujuannya membuat gangguan menjadi murah, karena mencegah gangguan memang mustahil.') },
+          'Kertas itu membuat pelayannya boleh diganggu. Ia bisa membantu orang lain, menjawab telepon, bahkan bertukar giliran, dan pesanan meja tujuh tetap utuh. Penyimpanan perangkat memberi aplikasimu kebebasan yang sama. Tujuannya membuat gangguan menjadi murah, karena mencegah gangguan memang mustahil.') +
+        p('Perhatikan juga kapan kertas itu ditulis. Pelayan tidak menunggu sampai semua orang selesai memesan, lalu mengingat-ingat sambil berjalan. Ia mencatat setiap hidangan begitu disebut. Draf yang baik bekerja dengan irama yang sama: sedikit, sering, dan dekat dengan saat isiannya diketik.') },
       { id: 'batas', title: 'Yang jangan ikut disimpan', body:
         p('Mengingat semuanya juga bisa salah. Pertimbangkan hal-hal ini:') +
         ul(b('Rahasia.') + ' Kata sandi, kode sekali pakai, dan nomor kartu tidak boleh tersimpan sebagai draf biasa.',
@@ -124,7 +126,8 @@ export const points: Point[] = [
           b('Tindakan yang sudah terkirim.') + ' Setelah lamaran masuk, bersihkan drafnya. Kalau tidak, orang bisa mengirimnya dua kali.') +
         p('Untuk formulir satu isian, misalnya kotak pencarian, kehilangan isi nyaris tidak terasa. Jangan membangun mesin draf untuk itu.') },
       { id: 'ukur', title: 'Kalimat untuk menguji rancanganmu', body:
-        p('Pada setiap layar yang meminta isian, selesaikan kalimat berikut: “Kalau aplikasi berhenti tepat sekarang, pengguna kehilangan ___.” Jawaban “paling banyak satu kata terakhir” sudah baik. Jawaban “semua yang ia ketik sejak membuka layar” berarti kamu sedang menitipkan pekerjaan orang pada memori yang tidak pernah menjanjikan apa-apa.') },
+        p('Pada setiap layar yang meminta isian, selesaikan kalimat berikut: “Kalau aplikasi berhenti tepat sekarang, pengguna kehilangan ___.” Jawaban “paling banyak satu kata terakhir” sudah baik. Jawaban “semua yang ia ketik sejak membuka layar” berarti kamu sedang menitipkan pekerjaan orang pada memori yang tidak pernah menjanjikan apa-apa.') +
+        p('Kerjakan kalimat itu bersama orang yang merancang tampilannya. Sebagian jawabannya menyangkut kode, sebagian lagi menyangkut kata-kata di layar, misalnya cara memberi tahu pelamar bahwa drafnya masih ada.') },
     ],
   },
   {
@@ -211,7 +214,8 @@ export const points: Point[] = [
           'Satu kegagalan dipilih untuk diperbaiki dulu') },
       { id: 'batas', title: 'Seberapa sering dan sampai di mana', body:
         p('Ulangi dua uji pertama setiap kali formulirnya berubah. Uji baterai cukup setelah kamu menyentuh lokasi, sinkronisasi, atau pekerjaan berkala.',
-          'Tiga uji ini tidak memeriksa pembaca layar, kontras warna, atau jaringan yang putus. Ia hanya menjawab satu pertanyaan: apakah formulir terpentingmu tahan dipakai di HP biasa oleh orang yang sedang berdiri? Kalau jawabannya ya, formulirmu sudah lebih siap untuk tepi jalan daripada kemarin.') },
+          'Tiga uji ini tidak memeriksa pembaca layar, kontras warna, atau jaringan yang putus. Ia hanya menjawab satu pertanyaan: apakah formulir terpentingmu tahan dipakai di HP biasa oleh orang yang sedang berdiri? Kalau jawabannya ya, formulirmu sudah lebih siap untuk tepi jalan daripada kemarin.') +
+        p('Kalau kamu bekerja bersama tim, gilir siapa yang memegang HP. Orang yang menulis formulirnya hafal jalan yang aman dan tanpa sadar menghindari bagian yang rapuh. Rekan yang belum pernah membukanya akan menekan hal-hal yang tidak kamu duga, persis seperti warga di tepi jalan.') },
     ],
   },
   {
@@ -255,7 +259,8 @@ export const points: Point[] = [
         p('Ingat pula bahwa kepercayaan harus ditebus. Kalau kamu menulis “tersimpan” sebelum datanya benar-benar tersimpan, satu kejadian saja sudah cukup untuk melahirkan ritual baru yang lebih rumit dari sebelumnya.') },
       { id: 'langkah', title: 'Satu ritual, dua tindakan', body:
         p('Kerjakan dua hal kecil. Pertama, laporkan satu ritual dari daftarmu kepada pembuat aplikasinya, dengan susunan yang ingin kamu terima: apa yang kamu lakukan, sebelum langkah apa, dan karena kejadian apa. Rasakan sendiri seberapa repot prosesnya.',
-          'Kedua, kirim pertanyaan ini kepada satu pemakai aplikasimu: “Ada nggak hal yang selalu kamu lakukan buat jaga-jaga waktu memakai aplikasi ini?” Kata “jaga-jaga” memberinya izin untuk bercerita tanpa merasa mengadu. Cocokkan jawabannya dengan tebakanmu. Selisih di antara keduanya menunjukkan seberapa jauh kamu dari meja, dapur, atau tepi jalan tempat aplikasimu hidup.') },
+          'Kedua, kirim pertanyaan ini kepada satu pemakai aplikasimu: “Ada nggak hal yang selalu kamu lakukan buat jaga-jaga waktu memakai aplikasi ini?” Kata “jaga-jaga” memberinya izin untuk bercerita tanpa merasa mengadu. Cocokkan jawabannya dengan tebakanmu. Selisih di antara keduanya menunjukkan seberapa jauh kamu dari meja, dapur, atau tepi jalan tempat aplikasimu hidup.') +
+        p('Ulangi latihan ini beberapa bulan lagi. Ritual yang hilang dari daftarmu berarti seseorang di luar sana memperbaiki sesuatu dan berhasil meyakinkanmu. Cari tahu bagaimana mereka melakukannya, lalu tiru caranya.') },
     ],
   },
 ];

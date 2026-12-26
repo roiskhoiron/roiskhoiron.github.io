@@ -20,7 +20,8 @@ export const points: Point[] = [
           { at: '19.24', title: 'Laporan kelima', text: 'Petugas mulai menyalin balasan yang sama.', tag: 'Tanda jelas' },
           { at: '19.31', title: 'Laporan kesepuluh', text: 'Empat kota. Baru sekarang seseorang menghitungnya.', mood: 'down' },
           { at: '19.33', title: 'Telepon berdering', text: 'Agen terbesar bertanya apakah kalian sudah tahu.', mood: 'down' }) +
-        p('Tidak ada satu titik yang terasa seperti ledakan. Setiap pesan hanya sedikit lebih buruk daripada sebelumnya, sehingga setiap pesan bisa ditoleransi. Ketika telepon datang, semua informasinya sudah ada di kotak masuk sejak tujuh belas menit sebelumnya, tersebar di beberapa percakapan.') },
+        p('Tidak ada satu titik yang terasa seperti ledakan. Setiap pesan hanya sedikit lebih buruk daripada sebelumnya, sehingga setiap pesan bisa ditoleransi. Ketika telepon datang, semua informasinya sudah ada di kotak masuk sejak tujuh belas menit sebelumnya, tersebar di beberapa percakapan.') +
+        p('Coba bayangkan setiap pesan itu diterima orang yang berbeda, seperti yang umum terjadi pada pergantian giliran. Orang yang menerima laporan kesepuluh bisa saja dengan jujur menganggapnya sebagai laporan pertama. Baginya, malam itu baru dimulai.') },
       { id: 'celah', title: 'Tidak ada yang bertugas menjumlahkan', body:
         p('Kalau diusut, biasanya tidak ada orang yang lalai. Petugas pertama membalas tiga pesan, petugas kedua empat, akun media sosial menerima sisanya. Masing-masing melihat angka kecil. Pengembang mendengar ringkasan lisan: “Ada beberapa yang ngeluh token.”',
           'Yang kurang adalah satu tempat dan satu orang. Tempat untuk menaruh semua laporan berdampingan, dan orang yang pekerjaannya melihat keseluruhannya. Tanpa keduanya, sebuah tim bisa berisi orang teliti semua dan tetap terlambat.') +
@@ -34,7 +35,8 @@ export const points: Point[] = [
           ['19.20', 'Solo', '“SMS token belum masuk”', 'C'],
           ['19.21', 'Palu', '“Riwayatnya proses terus”', 'A']) +
         p('Baca lembar itu ke bawah, per kolom, dengan dua pertanyaan. Kolom mana yang ' + b('berbeda-beda') + '? Kota dan bank berbeda, jadi keduanya kemungkinan bisa dicoret. Kolom mana yang ' + b('sama') + '? Semuanya sudah membayar dan semuanya tidak menerima nomor token, sejak sekitar pukul tujuh.',
-          'Dua jawaban itu sudah mengubah pekerjaanmu. Kamu berhenti memeriksa nomor meter satu per satu dan mulai melihat bagian yang mengambil nomor token setelah pembayaran.') },
+          'Dua jawaban itu sudah mengubah pekerjaanmu. Kamu berhenti memeriksa nomor meter satu per satu dan mulai melihat bagian yang mengambil nomor token setelah pembayaran.') +
+        p('Usahakan lembarnya tetap kecil. Empat atau lima kolom cukup, dan isinya disalin apa adanya. Begitu orang diminta mengisi dua belas kolom, mereka akan kembali menulis di percakapan masing-masing.') },
       { id: 'ucap', title: 'Kalimat yang mengubah keadaan', body:
         p('Setelah polanya terlihat, seseorang harus mengucapkannya. Ini sering tertunda karena tidak ada yang ingin terdengar berlebihan. Pakai kalimat yang berisi hitungan, tanpa kata sifat:') +
         quote('“Empat laporan sejak pukul 19.02, tiga kota, tiga bank. Semua sudah bayar, semua belum dapat token. Aku memperlakukannya sebagai satu gangguan.”') +
@@ -80,6 +82,10 @@ export const points: Point[] = [
           ['“Coba terangkan layarnya”', '“Ada kendala di sistem kami”'],
           ['“Mungkin masa anggota habis”', '“Tunjukkan nama ke petugas”'],
           ['Tiap petugas punya jawaban', 'Satu kalimat untuk semua']) },
+      { id: 'jejak', title: 'Jangan buang laporan yang sudah kamu jawab', body:
+        p('Setelah semuanya dinyatakan sebagai satu gangguan, balasan-balasan lamamu masih tersisa di HP orang. Anggota cabang utara tadi mungkin sedang mencari bukti pembayaran karena kamu menyebut masa keanggotaannya habis. Anggota cabang selatan mungkin sudah pulang.',
+          'Minta layanan anggota mengirim satu ralat kepada mereka: masalahnya ada di sistem, keanggotaan mereka baik-baik saja, dan petugas bisa membantu di pintu. Pesan ini pendek, dan mencegah kerugian kecil yang tidak perlu.',
+          'Laporan lama juga bahan penyelidikan yang bagus. Orang pertama yang mengeluh pukul enam mungkin memberi petunjuk tentang waktu mulainya. Kumpulkan jam dan cabangnya di satu tempat, lalu cocokkan dengan catatan layanan pusat. Kalau penolakan pertama tercatat jauh sebelum keluhan pertama, kamu baru saja tahu berapa lama gangguan itu berjalan tanpa terdengar.') },
       { id: 'telepon', title: 'Kalau telepon datang lebih dulu', body:
         p('Kadang pengelola menelepon sebelum kamu selesai menghitung. Pertanyaannya hampir pasti, “Kalian tahu tidak?” Jangan membela diri dengan menceritakan laporan-laporan sebelumnya. Ia butuh keadaan sekarang.') +
         quote('“Sudah, Pak. Ada empat cabang yang kena sejak sekitar pukul enam. Penyebabnya belum ketemu. Sementara ini petugas boleh mencatat nama dan mempersilakan masuk? Saya telepon lagi pukul [jam].”') +
@@ -110,10 +116,12 @@ export const points: Point[] = [
           ['Jarak antarpesan memendek', 4, 'Keadaannya sedang memburuk atau meluas.'],
           ['Mulai pada waktu yang sama', 4, 'Ada peristiwa yang bisa dicari.'],
           ['Kata-katanya mirip', 2, 'Orang bisa meniru keluhan orang lain.']) +
-        p('Petunjuk pertama kuat karena jarak menghapus banyak alasan sekaligus. Hujan di Bandung tidak mengenai Jayapura. Semakin berbeda pelapornya, semakin sedikit yang mereka miliki bersama, dan semakin sempit tempat yang perlu kamu cari.') },
+        p('Petunjuk pertama kuat karena jarak menghapus banyak alasan sekaligus. Hujan di Bandung tidak mengenai Jayapura. Semakin berbeda pelapornya, semakin sedikit yang mereka miliki bersama, dan semakin sempit tempat yang perlu kamu cari.') +
+        p('Petunjuk kedua perlu dibaca bersama jam ramainya. Keluhan yang makin rapat pada pukul tujuh malam bisa berarti kerusakannya meluas, bisa juga berarti orang baru pulang kerja dan membuka aplikasi. Bandingkan dengan jumlah pengguna aktif pada jam itu sebelum menyimpulkan.') },
       { id: 'orang', title: 'Penjumlah adalah tugas yang harus diberi nama', body:
         p('Kalau semua orang bisa menjumlahkan, biasanya tidak ada yang melakukannya. Setiap orang sibuk dengan antreannya dan menganggap orang lain akan sadar. Karena itu sebut satu nama untuk setiap giliran kerja. Pekerjaannya kecil: setiap setengah jam melihat semua saluran, menghitung keluhan serupa, dan berkata sesuatu kalau ada yang ganjil.',
-          'Ia tidak harus orang teknis. Petugas layanan pelanggan sering lebih baik di sini, sebab ia mengenal rasa hari yang biasa. Ketika ia berkata, “Kok hari ini banyak yang tanya paket,” itu perbandingan dengan ratusan hari lain yang tersimpan di kepalanya.') },
+          'Ia tidak harus orang teknis. Petugas layanan pelanggan sering lebih baik di sini, sebab ia mengenal rasa hari yang biasa. Ketika ia berkata, “Kok hari ini banyak yang tanya paket,” itu perbandingan dengan ratusan hari lain yang tersimpan di kepalanya.') +
+        p('Supaya tugas itu berjalan, beri ia satu lembar untuk mencatat dan satu orang untuk dihubungi. Penjumlah yang melihat pola tetapi tidak tahu harus menyampaikannya kepada siapa akan berakhir sebagai orang yang berkata, “Sebenarnya aku sudah curiga dari tadi.”') },
       { id: 'mesin', title: 'Mesin juga menjumlahkan, dengan syarat', body:
         p('Alat pemantauan mengerjakan hal yang sama terhadap catatan sistem. Ia mengelompokkan kegagalan yang serupa dan memberi tahu ketika jumlahnya melewati batas. Ini lebih cepat daripada menunggu manusia melapor.') +
         table(['Penjumlah', 'Kuat dalam', 'Buta terhadap'],
@@ -153,6 +161,10 @@ export const points: Point[] = [
           ['Jejak yang tertimbun', 'Pencarian lebih lama'],
           ['Penelepon pertama', 'Sudah kesal sejak kata pertama']) +
         p('Ada pula beban yang tidak adil. Pengguna yang menelepon sedang mengerjakan pemantauan untuk tim, dengan pulsanya sendiri, di tengah urusannya sendiri. Mereka tidak pernah menyetujui tugas itu.') },
+      { id: 'tenang', title: 'Cara menguji hari yang terasa tenang', body:
+        p('Kamu bisa memeriksa ketenangan dalam satu menit. Buka jumlah pesanan hari ini sampai jam sekarang, lalu bandingkan dengan hari yang sama pekan lalu. Kalau angkanya mirip, harimu memang tenang. Kalau pesanan turun tajam dan telepon tetap sepi, kamu sedang melihat gangguan yang belum bersuara.',
+          'Pakai hari yang sebanding. Senin dibandingkan dengan Senin, dan tanggal merah dibandingkan dengan tanggal merah. Apotek daring biasanya ramai pada awal pekan, sehingga membandingkan Senin dengan Minggu akan membuatmu tenang atau panik tanpa alasan.',
+          'Lakukan ini sesudah setiap rilis, bahkan sebelum alarm otomatis tersedia. Satu orang, satu angka, satu perbandingan. Pada kasus apotek tadi, pemeriksaan pukul dua siang akan menemukan nol pesanan sebelum ada yang mencari nomor telepon.') },
       { id: 'ganti', title: 'Alarm yang lebih dulu berbunyi', body:
         p('Kamu tidak perlu membangun ruang kendali. Mulai dari satu alur terpenting, lalu pasang tiga penjaga sederhana.') +
         table(['Penjaga', 'Pertanyaannya', 'Contoh batas'],
@@ -182,7 +194,8 @@ export const points: Point[] = [
           ['Laporan pertama', 'Catat dan periksa', 'Petugas yang menerima'],
           ['Keluhan serupa kedua dalam satu jam', 'Buka satu catatan bersama, masukkan semua laporan', 'Petugas, kabari pengembang jaga'],
           ['Keluhan serupa dari dua tempat berbeda', 'Panggil tim sekarang', 'Petugas menelepon pengembang jaga']) +
-        p('Tingkat ketiga sengaja tidak meminta jumlah. Dua laporan dari dua tempat berbeda lebih kuat daripada lima laporan dari satu kelas, karena satu kelas bisa berbagi WiFi yang sama. “Tempat” bisa berarti kota, cabang, sekolah, atau penyedia internet, tergantung aplikasimu.') },
+        p('Tingkat ketiga sengaja tidak meminta jumlah. Dua laporan dari dua tempat berbeda lebih kuat daripada lima laporan dari satu kelas, karena satu kelas bisa berbagi WiFi yang sama. “Tempat” bisa berarti kota, cabang, sekolah, atau penyedia internet, tergantung aplikasimu.') +
+        p('Perhatikan bahwa setiap tingkat menyebut pelakunya. Aturan yang berbunyi “tim segera diberi tahu” terdengar tegas, tetapi tidak menjawab siapa yang memberi tahu dan lewat apa. Tulis juga caranya. Untuk tingkat ketiga, pakai telepon, sebab pesan di grup bisa baru terbaca satu jam kemudian.') },
       { id: 'serupa', title: 'Sepakati arti “serupa”', body:
         p('Di sinilah aturan sering macet. Petugas menerima “soalnya tidak muncul”, “ujian putih doang”, dan “loading terus pas mulai”. Apakah ketiganya sama?',
           'Pakai patokan yang tidak membutuhkan pengetahuan teknis: ' + b('dua keluhan serupa kalau orangnya berhenti di langkah yang sama') + '. Ketiga peserta tadi berhenti saat membuka soal, jadi ketiganya dihitung serupa. Kalau ragu, anggap serupa. Memisahkan dua masalah yang terlanjur digabung jauh lebih mudah daripada menyadari terlambat bahwa keduanya satu.') },
@@ -192,7 +205,8 @@ export const points: Point[] = [
         p('Pukul 19.03, peserta dari Padang menulis bahwa soal tidak muncul. Petugas mencatat dan memeriksa akunnya. Pukul 19.09, peserta kedua menulis “putih doang”. Langkahnya sama, jadi petugas membuka catatan bersama dan mengabari pengembang jaga.',
           'Ia lalu bertanya kepada peserta kedua dari kota mana. Jawabannya Malang. Dua kota, tingkat ketiga tercapai. Pukul 19.12 ia menelepon, tanpa perlu menimbang apakah ini cukup penting. Pesannya singkat:') +
         quote('“Aturan laporan kedua. Dua peserta, Padang dan Malang, soal tidak muncul sejak sekitar 19.00. Catatannya di [tautan]. Ujian berikutnya mulai pukul 20.00.”') +
-        p('Kata “aturan laporan kedua” di awal berfungsi sebagai kode. Pengembang jaga tahu bahwa ia harus bergerak, dan tidak perlu bertanya apakah petugas sudah yakin.') },
+        p('Kata “aturan laporan kedua” di awal berfungsi sebagai kode. Pengembang jaga tahu bahwa ia harus bergerak, dan tidak perlu bertanya apakah petugas sudah yakin.') +
+        p('Bandingkan dengan malam tanpa aturan. Petugas menunggu laporan kelima supaya yakin, lalu mengirim pesan ke grup yang sedang sepi, lalu menunggu lagi. Ujian pukul delapan dimulai, dan gelombang peserta berikutnya bertemu halaman putih yang sama. Aturannya tidak memperbaiki apa pun. Ia hanya memastikan orang yang bisa memperbaiki tahu selagi masih ada waktu.') },
       { id: 'angka', title: 'Menyetel angkanya', body:
         ul('Aplikasi dengan sedikit pengguna: laporan kedua dalam satu ' + b('hari') + ' sudah layak dihitung.',
           'Aplikasi yang sangat ramai: dua keluhan per jam bisa jadi keadaan normal. Hitung dulu rata-rata harianmu, lalu pasang batas di atasnya.',
@@ -228,7 +242,8 @@ export const points: Point[] = [
           ['Tidak ada yang ingat', 'Kejadiannya tidak pernah dicatat']) },
       { id: 'lewat', title: 'Berapa pesan yang lewat sebelum ada yang berkata cukup?', body:
         p('Hitung laporan yang masuk sebelum seseorang mengucapkan bahwa ini gangguan. Buka semua saluran: percakapan, surel, komentar, pesan pribadi ke anggota tim.',
-          'Kalau hitungannya satu atau dua, timmu peka. Kalau lima atau lebih, lihat ke mana pesan-pesan itu pergi. Tersebar di beberapa orang berarti tidak ada tempat berkumpul. Terkumpul di satu orang yang diam berarti ia tidak yakin boleh memanggil. Obatnya berbeda, jadi jangan berhenti di angkanya.') },
+          'Kalau hitungannya satu atau dua, timmu peka. Kalau lima atau lebih, lihat ke mana pesan-pesan itu pergi. Tersebar di beberapa orang berarti tidak ada tempat berkumpul. Terkumpul di satu orang yang diam berarti ia tidak yakin boleh memanggil. Obatnya berbeda, jadi jangan berhenti di angkanya.') +
+        p('Lihat juga jarak antarpesannya. Lima pesan dalam sepuluh menit menuntut reaksi yang berbeda dari lima pesan dalam sehari. Kalau jaraknya memendek dan tidak ada yang sadar, mungkin memang tidak ada orang yang melihat jam pesan-pesan itu bersamaan.') },
       { id: 'siapa', title: 'Siapa yang mengucapkannya, dan bagaimana ia disambut?', body:
         p('Ingat orang yang pertama berkata, “Ini aneh, kok banyak ya?” Apa jabatannya? Apa balasan pertama yang ia terima?') +
         vs('Dua sambutan untuk satu kecurigaan', 'Yang membuat orang diam', 'Yang membuat orang bicara lagi',

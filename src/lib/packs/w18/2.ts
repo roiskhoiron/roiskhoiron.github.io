@@ -28,7 +28,8 @@ export const points: Point[] = [
           { name: 'Menurut kotak masuk', from: 1, to: 1, note: 'pesan yang tertulis' },
           { name: 'Yang jujur bisa dikatakan', from: 1, to: 60, note: 'belum dicek' },
           { name: 'Setelah melihat catatan', from: 34, to: 38, note: 'angka kasar' }) +
-        p('Baris kedua terasa tidak nyaman karena rentangnya lebar. Biarkan saja lebar. Rasa tidak nyaman itu mendorongmu membuka catatan, sedangkan angka satu yang rapi mendorongmu menutup percakapan.') },
+        p('Baris kedua terasa tidak nyaman karena rentangnya lebar. Biarkan saja lebar. Rasa tidak nyaman itu mendorongmu membuka catatan, sedangkan angka satu yang rapi mendorongmu menutup percakapan.') +
+        p('Ada juga pengemudi yang tidak menyadari apa pun. Perjalanannya menggantung, aplikasinya menampilkan status lama, dan ia baru bingung malam hari ketika pendapatannya tidak cocok dengan jumlah penumpang. Laporannya mungkin datang besok, dengan kalimat yang sama sekali berbeda: “Kok saldo saya kurang?”') },
       { id: 'diam', title: 'Saran yang membuat orang diam', body:
         p('Meminta orang menutup dan membuka lagi aplikasinya kadang manjur. Namun saran itu punya efek samping: percakapan berhenti. Pengemudi tadi mungkin sudah berdebat dengan penumpang, mungkin menerima pesanan baru, mungkin menyerah. Dari kursimu, semua itu terlihat sama, yaitu tidak ada balasan.',
           'Kalau kamu tetap ingin memberi saran coba ulang, sertakan jalan kembali: “Kalau masih gagal, balas angka 1 saja.” Lalu periksa sendiri status perjalanannya beberapa menit kemudian. Jangan menggantungkan kesimpulan pada kerajinan orang yang sedang bekerja di jalan.') },
@@ -65,12 +66,16 @@ export const points: Point[] = [
           ['Admin SDM', 'Sudah ditangani, boleh ditutup'],
           ['Teman setim', 'Tidak perlu ikut memeriksa'],
           ['Kamu sendiri', 'Boleh kembali ke pekerjaan tadi']) +
-        p('Itulah biaya terbesarnya. Satu percobaan yang sempit menonaktifkan kewaspadaan empat orang sekaligus. Kalau kamu diam saja, sebagian dari mereka mungkin masih akan mencari tahu.') },
+        p('Itulah biaya terbesarnya. Satu percobaan yang sempit menonaktifkan kewaspadaan empat orang sekaligus. Kalau kamu diam saja, sebagian dari mereka mungkin masih akan mencari tahu.') +
+        p('Perhatikan pula apa yang tidak terjadi setelahnya. Tidak ada yang mencatat laporan itu di mana pun. Kalau pukul delapan malam gudang kedua mengeluh, orang yang membaca pesannya harus menggulir obrolan jauh ke atas untuk tahu bahwa ini sudah pernah disebut. Sebagian besar tidak akan menggulir.') },
       { id: 'tanda', title: 'Tanda bahwa tenangnya palsu', body:
         ul('Pelapor tidak membalas setelah menerima saranmu. Mandor sedang mengatur dua puluh orang yang menunggu masuk, jadi HP-nya di saku.',
           'Percobaanmu berhasil terlalu mulus, tanpa satu pun kesamaan dengan keadaan pelapor.',
           'Kamu tidak bisa menyebut mengapa milik pelapor gagal. “Mungkin tabletnya” belum menjelaskan mengapa tablet itu bekerja kemarin.',
           'Jam pentingnya belum tiba. Kalau shift dimulai pukul tujuh dan sekarang baru setengah tujuh, gelombang sebenarnya masih di jalan.') },
+      { id: 'sebelah', title: 'Sementara itu, di gudang', body:
+        p('Coba pindah kursi sebentar. Dua puluh orang berdiri di depan satu tablet. Mandor sudah menutup dan membuka aplikasinya, persis seperti saranmu, dan hasilnya sama. Mesin produksi harus dinyalakan tepat waktu, jadi ia mengambil keputusan yang masuk akal: semua masuk dulu, absen diurus nanti.',
+          'Dari sudut pandangnya, sistem absen sudah tidak ada malam itu. Ia tidak marah dan tidak menulis lagi, karena pekerjaannya memang menjalankan shift. Masalahnya baru kembali pada akhir bulan, ketika dua puluh orang bertanya mengapa upah satu malam hilang, dan tidak ada yang ingat pernah melaporkannya.') },
       { id: 'menit', title: 'Pakai tujuh menit itu', body:
         p('Anggap laporan berikutnya akan masuk tujuh menit lagi. Kamu tidak tahu apakah itu benar, tetapi pengandaian ini membuat waktu tenangmu berguna. Berikut contoh pengisiannya.') +
         story('Dari percobaan ke pemeriksaan', 'Urutannya dari yang paling cepat menjawab pertanyaan “siapa lagi?”.',
@@ -119,10 +124,12 @@ export const points: Point[] = [
         ul(b('Catatan kegagalan.') + ' Hitung pengguna unik yang menerima galat yang sama sejak kejadian pertama.',
           b('Yang memulai tetapi tidak selesai.') + ' Berguna ketika kegagalannya tidak tercatat sebagai galat. Bandingkan jumlah orang yang membuka halaman kirim dengan yang mencapai halaman berhasil.',
           b('Yang seharusnya ada.') + ' Biasanya ratusan transfer per jam pada Senin pagi, sekarang belasan. Angka yang turun kadang bercerita lebih banyak daripada angka galat yang naik.') +
-        p('Angka-angka ini pun punya cacat. Catatan bisa tidak lengkap. Permintaan yang tidak pernah sampai ke server tidak akan muncul di catatan server. Karena itu tulis sumbernya di sebelah angkanya, supaya orang lain tahu apa yang belum terhitung.') },
+        p('Angka-angka ini pun punya cacat. Catatan bisa tidak lengkap. Permintaan yang tidak pernah sampai ke server tidak akan muncul di catatan server. Karena itu tulis sumbernya di sebelah angkanya, supaya orang lain tahu apa yang belum terhitung.') +
+        p('Kalau waktumu hanya cukup untuk satu, mulailah dari yang pertama. Hasilnya langsung bisa dibandingkan dengan jumlah laporan, dan perbandingan itu biasanya cukup untuk memutuskan apakah kamu perlu memanggil orang lain.') },
       { id: 'lain', title: 'Prinsip yang sama di luar layar', body:
         p('Petugas kebun yang melihat satu daun berlubang tidak mencatat “satu ulat”. Ia membalik daun di sekitarnya. Pemilik kos yang mendengar satu penghuni mengeluh air kecil akan membuka keran di kamar lain.',
-          'Kesamaannya ada pada sumber bersama. Panci, kebun, pipa, dan server dipakai banyak orang sekaligus. Kalau satu orang mengalami masalah yang berasal dari sumber bersama, yang lain kemungkinan ikut kena.') },
+          'Kesamaannya ada pada sumber bersama. Panci, kebun, pipa, dan server dipakai banyak orang sekaligus. Kalau satu orang mengalami masalah yang berasal dari sumber bersama, yang lain kemungkinan ikut kena.') +
+        p('Sebaliknya, ketika sumbernya milik pribadi, seperti kunci kamar yang patah, memeriksa kamar lain jarang menghasilkan apa-apa. Jadi pertanyaan yang memisahkan keduanya selalu sama: bagian mana dari masalah ini yang dipakai bersama?') },
       { id: 'patah', title: 'Di mana prinsip ini berhenti', body:
         p('Batas bawah hanya berlaku kalau laporannya sendiri benar dan satu orang dihitung sekali. Satu pelanggan yang marah bisa mengirim keluhan lewat lima saluran. Seseorang juga bisa keliru: uangnya terkirim, tetapi ke rekening lama temannya. Dalam keadaan seperti itu, jumlah laporan malah melebihi jumlah kejadian.',
           'Masalah yang sumbernya tidak bersama juga berbeda. Layar retak milik satu orang tidak meramalkan layar orang lain.',
@@ -139,7 +146,8 @@ export const points: Point[] = [
       { id: 'enak', title: 'Kenapa diam terasa seperti jawaban', body:
         p('Bayangkan kamu membantu toko kue yang menerima pesanan lewat aplikasi. Pelanggan melapor pembayarannya berputar terus. Kamu memberi saran, lalu hening.',
           'Kepercayaan bahwa ia sudah tertolong punya dasar yang tampak kuat. Orang yang masih marah biasanya menulis lagi. Kalau ia tidak menulis, masuk akal bahwa ia sudah puas. Banyak alat tiket bahkan menutup percakapan otomatis setelah sekian hari tanpa balasan, sehingga diam secara resmi tercatat sebagai “selesai”.',
-          'Ada pula sisi manusiawinya. Menganggapnya beres membuat daftar kerja berkurang satu. Tidak ada orang yang senang membuka kembali percakapan yang tenang.') },
+          'Ada pula sisi manusiawinya. Menganggapnya beres membuat daftar kerja berkurang satu. Tidak ada orang yang senang membuka kembali percakapan yang tenang.') +
+        p('Coba balik arahnya. Kapan terakhir kali kamu sendiri mengabari layanan pelanggan bahwa masalahmu sudah selesai? Kebanyakan orang tidak melakukannya. Kalau yang berhasil saja jarang mengabari, diam jelas tidak bisa membedakan mereka dari yang gagal.') },
       { id: 'sebab', title: 'Isi keheningan itu', body:
         quad('Empat arti dari “tidak ada balasan”', 'Dari layarmu, keempatnya terlihat persis sama.',
           ['Ia tidak kecewa', 'Ia kecewa'], ['Berhasil', 'Belum berhasil'],
@@ -155,7 +163,8 @@ export const points: Point[] = [
         p('Bukti kedua sebaiknya dicari lebih dulu. Jika statusnya sudah lunas, kamu bisa mengirim kabar yang menyenangkan. Jika belum, kamu tahu bahwa diamnya bukan kabar baik, dan kamu bisa menghubungi dengan alasan yang jelas.') +
         fig('Dari hening ke status', 'Tidak ada jalur dari hening langsung ke selesai.',
           row(node('Hening', 'tidak ada balasan'), arr(), ask('Status di sistem?'), arr('lunas'), node('Selesai', 'kirim kabar baik', true)),
-          loop('Belum lunas: hubungi sekali lagi dengan jalan lain')) },
+          loop('Belum lunas: hubungi sekali lagi dengan jalan lain')) +
+        p('Siapa yang mengerjakan pemeriksaan ini? Sebaiknya orang yang memberi sarannya, karena ia tahu apa yang diharapkan terjadi. Beri jeda yang wajar, misalnya lima belas menit untuk pembayaran, dan pasang pengingat di HP. Tanpa pengingat, “nanti kucek lagi” akan kalah oleh percakapan berikutnya.') },
       { id: 'kalimat', title: 'Status ketiga untuk yang belum pasti', body:
         p('Kalau pilihan di alat kerjamu hanya “terbuka” dan “selesai”, orang akan memilih selesai karena terbuka terasa menggantung. Tambahkan satu keadaan di tengah: ' + b('belum terkonfirmasi') + '. Tiket di keadaan ini boleh tidak dikerjakan aktif, tetapi tetap muncul saat orang mencari keluhan serupa.',
           'Untuk menghubungi kembali, tulis pesan yang tidak menuntut banyak:') +
@@ -185,21 +194,24 @@ export const points: Point[] = [
           'Versi yang berjalan di server. Rilis bertahap berarti sebagian orang mendapat kode baru dan sebagian belum.',
           'Fitur yang dinyalakan untuk kelompok tertentu.',
           'Data tersimpan di HP, misalnya jadwal yang diambil sejam lalu dan belum disegarkan.') +
-        p('Pada contoh ini, versi aplikasi pelapor dan versimu sama. Pertanyaan kedua terjawab ya. Tulis hasilnya walaupun membosankan, sebab satu kemungkinan sudah bisa dicoret.') },
+        p('Pada contoh ini, versi aplikasi pelapor dan versimu sama. Pertanyaan kedua terjawab ya. Tulis hasilnya walaupun membosankan, sebab satu kemungkinan sudah bisa dicoret.') +
+        p('Kalau versinya berbeda, jangan langsung meminta pelapor memperbarui aplikasi. Pertanyaannya adalah apakah versi lama itu masih kamu dukung. Kalau masih, kegagalannya tetap tanggung jawabmu, dan orang lain dengan versi serupa kemungkinan mengalami hal yang sama.') },
       { id: 'jeda', title: '3. Apakah jeda antarlangkahnya mirip?', body:
         p('Pertanyaan ini paling jarang diajukan. Kamu tahu persis apa yang akan ditekan, jadi seluruh alur kamu selesaikan dalam dua puluh detik. Pelapor memilih jam, lalu bertanya ke grup teman-temannya siapa yang ikut, menunggu jawaban, membuka aplikasi bank, dan baru membayar.') +
         story('Alur yang sama, tempo berbeda', 'Jam contoh. Yang gagal adalah jarak antara langkah kedua dan ketiga.',
           { at: '19.02', title: 'Memilih jam delapan', text: 'Jadwal hijau. Lapangan ditahan untuknya selama sepuluh menit.' },
           { at: '19.05', title: 'Bertanya ke grup', text: '“Jadi main kan? Siapa yang patungan?”' },
           { at: '19.14', title: 'Kembali dan membayar', text: 'Masa tahan sudah habis. Orang lain mengambilnya. Layarnya masih menampilkan hijau.', mood: 'down', tag: 'Gagal di sini' }) +
-        p('Ulangi percobaanmu dengan jeda dua belas menit, sambil akun kedua mengambil jam yang sama. Kali ini kegagalannya muncul. Percobaan cepatmu tadi tidak salah, hanya tidak pernah melewati titik yang bermasalah.') },
+        p('Ulangi percobaanmu dengan jeda dua belas menit, sambil akun kedua mengambil jam yang sama. Kali ini kegagalannya muncul. Percobaan cepatmu tadi tidak salah, hanya tidak pernah melewati titik yang bermasalah.') +
+        p('Selain lama menunggu, tiru juga gangguannya. Pindah ke aplikasi lain, biarkan layar mati, lalu kembali. Matikan data sebentar di tengah jalan. Tekan tombol kembali satu kali. Orang sungguhan jarang berjalan lurus, dan banyak kegagalan tinggal di belokan-belokan kecil itu.') },
       { id: 'tulis', title: 'Tulis persis sejauh yang kamu tahu', body:
         p('Kalau ada satu jawaban “tidak” atau “belum tahu”, masukkan ke kalimatmu. Polanya: apa yang berhasil, di mana, dan apa yang belum dicoba.') +
         vs('Tiga kalimat yang diperbaiki', 'Terlalu lebar', 'Sesuai bukti',
           ['“Di sini normal”', '“Di server uji berhasil, server sebenarnya belum kucoba”'],
           ['“Tidak bisa diulang”', '“Tiga kali dengan alur cepat berhasil, belum dengan jeda”'],
           ['“Mungkin HP-nya”', '“Versinya sama denganku, jenis HP-nya beda”']) +
-        p('Kolom kanan membuat teman setimmu tahu di mana bisa membantu. Seseorang bisa menjawab, “Aku punya akses server sebenarnya, kucek.” Tidak ada yang bisa menyambung kalimat “normal”.') },
+        p('Kolom kanan membuat teman setimmu tahu di mana bisa membantu. Seseorang bisa menjawab, “Aku punya akses server sebenarnya, kucek.” Tidak ada yang bisa menyambung kalimat “normal”.') +
+        p('Biasakan juga menyebut jumlah percobaan. “Berhasil satu kali” dan “berhasil sepuluh kali dengan jeda berbeda” adalah dua tingkat keyakinan yang jauh jaraknya. Masalah yang muncul sekali dari lima percobaan akan sering lolos dari orang yang berhenti setelah percobaan pertama.') },
       { id: 'daftar', title: 'Daftar satu menit', body:
         checks('Sebelum mengabarkan hasil percobaan',
           'Aku tahu server mana yang kupakai barusan',
@@ -219,7 +231,8 @@ export const points: Point[] = [
     sections: [
       { id: 'pilih', title: 'Cari momen berbaliknya', body:
         p('Hampir setiap orang yang merawat sistem punya cerita semacam itu, entah soal kasir, situs sekolah, atau formulir panitia. Pilih satu milikmu. Yang dicari adalah ' + b('titik balik') + ': detik ketika keyakinanmu berpindah dari “dia” ke “kita”.',
-          'Kalau kamu tidak ingat pernah keliru, jangan buru-buru merasa aman. Mungkin kamu jarang keliru. Mungkin juga tidak ada yang pernah memberitahumu.') },
+          'Kalau kamu tidak ingat pernah keliru, jangan buru-buru merasa aman. Mungkin kamu jarang keliru. Mungkin juga tidak ada yang pernah memberitahumu.') +
+        p('Untuk mempercepat pencarian, buka percakapan lama dan cari kata “mungkin”, “coba restart”, atau “di aku bisa”. Kalimat-kalimat itu penanda yang baik. Baca sepuluh pesan sesudahnya dan lihat bagaimana ceritanya berlanjut.') },
       { id: 'dasar', title: 'Apa yang membuatmu yakin waktu itu?', body:
         p('Tuliskan dasar keyakinanmu, lalu cocokkan dengan tabel ini.') +
         table(['Dasarnya', 'Yang perlu ditanyakan'],
@@ -236,7 +249,8 @@ export const points: Point[] = [
           { name: 'Pesan berikutnya', from: 5, to: 40 },
           { name: 'Telepon orang kesal', from: 20, to: 70 },
           { name: 'Obrolan esok hari', from: 120, to: 120, note: 'atau lebih' }) +
-        p('Kalau jawabanmu ada di baris pertama, kamu menemukannya sendiri. Pada baris lain, orang lain yang membawa kabarnya. Jarak antara baris pertama dan barismu adalah waktu yang bisa direbut kembali, tanpa keahlian baru, cukup dengan membuka catatan lebih awal.') },
+        p('Kalau jawabanmu ada di baris pertama, kamu menemukannya sendiri. Pada baris lain, orang lain yang membawa kabarnya. Jarak antara baris pertama dan barismu adalah waktu yang bisa direbut kembali, tanpa keahlian baru, cukup dengan membuka catatan lebih awal.') +
+        p('Perhatikan juga reaksimu saat titik balik itu datang. Ada yang langsung mengumumkan, “Aku keliru, ini bukan cuma satu warung.” Ada yang diam-diam mulai memperbaiki dan berharap jawaban lamanya terlupakan. Pilihan kedua sangat manusiawi, dan membuat orang lain terus memakai dugaan yang sudah kamu tinggalkan. Kalau itu yang terjadi, catat berapa lama jeda antara kamu tahu dan kamu memberi tahu.') },
       { id: 'ucapan', title: 'Bagaimana jawabanmu diterima orangnya?', body:
         p('Baca ulang balasanmu dari kursi pemilik warung. Pembeli menunggu struk. Ia sudah mematikan dan menyalakan printer tiga kali sebelum menulis kepadamu. Lalu ia membaca, “Mungkin printernya, Bu.”',
           'Apa yang ia kerjakan sesudah itu? Mungkin meminjam printer tetangga, mungkin membeli kabel baru. Tebakanmu berubah menjadi biaya di pihaknya. Kalau kamu bisa memperkirakan biaya itu, tulis. Ini membantu lebih banyak daripada merasa bersalah secara umum.',

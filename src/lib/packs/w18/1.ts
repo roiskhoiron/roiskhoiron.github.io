@@ -59,7 +59,12 @@ export const points: Point[] = [
         p('Situasi seperti ini punya bobot khusus. Penumpang sudah menepati bagiannya, uangnya sudah berpindah, dan kerugiannya punya jam. Begitu kapal lepas tali, perbaikan paling elegan pun tidak menolongnya lagi.') },
       { id: 'tarikan', title: 'Yang sedang berlangsung di kepalamu', body:
         p('Dalam beberapa detik kamu menghitung: satu orang, mungkin layar HP-nya redup, mungkin salah gerbang, sepuluh menit juga selesai. Semua itu mungkin benar. Masalahnya, kamu menyusun ukuran dari jumlah pesan dan dari keinginan untuk pulang, sedangkan sistem belum ditanya sama sekali.',
-          'Dugaan boleh ada. Yang perlu dijaga adalah tempatnya: dugaan tinggal di kepala atau di catatan, belum masuk ke balasan, dan belum menentukan apakah kamu membuka laptop.') },
+          'Dugaan boleh ada. Yang perlu dijaga adalah tempatnya: dugaan tinggal di kepala atau di catatan, belum masuk ke balasan, dan belum menentukan apakah kamu membuka laptop.') +
+        p('Ada cara cepat untuk menguji dirimu. Andaikan pesan yang sama datang dari penumpang yang kamu kenal, misalnya orang tuamu, dan mereka sedang berdiri di gerbang itu. Kalau kamu langsung membuka laptop dalam pengandaian tersebut, berarti pesannya memang layak dibuka. Yang menahanmu tadi hanya jarak.') },
+      { id: 'petugas', title: 'Ada orang ketiga di gerbang', body:
+        p('Di antara kamu dan penumpang ada petugas gerbang, dan ia sering terlupakan. Ia melihat hal yang tidak muncul di layarmu: berapa orang yang menepi, apakah gerbang sebelah juga merah, dan apakah penumpang yang ditolak tadi akhirnya naik lewat pintu samping.',
+          'Petugas juga memegang satu-satunya alat yang bekerja sekarang, yaitu wewenang untuk mempersilakan orang masuk. Supaya ia berani memakainya, ia butuh kepastian darimu. “Tiket atas nama itu memang lunas, silakan dicatat dan dipersilakan” adalah kalimat yang bisa ia pertanggungjawabkan kepada atasannya. “Coba dibantu dulu ya” tidak memberinya pegangan apa pun.',
+          'Jadi sebelum menelepon, pastikan dulu status satu tiket itu di sistem. Butuh satu menit, dan jawabanmu berubah dari dugaan menjadi izin.') },
       { id: 'tanda', title: 'Tanda bahwa ini perlu dibuka sekarang', body:
         ul('Pelapor menyebut waktu yang akan habis: jadwal berangkat, giliran dokter, toko yang mau tutup.',
           'Ada orang lain di sekitarnya. Kata “antre”, “di belakang saya”, atau “petugasnya juga bingung” menandakan kejadian ini punya saksi.',
@@ -90,7 +95,7 @@ export const points: Point[] = [
     lead: 'Seorang mahasiswa menulis, “Buku yang kupinjam hilang.” Di sistem perpustakaan digital, tidak ada satu pun buku yang hilang. Dua-duanya berkata benar.',
     sections: [
       { id: 'dua-bahasa', title: 'Dua bahasa untuk satu kejadian', body:
-        p('Mahasiswa itu membuka aplikasi untuk membaca bab yang akan diujikan besok. Rak pinjamannya kosong. Dari kursinya, kata yang tepat memang “hilang”.',
+        p('Mahasiswa itu membuka aplikasi untuk membaca materi yang akan diujikan besok. Rak pinjamannya kosong. Dari kursinya, kata yang tepat memang “hilang”.',
           'Di sisi sistem, yang terjadi mungkin sangat berbeda: daftar pinjaman gagal dimuat, lalu aplikasi menampilkan rak kosong karena tidak membedakan “tidak ada pinjaman” dari “gagal mengambil data”. Bukunya masih tercatat atas namanya.',
           'Pengguna berbicara tentang ' + b('tujuan dan hambatan') + '. Sistem mencatat ' + b('peristiwa') + '. Keduanya menggambarkan kejadian yang sama dari sisi berbeda, dan hanya satu pihak yang bisa melihat dua sisi itu sekaligus, yaitu kamu.') },
       { id: 'tiga', title: 'Tiga hal yang selalu ada di keluhan', body:
@@ -103,7 +108,8 @@ export const points: Point[] = [
       { id: 'kenapa', title: 'Kenapa terjemahannya jangan dibebankan ke pelapor', body:
         p('Pengguna tidak punya akses ke catatan server, tidak tahu nama bagian-bagian aplikasimu, dan biasanya sedang terganggu. Meminta mereka memakai istilah teknis menghasilkan salah satu dari dua hal: mereka berhenti melapor, atau mereka menebak istilah.',
           'Tebakan lebih merepotkan daripada kepolosan. Orang yang menulis “servernya down” mungkin hanya kehilangan sinyal di tangga. Orang yang menulis “akunku diretas” mungkin baru saja dikeluarkan otomatis karena sesinya habis. Kalau kamu langsung percaya istilahnya, penyelidikan dimulai dari kesimpulan yang salah.',
-          'Karena itu kata-kata polos layak disimpan. “Rak kosong, tulisannya belum ada pinjaman” menunjuk ke layar tertentu, dan layar itu bisa kamu cari di kode dalam hitungan detik.') },
+          'Karena itu kata-kata polos layak disimpan. “Rak kosong, tulisannya belum ada pinjaman” menunjuk ke layar tertentu, dan layar itu bisa kamu cari di kode dalam hitungan detik.') +
+        p('Tugas kita adalah menampung kata-kata itu apa adanya, lalu mengerjakan terjemahannya di belakang. Pelapor cukup menjadi saksi. Seorang saksi menceritakan apa yang ia lihat dan dengar, dan ceritanya tetap berharga walaupun ia tidak tahu nama pasal yang dilanggar.') },
       { id: 'kamus', title: 'Kamus kecil dari keluhan ke pemeriksaan', body:
         p('Terjemahan bukan ilmu pasti. Setiap keluhan punya beberapa kemungkinan, jadi perlakukan kolom kanan sebagai tempat mulai mencari.') +
         table(['Kata pengguna', 'Yang ia alami', 'Mulai periksa'],
@@ -114,7 +120,8 @@ export const points: Point[] = [
         p('Baris terakhir contoh bagus untuk bertanya balik satu kali. “Waktu keluar sendiri, muncul halaman masuk atau aplikasinya tertutup?” Pertanyaan itu bisa dijawab siapa saja, dan jawabannya membelah pencarianmu menjadi dua.') },
       { id: 'bengkel', title: 'Montir sudah lama melakukannya', body:
         p('Pemilik motor datang ke bengkel dan berkata, “Bunyinya krek-krek kalau belok.” Montir yang baik tidak meminta nama komponennya. Ia bertanya belok ke mana, pada kecepatan berapa, dan sejak kapan. Lalu ia mencobanya sendiri.',
-          'Kalimat “krek-krek kalau belok” justru lebih berharga daripada “sepertinya bearing rusak”. Yang pertama hasil pengamatan, yang kedua kesimpulan. Pengamatan masih bisa ditafsirkan ulang ketika dugaan awal meleset, sedangkan kesimpulan yang keliru harus dibongkar dulu.') },
+          'Kalimat “krek-krek kalau belok” justru lebih berharga daripada “sepertinya bearing rusak”. Yang pertama hasil pengamatan, yang kedua kesimpulan. Pengamatan masih bisa ditafsirkan ulang ketika dugaan awal meleset, sedangkan kesimpulan yang keliru harus dibongkar dulu.') +
+        p('Pola serupa dipakai penerima panggilan darurat. Mereka bertanya apakah korban bisa menjawab ketika dipanggil, apakah dadanya bergerak, dan di mana lokasinya. Penelepon tidak diminta menyebut nama penyakit. Pertanyaannya sudah dirancang agar orang awam bisa menjawab, dan penerjemahannya dikerjakan oleh orang yang terlatih.') },
       { id: 'batas', title: 'Kapan cara ini tidak cukup', body:
         p('Ada laporan yang cerita manusianya memang tidak mencukupi. Pengembang lain yang memakai API-mu boleh dimintai isi permintaan dan kode balasannya, karena mereka memilikinya. Rekan setim juga sewajarnya menyertakan langkah mengulang masalah.',
           'Ada pula keluhan yang terjemahannya berujung di luar kode. “Hilang” bisa berarti masa pinjamnya memang habis, dan aplikasimu tidak pernah memberi tahu. Tidak ada yang rusak secara teknis, tetapi orang itu tetap kehilangan buku pada malam sebelum ujian. Pekerjaan rumahnya ada di pesan yang ditampilkan.',
@@ -148,6 +155,10 @@ export const points: Point[] = [
           ['Foto layar', 'Halaman, tulisan galat, kadang jam di pojok layar'],
           ['Nama tempat', 'Apakah hanya satu sekolah atau semuanya']) +
         p('Bandingkan dengan jawaban formulir. Jenis HP baru berguna kalau catatan menunjukkan masalahnya memang hanya di HP tertentu. Menanyakannya di awal berarti mengumpulkan jawaban untuk pertanyaan yang belum tentu muncul.') },
+      { id: 'antrean', title: 'Pisahkan dua antrean yang sering tercampur', body:
+        p('Sebagian kekacauan muncul karena satu tiket membawa dua pertanyaan sekaligus. Pertanyaan pertama: apakah ada orang yang harus ditolong sekarang? Pertanyaan kedua: apakah kita sudah tahu cukup banyak untuk memperbaiki kodenya? Label “informasi kurang” menjawab pertanyaan kedua, lalu tanpa sengaja ikut menutup yang pertama.',
+          'Pada kasus rapor, orang tua itu bisa ditolong tanpa satu pun perubahan kode. Sekolah masih punya salinan nilainya. Petugas tata usaha bisa mengirim berkasnya, atau menerima daftar ulang lebih dulu dan mencocokkan rapornya belakangan. Bantuan itu hanya memerlukan nama anak dan sekolahnya.',
+          'Sesudah orangnya tertolong, laporan yang kabur boleh dibedah dengan tenang. Kamu punya waktu untuk mencari pola, menghubungi pelapor pada jam yang lebih baik, dan meminta keterangan tambahan dari seseorang yang sekarang sudah tidak panik.') },
       { id: 'ganti', title: 'Ganti aturannya: cari dulu, tanya satu', body:
         ol('Beri diri sendiri lima menit untuk mencari dengan bahan yang ada.',
           'Kalau ketemu, balas dengan kabar. Pelapor tidak perlu ditanya apa pun.',
@@ -176,10 +187,12 @@ export const points: Point[] = [
         p('Pesannya santai dan panjang. Kalau kamu hanya menulis “loker rusak” di grup, sebagian besar isinya lenyap. Ambil empat hal, dalam urutan ini.') },
       { id: 'jam', title: '1. Jam kejadian, terpisah dari jam pesan', body:
         p('Pesan diterima pukul 18.42. Kejadiannya “setengah tujuh kurang”, jadi sekitar 18.25. Selisih tujuh belas menit itu menentukan apakah kamu menemukan jejaknya. Mencari di catatan sekitar 18.42 mungkin menghasilkan nol temuan dan kesimpulan keliru bahwa tidak ada masalah.',
-          'Tulis keduanya, lengkap dengan zona waktu kalau penggunamu tersebar. Pelapor di Makassar menyebut 19.25 untuk saat yang sama dengan 18.25 di Jakarta, sedangkan server sering menyimpan jam dalam UTC, yaitu 11.25. Satu baris yang jelas menghindarkan tim mencari di jam yang salah.') },
+          'Tulis keduanya, lengkap dengan zona waktu kalau penggunamu tersebar. Pelapor di Makassar menyebut 19.25 untuk saat yang sama dengan 18.25 di Jakarta, sedangkan server sering menyimpan jam dalam UTC, yaitu 11.25. Satu baris yang jelas menghindarkan tim mencari di jam yang salah.') +
+        p('Kalau pelapor tidak yakin, minta ia melihat riwayat di HP-nya: jam foto diambil, jam pesan kode diterima, atau jam pembayaran. Semuanya lebih teliti daripada ingatan, dan bisa dilihat sambil berdiri di depan loker.') },
       { id: 'tempat', title: '2. Tempat atau halaman yang dipakai', body:
         p('“Loker stasiun dekat pintu timur” cukup untuk menemukan nomor perangkatnya. Pada aplikasi tanpa lokasi fisik, padanannya adalah nama halaman, tombol yang ditekan, atau cabang yang dipilih.',
-          'Tempat berguna dua kali. Sekarang ia mempersempit pencarian, dan nanti ia menjadi pembanding. Begitu laporan kedua datang dari loker lain, kamu tahu bahwa masalahnya tidak tinggal di satu perangkat.') },
+          'Tempat berguna dua kali. Sekarang ia mempersempit pencarian, dan nanti ia menjadi pembanding. Begitu laporan kedua datang dari loker lain, kamu tahu bahwa masalahnya tidak tinggal di satu perangkat.') +
+        p('Kalau pelapor menyebut tempat dengan istilahnya sendiri, tulis istilah itu juga. “Yang dekat tukang roti” mungkin tidak ada di basis datamu, tetapi petugas stasiun langsung tahu loker mana yang dimaksud.') },
       { id: 'kata', title: '3. Kata-kata asli pelapor', body:
         p('Salin, jangan ringkas. Kalimat “layarnya bilang berhasil tapi pintunya ga kebuka” membedakan dua kemungkinan besar. Kode diterima oleh sistem, lalu perintah membuka pintu tidak sampai atau tidak dijalankan. Ringkasan “kode tidak bisa” menghapus pembedaan itu dan mengirim temanmu memeriksa pembuatan kode.') +
         vs('Satu kalimat, dua arah pencarian', 'Hasil ringkasan', 'Kata asli',
@@ -188,7 +201,8 @@ export const points: Point[] = [
           ['Arah keliru sejak awal', 'Satu bagian sudah dicoret']) },
       { id: 'terakhir', title: '4. Hal terakhir yang berhasil', body:
         p('Ada dua jawaban di pesan itu. Dalam percobaan ini, langkah terakhir yang berhasil adalah kode diterima. Dalam rentang hari, loker masih normal pada pagi hari. Yang pertama menunjukkan ' + b('di mana') + ' mencari, yang kedua menunjukkan ' + b('sejak kapan') + '.',
-          'Kalau pelapor tidak menyebutnya, pertanyaannya mudah: “Sampai langkah mana yang masih jalan?” Hampir semua orang bisa menjawab ini tanpa pengetahuan teknis.') },
+          'Kalau pelapor tidak menyebutnya, pertanyaannya mudah: “Sampai langkah mana yang masih jalan?” Hampir semua orang bisa menjawab ini tanpa pengetahuan teknis.') +
+        p('Hati-hati membedakan “berhasil” dari “tampak berhasil”. Layar loker menulis berhasil, dan kamu belum tahu apa yang diperiksa layar itu sebelum menulisnya. Bisa jadi ia hanya memastikan kodenya cocok, tanpa menunggu kabar dari kunci pintu. Catat sebagai “layar menampilkan berhasil”, supaya orang yang menyelidiki tidak menganggap pintunya sudah menerima perintah.') },
       { id: 'hasil', title: 'Hasil jadinya', body:
         table(['Catatan', 'Isi'],
           ['Jam kejadian', 'Sekitar 18.25 WIB (pesan diterima 18.42)'],
@@ -220,7 +234,8 @@ export const points: Point[] = [
       { id: 'bunyi', title: 'Apa bunyi persis pesan pertamanya?', body:
         p('Salin kalimatnya. Lalu tandai kata mana yang membuatmu menganggapnya kecil atau besar.',
           'Banyak orang menemukan bahwa penentunya adalah nada. Pesan sopan dengan “maaf mengganggu” ditaruh di belakang, sedangkan pesan berhuruf kapital dikerjakan duluan. Kalau itu yang kamu temukan, urutan kerjamu selama ini mungkin dipengaruhi oleh watak pengirim lebih daripada keadaan pengguna.',
-          'Kalau penentunya adalah akibat, misalnya “kasir tidak bisa mencetak struk”, kamu sudah membaca di tempat yang tepat.') },
+          'Kalau penentunya adalah akibat, misalnya “kasir tidak bisa mencetak struk”, kamu sudah membaca di tempat yang tepat.') +
+        p('Perhatikan juga siapa yang meneruskan pesannya. Laporan dari atasan dan laporan dari petugas gudang bisa berisi kalimat yang sama persis, sementara kecepatanmu menjawabnya berbeda. Bandingkan jam balasanmu untuk keduanya, kalau contohnya ada.') },
       { id: 'pikir', title: 'Apa yang langsung kamu pikirkan?', body:
         p('Jawab dengan kalimat mentahnya. Tidak ada yang akan membacanya.') +
         table(['Kalimat di kepala', 'Yang mungkin ditunjukkannya'],
@@ -228,7 +243,8 @@ export const points: Point[] = [
           ['“Aduh, yang tadi siang kurilis.”', 'Kamu sudah punya petunjuk; ucapkan ke tim segera'],
           ['“Semoga ada yang lain yang lihat.”', 'Belum jelas siapa yang bertugas sesudah jam kerja'],
           ['“Oke, sejak jam berapa?”', 'Kebiasaan memeriksa sudah terbentuk']) +
-        p('Tidak satu pun dari kalimat itu membuatmu orang yang buruk. Tubuh lelah memang mencari jalan pulang. Gunanya mengenali kalimat tersebut adalah supaya lain kali kamu mendengarnya sebagai tanda untuk memeriksa, sebelum ia berubah menjadi jawaban di grup.') },
+        p('Tidak satu pun dari kalimat itu membuatmu orang yang buruk. Tubuh lelah memang mencari jalan pulang. Gunanya mengenali kalimat tersebut adalah supaya lain kali kamu mendengarnya sebagai tanda untuk memeriksa, sebelum ia berubah menjadi jawaban di grup.') +
+        p('Kalau kamu menulis lebih dari satu kalimat, beri nomor menurut urutan munculnya. Kalimat pertama biasanya tentang dirimu, dan kalimat kedua atau ketiga baru tentang pengguna. Urutan itu wajar. Yang layak diperhatikan adalah pada kalimat keberapa kamu mulai mengetik balasan.') },
       { id: 'tarikan', title: 'Seberapa kuat tiap tarikan sore itu?', body:
         p('Beri nilai nol sampai lima untuk keempat hal berikut menurut ingatanmu. Gambar ini hanya contoh isian.') +
         dots('Contoh isian seseorang', 'Bandingkan baris terakhir dengan baris lainnya.',
@@ -239,7 +255,8 @@ export const points: Point[] = [
         p('Kalau baris bukti paling pendek, keputusanmu dibuat sebelum ada bahan. Hasil akhirnya bisa saja baik karena kebetulan masalahnya memang kecil. Nilai ' + b('caranya') + ', sebab cara itulah yang akan terulang.') },
       { id: 'ujung', title: 'Bagaimana malam itu berakhir, dan siapa yang membayarnya?', body:
         p('Ada tiga ujung yang umum. Ternyata sebentar, lalu kamu pulang. Ternyata panjang, dan kamu menyesal tidak memulai lebih awal. Atau kamu pulang seperti biasa, dan baru tahu besok paginya bahwa orang lain yang menanganinya.',
-          'Ujung ketiga perlu dilihat pelan-pelan. Mungkin admin toko mencatat pesanan dengan tangan sampai malam. Mungkin seorang teman setim membuka laptop di meja makan. Tuliskan siapa orangnya. Kalau kamu tidak tahu, itu juga jawaban: tidak ada jalur yang memberitahumu.') },
+          'Ujung ketiga perlu dilihat pelan-pelan. Mungkin admin toko mencatat pesanan dengan tangan sampai malam. Mungkin seorang teman setim membuka laptop di meja makan. Tuliskan siapa orangnya. Kalau kamu tidak tahu, itu juga jawaban: tidak ada jalur yang memberitahumu.') +
+        p('Untuk ujung pertama pun ada pertanyaan lanjutan. Dari mana kamu tahu bahwa masalahnya sudah selesai sebelum pulang? Kalau jawabannya “pelapornya bilang sudah bisa” atau “kulihat transaksinya masuk”, kamu menutupnya dengan bukti. Kalau jawabannya “tidak ada kabar lagi”, mungkin kamu pulang dengan tenang karena beruntung, dan sore yang serupa bisa berakhir lain.') },
       { id: 'langkah', title: 'Satu langkah untuk sore berikutnya', body:
         p('Pilih satu saja sesuai temuanmu, dan kerjakan selagi keadaan tenang.') +
         checks('Pilih yang paling cocok',
