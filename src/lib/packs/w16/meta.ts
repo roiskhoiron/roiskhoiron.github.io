@@ -9,7 +9,7 @@ export const notes: BlogPost[] = [
   "slug": "w16-prolog-dunia-di-luar-meja-kerja",
   "title": "Dunia di Luar Meja Kerja",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Mobile",

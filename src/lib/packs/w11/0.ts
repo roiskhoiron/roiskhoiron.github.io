@@ -80,7 +80,8 @@ export const points: Point[] = [
       { id: 'jejak', title: 'Jejak satu kotak catatan', body:
         p('Seorang guru minta kolom catatan dipanjangkan. Isinya ternyata jadwal, sementara kalender yang dibuat sebulan kosong. Dugaan “belum paham” melahirkan tutorial yang dipencet sampai hilang. Foto buku tulis menjelaskan bentuknya, dan setengah jam duduk di sampingnya menjelaskan sebabnya: jadwal berubah saat ia sedang menelepon.',
           'Hasil akhirnya satu baris tawaran di bawah kotak yang sama. Orang tetap mengetik seperti biasa, dan kalender terisi dengan satu ketukan.',
-          'Bayangkan jalan yang lain. Kolomnya dipanjangkan, tiketnya ditutup, dan tahun depan ada yang bertanya di rapat kenapa kalender tidak laku. Datanya selama itu ada di depan mata, tertulis dengan singkatan.') },
+          'Bayangkan jalan yang lain. Kolomnya dipanjangkan, tiketnya ditutup, dan tahun depan ada yang bertanya di rapat kenapa kalender tidak laku. Datanya selama itu ada di depan mata, tertulis dengan singkatan.',
+          'Yang membedakan kedua jalan itu hanyalah satu jeda kecil: seseorang membaca isi kolomnya sebelum mengubah ukurannya.') },
       { id: 'enam', title: 'Enam gagasan dalam enam baris', body:
         table(['Gagasan', 'Yang perlu diingat', 'Kalimat siap pakai'],
           ['Isi kolom', 'Kolom bebas menampung kebutuhan tanpa tempat.', '“Boleh saya lihat contoh isinya?”'],

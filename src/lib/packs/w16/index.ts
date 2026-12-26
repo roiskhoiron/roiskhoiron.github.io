@@ -8,7 +8,7 @@ export const entries: PointEntry[] = [
   "slug": "w16-prolog-dunia-di-luar-meja-kerja",
   "title": "Dunia di Luar Meja Kerja",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Mobile",
@@ -464,7 +464,7 @@ export const entries: PointEntry[] = [
    "Refleksi",
    "Kompromi"
   ],
-  "excerpt": "Mengurangi fitur yang disukai orang terasa seperti langkah mundur. Panduan bertanya pada diri sendiri: siapa yang diuntungkan, siapa yang membayar, dan siapa yang belum diajak bicara."
+  "excerpt": "Mengurangi fitur yang disukai orang terasa seperti langkah mundur. Panduan bertanya: siapa yang diuntungkan, siapa yang membayar, siapa yang belum diajak bicara."
  },
  {
   "no": 31,

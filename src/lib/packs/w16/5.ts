@@ -11,8 +11,9 @@ export const points: Point[] = [
     sections: [
       { id: 'jalan', title: 'Satu laporan di pinggir jalan', body:
         p('Bayangkan aplikasi untuk petugas yang melaporkan jalan berlubang. Petugas berhenti, memotret lubang, menandai lokasi, menulis catatan, lalu menekan Kirim. Kadang laporannya sampai. Kadang tidak, dan tidak ada yang tahu kenapa.',
-          'Di kantor, laporannya selalu sampai. Maka kamu mengubah sesuatu yang tampak mencurigakan, mencobanya sekali, melihatnya berhasil, dan merilisnya. Minggu berikutnya keluhan yang sama datang lagi. Kamu tidak pernah tahu apakah perubahanmu berpengaruh, karena di mejamu kegagalan itu memang tidak pernah hadir.',
-          'Langkah pertamanya karena itu bukan perbaikan. Buatlah kegagalannya hadir.') },
+          'Di kantor, laporannya selalu sampai. Maka kamu mengubah sesuatu yang tampak mencurigakan, mencobanya sekali, melihatnya berhasil, dan merilisnya. Beberapa hari kemudian keluhan yang sama datang lagi. Kamu tidak pernah tahu apakah perubahanmu berpengaruh, karena di mejamu kegagalan itu memang tidak pernah hadir.',
+          'Maka perbaikan ditunda dulu. Buatlah kegagalannya hadir.') +
+        p('Mengundang kegagalan terasa terbalik, karena biasanya kamu berusaha menghindarinya. Anggaplah seperti dokter yang menekan bagian yang sakit. Tanpa reaksi itu, ia hanya menebak.') },
       { id: 'tiru', title: 'Peralatan untuk meniru', body:
         p('Hampir semua gangguan lapangan punya tiruan yang murah. Tiruannya tidak sempurna, tetapi bisa diulang kapan saja.') +
         table(['Di lapangan', 'Tiruannya di meja', 'Yang diamati'],
@@ -67,13 +68,15 @@ export const points: Point[] = [
         p('Di antara kalian ada satu HP yang dulu mati setiap pukul tiga. Koordinator belum pernah melihatnya mati. Yang ia lihat hanya titik yang hilang, dan selama ini ia mengira sopirnya lupa.') },
       { id: 'sedang', title: 'Yang sebenarnya sedang terjadi', body:
         p('Kamu mengira sedang mempertahankan keputusan teknis. Koordinator mengira sedang melaporkan kerusakan. Padahal yang ada di meja adalah ' + b('pembagian biaya') + ': sebelum hari ini, biaya peta yang bergerak dibayar sopir dengan baterainya. Sejak kemarin, biaya baterai yang awet dibayar koordinator dengan telepon dari orang tua.',
-          'Kesalahannya juga perlu diakui dengan jujur. Keputusan menukar dua kebutuhan itu dibuat di mejamu, sendirian, lalu diketahui koordinator dari layar yang diam. Walaupun pertukarannya tepat, caranya membuat orang kehilangan alat kerja tanpa pemberitahuan.') },
+          'Kesalahannya juga perlu diakui dengan jujur. Keputusan menukar dua kebutuhan itu dibuat di mejamu, sendirian, lalu diketahui koordinator dari layar yang diam. Walaupun pertukarannya tepat, caranya membuat orang kehilangan alat kerja tanpa pemberitahuan.') +
+        p('Kabar baiknya, protes itu sendiri memberi pengetahuan baru. Kemarin kamu mengira peta hanya hiasan di layar kantor. Sekarang kamu tahu ada orang yang menggantungkan jawabannya kepada orang tua pada titik-titik tersebut.') },
       { id: 'awal', title: 'Tanda yang bisa terlihat lebih awal', body:
         ul('Kamu menulis “tidak ada dampak ke pihak lain” tanpa menanyai siapa pun.',
           'Fitur yang kamu kurangi muncul di layar yang tidak pernah kamu buka sendiri.',
           'Rekanmu bertanya “yang di kantor sudah tahu?” dan kamu menjawab “nanti”.',
           'Catatan rilis hanya menyebut yang membaik.') +
-        p('Tanda terakhir gampang diperbaiki. Setiap kali menulis apa yang bertambah, tulis juga apa yang berkurang. Kalau baris kedua kosong, kemungkinan besar kamu belum mencarinya.') },
+        p('Tanda terakhir gampang diperbaiki. Setiap kali menulis apa yang bertambah, tulis juga apa yang berkurang. Kalau baris kedua kosong, kemungkinan besar kamu belum mencarinya.') +
+        p('Ada cara murah untuk memeriksanya sebelum rilis berikutnya. Cari setiap layar yang membaca data yang kamu ubah, lalu sebutkan siapa yang membukanya. Untuk setiap nama yang belum kamu ajak bicara, kirim satu kalimat pemberitahuan.') },
       { id: 'sepuluh', title: 'Sepuluh menit pertama', body:
         story('Dari membela diri ke bertanya', 'Pembagian waktunya contoh. Urutannya menjaga agar solusi tidak datang sebelum kebutuhannya jelas.',
           { at: 'Menit 0–1', title: 'Akui kejadiannya', text: '“Betul, itu perubahanku kemarin. Seharusnya kukabari dulu.”' },
@@ -93,7 +96,8 @@ export const points: Point[] = [
       { id: 'mundur', title: 'Kalau harus kembali dulu', body:
         p('Ada keadaan ketika perubahanmu sebaiknya dicabut hari itu juga. Misalnya peta dipakai untuk urusan keselamatan, seperti mencari mobil yang tidak kunjung tiba. Kembalikan perilaku lama, terima baterai yang boros selama beberapa hari, dan pakai waktu itu untuk menyepakati jalan tengahnya.',
           'Mencabut sementara tidak berarti sopirnya kalah. Tulis alasannya beserta tanggal peninjauan, lalu kabari juga para sopir. Mereka akan melihat baterainya turun lagi dan berhak tahu sebabnya.') +
-        quote('“Untuk sementara lokasi kembali dikirim terus sampai Kamis. Kamis siang kita putuskan bersama jarak waktunya. Bawa charger dulu ya.”') },
+        quote('“Untuk sementara lokasi kembali dikirim terus sampai Kamis. Kamis siang kita putuskan bersama jarak waktunya. Bawa charger dulu ya.”') +
+        p('Setelah keputusan akhirnya dibuat, tulis dalam dua baris: apa yang dipilih dan apa yang dikorbankan. Enam bulan lagi seseorang akan bertanya kenapa petanya tidak bergerak setiap detik. Dua baris itu menyelamatkan kalian dari perdebatan yang sama.') },
     ],
   },
   {
@@ -105,7 +109,8 @@ export const points: Point[] = [
     sections: [
       { id: 'struk', title: 'Struk yang kadang keluar dua kali', body:
         p('Misalkan aplikasi kasir di sebuah kafe kadang mencetak struk dua kali. Kasir memperkirakan terjadi beberapa kali sehari, tanpa pola yang jelas. Kamu membaca kodenya, menemukan bagian yang mencurigakan, mengubahnya, lalu mencetak sepuluh struk. Semuanya keluar satu lembar.',
-          'Apa yang sudah kamu buktikan? Hampir tidak ada. Sebelum diubah pun, sepuluh percobaan mungkin menghasilkan sepuluh lembar tunggal. Percobaanmu tidak bisa membedakan keadaan “sudah sembuh” dari keadaan “sedang tidak kambuh”.') },
+          'Apa yang sudah kamu buktikan? Hampir tidak ada. Sebelum diubah pun, sepuluh percobaan mungkin menghasilkan sepuluh lembar tunggal. Percobaanmu tidak bisa membedakan keadaan “sudah sembuh” dari keadaan “sedang tidak kambuh”.') +
+        p('Yang membuatnya makin menipu, orang berhenti memperhatikan setelah diberi tahu bahwa bug sudah diperbaiki. Kasir membuang lembar kedua tanpa berkata apa-apa. Dari mejamu, keheningan itu tampak seperti keberhasilan.') },
       { id: 'prinsip', title: 'Bukti perlu dua sisi', body:
         p('Prinsipnya begini: ' + b('perbaikan baru terbukti jika cara yang sama gagal sebelum diubah dan berhasil sesudahnya.') + ' Sisi “gagal sebelum” sering dilewati karena terasa buang waktu. Padahal sisi itulah yang memberi arti pada keberhasilan sesudahnya.') +
         fig('Dua cara berkata “sudah beres”', 'Di baris atas, hasil baik bisa berasal dari keberuntungan. Di baris bawah, kemungkinannya jauh lebih kecil.',
@@ -122,7 +127,8 @@ export const points: Point[] = [
           ['Sambungan putus', 'Matikan jaringan setelah permintaan berangkat'],
           ['Data yang tidak biasa', 'Salin bentuk datanya, dengan isi yang disamarkan'],
           ['Aplikasi ditutup', 'Matikan prosesnya di tengah pekerjaan']) +
-        p('Kalau dengan jeda itu struknya ganda setiap kali, kamu mendapat dua hadiah: penyebab yang jauh lebih jelas dan alat ukur untuk perbaikanmu.') },
+        p('Kalau dengan jeda itu struknya ganda setiap kali, kamu mendapat dua hadiah: penyebab yang jauh lebih jelas dan alat ukur untuk perbaikanmu.') +
+        p('Paksa satu syarat pada satu waktu. Kalau kamu menambahkan jeda sekaligus memutus jaringan, kegagalan yang muncul tidak memberi tahu mana penyebabnya. Catat pula syarat yang sudah dicoba dan ternyata tidak berpengaruh, supaya rekanmu tidak mengulang jalan yang sama.') },
       { id: 'lain', title: 'Cara berpikir yang sama di tempat lain', body:
         p('Latihan kebakaran bekerja dengan alasan serupa. Pengelola gedung membunyikan alarm pada hari yang tenang, lalu melihat apakah pintu darurat terbuka dan orang tahu jalannya. Menunggu api sungguhan untuk mengetahui pintunya terkunci adalah cara belajar yang terlalu mahal.',
           'Montir juga mengenalnya. Suara aneh yang “hanya muncul kalau hujan” mendorongnya menyiram bagian tertentu dengan air. Begitu suaranya keluar sesuai perintah, ia bisa memeriksa satu per satu.') },
@@ -132,7 +138,8 @@ export const points: Point[] = [
           `${b('Sebagian kegagalan terlalu langka untuk dipanggil.')} Pada saat itu, perbanyak petunjuk. Catat jam, urutan, dan jawaban printer, supaya kejadian berikutnya membawa keterangan yang lengkap.`) +
         p('Untuk kasus ketiga, kamu tetap boleh merilis perbaikan berdasarkan dugaan yang kuat. Sebutkan saja statusnya dengan jujur: “Dugaan kuat, belum bisa kami munculkan. Catatan tambahan sudah dipasang.” Kalimat itu mencegah tiket ditutup terlalu cepat.') },
       { id: 'pakai', title: 'Kalimat yang bisa kamu pakai besok', body:
-        p('Sebelum menulis perbaikan apa pun, tuliskan satu baris: “Kegagalannya muncul setiap kali jika aku ____.” Selama bagian kosongnya belum terisi, tugasmu masih mencari syarat. Setelah terisi, simpan baris itu di samping kodenya sebagai uji otomatis atau sebagai langkah manual. Kegagalan yang pernah kamu panggil akan berguna lagi ketika seseorang mengubah bagian yang sama tahun depan.') },
+        p('Sebelum menulis perbaikan apa pun, tuliskan satu baris: “Kegagalannya muncul setiap kali jika aku ____.” Selama bagian kosongnya belum terisi, tugasmu masih mencari syarat. Setelah terisi, simpan baris itu di samping kodenya sebagai uji otomatis atau sebagai langkah manual. Kegagalan yang pernah kamu panggil akan berguna lagi ketika seseorang mengubah bagian yang sama tahun depan.') +
+        p('Untuk struk tadi, kalimatnya menjadi: “Struk keluar dua kali setiap kali jawaban printer kutahan lima detik.” Siapa pun di timmu bisa mencobanya sebelum makan siang, dan siapa pun bisa melihat apakah perbaikanmu bekerja.') },
     ],
   },
   {
@@ -151,7 +158,8 @@ export const points: Point[] = [
           { at: '10.15', title: 'Mobil pertama', text: 'Seorang anggota mengambil jatah pinjaman terakhirnya. Tercatat di HP pertama.' },
           { at: '11.40', title: 'Mobil kedua', text: 'Anggota keluarganya memakai kartu yang sama. HP kedua masih melihat jatahnya tersisa.', mood: 'down' },
           { at: '16.30', title: 'Sinyal kembali', text: 'Dua pinjaman masuk ke server. Jatahnya terlewati.', tag: 'siapa yang benar?', mood: 'down' }) +
-        p('Tidak ada bug dalam arti biasa. Kedua petugas bekerja dengan benar berdasarkan informasi pagi hari. Yang belum ada adalah aturan: apa yang dilakukan kalau dua catatan bertemu dan tidak cocok?') },
+        p('Tidak ada bug dalam arti biasa. Kedua petugas bekerja dengan benar berdasarkan informasi pagi hari. Yang belum ada adalah aturan: apa yang dilakukan kalau dua catatan bertemu dan tidak cocok?') +
+        p('Pada hari biasa kejadian ini jarang, dan itu yang membuatnya berbahaya. Aplikasi tampak lancar selama berminggu-minggu, lalu satu tabrakan muncul di laporan bulanan tanpa ada yang ingat kejadiannya.') },
       { id: 'tagihan', title: 'Masalah baru yang ikut masuk', body:
         table(['Masalah', 'Terlihat sebagai', 'Yang harus kamu putuskan'],
           ['Data basi', 'Buku tampil tersedia padahal sudah dipinjam', 'Seberapa tua data yang masih boleh dipercaya'],
@@ -170,7 +178,8 @@ export const points: Point[] = [
       { id: 'aturan', title: 'Pilih aturan tabrakan bersama pemilik proses', body:
         p('Banyak aplikasi memakai aturan “yang terakhir menang” karena paling gampang ditulis. Aturan itu lumayan untuk catatan pribadi. Untuk pinjaman, stok, atau uang, ia bisa menghapus kejadian yang nyata-nyata terjadi.',
           'Untuk perpustakaan keliling, kepala layanan mungkin berkata, “Terima saja dua-duanya, bukunya sudah telanjur di tangan orang. Beri tanda supaya kami menghubungi keluarganya.” Itu keputusan pelayanan, dan jauh lebih baik daripada tebakan yang kamu tulis di kode.',
-          'Cara lain adalah menghindari tabrakan sejak awal. Alih-alih menyimpan “sisa jatah: 0”, simpan kejadiannya: “kartu 118 meminjam buku A pukul 10.15”. Dua kejadian berbeda bisa disimpan berdampingan, sedangkan dua angka sisa akan saling menimpa.') },
+          'Cara lain adalah menghindari tabrakan sejak awal. Alih-alih menyimpan “sisa jatah: 0”, simpan kejadiannya: “kartu 118 meminjam buku A pukul 10.15”. Dua kejadian berbeda bisa disimpan berdampingan, sedangkan dua angka sisa akan saling menimpa.') +
+        p('Keuntungan lainnya, catatan kejadian bisa ditelusuri. Ketika seorang anggota bertanya kenapa jatahnya habis, petugas dapat membacakan pinjamannya satu per satu.') },
       { id: 'benar', title: 'Kapan mitos ini nyaris benar', body:
         p('Ada data yang hampir tidak berubah dan hanya dibaca: panduan, kamus, peta rute, daftar kode wilayah. Untuk yang semacam ini, menyimpannya di HP memang membereskan sebagian besar urusan. Cukup perbarui sesekali dan sebutkan tanggalnya.',
           'Data yang hanya diubah oleh satu orang di satu perangkat juga relatif aman, misalnya konsep tulisan sebelum dikirim. Kerumitannya naik begitu ada dua penulis.') +
@@ -210,7 +219,8 @@ export const points: Point[] = [
           'Perbaikannya adalah memberi setiap setoran nomor unik yang dibuat di HP ketika formulir mulai diisi. Kiriman ulang membawa nomor yang sama, dan server menjawab dengan hasil lama.') +
         pre('POST /setoran\n{\n  "id": "b7e2-51",      // dibuat di HP, tetap sama saat dikirim ulang\n  "warga": 118,\n  "gram": 4000\n}\n\nServer:\n  id belum ada  -> simpan, tambah saldo, jawab hasilnya\n  id sudah ada  -> jangan tambah lagi, jawab hasil yang tersimpan') +
         p('Beri aturan unik pada kolom ' + c('id') + ' di basis data, dan simpan setoran bersama perubahan saldo dalam satu transaksi. Pemeriksaan “sudah ada atau belum” di kode saja bisa kebobolan bila dua kiriman tiba hampir bersamaan.',
-          'Menonaktifkan tombol setelah ditekan tetap berguna supaya orang tidak bingung. Namun, ia hanya mencegah ketukan ganda pada layar itu. Ia tidak menolong ketika aplikasinya ditutup lalu dibuka lagi.') },
+          'Menonaktifkan tombol setelah ditekan tetap berguna supaya orang tidak bingung. Namun, ia hanya mencegah ketukan ganda pada layar itu. Ia tidak menolong ketika aplikasinya ditutup lalu dibuka lagi.') +
+        p('Kalau antreannya sudah ada di aplikasimu, periksa juga nomor uniknya setelah aplikasi dibuka ulang. Nomor harus ikut tersimpan bersama setorannya. Nomor baru untuk setoran lama akan mengembalikan masalah yang tadi.') },
       { id: 'ulang', title: 'Ganggu sekali lagi', body:
         p('Setelah diperbaiki, jalankan keempat gangguan dengan urutan yang sama. Hasil yang kamu cari terlihat seperti ini.') +
         vs('Tombol Setor, sebelum dan sesudah', 'Versi pertama', 'Versi perbaikan',
@@ -233,14 +243,15 @@ export const points: Point[] = [
   {
     no: 30, kind: 'Refleksi', slug: 'w16-30-fitur-yang-perlu-dikurangi',
     title: 'Fitur Bagus Mana yang Perlu Kamu Kurangi?',
-    excerpt: 'Mengurangi fitur yang disukai orang terasa seperti langkah mundur. Panduan bertanya pada diri sendiri: siapa yang diuntungkan, siapa yang membayar, dan siapa yang belum diajak bicara.',
+    excerpt: 'Mengurangi fitur yang disukai orang terasa seperti langkah mundur. Panduan bertanya: siapa yang diuntungkan, siapa yang membayar, siapa yang belum diajak bicara.',
     tags: ['Refleksi', 'Kompromi'],
     lead: 'Pikirkan satu bagian aplikasimu yang selalu mendapat pujian saat dipamerkan. Sekarang bayangkan bagian itu berjalan di paket data yang tinggal sedikit.',
     sections: [
       { id: 'video', title: 'Video yang langsung berputar', body:
         p('Contoh untuk menemani renunganmu adalah aplikasi kursus memasak. Setiap resep dibuka dengan video yang berputar sendiri dalam mutu tinggi. Di ruang rapat, tampilannya memukau.',
           'Di dapur, orang membuka resep yang sama untuk ketiga kalinya hanya untuk melihat takaran garam. Video yang sama diunduh lagi, kuota terpakai, dan daftar bahan terdorong ke bawah layar. Fitur itu bagus. Ia juga sedang mengambil tempat, data, dan perhatian dari hal yang dicari orang.',
-          'Mungkin kamu punya fitur serupa. Pertanyaan berikut membantu menemukannya tanpa harus membencinya.') },
+          'Mungkin kamu punya fitur serupa. Pertanyaan berikut membantu menemukannya tanpa harus membencinya.') +
+        p('Kuncinya ada pada kata “perlu”. Kamu tidak sedang mencari fitur yang buruk. Fitur buruk mudah dibuang. Yang sulit adalah fitur yang baik di satu keadaan dan mengganggu di keadaan lain.') },
       { id: 'siapa', title: 'Siapa menikmati, siapa membayar?', body:
         p('Pertanyaan pertama: ' + b('siapa yang paling senang dengan fitur ini, dan siapa yang menanggung biayanya?') + ' Biaya bisa berupa baterai, kuota, waktu tunggu, atau ruang di layar.') +
         ul(`${b('Orangnya sama.')} Biarkan orang itu memilih. Sebuah setelan sederhana sering sudah cukup.`,
@@ -252,7 +263,8 @@ export const points: Point[] = [
         quad('Di mana fiturmu berada?', 'Kotak yang disorot layak dibicarakan lebih dulu. Isinya contoh dari aplikasi kursus memasak.',
           ['Jarang menolong', 'Sering menolong'], ['Beban berat', 'Beban ringan'],
           [['Kurangi', 'Video berputar sendiri di tiap kunjungan'], ['Ringankan', 'Foto langkah, perkecil ukurannya'], ['Biarkan', 'Lencana ulang tahun'], ['Jaga', 'Daftar bahan dan takaran']], 0) +
-        p('Kalau semua fiturmu mendarat di kolom kanan, periksa lagi ukuranmu. Ada kemungkinan kamu menilai dari niat pembuatnya, belum dari pemakaian orang.') },
+        p('Kalau semua fiturmu mendarat di kolom kanan, periksa lagi ukuranmu. Ada kemungkinan kamu menilai dari niat pembuatnya, belum dari pemakaian orang.') +
+        p('Setelah menempatkannya, minta satu orang dari sisi lain melakukan hal yang sama tanpa melihat hasilmu. Kalau kalian menaruh fitur yang sama di kotak berbeda, selisih itulah bahan obrolan yang paling berguna.') },
       { id: 'kurangi', title: 'Mengurangi punya banyak bentuk', body:
         p('Pertanyaan ketiga: ' + b('apa versi yang lebih ringan dari fitur ini?') + ' Orang sering menolak pengurangan karena membayangkan penghapusan. Padahal ada beberapa anak tangga di antaranya.') +
         table(['Bentuk', 'Pada video resep', 'Yang hilang'],

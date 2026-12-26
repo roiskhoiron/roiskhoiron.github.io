@@ -1,4 +1,4 @@
-import { p, ul, ol, b, quote, table, vs, checks, story, chat, hub, fig, node, arr, row, ask, quad, iceberg, dots, anatomy, receipt } from '../../blog-html';
+import { p, ul, ol, b, quote, table, vs, checks, story, chat, hub, fig, node, arr, row, quad, iceberg, dots, anatomy, receipt } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -26,7 +26,8 @@ export const points: Point[] = [
         p('Setelah jawaban terkumpul, kamu akan melihat kelompok. Banyak pencatat memakai HP kelas menengah. Seorang memakai HP yang sudah enam tahun. Seorang lagi menyukai HP kecil karena muat di saku kemeja. Tiga orang itu sudah memberi bentuk pada rakmu.') +
         hub('Isi rak untuk satu dermaga', 'Contoh. Rakmu akan berbeda, karena jawabannya berbeda.', 'Rak uji', 'diisi oleh jawaban pengguna',
           ['HP yang umum', 'mewakili kebanyakan pencatat'], ['HP terlemah', 'batas bawah yang masih dipakai'], ['HP terkecil', 'menguji ruang di layar'], ['Kertas keadaan', 'sinyal, baterai, cahaya, tangan']) +
-        p('HP bekas sering lebih cocok daripada yang baru. Baterainya sudah menurun, penyimpanannya pernah penuh, dan harganya ringan. Pastikan saja asal-usulnya jelas dan datanya sudah dihapus oleh pemilik sebelumnya.') },
+        p('HP bekas sering lebih cocok daripada yang baru. Baterainya sudah menurun, penyimpanannya pernah penuh, dan harganya ringan. Pastikan saja asal-usulnya jelas dan datanya sudah dihapus oleh pemilik sebelumnya.') +
+        p('Kalau jawabannya terlalu beragam untuk dikelompokkan, tanyakan akibatnya. Pencatat dengan HP enam tahun yang gagal menyimpan berat ikan akan membuat nelayan dibayar keliru. Alasan itu cukup untuk memberinya tempat di rak, walaupun ia hanya satu orang.') },
       { id: 'pakai', title: 'Rak yang tidak dipakai hanyalah pajangan', body:
         p('Bagian tersulit datang sebulan kemudian. Baterainya habis, kabelnya dipinjam, dan sistemnya minta pembaruan. Orang kembali memakai HP masing-masing karena itulah yang ada di tangan.',
           'Kaitkan rak dengan kejadian yang memang terjadi rutin. Contohnya, setiap perubahan pada layar pencatatan dicoba di HP terlemah sebelum disebut selesai, dan seluruh daftar keadaan dijalankan sebelum rilis besar. Tunjuk satu orang yang mengisi daya dan memasang versi terbaru. Pekerjaannya kecil, tetapi tidak akan terjadi jika menjadi tugas semua orang.') +
@@ -38,7 +39,8 @@ export const points: Point[] = [
           'Ada tanggal untuk meninjau isi rak.') },
       { id: 'tinjau', title: 'Pengguna juga berganti HP', body:
         p('Rak yang tepat tahun ini bisa meleset tahun depan. Orang membeli HP baru, sistem lama berhenti didukung, dan pemakai baru datang dengan kebiasaan lain. Setiap beberapa bulan, ajukan kembali dua pertanyaan yang sama kepada beberapa orang.',
-          'Mengeluarkan perangkat sama pentingnya dengan memasukkan. Kalau HP terlemah sudah tidak dipakai siapa pun, berterima kasihlah kepadanya dan keluarkan. Mempertahankannya berarti membayar dukungan untuk orang yang sudah pindah.') },
+          'Mengeluarkan perangkat sama pentingnya dengan memasukkan. Kalau HP terlemah sudah tidak dipakai siapa pun, berterima kasihlah kepadanya dan keluarkan. Mempertahankannya berarti membayar dukungan untuk orang yang sudah pindah.') +
+        p('Kertas keadaannya juga ikut ditinjau. Mungkin dermaga sekarang sudah punya Wi-Fi, dan mungkin timbangannya pindah ke gudang yang gelap. Coret yang sudah tidak terjadi, tambahkan yang baru, lalu tulis tanggalnya di pojok supaya semua orang tahu seberapa tua daftar itu.') },
       { id: 'tidak', title: 'Kapan kamu tidak membutuhkannya', body:
         p('Rak ini tidak wajib untuk semua orang. Aplikasi yang hanya dibuka staf kantor lewat laptop seragam dan jaringan kabel cukup diuji di laptop yang sama. Contoh kasar yang umurnya seminggu juga belum pantas mendapat tiga HP.',
           'Kalau aplikasimu berada di tengah-tengah, mulailah dengan satu perangkat: yang paling lemah dari jawaban orang. Pakai selama satu jam untuk tugas sungguhan, dengan jaringan yang diperlambat, dan catat setiap kali kamu ingin berhenti. Rak yang lengkap bisa tumbuh dari catatan itu. Kalau catatannya kosong, kamu baru saja menghemat uang.') },
@@ -58,7 +60,8 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Justru itu alasannya, Pak.', me: true },
           { who: 'Atasan', text: 'Kita kan punya emulator.' },
           { who: 'Kamu', text: 'Iya, tapi beda, Pak. Emulator itu prosesornya…', me: true }) +
-        p('Di titik tiga itulah kamu mulai kehilangan pendengar. Penjelasannya benar, tetapi menjawab pertanyaan yang tidak diajukan. Atasanmu ingin tahu apa ruginya klinik kalau HP ini tidak dibeli.') },
+        p('Di titik tiga itulah kamu mulai kehilangan pendengar. Penjelasannya benar, tetapi menjawab pertanyaan yang tidak diajukan. Atasanmu ingin tahu apa ruginya klinik kalau HP ini tidak dibeli.') +
+        p('Situasinya juga tidak seimbang. Kamu sudah memikirkan usulan ini berminggu-minggu, sedangkan ia baru membacanya selama setengah menit. Wajar kalau pertanyaan pertamanya terdengar seperti penolakan. Sering kali ia baru meminta kamu mundur beberapa langkah dan bercerita dari awal.') },
       { id: 'terjadi', title: 'Apa yang sebenarnya dipertimbangkan', body:
         p('Permintaan barang murah pun meminjam kepercayaan. Kalau disetujui, atasanmu harus bisa menjelaskan pengeluaran itu kepada orang lain. “Tim ingin HP lambat” adalah kalimat yang sulit dibela.',
           'Ada juga dugaan yang tidak diucapkan. Mungkin ia mengira ini mainan, atau mengira perangkat itu akan berdebu setelah sebulan. Dugaan kedua sering benar, dan sebaiknya kamu jawab sebelum ditanyakan.') +
@@ -69,7 +72,8 @@ export const points: Point[] = [
           'Kamu menyebut merek dan memori, tetapi tidak menyebut satu pun pasien.',
           'Jumlahnya langsung banyak, padahal belum ada satu temuan dari satu HP.',
           'Kamu belum bisa menjawab apa yang akan dilakukan kalau pembeliannya ditolak.') +
-        p('Kalau dua atau lebih terasa kena, tunda pengajuannya sehari. Pinjam satu HP yang setara dan bawa hasilnya.') },
+        p('Kalau dua atau lebih terasa kena, tunda pengajuannya sehari. Pinjam satu HP yang setara dan bawa hasilnya.') +
+        p('HP pinjaman itu juga menguji keyakinanmu sendiri. Siapa tahu pendaftaran kliniknya memang baik-baik saja di sana.') },
       { id: 'sepuluh', title: 'Sepuluh menit yang lebih meyakinkan', body:
         story('Biarkan tugasnya yang bicara', 'Pembagian waktunya contoh. Kamu lebih banyak diam di bagian tengah.',
           { at: 'Menit 0–1', title: 'Sebut orangnya', text: '“Banyak pasien mendaftar dari HP yang kelasnya seperti ini.”' },
@@ -77,7 +81,8 @@ export const points: Point[] = [
           { at: 'Menit 5–6', title: 'Tanya rasanya', text: '“Di bagian mana Bapak ingin berhenti?”' },
           { at: 'Menit 6–8', title: 'Bandingkan', text: 'Buka tugas yang sama di emulator. Tunjukkan bahwa di sana semuanya tampak lancar.' },
           { at: 'Menit 8–10', title: 'Minta yang kecil', text: 'Satu HP dulu, dengan tanggal untuk menilai gunanya.', mood: 'up' }) +
-        p('Jangan memilih tugas yang sengaja dibuat gagal. Pakai pendaftaran biasa dengan versi yang sedang dipakai pasien. Kalau ternyata lancar, kamu mendapat kabar baik, dan alasan pembeliannya memang perlu dipikirkan lagi.') },
+        p('Jangan memilih tugas yang sengaja dibuat gagal. Pakai pendaftaran biasa dengan versi yang sedang dipakai pasien. Kalau ternyata lancar, kamu mendapat kabar baik, dan alasan pembeliannya memang perlu dipikirkan lagi.') +
+        p('Kalau atasanmu tersangkut, tahan keinginan untuk menjelaskan. Biarkan ia mencari sendiri tombol yang tertutup atau menunggu daftar poli yang tidak kunjung muncul. Beberapa detik yang canggung itu menyampaikan pengalaman pasien lebih baik daripada kalimat apa pun yang kamu siapkan.') },
       { id: 'pesan', title: 'Tulis pengajuannya seperti ini', body:
         p('Percakapan mudah menguap, sedangkan pengajuan dibaca ulang oleh bagian lain. Beberapa kalimat sudah cukup, asalkan memuat orang, bukti, permintaan, dan cara menilainya.') +
         quote('“Pasien yang mendaftar dari HP kelas bawah perlu [waktu] untuk menyelesaikan pendaftaran, dan di emulator masalah ini tidak terlihat. Kami minta satu HP bekas setara [tipe], perkiraan harga [angka]. Dipakai sebelum setiap rilis, dirawat oleh [nama]. Tanggal [tanggal] kami laporkan temuan yang didapat. Kalau tidak ada yang berguna, HP-nya dipakai sebagai cadangan loket.”') +
@@ -111,14 +116,16 @@ export const points: Point[] = [
           ['Pertama: paling umum', 5, 'Kamu melihat pengalaman sehari-hari.'],
           ['Kedua: paling lemah', 4, 'Batas kecepatan dan memori terlihat.'],
           ['Ketiga: layar kecil', 3, 'Tata letak yang rapuh terbuka.'],
-          ['Keempat: mirip pertama', 1, 'Sebagian besar mengulang.']) },
+          ['Keempat: mirip pertama', 1, 'Sebagian besar mengulang.']) +
+        p('Dengan tiga perangkat, putaran uji masih muat di sela pekerjaan. Dengan dua belas, orang akan menundanya sampai menjelang rilis, lalu melewatkannya karena waktunya habis. Daftar yang pendek dan sering dijalankan menemukan lebih banyak masalah daripada daftar panjang yang hanya dikagumi.') },
       { id: 'laci', title: 'Kenapa laci penuh menipu', body:
         p('Dua belas HP di laci memberi rasa aman yang besar. Coba periksa isinya. Sering kali semuanya berasal dari kelas yang sama, dibeli pada masa yang sama, oleh orang dengan selera yang sama. Jumlahnya dua belas, ragamnya satu.',
           'Laci penuh juga membuat orang memilih yang nyaman. Tangan akan mengambil HP yang paling cepat menyala, dan itu hampir pasti yang paling jauh dari HP pemilik warung.') +
         vs('Cara memilih', 'Karena ada', 'Karena alasan',
           ['HP lama direktur', 'HP yang disebut empat dari sepuluh pemilik warung'],
           ['Sisa proyek tahun lalu', 'HP terlemah yang masih membuka aplikasi'],
-          ['Yang warnanya bagus', 'Layar tersempit di antara pengguna']) },
+          ['Yang warnanya bagus', 'Layar tersempit di antara pengguna']) +
+        p('Lakukan percobaan kecil: tutup matamu, ambil satu HP dari laci, lalu coba jelaskan siapa yang diwakilinya. Kalau kamu harus mengarang alasannya, perangkat itu ada karena kebetulan.') },
       { id: 'patah', title: 'Saat tiga tidak cukup', body:
         p('Angka tiga adalah titik awal. Ada keadaan yang membutuhkan sumbu tambahan:') +
         ul(`${b('Dua sistem operasi.')} Kalau penggunamu memakai Android dan iPhone, keduanya perlu wakil. Perilaku izin dan pekerjaan latar belakangnya berbeda.`,
@@ -140,7 +147,8 @@ export const points: Point[] = [
     sections: [
       { id: 'mulia', title: 'Mitos yang terdengar mulia', body:
         p('“Aplikasi yang baik harus jalan di mana saja, di HP apa pun, tanpa sinyal sekalipun.” Sulit membantah kalimat seperti itu tanpa terlihat tidak peduli. Ia mengambil pelajaran yang benar, bahwa keadaan pengguna sering lebih berat daripada keadaanmu, lalu merentangkannya ke semua aplikasi.',
-          'Keyakinan ini juga menyenangkan secara teknis. Membuat sinkronisasi data adalah tantangan yang menarik, jauh lebih menarik daripada merapikan label di formulir. Kadang semangat itulah yang sebenarnya berbicara.') },
+          'Keyakinan ini juga menyenangkan secara teknis. Membuat sinkronisasi data adalah tantangan yang menarik, jauh lebih menarik daripada merapikan label di formulir. Kadang semangat itulah yang sebenarnya berbicara.') +
+        p('Lagi pula, tidak ada yang mau menjadi orang yang berkata, “Biarkan saja kalau gagal.” Padahal untuk sebagian aplikasi, kalimat itu keputusan yang matang, asalkan akibatnya sudah dihitung dan pesannya jelas.') },
       { id: 'cuti', title: 'Formulir cuti yang siap menghadapi badai', body:
         p('Kembali ke formulir cuti. Stafnya membuka aplikasi dari laptop kantor, sekitar sekali sebulan, dengan jaringan kabel. Kalau internet kantor mati, mereka mengajukan cuti sejam kemudian. Tidak ada yang rugi.',
           'Sekarang tambahkan kemampuan berjalan tanpa sinyal. Sisa jatah cuti harus disalin ke setiap laptop. Pengajuan bisa bertabrakan dengan perubahan dari bagian personalia. Muncul status baru, layar baru, dan pertanyaan baru.') +
@@ -156,14 +164,16 @@ export const points: Point[] = [
         quad('Seberapa tahan aplikasimu perlu dibuat?', 'Contoh penempatan. Akibatnya dinilai dari sisi orang yang memakai.',
           ['Keadaan nyaman', 'Keadaan berat'], ['Akibat besar', 'Akibat kecil'],
           [['Siapkan cadangan', 'Pembayaran di loket kantor'], ['Bangun tahan banting', 'Catatan pasien ambulans'], ['Sederhana saja', 'Formulir cuti'], ['Ringankan', 'Berita desa di sinyal lemah']], 1) +
-        p('Hanya satu kotak yang meminta seluruh perlengkapan. Kotak di bawahnya cukup dengan halaman yang ringan. Kotak kiri atas membutuhkan rencana cadangan, dan bentuknya boleh berupa buku kuitansi di laci.') },
+        p('Hanya satu kotak yang meminta seluruh perlengkapan. Kotak di bawahnya cukup dengan halaman yang ringan. Kotak kiri atas membutuhkan rencana cadangan, dan bentuknya boleh berupa buku kuitansi di laci.') +
+        p('Letak sebuah aplikasi juga bisa berbeda untuk tiap bagiannya. Di aplikasi klinik, jadwal dokter cukup ringan, sementara catatan obat perlu perlindungan lebih. Menilai per bagian membuatmu tidak perlu memperkuat seluruh bangunan hanya karena satu ruangan.') },
       { id: 'ganti', title: 'Pegangan yang lebih berguna', body:
         p('Gantilah “harus kuat di segala keadaan” dengan ' + b('“harus layak di keadaan yang memang ada di sana.”') + ' Kalimat kedua memaksamu mencari tahu dulu. Setelah itu, naiklah satu anak tangga setiap kali ada alasan.') +
         ol(`${b('Gagal dengan jujur.')} Pesannya jelas dan isian tidak hilang. Hampir semua aplikasi patut sampai di sini.`,
           `${b('Ringan.')} Yang penting tampil lebih dulu, dan ukurannya wajar. Cocok untuk siapa saja yang membuka dari HP.`,
           `${b('Bisa dibaca tanpa sinyal.')} Data terakhir disimpan beserta tanggalnya.`,
           `${b('Bisa menulis tanpa sinyal.')} Butuh antrean, nomor unik, dan aturan tabrakan. Naik ke sini hanya bila pekerjaannya memang terjadi tanpa sinyal.`) +
-        p('Jarak antara anak tangga ketiga dan keempat jauh lebih lebar daripada yang lain. Banyak tim melompat ke sana karena terdengar lengkap, padahal penggunanya hanya perlu membaca.') },
+        p('Jarak antara anak tangga ketiga dan keempat jauh lebih lebar daripada yang lain. Banyak tim melompat ke sana karena terdengar lengkap, padahal penggunanya hanya perlu membaca.') +
+        p('Sebelum naik satu anak tangga, sebutkan kejadian yang mendorongnya. “Penyuluh kehilangan catatan dua kali bulan lalu” adalah alasan. “Siapa tahu nanti perlu” masih berupa kekhawatiran, dan bisa ditulis dulu di daftar tunda.') },
       { id: 'benar', title: 'Kapan mitos ini benar', body:
         p('Untuk sebagian aplikasi, tuntutan ini memang harus dipenuhi sedekat mungkin. Aplikasi ambulans, peringatan bencana, dan alat bantu di daerah terpencil dipakai justru ketika keadaan sedang buruk. Kegagalan di saat itu tidak bisa ditunda sejam.',
           'Mitos ini juga benar dalam bentuk kecilnya. Setiap aplikasi, termasuk formulir cuti, patut memberi pesan yang jelas saat gagal dan tidak menghapus tulisan orang. Bentuk kecil itu murah, jadi tidak perlu diperdebatkan.') },
@@ -195,7 +205,8 @@ export const points: Point[] = [
           ['HP apa yang Bapak pakai untuk membuka aplikasi kami? Kalau tidak ingat, foto halaman “Tentang ponsel” juga boleh.', 'Pertanyaan pertama, dengan jalan mudah bagi yang ragu.'],
           ['Biasanya sedang di mana saat membukanya?', 'Pertanyaan kedua, meminta tempat yang nyata.'],
           ['Jawabannya kami pakai untuk memilih HP uji.', 'Alasan yang jujur, supaya orang mau membalas.']) +
-        p('Halaman “Tentang ponsel” kadang memuat nomor seri dan nomor telepon. Minta mereka menutup bagian itu, dan hapus fotonya setelah tipe HP-nya kamu catat.') },
+        p('Halaman “Tentang ponsel” kadang memuat nomor seri dan nomor telepon. Minta mereka menutup bagian itu, dan hapus fotonya setelah tipe HP-nya kamu catat.') +
+        p('Kirim satu per satu, jangan lewat grup. Di grup, jawaban pertama akan memengaruhi jawaban berikutnya, dan orang yang HP-nya paling tua mungkin memilih diam karena sungkan.') },
       { id: 'tabel', title: 'Masukkan ke satu tabel', body:
         p('Salin jawaban apa adanya. Jangan dulu merapikan “di dekat pos dua, sambil megang tongkat” menjadi “luar ruangan”. Rincian semacam itulah yang akan kamu uji.') +
         table(['Siapa', 'HP', 'Di mana'],
@@ -237,13 +248,15 @@ export const points: Point[] = [
           ['“Dulu ada bug di merek ini”', 'Bekas luka. Masih perlu kalau bug-nya bisa kembali.'],
           ['“Sisa proyek lama”', 'Kebetulan. Mungkin tetap berguna, asal diberi tugas.'],
           ['“Tidak tahu”', 'Belum pernah ada yang memilihnya.']) +
-        p('Kalau hampir semuanya berakhir di dua baris terbawah, kamu punya koleksi dan belum punya daftar. Itu biasa terjadi, sebab perangkat datang satu per satu tanpa pernah dibicarakan bersama.') },
+        p('Kalau hampir semuanya berakhir di dua baris terbawah, kamu punya koleksi dan belum punya daftar. Itu biasa terjadi, sebab perangkat datang satu per satu tanpa pernah dibicarakan bersama.') +
+        p('Lakukan ini bersama satu rekan kalau bisa. Ia mungkin ingat kejadian yang sudah kamu lupakan, dan perbedaan ingatan kalian sering lebih menarik daripada perangkatnya.') },
       { id: 'debu', title: 'Baca debunya', body:
         p('Pertanyaan kedua: ' + b('kapan terakhir kali perangkat ini menyala untuk menguji sesuatu?') + ' Nyalakan dan lihat versi aplikasi yang terpasang. Versi itu adalah tanggal terakhir ia dipakai.') +
         ul(`${b('Versi terbaru.')} Perangkat ini bekerja. Tanyakan siapa yang rajin merawatnya, dan ucapkan terima kasih.`,
           `${b('Tertinggal beberapa bulan.')} Ada hambatan kecil yang menang: kabel, kata sandi, atau cara memasang yang berbelit. Cari yang mana.`,
           `${b('Aplikasinya tidak ada.')} Perangkat ini hanya pernah menjadi niat baik.`,
-          `${b('Tidak mau menyala.')} Keluarkan dengan aman. Baterai yang menggembung jangan diisi daya, dan serahkan ke tempat pengumpulan limbah elektronik.`) },
+          `${b('Tidak mau menyala.')} Keluarkan dengan aman. Baterai yang menggembung jangan diisi daya, dan serahkan ke tempat pengumpulan limbah elektronik.`) +
+        p('Perhatikan juga perangkat mana yang paling bersih. Kalau hanya satu HP yang rutin dipakai dan itu yang paling cepat, laci berisi enam perangkat sebenarnya bekerja seperti laci berisi satu.') },
       { id: 'satu', title: 'Kalau hanya boleh menyimpan satu', body:
         p('Pertanyaan ketiga memaksa pilihan: ' + b('kalau laci ini hanya muat satu HP, mana yang kamu pertahankan?') + ' Lihat alasan pertama yang muncul di kepalamu.',
           'Sebagai contoh, bayangkan aplikasi untuk pemohon surat di kelurahan. Pilihan yang berbeda memperlihatkan kekhawatiran yang berbeda.') +
@@ -267,7 +280,8 @@ export const points: Point[] = [
           ['“Punya siapa ya?”', '“Umum. Coba setiap perubahan tampilan.”'],
           ['“Jangan dipakai”', '“Huruf besar. Baca semua layar.”'],
           ['“Cadangan”', 'Disumbangkan setelah datanya dihapus']) +
-        p('Kelompok ketiga, yaitu yang dikeluarkan, sama pentingnya. Laci yang lega membuat perangkat yang tepat lebih cepat ditemukan.') },
+        p('Kelompok ketiga, yaitu yang dikeluarkan, sama pentingnya. Laci yang lega membuat perangkat yang tepat lebih cepat ditemukan.') +
+        p('Tulis tugasnya di tempat yang langsung terlihat ketika HP itu diambil, misalnya di bagian belakangnya. Dokumen yang tersimpan rapi di folder bersama tidak akan dibaca oleh orang yang sedang terburu-buru sebelum rilis.') },
       { id: 'langkah', title: 'Satu langkah sebelum menutup laci', body:
         p('Pilih satu HP dari meja itu dan isi dayanya sampai penuh. Pasang versi aplikasi yang sekarang dipakai orang. Letakkan di dekat papan ketikmu, dan biarkan di sana sampai perubahan berikutnya selesai kamu kerjakan.',
           'Kalau ternyata kamu tidak pernah menyentuhnya, jangan buru-buru menyalahkan diri. Cari hambatannya: terlalu jauh, terlalu lama memasang, atau kamu memang tidak percaya ia akan menunjukkan sesuatu. Setiap hambatan punya perbaikan yang berbeda, dan yang terakhir biasanya hilang setelah satu kali percobaan yang mengejutkan.') },

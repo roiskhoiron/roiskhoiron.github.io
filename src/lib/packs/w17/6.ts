@@ -21,7 +21,8 @@ export const points: Point[] = [
       { id: 'berubah', title: 'Apa yang berubah setelah langkahnya ketemu', body:
         p('Sebelum itu, setiap ide harus kamu nilai dengan perasaan. “Mungkin sesinya habis.” “Mungkin servernya lambat.” Tidak ada cara membantahnya, jadi semuanya tetap di meja.',
           'Sesudahnya, setiap ide bisa ditanyakan langsung kepada bugnya. Perpanjang sesi, jalankan enam langkah, lihat apakah kursinya masih dobel. Jawabannya datang dalam satu menit. Dugaan yang salah gugur dan tidak kembali.',
-          'Pekerjaan juga jadi bisa dibagi. Rekan bisa mencobanya di ponsel lain, penguji bisa memeriksanya setelah rilis, dan orang yang membalas pelanggan bisa memberi tahu apa yang harus dihindari untuk sementara.') },
+          'Pekerjaan juga jadi bisa dibagi. Rekan bisa mencobanya di ponsel lain, penguji bisa memeriksanya setelah rilis, dan orang yang membalas pelanggan bisa memberi tahu apa yang harus dihindari untuk sementara.',
+          'Perubahan ketiga lebih pribadi: kamu bisa pulang. Bug yang bisa diulang akan tetap ada besok pagi, menunggu di langkah keenam. Bug yang belum bisa diulang ikut terbawa sampai ke meja makan.') },
       { id: 'cara', title: 'Cara membagi waktumu', body:
         p('Aturan kasarnya: selama bugnya belum bisa dimunculkan sesuka hati, tahan tanganmu dari kode. Kerjakan hal-hal ini lebih dulu.') +
         ol(`${b('Siapkan alat perekam.')} Layar, catatan server, dan jam yang cocok di antara keduanya.`,
@@ -30,7 +31,8 @@ export const points: Point[] = [
           `${b('Tonton percobaan yang gagal.')} Tulis semua sentuhan, termasuk yang tampak tidak penting.`,
           `${b('Buang yang tidak perlu.')} Sisakan urutan terpendek yang masih memunculkan bug.`) +
         p('Pertanyaan yang memandu kelima langkah itu cuma satu: apa saja yang kulakukan, termasuk yang kuanggap tidak penting?',
-          `Menambah pencatatan ke dalam kode tentu boleh. Menulis ${c('log')} untuk melihat kapan kursi dilepas adalah bagian dari mencari. Yang ditahan adalah perubahan yang berharap bugnya pergi.`) },
+          `Menambah pencatatan ke dalam kode tentu boleh. Menulis ${c('log')} untuk melihat kapan kursi dilepas adalah bagian dari mencari. Yang ditahan adalah perubahan yang berharap bugnya pergi.`,
+          'Istirahat juga termasuk cara kerja. Setelah dua jam tanpa petunjuk baru, ceritakan percobaanmu kepada seseorang dari awal. Orang yang mendengarkan sering bertanya tentang langkah yang kamu lompati, dan kamu sendiri sering mendengarnya lebih dulu saat mengucapkannya.') },
       { id: 'separuh', title: 'Mengapa hanya separuh', body:
         p('Kata “separuh” di judul perlu dianggap serius dari dua arah. Kamu memang sudah melewati bagian paling tidak pasti. Tetapi yang tersisa masih nyata.') +
         ul('Penyebabnya harus dipahami, supaya yang dibetulkan sumbernya dan tidak hanya gejalanya.',
@@ -67,7 +69,8 @@ export const points: Point[] = [
         p('Ada dorongan untuk membela diri dengan menceritakan ketiga puluh percobaan. Ada juga dorongan sebaliknya, yaitu mengecilkannya: “cuma spasi kok”. Keduanya membuat orang lain salah menilai apa yang baru saja terjadi.') },
       { id: 'sebenarnya', title: 'Yang sebenarnya ingin diketahui', body:
         p('Koordinator jarang peduli pada teknik pencarianmu. Ia harus menjawab orang lain lagi: penjaga palang, anggota yang marah, atau atasannya. Di kepalanya ada tiga hal. Apakah masih terjadi? Kapan berhenti? Perlu bicara dengan siapa?',
-          'Jawaban satu kata tidak menyentuh ketiganya. Cerita panjang juga tidak, karena jawabannya tertimbun di menit kelima. Jarak antara kerja kerasmu dan kebingungannya bukan tanda bahwa ia tidak menghargai. Ia hanya tidak punya jembatan dari “spasi” ke palang yang macet.') },
+          'Jawaban satu kata tidak menyentuh ketiganya. Cerita panjang juga tidak, karena jawabannya tertimbun di menit kelima. Kebingungannya tidak berarti ia meremehkan kerja kerasmu. Ia hanya belum punya jembatan dari “spasi” ke palang yang macet.',
+          'Coba bayangkan posisinya dibalik. Montir berkata “bearing”, lalu diam. Kamu ingin tahu apakah mobilnya aman dipakai pulang, dan kata itu tidak menjawabnya, setepat apa pun diagnosisnya.') },
       { id: 'tanda', title: 'Tanda jembatannya belum ada', body:
         ul('Orang menjawab “oh” lalu menanyakan hal yang sama lagi besok.',
           'Laporanmu dikutip ke atas menjadi “salah ketik anggota”, padahal aplikasinya yang seharusnya merapikan masukan.',
@@ -80,6 +83,7 @@ export const points: Point[] = [
           `${b('Menit 6 sampai 7: tulis buktinya.')} “Dengan spasi, 10 dari 10 ditolak. Tanpa spasi, 10 dari 10 terbuka.”`,
           `${b('Menit 8 sampai 9: tulis lanjutannya.')} Kapan dibetulkan, dan apa yang bisa dilakukan penjaga sampai saat itu.`,
           `${b('Menit 10: kirim, lalu tutup laptop.')} Tiga puluh percobaannya cukup disimpan di tiket.`) +
+        p('Uji kalimat-kalimat itu dengan membacanya seolah kamu penjaga palang. Setiap kata yang membuatmu ingin bertanya “apa itu?” diganti atau dibuang. Istilah teknisnya boleh tetap ada di tiket, tempat rekan sesama pembuat aplikasi akan mencarinya.') +
         anatomy('Kabar yang bisa diteruskan', 'Contoh. Setiap bagian menjawab satu pertanyaan penerimanya.',
           ['Palang menolak anggota yang pelatnya disalin dengan spasi.', 'Apa yang terjadi dan siapa yang terkena.'],
           ['Sudah bisa kuulang.', 'Pencariannya selesai, ini bukan lagi dugaan.'],
@@ -152,7 +156,8 @@ export const points: Point[] = [
         p('Waktu yang dipakai untuk ikon berkedip diambil dari tempat lain. Di aplikasi pesan antar makanan, tempat lain itu mungkin pesanan yang tidak sampai ke dapur, atau halaman bayar yang membingungkan orang lanjut usia. Masalah tersebut tidak punya misteri, jadi kalah menarik.') +
         vs('Tiga hari yang sama', 'Dipakai untuk ikon', 'Dipakai untuk antrean lain',
           ['Penyebab mungkin ketemu', 'Dua bug pembayaran dibetulkan'], ['Pembeli tidak merasakan bedanya', 'Pesanan sampai ke dapur'], ['Pengetahuanmu bertambah', 'Pengetahuanmu juga bertambah']) +
-        p('Kerugian lainnya lebih halus. Tim yang menganggap semua bug sama pentingnya akan berhenti jujur. Orang mulai menulis “tidak bisa ditiru” untuk bug yang sebenarnya mereka putuskan tidak layak dikejar. Alasan yang asli hilang, dan tidak ada yang bisa meninjaunya lagi.') },
+        p('Kerugian lainnya lebih halus. Tim yang menganggap semua bug sama pentingnya akan berhenti jujur. Orang mulai menulis “tidak bisa ditiru” untuk bug yang sebenarnya mereka putuskan tidak layak dikejar. Alasan yang asli hilang, dan tidak ada yang bisa meninjaunya lagi.',
+          'Orangnya sendiri juga membayar. Bug yang dikejar sendirian sampai malam karena gengsi jarang ditemukan malam itu, dan keputusan yang dibuat dalam keadaan lelah keesokan harinya sering melahirkan bug baru.') },
       { id: 'peta', title: 'Pegangan penggantinya: lihat akibat dan kepastian', body:
         p('Ganti pertanyaan “bisakah aku menemukannya?” dengan dua pertanyaan lain. Seberapa berat akibatnya kalau dibiarkan? Dan seberapa jelas jalan menuju penyebabnya?') +
         quad('Ke mana sebuah bug pergi', 'Contoh dari aplikasi pesan antar. Kotak yang disorot didahulukan.',
@@ -167,7 +172,8 @@ export const points: Point[] = [
           ['Yang sudah dicoba', 'Dua ponsel, jaringan lambat, keranjang penuh'],
           ['Keputusan', 'Tidak dikejar sekarang, dengan alasan akibatnya ringan'],
           ['Pembuka kembali', 'Ada laporan pembeli, atau isi keranjang ikut berubah']) +
-        p('Baris terakhir yang membuatnya aman. Kamu tidak berkata “tidak akan pernah”. Kamu berkata “sampai salah satu dari ini terjadi”.') },
+        p('Baris terakhir yang membuatnya aman. Kamu tidak berkata “tidak akan pernah”. Kamu berkata “sampai salah satu dari ini terjadi”.',
+          'Sampaikan juga keputusannya kepada orang yang melapor. “Kami tahu, akibatnya tidak mengubah pesanan, dan untuk sekarang kami mendahulukan hal lain” lebih enak diterima daripada tiket yang diam berbulan-bulan.') },
       { id: 'tipuan', title: 'Hati-hati dengan bug yang tampak ringan', body:
         p('Kedipan kecil kadang berasal dari sesuatu yang besar. Ikon yang digambar ulang mungkin menandakan keranjang dimuat dua kali, dan memuat dua kali suatu hari bisa menjadi memesan dua kali. Karena itu, sebelum meninggalkannya, luangkan waktu singkat untuk memeriksa apakah ada data yang ikut berubah.',
           'Beberapa jenis bug juga tidak boleh masuk kotak “ringan” hanya karena jarang: data orang yang terlihat oleh orang lain, uang yang selisih, dan apa pun yang menyangkut keselamatan. Satu kejadian sudah cukup untuk menaikkannya.') },
@@ -242,10 +248,11 @@ export const points: Point[] = [
           ['Ditegur atau ditanya', 'Batasnya dipegang orang lain'],
           ['Kelelahan', 'Pencarian berjalan tanpa jeda dan tanpa teman bicara'],
           ['Tidak ingat', 'Kemungkinan besar memudar sendiri']) +
-        p('Berhenti karena lelah bukan aib, tetapi waktunya sering buruk. Keputusan pukul sembilan malam cenderung ekstrem: menyerah sepenuhnya, atau memaksa sampai pagi. Kalau ini jawabanmu, tunda keputusannya sampai besok dan tulis dulu keadaan terakhir.') },
+        p('Berhenti karena lelah itu wajar. Yang sering buruk adalah waktunya. Keputusan pukul sembilan malam cenderung ekstrem: menyerah sepenuhnya, atau memaksa sampai pagi. Kalau ini jawabanmu, tunda keputusannya sampai besok dan tulis dulu keadaan terakhir.') },
       { id: 'maju', title: 'Apakah kamu masih belajar sesuatu saat itu?', body:
         p('Lama waktu saja tidak banyak bercerita. Dua hari yang setiap jamnya menyingkirkan satu kemungkinan berbeda jauh dari dua hari mengulang percobaan yang sama.',
-          'Coba ingat tiga jam terakhir sebelum berhenti. Kemungkinan apa yang gugur? Kalau kamu bisa menyebutnya, pencarianmu masih bergerak dan mungkin layak dilanjutkan. Kalau isinya hanya “kucoba lagi, siapa tahu”, kamu sudah berhenti mencari sebelum kamu berhenti bekerja.') +
+          'Coba ingat tiga jam terakhir sebelum berhenti. Kemungkinan apa yang gugur? Kalau kamu bisa menyebutnya, pencarianmu masih bergerak dan mungkin layak dilanjutkan. Kalau isinya hanya “kucoba lagi, siapa tahu”, kamu sudah berhenti mencari sebelum kamu berhenti bekerja.',
+          'Ada cara sederhana untuk mengetahuinya selagi masih berjalan: setiap jam, tulis satu kalimat yang dimulai dengan “sekarang aku tahu bahwa…”. Jam yang kalimatnya kosong adalah tanda untuk mengganti cara, bertanya kepada orang lain, atau beristirahat.') +
         story('Tiga jam yang tampak sama', 'Contoh dari aplikasi absensi sekolah. Yang membedakan adalah apa yang diketahui sesudahnya.',
           { at: 'Jam 1', title: 'Ganti ponsel', text: 'Bug muncul di dua merek. Ponsel tersingkir.', tag: 'bergerak', mood: 'up' },
           { at: 'Jam 2', title: 'Ganti kelas', text: 'Hanya terjadi di kelas dengan murid pindahan.', tag: 'bergerak', mood: 'up' },
@@ -258,7 +265,8 @@ export const points: Point[] = [
         p('Kalau kamu belum sempat mengabari, kalimat seperti ini sudah cukup: “Kami mencari dua hari dan belum menemukan penyebabnya. Untuk sementara kami berhenti. Kalau absen kosong lagi, tolong kirim nama kelas dan jamnya, itu akan membuka pencarian lagi.”') },
       { id: 'kini', title: 'Kalau muncul lagi besok, apa yang sudah berbeda?', body:
         p('Pertanyaan ini mengukur apakah waktu yang terpakai meninggalkan sesuatu. Mungkin sekarang ada pencatatan yang menangkap kejadian berikutnya. Mungkin ada daftar hal yang sudah tersingkir. Mungkin belum ada apa-apa.',
-          'Jawaban “belum ada apa-apa” memberimu pekerjaan yang jelas dan kecil. Menambah satu catatan di tempat yang mencurigakan sering memerlukan waktu kurang dari satu jam, dan ia terus berjaga ketika kamu mengerjakan hal lain.') +
+          'Jawaban “belum ada apa-apa” memberimu pekerjaan yang jelas dan kecil. Menambah satu catatan di tempat yang mencurigakan sering memerlukan waktu kurang dari satu jam, dan ia terus berjaga ketika kamu mengerjakan hal lain.',
+          'Catat seperlunya saja. Jam, kelas, dan langkah terakhir sudah cukup untuk aplikasi absensi. Data pribadi murid tidak perlu ikut masuk ke catatan yang dibaca banyak orang.') +
         vs('Dua cara meninggalkan bug', 'Ditinggal begitu saja', 'Ditinggal dengan perangkap',
           ['Tiket sunyi', 'Tiket berisi yang tersingkir'], ['Menunggu dilaporkan', 'Pencatatan menunggu kejadian'], ['Mulai dari nol', 'Mulai dari jam kejadian']) },
       { id: 'menghantui', title: 'Mengapa ia masih kamu pikirkan?', body:

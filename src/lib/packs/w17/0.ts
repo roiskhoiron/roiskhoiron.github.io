@@ -33,7 +33,8 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Mungkin. Aku tulis “tidak bisa ditiru” dulu ya.', me: true },
           { who: 'Kamu', text: 'Eh, tunggu. Dua bulan lalu ada tiket yang sama.', me: true }) +
         p('Tiket lama itu tentang undangan khitanan, satu nama tertukar. Kalimat penutupnya: “Sudah dicoba, normal. Mungkin hilang sendiri.” Ternyata bugnya tidak pernah pergi. Ia menunggu orang lain yang bekerja dengan cara yang memicunya.',
-          'Kodenya tidak berubah sejak pagi, sedangkan hasilnya berubah. Berarti ada hal lain yang berbeda: datanya, waktunya, urutan langkahnya, atau keadaan sistem di sekitarnya. Itu kabar baik. Pencarian yang tadinya “bisa apa saja” kini punya empat pintu.') },
+          'Kodenya tidak berubah sejak pagi, sedangkan hasilnya berubah. Berarti ada hal lain yang berbeda: datanya, waktunya, urutan langkahnya, atau keadaan sistem di sekitarnya. Itu kabar baik. Pencarian yang tadinya “bisa apa saja” kini punya empat pintu.',
+          'Jadi kamu melepas jaket yang sudah setengah terpakai. Kalaupun malam ini tidak ketemu, tiketnya akan berisi “penyebab belum diketahui”, lengkap dengan apa yang sudah dicoba. Orang berikutnya tidak perlu mengulang tiga puluh sembilan garismu.') },
       { id: 'urutan', title: 'Kartu-kartu di atas meja', body:
         p('Kamu mengganti satu hal setiap kali. Jaringan diperlambat: benar. Kirim ditekan dua kali: benar. Data diganti dengan salinan sebesar milik si ibu, tiga ratus nama: masih benar. Tersisa satu kecurigaan, yaitu urutannya.',
           'Setiap tindakan ditulis di secarik kertas: buka daftar, cari, pilih, kirim. Kertas-kertas itu digeser seperti kartu. Sebagian urutan memang tidak masuk akal, tetapi di atas kertas empat kartu sudah punya dua puluh empat susunan. Tambah satu kartu, jumlahnya menjadi seratus dua puluh.',
@@ -55,6 +56,7 @@ kirim()
 // harus: undangan untuk Rahmat`) +
         p('Tes itu dijalankan sebelum kode lain disentuh. Merah. Untuk pertama kalinya hari itu kegagalan terasa menyenangkan, karena ia membuktikan bahwa tesmu benar-benar menangkap bugnya. Setelah kodenya dibetulkan, hijau.',
           'Pekerjaannya lalu melebar. Cara berpikir “ingat nomor barisnya” ternyata dipakai juga di tombol Hapus dan tombol Tandai Hadir. Masing-masing mendapat tes dan pembetulan. Sepuluh menit tadi berakhir menjadi dua hari.',
+          'Tes seperti ini juga menagih perawatan. Ketika tampilan daftar dirombak, ia bisa ikut patah walaupun tidak ada bug, dan seseorang harus merapikannya. Untuk kesalahan yang menyentuh nama tamu, harga itu pantas dibayar.',
           'Ada bagian yang tidak bisa diselesaikan oleh kode. Dua undangan sudah telanjur terkirim. Kamu menelepon si ibu, menjelaskan penyebabnya, dan meminta maaf.') },
       { id: 'separuh', title: 'Separuh pekerjaan yang tidak kelihatan', body:
         p('Mencari langkahnya memakan satu hari. Mengubah kodenya sepuluh menit. Perbandingan ini layak mengubah kebiasaan: selama sebuah bug belum bisa diulang, tahan dulu tanganmu dari kode. Tanpa langkah yang pasti, kamu mengubah sesuatu, bugnya tidak muncul, dan kamu tidak tahu apakah itu berkat perubahanmu.') +
@@ -85,7 +87,8 @@ kirim()
         fig('Urutan kerjanya', 'Kotak yang disorot memakan waktu paling lama dan paling jarang dihargai.',
           row(node('Rekam', 'Sebelum mencoba'), arr(), node('Cari langkah', 'Ubah satu hal', true), arr(), node('Pendekkan', 'Buang yang tidak perlu'), arr(), node('Tes merah', 'Lalu betulkan')),
           loop('Tes langsung hijau? Kembali ke rekaman, ada sentuhan yang belum ditiru.')) +
-        p('Bayangkan jalan yang satunya. Tiket ditutup dengan “tidak bisa ditiru”, si ibu merasa dianggap ceroboh, dan dua bulan kemudian ada undangan lain yang salah alamat. Bedanya tidak terletak pada kecerdasan, hanya pada satu rekaman yang sempat dinyalakan.') },
+        p('Bayangkan jalan yang satunya. Tiket ditutup dengan “tidak bisa ditiru”, si ibu merasa dianggap ceroboh, dan dua bulan kemudian ada undangan lain yang salah alamat. Bedanya tidak terletak pada kecerdasan, hanya pada satu rekaman yang sempat dinyalakan.',
+          'Perhatikan juga apa yang tidak dilakukan sepanjang hari itu. Tidak ada kode yang diubah untuk coba-coba, dan tidak ada yang menyimpulkan bahwa si ibu salah tekan. Dua penahanan diri itu menjaga pencarian tetap bersih.') },
       { id: 'enam', title: 'Enam gagasan dalam enam baris', body:
         table(['Gagasan', 'Yang perlu diingat', 'Kalimat siap pakai'],
           ['Percobaan', 'Banyak ulangan yang sama hanya menguji satu jalan.', '“Kali ini apa yang kuganti?”'],
@@ -121,7 +124,8 @@ kirim()
         ol('Kalau orangnya masih sama, ganti urutan daftar dan coba sekali lagi.',
           'Kalau orangnya berubah, kamu baru saja menemukan bug sebelum ada yang mengirim undangan ke orang yang salah.') +
         p(`Setelah itu simpan satu kebiasaan: rekam dulu, baru coba. Rekaman yang tidak berisi apa-apa bisa dihapus dalam sedetik. Rekaman yang berisi bug bisa menghemat satu hari, dan nama filenya boleh sependek ${c('silang.mp4')}.`,
-          'Tidak semua perburuan akan berakhir manis. Sebagian pemicu bersembunyi di jaringan, di jam tertentu, atau di tangan orang yang tidak pernah melapor. Tetapi setiap kemungkinan yang kamu coret dan tulis membuat perburuan berikutnya dimulai dari tempat yang lebih dekat.') },
+          'Tidak semua perburuan akan berakhir manis. Sebagian pemicu bersembunyi di jaringan, di jam tertentu, atau di tangan orang yang tidak pernah melapor. Tetapi setiap kemungkinan yang kamu coret dan tulis membuat perburuan berikutnya dimulai dari tempat yang lebih dekat.',
+          'Kalau kamu bekerja bersama orang lain, tempelkan daftar periksa tadi di tempat tiket dibuat. Pelapor yang tahu bahwa rekaman dan jam kejadian akan dibutuhkan sering sudah menyertakannya sejak pesan pertama.') },
     ],
   },
 ];

@@ -26,7 +26,7 @@ export const points: Point[] = [
           { at: '6', title: 'Rencana pekan pertama', text: 'Ditulis sebelum tombol ditekan.', mood: 'up' }) },
       { id: 'dasbor', title: 'Mencari perasaan, menyebutnya informasi', body:
         p('Ada satu pertanyaan yang membongkar kebiasaan ini: kalau angkanya naik, apa yang akan kamu lakukan? Kalau turun? Untuk 212 yang menjadi 214, jawabannya sama saja. Kamu akan menekan segarkan lagi.',
-          'Itu manusiawi, dan di hari pertama boleh dinikmati. Hanya saja, sebut dengan namanya. Itu istirahat. Pekerjaannya ada di pesan yang belum dibalas. Untuk kerusakan dan pembayaran yang gagal, pasang peringatan supaya sistem yang memanggilmu. Untuk pertumbuhan, sekali sehari pada jam yang sama sudah cukup.') },
+          'Itu manusiawi, dan di hari pertama boleh dinikmati. Hanya saja, sebut dengan namanya. Itu istirahat. Pekerjaannya ada di pesan yang belum dibalas. Untuk kerusakan dan pembayaran yang gagal, pasang peringatan supaya sistem yang memanggilmu. Untuk pertumbuhan, sekali sehari pada jam yang sama sudah cukup. Polanya justru lebih mudah terlihat dari agak jauh, dan sisa harimu kembali menjadi milik orang-orang yang sudah mengirim pesan. Penguji yang menunggu balasan itu, misalnya, adalah satu dari sedikit orang di dasbor yang namanya kamu ketahui.') },
       { id: 'kulkas', title: 'Grafik di pintu kulkas', body:
         p('Hari berikutnya grafiknya menanjak indah. Kamu mencetaknya dan menempelkannya di kulkas. Di grup, kamu dan rekanmu sudah menggambar fitur berikutnya: video memasak. Biaya penyimpanannya dihitung, tugasnya dibagi.',
           'Lalu datang pertanyaan kedua dari orang yang sama, sambil menggeser magnet supaya daftar belanja kelihatan lagi: “Mereka jadi masak?”',
@@ -115,7 +115,8 @@ export const points: Point[] = [
           'Pengirim masukan sudah dikabari.') },
       { id: 'kecuali', title: 'Kapan aturan ini dilonggarkan', body:
         p('Pada jam-jam awal, tatap layar sesering yang diperlukan untuk menjaga pembayaran dan kerusakan. Kalau ada data yang bocor atau uang yang hilang, semua rencana di atas berhenti sampai masalahnya tertangani.',
-          'Kalau penggunamu masih segelintir, ganti semua hitungan dengan percakapan. Kalau kebutuhannya tahunan, jangan memaksa orang kembali dalam sepekan. Cari tanda lain bahwa mereka sudah terbantu.') +
+          'Kalau penggunamu masih segelintir, ganti semua hitungan dengan percakapan. Kalau kebutuhannya tahunan, jangan memaksa orang kembali dalam sepekan. Cari tanda lain bahwa mereka sudah terbantu.',
+          'Untuk pekerjaan kecil yang hanya dipakai timmu sendiri, seluruh halaman ini bisa diringkas menjadi satu kebiasaan: tiga hari setelah rilis, datangi satu orang yang memakainya dan tanyakan apa yang masih ia kerjakan dengan cara lama. Jawabannya biasanya langsung menunjuk pekerjaan berikutnya.') +
         p('Menahan fitur besar selama tujuh hari juga boleh dilanggar kalau ada kewajiban yang tidak bisa digeser, misalnya aturan yang mulai berlaku pekan itu. Tulis alasannya di lembar rencana. Pengecualian yang tertulis tetap menjaga rencana, sedangkan pengecualian yang diam-diam akan menghapusnya.') },
       { id: 'posisi', title: 'Sudah sampai mana kamu?', body:
         p('Ada yang bertanya, “Aplikasimu gimana setelah rilis?” Perhatikan jawaban pertamamu.') +

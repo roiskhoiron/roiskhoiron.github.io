@@ -144,7 +144,7 @@ if (buku) pinjam(buku)`) +
           'Aplikasi bisa meniru pembagian kerja itu. Biarkan orang menunjuk baris dengan jarinya, lalu begitu ditunjuk, segera terjemahkan menjadi ID sebelum disimpan ke mana pun.') },
       { id: 'batas', title: 'Kapan posisi justru benar', body:
         p('Posisi tidak selalu salah. Tombol “foto berikutnya” memang bicara tentang urutan. “Tiga teratas” di papan peringkat memang tentang tempat, siapa pun yang mengisinya. Dan pada daftar tetap yang tidak pernah berubah selama layar terbuka, angka urutan sama amannya.',
-          'ID pun punya batas. Ia menjamin orangnya sama, bukan jaminan isinya masih sama. Harga buku bisa berubah di antara memilih dan membayar. Server tetap perlu memeriksa ulang harga, stok, dan hak akses ketika tindakan sampai.',
+          'ID pun punya batas. Ia menjamin bendanya sama, dan tidak berjanji apa pun tentang isinya. Harga buku bisa berubah di antara memilih dan membayar. Server tetap perlu memeriksa ulang harga, stok, dan hak akses ketika tindakan sampai.',
           'Cara mengujinya cepat. Untuk setiap angka urutan yang disimpan di kodemu, tanyakan: apa yang terjadi kalau satu data masuk di baris paling atas sekarang juga? Kalau jawabannya “yang terpilih jadi orang lain”, kamu sudah menemukan tempat yang perlu dibetulkan.') },
     ],
   },
