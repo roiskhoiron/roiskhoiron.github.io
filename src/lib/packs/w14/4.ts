@@ -18,7 +18,8 @@ export const points: Point[] = [
           'Dari sisimu, jam itu juga sudah tampak di tangkapan layar pertama. Kamu melewatinya karena sedang mencari di tengah gambar, tempat kotak merahnya berada.') +
         iceberg('Laporan absen yang ditolak', 'Bagian bawah hanya terlihat kalau kamu memandang seluruh HP, termasuk pinggirannya.', '“Jam masuk tidak valid”',
           'Format jam 12 jam', 'Kapan setelan itu berubah', 'Siapa yang mengubahnya', 'Urutan yang dilakukan sebelum menekan tombol') +
-        p('Pertanyaan “ada yang berubah belakangan ini?” biasanya dijawab “tidak ada”. Jawaban itu jujur. Orang mengingat perubahan besar, misalnya ganti HP, dan tidak menghitung satu sakelar di menu Setelan.') },
+        p('Pertanyaan “ada yang berubah belakangan ini?” biasanya dijawab “tidak ada”. Jawaban itu jujur. Orang mengingat perubahan besar, misalnya ganti HP, dan tidak menghitung satu sakelar di menu Setelan.') +
+        p('Karena itu, pertanyaan langsung lebih jarang berhasil daripada melihat. Kamu tidak bisa meminta orang menyebut sesuatu yang ia sendiri tidak tahu penting. Yang bisa kamu lakukan adalah menempatkan matamu di sana.') },
       { id: 'menonton', title: 'Menonton dulu, menyentuh belakangan', body:
         p('Godaan terbesar saat sudah duduk di sampingnya adalah meminjam HP itu lalu menekan sendiri. Kalau kamu lakukan, yang teruji adalah kebiasaanmu. Kamu akan membuka aplikasi dari ikon, padahal ia selalu masuk lewat notifikasi. Kamu menunggu halaman selesai dimuat, padahal ia langsung menekan.',
           'Biarkan pemiliknya yang memegang. Minta ia mengerjakan seperti hari biasa, lalu diam. Kalimat pembukanya bisa sesederhana ini:') +
@@ -37,7 +38,8 @@ export const points: Point[] = [
           'Cara ini juga punya batas. Kalau catatan error sudah menunjuk satu baris yang jelas keliru, perbaiki saja. Kunjungan paling berharga untuk masalah yang menimpa sedikit orang dan tidak mau muncul di mejamu.') },
       { id: 'pulang', title: 'Yang kamu bawa pulang', body:
         p('Sepulang dari sana, tulis tiga hal selagi segar: setelan yang memicu, urutan untuk memunculkannya, dan hal lain yang sempat membuatmu heran. Dua yang pertama menyelesaikan bug ini. Yang ketiga sering menjadi perbaikan berikutnya, misalnya tombol yang ternyata selalu ditekan dua kali karena reaksinya lambat.',
-          'Jangan lupa mengembalikan setelan HP itu ke pilihan pemiliknya. Jam 12 jam adalah haknya. Menyesuaikan diri adalah tugas aplikasimu.') },
+          'Jangan lupa mengembalikan setelan HP itu ke pilihan pemiliknya. Jam 12 jam adalah haknya. Menyesuaikan diri adalah tugas aplikasimu.') +
+        p('Terakhir, kabari pelapor apa yang ditemukan dan kapan perbaikannya terpasang. Ia sudah meminjamkan waktunya, dan kabar itu yang membuatnya mau melapor lagi lain kali. Sebutkan juga jalan sementaranya, misalnya memakai format 24 jam sampai versi baru keluar, supaya absennya tidak ditolak lagi besok malam.') },
     ],
   },
   {
@@ -50,7 +52,8 @@ export const points: Point[] = [
       { id: 'momen', title: 'Di meja peminjaman', body:
         p('Kamu merawat aplikasi perpustakaan kota. Seorang anggota mengeluh: buku yang baru dipinjam kemarin sudah dianggap terlambat. Di akunmu, hitungan harinya benar. Di komputer petugas juga benar. Akhirnya kalian bertemu di meja peminjaman.',
           'Ia menyalakan HP untuk menunjukkan halaman pinjaman. Pada layar kunci tertulis hari Jumat. Padahal kamu yakin ini hari Rabu, karena tadi pagi kamu masih mengeluh soal rapat hari Rabu.',
-          'Ia mengusap layar dan terus bercerita. Baginya tidak ada yang aneh. Tanggal itu sudah begitu sejak keponakannya memajukan kalender HP demi hadiah harian di sebuah permainan.') },
+          'Ia mengusap layar dan terus bercerita. Baginya tidak ada yang aneh. Tanggal itu sudah begitu sejak keponakannya memajukan kalender HP demi hadiah harian di sebuah permainan.') +
+        p('Tidak seorang pun akan menuliskan hal itu di formulir laporan. Ia bahkan sempat meminta maaf karena merasa lupa mengembalikan buku, padahal bukunya baru berumur sehari di tangannya.') },
       { id: 'terjadi', title: 'Apa yang baru saja kamu tangkap', body:
         p('Aplikasi menghitung keterlambatan memakai tanggal HP. Selama semua HP menyetel tanggal otomatis, cara itu terlihat baik-baik saja. Begitu satu orang memajukan kalendernya, buku yang baru dipinjam mendadak lewat tenggat.',
           'Perhatikan bahwa petunjuknya muncul di luar aplikasimu. Kalau tadi kamu hanya meminta rekaman halaman pinjaman, yang terlihat adalah tulisan “Terlambat” dan tidak ada yang lain.',
@@ -64,7 +67,8 @@ export const points: Point[] = [
           ['Ikon bulan atau lonceng dicoret', 'Notifikasi dibisukan'],
           ['Peringatan memori penuh', 'Aplikasi bisa gagal menyimpan'],
           ['Aplikasi dibuka dari tautan', 'Jalur masuknya berbeda dari jalurmu']) +
-        p('Tidak satu pun dari tanda itu membuktikan penyebabnya. Tugasnya hanya menunjukkan perbedaan antara HP di depanmu dan HP di sakumu.') },
+        p('Tidak satu pun dari tanda itu membuktikan penyebabnya. Tugasnya hanya menunjukkan perbedaan antara HP di depanmu dan HP di sakumu.') +
+        p('Kamu juga boleh membandingkan dengan HP sendiri secara terang-terangan. Letakkan keduanya berdampingan di meja, buka layar yang sama, lalu cari bagian yang tampak berbeda. Cara ini membantu ketika kejanggalannya halus, misalnya nama hari yang berbahasa lain atau angka yang memakai titik di tempat yang biasanya koma.') },
       { id: 'sepuluh', title: 'Sepuluh menit pertama, menit demi menit', body:
         p('Saat matamu menangkap kejanggalan, dorongan pertama adalah berseru, “Nah, ini dia!” Tahan dulu. Kalau kamu langsung membetulkan tanggalnya, bugnya hilang dan kamu belum sempat melihatnya terjadi.') +
         story('Urutan yang menjaga bukti', 'Pembagian menitnya contoh. Intinya: catat, lihat bugnya, baru ubah.',
@@ -79,7 +83,9 @@ export const points: Point[] = [
           'Memajukan kalender juga tidak melanggar aturan apa pun. HP memang menyediakan tombolnya. Aplikasi yang menghitung denda seharusnya sudah menduga bahwa tombol itu akan dipakai.') },
       { id: 'meleset', title: 'Kalau kejanggalannya ternyata tidak bersalah', body:
         p('Kadang tanggalnya sudah dibetulkan dan label terlambat tetap ada. Itu juga hasil. Coret dugaan itu, kembalikan setelannya, dan teruskan menonton. Jangan jatuh cinta pada petunjuk pertama hanya karena ia muncul dengan cara yang dramatis.',
-          'Kalau sepuluh menit habis tanpa kepastian, minta izin memotret halaman setelan yang relevan dan catat tiga kejanggalan teratas. Kamu pulang dengan daftar yang bisa ditiru di meja, dan pelapor kembali ke urusannya tepat waktu.') },
+          'Kalau sepuluh menit habis tanpa kepastian, minta izin memotret halaman setelan yang relevan dan catat tiga kejanggalan teratas. Kamu pulang dengan daftar yang bisa ditiru di meja, dan pelapor kembali ke urusannya tepat waktu.') +
+        p('Satu catatan tentang keamanan: jangan memajukan atau memundurkan tanggal terlalu lama di HP orang lain. Aplikasi perbankan, kode masuk sekali pakai, dan alarm bisa ikut kacau. Kalau perlu percobaan panjang, tiru tanggalnya di HP ujimu sendiri.',
+          'Setelah kembali ke meja, tambahkan satu pertanyaan ke rancangan fitur berikutnya: nilai ini berasal dari HP atau dari server? Untuk denda, kuota, dan masa berlaku, jawabannya hampir selalu sebaiknya server.') },
     ],
   },
   {
@@ -97,7 +103,8 @@ export const points: Point[] = [
           ['Mengikuti bahasa HP', 'Selalu sama di semua HP'],
           ['Boleh disingkat', 'Lengkap dengan zona waktu'],
           ['Boleh berubah kapan saja', 'Berubah hanya lewat kesepakatan']) +
-        p('Prinsipnya pendek: ' + b('ubah menjadi teks sedekat mungkin dengan mata, dan simpan sebagai data selama mungkin sebelum itu.')) },
+        p('Prinsipnya pendek: ' + b('ubah menjadi teks sedekat mungkin dengan mata, dan simpan sebagai data selama mungkin sebelum itu.')) +
+        p('Dalam aplikasi bus tadi, server menyimpan titik waktunya, aplikasi menerimanya sebagai data, dan baru pada saat menggambar layar ia berubah menjadi teks sesuai selera pemilik HP. Kalau penumpang mengganti format jam, hanya gambar terakhir yang ikut berubah.') },
       { id: 'kenapa', title: 'Kenapa keduanya begitu mudah tertukar', body:
         p('Karena di HP pembuatnya, keduanya sering tampak identik. Kalau HP-mu memakai format 24 jam, teks di layar kebetulan cocok dengan yang diterima server. Kode yang keliru pun lulus setiap kali kamu mencobanya.',
           'Godaannya juga nyata. Teksnya sudah ada di layar, tinggal diambil dan dikirim. Membuat bentuk kedua terasa seperti kerja ganda, sampai seseorang dengan setelan berbeda membuka aplikasimu.') +
@@ -120,7 +127,8 @@ export const points: Point[] = [
           'Untuk waktu, kebutuhannya juga beragam. Tanggal lahir adalah tanggal di kalender, jadi menempelkan zona waktu justru bisa menggesernya sehari. Jadwal rutin seperti “setiap Senin pukul 07.00 di Makassar” perlu menyimpan jam setempat beserta nama zonanya, misalnya ' + c('Asia/Makassar') + '.',
           'Format baku juga tidak menjamin isinya benar. HP yang jamnya disetel mundur akan mengirim waktu keliru dalam format sempurna. Bila akibatnya penting, seperti upah atau denda, catat pula kapan server menerimanya.') },
       { id: 'cek', title: 'Cara cepat mencarinya di kodemu', body:
-        p('Cari tempat yang mengambil isi label, kotak teks, atau hasil fungsi format, lalu mengirimkannya ke server atau membandingkannya dalam ' + c('if') + '. Setiap temuan adalah satu tempat yang bergantung pada setelan orang lain. Setelah itu ganti bahasa HP uji ke Inggris, pakai format 12 jam, dan ulangi satu alur penting dari awal sampai akhir.') },
+        p('Cari tempat yang mengambil isi label, kotak teks, atau hasil fungsi format, lalu mengirimkannya ke server atau membandingkannya dalam ' + c('if') + '. Setiap temuan adalah satu tempat yang bergantung pada setelan orang lain. Setelah itu ganti bahasa HP uji ke Inggris, pakai format 12 jam, dan ulangi satu alur penting dari awal sampai akhir.') +
+        p('Kalau kamu menemukan banyak tempat sekaligus, dahulukan yang menyentuh uang, stok, dan waktu kerja. Di sana satu salah tafsir punya akibat bagi orang lain. Label yang hanya tampil di layar boleh menunggu giliran.') },
     ],
   },
   {
@@ -139,14 +147,16 @@ export const points: Point[] = [
           'Setelah itu dimulailah tebak-tebakan. Kamu menambah catatan, merilis versi baru, meminta petugas mencoba, menunggu kabar. Setiap putaran memakan sehari karena petugas hanya sempat membalas setelah loket tutup.') +
         receipt('Struk menebak dari jauh', 'Angkanya contoh. Yang penting adalah barisnya, karena sebagian besar tidak pernah kamu hitung.', 'Hampir seminggu',
           ['Tanya jawab lewat pesan', '2 hari menunggu'], ['Versi percobaan', '3 kali rilis'], ['Waktu petugas mencoba', 'di luar jam kerja'], ['Pasien yang terlewat', 'terus terjadi'], ['Kepercayaan petugas', 'berkurang']) +
-        p('Andaikan kamu duduk dekat loket setengah jam. Kamu akan melihat petugas menekan “Panggil”, layar tidak bereaksi selama dua detik, lalu ia menekan sekali lagi. Dua nomor maju sekaligus. Databasenya benar. Yang tidak tercatat adalah jari yang ragu.') },
+        p('Andaikan kamu duduk dekat loket setengah jam. Kamu akan melihat petugas menekan “Panggil”, layar tidak bereaksi selama dua detik, lalu ia menekan sekali lagi. Dua nomor maju sekaligus. Databasenya benar. Yang tidak tercatat adalah jari yang ragu.') +
+        p('Dugaanmu selama ini hanya mencakup hal yang bisa dicatat komputer. Ketukan ganda memang bisa kamu rekam, tetapi kamu baru akan merekamnya setelah curiga bahwa ketukan ganda itu ada.') },
       { id: 'ganti', title: 'Apa yang sebaiknya kamu percayai', body:
         p('Meja dan lapangan menjawab pertanyaan yang berlainan. Kode menunjukkan apa yang ' + b('bisa') + ' terjadi. Melihat orang bekerja menunjukkan apa yang ' + b('memang') + ' terjadi. Kamu butuh yang kedua ketika yang pertama tidak lagi memberi dugaan baru.',
           'Kunjungan juga tidak harus berupa perjalanan. Pilih yang paling murah lebih dulu:') +
         ol(b('Rekaman layar') + ' yang dimulai dari layar utama. Cocok untuk bug yang mudah dimunculkan pelapor.',
           b('Panggilan video dengan berbagi layar.') + ' Cocok kalau kamu perlu bertanya sambil melihat.',
           b('Datang langsung.') + ' Cocok kalau ruangan ikut berperan: antrean, kebisingan, printer, sinyal, sarung tangan, atau HP yang dipakai bergantian.') +
-        p('Contoh loket tadi masuk kelompok ketiga. Rekaman layar akan menunjukkan dua ketukan, tetapi tidak menunjukkan pasien berdiri tak sabar yang membuat petugas menekan lebih cepat.') },
+        p('Contoh loket tadi masuk kelompok ketiga. Rekaman layar akan menunjukkan dua ketukan, tetapi tidak menunjukkan pasien berdiri tak sabar yang membuat petugas menekan lebih cepat.') +
+        p('Ada keuntungan kedua yang jarang disebut. Saat melihat langsung, kamu juga tahu ongkos bug itu bagi orangnya. Di tiket tertulis “nomor terlewat”. Di loket, kamu melihat petugas harus memanggil nama tanpa pengeras suara dan meminta maaf kepada pasien lanjut usia. Prioritas perbaikannya mendadak lebih mudah kamu putuskan.') },
       { id: 'benar', title: 'Kapan mitos ini ada benarnya', body:
         p('Kunjungan yang buruk memang membuang waktu. Datang tanpa pertanyaan, meminta orang bercerita bebas, lalu pulang dengan daftar keinginan fitur tidak akan menemukan bug.',
           'Ada pula masalah yang tidak terlihat dari samping pengguna. Kalau semua orang gagal masuk sejak pagi, yang harus kamu lihat adalah server. Kalau catatan error menunjuk satu baris dengan jelas, melihat wajah pengguna yang kesal tidak menambah keterangan.') +
@@ -154,7 +164,8 @@ export const points: Point[] = [
           ['Semua pengguna terkena', 'Meja: server dan rilis terakhir'],
           ['Ada baris error yang jelas', 'Meja: kodenya'],
           ['Sedikit orang, tidak bisa ditiru', 'Layar pelapor'],
-          ['Data rapi, orang tetap mengeluh', 'Tempat kerjanya']) },
+          ['Data rapi, orang tetap mengeluh', 'Tempat kerjanya']) +
+        p('Kunjungan juga bisa menipu kalau hanya satu. Kebiasaan satu petugas belum tentu kebiasaan semua petugas. Pakai yang kamu lihat sebagai dugaan yang kuat, lalu cocokkan dengan catatan server: apakah pasangan ketukan yang sangat berdekatan juga muncul di loket lain?') },
       { id: 'mengajukan', title: 'Mengajukan kunjungan tanpa terdengar menyerah', body:
         p('Kalau kamu perlu persetujuan atasan, sebutkan pertanyaannya, batas waktunya, dan apa yang akan kamu putuskan sesudahnya. Bandingkan dengan biaya menebak yang sudah terjadi.') +
         quote('“Nomor antrean masih terlewat setelah dua perbaikan, dan data di server rapi. Aku mau duduk di loket 30 menit besok pukul sembilan untuk melihat urutan kerjanya. Siangnya kukabari apakah masalahnya di layar atau di printer.”') +
@@ -174,7 +185,8 @@ export const points: Point[] = [
       { id: 'siap', title: 'Langkah 1: minta izin yang spesifik', body:
         p('Izin yang baik menyebut bagian mana yang akan dilihat, berapa lama, dan siapa yang memegang HP. Orang lebih tenang ketika tahu galeri dan percakapannya tidak akan dibuka.') +
         quote('“Boleh saya lihat cara pesanan masuk di HP ini? Sekitar 15 menit. HP tetap Bapak yang pegang, dan saya hanya perlu melihat aplikasi pengemudi serta halaman setelan baterai.”') +
-        p('Kalau ingin memotret layar, minta izin terpisah. Sebutkan juga di mana fotonya disimpan dan kapan dihapus.') },
+        p('Kalau ingin memotret layar, minta izin terpisah. Sebutkan juga di mana fotonya disimpan dan kapan dihapus.') +
+        p('Siapkan pula peralatanmu sendiri sebelum berangkat: HP uji dengan versi aplikasi yang sama, cara membuat pesanan percobaan, dan selembar kertas. Mengetik catatan di laptop di depan orang yang sedang bekerja membuat suasananya terasa seperti pemeriksaan.') },
       { id: 'tonton', title: 'Langkah 2 dan 3: biarkan bekerja, lalu catat', body:
         p('Minta ia menunggu pesanan seperti hari biasa. Duduklah sedikit di belakang bahunya supaya layarnya terlihat tanpa membuatnya merasa diawasi dari depan. Kemudian diam. Kalau ia berhenti dan menatapmu, cukup katakan, “Lanjut seperti biasa saja.”',
           'Pada kasus ini, begitu selesai mengecek aplikasi, ia mematikan layar dan memasukkan HP ke saku. Di pangkalan yang ramai itu ia sudah menyalakan penghemat baterai sejak pagi. HP ujimu selalu menyala di atas meja dan tersambung charger.',
@@ -184,12 +196,14 @@ export const points: Point[] = [
           ['Hemat baterai', 'Aktif', 'Mati'],
           ['Pengisi daya', 'Tidak ada', 'Tersambung'],
           ['Jaringan', 'Data seluler', 'Wi-Fi']) +
-        p('Empat perbedaan berarti empat dugaan. Tahan keinginan untuk mengubah semuanya sekaligus.') },
+        p('Empat perbedaan berarti empat dugaan. Tahan keinginan untuk mengubah semuanya sekaligus.') +
+        p('Tulis juga jam setiap kejadian. Kapan pesanan percobaan dikirim, kapan HP berbunyi, kapan ia membukanya. Tanpa jam, kata “terlambat” hanya berupa kesan, dan kamu tidak bisa mencocokkannya dengan catatan server malam nanti.') },
       { id: 'uji', title: 'Langkah 4: ubah satu, coba, kembalikan', body:
         p('Pilih yang paling mungkin dan paling mudah dikembalikan. Di sini penghemat baterai layak didahulukan, sebab fitur itu memang dirancang membatasi kegiatan aplikasi yang tidak sedang dibuka. Kirim pesanan percobaan pada setiap putaran.') +
         cycle('Putaran uji satu setelan', 'Ulangi putaran yang sama untuk dugaan lain kalau hasilnya tidak ikut berubah.', 'Uji',
           ['Keadaan asli.', 'Hemat baterai aktif, pesanan terlambat.'], ['Ubah satu.', 'Hemat baterai dimatikan, pesanan tepat waktu.'], ['Kembalikan.', 'Diaktifkan lagi, pesanan terlambat lagi.'], ['Catat.', 'Tulis hasil ketiganya beserta jamnya.']) +
-        p('Karena keterlambatan bisa datang dan pergi, satu putaran belum tentu cukup. Ulangi dua atau tiga kali. Kalau hasilnya selalu mengikuti setelan, dugaanmu pantas dipercaya.') },
+        p('Karena keterlambatan bisa datang dan pergi, satu putaran belum tentu cukup. Ulangi dua atau tiga kali. Kalau hasilnya selalu mengikuti setelan, dugaanmu pantas dipercaya.') +
+        p('Kalau hasilnya tidak berubah, kembalikan setelannya dulu sebelum pindah ke dugaan berikutnya. Melewatkan langkah ini membuat perubahan menumpuk, lalu ketika bugnya hilang kamu tidak tahu perubahan mana yang berjasa. Batasi diri pada waktu yang sudah disepakati. Dugaan yang tersisa bisa ditiru di HP uji.') },
       { id: 'tutup', title: 'Langkah 5: tutup dengan jujur', body:
         p('Kembalikan semua setelan yang kamu ubah, lalu tunjukkan bahwa sudah kembali. Setelah itu jelaskan temuan dengan bahasa sehari-hari: “Saat hemat baterai aktif, HP menahan kabar dari aplikasi kami.”',
           'Pisahkan jalan sementara dari perbaikan. Jalan sementaranya, ia bisa mengecualikan aplikasi dari penghemat baterai, bila HP-nya menyediakan pilihan itu dan ia tidak keberatan baterainya lebih cepat habis. Perbaikannya ada padamu: memeriksa jenis notifikasi yang dipakai, dan memberi tahu pengemudi di dalam aplikasi ketika setelan itu bisa menunda pesanan.',
@@ -223,7 +237,8 @@ export const points: Point[] = [
         p('Tulis tanggal terakhir kamu duduk di dekat orang yang memakai aplikasimu, beserta nama orangnya.') +
         ul(b('Kamu ingat keduanya.') + ' Bagus. Perhatikan apakah orangnya itu-itu saja. Pengguna yang ramah dan mahir biasanya paling sering diajak, dan paling jarang mewakili yang lain.',
           b('Kamu ingat acaranya, tetapi saat itu kamu sedang mendemokan.') + ' Itu belum terhitung. Dalam demo, orang melihatmu bekerja.',
-          b('Kamu tidak ingat, atau belum pernah.') + ' Ini umum, terutama bila ada tim lain di antara kamu dan pengguna. Artinya keputusanmu selama ini bersandar pada cerita orang kedua.') },
+          b('Kamu tidak ingat, atau belum pernah.') + ' Ini umum, terutama bila ada tim lain di antara kamu dan pengguna. Artinya keputusanmu selama ini bersandar pada cerita orang kedua.') +
+        p('Kalau jawabanmu masuk kelompok terakhir, jangan buru-buru merasa bersalah. Banyak tim memang tidak menyediakan jalurnya. Cukup catat bahwa ini bagian yang belum kamu ketahui, sama seperti kamu mencatat bagian kode yang belum pernah kamu buka.') },
       { id: 'kaget', title: 'Pertanyaan kedua dan ketiga: apa yang membuatmu heran?', body:
         p('Ingat satu hal yang dilakukan pengguna dan tidak pernah kamu bayangkan. Mungkin guru tadi menyalin nilai ke kertas dulu karena pernah kehilangan isian. Mungkin ia memperbesar layar dengan dua jari di setiap halaman.',
           'Kalau kamu punya contohnya, lanjutkan ke pertanyaan ketiga: apa yang berubah di aplikasi setelah itu? Keheranan yang tidak pernah menjadi catatan akan hilang dalam seminggu.',
@@ -235,7 +250,8 @@ export const points: Point[] = [
           ['Mengambil HP-nya', 'Kamu melihat kebiasaanmu sendiri'],
           ['Menjelaskan alasannya', 'Ia mulai sungkan mengaku bingung'],
           ['Menunggu', 'Kamu melihat jalan yang ia tempuh']) +
-        p('Menunggu terasa tidak sopan, padahal keheningan beberapa detik itulah yang paling banyak bercerita. Kalau kamu khawatir ia merasa diuji, katakan di awal bahwa kebingungannya adalah catatan untukmu.') },
+        p('Menunggu terasa tidak sopan, padahal keheningan beberapa detik itulah yang paling banyak bercerita. Kalau kamu khawatir ia merasa diuji, katakan di awal bahwa kebingungannya adalah catatan untukmu.') +
+        p('Coba hitung sampai sepuluh di dalam hati sebelum membuka mulut. Dalam sepuluh hitungan itu biasanya orang menemukan jalannya sendiri, atau menunjukkan dengan jelas di mana ia tersesat. Keduanya sama-sama jawaban yang kamu cari.') },
       { id: 'halangan', title: 'Pertanyaan kelima: apa yang menghalangi?', body:
         p('Selesaikan kalimat ini: “Aku belum menonton pengguna lagi karena...” Jawabannya menunjukkan langkah yang cocok untukmu.') +
         ul('“Tidak sempat.” Mulai dari rekaman layar tiga menit, yang bisa ditonton sambil menunggu proses build.',
@@ -246,7 +262,8 @@ export const points: Point[] = [
       { id: 'langkah', title: 'Satu ajakan untuk dikirim', body:
         p('Pilih satu orang yang memakai aplikasimu dalam pekerjaannya. Kirim ajakan yang kecil dan jelas ujungnya:') +
         quote('“Halo [nama], boleh saya lihat cara Anda memakai [halaman] selama 10 menit? Tidak perlu menyiapkan apa pun, cukup bekerja seperti biasa. Saya ingin tahu bagian mana yang merepotkan.”') +
-        p('Sesudahnya, tulis tiga kalimat: yang ia lakukan, yang membuatmu heran, dan yang akan kamu periksa. Simpan bersama tanggalnya. Saat pertanyaan pertama tadi muncul lagi, kamu sudah punya jawabannya.') },
+        p('Sesudahnya, tulis tiga kalimat: yang ia lakukan, yang membuatmu heran, dan yang akan kamu periksa. Simpan bersama tanggalnya. Saat pertanyaan pertama tadi muncul lagi, kamu sudah punya jawabannya.') +
+        p('Kalau ia menolak atau terlalu sibuk, tanyakan apakah ada rekannya yang mungkin bersedia. Dan kalau ia mengiyakan, datanglah tepat waktu dan pulanglah tepat waktu. Sepuluh menit yang benar-benar sepuluh menit membuat ajakan berikutnya jauh lebih mudah diterima.') },
     ],
   },
 ];
