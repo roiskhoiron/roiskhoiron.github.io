@@ -12,6 +12,13 @@ export const REEL_W = 1080, REEL_H = 1920, FPS = 30;
 /** What stays visible under the apps' own buttons: caption below, like/share column on the right. */
 const SAFE = { x: 80, y: 300, w: 820, h: 940 };
 const IN = 0.5; // seconds a scene takes to slide over the previous one
+// moments inside a scene that both the drawing and the music follow, in seconds
+export const AT = IN * 0.6, REPLY = 1.5, WORD = 0.22, TYPE_AT = AT + 0.3, TYPE_SPEED = 34;
+export type Mood = 'hangat' | 'kutipan' | 'tegang' | 'lofi' | 'riang' | 'malam';
+/** Each way of telling has its music: mood, seconds per beat, and the beats a scene is rounded to. */
+const SOUND: Record<ReelStyle | 'kutipan', [Mood, number, number]> = {
+  poin: ['hangat', 0.7, 2], kutipan: ['kutipan', 0.8, 1], hitung: ['tegang', 0.6, 2], kata: ['lofi', WORD * 3, 1], obrolan: ['riang', 0.56, 2], terminal: ['malam', 0.62, 2]
+};
 
 export type Scene = { kind: 'hook' | 'point' | 'quote' | 'block' | 'count' | 'word' | 'chat' | 'term' | 'end'; label: string; title: string; text?: string; bullets?: string[]; n?: number; shot?: HTMLCanvasElement; dur: number };
 export type ReelStyle = 'poin' | 'hitung' | 'kata' | 'obrolan' | 'terminal';
@@ -26,7 +33,7 @@ const STYLES: { id: ReelStyle; label: string }[] = [
 export const reelStyles = (it: ShareItem, points: number) => it.block ? []
   : it.quote ? STYLES.filter((s) => s.id === 'poin' || s.id === 'kata' || s.id === 'terminal').map((s) => (s.id === 'poin' ? { ...s, label: 'Kutipan' } : s))
   : STYLES.filter((s) => (s.id === 'hitung' ? points > 1 : s.id === 'poin' ? points > 0 : true));
-export type Reel = { scenes: Scene[]; dur: number; avatar: HTMLImageElement | null };
+export type Reel = { scenes: Scene[]; dur: number; mood: Mood; beat: number; seed: number; avatar: HTMLImageElement | null };
 
 const words = (s: string) => s.split(/\s+/).filter(Boolean).length;
 /** Long enough to read twice as slowly as average, never dragging. */
@@ -79,19 +86,19 @@ export async function buildReel(it: ShareItem, style: ReelStyle, pts: Point[], s
   const typed = (t: string, d = '') => Math.min(14, 2 + (t.length + d.length) / 26);
   if (it.block) {
     const t = it.blockTitle || it.title;
-    scenes.push({ kind: 'hook', label, title: t, text: t === it.title ? '' : `Dari: ${it.title}`, dur: 3 });
+    scenes.push({ kind: 'hook', label, title: t, text: t === it.title ? '' : `Dari: ${it.title}`, dur: 0 });
     if (shot) scenes.push({ kind: 'block', label, title: t, shot, dur: Math.max(6, 4 + pan(shot).travel / 230) });
   } else if (it.quote && style !== 'kata' && style !== 'terminal') {
     scenes.push({ kind: 'quote', label, title: `“${it.quote}”`, text: `Dari: ${it.title}`, dur: Math.max(4, Math.min(12, 1.5 + words(it.quote) * 0.32)) });
   } else {
-    scenes.push({ kind: 'hook', label, title: it.title, text: it.quote ? '' : about, dur: it.quote ? 2.5 : time(it.title, about) });
+    scenes.push({ kind: 'hook', label, title: it.title, dur: 0 });
     // without points, the description (or the quote) is the story
     const own: Point[] = it.quote ? [{ title: it.quote }] : pts.length ? pts : it.text ? [{ title: it.title, text: about }] : [];
     if (style === 'kata') {
       // whole points only, as many as fit in about half a minute
       const said: string[] = it.quote ? beats(it.quote) : [];
       if (!it.quote) for (const p of own) { const b = [...beats(p.title), ...(p.title === p.text ? [] : beats(p.text ? short(p.text, 60) : p.bullets?.[0] ?? ''))]; if (!said.length || said.length + b.length <= 13) said.push(...b); }
-      said.forEach((t, i) => scenes.push({ kind: 'word', label, title: t, n: i, dur: 0.9 + words(t) * 0.26 }));
+      said.forEach((t, i) => scenes.push({ kind: 'word', label, title: t, n: i, dur: 0.75 + words(t) * 0.26 }));
     } else if (style === 'hitung') {
       [...pts].reverse().forEach((p, i) => scenes.push({ kind: 'count', label, n: pts.length - i, title: p.title, text: p.text || p.bullets?.[0], dur: time(p.title, p.text || p.bullets?.[0]) }));
     } else if (style === 'obrolan') {
@@ -101,8 +108,12 @@ export async function buildReel(it: ShareItem, style: ReelStyle, pts: Point[], s
     } else own.forEach((p, i) => scenes.push({ kind: 'point', label, n: i + 1, ...p, dur: time(p.title, p.text, ...(p.bullets ?? [])) }));
   }
   scenes.push({ kind: 'end', label, title: 'Baca lengkapnya', text: it.title, dur: 3.5 });
+  const [mood, beat, round] = SOUND[it.quote && style === 'poin' ? 'kutipan' : style];
+  // the opening is short, or viewers scroll on: the next scene is moving in by the third second
+  for (const s of scenes) s.dur = s.kind === 'hook' ? Math.round(2.3 / beat) * beat : Math.ceil(s.dur / (beat * round) - 0.15) * beat * round;
+  const seed = [...it.section + it.slug + style].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261);
   const [avatar] = await Promise.all([loadAvatar().catch(() => null), loadFonts()]);
-  return { avatar, scenes, dur: scenes.reduce((s, x) => s + x.dur, 0) };
+  return { avatar, scenes, mood, beat, seed, dur: scenes.reduce((s, x) => s + x.dur, 0) };
 }
 
 const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
@@ -135,7 +146,7 @@ function dots(ctx: Ctx, color: string, t: number) {
 
 function scene(ctx: Ctx, s: Scene, t: number, p: Palette, avatar: Reel['avatar']) {
   const { x, y, w, h } = SAFE;
-  const at = IN * 0.6;
+  const at = AT;
   const accents = [p.a2, p.a3, p.a1];
   if (s.kind === 'word') return word(ctx, s, t, p);
   const plain = s.kind !== 'hook' && s.kind !== 'end';
@@ -148,7 +159,7 @@ function scene(ctx: Ctx, s: Scene, t: number, p: Palette, avatar: Reel['avatar']
 
   if (s.kind === 'hook') {
     enter(ctx, t, at, () => pill(ctx, x, y, s.label, 34, INK, INK, p.a1, -2, w));
-    const f = fit(ctx, s.title.toUpperCase(), display, w, h * 0.5, 150, 52, 0.98);
+    const f = fit(ctx, s.title.toUpperCase(), display, w, h * (s.text ? 0.5 : 0.8), 150, 52, 0.98);
     ctx.fillStyle = INK; ctx.font = display(f.size);
     const b = lines(ctx, t, at + 0.1, f.lines, x, y + 120, f.size, 0.98);
     if (s.text) {
@@ -242,7 +253,7 @@ function scene(ctx: Ctx, s: Scene, t: number, p: Palette, avatar: Reel['avatar']
       const y1 = y + bh + 84, d = fit(ctx, s.text, regular, w * 0.86 - pd * 2, y + h - y1 - pd * 2, 48, 36, 1.36);
       ctx.font = regular(d.size);
       const dw = Math.max(...d.lines.map((l) => ctx.measureText(l).width)) + pd * 2, dx = x + w - dw, dh = d.lines.length * d.size * 1.36 + pd * 1.8;
-      const c = accents[(s.n! + 1) % 3], reply = at + 1.5;
+      const c = accents[(s.n! + 1) % 3], reply = at + REPLY;
       if (t < reply) pop(at + 0.6, x + w, y1 + 110, () => {
         bubble(ctx, { x: x + w - 210, y: y1, w: 210, h: 110 }, c, 'r'); ctx.fillStyle = INK;
         for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.arc(x + w - 155 + i * 50, y1 + 55 - Math.max(0, Math.sin(t * 9 - i)) * 14, 13, 0, Math.PI * 2); ctx.fill(); }
@@ -256,7 +267,7 @@ function scene(ctx: Ctx, s: Scene, t: number, p: Palette, avatar: Reel['avatar']
     ctx.textBaseline = 'alphabetic'; ctx.fillStyle = p.a3; ctx.font = mono(34); ctx.fillText(`$ poin --ke ${s.n}`, b.x, b.y + 34);
     const f = fit(ctx, s.title, monoBold, b.w, s.text ? b.h * 0.5 : b.h - 110, 74, 34, 1.14);
     // typed at a steady pace; the layout is fixed first, so nothing jumps
-    let left = Math.floor((t - at - 0.3) * 34), cx = b.x, cy = b.y + 90, ch = f.size;
+    let left = Math.floor((t - TYPE_AT) * TYPE_SPEED), cx = b.x, cy = b.y + 90, ch = f.size;
     const type = (ls: string[], font: (n: number) => string, size: number, lh: number, y0: number, color: string) => {
       ctx.font = font(size); ctx.fillStyle = color; ctx.textBaseline = 'alphabetic';
       ls.forEach((l, i) => { if (left <= 0) return; const q = l.slice(0, left); left -= l.length; ctx.fillText(q, b.x, y0 + size * 0.9 + i * size * lh); cx = b.x + ctx.measureText(q).width + 8; cy = y0 + i * size * lh; ch = size; });
@@ -293,11 +304,11 @@ function word(ctx: Ctx, s: Scene, t: number, p: Palette) {
   ctx.font = display(f.size); ctx.textBaseline = 'middle';
   const sp = ctx.measureText(' ').width, top = y + (h - f.lines.length * f.size * 1.06) / 2;
   let i = 0;
-  const now = Math.floor((t - IN * 0.5) / 0.22);
+  const now = Math.floor(t / WORD) - 1;
   f.lines.forEach((l, row) => {
     let cx = x; const cy = top + (row + 0.5) * f.size * 1.06;
     for (const q of l.split(' ')) {
-      const wq = ctx.measureText(q).width, k = back((t - IN * 0.5 - i * 0.22) / 0.3);
+      const wq = ctx.measureText(q).width, k = back((t - (i + 1) * WORD) / 0.3);
       if (i <= now) {
         ctx.save(); ctx.translate(cx + wq / 2, cy); ctx.scale(k, k);
         if (i === now) { ctx.fillStyle = onBg ? [p.a1, p.a2, p.a3][s.n! % 3] : INK; ctx.beginPath(); ctx.roundRect(-wq / 2 - 14, -f.size * 0.52, wq + 28, f.size * 1.04, 20); ctx.fill(); }
@@ -337,12 +348,19 @@ export const videoCodec = () => (codec ??= (async () => {
   return null;
 })());
 
-/** Encodes the reel to MP4. Faster or slower than its own length, depending on the device. */
-export async function exportReel(r: Reel, p: Palette, onProgress: (k: number) => void, signal: AbortSignal): Promise<Blob> {
+/** Encodes the reel to MP4, with its music. Faster or slower than its own length, depending on the device. */
+export async function exportReel(r: Reel, p: Palette, onProgress: (k: number) => void, signal: AbortSignal): Promise<{ blob: Blob; music: boolean }> {
   const c = await videoCodec();
   if (!c) throw new Error('no encoder');
   const cv = document.createElement('canvas'); cv.width = REEL_W; cv.height = REEL_H;
   const ctx = cv.getContext('2d', { alpha: false })!;
+  // a video without music beats no video: every step of the sound may fail on its own
+  const sound = (async () => {
+    const [{ compose }, { encodeAac }] = await Promise.all([import('./music'), import('./aac')]);
+    const pause = () => new Promise<void>((ok) => setTimeout(ok));
+    const b = await compose(r, pause);
+    return encodeAac(b.left, b.right, pause);
+  })().catch(() => null);
   const frames: Frame[] = [];
   let avcC: Uint8Array | null = null, err: unknown = null;
   const ve = new VideoEncoder({
@@ -370,6 +388,7 @@ export async function exportReel(r: Reel, p: Palette, onProgress: (k: number) =>
     await ve.flush();
     if (err) throw err;
     if (!avcC || frames.length !== total) throw new Error('incomplete video');
-    return mp4(frames, avcC, REEL_W, REEL_H, FPS);
+    const music = await sound;
+    return { blob: mp4(frames, avcC, REEL_W, REEL_H, FPS, music), music: !!music };
   } finally { if (ve.state !== 'closed') ve.close(); cv.width = 0; }
 }

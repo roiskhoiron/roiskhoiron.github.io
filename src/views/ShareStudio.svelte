@@ -122,9 +122,9 @@
     const my = (job = new AbortController());
     videoError = ''; progress = 0; status = 'Membuat video'; keepFocus();
     try {
-      const b = await exportReel(reel, PALETTES[pal], (k) => { if (job === my) progress = k; }, my.signal);
+      const { blob: b, music } = await exportReel(reel, PALETTES[pal], (k) => { if (job === my) progress = k; }, my.signal);
       if (job !== my) return;
-      clip = { blob: b, url: URL.createObjectURL(b) }; status = 'Video siap';
+      clip = { blob: b, url: URL.createObjectURL(b) }; status = music ? 'Video siap' : 'Video siap, tanpa musik'; if (!music) say('Musiknya belum bisa dibuat di browser ini. Tambahkan dari aplikasinya, ya.');
     } catch (e) {
       if (job !== my) return;
       status = '';
@@ -223,7 +223,7 @@
     <div class="st-look">
       {#if clipOk}
         {#if stories.length}<div class="st-row"><span class="label">Gaya cerita</span><Choice label="Gaya cerita" look="sketch" options={stories} bind:value={told} /></div>{/if}
-        <p class="st-hint">{item.block && failed ? failNote + ' ' : item.block ? 'Kotak yang tinggi bergulir pelan. ' : ''}{reel ? `${Math.round(reel.dur)} detik, tanpa suara. ` : ''}Tambahkan musik di aplikasinya.</p>
+        <p class="st-hint">{item.block && failed ? failNote + ' ' : item.block ? 'Kotak yang tinggi bergulir pelan. ' : ''}{reel ? `${Math.round(reel.dur)} detik, dengan musik latar yang mengikuti gaya ceritanya. ` : ''}Bisa kamu timpa dengan lagu lain di aplikasinya.</p>
       {:else}
         {#if video}<p class="st-hint">Browser ini belum bisa membuat video MP4{isTitle ? '' : ', jadi dipakai gambar tegak'}. Coba Chrome, Edge, atau Safari versi baru.</p>{/if}
         {#if noFile}<!-- nothing to style -->
@@ -305,7 +305,7 @@
 <style>
   .studio { display: grid; gap: 16px; }
   .st-pick { display: grid; gap: 14px; }
-  .st-row { display: grid; gap: 6px; justify-items: start; }
+  .st-row { display: grid; gap: 6px; justify-items: start; align-content: start; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   @media (min-width: 760px) { .st-pick { grid-template-columns: 1fr auto; } }
   @media (max-width: 420px) { .st-pick .st-row:last-child { justify-items: stretch; } }
