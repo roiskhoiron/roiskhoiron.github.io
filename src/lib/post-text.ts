@@ -23,6 +23,19 @@ export const unbolden = (s: string) => [...s].map((ch) => {
   return n < 0 || n > 0x1d7f5 - 0x1d5d4 ? ch : n >= 0x1d7ec - 0x1d5d4 ? String(n - 0x1d7ec + 0x1d5d4) : n < 26 ? String.fromCharCode(65 + n) : n < 52 ? String.fromCharCode(71 + n) : ch;
 }).join('');
 
+/** Bold again for an edited text: its headings where they still stand, else its first line. Links and hashtags stay as they are. */
+export function reboldHeadings(s: string, heads: string[]) {
+  let hit = false;
+  const lines = s.split('\n').map((l) => {
+    const h = l.startsWith('▫') ? '' : heads.find((x) => x && [x, `${x} ❞`].some((e) => l.endsWith(e) && l.length - e.length < 6));
+    if (!h) return l;
+    hit = true;
+    return l.replace(h, () => bolden(h));
+  });
+  if (!hit) lines[0] = lines[0].replace(/(https?:\/\/\S+|#\S+)|[A-Za-z0-9]+/g, (w, keep) => (keep ? w : bolden(w)));
+  return lines.join('\n');
+}
+
 /** X counts a link as 23 and most characters outside Latin and punctuation (emoji, bold letters) as 2. */
 export const xLength = (s: string) => {
   let n = 0;
@@ -60,8 +73,8 @@ export function compose(it: ShareItem, t: Target, style: TextStyle, bold: boolea
   const lines = it.quote || it.block ? [] : sentences(it.text);
   const pts = it.quote || it.block ? [] : points.slice(0, 3);
 
-  const hook = it.quote ? `❝ ${style === 'singkat' ? it.quote : B(it.quote)} ❞`
-    : style === 'cerita' ? `✨ ${B(about)}` : style === 'poin' ? `📌 ${B(about)}` : style === 'tanya' ? `🤔 ${B(about)}` : about;
+  const hook = it.quote ? `❝ ${B(it.quote)} ❞`
+    : style === 'cerita' ? `✨ ${B(about)}` : style === 'poin' ? `📌 ${B(about)}` : style === 'tanya' ? `🤔 ${B(about)}` : B(about);
   const sep = style === 'cerita' ? '\n\n' : '\n';
   const list = (full: boolean) => style === 'singkat' ? [] : pts.map((p, i) => {
     const d = full ? detail(p) : '';

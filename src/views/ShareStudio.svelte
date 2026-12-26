@@ -6,7 +6,7 @@
   import ReelPlayer from './ReelPlayer.svelte';
   import { buildReel, contentPoints, exportReel, reelStyles, videoCodec, type Reel, type ReelStyle } from '../lib/reel';
   import { targets, KINDS, composeUrl, copy, shareUrl, type ShareItem, type Target, type Kind } from '../lib/share';
-  import { bolden, compose, textLength, unbolden, TEXT_STYLES, type Point, type TextStyle } from '../lib/post-text';
+  import { compose, reboldHeadings, textLength, unbolden, TEXT_STYLES, type Point, type TextStyle } from '../lib/post-text';
   import { render as drawPoster, renderBlock, blockRoom, toBlob, LAYOUTS, type Format, type Layout } from '../lib/poster';
   import { snap } from '../lib/snap';
   import { PALETTES, paletteFor } from '../lib/palettes';
@@ -49,9 +49,10 @@
   $: draftKey = `${target} ${textStyle}`;
   $: if (loaded && drafts[draftKey] === undefined) drafts[draftKey] = written[draftKey] = compose(item, target, textStyle, bold, points);
   // untouched drafts are written again; in an edited one only the letters change
+  $: heads = [item.quote, item.blockTitle, item.title, ...points.map((p) => p.title)].map((h) => h ?? '');
   function setBold(on: boolean) {
     bold = on;
-    drafts = Object.fromEntries(Object.entries(drafts).filter(([k, v]) => v !== written[k]).map(([k, v]) => [k, k.startsWith('youtube') ? v : on ? v.replace(/^.*/, bolden) : unbolden(v)]));
+    drafts = Object.fromEntries(Object.entries(drafts).filter(([k, v]) => v !== written[k]).map(([k, v]) => [k, k.startsWith('youtube') ? v : on ? reboldHeadings(v, heads) : unbolden(v)]));
   }
   $: text = drafts[draftKey] ?? '';
   $: count = textLength(text, target);
@@ -155,8 +156,8 @@
   const say = (m: string) => { note = m; clearTimeout(noteTimer); noteTimer = setTimeout(() => (note = ''), 4000); };
   const burst = (e: MouseEvent) => confetti(e.clientX || innerWidth / 2, e.clientY || innerHeight / 2, 18);
   async function copyText(e: MouseEvent) { if (await copy(text)) { say(isTitle ? 'Judul tersalin' : 'Teks tersalin'); burst(e); } }
-  // links in a Shorts description can't be tapped either, so it is TikTok's text
-  async function copyDescription(e: MouseEvent) { if (await copy(compose(item, 'tiktok', textStyle, bold, points))) { say('Deskripsi tersalin'); burst(e); } }
+  // YouTube refuses angle brackets; links in a Shorts description can't be tapped either, so it is TikTok's text
+  async function copyDescription(e: MouseEvent) { const d = compose(item, 'tiktok', textStyle, bold, points).replace(/>=/g, '≥').replace(/<=/g, '≤').replace(/</g, '‹').replace(/>/g, '›'); if (await copy(d)) { say('Deskripsi tersalin'); burst(e); } }
   async function copyLink(e: MouseEvent) { if (await copy(link)) { say('Link tersalin, tempel di stiker Link'); burst(e); } }
   function download(e: MouseEvent) { if (file) { save(file.url, fileName(file.ext)); say(`${file.name} diunduh`); burst(e); } }
 
@@ -287,7 +288,7 @@
         {:else if clipOk && !clip}
           <button class="st-go" on:click={makeVideo} disabled={!ready || !canVideo}>Buat video</button>
         {:else}
-          <button class="st-go" on:click={post} disabled={over || (kind !== 'teks' && !file)}>{go}</button>
+          {#if !noFile}<button class="st-go" on:click={post} disabled={over || (kind !== 'teks' && !file)}>{go}</button>{/if}
           {#if file && kind !== 'teks'}<button class="st-alt" on:click={download}>Unduh {file.ext === 'mp4' ? `video (${mb(file.blob.size)} MB)` : 'gambar'}</button>{/if}
         {/if}
         <button class="st-alt" on:click={copyText}>{isTitle ? 'Salin judul' : 'Salin teks'}</button>
