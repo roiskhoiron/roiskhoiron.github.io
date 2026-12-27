@@ -30,14 +30,16 @@ export const points: Point[] = [
           ['“Kamu tidak menyimak.”', '“Catatannya memang tidak menyebut Kamis.”'],
           ['Rekanmu membela diri', 'Rekanmu ikut melihat kertasnya'],
           ['Pekan depan terulang', 'Baris catatannya bertambah satu kalimat']) +
-        p('Mengarahkan rasa kesal ke kalimat tidak membuat semua kesalahan pindah kepadamu. Rekanmu mungkin juga bisa bertanya sebelum mengabari pelanggan. Namun kalimat adalah benda yang bisa kalian perbaiki berdua malam ini. Sifat orang tidak.') },
+        p('Mengarahkan rasa kesal ke kalimat tidak membuat semua kesalahan pindah kepadamu. Rekanmu mungkin juga bisa bertanya sebelum mengabari pelanggan. Namun kalimat adalah benda yang bisa kalian perbaiki berdua malam ini. Sifat orang tidak.') +
+        p('Ada satu cara sederhana untuk memeriksa arahmu. Baca lagi pesan yang hendak kamu kirim, lalu hitung berapa kali kata “kamu” muncul. Kalau hampir setiap kalimat memuatnya, sasaranmu masih orangnya. Ganti sebagian dengan “catatannya”, “kabarnya”, atau “jadwalnya”, dan lihat bagaimana nada seluruh pesan berubah tanpa kehilangan satu pun fakta.') },
       { id: 'pelanggan', title: 'Pelanggannya tidak ikut rapat', body:
         p('Sambil kalian membereskan arti kata, ada pihak ketiga yang menunggu cuciannya dijemput. Dahulukan ia. Kabari bahwa penjemputan lewat aplikasi belum tersedia, lalu tawarkan jalan yang ada hari ini, misalnya menelepon atau mengirim pesan.',
           'Jangan menceritakan kerumitan di dalam tim. Kalimat “ada salah komunikasi antara bagian teknis dan bagian produk” tidak membantunya mencuci baju. “Maaf, kabar kami terlalu cepat. Malam ini kami jemput seperti biasa kalau Ibu membalas pesan ini” jauh lebih menolong.') },
       { id: 'sesudah', title: 'Yang dibawa pulang dari kejadian ini', body:
         p('Setelah semuanya reda, tambahkan keterangan yang tadi hanya ada di kepalamu ke tempat yang bisa dibaca orang. Cukup dua hal: fitur diuji dulu, dan versi baru dipasang hari Kamis. Kalau rekanmu baru bergabung dua bulan, besar kemungkinan belum pernah ada yang memberitahunya.',
           'Lalu ubah cara menulis catatan. Untuk setiap kesepakatan yang akan diteruskan ke luar tim, tulis keadaannya dan siapa yang boleh bergerak. Tambahan satu kalimat sudah cukup untuk membuat catatan itu bisa berdiri sendiri.',
-          'Tidak semua “kan sudah sepakat” berakhir seperti ini. Sesekali catatannya memang jelas dan orangnya memang terlewat. Kalau begitu, tunjukkan barisnya dengan tenang. Membuka catatan lebih dulu tetap menguntungkanmu, sebab kamu berbicara dengan bukti dan tidak lagi dengan dugaan.') },
+          'Tidak semua “kan sudah sepakat” berakhir seperti ini. Sesekali catatannya memang jelas dan orangnya memang terlewat. Kalau begitu, tunjukkan barisnya dengan tenang. Membuka catatan lebih dulu tetap menguntungkanmu, sebab kamu berbicara dengan bukti dan tidak lagi dengan dugaan.') +
+        p('Kalau kalian sempat, baca ulang dua atau tiga catatan lain dari bulan yang sama. Cari baris yang hanya bisa dimengerti oleh orang yang hadir. Biasanya ada beberapa, dan salah satunya mungkin sedang menunggu giliran untuk menjadi pesan malam berikutnya. Membetulkannya sekarang hanya butuh beberapa menit.') },
     ],
   },
   {
@@ -50,7 +52,8 @@ export const points: Point[] = [
       { id: 'saat', title: 'Saat yang mudah dikenali', body:
         p('Misalkan kamu mengurus aplikasi tiket bus. Rekan di loket menulis bahwa penumpang protes karena belum bisa memilih kursi, padahal “kemarin sudah sepakat”. Menurutmu pilihan kursi baru tersedia untuk satu rute. Kamu ingat betul pernah menjelaskannya.',
           'Kamu membuka catatan. Kamu menggulir, mencari kata “satu rute”. Yang kamu temukan: “Pilih kursi sudah bisa dipakai.” Kamu menggulir lagi, berharap ada baris lain. Tidak ada.',
-          'Ada jeda yang aneh di sini. Sebagian dirimu ingin menutup catatan itu dan tetap mengirim balasannya. Sebagian lagi mulai membaca ulang pesan rekan loket dan mendapati bahwa kalimatnya wajar.') },
+          'Ada jeda yang aneh di sini. Sebagian dirimu ingin menutup catatan itu dan tetap mengirim balasannya. Sebagian lagi mulai membaca ulang pesan rekan loket dan mendapati bahwa kalimatnya wajar.') +
+        p('Jeda itu berharga, walaupun rasanya tidak nyaman. Beberapa detik lalu kamu mencari kemenangan, dan sekarang kamu memegang keterangan baru. Keterangan itu tidak memihak siapa pun. Ia hanya menunjukkan bahwa penjelasan yang kamu ingat memang pernah ada, kemungkinan besar diucapkan, dan tidak ikut tertulis.') },
       { id: 'balasan', title: 'Apa yang sebenarnya sedang kamu tulis', body:
         p('Balasan panjang biasanya lahir karena kamu merasa disalahkan. Isinya tampak seperti penjelasan, tetapi pembacanya merasakan sesuatu yang lain. Coba uji dengan menghitung: berapa kalimat yang menolong penumpang di loket, dan berapa kalimat yang menolong nama baikmu?') +
         table(['Kalimat di drafmu', 'Untuk siapa'],
@@ -65,7 +68,8 @@ export const points: Point[] = [
           'Kamu mencari catatan untuk membuktikan, dan belum untuk mengetahui.',
           'Kamu membayangkan orang ketiga yang ikut membaca dan memihakmu.',
           'Kamu sudah menulis kapan kejadiannya, tetapi belum menulis apa yang harus dilakukan sekarang.') +
-        p('Tidak satu pun dari tanda itu membuatmu orang yang buruk. Mereka hanya memberi tahu bahwa keadaanmu saat ini kurang cocok untuk menekan tombol kirim.') },
+        p('Tidak satu pun dari tanda itu membuatmu orang yang buruk. Mereka hanya memberi tahu bahwa keadaanmu saat ini kurang cocok untuk menekan tombol kirim.') +
+        p('Kalau kamu mengenali tiga atau lebih, bangunlah dari kursi sebentar. Ambil minum, lihat ke luar jendela, lalu kembali. Jarak dua menit sering cukup untuk membuatmu membaca drafmu sendiri sebagai orang yang menerimanya, dan paragraf yang tadi terasa penting mendadak terlihat bisa dibuang.') },
       { id: 'menit', title: 'Sepuluh menit berikutnya', body:
         story('Dari draf ke balasan', 'Loket butuh jawaban cepat, jadi bagian menolong didahulukan.',
           { at: 'Menit 0–1', title: 'Pindahkan drafnya', text: 'Potong dari kolom balasan, simpan di catatan pribadi.' },
@@ -73,7 +77,8 @@ export const points: Point[] = [
           { at: 'Menit 3–6', title: 'Baca ulang catatannya', text: 'Pura-pura kamu bekerja di loket dan tidak hadir.' },
           { at: 'Menit 6–8', title: 'Akui kalimatnya', text: '“Catatannya memang tidak menyebut baru satu rute.”', mood: 'up' },
           { at: 'Menit 8–10', title: 'Betulkan sumbernya', text: 'Tambahkan “baru rute pertama” di catatan itu.', mood: 'up' }) +
-        p('Urutan ini sengaja menaruh pengakuan setelah pertolongan. Rekan yang sedang menghadapi penumpang belum punya ruang untuk membahas siapa menulis apa.') },
+        p('Urutan ini sengaja menaruh pengakuan setelah pertolongan. Rekan yang sedang menghadapi penumpang belum punya ruang untuk membahas siapa menulis apa.') +
+        p('Langkah keenam yang tidak tertulis di sana adalah berhenti. Setelah catatannya dibetulkan, kamu tidak perlu mengirim ringkasan kejadian ke grup besar. Loket sudah tahu harus berbuat apa, penumpang sudah dilayani, dan sumber salah pahamnya sudah tidak ada.') },
       { id: 'terkirim', title: 'Kalau drafnya sudah telanjur terkirim', body:
         p('Terjadi juga, dan masih bisa dibetulkan. Jangan menghapus pesannya diam-diam, karena rekanmu mungkin sudah membacanya. Kirim susulan yang pendek.') +
         chat('Susulan setelah pesan yang terlalu keras', 'Dua kalimat cukup. Penjelasan ketiga biasanya membuka perdebatan baru.',
@@ -107,7 +112,8 @@ export const points: Point[] = [
           ['Orang baru tahu setelah ditegur', 'Orang baru tahu di hari pertama'],
           ['Tegurannya terasa pribadi', 'Yang dibahas adalah aturannya'],
           ['Alasannya sudah tidak ada yang ingat', 'Alasannya bisa dipertanyakan']) +
-        p('Baris terakhir sering terlewat. Aturan yang ditulis lebih mudah diperbaiki, karena orang bisa bertanya mengapa galon harus di belakang. Mungkin dulu karena ada rak yang sekarang sudah dipindah. Selama aturan itu hanya hidup di kepala, tidak ada yang bisa memeriksanya.') },
+        p('Baris terakhir sering terlewat. Aturan yang ditulis lebih mudah diperbaiki, karena orang bisa bertanya mengapa galon harus di belakang. Mungkin dulu karena ada rak yang sekarang sudah dipindah. Selama aturan itu hanya hidup di kepala, tidak ada yang bisa memeriksanya.') +
+        p('Rasa pribadi dalam baris kedua patut diperhatikan. Orang baru yang ditegur karena galon tidak hanya belajar tentang galon. Ia belajar bahwa di tempat ini ada jebakan yang tidak akan diberitahukan kepadanya. Sejak itu ia bekerja lebih pelan dan lebih banyak diam, dan pegawai lama mungkin membacanya sebagai kurang berinisiatif.') },
       { id: 'lain', title: 'Contoh di tempat yang jauh dari warung', body:
         p('Seorang pendaki yang hafal jalur berkata, “Dari pos dua tinggal ikuti jalur besar.” Baginya itu lengkap. Pendaki yang baru pertama kali datang tiba di pos dua dan melihat dua jalur yang sama besarnya. Pendaki lama sudah tidak melihat yang satunya, karena ia tidak pernah memakainya.',
           'Di sebuah kantor, “kirim ke bagian keuangan” terdengar sejelas itu juga, sampai orang baru mendapati ada tiga orang di sana dan hanya satu yang mengurus penggantian biaya. Di perpustakaan, “kembalikan ke rak” masuk akal bagi petugas, sedangkan pengunjung melihat rak pengembalian dan rak asal buku.',
@@ -134,7 +140,8 @@ export const points: Point[] = [
       { id: 'menarik', title: 'Mengapa penjelasan ini laku', body:
         p('Kamu tahu apa yang kamu maksud. Bagimu, kalimat dan maksudnya terasa sebagai satu benda. Ketika orang bertindak berbeda, satu-satunya bagian yang tampak rusak adalah penerimanya.',
           'Selain itu, sesekali tuduhannya memang benar. Orang membaca pesan sambil berjalan, atau rapat sambil membalas obrolan lain. Satu dua kejadian seperti itu cukup untuk membuat penjelasan ini tersedia setiap saat, termasuk ketika tidak cocok.',
-          'Ada juga kenyamanan kecil di dalamnya. Kalau masalahnya ada di telinga orang, kamu tidak perlu mengubah apa pun selain mengulang lebih keras.') },
+          'Ada juga kenyamanan kecil di dalamnya. Kalau masalahnya ada di telinga orang, kamu tidak perlu mengubah apa pun selain mengulang lebih keras.') +
+        p('Coba ingat kapan terakhir kali kamu yang berada di posisi tertuduh. Barangkali kamu merasa sudah menyimak, sudah bekerja sesuai yang diminta, lalu dianggap lalai. Rasa heran yang kamu alami waktu itu sama persis dengan yang sedang dialami orang di hadapanmu sekarang.') },
       { id: 'wajar', title: 'Kemungkinan lain: ia menyimak dan menafsirkan', body:
         p('Seorang apoteker menulis di grup, “Obat batuk anak sudah masuk.” Petugas gudang memahami bahwa kardusnya sudah diterima. Petugas depan memahami bahwa obatnya sudah boleh dijual, jadi ia mengiyakan pelanggan yang menelepon. Ternyata kardus itu belum dicocokkan dengan faktur dan belum punya harga.',
           'Petugas depan mendengar setiap kata dengan benar. Ia lalu memberi arti yang paling berguna bagi pekerjaannya. Sepanjang hari pertanyaan yang ia terima adalah “ada obatnya?”, maka “sudah masuk” ia tangkap sebagai “ada”.') +
@@ -145,7 +152,8 @@ export const points: Point[] = [
       { id: 'harga', title: 'Harga yang dibayar oleh tuduhan', body:
         p('Pertama, penyebabnya tetap tinggal. Kamu menegur petugas depan, ia minta maaf, dan besok apoteker kembali menulis “sudah masuk”. Orang yang ditegur sekarang lebih gugup, tetapi kalimatnya tidak berubah.',
           'Kedua, orang belajar menutupi. Setelah dianggap tidak menyimak, petugas depan akan menghindari pertanyaan yang membuatnya tampak lalai. Ia menebak, dan berharap tebakannya benar. Kejadian berikutnya justru lebih sulit terlihat.',
-          'Ketiga, kamu kehilangan guru yang bagus. Orang yang salah menafsirkan kalimatmu sedang memperlihatkan bagaimana kalimat itu terdengar dari luar. Keterangan semacam itu tidak bisa kamu peroleh dengan membaca ulang tulisanmu sendiri.') },
+          'Ketiga, kamu kehilangan guru yang bagus. Orang yang salah menafsirkan kalimatmu sedang memperlihatkan bagaimana kalimat itu terdengar dari luar. Keterangan semacam itu tidak bisa kamu peroleh dengan membaca ulang tulisanmu sendiri.') +
+        p('Ketiganya jarang terlihat pada hari kejadian. Yang terlihat hanyalah teguran yang tampak berhasil, karena orangnya meminta maaf dan suasana kembali tenang. Kalau dua pekan kemudian kejadian serupa muncul dengan orang yang berbeda, itu petunjuk kuat bahwa yang perlu diperbaiki sejak awal adalah kalimatnya.') },
       { id: 'periksa', title: 'Memeriksa kalimat sebelum telinga', body:
         p('Sebelum menyimpulkan apa pun, jalankan pemeriksaan pendek ini. Kerjakan berurutan dan berhenti begitu kamu menemukan jawabannya.') +
         ol(`${b('Salin kalimatmu persis.')} Jangan memakai versi yang kamu ingat.`,
@@ -175,7 +183,8 @@ export const points: Point[] = [
       { id: 'satu', title: 'Langkah 1 dan 2: tulis, lalu buka aslinya', body:
         p(`${b('Tulis balasanmu di tempat yang tidak punya tombol kirim.')} Aplikasi catatan sudah cukup. Dengan begitu tekanan untuk menjawab berkurang tanpa risiko salah pencet.`) +
         quote('“Aku tidak pernah bilang tarifnya berlaku. Itu masih di lingkungan uji dan semua juga tahu tanggalnya belum diputuskan. Tolong lain kali dicek dulu sebelum bilang ke kurir.”') +
-        p(`${b('Buka pesan aslinya.')} Buka yang asli, karena ingatanmu tentang pesan itu sudah tercampur dengan maksudmu. Salin kalimatnya apa adanya: “Ongkir baru sudah kupasang.” Lihat juga pesan sebelum dan sesudahnya. Dalam kasus ini, koordinator membalas “mantap, makasih” dan tidak ada yang menanggapi.`) },
+        p(`${b('Buka pesan aslinya.')} Buka yang asli, karena ingatanmu tentang pesan itu sudah tercampur dengan maksudmu. Salin kalimatnya apa adanya: “Ongkir baru sudah kupasang.” Lihat juga pesan sebelum dan sesudahnya. Dalam kasus ini, koordinator membalas “mantap, makasih” dan tidak ada yang menanggapi.`) +
+        p('Kalau pesan aslinya ternyata disampaikan lisan dan tidak ada catatannya, tulis dua versi: yang kamu ingat dan yang kemungkinan ia dengar. Perlakukan keduanya setara. Tanpa catatan, ingatanmu tidak lebih kuat daripada ingatannya, dan mengakui hal itu di awal percakapan akan membuat semuanya lebih mudah.') },
       { id: 'tiga', title: 'Langkah 3: baca tanpa isi kepalamu', body:
         p('Ini bagian yang paling menentukan. Coret semua keterangan yang hanya kamu yang tahu, lalu lihat apa yang tersisa untuk koordinator.') +
         table(['Yang kamu tahu', 'Apakah ada di pesan?'],
@@ -184,7 +193,8 @@ export const points: Point[] = [
           ['Pelanggan masih memakai tarif lama', 'Tidak'],
           ['Ongkir baru sudah dipasang', 'Ya']) +
         p('Setelah dicoret, koordinator memegang satu kalimat: ongkir baru sudah dipasang. Bagi orang yang setiap hari mengurus pengiriman, “dipasang” berarti berlaku. Apakah tafsir itu masuk akal? Ya.',
-          'Kalau kamu sulit membayangkan posisinya, minta tolong orang yang tidak terlibat. Tunjukkan kalimatnya saja dan tanyakan apa artinya. Jangan menceritakan duduk perkaranya dulu, karena ceritamu akan ikut membentuk jawabannya.') },
+          'Kalau kamu sulit membayangkan posisinya, minta tolong orang yang tidak terlibat. Tunjukkan kalimatnya saja dan tanyakan apa artinya. Jangan menceritakan duduk perkaranya dulu, karena ceritamu akan ikut membentuk jawabannya.') +
+        p('Perhatikan juga balasan “mantap, makasih” tadi. Kegembiraannya terlalu besar untuk kabar tentang lingkungan uji. Kalau waktu itu kamu sempat membalas “belum untuk pelanggan ya”, pagi ini tidak akan ada pesan apa pun. Catat hal itu sebagai pelajaran untukmu sendiri, dan jangan memasukkannya ke dalam balasan.') },
       { id: 'empat', title: 'Langkah 4 dan 5: akui kalimatnya, lalu jelaskan', body:
         p('Karena tafsirnya masuk akal, awali dengan pengakuan yang tepat ukurannya. Kamu mengakui kalimatnya bisa dibaca begitu. Kamu tidak perlu mengakui kesalahan yang tidak kamu lakukan. Sesudahnya sebutkan keadaan sebenarnya dan langkah berikutnya.') +
         anatomy('Balasan yang akhirnya dikirim', 'Empat potong. Tidak ada kalimat yang perlu ditarik besok pagi.',
@@ -192,7 +202,8 @@ export const points: Point[] = [
           ['Tarif baru masih di tempat uji, jadi pelanggan tetap kena tarif lama.', 'Keadaan sebenarnya, tanpa menyalahkan.'],
           ['Tolong kurir pakai tarif lama dulu hari ini.', 'Yang bisa dikerjakan sekarang.'],
           ['Tanggal berlakunya kutanyakan ke pemilik siang ini, hasilnya kutulis di sini.', 'Langkah berikutnya, dengan waktu.']) +
-        p('Bandingkan dengan draf pertama. Faktanya sama. Yang hilang adalah “semua juga tahu” dan nasihat di ujungnya, dua bagian yang akan mengundang balasan panjang.') },
+        p('Bandingkan dengan draf pertama. Faktanya sama. Yang hilang adalah “semua juga tahu” dan nasihat di ujungnya, dua bagian yang akan mengundang balasan panjang.') +
+        p('Setelah terkirim, tepati potong terakhirnya. Kalau siang itu pemilik belum menjawab, tetap tulis kabarnya: “Pemilik belum menjawab, kutanya lagi besok pagi.” Balasan yang rapi kehilangan gunanya kalau janji pertamanya langsung meleset.') },
       { id: 'tidak', title: 'Kalau tafsirnya ternyata tidak masuk akal', body:
         p('Langkah ketiga kadang memberi hasil lain. Misalnya pesan aslimu berbunyi, “Ongkir baru sudah kupasang di tempat uji, belum berlaku untuk pelanggan.” Kalau begitu, kamu tidak perlu berpura-pura mengakui apa pun. Kutip kalimatnya dan langsung ke keadaan sekarang: “Di pesan Selasa kutulis belum berlaku. Tarif lama masih dipakai ya.”',
           'Tanpa nada menang, kutipan seperti itu sudah cukup. Orang yang terlewat membaca biasanya langsung sadar sendiri, dan ia akan berterima kasih karena tidak dipermalukan di depan grup.') },
@@ -217,7 +228,8 @@ export const points: Point[] = [
       { id: 'ingat', title: 'Kembali ke hari pertama tersandung', body:
         p('Ingatlah satu aturan di tempat kerjamu yang tidak pernah diberitahukan, dan baru kamu ketahui setelah melanggarnya. Tulis dengan bahasa sederhana, seolah untuk orang yang akan masuk besok.',
           'Contohnya bisa seperti ini: jangan mengubah data harga pada hari Senin pagi, karena toko-toko sedang mencetak label. Atau: kalau kepala gudang membalas “oke” tanpa titik, artinya ia belum setuju. Atau: surat ke dinas harus lewat satu orang tertentu, walaupun alamatnya terbuka untuk umum.',
-          'Kalau tidak ada yang muncul, kemungkinannya ada dua. Tempatmu memang rajin menuliskan aturan, atau kamu sudah terlalu lama di sana sampai lupa pernah tersandung.') },
+          'Kalau tidak ada yang muncul, kemungkinannya ada dua. Tempatmu memang rajin menuliskan aturan, atau kamu sudah terlalu lama di sana sampai lupa pernah tersandung.') +
+        p('Pancingannya bisa dari bulan pertamamu. Apa yang waktu itu membuatmu heran? Pertanyaan apa yang kamu telan karena takut tampak bodoh? Kalimat apa yang dimulai dengan “lain kali”? Biasanya salah satu dari ketiganya mengantar ke kejadian yang kamu cari.') },
       { id: 'jenis', title: 'Empat jenis aturan yang jarang ditulis', body:
         hub('Tempat aturan bersembunyi', 'Telusuri satu per satu. Hampir setiap tim punya isi di keempatnya.', 'Aturan tak tertulis', 'Semua patuh, tidak ada yang mencatat',
           ['Waktu', 'Hari pemasangan versi, jam yang tidak boleh diganggu.'],
@@ -236,7 +248,8 @@ export const points: Point[] = [
           ['Mudah ditebak', 'Sulit ditebak'], ['Akibat besar', 'Akibat kecil'],
           [['Sebut sekali', 'Orang cenderung berhati-hati.'], ['Tulis hari ini', 'Tidak ada petunjuk sampai terlambat.'],
             ['Biarkan', 'Akan dipelajari sambil jalan.'], ['Ceritakan santai', 'Lucu kalau dilanggar, cepat beres.']], 1) +
-        p('Larangan mengubah harga pada Senin pagi masuk ke kotak kanan atas. Orang baru tidak punya cara menebaknya, sedangkan akibatnya mengenai semua toko. Kursi favorit rekanmu masuk ke kanan bawah.') },
+        p('Larangan mengubah harga pada Senin pagi masuk ke kotak kanan atas. Orang baru tidak punya cara menebaknya, sedangkan akibatnya mengenai semua toko. Kursi favorit rekanmu masuk ke kanan bawah.') +
+        p('Kalau semua aturanmu terkumpul di satu kotak, periksa ulang penilaianmu. Orang lama cenderung menaruh terlalu banyak hal di kolom “mudah ditebak”. Cara mengujinya gampang: tanyakan pada teman yang bekerja di tempat lain, apakah ia akan menebak hal yang sama pada hari pertamanya.') },
       { id: 'baca', title: 'Apa yang terlihat dari jawabanmu', body:
         p('Kalau kejadianmu berakhir dengan teguran dan tidak ada yang menulis apa pun, tempatmu mengandalkan rasa tidak enak sebagai cara mengajar. Cara itu bekerja, tetapi setiap orang harus membayar biaya masuknya sendiri.',
           'Kalau aturannya ditulis tetapi orang baru tetap tersandung, tulisan itu mungkin berada di tempat yang hanya diketahui orang lama. Itu lelucon yang cukup sering terjadi: letak buku aturannya sendiri adalah aturan tak tertulis.',

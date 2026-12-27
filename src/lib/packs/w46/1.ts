@@ -31,7 +31,8 @@ export const points: Point[] = [
           'Kalau kamu tidak bisa menyelesaikan kalimat itu, kamu sudah punya pertanyaan pertama yang sah. Kalau bisa, kamu punya ukuran. Setiap baris yang kamu baca setelahnya bisa dibandingkan dengan kalimat itu.') +
         fig('Dari maksud ke keputusan', 'Kodenya dibaca di langkah ketiga, setelah kamu tahu apa yang dicari.',
           row(node('Maksud', 'Siapa bisa apa?'), arr(), node('Jalankan', 'Lihat dengan mata sendiri', true), arr(), node('Baca kode', 'Cari sebabnya'), arr(), node('Putuskan', 'Setuju atau kembalikan'))) +
-        p('Menjalankan fiturnya lebih dulu juga membuat pembacaanmu berubah. Kamu tidak lagi mengeja baris demi baris. Kamu mencari jawaban, misalnya mengapa buku yang sudah dikembalikan masih muncul di daftar.') },
+        p('Menjalankan fiturnya lebih dulu juga membuat pembacaanmu berubah. Kamu tidak lagi mengeja baris demi baris. Kamu mencari jawaban, misalnya mengapa buku yang sudah dikembalikan masih muncul di daftar.') +
+        p('Kalau penulisnya masih baru, ada baiknya kamu juga bertanya bagian mana yang paling ia ragukan. Orang yang menulis kode biasanya tahu di mana ia menebak-nebak. Jawabannya menghemat waktumu dan memberi tahu dia bahwa ragu itu boleh diucapkan.') },
       { id: 'tanggung', title: 'Seberapa besar tanggung jawabmu', body:
         p('Ketakutan paling umum pada review pertama adalah “kalau ada bug yang lolos, itu salahku”. Sebagian benar: persetujuanmu berarti sesuatu. Namun review hanyalah satu dari beberapa jaring. Ada test, ada percobaan penulisnya, ada pemantauan setelah rilis. Tidak satu pun rapat sempurna.',
           'Yang bisa kamu janjikan adalah kejujuran tentang apa yang sudah diperiksa. “Aku sudah mencoba daftar kosong dan buku yang telat. Bagian pengiriman email belum kupahami, tolong diperiksa orang lain juga.” Kalimat ini jauh lebih aman daripada persetujuan bisu, sebab semua orang tahu di mana lubangnya.',
@@ -58,27 +59,29 @@ export const points: Point[] = [
           ['Mencari sesuatu, apa pun, untuk ditulis', 'Mencari jawaban atas satu kekhawatiran'],
           ['Berhenti saat sudah cukup lama', 'Berhenti saat pertanyaannya terjawab'],
           ['Hasilnya komentar kecil', 'Hasilnya catatan apa yang dicoba']) +
-        p('Membaca ulang karena alasan pertama hampir tidak pernah menemukan apa-apa. Mata yang sama, urutan yang sama, dan asumsi yang sama akan melewati tempat yang sama. Empat menit kedua hanya menambah durasi.') },
+        p('Membaca ulang karena alasan pertama hampir tidak pernah menemukan apa-apa. Mata yang sama, urutan yang sama, dan asumsi yang sama akan melewati tempat yang sama. Empat menit kedua hanya menambah durasi.') +
+        p('Keduanya boleh hadir bersamaan. Kamu tidak harus menunggu sampai tidak peduli pada pendapat orang. Cukup pilih yang mana yang memegang kemudi. Kalau yang memegang kemudi adalah kekhawatiran soal kode, kamu akan bertanya, “Apa yang belum kulihat?” Pertanyaan itu bisa dijawab dalam beberapa menit, sedangkan “apakah aku terlihat teliti?” tidak pernah ada ujungnya.') },
       { id: 'tanda', title: 'Tanda bahwa kamu baru membaca', body:
         p('Sebelum memutuskan, periksa keadaanmu sendiri. Kamu kemungkinan besar baru membaca kalau:') +
         ul('Kamu bisa menyebut nama fungsinya, tetapi tidak bisa menceritakan apa yang dilihat pasien di layar.',
           'Satu-satunya keadaan yang kamu bayangkan adalah antrean normal dengan beberapa orang.',
           'Kamu belum tahu apa yang tampil ketika kliniknya belum buka atau dokternya batal datang.',
           'Kamu tidak punya satu kalimat pun untuk ditulis setelah kata “disetujui”.') +
-        p('Tanda terakhir yang paling jujur. Kalau tidak ada yang bisa kamu laporkan, berarti memang belum ada yang kamu lakukan selain melihat.') },
+        p('Tanda terakhir yang paling jujur. Kalau tidak ada yang bisa kamu laporkan, berarti memang belum ada yang kamu lakukan selain melihat.') +
+        p('Tidak perlu semua tanda cocok. Satu saja sudah cukup untuk menunda klik beberapa menit, sebab biaya menundanya kecil sekali dibandingkan dengan pasien yang datang pada jam yang keliru.') },
       { id: 'sepuluh', title: 'Sepuluh menit pertama', body:
         p('Daripada mengulang bacaan, pakai waktunya begini:') +
         story('Dari ragu ke yakin', 'Contoh pembagian waktu untuk perubahan kecil.',
           { at: 'Menit 0', title: 'Tutup layar kode', text: 'Ambil versi perubahannya, jalankan di ponsel atau laptop.' },
           { at: 'Menit 3', title: 'Coba yang biasa', text: 'Tiga pasien menunggu, perkiraan jam muncul berurutan.', tag: 'aman', mood: 'up' },
-          { at: 'Menit 5', title: 'Coba yang kosong', text: 'Belum ada antrean. Layar menampilkan “dipanggil pukul NaN”.', tag: 'temuan', mood: 'down' },
+          { at: 'Menit 5', title: 'Coba yang kosong', text: 'Belum ada antrean. Layar menampilkan “dipanggil pukul Invalid Date”.', tag: 'temuan', mood: 'down' },
           { at: 'Menit 7', title: 'Coba yang putus', text: 'Sinyal dimatikan. Data lama tetap tampil dengan keterangan.', tag: 'aman', mood: 'up' },
           { at: 'Menit 9', title: 'Tulis hasilnya', text: 'Satu temuan dan dua keadaan yang aman.' }) +
-        p('Perkiraan “pukul NaN” itu muncul karena rata-rata waktu layanan dibagi nol pasien. Baris pembagiannya sudah kamu baca dua kali dan dua-duanya tampak wajar. Ponsel memberitahumu dalam beberapa detik.') },
+        p('Perkiraan “Invalid Date” itu muncul karena rata-rata waktu layanan dihitung dari nol pasien, lalu hasil yang tidak berupa angka diubah menjadi jam. Baris pembagiannya sudah kamu baca dua kali dan dua-duanya tampak wajar. Ponsel memberitahumu dalam beberapa detik.') },
       { id: 'kirim', title: 'Apa pun hasilnya, tulis', body:
         p('Kalau percobaanmu menemukan sesuatu, sampaikan keadaan yang kamu coba dan apa yang muncul. Kalau tidak menemukan apa pun, setujui, lalu sebutkan percobaannya.') +
         chat('Dua akhir yang sama baiknya', 'Keduanya memberi tahu penulis apa yang sudah aman.',
-          { who: 'Kamu, ada temuan', text: 'Saat antrean kosong, tertulis “pukul NaN”. Tiga pasien dan sinyal mati sudah aman.', me: true },
+          { who: 'Kamu, ada temuan', text: 'Saat antrean kosong, tertulis “Invalid Date”. Tiga pasien dan sinyal mati sudah aman.', me: true },
           { who: 'Kamu, tanpa temuan', text: 'Disetujui. Kucoba antrean kosong, tiga pasien, dan sinyal mati.', me: true }) +
         p('Persetujuan pukul 13.15 dengan catatan seperti ini tidak akan disangka asal-asalan. Orang berhenti memperhatikan durasi begitu ada isi yang bisa dibaca.') },
       { id: 'cepat', title: 'Saat empat menit memang cukup', body:
@@ -102,7 +105,8 @@ export const points: Point[] = [
       { id: 'mengapa', title: 'Mengapa mata tertipu', body:
         p('Kode yang baik ditulis supaya niatnya mudah ditangkap. Nama variabel, urutan baris, dan komentar semuanya bercerita tentang apa yang ' + b('ingin') + ' dilakukan penulisnya. Pembaca yang ramah akan mengikuti cerita itu dan mengisi celahnya sendiri.',
           'Komputer tidak membaca cerita. Ia menjalankan ' + c('min') + ' sebagai ' + c('min') + ', sekalipun semua petunjuk di sekitarnya meneriakkan sebaliknya. Jarak antara cerita dan perintah itulah tempat bug tinggal.',
-          'Ada ironi kecil di sini. Semakin rapi kodenya, semakin lancar kamu membaca, dan semakin mudah kamu percaya. Kode yang berantakan setidaknya membuatmu melambat dan curiga.') },
+          'Ada ironi kecil di sini. Semakin rapi kodenya, semakin lancar kamu membaca, dan semakin mudah kamu percaya. Kode yang berantakan setidaknya membuatmu melambat dan curiga.') +
+        p('Hal ini berlaku untuk siapa pun, termasuk penulisnya sendiri. Ia malah pembaca yang paling mudah tertipu, karena niat itu lahir di kepalanya. Itulah alasan kita meminta orang lain memeriksa. Namun kalau orang lain itu juga hanya mengikuti ceritanya, kita mendapat dua orang dengan titik buta yang sama.') },
       { id: 'dua-alat', title: 'Dua alat dengan kegunaan berbeda', body:
         p('Ini tidak berarti membaca kode sia-sia. Membaca dan menjalankan menangkap jenis masalah yang berbeda, dan yang satu tidak menggantikan yang lain.') +
         table(['Yang ingin diketahui', 'Dibaca', 'Dijalankan'],
@@ -111,7 +115,8 @@ export const points: Point[] = [
           ['Ada jalur yang jarang terjadi?', 'Terlihat dari cabangnya', 'Hanya kalau dicoba'],
           ['Kunci rahasia ikut tersimpan?', 'Terlihat', 'Tidak tampak'],
           ['Orang lain bisa merawatnya?', 'Terlihat', 'Tidak tampak']) +
-        p('Pola yang sering berhasil adalah bolak-balik. Jalankan, temukan sesuatu yang ganjil, baca kode untuk mencari sebabnya, lalu pakai pengetahuan itu untuk memilih percobaan berikutnya. Dari membaca kamu tahu ada batas di angka lima, jadi kamu mencoba empat, lima, dan enam.') },
+        p('Pola yang sering berhasil adalah bolak-balik. Jalankan, temukan sesuatu yang ganjil, baca kode untuk mencari sebabnya, lalu pakai pengetahuan itu untuk memilih percobaan berikutnya. Dari membaca kamu tahu ada batas di angka lima, jadi kamu mencoba empat, lima, dan enam.') +
+        p('Urutannya bebas, selama keduanya terjadi. Ada orang yang nyaman membaca dulu supaya tahu apa yang perlu dicoba. Pemula biasanya lebih terbantu dengan menjalankan dulu, karena layar yang nyata memberi pegangan ketika barisnya terasa asing.') },
       { id: 'dapur', title: 'Resep yang terbaca lezat', body:
         p('Bayangkan seseorang menyodorkan resep bolu tulisan tangan dan bertanya apakah sudah benar. Kamu membacanya: tepung, gula, telur, garam, panggang. Urutannya masuk akal. Kamu mengangguk.',
           'Satu loyang kemudian ketahuan bahwa takaran garamnya tertulis dalam sendok makan. Matamu melewatinya karena kamu tahu bolu memang memakai garam sedikit, dan otakmu menganggap angkanya pasti sedikit. Lidah tidak punya anggapan seperti itu.',
@@ -146,7 +151,8 @@ export const points: Point[] = [
           ['Lama: risiko data dan beban', 5, 'Pernah mengalami akibatnya'],
           ['Baru: risiko data dan beban', 2, 'Belum punya bandingan'],
           ['Lama: istilah kalangan sendiri', 1, 'Sudah telanjur biasa'],
-          ['Baru: istilah kalangan sendiri', 5, 'Masih tersandung di sana']) },
+          ['Baru: istilah kalangan sendiri', 5, 'Masih tersandung di sana']) +
+        p('Penulis kode pun ikut menanggungnya. Setiap masukan yang ia terima datang dari satu kepala, dengan satu kebiasaan dan satu daftar kekhawatiran. Lama-lama ia menulis kode untuk menyenangkan orang itu, dan hal yang tidak pernah dikomentari orang itu dianggap sudah aman.') },
       { id: 'mata-baru', title: 'Yang hanya terlihat sekali', body:
         p('Kamu punya sesuatu yang sudah tidak dimiliki orang lama, dan umurnya pendek: kebingungan yang jujur. Ambil contoh aplikasi pembayaran sekolah. Di kodenya ada status bernama ' + c('gantung') + '. Semua orang di tim tahu artinya, yaitu uang sudah masuk tetapi nama siswanya belum cocok. Tidak tertulis di mana pun.',
           'Orang lama tidak akan mengomentarinya. Kamu, yang harus bertanya tiga kali untuk memahaminya, bisa menulis: “Aku baru mengerti artinya setelah bertanya. Boleh ditambah satu baris penjelasan?” Komentar itu menolong setiap orang yang bergabung sesudahmu.',
@@ -163,7 +169,8 @@ export const points: Point[] = [
         p('Ada perubahan yang pantas dijaga oleh orang berpengalaman: penghapusan data massal, perhitungan uang, hak akses, dan pengaturan server. Membiarkan persetujuan tunggal dari orang yang baru datang untuk hal semacam itu tidak adil bagi siapa pun, termasuk bagi dirinya.',
           'Jalan keluarnya adalah dua pasang mata. Kamu memeriksa lebih dulu dan menulis yang kamu temukan, lalu orang yang lebih berpengalaman memberi keputusan akhir. Setelah itu bandingkan catatannya dengan catatanmu. Selisih di antara keduanya adalah bahan belajar yang sangat tepat sasaran.') +
         quote('Pegangan yang lebih akurat: pengalaman menentukan ' + b('apa') + ' yang bisa kamu lihat. Ia tidak menentukan apakah kamu boleh melihat.') +
-        p('Kalau hari ini ada permintaan review dan kamu merasa belum pantas, terima saja dengan satu target kecil. Tulis tiga hal yang tidak kamu mengerti. Dua di antaranya mungkin ada jawabannya di dokumentasi. Yang ketiga sering kali memang belum pernah dijelaskan kepada siapa pun.') },
+        p('Kalau hari ini ada permintaan review dan kamu merasa belum pantas, terima saja dengan satu target kecil. Tulis tiga hal yang tidak kamu mengerti. Dua di antaranya mungkin ada jawabannya di dokumentasi. Yang ketiga sering kali memang belum pernah dijelaskan kepada siapa pun.') +
+        p('Ukuran lain yang bisa dipakai adalah kemungkinan mundur. Kalau perubahan bisa dikembalikan dalam beberapa menit tanpa merugikan orang, persetujuan dari siapa pun yang sudah mencobanya biasanya cukup. Kalau perubahan itu mengirim uang atau pesan ke ribuan orang, tidak ada tombol mundur, jadi mintalah mata yang pernah melihat akibatnya.') },
     ],
   },
   {
@@ -175,7 +182,8 @@ export const points: Point[] = [
     sections: [
       { id: 'bahan', title: 'Bahan latihannya', body:
         p('Seorang rekan mengirim perubahan di aplikasi simpan pinjam koperasi. Judulnya “Tambah saringan bulan di riwayat simpanan”. Ada sekitar delapan puluh baris di tiga berkas. Kamu belum pernah menyentuh halaman itu.',
-          'Siapkan catatan kosong. Apa pun yang kamu lihat ditulis di sana dulu, belum di kolom komentar. Jeda antara mencatat dan mengirim memberi kesempatan untuk membuang yang tidak perlu.') },
+          'Siapkan catatan kosong. Apa pun yang kamu lihat ditulis di sana dulu, belum di kolom komentar. Jeda antara mencatat dan mengirim memberi kesempatan untuk membuang yang tidak perlu.') +
+        p('Satu hal lagi sebelum mulai: kabari penulisnya kapan kamu akan selesai. “Kulihat setelah jam dua, ya” membuat ia bisa mengerjakan hal lain tanpa menengok notifikasi terus-menerus.') },
       { id: 'satu-dua', title: 'Langkah 1 dan 2: maksud, lalu jalankan', body:
         h3('1. Tulis maksudnya dalam satu kalimat') +
         p('Dari keterangan perubahan kamu menulis: “Anggota bisa memilih bulan, lalu hanya melihat simpanan di bulan itu.” Kalimat ini langsung memunculkan dua pertanyaan. Apakah total simpanannya ikut berubah sesuai bulan? Dan bulan apa yang terpilih saat halaman pertama dibuka? Catat keduanya.') +
@@ -197,7 +205,8 @@ export const points: Point[] = [
           'Temukan dari mana total berasal. Ternyata diambil dari server, terpisah dari saringan bulan.',
           'Lihat bagian yang belum sempat kamu coba, misalnya anggota dengan simpanan lebih dari satu tahun.',
           'Buka test-nya. Ada satu untuk bulan yang berisi, belum ada untuk bulan kosong.') +
-        p('Kalau menemukan baris yang tidak kamu pahami setelah dibaca dua kali, tandai. Jangan memaksakan diri mengerti semuanya di dalam kepala.') },
+        p('Kalau menemukan baris yang tidak kamu pahami setelah dibaca dua kali, tandai. Jangan memaksakan diri mengerti semuanya di dalam kepala.') +
+        p('Pada tahap ini kamu akan tergoda berpindah ke urusan gaya penulisan. Tahan sampai pertanyaan utamamu terjawab. Setelah itu, kalau masih ada waktu, lihat apakah ada nama yang membuatmu salah mengira isinya. Nama semacam itu layak dicatat, sebab orang berikutnya akan tersandung di tempat yang sama.') },
       { id: 'lima', title: 'Langkah 5: putuskan dan laporkan', body:
         p('Catatanmu berisi dua hal yang pantas dikirim. Tulis hasilnya dengan bagian yang aman ikut disebut:') +
         quote('Kucoba bulan berisi, bulan kosong, dan sinyal mati. Bulan berisi dan sinyal mati aman.',
@@ -224,7 +233,8 @@ export const points: Point[] = [
     sections: [
       { id: 'ingat', title: 'Kembali ke hari itu', body:
         p('Buka riwayat proyek lamamu dan cari review pertama yang kamu berikan. Kalau tidak ketemu, pakai yang paling tua yang masih kamu ingat. Kalau kamu belum pernah mereview, ingat saja pertama kali seorang teman menyodorkan tugasnya dan bertanya, “Ini sudah benar belum?”',
-          'Sebelum menilai apa pun, tulis tiga fakta: berapa besar perubahannya, siapa penulisnya bagimu, dan apa yang akhirnya kamu kirim. Fakta dulu, supaya ingatanmu tidak langsung berubah menjadi pembelaan atau penyesalan.') },
+          'Sebelum menilai apa pun, tulis tiga fakta: berapa besar perubahannya, siapa penulisnya bagimu, dan apa yang akhirnya kamu kirim. Fakta dulu, supaya ingatanmu tidak langsung berubah menjadi pembelaan atau penyesalan.') +
+        p('Tidak perlu khawatir kalau faktanya tidak membanggakan. Mungkin yang terkirim hanya satu jempol. Mungkin malah belasan catatan yang sekarang membuatmu meringis. Dua-duanya bahan yang baik.') },
       { id: 'rasa', title: 'Perasaan mana yang paling keras?', body:
         p('Pilih satu yang paling mendekati. Setiap perasaan punya jejak yang mungkin masih terlihat pada caramu memeriksa kode hari ini.') +
         table(['Yang kamu rasakan', 'Jejaknya sekarang', 'Yang bisa dicoba'],
@@ -239,7 +249,8 @@ export const points: Point[] = [
           b('Adakah hal yang kamu lihat, tetapi tidak kamu sebutkan?') + ' Ingat alasannya. Mungkin kamu takut keliru, mungkin tidak enak hati. Keraguan yang tidak ditulis tidak pernah bisa dijawab.',
           b('Bagaimana kamu tahu tugasmu selesai?') + ' Jawaban seperti “sudah cukup lama” berarti ukuranmu adalah waktu. Jawaban seperti “sudah kucoba dengan data kosong” berarti ukuranmu adalah perbuatan.',
           b('Apa yang terjadi pada kode itu setelahnya?') + ' Bisa jadi ada masalah yang muncul kemudian. Pikirkan apakah masalah itu bisa terlihat dengan percobaan singkat, atau memang di luar jangkauan siapa pun saat itu.') +
-        p('Kalau jawaban nomor empat adalah “aku tidak tahu”, itu juga petunjuk. Reviewer jarang mendapat kabar tentang nasib kode yang mereka setujui. Padahal dari situlah penilaian kita terasah.') },
+        p('Kalau jawaban nomor empat adalah “aku tidak tahu”, itu juga petunjuk. Reviewer jarang mendapat kabar tentang nasib kode yang mereka setujui. Padahal dari situlah penilaian kita terasah.') +
+        p('Bandingkan juga jawabanmu dengan review yang kamu kirim pekan lalu. Kalau keempat jawabannya hampir sama, artinya kebiasaanmu terbentuk pada hari pertama dan belum pernah dirawat. Kalau sudah banyak berubah, cari tahu apa yang mengubahnya. Seorang rekan? Sebuah bug yang lolos? Pengetahuan itu bisa kamu wariskan.') },
       { id: 'pesan', title: 'Pesan untuk dirimu waktu itu', body:
         p('Sekarang bayangkan kamu duduk di sebelah dirimu yang sedang menatap tombol hijau. Kamu hanya boleh mengatakan satu kalimat. Apa isinya?') +
         chat('Beberapa kemungkinan', 'Contoh saja. Kalimatmu sendiri akan lebih berguna.',

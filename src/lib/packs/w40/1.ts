@@ -61,7 +61,8 @@ export const points: Point[] = [
         p('Rasanya aneh karena kamu tidak merasa bersalah, dan memang tidak berbohong. Justru rasa tidak bersalah itu yang bisa membuatmu salah langkah pada menit-menit berikutnya.') },
       { id: 'terjadi', title: 'Yang sebenarnya sedang terjadi', body:
         p('Laporanmu tadi pagi berjalan melewati tiga orang. Di setiap perpindahan, kabarnya menjadi sedikit lebih pasti dan sedikit lebih pendek. “Kodenya sudah masuk” menjadi “sudah selesai”, lalu “sudah bisa dipakai”, lalu tulisan tebal di selembar kertas.',
-          'Jadi ada dua masalah yang perlu dipisahkan. Yang pertama mendesak: orang di meja depan sedang menghadapi pasien tanpa alat kerja lama maupun baru. Yang kedua bisa menunggu: mengapa kata “selesai” dibaca berbeda. Kalau keduanya kamu campur malam ini, kamu akan sibuk menjelaskan kata sementara antreannya memanjang.') },
+          'Jadi ada dua masalah yang perlu dipisahkan. Yang pertama mendesak: orang di meja depan sedang menghadapi pasien tanpa alat kerja lama maupun baru. Yang kedua bisa menunggu: mengapa kata “selesai” dibaca berbeda. Kalau keduanya kamu campur malam ini, kamu akan sibuk menjelaskan kata sementara antreannya memanjang.') +
+        p('Memisahkan keduanya juga melindungi rekanmu. Malam ini ia sama kagetnya denganmu, dan mungkin lebih malu karena namanya yang dikenal pihak klinik. Orang yang merasa ditemani akan lebih cepat bertindak daripada orang yang merasa sedang diperiksa.') },
       { id: 'tanda', title: 'Tanda yang sebenarnya muncul lebih awal', body:
         p('Kejadian seperti ini jarang datang tanpa isyarat. Kalau kamu mengingat kembali siangnya, mungkin ada salah satu dari ini:') +
         ul('Ada yang membalas laporanmu dengan “asyik, akhirnya!”, reaksi yang terlalu gembira untuk kode yang baru digabungkan.',
@@ -119,7 +120,8 @@ export const points: Point[] = [
         ul(`${b('Tindakan pertama.')} Apa yang akan orang itu lakukan setelah ruangan bubar? Tindakan memperlihatkan gambar di baliknya.`,
           `${b('Kalimat balik.')} Bagaimana ia menceritakan keputusan ini kepada orang yang tidak hadir?`,
           `${b('Keberatan kecil.')} “Setuju, asal…” sangat berharga. Kata “asal” memperlihatkan batas yang ada di kepalanya.`) +
-        p('Bandingkan dengan dokter yang meresepkan obat. “Paham, ya?” dijawab dengan anggukan. “Nanti di rumah, obat yang ini Bapak minum kapan?” dijawab dengan isi. Orangnya sama, tingkat pemahamannya sama, tetapi hanya pertanyaan kedua yang memperlihatkannya.') },
+        p('Bandingkan dengan dokter yang meresepkan obat. “Paham, ya?” dijawab dengan anggukan. “Nanti di rumah, obat yang ini Bapak minum kapan?” dijawab dengan isi. Orangnya sama, tingkat pemahamannya sama, tetapi hanya pertanyaan kedua yang memperlihatkannya.') +
+        p('Kalau waktunya hanya cukup untuk satu, pilih tindakan pertama. Pertanyaannya mudah diucapkan tanpa terdengar menguji: “Habis ini kamu mulai dari mana?” Jawabannya sering memperlihatkan dalam lima detik apa yang tidak terlihat selama setengah jam pembahasan.') },
       { id: 'dapur', title: 'Hal yang sama di dapur katering', body:
         p('Supaya terlihat bahwa ini tidak khusus dunia aplikasi, pindahkan ke dapur katering. Kepala dapur berkata, “Nasinya sudah siap.” Orang yang menata kotak mengangguk, begitu pula sopir. Bagi kepala dapur, siap berarti sudah matang. Bagi penata kotak, siap berarti sudah cukup dingin untuk ditutup. Bagi sopir, siap berarti kotaknya tinggal diangkat ke mobil.',
           'Sopir menyalakan mesin, lalu menunggu empat puluh menit. Ia kesal, dan kekesalannya mudah dimengerti. Tidak seorang pun memberi informasi yang salah kepadanya.',
@@ -149,7 +151,8 @@ export const points: Point[] = [
         p('Orang yang duduk di dalam ruangan tidak bisa membedakan kedua kolom itu. Rasa leganya sama, senyumnya sama, catatan rapatnya pun sama: “rapor dibuka Jumat”. Bedanya baru muncul Jumat pagi, ketika orang tua mulai menelepon.') },
       { id: 'biaya', title: 'Yang dibayar kalau mitos ini dipercaya', body:
         p('Biaya pertama adalah waktu yang pindah tempat. Lima menit yang dihemat di ruang rapat kembali sebagai rangkaian pesan, telepon, dan pekerjaan yang diulang. Bagian itu jarang dihitung sebagai biaya rapat karena terjadi beberapa hari kemudian dan dikerjakan orang lain.',
-          'Biaya kedua lebih halus. Ketika kecepatan dijadikan ukuran, orang yang bertanya mulai terlihat seperti penghambat. Pertanyaan seperti “Jumat jam berapa?” ditelan karena semua sudah siap berdiri. Lama-lama timmu punya rapat yang sangat singkat dan daftar kejutan yang panjang.') },
+          'Biaya kedua lebih halus. Ketika kecepatan dijadikan ukuran, orang yang bertanya mulai terlihat seperti penghambat. Pertanyaan seperti “Jumat jam berapa?” ditelan karena semua sudah siap berdiri. Lama-lama timmu punya rapat yang sangat singkat dan daftar kejutan yang panjang.') +
+        p('Ada juga biaya yang ditanggung orang di luar ruangan. Orang tua yang menelepon pada Jumat pagi tidak tahu bahwa rapat kalian singkat. Yang mereka tahu, sekolah memberi kabar yang ternyata belum benar, dan pengumuman berikutnya akan mereka baca dengan sedikit ragu.') },
       { id: 'ganti', title: 'Ukuran yang lebih baik', body:
         p('Ganti pertanyaan “berapa lama?” dengan “apa yang dibawa pulang?” Sebuah rapat berhasil kalau orang yang keluar darinya bisa menyebut langkahnya sendiri, dan langkah-langkah itu saling cocok.') +
         dots('Yang bisa dan tidak bisa kamu simpulkan', 'Seberapa kuat setiap tanda menunjukkan bahwa peserta sepaham.',
@@ -200,7 +203,8 @@ export const points: Point[] = [
       { id: 'sulit', title: 'Bagian yang biasanya terasa sulit', body:
         p('Banyak orang tersendat di potong kedua. Menyebut yang belum terasa seperti mengurangi kabar baik, apalagi kalau atasan sedang mendengarkan. Coba ubah nadanya menjadi keterangan urutan. “Berikutnya diuji” terdengar lebih ringan daripada “belum diuji”, dan isinya sama.',
           'Kesulitan kedua muncul ketika kamu sendiri tidak yakin. Misalnya kamu tidak tahu apakah layanan pencariannya sudah ikut diperbarui. Katakan begitu saja: “Bagian pencarian belum kupastikan, siang ini kuperiksa.” Keraguan yang disebutkan masih bisa diurus. Keraguan yang disimpan akan ditemukan orang lain.',
-          'Kesulitan ketiga adalah kebablasan. Kalau laporanmu menjadi dua menit penuh rincian teknis, orang akan berhenti menyimak tepat sebelum bagian yang mereka butuhkan. Batasi satu kalimat untuk setiap potong.') },
+          'Kesulitan ketiga adalah kebablasan. Kalau laporanmu menjadi dua menit penuh rincian teknis, orang akan berhenti menyimak tepat sebelum bagian yang mereka butuhkan. Batasi satu kalimat untuk setiap potong.') +
+        p('Kalau kamu masih kikuk, tulis ketiga potongnya sebelum rapat dimulai dan bacakan. Setelah beberapa kali, susunannya akan keluar sendiri. Kamu bahkan akan mulai merasa ada yang kurang ketika kata “selesai” berdiri tanpa pengikut.') },
       { id: 'terima', title: 'Kalau kamu yang menerima laporan pendek', body:
         p('Kamu tidak bisa mengatur cara semua orang melapor, tetapi kamu bisa melengkapi laporannya. Saat rekan berkata “selesai”, tanyakan potong yang paling kamu butuhkan. Petugas perpustakaan bisa bertanya, “Anggota sudah bisa memakainya hari ini?” Penguji bisa bertanya, “Berarti aku boleh mulai?”',
           'Pilih pertanyaan tentang pekerjaanmu sendiri. “Selesai yang mana maksudmu?” mudah terdengar seperti teguran, apalagi di depan banyak orang. “Aku boleh cetak posternya?” meminta informasi yang sama dan menjelaskan alasannya sekaligus.',

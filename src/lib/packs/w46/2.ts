@@ -16,7 +16,8 @@ export const points: Point[] = [
       { id: 'keyakinan', title: 'Keyakinan di balik jumlah', body:
         p('Akar dari kebiasaan ini adalah satu kalimat yang jarang diucapkan: reviewer yang baik pasti menemukan kesalahan. Dari kalimat itu mengalir ketakutan yang masuk akal. Kalau kamu langsung setuju, orang mengira kamu tidak membaca, atau tidak mengerti.',
           'Begitu tugasmu berubah menjadi “harus ada temuan”, ukurannya ikut berubah. Kamu berhenti bertanya apakah denah kursinya bekerja, lalu mulai bertanya apa lagi yang bisa dikomentari. Pertanyaan kedua selalu punya jawaban, sebab tidak ada kode yang persis seperti tulisanmu sendiri.',
-          'Yang paling mudah ditemukan adalah perbedaan selera. Selera terlihat langsung dari layar, tidak butuh menjalankan apa pun, dan tidak bisa dibantah dengan fakta. Karena itulah komentar jenis ini cepat sekali menumpuk.') },
+          'Yang paling mudah ditemukan adalah perbedaan selera. Selera terlihat langsung dari layar, tidak butuh menjalankan apa pun, dan tidak bisa dibantah dengan fakta. Karena itulah komentar jenis ini cepat sekali menumpuk.') +
+        p('Ada penyebab lain yang lebih sederhana. Tidak ada yang pernah memberitahumu bahwa pulang dengan tangan kosong itu boleh. Di banyak tim, aturan tentang siapa yang harus menyetujui ditulis dengan rapi, sedangkan arti sebuah persetujuan dibiarkan ditebak sendiri oleh orang baru.') },
       { id: 'struk', title: 'Siapa yang membayar sembilan komentar', body:
         p('Menulis satu komentar kecil memakan belasan detik. Menerimanya jauh lebih lama. Penulis kode harus membuka barisnya, menebak seberapa serius maksudmu, mengubah, menjalankan ulang, lalu membalas.') +
         receipt('Struk untuk satu komentar selera', 'Contoh rincian. Kalikan dengan sembilan.', 'jauh lebih dari sebaris',
@@ -40,7 +41,8 @@ export const points: Point[] = [
         p('Kamu tidak perlu memaksa diri berhenti berkomentar. Cukup ganti pertanyaan yang memandumu. Dari “apa yang bisa kutemukan?” menjadi “apa yang bisa menyusahkan orang setelah ini dirilis?”',
           'Orang di sini berarti pengguna, juga rekan yang akan merawat kodenya. Nama variabel masih boleh masuk kalau memang menyesatkan. ' + c('daftarKursi') + ' yang isinya ternyata kursi terjual akan membuat orang berikutnya salah paham. Itu alasan sungguhan. Sekadar lebih suka nama lain tidak termasuk.') +
         p('Bagaimana dengan kerapian? Serahkan ke alat. Pemformat otomatis dan linter bisa mengurus spasi, tanda kutip, dan panjang baris dengan konsisten, tanpa membuat siapa pun merasa dikoreksi. Kalau ada aturan gaya yang benar-benar penting bagi timmu, sepakati sekali lalu masukkan ke pengaturan alatnya.') +
-        quote('Sebelum menulis komentar pertama, buka fiturnya. Sesudah menulis komentar terakhir, hitung berapa yang masih akan kamu kirim kalau tidak ada orang lain yang melihat.') },
+        quote('Sebelum menulis komentar pertama, buka fiturnya. Sesudah menulis komentar terakhir, hitung berapa yang masih akan kamu kirim kalau tidak ada orang lain yang melihat.') +
+        p('Kalau setelah semua itu kamu masih ingin membicarakan selera, pilih tempat yang tepat. Obrolan makan siang atau diskusi teknis bulanan jauh lebih enak untuk bertukar kebiasaan menulis kode. Di sana tidak ada orang yang pekerjaannya tertahan menunggu perdebatan selesai.') },
     ],
   },
   {
@@ -56,7 +58,8 @@ export const points: Point[] = [
           'Rasanya seperti menulis ulasan panjang tentang rumah makan setelah membaca menunya di depan pintu. Semua yang kamu tulis mungkin benar. Tidak satu pun tentang makanannya.') },
       { id: 'terjadi', title: 'Apa yang sedang terjadi', body:
         p('Kamu tidak malas. Setengah jam barusan itu kerja sungguhan. Masalahnya, layar review menyodorkan baris kode, sehingga pikiranmu menilai apa yang tersedia di depan mata. Menjalankan aplikasi butuh langkah tambahan: mengambil cabang, menunggu pemasangan, menyiapkan akun. Setiap langkah kecil itu membuat pilihan “nanti saja” terdengar masuk akal.',
-          'Setiap komentar yang terkirim juga memberi rasa maju. Setelah beberapa buah, berhenti untuk membuka aplikasi terasa seperti mengganggu kelancaran, padahal justru di sanalah pemeriksaannya dimulai.') },
+          'Setiap komentar yang terkirim juga memberi rasa maju. Setelah beberapa buah, berhenti untuk membuka aplikasi terasa seperti mengganggu kelancaran, padahal justru di sanalah pemeriksaannya dimulai.') +
+        p('Ada juga alasan yang agak memalukan untuk diakui: kamu tidak tahu cara menjalankannya. Mungkin petunjuknya usang, mungkin akun ujinya milik orang lain. Katakan saja. Kalau kamu kesulitan, reviewer berikutnya akan kesulitan juga, dan petunjuk yang diperbaiki hari ini akan membuat banyak orang lebih rajin mencoba.') },
       { id: 'tanda', title: 'Tanda-tanda lebih awal', body:
         p('Kalau kamu bisa mengenali polanya di komentar ketiga, kamu menghemat enam sisanya. Perhatikan hal-hal ini:') +
         table(['Yang kamu lihat', 'Artinya'],
@@ -108,14 +111,16 @@ export const points: Point[] = [
       { id: 'ujian', title: 'Ujian tanpa penonton', body:
         p('Prinsipnya bisa dipakai sebagai satu pertanyaan: ' + b('kalau komentar ini hanya dibaca oleh penerimanya, dan tidak ada orang lain yang tahu aku menulisnya, apakah aku masih akan mengirimnya?'),
           'Komentar tentang tombol yang menagih dua kali akan tetap kamu kirim, bahkan lewat pesan pribadi, bahkan tanpa nama. Komentar tentang selera penamaan biasanya langsung kehilangan daya tarik begitu penontonnya pergi.',
-          'Ujian ini bekerja karena memisahkan nilai isi dari nilai penampilan. Selama penonton masih ada, keduanya tercampur dan sulit kamu rasakan bedanya. Begitu penontonnya dihapus dari bayangan, yang tersisa hanya manfaatnya bagi satu orang.') },
+          'Ujian ini bekerja karena memisahkan nilai isi dari nilai penampilan. Selama penonton masih ada, keduanya tercampur dan sulit kamu rasakan bedanya. Begitu penontonnya dihapus dari bayangan, yang tersisa hanya manfaatnya bagi satu orang.') +
+        p('Kamu bisa menjalankannya dalam beberapa detik per komentar. Kuncinya, jawab dengan cepat sebelum pikiranmu sempat menyusun pembenaran. Jawaban pertama biasanya yang jujur.') },
       { id: 'penerima', title: 'Mengapa penting bagi penerimanya', body:
         p('Kamu tahu mana komentarmu yang serius dan mana yang sambil lalu. Penerimanya tidak punya informasi itu. Setiap kalimat yang masuk harus ia baca, pikirkan, dan balas, apalagi kalau ia orang baru yang tidak enak mengabaikan siapa pun.',
           'Jadi sebuah komentar adalah permintaan atas waktu orang lain. Permintaan itu wajar kalau hasilnya sepadan. Meminta waktu seseorang demi membuat dirimu tampak teliti adalah pertukaran yang tidak pernah ia setujui.') +
         quad('Komentar mana yang dikirim?', 'Kotak yang disorot hampir selalu layak dikirim.',
           ['Tetap dikirim tanpa penonton', 'Hanya enak kalau ditonton'], ['Mengubah hasil', 'Tidak mengubah'],
           [['Kirim', 'Bug, data, aturan tim'], ['Tulis ulang', 'Isinya penting, nadanya pamer'], ['Tanya langsung', 'Kamu ingin belajar'], ['Hapus', 'Selera dan cerita lama']], 0) +
-        p('Kotak kanan atas menarik. Kadang sebuah komentar memang menunjuk masalah nyata, tetapi dibungkus dengan pembuktian diri: “Semua orang yang pernah mengurus pembayaran pasti tahu ini.” Simpan temuannya, buang bungkusnya.') },
+        p('Kotak kanan atas menarik. Kadang sebuah komentar memang menunjuk masalah nyata, tetapi dibungkus dengan pembuktian diri: “Semua orang yang pernah mengurus pembayaran pasti tahu ini.” Simpan temuannya, buang bungkusnya.') +
+        p('Sebaliknya, komentar yang alamatnya benar jarang terasa membebani, sekalipun meminta pekerjaan tambahan. Penerimanya bisa melihat siapa yang akan tertolong. Ia mengerjakannya demi pengguna itu, dan namamu tidak perlu disebut.') },
       { id: 'rapat', title: 'Pola yang sama di ruang rapat guru', body:
         p('Di sebuah rapat sekolah, seorang guru muda memaparkan rencana lomba. Satu orang berkata, “Dulu kami sudah pernah membuat yang lebih besar.” Orang lain berkata, “Tanggal itu bersamaan dengan ujian kelas enam. Aulanya dipakai.”',
           'Keduanya berbicara dengan nada yang sama dan mendapat anggukan yang sama. Hanya kalimat kedua yang menyelamatkan lombanya. Yang pertama mungkin tidak bermaksud buruk, tetapi pemaparnya pulang membawa rasa kecil hati tanpa membawa perbaikan.',
@@ -136,7 +141,8 @@ export const points: Point[] = [
       { id: 'masuk-akal', title: 'Mengapa kecurigaan ini masuk akal', body:
         p('Hampir setiap tim pernah mengalami persetujuan kilat. Perubahan besar dikirim, semenit kemudian ada tanda centang dan tulisan singkat “mantap”. Beberapa hari setelah rilis, masalahnya muncul, dan semua orang ingat centang itu.',
           'Pengalaman semacam ini meninggalkan aturan di kepala: ada komentar berarti dibaca, tidak ada komentar berarti dilewati. Aturan yang sederhana, mudah dilihat, dan sayangnya mengukur hal yang keliru.',
-          'Komentar membuktikan bahwa seseorang menulis sesuatu. Ia tidak membuktikan bahwa fiturnya diperiksa. Lima catatan soal spasi bisa lahir tanpa pernah menjalankan apa pun.') },
+          'Komentar membuktikan bahwa seseorang menulis sesuatu. Ia tidak membuktikan bahwa fiturnya diperiksa. Lima catatan soal spasi bisa lahir tanpa pernah menjalankan apa pun.') +
+        p('Ada juga warisan dari cara kita menilai kerja orang. Pekerjaan yang meninggalkan bekas lebih mudah dihargai. Mengecat dinding terlihat, memeriksa bahwa dindingnya kokoh tidak terlihat. Reviewer yang mencoba lalu diam mengerjakan hal kedua, dan tidak ada yang tahu kecuali ia mengatakannya.') },
       { id: 'akibat', title: 'Akibat kalau semua orang percaya', body:
         p('Begitu tim menilai reviewer dari jumlah catatan, orang akan menyediakan catatan. Perilaku mengikuti ukurannya, dan lingkaran yang tidak enak pun terbentuk.') +
         cycle('Lingkaran komentar paksaan', 'Setiap putaran membuat review semakin lama dan semakin jarang berguna.', 'Nol = malas',
@@ -163,7 +169,8 @@ export const points: Point[] = [
         p('Mitos ini kadang tepat sasaran. Kalau perubahannya ratusan baris, menyentuh pembayaran, lalu disetujui dalam satu menit tanpa kata, kamu pantas bertanya. Begitu juga kalau orang yang sama selalu setuju tanpa jejak untuk perubahan apa pun.',
           'Perubahan yang sulit juga jarang lewat tanpa satu pertanyaan pun. Kalau kamu memeriksa alur baru yang rumit dan tidak punya apa-apa untuk ditanyakan, mungkin kamu belum benar-benar masuk ke dalamnya. Keheningan di sana sebaiknya kamu curigai pada dirimu sendiri lebih dulu.') +
         quote('Percayai persetujuan dari apa yang dicoba. Persetujuan tanpa keluhan yang menyebut percobaannya adalah kabar terbaik yang bisa diterima seorang penulis kode.') +
-        p('Mulai dari yang paling dekat. Pada persetujuanmu berikutnya, tambahkan enam kata setelah “Disetujui”. Awali dengan “Kucoba”.') },
+        p('Mulai dari yang paling dekat. Pada persetujuanmu berikutnya, tambahkan enam kata setelah “Disetujui”. Awali dengan “Kucoba”.') +
+        p('Bedakan juga antara diam karena tidak ada masalah dan diam karena tidak berani. Kalau kamu melihat sesuatu yang mengganjal lalu menyetujui tanpa menyebutnya, timmu kehilangan informasi yang hanya kamu miliki. Tulis saja keraguannya sebagai pertanyaan pendek, walaupun kamu tetap setuju.') },
     ],
   },
   {
@@ -199,7 +206,8 @@ export const points: Point[] = [
           ['6', 'hmm, bertentangan dengan nomor 4', 'Hapus salah satu'],
           ['7', 'aku tidak tahu alasannya', 'Ubah menjadi pertanyaan']) +
         p('Nomor 1 menarik karena sekilas tampak seperti selera. Sambungannya menunjukkan sebaliknya: kamu sungguh-sungguh tertukar saat membaca. Itu pengalaman nyata seorang perawat kode, dan pantas disampaikan lengkap dengan ceritanya.',
-          'Nomor 4 baru menghasilkan “terasa panjang”. Sebelum menghapus, tanya sekali lagi: panjang lalu kenapa? Kalau ternyata bagian itu mencampur pemeriksaan tanggal dan pengiriman data sehingga sulit diuji, alasannya sudah ketemu. Kalau tidak ada akibat yang bisa disebut, lepaskan.') },
+          'Nomor 4 baru menghasilkan “terasa panjang”. Sebelum menghapus, tanya sekali lagi: panjang lalu kenapa? Kalau ternyata bagian itu mencampur pemeriksaan tanggal dan pengiriman data sehingga sulit diuji, alasannya sudah ketemu. Kalau tidak ada akibat yang bisa disebut, lepaskan.') +
+        p('Nomor 7 pun sering disalahpahami. Tidak tahu alasannya tidak sama dengan menemukan kesalahan. Bisa jadi ada layar lain di laboratorium yang meminjam alat pada saat bersamaan, sehingga daftarnya memang perlu segar. Dengan bertanya, kamu mendapat jawaban tanpa menyuruh orang menghapus sesuatu yang penting.') },
       { id: 'tabrakan', title: 'Periksa yang saling bertabrakan', body:
         p('Nomor 4 dan 6 meminta dua hal yang berlawanan. Ini lebih sering terjadi daripada yang kita kira, karena komentar ditulis satu per satu sambil menggulir. Pada baris 30 kamu ingin kode lebih ringkas, pada baris 80 kamu ingin lebih rinci, dan kamu sudah lupa pada yang pertama.') +
         h3('Cara cepat menemukannya') +
@@ -238,7 +246,8 @@ export const points: Point[] = [
         ul(b('T') + ' untuk yang menolong: ada akibat yang jelas bagi pengguna, data, atau perawat kode.',
           b('B') + ' untuk yang belajar: kamu bertanya karena sungguh ingin tahu.',
           b('H') + ' untuk yang hadir: alasan utamanya supaya ada yang tertulis.') +
-        p('Kalau ragu antara T dan H, tanyakan apa yang akan terjadi bila komentar itu tidak pernah dikirim. Kalau jawabannya “tidak ada bedanya”, beri huruf H dan lanjutkan. Jangan berlama-lama di satu komentar.') },
+        p('Kalau ragu antara T dan H, tanyakan apa yang akan terjadi bila komentar itu tidak pernah dikirim. Kalau jawabannya “tidak ada bedanya”, beri huruf H dan lanjutkan. Jangan berlama-lama di satu komentar.') +
+        p('Ambil komentarnya berurutan dari yang terbaru, jangan pilih-pilih. Kalau kamu memilih, tanganmu akan otomatis mengambil yang membanggakan. Sediakan sekitar dua puluh menit, dan kerjakan sendirian supaya kamu tidak perlu menjelaskan huruf apa pun kepada orang lain.') },
       { id: 'baca', title: 'Membaca hasilnya', body:
         table(['Yang kamu temukan', 'Yang mungkin sedang terjadi'],
           ['Hampir semuanya T', 'Kebiasaanmu sehat. Periksa apakah kamu juga berani mengirim B.'],
@@ -246,7 +255,8 @@ export const points: Point[] = [
           ['H muncul saat perubahannya terlalu besar', 'Kamu kewalahan dan memilih yang mudah dijangkau.'],
           ['H tersebar rata', 'Kamu mungkin merasa persetujuan polos tidak diterima di tim.'],
           ['Tidak ada B sama sekali', 'Bertanya terasa berisiko bagimu.']) +
-        p('Baris ketiga sering mengejutkan. Komentar basa-basi kadang adalah tanda kelelahan. Seribu baris tiba di layarmu menjelang sore, kamu tidak sanggup memahami semuanya, lalu kamu menulis tentang hal yang masih sanggup kamu nilai. Obatnya ada pada ukuran perubahannya, jauh dari urusan kejujuranmu.') },
+        p('Baris ketiga sering mengejutkan. Komentar basa-basi kadang adalah tanda kelelahan. Seribu baris tiba di layarmu menjelang sore, kamu tidak sanggup memahami semuanya, lalu kamu menulis tentang hal yang masih sanggup kamu nilai. Obatnya ada pada ukuran perubahannya, jauh dari urusan kejujuranmu.') +
+        p('Kalau sebagian besar hurufmu T, jangan langsung menutup latihan ini. Minta satu orang yang sering menerima review darimu untuk memberi huruf pada lima komentar yang sama. Selisih antara hurufmu dan hurufnya akan bercerita lebih banyak daripada hitunganmu sendiri. Yang kamu kira menolong mungkin baginya hanya menambah pekerjaan, dan yang kamu anggap sepele mungkin menyelamatkan sorenya.') },
       { id: 'balasan', title: 'Lihat balasannya', body:
         p('Sekarang pindah ke sisi lain layar. Untuk setiap komentar berhuruf H, baca apa yang dijawab penerimanya.') +
         chat('Tiga balasan yang sering muncul', 'Bunyinya sama-sama sopan, maknanya berlainan.',

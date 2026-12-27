@@ -20,7 +20,8 @@ export const points: Point[] = [
           { name: 'Ubah teks di web', from: 0, to: 1 },
           { name: 'Fitur kecil di aplikasi', from: 2, to: 6 },
           { name: 'Fitur yang menyentuh uang', from: 7, to: 14, note: 'uji lebih panjang' }) +
-        p('Karena jaraknya berubah-ubah, kamu tidak bisa mengandalkan pengalaman pekan lalu. Orang yang terbiasa melihat perubahan teks langsung tayang akan memakai dugaan yang sama untuk fitur pembayaran.') },
+        p('Karena jaraknya berubah-ubah, kamu tidak bisa mengandalkan pengalaman pekan lalu. Orang yang terbiasa melihat perubahan teks langsung tayang akan memakai dugaan yang sama untuk fitur pembayaran.') +
+        p('Akibatnya, tebakan yang salah pun kadang diberi hadiah. Orang mengabari pelanggan terlalu cepat, fiturnya kebetulan terbit satu jam kemudian, dan semua senang. Dari sudut pandangnya, cara itu berhasil. Ia akan mengulanginya dengan yakin sampai bertemu pekerjaan yang jaraknya dua pekan.') },
       { id: 'lapis', title: '“Dirilis” masih bisa dibelah lagi', body:
         p('Sampai di sini mungkin kamu berpikir, baiklah, pakai saja “sudah dirilis” sebagai arti resmi. Sayangnya kata itu juga berlapis, terutama untuk aplikasi ponsel.') +
         stack('Lapisan di balik “sudah rilis”', 'Dibaca dari bawah. Setiap lapisan bertumpu pada yang di bawahnya.',
@@ -32,7 +33,8 @@ export const points: Point[] = [
       { id: 'tegur', title: 'Mengapa menegur satu orang tidak cukup', body:
         p('Setelah melihat riwayatnya, godaan untuk menyalahkan satu orang biasanya reda. Semua orang memakai kata itu, dan semua memakainya menurut titik kerjanya. Menegur orang produk hanya mengubah satu mulut dari banyak mulut.',
           'Melarang kata “selesai” juga terdengar menggoda, tetapi hampir pasti gagal. Kata itu pendek, menyenangkan, dan memberi rasa lega setelah bekerja keras. Orang akan memakainya lagi besok pagi tanpa sadar.',
-          'Yang lebih mungkin berhasil adalah membuat titiknya terlihat. Kata “selesai” boleh tetap ada, asalkan pendengarnya bisa langsung tahu ia berdiri di kotak yang mana.') },
+          'Yang lebih mungkin berhasil adalah membuat titiknya terlihat. Kata “selesai” boleh tetap ada, asalkan pendengarnya bisa langsung tahu ia berdiri di kotak yang mana.') +
+        p('Cara membuatnya terlihat pun tidak perlu rumit. Satu keterangan setelah katanya sudah cukup, misalnya “selesai ditulis” atau “selesai diuji”. Tambahan satu kata itu mengubah kabar yang harus ditebak menjadi kabar yang bisa ditindaklanjuti, dan orang yang mengucapkannya tetap boleh merasa lega.') },
       { id: 'sembunyi', title: 'Berminggu-minggu tanpa ketahuan', body:
         p('Bagian yang mungkin paling mengganggu dari penelusuran ini adalah lamanya. Perbedaan itu ada sejak dulu, muncul berkali-kali, dan tidak seorang pun mengangkatnya. Penyebabnya sederhana: selama jaraknya pendek, tidak ada yang terluka.',
           'Salah pahamnya baru tampak ketika ada orang luar yang bertindak. Dalam contoh ini, mungkin seorang pemilik warung sudah menulis “terima titipan lewat aplikasi” di depan tokonya. Orang luar tidak bisa menebak titik mana yang kamu maksud, dan memang tidak wajib menebaknya.') },
@@ -59,14 +61,16 @@ export const points: Point[] = [
         p('Kamu menggulir lebih jauh ke atas dan berharap menemukan pekan yang seragam. Makin jauh kamu menggulir, makin jelas bahwa pekan seperti itu tidak ada.') },
       { id: 'rasa', title: 'Yang biasanya kamu rasakan', body:
         p('Ada dua perasaan yang datang hampir bersamaan. Yang pertama lega, sebab kejadian semalam ternyata tidak sepenuhnya salahmu. Yang kedua gelisah, sebab hal ini sudah lama terjadi dan kamu ikut di dalamnya tanpa sadar.',
-          'Kedua perasaan itu bisa mendorongmu ke arah yang kurang berguna. Rasa lega mengajakmu menutup pencarian dan melupakannya. Rasa gelisah mengajakmu mengumpulkan bukti sebanyak mungkin, seolah akan ada persidangan. Tahan keduanya sebentar. Yang kamu pegang sekarang adalah bahan pengamatan.') },
+          'Kedua perasaan itu bisa mendorongmu ke arah yang kurang berguna. Rasa lega mengajakmu menutup pencarian dan melupakannya. Rasa gelisah mengajakmu mengumpulkan bukti sebanyak mungkin, seolah akan ada persidangan. Tahan keduanya sebentar. Yang kamu pegang sekarang adalah bahan pengamatan.') +
+        p('Pengamatan punya nada yang berbeda dari pembuktian. Orang yang membuktikan sudah tahu ke mana ia pergi, sehingga pesan yang tidak cocok ia lewati. Orang yang mengamati justru berhenti di pesan yang tidak cocok, karena di sanalah biasanya ada hal yang belum ia ketahui.') },
       { id: 'cara', title: 'Sepuluh menit yang cukup', body:
         story('Dari kolom pencarian ke satu catatan', 'Batasi waktunya. Penelusuran seperti ini mudah melebar.',
           { at: 'Menit 0–2', title: 'Ambil sepuluh pesan', text: 'Yang terbaru saja, tanpa memilih yang menarik.' },
           { at: 'Menit 2–6', title: 'Lihat pesan sesudahnya', text: 'Apa yang terjadi setelah kata itu ditulis?' },
           { at: 'Menit 6–8', title: 'Tandai titiknya', text: 'Ditulis, diuji, atau dipakai orang.', tag: 'pola mulai tampak', mood: 'up' },
           { at: 'Menit 8–10', title: 'Tulis satu kalimat', text: '“Dari sepuluh pesan, artinya tiga macam.”', mood: 'up' }) +
-        p('Langkah kedua paling penting. Arti sebuah kata tidak terlihat dari pesannya. Ia terlihat dari kejadian setelahnya, misalnya penguji yang baru mulai bertanya atau kader yang mengirim foto.') },
+        p('Langkah kedua paling penting. Arti sebuah kata tidak terlihat dari pesannya. Ia terlihat dari kejadian setelahnya, misalnya penguji yang baru mulai bertanya atau kader yang mengirim foto.') +
+        p('Kalau sebuah pesan tidak punya kelanjutan sama sekali, beri tanda tanya dan lanjutkan. Jangan menelusurinya sampai ke riwayat kode. Kamu sedang mencari pola kasar, dan pola itu tetap terlihat walaupun satu dua barisnya kosong.') },
       { id: 'jebakan', title: 'Godaan yang muncul saat menggulir', body:
         ul('Mencatat nama. Begitu ada kolom nama, catatanmu berubah menjadi daftar tersangka dan tidak bisa lagi dibagikan.',
           'Memilih contoh yang paling parah. Sepuluh pesan berurutan lebih jujur daripada tiga pesan yang dramatis.',
@@ -76,7 +80,8 @@ export const points: Point[] = [
       { id: 'bagikan', title: 'Membawanya ke orang lain', body:
         p('Setelah punya satu kalimat, kamu bisa menyimpannya atau menyampaikannya. Kalau memilih menyampaikan, awali dengan pesanmu sendiri. “Aku menulis selesai tiga kali bulan ini, dan ketiganya baru kode yang digabungkan. Kalian membacanya sebagai apa?”',
           'Dengan memakai contoh milikmu, kamu menanggung sedikit rasa malunya lebih dulu. Orang lain biasanya menyusul dengan contoh mereka sendiri, dan suasananya lebih mirip penemuan bersama.',
-          'Pilih saat yang tenang. Membawa temuan ini tepat setelah insiden akan terdengar seperti mencari kambing hitam. Sehari kemudian, orang sudah bisa tertawa sedikit.') },
+          'Pilih saat yang tenang. Membawa temuan ini tepat setelah insiden akan terdengar seperti mencari kambing hitam. Sehari kemudian, orang sudah bisa tertawa sedikit.') +
+        p('Siapkan juga diri untuk tanggapan yang datar. Mungkin ada yang berkata, “Ya memang begitu dari dulu.” Tidak apa-apa. Kamu tidak perlu memenangkan persetujuan hari itu. Simpan kalimatmu, dan ketika kata itu menimbulkan kebingungan lagi, orang akan ingat bahwa kamu pernah menunjukkannya dengan cara yang tidak menyudutkan siapa pun.') },
       { id: 'kosong', title: 'Kalau ternyata artinya memang seragam', body:
         p('Bisa jadi sepuluh pesan itu menunjukkan satu arti yang sama, dan kejadian semalam memang pengecualian. Itu juga hasil yang berguna. Kamu tinggal bertanya apa yang berbeda kemarin: orang baru, pekerjaan yang lebih panjang dari biasanya, atau kabar yang diteruskan keluar.',
           'Apa pun hasilnya, tutup jendela pencarian setelah sepuluh menit. Kamu masuk dengan rasa penasaran dan keluar dengan satu kalimat. Untuk pagi yang dimulai dengan sisa kesal semalam, itu perolehan yang bagus.') },
@@ -105,7 +110,8 @@ export const points: Point[] = [
       { id: 'bukti', title: 'Mengapa “belum pernah” adalah bukti lemah', body:
         p('Kalau sebuah jembatan hanya pernah dilewati sepeda, kamu belum tahu apakah ia kuat untuk truk. Seribu sepeda yang lewat dengan selamat tidak menjawab pertanyaan itu. Mereka hanya mengulang ujian yang sama.',
           'Begitu pula dengan kesepakatan tim. Pertanyaan yang tepat tentang kebiasaan lama adalah: pernahkah ia diuji oleh keadaan yang akan memperlihatkan perbedaannya? Pernahkah ada jarak panjang, orang baru, atau kabar yang keluar? Kalau belum, catatan bersih kalian lebih banyak bercerita tentang keadaan daripada tentang kesepahaman.',
-          'Ini tidak membuat pengalaman menjadi tak berguna. Tim yang sudah melewati rilis yang tertunda, pergantian anggota, dan pelanggan yang marah punya bukti yang jauh lebih kuat. Ujiannya beragam, dan mereka tetap saling mengerti.') },
+          'Ini tidak membuat pengalaman menjadi tak berguna. Tim yang sudah melewati rilis yang tertunda, pergantian anggota, dan pelanggan yang marah punya bukti yang jauh lebih kuat. Ujiannya beragam, dan mereka tetap saling mengerti.') +
+        p('Jadi ketika seseorang mengusulkan untuk memperjelas sebuah istilah dan dijawab “kita tidak pernah bermasalah”, tanyakan dengan ramah: keadaan sulit apa yang sudah pernah dilewati istilah itu? Kalau ada jawabannya, bagus, kalian punya alasan untuk tenang. Kalau semua orang terdiam, usulan tadi layak didengar.') },
       { id: 'pemicu', title: 'Perubahan yang mematikan keberuntungan', body:
         p('Karena yang berubah adalah keadaan, kamu bisa menebak kapan perbedaan lama akan muncul. Waspadalah ketika salah satu dari ini terjadi.') +
         table(['Yang berubah', 'Kelonggaran yang hilang'],
@@ -119,7 +125,8 @@ export const points: Point[] = [
         ol('Bagaimana kalau jarak antartahapnya dua pekan? Apakah kabarmu masih benar selama itu?',
           'Bagaimana kalau yang membaca adalah orang yang baru masuk kemarin?',
           'Bagaimana kalau kabar ini disalin langsung ke pelanggan, tanpa penjelasanmu?') +
-        p('Kalau jawabannya mulai goyah di salah satu pertanyaan, kamu sudah menemukan titik lemahnya di kertas, tempat yang paling murah untuk menemukannya.') },
+        p('Kalau jawabannya mulai goyah di salah satu pertanyaan, kamu sudah menemukan titik lemahnya di kertas, tempat yang paling murah untuk menemukannya.') +
+        p('Untuk janji habis asar tadi, ujiannya cukup satu: “Bagaimana kalau kita harus naik kereta jam lima?” Seketika keduanya akan menyebut angka, dan selisih setengah jam yang bertahun-tahun bersembunyi muncul tanpa ada yang tertinggal di peron.') },
       { id: 'batas', title: 'Tidak semua retak perlu ditambal', body:
         p('Kehati-hatian ini juga punya batas. Setiap tim menyimpan puluhan perbedaan kecil yang tidak akan pernah bertemu keadaan yang mengujinya. Orang yang menyebut “pagi” untuk pukul sepuluh dan orang yang menyebutnya untuk pukul tujuh bisa hidup damai kalau tidak pernah janjian pagi.',
           'Membongkar semuanya akan menghabiskan tenaga dan membuat orang malas berbicara. Pilih perbedaan yang berada di jalur perubahan yang sudah kelihatan. Kalau bulan depan ada orang baru atau pelanggan baru, periksalah kata-kata yang akan mereka dengar pada pekan pertama. Sisanya boleh tetap ditolong keberuntungan.') },
@@ -141,7 +148,8 @@ export const points: Point[] = [
           `${b('Pembaruan otomatis yang dimatikan atau ditunda.')} Ada yang menunggu Wi-Fi, ada yang baterainya sedang rendah, ada yang memang memilih memperbarui sendiri.`,
           `${b('Memori penuh.')} Ponsel yang sesak sering gagal memasang pembaruan, dan pemiliknya menunda sampai sempat menghapus foto.`,
           `${b('Sistem operasi lama.')} Kalau versi barumu menaikkan syarat minimum, sebagian ponsel tidak akan pernah menerimanya.`) +
-        p('Jadi selalu ada masa ketika beberapa versi dipakai bersamaan. Lamanya bergantung pada penggunamu, dan bagi sebagian kecil orang masa itu bisa berbulan-bulan.') },
+        p('Jadi selalu ada masa ketika beberapa versi dipakai bersamaan. Lamanya bergantung pada penggunamu, dan bagi sebagian kecil orang masa itu bisa berbulan-bulan.') +
+        p('Tidak ada yang aneh atau salah dengan orang-orang ini. Memperbarui aplikasi memakan kuota, waktu, dan memori, sementara aplikasi lamanya masih berjalan. Dari sisi mereka, menunda adalah keputusan yang masuk akal.') },
       { id: 'layar', title: 'Tiga orang, satu pengumuman', body:
         p('Misalkan aplikasi arisan warga mengumumkan fitur bukti setoran. Pengumumannya sampai ke semua orang pada jam yang sama. Yang terlihat di layar tidak sama.') +
         screens('Setelah membaca “bukti setoran sudah ada!”', 'Ketiganya membuka aplikasi pada menit yang sama.',
@@ -152,7 +160,8 @@ export const points: Point[] = [
       { id: 'biaya', title: 'Kerusakan yang lebih serius', body:
         p('Pertanyaan yang membingungkan masih ringan. Yang lebih berat terjadi ketika server ikut berubah dengan anggapan semua orang sudah pindah. Misalnya kolom “nama” dipecah menjadi dua di jawaban server, lalu kolom lamanya dihapus hari itu juga. Aplikasi versi lama masih mencari kolom “nama”, tidak menemukannya, dan layarnya kosong atau aplikasinya tertutup.',
           'Pengguna yang belum memperbarui tidak melakukan kesalahan apa pun. Aplikasi yang kemarin berjalan baik di tangannya hari ini berhenti karena perubahan di tempat yang tidak ia lihat.') +
-        p('Aturan aman yang umum dipakai: tambahkan yang baru dulu, biarkan yang lama tetap hidup, dan cabut yang lama setelah data pemakaian menunjukkan versi lama sudah jarang.') },
+        p('Aturan aman yang umum dipakai: tambahkan yang baru dulu, biarkan yang lama tetap hidup, dan cabut yang lama setelah data pemakaian menunjukkan versi lama sudah jarang.') +
+        p('Karena itu periksa juga apa yang dilihat pengguna lama ketika sesuatu berubah. Aplikasi yang menerima jawaban tak terduga sebaiknya menampilkan pesan yang bisa dimengerti dan tidak langsung tertutup. Persiapan seperti ini harus ditulis jauh sebelum dibutuhkan, sebab versi yang sudah terpasang di ponsel orang tidak bisa kamu ubah dari meja kerjamu.') },
       { id: 'ganti', title: 'Kebiasaan yang menggantikan mitos', body:
         ol(`${b('Sebutkan syaratnya di pengumuman.')} “Bukti setoran tersedia mulai versi 3.2. Kalau menunya belum tampak, perbarui aplikasinya dulu.”`,
           `${b('Jaga versi lama.')} Uji aplikasi versi sebelumnya dengan server yang baru sebelum server itu dipasang.`,
@@ -174,7 +183,8 @@ export const points: Point[] = [
     sections: [
       { id: 'siap', title: 'Persiapan: pilih kata dan ruangnya', body:
         p('Contoh kita memakai tim yang mengurus aplikasi kasir untuk toko kelontong. Kata yang diperiksa “selesai”, beserta saudaranya: “done”, “beres”, dan “kelar”. Ruangnya satu grup kerja yang diikuti seluruh tim.',
-          'Beri tahu tim bahwa kamu akan melakukannya. “Aku mau lihat kita memakai kata selesai untuk apa saja, sepuluh pesan terakhir.” Pemberitahuan singkat ini menghindarkanmu dari kesan sedang mengawasi, dan sering kali membuat orang lain penasaran dengan hasilnya.') },
+          'Beri tahu tim bahwa kamu akan melakukannya. “Aku mau lihat kita memakai kata selesai untuk apa saja, sepuluh pesan terakhir.” Pemberitahuan singkat ini menghindarkanmu dari kesan sedang mengawasi, dan sering kali membuat orang lain penasaran dengan hasilnya.') +
+        p('Tentukan juga batasnya sejak awal: sepuluh pesan, sepuluh menit. Batas itu menjaga latihan ini tetap ringan. Begitu kamu tergoda menelusuri tiga bulan ke belakang, pekerjaannya berubah menjadi penelitian dan kemungkinan besar tidak pernah sampai ke rapat.') },
       { id: 'ambil', title: 'Langkah 1 dan 2: cari, lalu ambil berurutan', body:
         p('Ketik katanya di pencarian dan ambil sepuluh pesan terakhir yang melaporkan pekerjaan. Lewati yang tidak melaporkan apa-apa, seperti “selesai makan aku telepon”. Selain itu jangan memilih. Kalau kamu melompati pesan yang membosankan, hasilnya akan condong ke arah yang kamu inginkan.',
           'Salin ke tabel dengan tiga kolom kosong. Tidak perlu mencantumkan siapa yang menulis. Kalau kamu butuh menemukan pesannya lagi, cukup catat tanggalnya.') },
@@ -186,7 +196,8 @@ export const points: Point[] = [
           ['“Cetak ulang done”', 'Toko mengirim foto struk', 'Dipakai'],
           ['“Laporan harian kelar”', 'Kodenya masih direvisi esoknya', 'Belum ditulis tuntas'],
           ['“Tombol retur selesai”', 'Tidak ada kabar lanjutan', 'Tidak diketahui']) +
-        p('Dua baris terakhir layak disimpan. “Belum ditulis tuntas” berarti ada arti keempat yang tidak kamu duga. “Tidak diketahui” memperlihatkan pekerjaan yang laporannya berhenti di tengah jalan. Jangan memaksakannya masuk ke salah satu titik.') },
+        p('Dua baris terakhir layak disimpan. “Belum ditulis tuntas” berarti ada arti keempat yang tidak kamu duga. “Tidak diketahui” memperlihatkan pekerjaan yang laporannya berhenti di tengah jalan. Jangan memaksakannya masuk ke salah satu titik.') +
+        p('Kalau kamu ragu antara dua keadaan, pilih yang lebih awal. Pesan “stok minus beres” misalnya, mungkin sudah dipasang di satu toko percobaan. Selama toko lain belum bisa memakainya, tandai sebagai “diuji”. Patokan yang sama untuk semua baris lebih penting daripada ketepatan pada satu baris.') },
       { id: 'hitung', title: 'Langkah 4: hitung dan baca hasilnya', body:
         p('Setelah sepuluh baris terisi, jumlahkan. Dalam contoh ini hasilnya: empat ditulis, dua diuji, dua dipakai, satu belum tuntas, satu tidak diketahui. Angka-angka itu milik contoh, jadi jangan dijadikan patokan. Yang kamu cari adalah berapa macam arti yang muncul.') +
         vs('Membaca hasil hitungan', 'Kalau hasilnya', 'Kemungkinan artinya',
@@ -198,7 +209,8 @@ export const points: Point[] = [
       { id: 'bawa', title: 'Langkah 5: bawa polanya ke rapat', body:
         p('Tunjukkan tabelnya tanpa kolom nama. Buka dengan temuan, lalu ajukan pertanyaan yang bisa dijawab bersama.') +
         p('“Dari sepuluh pesan terakhir, kata selesai kita pakai untuk empat keadaan. Yang mana yang kalian bayangkan kalau aku menulisnya besok?”') +
-        p('Kalau ada yang mengenali pesannya sendiri dan mulai menjelaskan, sambut dengan ringan dan kembalikan ke pola. Tujuan rapat ini adalah satu keputusan kecil, misalnya: mulai sekarang kabar ke toko menunggu keadaan “dipakai”. Penyusunan istilah yang lebih lengkap bisa menyusul di waktu lain.') },
+        p('Kalau ada yang mengenali pesannya sendiri dan mulai menjelaskan, sambut dengan ringan dan kembalikan ke pola. Tujuan rapat ini adalah satu keputusan kecil, misalnya: mulai sekarang kabar ke toko menunggu keadaan “dipakai”. Penyusunan istilah yang lebih lengkap bisa menyusul di waktu lain.') +
+        p('Siapkan satu contoh akibat supaya orang melihat gunanya. “Kalau pemilik toko membaca pesan struk diskon ini, ia akan menjanjikan diskon hari itu juga.” Kalimat semacam ini membuat tabel yang tadinya terasa seperti soal bahasa berubah menjadi soal pelanggan, dan pembahasannya biasanya langsung mengerucut.') },
       { id: 'cek', title: 'Daftar periksa dan pengulangannya', body:
         checks('Sebelum hasilnya dibagikan',
           'Pesannya berurutan dan tidak kupilih-pilih.',
@@ -224,12 +236,14 @@ export const points: Point[] = [
           ['Sudah diuji', 'Aku berani mempertanggungjawabkannya'],
           ['Sudah dirilis', 'Sudah lepas dari tanganku'],
           ['Sudah dipakai', 'Ada orang yang hidupnya berubah sedikit']) +
-        p('Pekerjaanmu mungkin tidak berupa kode, dan garisnya tetap ada. Untuk laporan keuangan: dihitung, diperiksa, dikirim, dipakai mengambil keputusan. Untuk undangan acara: dirancang, disetujui, dicetak, diterima tamu.') },
+        p('Pekerjaanmu mungkin tidak berupa kode, dan garisnya tetap ada. Untuk laporan keuangan: dihitung, diperiksa, dikirim, dipakai mengambil keputusan. Untuk undangan acara: dirancang, disetujui, dicetak, diterima tamu.') +
+        p('Kalau tandamu berpindah-pindah dari satu pekerjaan ke pekerjaan lain, catat juga itu. Mungkin kamu memakai titik awal untuk tugas yang membosankan dan titik akhir untuk tugas yang kamu banggakan. Orang yang menerima kabarmu tidak bisa melihat perbedaannya, karena yang sampai ke mereka hanya kata yang sama.') },
       { id: 'sebab', title: 'Apa yang menaruhmu di titik itu?', body:
         p('Titik pilihan orang jarang acak. Tiga pertanyaan ini biasanya memperlihatkan asalnya.') +
         ul(`${b('Kapan kamu mulai merasa lega?')} Banyak orang mengucapkan “selesai” pada saat lega, dan rasa lega datang ketika bagian tersulit lewat. Kalau bagian tersulitmu menulis, kamu akan mengucapkannya lebih awal daripada orang yang bagian tersulitnya menghadapi pelanggan.`,
           `${b('Apa yang dihitung atasanmu?')} Kalau laporan pekanan menghitung kartu yang dipindah, kamu akan memindahkannya secepat mungkin. Ukuran seperti itu membentuk bahasa tanpa pernah diumumkan.`,
-          `${b('Siapa yang mendatangimu kalau ada masalah?')} Orang yang ditelepon pelanggan malam-malam cenderung menunda kata itu sampai benar-benar aman.`) },
+          `${b('Siapa yang mendatangimu kalau ada masalah?')} Orang yang ditelepon pelanggan malam-malam cenderung menunda kata itu sampai benar-benar aman.`) +
+        p('Tidak ada jawaban yang perlu dipermalukan di sini. Kalau ukurannya memang jumlah kartu, wajar orang menyesuaikan diri. Mengetahui sebabnya hanya menolongmu memilih: mengubah kebiasaan sendiri, atau mengusulkan ukuran yang lebih cocok kepada orang yang menetapkannya.') },
       { id: 'tebak', title: 'Tebak dulu, baru tanyakan', body:
         p('Sekarang pilih dua orang: rekan yang duduk paling dekat dan atasan atau pemberi tugasmu. Tulis tebakanmu tentang titik mereka. Sesudah itu tanyakan langsung, dengan kalimat yang ringan.') +
         chat('Pertanyaan yang ringan', 'Minta contoh terakhir, supaya jawabannya tidak berupa teori.',
@@ -243,7 +257,8 @@ export const points: Point[] = [
           ['Ia lebih jauh satu titik', 'Tambahkan satu keterangan saat melapor'],
           ['Ia lebih jauh dua titik atau lebih', 'Ia mungkin sudah pernah berjanji terlalu cepat'],
           ['Ia lebih awal darimu', 'Kamu mungkin melapor terlambat baginya']) +
-        p('Baris terakhir sering mengejutkan orang yang merasa paling hati-hati. Menunda kata “selesai” sampai semuanya sempurna terdengar bertanggung jawab. Bagi penguji yang menunggu giliran, penundaan itu berarti dua hari menganggur tanpa tahu bahwa ia sebenarnya sudah boleh mulai.') },
+        p('Baris terakhir sering mengejutkan orang yang merasa paling hati-hati. Menunda kata “selesai” sampai semuanya sempurna terdengar bertanggung jawab. Bagi penguji yang menunggu giliran, penundaan itu berarti dua hari menganggur tanpa tahu bahwa ia sebenarnya sudah boleh mulai.') +
+        p('Kalau rekan dan atasanmu ternyata menyebut titik yang berbeda satu sama lain, kamu berada di posisi penerjemah. Satu laporan yang sama akan dibaca dua cara. Untuk sementara, sebutkan kedua titiknya sekaligus: “Sudah kutulis, dan orang tua murid baru bisa membukanya hari Senin.”') },
       { id: 'adil', title: 'Tidak ada titik yang paling benar', body:
         p('Mudah sekali menyimpulkan bahwa titik terakhir adalah yang paling dewasa, sebab di sanalah pekerjaan akhirnya berguna. Untuk menilai hasil, memang begitu. Untuk mengatur kerja sehari-hari, titik-titik sebelumnya sama pentingnya karena setiap titik adalah tanda mulai bagi seseorang.',
           'Orang yang menulis “selesai” di titik pertama tidak perlu merasa ceroboh. Ia hanya perlu menyebut titiknya. Kabar “sudah kutulis, silakan diuji” sangat berguna. Kabar “selesai” dari titik yang sama membuat orang menebak.') },
