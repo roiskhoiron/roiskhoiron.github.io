@@ -73,7 +73,8 @@ export const points: Point[] = [
           'Memuat ulang selesai terlalu cepat, atau berputar lama lalu diam tanpa pesan apa pun.',
           'Grafiknya berhenti di satu titik, atau berubah menjadi garis lurus sempurna.',
           'Jam pembaruan terakhir tidak ditampilkan, atau baru ketemu setelah dicari.') +
-        p('Satu ciri saja sudah cukup untuk menganggap layar tidak bisa dipercaya sementara waktu. Kamu bisa meminta maaf kepada aplikasi nanti kalau ternyata ia benar.') },
+        p('Satu ciri saja sudah cukup untuk menganggap layar tidak bisa dipercaya sementara waktu. Kamu bisa meminta maaf kepada aplikasi nanti kalau ternyata ia benar.') +
+        p('Tanyakan juga kepada pelapor apakah angkanya pernah bergerak sejak pagi. Orang yang bekerja di dekat layar sering sudah memperhatikannya.') },
       { id: 'sepuluh', title: 'Isi sepuluh menit pertama', body:
         story('Amankan, lalu telusuri', 'Pembagian menitnya contoh. Urutannya jangan ditukar.',
           { at: 'Menit 0–2', title: 'Minta pengukuran kedua', text: 'Termometer biasa, dibaca langsung. Alat ini tidak melewati servermu.' },
@@ -121,7 +122,8 @@ export const points: Point[] = [
         p('Jangan menebak angka itu sendirian. Tanyakan kepada pemakainya, “Kalau angka ini terlambat setengah jam, apa yang bisa salah?” Jawaban mereka sering mengejutkan. Penumpang mungkin memaafkan jadwal yang meleset semenit, sedangkan penjaga toko tidak akan memaafkan stok yang salah satu barang pun saat pembelinya sudah berdiri di depan kasir.') },
       { id: 'lain', title: 'Prinsip yang sama di dapur', body:
         p('Dapur restoran yang tertib menempelkan label tanggal pada setiap wadah. Sup kemarin dan sup tadi pagi bisa terlihat identik. Tanpa label, juru masak harus mencium, menebak, atau bertanya kepada orang yang sedang libur.',
-          'Label itu tidak membuat supnya lebih segar. Ia hanya membuat umur terlihat, sehingga keputusan membuang atau memakai bisa diambil siapa saja. Aplikasi yang menampilkan umur data bekerja dengan cara yang sama: datanya tetap lama, tetapi orang bisa memutuskan dengan benar.') },
+          'Label itu tidak membuat supnya lebih segar. Ia hanya membuat umur terlihat, sehingga keputusan membuang atau memakai bisa diambil siapa saja. Aplikasi yang menampilkan umur data bekerja dengan cara yang sama: datanya tetap lama, tetapi orang bisa memutuskan dengan benar.') +
+        p('Label itu juga membuat orang baru bisa bekerja sejak hari pertama.') },
       { id: 'jebakan', title: 'Jebakan saat menerapkannya', body:
         ul(b('Mencatat waktu yang salah.') + ' “Diperbarui 1 menit lalu” sering berarti layar dimuat semenit lalu, padahal datanya diukur kemarin. Tampilkan waktu pengukuran di sumbernya.',
           b('Memercayai jam HP.') + ' Jam HP bisa meleset. Untuk menghitung umur, lebih aman jika server ikut mengirim waktu sekarang menurut dirinya.',
@@ -202,7 +204,9 @@ export const points: Point[] = [
           ['“Empat puluh dua, eh, ini ada tulisan kecil.”', 'Tanda ada, tetapi kalah menonjol', 'Perbesar, pindahkan, beri warna'],
           ['“Terakhir dicek sepuluh menit lalu, jadi belum tentu.”', 'Layarmu jujur', 'Biarkan, uji layar lain'],
           ['“Kosong, tulisannya tidak ada jaringan.”', 'Aman, tetapi mungkin kurang menolong', 'Pertimbangkan data terakhir beserta umurnya']) +
-        p('Jangan membela rancanganmu saat ia salah menjawab. Keinginan untuk berkata “itu lho, ada tulisannya di bawah” adalah hasil pengujiannya. Pemakai sungguhan tidak ditemani oleh kamu.') },
+        p('Jangan membela rancanganmu saat ia salah menjawab. Keinginan untuk berkata “itu lho, ada tulisannya di bawah” adalah hasil pengujiannya. Pemakai sungguhan tidak ditemani oleh kamu.') +
+        p('Tulis juga berapa detik ia butuh untuk menjawab.',
+          'Jawaban benar yang datang setelah lama mencari tetap menunjukkan tanda yang kurang terlihat.') },
       { id: 'perbaiki', title: 'Perbaiki dengan perubahan terkecil', body:
         p('Kamu belum perlu merancang ulang halaman. Tiga keadaan sudah cukup:') +
         screens('Saldo yang mengaku umurnya', 'Waktu dan angka di sini contoh.',
@@ -249,7 +253,8 @@ export const points: Point[] = [
           'Siapa yang masih memakainya, dan untuk urusan apa?',
           'Kalau ia berhenti bekerja, apa yang akan terlihat di layar?',
           'Apakah kamu masih bisa membangun dan merilisnya hari ini?',
-          'Kalau kamu cuti panjang, siapa yang akan menerima laporannya?') },
+          'Kalau kamu cuti panjang, siapa yang akan menerima laporannya?') +
+        p('Tulis jawabannya dalam satu kalimat per nomor, lalu beri tanda pada kalimat yang kamu tulis dengan ragu.') },
       { id: 'arti', title: 'Apa kata jawabanmu', body:
         table(['Kalau jawabanmu...', 'Itu menunjukkan'],
           ['“Aku lupa kapan terakhir membukanya”', 'Kesehatannya selama ini hanya dugaan. Kabar baiknya, membukanya cuma butuh beberapa menit.'],

@@ -338,7 +338,7 @@ export const entries: PointEntry[] = [
   "slug": "w33-22-takuti-saja-biar-disetujui",
   "title": "Kalau Atasan Ditakut-takuti, Apa Pasti Disetujui?",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Risiko",
@@ -563,7 +563,7 @@ export const entries: PointEntry[] = [
   "slug": "w33-38-ringkasan-utang-teknis",
   "title": "Selembar Bekal Sebelum Membicarakan Utang Teknis",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Ringkasan",

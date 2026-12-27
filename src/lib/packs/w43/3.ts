@@ -33,13 +33,15 @@ export const points: Point[] = [
           ['“Nanti ditangani.”', '“Kalau terjadi, kasir sebaiknya berbuat apa?”'],
           ['“Itu edge case.”', '“Ini terjadi kalau sisanya tinggal satu atau dua.”']) +
         p('Kolom kanan membuatmu terlihat lebih rentan selama beberapa detik. Sesudahnya, orang-orang yang paling mengenal masalahnya mulai bicara.',
-          'Kalimat “aku belum tahu” juga punya bentuk yang bertanggung jawab. Sertakan kapan kamu akan tahu dan dari mana: “Besok kulihat catatan penjualan dua akhir pekan terakhir, lalu kukabari.” Orang menerima ketidaktahuan yang punya jadwal.') },
+          'Kalimat “aku belum tahu” juga punya bentuk yang bertanggung jawab. Sertakan kapan kamu akan tahu dan dari mana: “Besok kulihat catatan penjualan dua akhir pekan terakhir, lalu kukabari.” Orang menerima ketidaktahuan yang punya jadwal.') +
+        p('Kalau kejadiannya menyangkut uang atau pelanggan, jangan berhenti pada janji mencari tahu. Sepakati juga langkah sementara: selama angkanya belum ada, kasir bertanya ke dapur kalau sisa ayam tinggal sedikit. Ketidaktahuanmu jadi tidak membebani orang lain sambil menunggu.') },
       { id: 'sengaja', title: 'Bedakan kebiasaan dari kesengajaan', body:
         p('Sebagian besar dari kita memakai istilah karena terbiasa. Tidak ada niat buruk. Tetapi ada baiknya mengenali saat-saat ketika istilah mulai dipakai sebagai perisai:') +
         ol('Kamu merasa sedikit tidak siap, dan istilahmu justru bertambah padat.',
           'Seseorang bertanya “maksudnya?”, lalu kamu menjawab dengan istilah lain.',
           'Kamu berharap rapat selesai sebelum topik tertentu dibuka.') +
-        p('Kalau salah satunya terjadi, berhentilah di situ. Rasa tidak siap itu informasi yang berguna. Ia menunjukkan bagian mana yang harus dibuka lebih dulu, sebaiknya olehmu sendiri.') },
+        p('Kalau salah satunya terjadi, berhentilah di situ. Rasa tidak siap itu informasi yang berguna. Ia menunjukkan bagian mana yang harus dibuka lebih dulu, sebaiknya olehmu sendiri.') +
+        p('Kamu juga bisa meminta bantuan rekan. Sebelum pertemuan penting, minta ia mendengarkan dan mengangkat tangan setiap kali kamu memakai kata yang tidak kamu sertai kejadian. Lakukan bergantian. Yang diawasi menjadi lebih sadar, dan yang mengawasi biasanya menemukan kebiasaannya sendiri di mulut orang lain.') },
       { id: 'batas', title: 'Istilah tidak perlu dimusuhi', body:
         p('Kata seperti “race condition” ada karena menghemat waktu orang yang sama-sama mengerti. Di ulasan kode, kata itu malah mengundang pertanyaan yang lebih tajam: di baris mana, dikunci dengan apa, diuji bagaimana?',
           'Jadi yang menentukan adalah apa yang terjadi setelah kata itu diucapkan. Kalau ia memancing pertanyaan, istilahnya bekerja. Kalau ia membuat ruangan diam padahal ada keputusan yang harus diambil, ia sedang menutup pintu.',
@@ -63,7 +65,8 @@ export const points: Point[] = [
         p('Suaranya pelan karena ia mengira dialah yang ketinggalan. Padahal ia baru saja menemukan keadaan yang tidak ada di rancanganmu.') },
       { id: 'arti', title: 'Yang sebenarnya sedang terjadi', body:
         p('Ada dua kabar dalam bisikan itu. Yang pertama menyenangkan: seseorang peduli, memikirkannya, dan cukup percaya untuk mendatangimu. Yang kedua agak pahit: ruangan tadi tidak terasa aman untuk bertanya.',
-          'Orang yang berbisik jarang sendirian. Beberapa orang lain kemungkinan pulang dengan pertanyaan yang sama dan memutuskan untuk tidak mengejarmu. Kamu hanya bertemu yang paling berani.') },
+          'Orang yang berbisik jarang sendirian. Beberapa orang lain kemungkinan pulang dengan pertanyaan yang sama dan memutuskan untuk tidak mengejarmu. Kamu hanya bertemu yang paling berani.') +
+        p('Bisikan itu juga menunjukkan bahwa penjelasanmu sebagian berhasil. Ketua RT tadi sudah menangkap gambaran besarnya, lalu mengujinya dengan keadaan warganya. Orang yang sama sekali tidak mengikuti tidak akan menunggu di teras. Jadi terimalah pertanyaannya sebagai kelanjutan rapat, di tempat yang lebih nyaman bagi penanya.') },
       { id: 'tanda', title: 'Tanda bahwa kamu hampir merusaknya', body:
         ul('Kamu menjawab sambil terus berjalan ke arah parkiran.',
           'Kamu berkata “tadi sudah kujelaskan di slide lima”.',
@@ -82,11 +85,13 @@ export const points: Point[] = [
       { id: 'grup', title: 'Bawa jawabannya ke ruangan', body:
         p('Pertanyaan bisikan yang dijawab secara bisikan hanya menolong satu orang. Setelah jawabannya ada, kirim kepada semua yang hadir, dengan bahasa penanya:') +
         quote('“Ada pertanyaan bagus setelah rapat tadi: bagaimana kalau warga pindah ke desa yang belum memakai aplikasi? Untuk sekarang, namanya tetap di daftar lama dengan tanda ‘pindah’, dan petugas menghubungi desa tujuan lewat telepon. Kalau ada keadaan lain yang belum terpikir, balas di sini atau kirim langsung kepadaku.”') +
-        p('Pesan itu mengerjakan dua hal. Orang yang ikut bingung mendapat jawaban, dan semua orang melihat bahwa bertanya disambut baik. Pada rapat berikutnya, bisikan itu punya peluang berubah menjadi suara biasa.') },
+        p('Pesan itu mengerjakan dua hal. Orang yang ikut bingung mendapat jawaban, dan semua orang melihat bahwa bertanya disambut baik. Pada rapat berikutnya, bisikan itu punya peluang berubah menjadi suara biasa.') +
+        p('Setelah itu, tepati harinya. Kalau sampai Kamis kamu belum menemukan jawabannya, tetap kirim kabar: “Belum selesai, masih menunggu keterangan dari kecamatan, kukabari lagi Senin.” Kabar yang kosong pun menjaga pintunya tetap terbuka.') },
       { id: 'cegah', title: 'Supaya tidak selalu menunggu di teras', body:
         p('Kamu bisa menyediakan “dekat pintu” sejak awal. Sampaikan bahwa kamu akan tinggal sepuluh menit setelah rapat untuk siapa pun yang mau bertanya. Untuk pertemuan daring, tawarkan kirim pesan pribadi.',
           'Ada kalanya bisikan berisi hal yang memang tidak untuk umum, misalnya masalah keluarga atau keluhan tentang rekan. Dengarkan, dan biarkan ia tetap di sana.',
-          'Selain itu, perlakukan setiap orang yang mendekat sebagai peninjau rancangan yang datang dengan sukarela. Ia sudah menunggu sampai ruangan kosong demi memberitahumu sesuatu. Sepatumu bisa menunggu sebentar.') },
+          'Selain itu, perlakukan setiap orang yang mendekat sebagai peninjau rancangan yang datang dengan sukarela. Ia sudah menunggu sampai ruangan kosong demi memberitahumu sesuatu. Sepatumu bisa menunggu sebentar.') +
+        p('Kamu juga bisa menghubungi satu atau dua orang sebelum rapat dimulai dan bertanya apa yang mereka khawatirkan. Bawa kekhawatiran itu ke ruangan sebagai topik, tanpa menyebut asalnya. Ketika hal yang sulit sudah diucapkan olehmu lebih dulu, orang lain tidak perlu menjadi yang pertama.') },
     ],
   },
   {
@@ -111,7 +116,8 @@ export const points: Point[] = [
         p('Ambil “timeout pembayaran” pada aplikasi tiket konser. Ceritakan tanpa memakai kata itu:') +
         quote('“Pembeli menekan bayar. Aplikasi bertanya ke bank dan menunggu. Setelah tiga puluh detik tidak ada jawaban, aplikasi menampilkan pesan gagal. Lalu uang pembelinya...”') +
         p('Di situlah kalimatnya macet. Apakah uangnya terpotong atau tidak? Jawaban yang benar: belum tentu. Tidak adanya jawaban dari bank hanya berarti kamu tidak tahu, sebab pembayarannya bisa saja berhasil sesudah aplikasimu berhenti menunggu.',
-          'Kalau sebelumnya kamu yakin bahwa timeout sama dengan gagal, kamu baru saja menemukan celah yang bisa membuat orang membayar dua kali. Penemuan itu gratis, karena terjadi di mejamu sendiri.') },
+          'Kalau sebelumnya kamu yakin bahwa timeout sama dengan gagal, kamu baru saja menemukan celah yang bisa membuat orang membayar dua kali. Penemuan itu gratis, karena terjadi di mejamu sendiri.') +
+        p('Celah itu juga menunjukkan pekerjaan berikutnya. Aplikasi perlu menanyakan status pembayaran ke bank sebelum menyuruh pembeli mencoba lagi, dan layarnya sebaiknya menulis “sedang diperiksa”. Kata “gagal” terlalu cepat. Satu cerita yang macet di mejamu berujung pada perbaikan layar dan perbaikan alur sekaligus.') },
       { id: 'macet', title: 'Membaca tempat macetnya', body:
         table(['Kalimatmu macet di...', 'Yang mungkin belum kamu pahami'],
           ['“Terjadi kalau...”', 'Pemicunya'],
@@ -119,10 +125,12 @@ export const points: Point[] = [
           ['“Sering, eh, kadang...”', 'Kekerapannya. Kamu belum punya data'],
           ['“Setelah itu sistem akan...”', 'Perilaku setelah gagal'],
           ['“Ya pokoknya error”', 'Hampir semuanya. Mulai dari awal']) +
-        p('Jangan malu dengan baris terakhir. Kita semua punya beberapa istilah yang selama ini hanya kita sebut namanya sambil berharap tidak ditanya.') },
+        p('Jangan malu dengan baris terakhir. Kita semua punya beberapa istilah yang selama ini hanya kita sebut namanya sambil berharap tidak ditanya.') +
+        p('Tulis tempat macetnya sebagai pertanyaan, lalu cari jawabannya dari sumber yang paling dekat: catatan sistem, kode, atau rekan yang pernah menanganinya. Setelah itu ulangi ceritanya dari awal. Biasanya macetnya berpindah ke tempat yang lebih dalam, dan perpindahan itu tanda bahwa pemahamanmu bertambah.') },
       { id: 'domain', title: 'Berlaku di luar kode', body:
         p('Coba kepada petugas bank yang menawarkan “bunga floating”. Orang yang memahaminya akan berkata, “Cicilan dua tahun pertama tetap. Setelah itu mengikuti bunga pasar, jadi bisa naik, dan tidak ada yang bisa menjanjikan angkanya.” Orang yang hanya hafal namanya akan menjawab, “Ya bunganya floating, mengikuti ketentuan.”',
-          'Kamu bisa memakai ujian ini saat menjadi pendengar juga. Mintalah kejadiannya dengan sopan: “Kalau itu terjadi pada nasabah, yang ia lihat apa?”') },
+          'Kamu bisa memakai ujian ini saat menjadi pendengar juga. Mintalah kejadiannya dengan sopan: “Kalau itu terjadi pada nasabah, yang ia lihat apa?”') +
+        p('Hal serupa terjadi di sekolah. Murid yang hafal rumus luas segitiga belum tentu bisa menerangkan kenapa ada pembagian dua. Begitu ia menggambar persegi panjang dan memotongnya miring, rumusnya tidak perlu dihafal lagi. Istilah bekerja sama: setelah kejadiannya jelas, namanya menempel dengan sendirinya.') },
       { id: 'batas', title: 'Batas ujian ini', body:
         p('Ada pengetahuan yang nyata walaupun sulit diceritakan. Orang bisa mahir mengendarai motor tanpa mampu menerangkan cara menjaga keseimbangan. Macet bercerita berarti ada bagian yang belum tertata menjadi kata, dan belum tentu kamu tidak bisa mengerjakannya.',
           'Sebaliknya, cerita yang lancar juga bisa salah. Kamu mungkin merangkai kejadian yang masuk akal tetapi tidak sesuai kenyataan. Setelah ceritanya utuh, cocokkan dengan catatan sistem, kode, atau orang yang pernah mengalaminya.',
@@ -148,7 +156,8 @@ export const points: Point[] = [
           { at: 'Bulan 1', title: 'Versi kejadian', text: '“Kalau server rusak sore hari, pemesanan sejak pagi bisa hilang. Mau dicatat juga di buku?”', tag: 'berpikir', mood: 'up' },
           { at: 'Bulan 5', title: 'Server rusak', text: 'Pemesanan setengah hari hilang.', mood: 'down' },
           { at: 'Besoknya', title: 'Versi istilah', text: '“Kenapa tidak pernah bilang?”', mood: 'down' },
-          { at: 'Besoknya', title: 'Versi kejadian', text: '“Untung ada bukunya. Ayo kita masukkan lagi.”', mood: 'up' }) },
+          { at: 'Besoknya', title: 'Versi kejadian', text: '“Untung ada bukunya. Ayo kita masukkan lagi.”', mood: 'up' }) +
+        p('Perhatikan bahwa kedua versi disampaikan oleh orang yang sama pintarnya, dengan sistem cadangan yang sama. Versi kejadian bahkan membuat pemiliknya mengerjakan sesuatu, yaitu menulis di buku. Peringatan yang dimengerti mengubah perilaku sebelum hari buruk datang. Kekaguman tidak mengubah apa pun.') },
       { id: 'harga', title: 'Harga yang jarang dihitung', body:
         ul(b('Peringatanmu tidak tercatat.') + ' Kamu sudah mengatakannya, tetapi tidak ada yang menerimanya. Pada hari buruk, keduanya sama saja dengan diam.',
           b('Orang berhenti memeriksa.') + ' Mereka mengira kamu sudah memikirkan semuanya, karena kedengarannya begitu.',
@@ -161,10 +170,12 @@ export const points: Point[] = [
           ['Menjawab semua pertanyaan seketika', '“Yang itu belum tahu, besok kuhitung.”'],
           ['Menjanjikan aman', 'Menjelaskan aman sampai mana'],
           ['Terdengar lancar', 'Menepati kabar yang dijanjikan']) +
-        p('Kalimat “besok kuhitung” hanya menambah kepercayaan kalau besok kamu benar-benar menghitung. Tepati satu janji kecil seperti itu, dan pengaruhnya lebih besar daripada selusin singkatan.') },
+        p('Kalimat “besok kuhitung” hanya menambah kepercayaan kalau besok kamu benar-benar menghitung. Tepati satu janji kecil seperti itu, dan pengaruhnya lebih besar daripada selusin singkatan.') +
+        p('Ada satu kebiasaan yang mempercepatnya: kembali kepada orang itu setelah sesuatu terjadi, juga ketika hasilnya baik. “Bulan lalu aku bilang pemesanan setengah hari bisa hilang. Sudah kuperiksa, sekarang salinannya tiap jam.” Orang melihat bahwa kalimatmu punya kelanjutan.') },
       { id: 'benar', title: 'Kapan istilah memang menambah kepercayaan', body:
         p('Di depan sesama teknisi, istilah yang tepat menunjukkan bahwa kamu tidak akan membuang waktu mereka. Saat wawancara kerja, audit, atau bicara dengan vendor, “RPO 24 jam” lebih jelas daripada cerita panjang.',
-          'Orang nonteknis pun kadang ingin mendengar istilahnya, misalnya karena harus menuliskannya di kontrak atau mencarinya nanti. Urutannya saja yang perlu dijaga: kejadian dulu, nama kemudian. “Pemesanan setengah hari bisa hilang. Di kontrak nanti istilahnya RPO, supaya tidak bingung waktu membacanya.”') },
+          'Orang nonteknis pun kadang ingin mendengar istilahnya, misalnya karena harus menuliskannya di kontrak atau mencarinya nanti. Urutannya saja yang perlu dijaga: kejadian dulu, nama kemudian. “Pemesanan setengah hari bisa hilang. Di kontrak nanti istilahnya RPO, supaya tidak bingung waktu membacanya.”') +
+        p('Perhatikan juga orang yang memang ingin menguji kemampuanmu, misalnya kepala teknis di pihak pelanggan. Kepadanya, jawab dengan istilah yang tepat dan rincian yang cukup. Kalau pemiliknya ikut mendengarkan, tambahkan satu kalimat kejadian sesudahnya. Kamu melayani dua pendengar tanpa memilih salah satu, dan keduanya pulang dengan pegangan.') },
       { id: 'coba', title: 'Coba pada satu peringatan', body:
         p('Cari satu peringatan yang pernah kamu sampaikan dengan istilah kepada pelanggan atau atasan. Kirim ulang dalam bentuk kejadian, dan tanyakan apa yang ingin mereka lakukan kalau itu terjadi.',
           'Mungkin mereka terkejut, dan rasanya akan canggung sebentar. Lebih baik terkejut sekarang, selagi servernya masih menyala.') },
@@ -189,7 +200,8 @@ export const points: Point[] = [
           ['Kapan', 'Malam? Setelah internet putus?', 'Tebakan'],
           ['Seberapa sering', 'Kadang-kadang', 'Kosong'],
           ['Tindakan', 'Telepon cabang B dulu, mungkin', 'Tebakan']) +
-        p('Dua baris terisi, dua tebakan, satu kosong. Untuk istilah yang kamu ucapkan setiap hari, hasil seperti ini sangat umum.') },
+        p('Dua baris terisi, dua tebakan, satu kosong. Untuk istilah yang kamu ucapkan setiap hari, hasil seperti ini sangat umum.') +
+        p('Jangan tergoda merapikan jawabanmu sebelum dibaca lagi. Isian yang jelek lebih berguna daripada isian yang terdengar meyakinkan. Kalau perlu, beri warna: hijau untuk yang pernah kamu lihat, kuning untuk dugaan, merah untuk yang tidak kamu ketahui. Lembar yang banyak merahnya berarti pertemuan itu memang perlu.') },
       { id: 'tandai', title: 'Tandai, lalu pilih jalannya', body:
         p('Kata seperti “kadang”, “mungkin”, dan “biasanya” adalah penanda. Lingkari semuanya. Setiap lingkaran punya dua jalan keluar: kamu cari sendiri, atau kamu tanyakan di pertemuan.') +
         fig('Ke mana baris kosong pergi?', 'Baris yang bisa dijawab data dicari sendiri. Baris tentang kebiasaan ditanyakan.',
@@ -203,11 +215,13 @@ export const points: Point[] = [
           { name: 'Internet normal', from: 1, to: 5 },
           { name: 'Koneksi tersendat', from: 10, to: 45 },
           { name: 'Putus malam hari', from: 60, to: 180, note: 'paling berisiko' }) +
-        p('Sekarang jawabannya bisa ditulis ulang: “Sekitar dua kali seminggu, hampir selalu malam, dan paling lama tiga jam.” Kalau kamu hanya sempat memeriksa satu minggu, katakan begitu.') },
+        p('Sekarang jawabannya bisa ditulis ulang: “Sekitar dua kali seminggu, hampir selalu malam, dan paling lama tiga jam.” Kalau kamu hanya sempat memeriksa satu minggu, katakan begitu.') +
+        p('Tulis juga dari mana angkanya. “Dari catatan penyesuaian stok, 1 sampai 30 bulan lalu” membuat orang lain bisa memeriksanya, dan membuatmu ingat apa saja yang tidak tercakup. Selisih yang tidak pernah dilaporkan petugas tentu tidak ada di sana, jadi angka sebenarnya bisa lebih tinggi. Sebutkan kemungkinan itu.') },
       { id: 'hasil', title: 'Rangkai menjadi kalimat rapat', body:
         p('Gabungkan jawaban yang sudah terisi, dan biarkan yang kosong menjadi pertanyaan terbuka:') +
         quote('“Sekitar dua kali seminggu, biasanya malam waktu internet cabang B putus, layar di sini masih menulis obatnya ada padahal di rak sana sudah habis. Petugas bisa terlanjur menjanjikannya kepada pembeli. Selama ini kalau ragu, petugas mengeceknya bagaimana?”') +
-        p('Istilahnya tidak muncul sama sekali, dan tidak ada yang hilang. Pertanyaan di ujung juga jujur: kamu memang membutuhkan jawabannya.') },
+        p('Istilahnya tidak muncul sama sekali, dan tidak ada yang hilang. Pertanyaan di ujung juga jujur: kamu memang membutuhkan jawabannya.') +
+        p('Sesudah pertemuan, kembalilah ke lembar yang sama dan isi baris terakhir dengan jawaban mereka. Misalnya ternyata petugas malam selalu menelepon cabang B lebih dulu, kecuali saat antrean panjang. Dari pengecualian itu kamu tahu kapan masalahnya paling berbahaya, dan ke mana perbaikan pertama harus diarahkan.') },
       { id: 'periksa', title: 'Periksa sebelum berangkat', body:
         checks('Lembarmu siap kalau',
           'Kelima baris ditulis tanpa memakai istilahnya.',
@@ -234,7 +248,8 @@ export const points: Point[] = [
           'Pertanyaannya terasa sulit karena menyentuh asumsi. Kamu tidak pernah menyiapkan jawaban untuk sesuatu yang tidak kamu sadari sebagai pilihan.') +
         quad('Dari mana pertanyaan sulit datang', 'Kotak yang disorot paling sering terlewat dalam persiapan.',
           ['Dari sesama bidang', 'Dari luar bidang'], ['Khusus', 'Mendasar'],
-          [['Mudah ditebak', '“Pakai indeks apa?”'], ['Soal kebiasaan kerja', '“Kalau kasirnya ganti giliran?”'], ['Jarang diucapkan', '“Kenapa kita pakai ini?”'], ['Menembus asumsi', '“Kalau mati lampu?”']], 3) },
+          [['Mudah ditebak', '“Pakai indeks apa?”'], ['Soal kebiasaan kerja', '“Kalau kasirnya ganti giliran?”'], ['Jarang diucapkan', '“Kenapa kita pakai ini?”'], ['Menembus asumsi', '“Kalau mati lampu?”']], 3) +
+        p('Pertanyaan seperti itu juga sulit karena menuntut jawaban lengkap. “Pakai indeks apa?” bisa dijawab satu kata. “Kalau mati lampu bagaimana?” menyentuh perangkat, kebiasaan petugas, dan uang pelanggan sekaligus. Tidak heran kamu butuh lebih dari enam detik.') },
       { id: 'reaksi', title: 'Apa yang kamu lakukan saat itu?', body:
         table(['Reaksimu', 'Yang mungkin sedang kamu jaga', 'Lain kali coba'],
           ['Menjawab dengan istilah', 'Kesan bahwa kamu menguasainya', 'Menyebut kejadiannya dulu'],
@@ -248,11 +263,13 @@ export const points: Point[] = [
         ul(b('Kamu mencari, dan ternyata aman.') + ' Bagus. Sekarang kamu punya jawaban yang bisa dipakai lagi. Apakah penanyanya sudah diberi tahu?',
           b('Kamu mencari, dan menemukan masalah.') + ' Orang itu baru saja memeriksa rancanganmu tanpa dibayar. Apakah ia tahu bahwa pertanyaannya mengubah sesuatu?',
           b('Kamu tidak pernah mencari.') + ' Pertanyaannya masih terbuka. Ia akan kembali, mungkin pada hari yang jauh lebih sibuk.',
-          b('Kamu sudah lupa sampai barusan.') + ' Kalau begitu, tulisan ini baru saja mengantarkannya kembali kepadamu.') },
+          b('Kamu sudah lupa sampai barusan.') + ' Kalau begitu, tulisan ini baru saja mengantarkannya kembali kepadamu.') +
+        p('Untuk hasil kedua, luangkan waktu memberi tahu tim dari mana temuan itu berasal. Tuliskan di catatan perbaikan: “Ditemukan karena pertanyaan admin cabang.” Kalimat pendek itu mengajari rekanmu bahwa orang di luar tim adalah sumber temuan, dan membuat mereka lebih sabar saat ditanya hal yang terdengar biasa.') },
       { id: 'kumpulan', title: 'Mulai menyimpan pertanyaan', body:
         p('Pertanyaan orang luar cenderung berulang. Soal mati lampu akan ditanyakan lagi oleh pelanggan berikutnya, begitu juga soal siapa yang bisa melihat data. Buat satu catatan bernama “Pertanyaan yang membuatku diam”, lalu tambahkan tiga hal setiap kali: pertanyaannya, jawaban jujur yang kamu punya hari ini, dan apa yang masih perlu dicari.',
           'Setelah terkumpul beberapa, catatan itu bisa kamu pakai sebelum merancang sesuatu. Kamu akan heran betapa banyak rancangan yang goyah ketika dihadapkan pada “kalau kamu sakit, siapa yang bisa membetulkan?”',
-          'Rekan setimmu mungkin punya simpanan serupa. Tukar satu pertanyaan di sela makan siang. Rasa malunya berkurang ketika kalian sadar pernah terdiam oleh hal yang sama.') },
+          'Rekan setimmu mungkin punya simpanan serupa. Tukar satu pertanyaan di sela makan siang. Rasa malunya berkurang ketika kalian sadar pernah terdiam oleh hal yang sama.') +
+        p('Baca catatan itu sekali sebelum setiap peluncuran. Untuk tiap pertanyaan, tulis jawaban satu kalimat bagi fitur yang akan dirilis. Kalau jawabannya “belum tahu” dan akibatnya menyangkut data atau uang, tunda sebentar. Untuk yang lain, cukup catat sebagai pekerjaan berikutnya.') },
       { id: 'langkah', title: 'Satu langkah: tutup satu lingkaran', body:
         p('Pilih pertanyaan yang kamu tulis di awal. Kalau jawabannya belum ada, sisihkan setengah jam untuk mencarinya. Lalu kabari penanyanya, walaupun kejadiannya sudah lama:') +
         quote('“Waktu itu kamu bertanya kalau mati lampu bagaimana. Aku baru sempat memeriksa. Transaksi terakhir bisa hilang kalau belum tersimpan, jadi sekarang aplikasinya menyimpan setiap kali satu barang ditambahkan. Terima kasih sudah bertanya.”') +

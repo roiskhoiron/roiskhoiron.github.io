@@ -20,7 +20,8 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Apa yang terjadi hari Sabtu?', me: true },
           { who: 'Log', text: 'Nota 1 dibaca. Paket dipilih. Diskon 0. Nota 2 dibaca. Paket dipilih. Diskon 0. Nota 3...' },
           { who: 'Kamu', text: 'Yang salah yang mana?', me: true },
-          { who: 'Log', text: 'Tidak ada yang bertanya soal itu waktu saya dipasang.' }) },
+          { who: 'Log', text: 'Tidak ada yang bertanya soal itu waktu saya dipasang.' }) +
+        p('Ada satu jebakan lagi. Karena layar penuh, kamu merasa informasinya sudah lengkap. Kalau jawabannya belum terlihat, kesimpulan yang muncul adalah “aku kurang jeli”, lalu kamu menggulir sekali lagi. Padahal bisa saja nilai yang kamu perlukan, yaitu berat yang tersimpan, tidak pernah ditulis di baris mana pun.') },
       { id: 'jalur', title: 'Letakkan keyboard, gambar jalurnya', body:
         p('Pertanyaan yang baik muncul lebih mudah setelah kamu melihat perjalanan datanya. Ambil kertas dan gambar tempat-tempat yang dilewati berat cucian itu, dari timbangan sampai nota.') +
         fig('Jalan yang dilewati 6 kilogram', 'Di ujung kiri angkanya benar, di ujung kanan sudah salah. Perubahannya terjadi di antaranya.',
@@ -54,17 +55,19 @@ export const points: Point[] = [
       { id: 'layar', title: 'Yang ada di layarmu', body:
         p('Seorang pengemudi ojek online menerima bayaran 14.000, sementara penumpangnya membayar 15.000 tanpa potongan apa pun. Kamu menyalakan log paling lengkap, menjalankan ulang perhitungan malam itu, dan menunggu.') +
         pre('[21:04:11] tarif dihitung\n[21:04:11] masuk hitungOngkos\n[21:04:11] jarak ok\n[21:04:11] tarif dihitung\n[21:04:12] masuk hitungOngkos\n[21:04:12] 15000\n[21:04:12] jarak ok\n... 6.480 baris lagi') +
-        p('Kamu mengetik 15000 di kotak pencarian: 312 hasil. Kamu mengetik 14000: 97 hasil. Kamu mengetik “error”: tidak ada. Kamu mencoba “gagal”, “null”, lalu “undefined”. Setelah itu tanganmu kembali ke roda tetikus dan mulai menggulir.') },
+        p('Kamu mengetik 15000 di kotak pencarian: 312 hasil. Kamu mengetik 14000: 97 hasil. Kamu mengetik “error”: tidak ada. Kamu mencoba “gagal”, “null”, lalu “kosong”. Setelah itu tanganmu kembali ke roda tetikus dan mulai menggulir.') },
       { id: 'tarik', title: 'Kenapa sulit berhenti', body:
         p('Menggulir memberi harapan kecil yang terus diperbarui. Layar berikutnya mungkin memuat jawabannya. Setiap kali tidak ada, biayanya hanya sedetik, jadi kamu lanjut satu layar lagi. Dua puluh menit lewat tanpa pernah terasa sebagai keputusan.',
-          'Ada pula perasaan bahwa jawabannya pasti di sana. Mungkin memang benar. Tetapi sebaris “15000” tanpa nomor perjalanan tidak bisa kamu kenali sebagai jawaban, walaupun ia lewat tepat di depan mata. Bisa jadi sudah lewat tiga kali.') },
+          'Ada pula perasaan bahwa jawabannya pasti di sana. Mungkin memang benar. Tetapi sebaris “15000” tanpa nomor perjalanan tidak bisa kamu kenali sebagai jawaban, walaupun ia lewat tepat di depan mata. Bisa jadi sudah lewat tiga kali.') +
+        p('Orang yang lewat di belakangmu juga ikut memperpanjangnya. Layar penuh teks yang bergerak tampak seperti penyelidikan serius, sehingga tidak ada yang bertanya. Kalau yang terlihat hanya satu lembar kertas berisi lima kotak, seseorang mungkin sudah berhenti dan menawarkan bantuan.') },
       { id: 'tanda', title: 'Tanda yang muncul lebih dulu', body:
         ul('Kata pencarianmu makin umum, dari angka tertentu menjadi “error”.',
           'Kamu tidak bisa mengatakan seperti apa bentuk baris yang kamu cari.',
           'Kamu menggulir ke atas untuk memeriksa bagian yang tadi sudah dilewati.',
           'Kamu berpikir untuk menambah log lagi supaya “lebih jelas”.',
           'Baris-barisnya tidak menyebut perjalanan mana yang sedang dibicarakan.') +
-        p('Tanda kedua cukup untuk berhenti saat itu juga. Mencari sesuatu yang belum bisa kamu gambarkan lebih dekat ke berharap daripada mencari.') },
+        p('Tanda kedua cukup untuk berhenti saat itu juga. Mencari sesuatu yang belum bisa kamu gambarkan lebih dekat ke berharap daripada mencari.') +
+        p('Tanda keempat layak diwaspadai karena menyamar sebagai solusi. Log tambahan membuat aliran berikutnya lebih panjang, dan kamu akan menggulirnya dengan cara yang sama. Selama bentuk barisnya belum bisa kamu sebutkan, tahan tanganmu.') },
       { id: 'sepuluh', title: 'Sepuluh menit yang menggantikannya', body:
         story('Dari aliran teks ke satu baris', 'Urutan contoh untuk ongkos yang selisih seribu.',
           { at: 'Menit 0–1', title: 'Hentikan alirannya', text: 'Simpan log ke berkas kalau perlu. Tutup jendelanya.' },
@@ -72,7 +75,8 @@ export const points: Point[] = [
           { at: 'Menit 3–6', title: 'Gambar jalannya', text: 'Pesanan, ongkos, potongan, saldo pengemudi, tampilan. Lima kotak.', tag: 'di kertas' },
           { at: 'Menit 6–8', title: 'Lingkari satu kotak', text: 'Berapa potongan yang tercatat untuk perjalanan ini?' },
           { at: 'Menit 8–10', title: 'Tanya hanya itu', text: 'Saring dengan nomor perjalanan, atau lihat datanya langsung.', mood: 'up' }) +
-        p('Kalau nomor perjalanan tidak pernah ditulis di log, penyaringan tidak mungkin dilakukan. Itu temuan yang berguna, bahkan sebelum bugnya ketemu. Tambahkan nomor itu pada baris yang sudah ada, dan jangan menambah baris baru.') },
+        p('Kalau nomor perjalanan tidak pernah ditulis di log, penyaringan tidak mungkin dilakukan. Itu temuan yang berguna, bahkan sebelum bugnya ketemu. Tambahkan nomor itu pada baris yang sudah ada, dan jangan menambah baris baru.') +
+        p('Bagaimana kalau kotak yang kamu lingkari ternyata baik-baik saja? Itu tetap kemajuan. Ongkos yang tercatat benar dan potongan yang tercatat nol berarti selisihnya lahir saat saldo ditulis atau ditampilkan. Dua kotak tersisa, dan kamu tahu nomor perjalanan mana yang harus dipakai untuk memeriksanya. Bandingkan dengan keadaan sepuluh menit sebelumnya, ketika satu-satunya rencana adalah menggulir lebih pelan.') },
       { id: 'baris', title: 'Seperti apa baris yang bisa dikenali', body:
         p('Bandingkan dua cara menulis untuk kejadian yang sama:') +
         pre('15000\n\n[SELISIH] perjalanan=88213 ongkos=15000 potongan=1000 masuk_saldo=14000') +
@@ -99,7 +103,8 @@ export const points: Point[] = [
           'Godaannya adalah mencatat setiap langkah untuk setiap pasien. Coba mulai dari pertanyaannya dulu: apakah jumlah janji temu yang diambil sama dengan jumlah pesan yang dikirim?') +
         pre('[INGAT] diambil=42 janji untuk 2026-06-10\n[INGAT] dikirim=39 pesan') +
         p('Angka itu contoh, dan perhatikan betapa banyak yang dikatakannya. Tiga pasien hilang di antara pengambilan dan pengiriman. Kamu tidak perlu mencurigai penyedia pesan, jadwal tugas, atau HP pasien. Pertanyaan kedua langsung jelas: apa kesamaan tiga pasien yang hilang?',
-          'Baris ketiga cukup menuliskan nomor janji yang dilewati beserta alasannya. Mungkin ketiganya punya nomor telepon dengan awalan yang tidak dikenali. Total log yang kamu pasang: tiga baris.') },
+          'Baris ketiga cukup menuliskan nomor janji yang dilewati beserta alasannya. Mungkin ketiganya punya nomor telepon dengan awalan yang tidak dikenali. Total log yang kamu pasang: tiga baris.') +
+        p('Bandingkan dengan cara “catat semuanya”. Untuk 42 pasien dengan sepuluh langkah, kamu akan mendapat lebih dari empat ratus baris, lengkap dengan nama dan nomor telepon. Tiga pasien yang hilang tidak akan terlihat sebagai baris yang aneh. Mereka terlihat sebagai baris yang tidak ada, dan mata sangat buruk dalam menemukan sesuatu yang tidak ada.') },
       { id: 'jenis', title: 'Empat pertanyaan yang sering dibutuhkan', body:
         hub('Bentuk pertanyaan untuk log', 'Pilih satu sesuai gejalanya. Jarang ada bug yang membutuhkan keempatnya sekaligus.', 'Satu kasus nyata', 'Satu pasien, satu tanggal',
           ['Sampai atau tidak?', 'Untuk langkah yang diduga tidak pernah berjalan.'],
@@ -128,7 +133,8 @@ export const points: Point[] = [
     sections: [
       { id: 'rasa', title: 'Kenapa keyakinan ini bertahan', body:
         p('Hampir semua orang pernah menyesal karena kurang mencatat. Bug muncul sekali di tempat pelanggan, lognya kosong, dan kamu hanya bisa menunggu kejadian berikutnya. Pengalaman itu membekas, lalu berubah menjadi aturan: catat semuanya, supaya tidak menyesal lagi.',
-          'Kasus sebaliknya jarang diingat sebagai kegagalan log. Kalau baris pentingnya ada tetapi tenggelam, kamu menyebutnya “susah dicari”, dan menyalahkan matamu sendiri.') },
+          'Kasus sebaliknya jarang diingat sebagai kegagalan log. Kalau baris pentingnya ada tetapi tenggelam, kamu menyebutnya “susah dicari”, dan menyalahkan matamu sendiri.') +
+        p('Ada pula alasan sosial. Tidak ada yang pernah ditegur karena menambah log, sedangkan orang yang menghapusnya bisa disalahkan ketika bug berikutnya muncul. Maka baris log cenderung hanya bertambah, seperti barang di gudang yang tidak pernah diberi tanggal buang.') },
       { id: 'nota', title: 'Yang sebenarnya kamu bayar', body:
         p('Ambil contoh koperasi simpan pinjam yang mencatat setiap langkah pengajuan pinjaman, termasuk seluruh isi formulirnya.') +
         receipt('Nota untuk “catat semuanya”', 'Harga dalam kata-kata. Besarnya bergantung pada ukuran sistemmu.', 'jauh dari gratis',
@@ -140,7 +146,8 @@ export const points: Point[] = [
         p('Baris keempat paling serius. Basis data biasanya dijaga ketat, sementara log sering bisa dibuka lebih banyak orang, dikirim ke layanan lain, dan disimpan lebih lama. Data pribadi yang bocor lewat log tetaplah data pribadi yang bocor.') },
       { id: 'tutup', title: 'Banyak baris menutupi baris yang penting', body:
         p('Bayangkan kamu mencari kenapa satu pengajuan ditolak. Log berisi satu baris yang memuat alasannya, di antara dua ratus baris tentang formulir yang dibuka, disimpan sementara, dan diperiksa ulang. Kamu menemukan barisnya setelah setengah jam.',
-          'Kalau dua ratus baris itu tidak pernah ada, kamu menemukannya dalam satu menit. Informasinya sama persis. Yang berubah hanya jumlah hal yang harus kamu abaikan, dan mengabaikan adalah kerja yang melelahkan.') },
+          'Kalau dua ratus baris itu tidak pernah ada, kamu menemukannya dalam satu menit. Informasinya sama persis. Yang berubah hanya jumlah hal yang harus kamu abaikan, dan mengabaikan adalah kerja yang melelahkan.') +
+        p('Hal serupa terjadi pada peringatan. Kalau sistem mengirim puluhan peringatan sehari dan hampir semuanya boleh diabaikan, tim akan belajar mengabaikan semuanya. Peringatan yang benar-benar penting datang dengan bentuk dan bunyi yang sama, lalu ikut dilewati.') },
       { id: 'saring', title: 'Pertanyaan sebelum menambah baris', body:
         p('Gantilah aturannya. Untuk setiap baris baru, tanyakan: ' + b('kalau baris ini muncul, keputusan apa yang bisa kuambil?')) +
         table(['Baris log', 'Keputusan yang mungkin', 'Pasang?'],
@@ -148,7 +155,8 @@ export const points: Point[] = [
           ['“pengajuan=771 ditolak alasan=tunggakan”', 'Jelaskan ke anggota, atau periksa tunggakannya', 'Ya'],
           ['Seluruh isi formulir', 'Tidak jelas, dan berisi data pribadi', 'Jangan'],
           ['“layanan skor tidak menjawab, dicoba lagi”', 'Hubungi penyedia bila sering', 'Ya, sebagai peringatan']) +
-        p('Aturan ini tidak membuat logmu sedikit. Ia membuat setiap baris punya alasan. Sistem besar tetap menulis banyak sekali, tetapi seseorang bisa menyebut gunanya.') },
+        p('Aturan ini tidak membuat logmu sedikit. Ia membuat setiap baris punya alasan. Sistem besar tetap menulis banyak sekali, tetapi seseorang bisa menyebut gunanya.') +
+        p('Coba uji dengan membayangkan baris itu muncul seribu kali. Kalau kamu ingin tahu jumlahnya, mungkin yang kamu butuhkan adalah penghitung. Kalau kamu ingin tahu isinya, simpan contoh secukupnya. Jarang ada alasan untuk membaca seribu baris satu per satu.') },
       { id: 'benar', title: 'Kapan lebih banyak memang lebih baik', body:
         p('Mitos ini lahir dari kebenaran yang sempit. Menambah catatan masuk akal ketika:') +
         ul('Bugnya jarang dan hanya muncul di tempat pelanggan. Kamu butuh jebakan yang menunggu di sana, dipasang di beberapa titik yang dipilih.',
@@ -180,12 +188,14 @@ export const points: Point[] = [
       { id: 'pasang', title: 'Langkah 1: ukur dua hal di dua tempat', body:
         p('Di pintu masuk dan pintu keluar, catat ' + b('jumlah baris') + ' dan ' + b('jumlah nilainya') + '. Jumlah baris menangkap data yang hilang atau berlipat. Jumlah nilai menangkap angka yang berubah.') +
         pre("const jumlah = (d) => d.reduce((n, x) => n + x.nilai, 0);\n\nconsole.log('[SELISIH] masuk', nilai.length, jumlah(nilai));\nconst sah = saringDanLengkapi(nilai);\nconsole.log('[SELISIH] keluar', sah.length, jumlah(sah));") +
-        p('Awalan ' + c('[SELISIH]') + ' memudahkan penyaringan dan, sama pentingnya, penghapusan. Pilih kata yang tidak dipakai di tempat lain. Pastikan yang tercatat berupa angka ringkas saja. Nama murid tidak dibutuhkan untuk pertanyaan ini.') },
+        p('Awalan ' + c('[SELISIH]') + ' memudahkan penyaringan dan, sama pentingnya, penghapusan. Pilih kata yang tidak dipakai di tempat lain. Pastikan yang tercatat berupa angka ringkas saja. Nama murid tidak dibutuhkan untuk pertanyaan ini.') +
+        p('Kenapa hanya dua ukuran? Karena keduanya bisa dibandingkan dalam sekali lihat. Mencetak seluruh isi daftar akan memberimu tiga puluh nama dan nilai di layar, lalu kamu kembali menghitung dengan mata. Biarkan program yang menghitung, dan sisakan untukmu pekerjaan membandingkan.') },
       { id: 'harap', title: 'Langkah 2: tulis angka yang diharapkan', body:
         p('Sebelum menjalankan, hitung dulu dari sumber yang kamu percaya, yaitu buku wali kelas. Tiga puluh murid dengan rata-rata 78 berarti jumlah nilainya 2.340.') +
         fig('Harapan ditulis lebih dulu', 'Kotak yang disorot adalah ruangan yang sedang diperiksa.',
           row(node('Pintu masuk', '30 baris, 2.340'), arr(), node('Saring dan lengkapi', 'Tidak ada yang boleh berubah', true), arr(), node('Pintu keluar', '30 baris, 2.340'))) +
-        p('Di kelas ini tidak ada nilai yang perlu dibuang, jadi masuk dan keluar harus sama. Kalau bagian yang kamu periksa memang bertugas mengurangi baris, tulis berapa yang seharusnya tersisa.') },
+        p('Di kelas ini tidak ada nilai yang perlu dibuang, jadi masuk dan keluar harus sama. Kalau bagian yang kamu periksa memang bertugas mengurangi baris, tulis berapa yang seharusnya tersisa.') +
+        p('Angka harapan harus datang dari luar kode yang sedang diperiksa. Kalau kamu mengambilnya dari fungsi yang sama, kedua angka akan selalu cocok, termasuk ketika sama-sama keliru. Buku wali kelas, kalkulator, atau kueri terpisah semuanya layak dipakai.') },
       { id: 'baca', title: 'Langkah 3: jalankan dan baca polanya', body:
         pre('[SELISIH] masuk 30 2340\n[SELISIH] keluar 31 2340') +
         p('Jumlah nilainya tetap, tetapi barisnya bertambah satu. Ada baris bernilai nol yang muncul di dalam. Hitung ulang: 2.340 dibagi 31 adalah 75,48, dan aplikasinya memotong angka itu menjadi 75,4. Cocok dengan yang dilihat wali kelas.',
@@ -198,7 +208,8 @@ export const points: Point[] = [
           ['Keduanya sesuai harapan', 'Maju ke bagian berikutnya']) },
       { id: 'geser', title: 'Langkah 4: geser pintunya', body:
         p('Kalau ruangannya masih terlalu besar, pindahkan log keluar ke tengah fungsi dan jalankan lagi. Dua log yang dipindah lebih mudah dibaca daripada sepuluh log yang menetap.',
-          'Kalau pintu masuk ternyata sudah memuat 31 baris, jangan teruskan ke dalam. Pindahkan pasangan log ke bagian yang mengambil data. Di sini orang sering terpeleset: mereka tetap menggali di ruangan yang sudah terbukti hanya meneruskan kesalahan orang lain.') },
+          'Kalau pintu masuk ternyata sudah memuat 31 baris, jangan teruskan ke dalam. Pindahkan pasangan log ke bagian yang mengambil data. Di sini orang sering terpeleset: mereka tetap menggali di ruangan yang sudah terbukti hanya meneruskan kesalahan orang lain.') +
+        p('Setiap kali pintu digeser, tulis angka harapan yang baru. Langkah kecil ini terasa berulang, tetapi ia menjagamu dari kebiasaan melihat hasil dulu lalu mencari alasan kenapa hasil itu wajar.') },
       { id: 'cabut', title: 'Langkah 5: cabut dan catat', body:
         checks('Sebelum pekerjaan ditutup',
           'Angka harapan ditulis sebelum log dijalankan.',
@@ -227,7 +238,8 @@ export const points: Point[] = [
           ['“kenapa kosong”', 'Sejak titik mana nilainya hilang?'],
           ['“AAAA”', 'Bisakah aku menemukan baris ini di antara yang lain?'],
           ['“harusnya 5”', 'Berapa nilai sebenarnya?']) +
-        p('Terjemahannya masuk akal semua. Nalurimu mengajukan pertanyaan yang benar, hanya bentuknya yang terlalu pendek untuk dibaca sejam kemudian. Yang mana paling sering muncul di kodemu? “Sampai sini” yang banyak menandakan kamu sering tidak tahu alur programnya. “Kenapa kosong” yang banyak menandakan data sering hilang di tengah jalan.') },
+        p('Terjemahannya masuk akal semua. Nalurimu mengajukan pertanyaan yang benar, hanya bentuknya yang terlalu pendek untuk dibaca sejam kemudian. Yang mana paling sering muncul di kodemu? “Sampai sini” yang banyak menandakan kamu sering tidak tahu alur programnya. “Kenapa kosong” yang banyak menandakan data sering hilang di tengah jalan.') +
+        p('Pilih satu baris dan tulis ulang sebagai pertanyaan lengkap, dengan nama data dan tempatnya. “Kenapa kosong” bisa menjadi “apakah alamat pengiriman masih terisi setelah halaman pembayaran dibuka?” Rasakan bedanya. Versi kedua hampir memberi tahu di mana log berikutnya harus dipasang.') },
       { id: 'lolos', title: 'Pernahkah ia sampai ke pengguna?', body:
         p('Pertanyaan ini agak mendebarkan. Ada tiga jawaban yang mungkin.') +
         ul(b('Tidak pernah.') + ' Kamu punya penjaga, entah kebiasaan, pemeriksaan rekan, atau aturan otomatis. Sebutkan yang mana, supaya kamu tahu apa yang harus dijaga.',
@@ -239,7 +251,8 @@ export const points: Point[] = [
         quad('Keadaan saat log ditulis', 'Kotak yang disorot biasanya paling padat, dan paling butuh kebiasaan baru.',
           ['Tenang', 'Terdesak'], ['Tahu yang dicari', 'Belum tahu'],
           [['Log yang rapi', 'Ada nomor, ada nilai, mudah dihapus.'], ['Log pendek tapi berguna', 'Singkat, masih bisa dipahami besok.'], ['Log penjelajah', 'Sedang mengenal kode yang asing.'], ['Log panik', '“sampai sini 2”, tersebar di banyak berkas.']], 3) +
-        p('Kalau sebagian besar jatuh di kotak kanan bawah, masalahnya mungkin tidak terletak pada caramu menulis log. Kamu mulai memasang log sebelum tahu apa yang ditanyakan, karena waktu terasa sempit. Dua menit untuk menulis pertanyaannya hampir selalu kembali dalam bentuk jam yang tidak terbuang.') },
+        p('Kalau sebagian besar jatuh di kotak kanan bawah, masalahnya mungkin tidak terletak pada caramu menulis log. Kamu mulai memasang log sebelum tahu apa yang ditanyakan, karena waktu terasa sempit. Dua menit untuk menulis pertanyaannya hampir selalu kembali dalam bentuk jam yang tidak terbuang.') +
+        p('Lihat juga jaraknya dengan jam pulang atau tenggat. Kalau sebagian besar lahir di sore terakhir sebelum rilis, bahan obrolan yang lebih berguna mungkin soal jadwal tim, dan kebiasaan menulis log hanya ikut menanggung akibatnya.') },
       { id: 'ganti', title: 'Satu templat untuk saat genting', body:
         p('Dalam keadaan panik kamu tidak akan mengingat nasihat panjang. Yang bisa menolong adalah bentuk yang sudah siap di jari. Simpan ini sebagai potongan kode di editormu:') +
         pre("console.log('[CARI]', 'langkah=', langkah, 'id=', id, 'nilai=', nilai);") +

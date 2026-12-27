@@ -28,7 +28,8 @@ export const points: Point[] = [
           { at: '6', title: 'Tiga hal di dalam tas', text: 'Satu gambar, satu akibat, satu pilihan.', mood: 'up' }) },
       { id: 'hening', title: 'Hening punya dua arti', body:
         p('Orang perlu mengerti sebagian untuk bisa bertanya. Kalau tidak ada satu pun bagian yang tertangkap, yang keluar adalah senyum sopan. Karena itu, ruangan yang hening bisa berarti sangat jelas atau sangat gelap, dan dari depan keduanya terlihat sama.',
-          'Keputusan yang lahir dari ruangan gelap tidak kuat menahan beban. Begitu ada pembeli yang marah, pemiliknya akan berkata tidak pernah tahu ada risiko seperti itu. Kamu punya catatan rapat, dan ia tetap benar.') },
+          'Keputusan yang lahir dari ruangan gelap tidak kuat menahan beban. Begitu ada pembeli yang marah, pemiliknya akan berkata tidak pernah tahu ada risiko seperti itu. Kamu punya catatan rapat, dan ia tetap benar.') +
+        p('Yang bisa membedakannya hanya cerita dari mulut mereka sendiri. Mintalah satu orang menerangkan apa yang akan berubah dalam pekerjaannya besok pagi. Kalau ceritanya lancar, heningnya tadi berarti jelas. Kalau tersendat, kamu masih punya waktu untuk mengulang sebelum keputusannya dipakai.') },
       { id: 'santan', title: 'Pelajaran dari panci santan', body:
         p('Sore itu kamu berkata kepada rekanmu, “Mereka orang rumah makan. Memang susah dijelaskan.” Beberapa hari kemudian kamu berdiri di dapur yang sama, menunggu printer, dan mendengar kepala dapur mengajari juru masak baru. “Kalau apinya besar, santannya pecah. Kuahnya berbutir, pembeli kira basi. Kecilkan, aduk terus.”',
           'Juru masak itu langsung mengecilkan api. Tidak ada istilah, tidak ada gambar. Yang disebut hanya apa yang akan terlihat, siapa yang akan mengeluh, dan apa yang harus dilakukan.',
@@ -38,7 +39,8 @@ export const points: Point[] = [
         iceberg('Di balik “race condition”', 'Istilahnya benar. Isinya belum pernah kamu periksa.', 'Satu istilah yang tepat',
           'Seberapa sering terjadi', 'Pada menu dan jam berapa', 'Apa yang harus dilakukan kasir', 'Bagaimana uang pembeli dikembalikan') +
         p('Kamu tidak berniat bersembunyi. Itu kata yang kamu pakai setiap hari. Tetapi karena ruangan hening, tidak ada yang tahu bahwa kamu belum punya jawabannya, termasuk dirimu sendiri.',
-          'Orang yang paling tahu tentang jam ramai dan porsi terakhir duduk tepat di hadapanmu. Mereka tidak menolong karena tidak tahu bahwa itulah yang sedang dibicarakan.') },
+          'Orang yang paling tahu tentang jam ramai dan porsi terakhir duduk tepat di hadapanmu. Mereka tidak menolong karena tidak tahu bahwa itulah yang sedang dibicarakan.') +
+        p('Sejak itu kamu menyiapkan setiap istilah dengan lima pertanyaan: apa yang terlihat, siapa yang terkena, kapan, seberapa sering, dan apa yang harus dilakukan. Baris yang kosong tidak perlu disembunyikan. Bawa ke ruangan sebagai pertanyaan, karena sering kali jawabannya memang ada di sana.') },
       { id: 'piring', title: 'Dua piring di meja kasir', body:
         p('Kamu meminta sepuluh menit lagi. Kali ini tanpa laptop. Dua piring kosong di meja, dan satu kejadian: pukul dua belas ayam tinggal satu, kasir depan menjualnya, kasir samping belum tahu, pembeli kedua sudah membayar, lalu dapur bilang habis.') +
         vs('Informasi yang sama, tokoh yang berbeda', 'Rapat pertama', 'Rapat kedua',
@@ -51,7 +53,8 @@ export const points: Point[] = [
       { id: 'dapur', title: 'Diuji dulu di rumah', body:
         p('Malam sebelum memilih solusi, kamu mencoba penjelasanmu pada ibumu. “Stoknya seperti surat,” katamu, dan beliau bertanya apakah aplikasinya lambat karena memakai pos. Perumpamaannya kamu buang. Ketika kejadian aslinya yang diceritakan, beliau bisa mengulangnya dengan benar, lalu mengusulkan, “Kenapa tidak disisakan saja beberapa potong?”',
           'Usul itu ikut dibawa. Esoknya pemilik rumah makan memilih dua hal: kabar stok dikirim setiap menit, dan ketika sisa menu tinggal tiga, kasir bertanya ke dapur sebelum menjual.',
-          'Harganya disebut di depan. Jual ganda masih mungkin terjadi di dalam jeda satu menit. Kasir sedikit lebih lambat saat ramai. Pada sinyal buruk, kabarnya tetap bisa terlambat. Semua orang memutuskan dengan mata terbuka.') },
+          'Harganya disebut di depan. Jual ganda masih mungkin terjadi di dalam jeda satu menit. Kasir sedikit lebih lambat saat ramai. Pada sinyal buruk, kabarnya tetap bisa terlambat. Semua orang memutuskan dengan mata terbuka.') +
+        p('Penjelasan sepuluh menit itu kamu siapkan hampir dua jam, dan ada rincian yang harus kamu lepaskan. Rincian itu tidak dibuang. Kamu menuliskannya lengkap untuk rekan yang akan merawat sistemnya, karena dialah yang memang membutuhkannya.') },
       { id: 'tas', title: 'Isi tas yang baru', body:
         p('Dari perjalanan itu, tiga hal layak kamu bawa ke setiap ruangan yang berisi orang di luar bidangmu:') +
         ol(b('Satu gambar') + ' yang dimengerti tanpa keterangan.', b('Satu akibat') + ' yang menyebut siapa, kapan, dan apa yang ia alami.', b('Satu pilihan') + ' dengan harga untuk setiap jawabannya.') +
@@ -78,7 +81,8 @@ export const points: Point[] = [
         p('Masalahnya: dua kasir, satu ayam terakhir, dan kabar stok yang bisa terlambat lima belas menit. Rapat pertama membahas cache dan panah, lalu berakhir dengan “terserah”. Rapat kedua membahas pembeli yang sudah membayar, lalu berakhir dengan keputusan yang dimengerti.') +
         fig('Yang berubah hanya bahannya', 'Kotak yang disorot adalah tempat arahnya berbelok.',
           row(node('Enam kotak', 'Ruangan hening'), arr(), node('Satu pertanyaan pelan', '“Kejual dua kali?”', true), arr(), node('Dua piring', 'Ruangan ramai'), arr(), node('Keputusan', 'Lengkap dengan harganya'))) +
-        p('Tidak ada satu baris kode pun yang berbeda di antara dua rapat itu. Yang bergeser adalah siapa yang bisa ikut berpikir.') },
+        p('Tidak ada satu baris kode pun yang berbeda di antara dua rapat itu. Yang bergeser adalah siapa yang bisa ikut berpikir.') +
+        p('Pertanyaan pelan di tengah itu layak diingat. Ia datang dari orang yang mengira dirinya ketinggalan, dan ternyata merangkum tiga halaman menjadi satu kalimat. Sediakan tempat untuk pertanyaan seperti itu, sebelum maupun sesudah rapat.') },
       { id: 'enam', title: 'Enam gagasan dalam enam baris', body:
         table(['Gagasan', 'Yang perlu diingat', 'Kalimat siap pakai'],
           ['Hening', 'Bisa sangat jelas, bisa sangat gelap.', '“Besok pagi, apa yang berubah di pekerjaanmu?”'],
@@ -99,11 +103,14 @@ export const points: Point[] = [
           'Risiko yang tersisa kusebut sebelum mereka memilih.',
           'Seseorang menceritakan ulang keputusannya dengan kata sendiri.',
           'Hal yang belum kutahu punya tanggal jawaban.',
-          'Rincian teknis tersimpan untuk rekan yang membutuhkannya.') },
+          'Rincian teknis tersimpan untuk rekan yang membutuhkannya.') +
+        p('Kalau waktumu hanya cukup untuk satu baris, pilih kejadian yang menyebut orang dan waktu. Baris lain biasanya ikut terbuka setelah ruangan mulai bercerita.') },
       { id: 'jujur', title: 'Dua pagar', body:
         ul(b('Jangan mengurangi kenyataannya.') + ' Ganti katanya, pertahankan angka, syarat, dan bagian yang tidak enak.',
           b('Jangan merendahkan suaranya.') + ' Kalau nadamu berubah seperti bicara kepada anak kecil, berhenti dan ingat siapa yang ahli memasak santan.') +
-        p('Pakai seluruh cara ini seperlunya. Di ulasan kode dan obrolan sesama tim, istilah yang tepat menghemat waktu semua orang. Ruangannya yang menentukan.') },
+        p('Pakai seluruh cara ini seperlunya. Di ulasan kode dan obrolan sesama tim, istilah yang tepat menghemat waktu semua orang. Ruangannya yang menentukan.') +
+        p('Kalau ragu di tengah pembicaraan, periksa dengan satu pertanyaan: seandainya mereka tahu semua yang aku tahu, apakah mereka akan memilih hal yang sama? Jawaban “mungkin tidak” berarti masih ada yang harus kamu sampaikan.',
+          'Kesalahan kecil akan tetap terjadi. Kamu akan kelepasan memakai istilah, atau memilih contoh yang tidak mereka kenali. Tertawalah, ganti dengan kejadian lain, lalu lanjutkan.') },
       { id: 'ukur', title: 'Sampai mana kamu sekarang?', body:
         p('Ingat pertemuan terakhir dengan orang di luar bidangmu, lalu cari baris yang paling mirip:') +
         ul(b('Mereka diam dan setuju.') + ' Hubungi satu orang dan tanyakan apa yang ia tangkap. Masih sempat.',

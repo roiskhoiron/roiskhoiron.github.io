@@ -11,7 +11,8 @@ export const points: Point[] = [
     sections: [
       { id: 'jarak', title: 'Dari tahu ke melakukan', body:
         p('Sebuah bengkel punya aplikasi untuk memesan jadwal servis. Tim kecil di baliknya sudah mendata semua yang menopang aplikasi itu, lengkap dengan tanggal habisnya. Tiga bulan kemudian layanan pengirim pesannya berhenti, dan tanggalnya tercantum jelas di daftar tersebut.',
-          'Daftar itu tidak salah. Hanya saja tidak pernah ada momen ketika seseorang wajib membukanya. Pemeriksaan rutin adalah momen itu, dan bentuknya boleh sangat biasa: Senin pertama setiap bulan, satu jam, dua nama yang bergantian.') },
+          'Daftar itu tidak salah. Hanya saja tidak pernah ada momen ketika seseorang wajib membukanya. Pemeriksaan rutin adalah momen itu, dan bentuknya boleh sangat biasa: Senin pertama setiap bulan, satu jam, dua nama yang bergantian.') +
+        p('Yang diperlukan hanya jadwal yang dipatuhi.') },
       { id: 'isi', title: 'Isi satu jam itu', body:
         p('Jaga supaya isinya pendek. Tiga pekerjaan sudah menutup sebagian besar risiko:') +
         cycle('Putaran bulanan', 'Setiap putaran berakhir dengan catatan, supaya putaran berikutnya tahu mulai dari mana.', '1 jam',
@@ -66,7 +67,8 @@ export const points: Point[] = [
           'Kamu memakai kata “kalau-kalau” tanpa contoh.',
           'Kamu merasa diserang dan ingin membela mutu kode.',
           'Kamu meminta “waktu untuk perawatan” tanpa batas dan tanpa daftar isi.') +
-        p('Tanda ketiga paling mudah merusak suasana. Tidak ada yang meragukan kodemu. Orang hanya belum melihat apa yang kamu lihat, dan kamu punya beberapa menit untuk memperlihatkannya.') },
+        p('Tanda ketiga paling mudah merusak suasana. Tidak ada yang meragukan kodemu. Orang hanya belum melihat apa yang kamu lihat, dan kamu punya beberapa menit untuk memperlihatkannya.') +
+        p('Mulailah dari apa yang dialami orang di lapangan.') },
       { id: 'sepuluh', title: 'Tunjukkan satu kejadian', body:
         p('Alat terbaikmu adalah bukti dari kejadian terakhir: tangkapan layar, foto, atau pesan pelanggan. Untuk sewa lapangan, mungkin foto dua regu yang datang pada jam yang sama karena konfirmasi pemesanan berhenti terkirim. Letakkan di meja, lalu sambungkan ke permintaanmu.') +
         anatomy('Jawaban di bawah satu menit', 'Mulai dari yang bisa dilihat, akhiri dengan batas yang jelas.',
@@ -114,7 +116,8 @@ export const points: Point[] = [
         p('Pertanyaan di kolom kanan punya kelebihan: ia tetap benar walaupun cara kerjanya diganti. Kamu bisa menukar alat pencadangan kapan saja, dan saksinya tidak perlu diubah.') },
       { id: 'lain', title: 'Buku jaga dan orang kedua', body:
         p('Banyak gedung meminta satpam menempelkan kartu di beberapa titik saat berkeliling malam. Titik-titik itu mencatat jam kedatangannya. Pengelola tidak perlu bertanya “sudah keliling?”, karena jejaknya tersimpan di tempat yang harus didatangi.',
-          'Bank memakai gagasan serupa. Orang yang menghitung uang di laci berbeda dengan orang yang mencocokkannya dengan catatan. Pemisahan itu tidak berangkat dari kecurigaan. Siapa pun sulit melihat kekeliruannya sendiri, sejujur apa pun ia, dan hal itu berlaku juga untuk program.') },
+          'Bank memakai gagasan serupa. Orang yang menghitung uang di laci berbeda dengan orang yang mencocokkannya dengan catatan. Pemisahan itu tidak berangkat dari kecurigaan. Siapa pun sulit melihat kekeliruannya sendiri, sejujur apa pun ia, dan hal itu berlaku juga untuk program.') +
+        p('Kekeliruan yang tidak disengaja pun butuh mata kedua, dan mata itu sebaiknya melihat dari sudut yang berbeda.') },
       { id: 'pasang', title: 'Memasang saksi yang murah', body:
         p('Kamu tidak perlu alat besar. Tiga bentuk ini menutup sebagian besar kebutuhan:') +
         ol(b('Pemeriksa dari luar.') + ' Tugas kecil di layanan lain yang setiap hari membaca hasilnya dan mengirim pesan bila tidak wajar.',
@@ -163,7 +166,8 @@ export const points: Point[] = [
       { id: 'saat-benar', title: 'Kapan ingatan memang cukup', body:
         p('Pekerjaan yang dipicu oleh kejadian tidak membutuhkan kalender. Kamu tidak perlu pengingat untuk mengisi kertas printer, sebab printernya akan berhenti dan memberi tahu. Yang berbahaya adalah pekerjaan yang ketinggalannya tidak terasa.',
           'Kebiasaan yang menempel pada rutinitas lain juga bisa bertahan lama. Orang yang selalu mengecek kunci pintu sebelum tidur jarang lupa, karena tidurnya yang mengingatkan. Kalau kamu bisa mengaitkan pemeriksaan pada sesuatu yang pasti terjadi, misalnya rapat awal bulan, peluangnya jauh lebih baik.',
-          'Untuk proyek pribadi yang tidak ditunggu siapa pun, mengandalkan ingatan pun tidak apa-apa. Risikonya hanya milikmu.') },
+          'Untuk proyek pribadi yang tidak ditunggu siapa pun, mengandalkan ingatan pun tidak apa-apa. Risikonya hanya milikmu.') +
+        p('Begitu ada satu orang lain yang ikut memakainya, pindahkan pengingatnya ke tempat yang bisa ia lihat juga.') },
       { id: 'mulai', title: 'Uji dirimu malam ini', body:
         p('Tanyakan: kalau besok aku tidak bisa dihubungi selama dua pekan, pemeriksaan apa yang ikut berhenti? Jawaban yang muncul pertama kali adalah yang harus pindah dari kepalamu ke kalender. Satu saja dulu.') +
         quote('“Setiap tanggal [N], buka [tautan]. Normalnya [angka]. Kalau di bawah [batas], lakukan [langkah]. Giliran bulan ini: [nama]. Cadangan: [nama].”') +

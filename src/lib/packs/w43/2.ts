@@ -32,7 +32,8 @@ export const points: Point[] = [
         ol(b('Uji urutan.') + ' Apakah kalimat pertamaku menyebut sesuatu yang bisa mereka lihat atau alami? Kalau kalimat pertama berisi nama komponen, urutannya belum dicoba.',
           b('Uji jumlah.') + ' Berapa hal baru yang kuberikan sekaligus? Orang yang baru mengenal topiknya biasanya sanggup membawa satu atau dua, jarang sepuluh.',
           b('Uji pembanding.') + ' Adakah orang yang bisa menjelaskan hal serumit ini kepada pendengar yang sama? Kalau ada, materinya terbukti bisa disampaikan.') +
-        p('Kamu boleh berkata materinya sulit setelah lolos ketiganya. Dalam banyak kasus, kamu akan berhenti di uji pertama dan menemukan sesuatu yang bisa diperbaiki malam itu juga.') },
+        p('Kamu boleh berkata materinya sulit setelah lolos ketiganya. Dalam banyak kasus, kamu akan berhenti di uji pertama dan menemukan sesuatu yang bisa diperbaiki malam itu juga.') +
+        p('Uji ketiga paling mudah dilupakan. Pembandingnya tidak harus dari dunia teknologi. Petugas asuransi, bidan, dan guru matematika menghadapi soal yang serupa setiap hari. Kalau kamu mengenal satu yang pandai, tanyakan bagaimana ia memulai, lalu tiru kalimat pembukanya untuk topikmu sendiri.') },
       { id: 'rumit', title: 'Kalau ternyata memang rumit', body:
         p('Ada topik yang tetap berat setelah disusun ulang. Menjelaskan kenapa dua laporan keuangan bisa berbeda karena waktu pencatatannya berbeda memang butuh beberapa langkah. Kamu tidak perlu memaksanya menjadi satu kalimat manis.',
           'Yang bisa kamu lakukan adalah memecahnya menurut keputusan. Tanyakan bagian mana yang harus dimengerti supaya orang ini bisa bertindak benar hari ini. Sampaikan bagian itu dulu. Sisanya boleh menyusul, atau tidak pernah disampaikan kalau memang tidak mengubah apa pun baginya.') +
@@ -65,7 +66,8 @@ export const points: Point[] = [
       { id: 'sebenarnya', title: 'Yang sebenarnya sedang kamu lihat', body:
         p('Sekilas itu obrolan kerja biasa. Kalau diperhatikan, montir senior tadi menyelesaikan masalah yang sama dengan masalahmu di ruang rapat: memindahkan pengetahuan yang rumit ke kepala orang lain supaya ia bertindak benar.',
           'Ia melakukannya di bawah tekanan waktu, dengan tangan berminyak, tanpa bahan tertulis. Cara yang tidak bekerja sudah lama ia buang. Yang tersisa di mulutnya adalah kalimat yang terbukti membuat orang baru langsung paham.',
-          'Orang inilah yang mungkin kamu anggap “susah diajak bicara teknis” kemarin.') },
+          'Orang inilah yang mungkin kamu anggap “susah diajak bicara teknis” kemarin.') +
+        p('Ada hal lain yang bisa kamu amati: kapan ia memilih bicara. Nasihat tentang rantai keluar tepat ketika rantainya sedang dipegang, tidak sehari sebelumnya di ruang pelatihan. Penjelasan yang datang pada saat dibutuhkan hampir tidak perlu diingat, karena langsung dipakai.') },
       { id: 'tanda', title: 'Tanda kamu akan melewatkannya', body:
         ul('Kamu merasa sedang “tidak bekerja” karena layarmu masih memuat.',
           'Kamu mendengar kata yang tidak kamu kenal, lalu berhenti menyimak.',
@@ -83,7 +85,8 @@ export const points: Point[] = [
       { id: 'pindah', title: 'Memindahkannya ke mejamu', body:
         p('Sore harinya, ambil satu kalimat dari catatanmu dan pinjam bentuknya. Montir tadi menyebut keadaan sehari-hari, bunyi yang akan terdengar, dan akibat bagi pelanggan. Coba terapkan pada sesuatu yang sedang kamu kerjakan:') +
         quote('“Kalau foto kerusakannya diunggah ukuran penuh, di sinyal bengkel gambarnya muter terus. Kasir mengira macet, lalu tekan dua kali, dan notanya jadi dobel. Jadi aplikasinya mengecilkan foto dulu.”') +
-        p('Kalimat itu bisa kamu ucapkan di depan pemilik bengkel tanpa slide. Ia juga lebih jelas daripada “perlu kompresi di sisi klien”, bahkan bagi rekan baru di timmu sendiri.') },
+        p('Kalimat itu bisa kamu ucapkan di depan pemilik bengkel tanpa slide. Ia juga lebih jelas daripada “perlu kompresi di sisi klien”, bahkan bagi rekan baru di timmu sendiri.') +
+        p('Kalau hasilnya masih terasa kaku, bacakan kepada orang bengkel itu sendiri dan tanyakan bagaimana ia akan mengatakannya. Ia mungkin memotong separuhnya. Biarkan. Versi yang sudah dipotong orang lapangan biasanya paling layak ditempel di layar bantuan, dan kamu bisa menyimpannya sebagai contoh untuk penjelasan berikutnya.') },
       { id: 'batas', title: 'Beberapa hal yang perlu dijaga', body:
         p('Mendengarkan tidak memberimu hak merekam. Jangan memotret papan, layar, atau orang tanpa izin, dan jangan menyebut nama atau kejadian yang memalukan ketika kamu menceritakannya di kantor. Kalau pembicaraannya menyangkut pelanggan tertentu atau urusan pribadi, menjauhlah.',
           'Ada juga waktu yang salah. Saat antrean panjang atau ada pekerjaan berbahaya, pertanyaanmu hanya menambah beban. Simpan dulu, lalu tanyakan sambil pamit.',
@@ -104,7 +107,8 @@ export const points: Point[] = [
         p('Ambil petugas loket bus antarkota. Dari balik kaca, pekerjaannya tampak seperti menerima uang dan memberi tiket.') +
         iceberg('Menjual satu tiket bus', 'Semua ini dikerjakan sambil menjawab orang berikutnya di antrean.', 'Uang masuk, tiket keluar',
           'Mengingat bus mana yang sering terlambat', 'Menahan dua kursi untuk rombongan yang belum datang', 'Menaksir penumpang mana yang akan turun di tengah jalan', 'Menenangkan orang yang ketinggalan bus', 'Mencocokkan uang dengan catatan di akhir giliran') +
-        p('Kalau diterjemahkan ke bahasamu, orang itu mengelola sumber daya terbatas, menangani pemesanan yang belum pasti, dan melakukan pencocokan data di bawah tekanan. Ia hanya tidak pernah menamainya begitu.') },
+        p('Kalau diterjemahkan ke bahasamu, orang itu mengelola sumber daya terbatas, menangani pemesanan yang belum pasti, dan melakukan pencocokan data di bawah tekanan. Ia hanya tidak pernah menamainya begitu.') +
+        p('Coba lakukan pembongkaran yang sama pada satu pekerjaan yang kamu lihat setiap hari, misalnya penjual sayur keliling atau petugas parkir. Tulis tiga hal yang harus ia putuskan tanpa bantuan catatan. Latihan pendek ini lebih ampuh daripada menasihati diri untuk rendah hati, karena rasa hormatnya tumbuh dari sesuatu yang kamu lihat sendiri.') },
       { id: 'kenapa', title: 'Kenapa anggapan awal ini berpengaruh', body:
         p('Nada bicara jarang bisa dipalsukan. Kalau di dalam hati kamu menganggap pendengarmu lambat, hal itu bocor lewat jeda yang terlalu panjang, senyum yang terlalu sabar, dan contoh yang terlalu kekanak-kanakan.',
           'Sebaliknya, saat kamu menganggap mereka ahli di bidang lain, beberapa hal berubah dengan sendirinya:') +
@@ -117,7 +121,9 @@ export const points: Point[] = [
       { id: 'lain', title: 'Contoh dari arah sebaliknya', body:
         p('Prinsip yang sama terasa jelas ketika kamu yang menjadi pendatang. Perawat berkata kepada keluargamu, “Pasien puasa mulai jam sepuluh malam. Kalau ada makanan di lambung waktu dibius, bisa naik dan masuk ke paru-paru.”',
           'Ia tidak memakai istilah aspirasi. Ia juga tidak berkata, “Pokoknya jangan makan ya, nanti bahaya.” Kalimat pertamanya memperlakukanmu sebagai orang yang bisa memahami sebab dan akibat. Kalimat kedua memperlakukanmu sebagai anak kecil.',
-          'Kamu bisa merasakan bedanya, meskipun kedua kalimat sama-sama bebas istilah. Jadi menghindari istilah saja belum cukup. Anggapan di belakangnya ikut terdengar.') },
+          'Kamu bisa merasakan bedanya, meskipun kedua kalimat sama-sama bebas istilah. Jadi menghindari istilah saja belum cukup. Anggapan di belakangnya ikut terdengar.') +
+        p('Bayangkan perawat itu bertanya kepadamu, “Ada obat rutin yang diminum?” Ia memerlukan pengetahuan yang hanya kamu punya. Percakapan antara dua ahli selalu berjalan dua arah: satu tahu tubuh secara umum, satu tahu tubuhnya sendiri. Hubunganmu dengan pengguna juga begitu. Kamu tahu sistemnya, mereka tahu hari Senin di tempat kerjanya.',
+          'Maka ukuran sederhana untuk penjelasanmu adalah berapa kali kamu bertanya. Kalau sepanjang pertemuan kamu tidak membutuhkan apa pun dari mereka, mungkin anggapan lama masih bekerja diam-diam.') },
       { id: 'patah', title: 'Di mana prinsip ini bisa meleset', body:
         p('Ada dua cara menyalahgunakannya. Yang pertama: menganggap semua orang ahli, lalu berhenti menerjemahkan. “Mereka pintar kok, pasti nanti paham.” Menghormati kemampuan orang tidak menggantikan usahamu untuk memilih kata.',
           'Yang kedua: menebak keahlian mereka dan memaksakan contoh dari sana. Berbicara kepada petani dengan perumpamaan sawah padahal kamu tidak mengerti sawah bisa terdengar menggelikan, bahkan merendahkan. Lebih aman bertanya dulu.') +
@@ -148,7 +154,8 @@ export const points: Point[] = [
           ['Kening berkerut.', 'Kamu mengira informasinya kurang.'],
           ['Kamu menambah.', 'Latar belakang, istilah, pengecualian.'],
           ['Beban naik.', 'Lebih banyak hal yang harus diingat sekaligus.'],
-          ['Benangnya putus.', 'Pertanyaan awal ikut terlupakan.']) },
+          ['Benangnya putus.', 'Pertanyaan awal ikut terlupakan.']) +
+        p('Kamu bisa merasakannya saat bertanya arah di kota asing. Jawaban “ikuti jalan ini sampai ketemu masjid” langsung bisa dipakai. Jawaban berisi tujuh belokan membuatmu mengangguk, lalu bertanya lagi kepada orang berikutnya di tikungan pertama.') },
       { id: 'harga', title: 'Yang ikut terbayar', body:
         receipt('Struk satu penjelasan yang diperpanjang', 'Tidak ada angka di sini, karena biayanya jarang terasa di hari yang sama.', 'satu rapat ulang',
           ['Halaman tambahan', 'waktu semua orang'],
@@ -166,7 +173,9 @@ export const points: Point[] = [
           { who: 'Admin gudang', text: 'Oh, yang itu! Pembelinya telepon terus.' },
           { who: 'Kamu', text: 'Nah, lewat jam tiga, pesanan masuk jadwal hari kerja berikutnya.', me: true },
           { who: 'Admin gudang', text: 'Pantas. Jumat kita selalu selesai kemas jam empat.' }) +
-        p('Kalimat terakhir itu tidak ada di dokumenmu mana pun. Ia muncul karena ada ruang untuk bicara.') },
+        p('Kalimat terakhir itu tidak ada di dokumenmu mana pun. Ia muncul karena ada ruang untuk bicara.') +
+        p('Kalau tidak ada kejadian yang mereka kenali, tunjukkan satu contoh kecil saat itu juga. Buat satu pesanan pukul tiga lewat lima di layar, lalu minta admin gudang membaca tanggal berangkatnya. Satu contoh yang dilihat sendiri bisa menggantikan banyak kalimat.',
+          'Hal yang kamu tahan jangan dibiarkan hilang. Tulis di kertas sebagai daftar “kalau ditanya”. Dengan begitu kamu tenang karena tidak melupakannya, dan pendengar tenang karena belum harus menanggungnya.') },
       { id: 'benar', title: 'Kapan menambah memang tepat', body:
         p('Mitos ini punya sisi benarnya. Tambahkan penjelasan ketika orangnya sudah berpijak dan meminta lebih: “Kalau dua gudang, bagaimana?” Pertanyaan yang spesifik adalah undangan, dan kamu boleh menjawab panjang.',
           'Menambah juga perlu ketika kamu sadar ada syarat penting yang belum disebut. Kalau jadwal itu berbeda pada hari libur nasional, admin gudang harus tahu, walaupun ia belum bertanya.',
@@ -192,7 +201,8 @@ export const points: Point[] = [
         p('Bagian yang tidak disebut juga menarik. Tidak ada sebab ilmiahnya, dan tidak ada riwayat resepnya. Kalau orang baru bertanya kenapa, barulah itu diceritakan.') },
       { id: 'kumpul', title: 'Langkah 1: kumpulkan satu contoh asli', body:
         p('Sebelum menulis punyamu, dengarkan dulu satu contoh dari orang di luar bidangmu. Tukang las, penjahit, guru renang, atau tetanggamu yang mengajari anaknya naik motor. Tulis kalimatnya apa adanya, lalu tandai mana yang terlihat, terkena, dan tindakan.',
-          'Latihan ini sebentar saja, tetapi membantu telingamu menangkap iramanya. Kalimat orang lapangan pendek, memakai kata kerja, dan hampir tidak pernah dimulai dengan “jadi secara garis besar”.') },
+          'Latihan ini sebentar saja, tetapi membantu telingamu menangkap iramanya. Kalimat orang lapangan pendek, memakai kata kerja, dan hampir tidak pernah dimulai dengan “jadi secara garis besar”.') +
+        p('Sebagai pemanasan, coba tandai nasihat penjahit ini: “Kalau benangnya terlalu kencang, kainnya mengerut. Pelanggan mengira ukurannya salah. Kendurkan sedikit, coba di kain sisa dulu.” Ketiga bagiannya ada, dan urutannya sama. Penjahit itu juga menambahkan cara mencoba dengan aman, sesuatu yang layak kamu tiru.') },
       { id: 'mentah', title: 'Langkah 2: ambil satu penjelasan teknis', body:
         p('Contoh yang akan kita kerjakan datang dari usaha penatu. Aplikasinya mencetak label untuk tiap kantong pakaian, dan kamu pernah menulis penjelasan ini untuk para pegawai:') +
         quote('“Printer label menggunakan koneksi Bluetooth yang dapat mengalami disconnect ketika perangkat masuk ke mode hemat daya. Dalam kondisi tersebut, job cetak akan masuk ke antrean dan dieksekusi setelah koneksi pulih, sehingga berpotensi terjadi duplikasi apabila pengguna melakukan cetak ulang.”') +
@@ -202,7 +212,8 @@ export const points: Point[] = [
           ['Terlihat', 'Apa yang tampak di layar, kertas, atau meja?', 'Labelnya tidak keluar, lampu printer mati'],
           ['Terkena', 'Siapa yang repot, dan bagaimana?', 'Kalau ditekan lagi, nanti keluar dua label, lalu pakaian orang bisa tertukar'],
           ['Tindakan', 'Satu gerakan apa yang benar?', 'Nyalakan printernya, tunggu. Jangan tekan cetak lagi']) +
-        p('Kotak kedua biasanya paling lama diisi. Kalau kamu hanya menulis “pengguna terganggu”, teruskan bertanya: terganggu bagaimana, siapa yang marah, kepada siapa? Di penatu, akibat yang ditakuti semua orang adalah kemeja milik pelanggan lain.') },
+        p('Kotak kedua biasanya paling lama diisi. Kalau kamu hanya menulis “pengguna terganggu”, teruskan bertanya: terganggu bagaimana, siapa yang marah, kepada siapa? Di penatu, akibat yang ditakuti semua orang adalah kemeja milik pelanggan lain.') +
+        p('Untuk kotak ketiga, tulis tindakan yang boleh dilakukan orang itu. “Hubungkan ulang perangkat lewat pengaturan” mungkin benar, tetapi pegawai penatu belum tentu memegang akses atau waktunya. Kalau tindakan yang tepat hanya bisa dilakukan olehmu, tuliskan siapa yang harus dihubungi dan apa yang dikerjakan sambil menunggu.') },
       { id: 'tulis', title: 'Langkah 4: jadikan tiga kalimat', body:
         vs('Sebelum dan sesudah', 'Versi awal', 'Versi tiga kalimat',
           ['Bluetooth mengalami disconnect', 'Kalau label tidak keluar dan lampu printer mati, printernya tidur.'],
@@ -239,11 +250,13 @@ export const points: Point[] = [
           ['Pertanyaan yang ia ajukan kepadamu', 'Ia membuatmu menemukan jawabannya sendiri'],
           ['Gambar coretan di kertas bekas', 'Ia membuang semua yang tidak perlu'],
           ['Rasa tidak dihakimi', 'Ia membuat salah terasa aman']) +
-        p('Baris terakhir tidak ada hubungannya dengan teknik menjelaskan, tetapi sering muncul dalam ingatan orang. Kita belajar lebih mudah dari orang yang tidak membuat kita merasa bodoh.') },
+        p('Baris terakhir tidak ada hubungannya dengan teknik menjelaskan, tetapi sering muncul dalam ingatan orang. Kita belajar lebih mudah dari orang yang tidak membuat kita merasa bodoh.') +
+        p('Kalau kamu kesulitan mengingat kalimatnya, ingat apa yang kamu lakukan sesudahnya. Mungkin kamu mulai memisahkan uang modal, atau berani membuka keran sendiri. Perubahan perilaku itu bukti yang lebih kuat daripada hafal ucapannya. Penjelasan yang baik kadang menghilang, sedangkan kebiasaannya tinggal.') },
       { id: 'buang', title: 'Apa yang tidak ia katakan?', body:
         p('Pertanyaan ini lebih sulit, dan lebih banyak mengajarkan. Penjelas yang baik pasti tahu lebih banyak daripada yang ia sampaikan. Apa yang ia tahan?',
           'Tukang ledeng tadi tidak menyebut satuan tekanan. Bibi di warung tidak menyinggung penyusutan. Mereka mungkin tidak tahu istilahnya, atau tahu dan memilih diam karena kamu belum memerlukannya. Hasilnya sama: kamu pulang membawa satu hal yang bisa dipakai.',
-          'Sekarang bandingkan dengan dirimu. Terakhir kali menjelaskan pekerjaanmu, adakah sesuatu yang sengaja tidak kamu sebutkan? Kalau tidak ada, mungkin kamu menyerahkan tugas memilah kepada pendengarmu.') },
+          'Sekarang bandingkan dengan dirimu. Terakhir kali menjelaskan pekerjaanmu, adakah sesuatu yang sengaja tidak kamu sebutkan? Kalau tidak ada, mungkin kamu menyerahkan tugas memilah kepada pendengarmu.') +
+        p('Coba tulis tiga hal yang menurutmu ia ketahui tetapi tidak disampaikan kepadamu. Lalu tanyakan apakah kamu akan lebih terbantu seandainya mendengarnya saat itu. Untuk sebagian besar orang jawabannya tidak. Dari situ kamu bisa melihat bahwa menahan rincian adalah bentuk perhatian, selama pintu untuk bertanya tetap dibuka.') },
       { id: 'banding', title: 'Letakkan dirimu di sebelahnya', body:
         p('Beri nilai kasar untuk dirimu sendiri pada kebiasaan berikut. Gambar di bawah hanya contoh isian, supaya kamu bisa membuat versimu di kertas.') +
         dots('Contoh isian satu orang', 'Buat versimu sendiri. Cari baris terlemah yang paling mudah dinaikkan.',
@@ -252,7 +265,8 @@ export const points: Point[] = [
           ['Memakai benda atau coretan', 2, 'Hanya kalau ada papan tulis.'],
           ['Menahan rincian', 3, 'Sudah lebih baik dalam tulisan.'],
           ['Ramah pada pertanyaan dasar', 4, 'Senang ditanya.']) +
-        p('Jangan memperbaiki semua barisnya. Dua hal yang naik sedikit akan lebih terasa daripada lima hal yang hanya diniatkan.') },
+        p('Jangan memperbaiki semua barisnya. Dua hal yang naik sedikit akan lebih terasa daripada lima hal yang hanya diniatkan.') +
+        p('Supaya penilaianmu tidak terlalu murah hati, minta satu rekan mengisi daftar yang sama tentang dirimu. Selisih kedua isian itu lebih menarik daripada angkanya. Kalau kamu memberi empat pada “ramah pada pertanyaan dasar” dan rekanmu memberi dua, tanyakan kejadian yang ia ingat, lalu dengarkan tanpa membela diri.') },
       { id: 'baca', title: 'Apa kata jawabanmu', body:
         ul(b('Kamu ingat orangnya, tetapi tidak ingat isinya.') + ' Yang kamu kagumi mungkin sikapnya. Mulailah dari sana: sabar, tidak menyindir, mau mengulang.',
           b('Kamu ingat isinya dengan rinci.') + ' Bagus, kamu punya contoh pola. Tulis ulang satu penjelasanmu dengan pola yang sama.',

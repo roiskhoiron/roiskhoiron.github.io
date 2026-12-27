@@ -46,7 +46,8 @@ export const points: Point[] = [
       { id: 'batas', title: 'Kadang memang alatnya', body:
         p('Kalau hanya gerbang utara yang mati sementara dua lainnya lancar, tuduhan ke pembaca kartu cukup beralasan. Prinsip titik temu bekerja dua arah: rusak bersama menunjuk ke tengah, rusak sendirian menunjuk ke ujung.',
           'Riwayat kode yang bersih juga tidak sepenuhnya membebaskan kode. Bisa saja kelemahannya sudah ada sejak awal dan menunggu keadaan yang tepat untuk muncul.',
-          'Jadi saat kamu mendengar dirimu berkata “padahal tidak ada yang menyentuhnya”, teruskan kalimat itu sampai selesai: “jadi, apa yang berubah tanpa disentuh siapa pun?” Versi yang lengkap memberimu pekerjaan berikutnya.') },
+          'Jadi saat kamu mendengar dirimu berkata “padahal tidak ada yang menyentuhnya”, teruskan kalimat itu sampai selesai: “jadi, apa yang berubah tanpa disentuh siapa pun?” Versi yang lengkap memberimu pekerjaan berikutnya.') +
+        p('Titik temu hanya memberi tahu tempat yang diperiksa lebih dulu, dan itu sudah sangat menghemat waktu.') },
     ],
   },
   {
@@ -73,7 +74,8 @@ export const points: Point[] = [
           'Laporan kedua datang saat kamu belum selesai dengan yang pertama.',
           'Orang di sekitar berkata “di sini juga” begitu ditanya.',
           'Lampu alatnya hijau, dan ia berperilaku seperti sedang menunggu sesuatu.') +
-        p('Tanda pertama yang paling kuat. Begitu penggantinya juga gagal, berhentilah menukar benda. Alat itu sudah membuktikan dirinya tidak bersalah, dan mencoba cadangan kedua hanya mengulang pertanyaan yang sudah dijawab.') },
+        p('Tanda pertama yang paling kuat. Begitu penggantinya juga gagal, berhentilah menukar benda. Alat itu sudah membuktikan dirinya tidak bersalah, dan mencoba cadangan kedua hanya mengulang pertanyaan yang sudah dijawab.') +
+        p('Tidak ada kabel baru yang akan mengubah jawabannya.') },
       { id: 'sepuluh', title: 'Sepuluh menit yang lebih baik', body:
         ol(b('Berdiri dan tanya ke meja sebelah') + ' sebelum menyentuh kabel. “Struk terakhirmu keluar jam berapa?” Dua menit cukup untuk semua meja.',
           b('Jaga toko tetap jalan.') + ' Sepakati nota tulis tangan atau struk lewat pesan supaya antrean bergerak.',
@@ -135,7 +137,8 @@ export const points: Point[] = [
         p('Ketiganya mengingatkan bahwa titik temu tidak selalu berupa benda. Ia bisa berupa tanggal pembelian, jadwal pemeriksaan, atau kebiasaan orang.') },
       { id: 'pakai', title: 'Memakainya sebelum ada kejadian', body:
         p('Prinsip ini juga berguna saat semuanya masih sehat. Kalau kamu sengaja memasang dua layanan supaya bisa saling menggantikan, periksa apa yang mereka pakai bersama. Dua penyedia pengiriman pesan yang dibayar dengan satu kartu dan diatur lewat satu akun surel masih menyimpan dua titik temu.',
-          'Kamu tidak harus menghilangkan semuanya. Titik temu sering ada karena murah dan praktis. Cukup ketahui letaknya, tulis, dan letakkan catatannya di tempat yang bisa dibuka ketika lampu padam.') },
+          'Kamu tidak harus menghilangkan semuanya. Titik temu sering ada karena murah dan praktis. Cukup ketahui letaknya, tulis, dan letakkan catatannya di tempat yang bisa dibuka ketika lampu padam.') +
+        p('Menemukannya saat gelap jauh lebih lama.') },
     ],
   },
   {
@@ -210,7 +213,8 @@ export const points: Point[] = [
           ['Siapa yang kena', 'Baru satu pelapor', 'Hubungi dua pemakai lain dari tempat berbeda'],
           ['Dipakai bersama', 'Belum pernah digambar', 'Telusuri satu data dari awal sampai akhir'],
           ['Yang berganti', 'Tidak ada yang mengaku', 'Cek tanggal, tagihan, surel penyedia, versi OS']) +
-        p('Sel yang kosong juga hasil. Kalau kamu tidak bisa menjawab “jam berapa berhenti”, berarti aplikasimu belum meninggalkan jejak yang cukup. Catat sebagai perbaikan setelah kejadian selesai.') },
+        p('Sel yang kosong juga hasil. Kalau kamu tidak bisa menjawab “jam berapa berhenti”, berarti aplikasimu belum meninggalkan jejak yang cukup. Catat sebagai perbaikan setelah kejadian selesai.') +
+        p('Satu baris log dengan jam yang jelas biasanya sudah cukup untuk kejadian berikutnya.') },
       { id: 'laporan', title: 'Kabarkan hasilnya', body:
         p('Empat jawaban tadi sudah hampir berbentuk laporan. Susun menjadi satu pesan supaya orang lain berhenti menebak:') +
         anatomy('Pesan setelah lima menit', 'Fakta lebih dulu, dugaan belakangan, lalu jalan sementara.',
@@ -238,7 +242,8 @@ export const points: Point[] = [
     sections: [
       { id: 'ingat', title: 'Ambil satu kejadian', body:
         p('Pikirkan satu kerusakan yang pencariannya berbelok jauh. Tidak harus di kantor. Bisa juga printer di rumah orang tua, internet yang kamu kira mati, atau kipas angin yang kamu bongkar padahal stopkontaknya yang longgar.',
-          'Tulis tiga baris saja: apa yang pertama kamu tuduh, apa penyebab sebenarnya, dan petunjuk apa yang akhirnya membelokkanmu. Baris ketiga biasanya paling sulit diingat, sekaligus paling berharga.') },
+          'Tulis tiga baris saja: apa yang pertama kamu tuduh, apa penyebab sebenarnya, dan petunjuk apa yang akhirnya membelokkanmu. Baris ketiga biasanya paling sulit diingat, sekaligus paling berharga.') +
+        p('Kalau tidak ingat, tanyakan kepada orang yang waktu itu ikut mencari. Ia mungkin mengingat momen beloknya dengan lebih jernih, karena yang gugur waktu itu dugaanmu.') },
       { id: 'kenapa', title: 'Kenapa benda itu yang kamu tuduh?', body:
         p('Tuduhan pertama jarang acak. Cocokkan dengan salah satu alasan berikut:') +
         table(['Alasan menuduh', 'Yang diungkapkannya tentang kamu'],

@@ -40,6 +40,9 @@ export const points: Point[] = [
           'Tulis hal yang tidak cocok di sebelahnya. Jangan dicoret sebelum ada penjelasannya.',
           'Sebutkan minimal satu dugaan lain yang juga menghasilkan angka seribu bulat.') +
         p('Langkah terakhir sangat membantu. Begitu ada dua tersangka, kamu otomatis mencari hal yang membedakan keduanya. Dengan satu tersangka, kamu hanya mencari pembenaran.') },
+      { id: 'dua-tersangka', title: 'Seribu bulat dari dua sisi', body:
+        p('Coba langkah keempat itu pada laporan toko. Dugaan kedua yang wajar adalah satu transaksi senilai seribu yang tidak ikut terhitung. Sekarang bandingkan keduanya: pembulatan seharusnya memberi selisih berbeda pada hari yang berbeda, sedangkan transaksi yang terlewat akan meninggalkan satu baris yang ada di daftar struk tetapi tidak ada di laporan.',
+          'Perbandingan itu langsung memberi dua pemeriksaan murah, dan keduanya tidak menyentuh kode. Kamu belum tahu siapa yang salah. Kamu hanya sudah berhenti bertanya kepada satu orang saja.') },
       { id: 'batas', title: 'Kapan boleh langsung percaya', body:
         p('Ada saatnya dugaan pertama layak langsung dicoba. Pesan error menunjuk nama berkas dan nomor baris. Bug muncul lima menit setelah kamu mengubah satu fungsi. Atau pemeriksaannya hanya butuh sepuluh detik dan tidak meninggalkan bekas.',
           'Pada keadaan seperti itu, bukti dari kasus ini sudah ada, atau biaya salahnya hampir nol. Silakan bergerak cepat. Yang perlu dihindari adalah bergerak cepat dengan alasan “dulu juga begitu”, lalu menganggap angka yang bergeser sebagai persetujuan. Pengalamanmu tetap berguna, asalkan ia mengantarmu ke tempat pemeriksaan dan tidak menjatuhkan vonis di jalan.') },
@@ -85,6 +88,9 @@ export const points: Point[] = [
         p('Tarik kembali secepatnya, dengan kalimat ringan:') +
         quote('“Tadi aku bilang sinyal, itu baru tebakan. Setelah kulihat datanya, jarak dua tagihannya hampir setengah jam. Tolong jangan disampaikan dulu ke pelanggan ya, nanti kukabari kalau sudah ada buktinya.”') +
         p('Kamu tidak kehilangan muka karena mengoreksi tebakan dalam sepuluh menit. Yang memalukan adalah pelanggan yang diberi tahu bahwa sinyalnya jelek, lalu mengalami hal sama saat memakai Wi-Fi kantor.') },
+      { id: 'dua-orang', title: 'Kalau yang berkata “pasti” orang lain', body:
+        p('Situasi ini juga datang dari arah sebaliknya. Rekan yang lebih senior melirik layarmu dan berkata, “Itu mah pasti tombolnya kepencet dua kali.” Membantahnya terasa tidak sopan, sedangkan menurutinya bisa menghabiskan sepagian.',
+          'Jawab dengan meminta tempat melihat: “Bisa jadi. Kalau itu penyebabnya, di datanya kelihatan seperti apa ya?” Kamu mendapat pengalamannya, dan kamu juga mendapat pemeriksaannya. Orang yang benar-benar pernah menangani kasus itu biasanya senang menjelaskan cirinya. Kalau cirinya tidak ada di pesananmu, kalian berdua sampai pada kesimpulan yang sama tanpa perlu berdebat.') },
       { id: 'kecuali', title: 'Kalau tebakannya memang benar', body:
         p('Sering kali dugaan semenit itu tepat. Sepuluh menit tadi tidak terbuang, karena sekarang kamu punya bukti untuk ditempel di tiket dan contoh data untuk menguji perbaikannya.',
           'Untuk gangguan yang sedang berjalan, urutannya boleh lebih pendek. Tahan dulu akibatnya, misalnya dengan menonaktifkan penagihan ulang, lalu kembali ke data. Menahan kerusakan tidak butuh kepastian soal penyebab. Memperbaiki penyebab butuh.') },
@@ -124,6 +130,9 @@ export const points: Point[] = [
           '“Kucurigai kata sandi database, ' + b('karena pesan errornya menyebut itu') + '.” Ini sudah punya pijakan di kasus sekarang.') +
         p('Kalimat pertama tidak salah. Ia hanya belum boleh menghasilkan perubahan kode. Batasnya sederhana: pengalaman boleh menentukan pemeriksaan berikutnya, sedangkan perubahan yang akan menetap harus didukung bukti dari kasus ini.',
           'Dalam tim, kebiasaan ini juga menolong anggota yang lebih baru. Ketika orang paling senior berkata “pasti cache”, jarang ada yang berani bertanya balik. Kalau ia berkata “dulu pernah cache, coba dicek”, orang lain tahu bahwa masih ada ruang untuk hasil yang berbeda.') },
+      { id: 'uji-diri', title: 'Pertanyaan yang memisahkan keduanya', body:
+        p('Saat ragu apakah kamu sedang memegang bukti atau ingatan, tanyakan: “Kalau aku orang baru yang belum pernah melihat bug lama itu, apakah data di layar ini tetap mengarahkanku ke sana?”',
+          'Untuk kasus login tadi, orang baru akan membaca pesan error soal kata sandi database dan mulai dari situ. Ia tidak punya kenangan tentang sertifikat, jadi tidak ada yang menutupi pandangannya. Meminjam mata orang baru selama satu menit sudah cukup untuk melihat apa yang sebenarnya tertulis.') },
       { id: 'batas', title: 'Kapan pengalaman cukup', body:
         p('Prinsip ini melunak ketika tindakannya murah dan bisa dibatalkan. Memulai ulang layanan yang macet karena “biasanya menolong” boleh saja dilakukan untuk memulihkan pemakai, asal kamu menyimpan lognya lebih dulu dan tidak menulis “penyebab: butuh dimulai ulang”.',
           'Pengalaman yang sangat spesifik juga punya bobot lebih. Kalau modul yang sama rusak dengan pesan yang sama setelah jenis rilis yang sama, itu mendekati bukti. Tetap periksa, tetapi kamu boleh memeriksanya paling dulu. Semakin umum kemiripannya, semakin sedikit yang boleh kamu simpulkan darinya.') },
@@ -171,6 +180,10 @@ export const points: Point[] = [
           'Adakah satu transaksi yang nilainya persis sebesar selisih, atau separuhnya?',
           'Berapa selisih terbesar yang mungkin dihasilkan dugaanku, dan apakah angka ini muat di dalamnya?') +
         p('Pertanyaan ketiga berlaku untuk dugaan apa pun. Setiap penyebab punya jangkauan. Penyebab yang paling banter menghasilkan lima puluh rupiah tidak bisa dimintai tanggung jawab atas seribu.') },
+      { id: 'terapan', title: 'Dicoba pada selisih 27.000', body:
+        p('Misalkan kasir sebuah kantin sekolah melapor bahwa aplikasi mencatat 27.000 lebih banyak daripada uang di laci. Kamu belum membuka kode, dan sudah bisa bertanya.',
+          'Apakah sama di hari lain? Kemarin cocok, jadi ini kejadian tunggal. Adakah transaksi 27.000, atau 13.500? Tidak ada. Apakah habis dibagi 9? Ya. Lalu kamu mencari pasangan angka yang mungkin tertukar dan menemukan satu pembayaran yang tercatat 63.000, sedangkan nota kertasnya 36.000.',
+          'Seluruh pencarian itu memakai daftar transaksi dan kalkulator. Seandainya kamu mulai dari berkas pembulatan, tidak satu pun barisnya akan memberi tahu bahwa seseorang salah ketik saat antrean sedang panjang.') },
       { id: 'benar', title: 'Kapan pembulatan memang pelakunya', body:
         p('Kadang tuduhan itu tepat. Struk membulatkan diskon per barang, sedangkan laporan membulatkannya sekali di akhir. Keduanya benar menurut aturannya sendiri, dan hasilnya berbeda beberapa rupiah setiap hari ramai. Pada kasus ini cirinya lengkap: kecil, berubah, dan lenyap di hari tanpa diskon.',
           'Perbaikannya pun mengikuti penyebabnya, yaitu memilih satu aturan dan memakainya di semua tempat. Menyimpan uang sebagai bilangan bulat rupiah juga banyak membantu.',
@@ -190,7 +203,7 @@ export const points: Point[] = [
           b('Apa yang tidak cocok dengan dugaan ini?') + ' Tulis apa adanya, tanpa penjelasan.') +
         p('Kalau nomor satu kosong, cari satu bukti dulu. Kalau nomor dua berisi, lingkari. Keputusan mengubah kode baru diambil setelah keduanya terisi.') +
         fig('Jalan sebuah dugaan', 'Kotak yang disorot adalah tempat paling banyak petunjuk ditemukan.',
-          row(node('Dugaan', '“Pasti karena…”'), arr(), ask('Ada bukti dari kasus ini?'), arr('ada'), node('Yang tidak cocok', 'Lingkari', true), arr(), node('Uji', 'Satu pemeriksaan kecil')),) },
+          row(node('Dugaan', '“Pasti karena…”'), arr(), ask('Ada bukti dari kasus ini?'), arr('ada'), node('Yang tidak cocok', 'Lingkari', true), arr(), node('Uji', 'Satu pemeriksaan kecil'))) },
       { id: 'kasus', title: 'Contoh: denda yang kelebihan sehari', body:
         p('Sebuah aplikasi perpustakaan sekolah menghitung denda keterlambatan 500 rupiah per hari. Seorang siswa mengembalikan buku terlambat tiga hari, tetapi ditagih 2.000. Petugas perpustakaan melapor.',
           'Dugaan yang muncul seketika: “Pasti zona waktu.” Kamu pernah melihat tanggal bergeser sehari karena server memakai waktu dunia, sedangkan pemakainya di Indonesia. Tuliskan persis seperti itu di baris paling atas.') },
@@ -211,6 +224,9 @@ export const points: Point[] = [
           b('Tidak cocok:') + ' yang tepat waktu tetap nol. Mungkin ada pemeriksaan “terlambat atau tidak” sebelum hitungan hari.',
           b('Pemeriksaan:') + ' hitung satu buku yang kembali tanggal 11 untuk jatuh tempo tanggal 10. Kalau dugaan benar, hasilnya dua hari.') +
         p('Perhatikan baris “tidak cocok”. Ia tetap terisi walaupun dugaan kedua jauh lebih kuat. Penjelasan yang ditulis di sebelahnya memakai kata “mungkin”, dan bisa diperiksa dengan membaca beberapa baris kode.') },
+      { id: 'hasil', title: 'Membaca hasil pemeriksaannya', body:
+        p('Kamu menjalankan peminjaman buatan itu di salinan data, dan tagihannya keluar dua hari. Persis seperti yang ditulis. Baru sekarang kode dibuka, dengan tujuan yang jelas: mencari tempat jumlah hari dihitung, lalu melihat apakah hari jatuh tempo ikut masuk.',
+          'Seandainya hasilnya satu hari, dugaan kedua gugur dan kamu kembali ke tabel contoh untuk mencari keganjilan lain. Dua hasil itu sama-sama membuatmu maju. Yang membuat jalan di tempat adalah pemeriksaan yang hasil apa pun bisa dianggap mendukung.') },
       { id: 'jebakan', title: 'Tiga cara metode ini gagal', body:
         ul(b('Bukti yang terlalu umum.') + ' “Aplikasinya memang memakai tanggal” cocok untuk dugaan apa pun. Bukti yang baik akan terlihat berbeda seandainya dugaanmu salah.',
           b('Kolom kedua yang selalu kosong.') + ' Kalau kamu tidak menemukan apa pun yang ganjil, coba minta satu contoh lagi. Satu kasus sering terlalu sedikit untuk memperlihatkan keganjilan.',
@@ -263,12 +279,15 @@ export const points: Point[] = [
         cycle('Putaran kecil di setiap bug', 'Satu putaran hanya butuh dua kalimat. Nilainya muncul setelah beberapa kali.', 'Tebakan',
           ['Tulis', 'dugaan pertama begitu ia muncul.'], ['Cari', 'penyebabnya seperti biasa.'], ['Cocokkan', 'dugaan dengan hasil akhirnya.'], ['Geser', 'posisi tersangkamu naik atau turun.']) +
         p('Setelah sepuluh bug, kamu akan melihat polanya. Kalau tersangka utamamu benar tujuh kali, selamat, firasatmu bisa diandalkan untuk memilih tempat mulai. Kalau benar dua kali, kamu baru saja menemukan sumber jam kerja yang hilang.') },
+      { id: 'akibat', title: 'Apa yang ia ambil darimu?', body:
+        p('Ingat satu kali ketika tersangka langgananmu ternyata bersih. Berapa lama kamu bertahan sebelum melepasnya? Kalau hanya beberapa menit, kebiasaanmu sehat. Kalau berjam-jam, cari tahu apa yang membuatmu bertahan: tidak punya dugaan lain, malu menarik ucapan, atau hasil yang samar sehingga bisa dibaca dua arah.',
+          'Masing-masing menunjuk perbaikan yang berbeda. Yang pertama butuh dugaan cadangan sejak awal. Yang kedua butuh kebiasaan menyebut tebakan sebagai tebakan. Yang ketiga butuh pemeriksaan yang jawabannya tegas.') },
       { id: 'tim', title: 'Kalau tersangkanya milik bersama', body:
         p('Tim juga punya langganan. Biasanya terdengar dari lelucon yang diulang: “Belum restart ya?” atau “Pasti API sebelah.” Lelucon itu menyenangkan, dan ia juga bisa membuat orang berhenti mencari.',
           'Coba tanyakan dengan ringan dalam obrolan berikutnya: “Dari lima masalah terakhir, berapa yang memang salah API sebelah?” Kalau jawabannya sedikit, tim di sebelah itu mungkin sudah lama menerima laporan yang seharusnya tidak dikirim kepadanya.') },
       { id: 'langkah', title: 'Satu langkah berikutnya', body:
         p('Buat satu catatan bernama ' + c('tebakan.md') + ' atau satu halaman kosong di buku. Isi baris pertamanya dengan tersangka langgananmu dan tanggal hari ini. Saat bug berikutnya datang, tulis dugaan pertamamu di bawahnya sebelum membuka kode.',
-          'Tujuannya bukan mempermalukan firasatmu. Kamu sedang mengajarinya. Firasat hanya bisa membaik kalau ia diberi tahu setiap kali meleset, dan selama ini mungkin belum pernah ada yang memberi tahu.') },
+          'Anggap catatan ini sebagai cara mengajari firasatmu. Firasat hanya bisa membaik kalau ia diberi tahu setiap kali meleset, dan selama ini mungkin belum pernah ada yang memberi tahu.') },
     ],
   },
 ];

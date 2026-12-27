@@ -30,7 +30,8 @@ export const points: Point[] = [
       { id: 'os', title: 'OS: perubahan yang datang orang per orang', body:
         p('Pembaruan OS paling sulit dibaca karena tidak terjadi serempak. Hari ini satu pelanggan apotek kehilangan notifikasinya, pekan berikutnya tiga orang. Laporannya terlihat seperti keluhan acak.',
           'Yang sering berubah adalah aturan izin dan pekerjaan di latar belakang. Contoh nyatanya, Android versi baru mewajibkan izin khusus untuk menampilkan notifikasi, dan Android juga dapat mencabut izin dari aplikasi yang lama tidak dibuka. Aplikasi pengingat obat yang jarang dibuka karena “sudah jalan sendiri” berada tepat di jalur aturan itu.',
-          'Karena itu, saat menerima laporan aneh dari satu dua orang, tanyakan versi OS dan kapan terakhir diperbarui. Dua jawaban yang sama sudah cukup untuk mulai curiga.') },
+          'Karena itu, saat menerima laporan aneh dari satu dua orang, tanyakan versi OS dan kapan terakhir diperbarui. Dua jawaban yang sama sudah cukup untuk mulai curiga.') +
+        p('Tanyakan juga merek HP-nya, sebab sebagian produsen menambahkan aturan penghemat baterai sendiri.') },
       { id: 'tumpuk', title: 'Ketiganya bisa menumpuk', body:
         p('Kalau aplikasi lama tidak ditengok, perubahan-perubahan ini menumpuk tanpa terlihat. Kamu memperbaiki sertifikat dan mengira selesai, padahal izin notifikasi sudah mati berminggu-minggu di baliknya.') +
         stack('Lapisan sebuah pengingat obat', 'Notifikasi baru sampai kalau semua lapisan sehat pada saat yang sama.',
@@ -59,7 +60,8 @@ export const points: Point[] = [
       { id: 'momen', title: 'Menit setelah lega', body:
         p('Ambil contoh sistem pemantau oksigen di kolam budidaya lele. Semalaman data berhenti masuk. Pagi ini kamu menemukan penyebabnya, memperbaikinya, dan angka oksigen kembali mengalir ke layar.',
           'Tubuhmu ingin berhenti di sini. Kamu sudah tegang berjam-jam, pemilik kolam sudah berterima kasih, dan masalah yang dilaporkan memang sudah hilang. Untuk iseng, kamu mengangkat sensor uji dari air supaya angkanya jatuh melewati batas bahaya.',
-          'Angkanya jatuh. HP di sakumu tidak bergetar.') },
+          'Angkanya jatuh. HP di sakumu tidak bergetar.') +
+        p('Hening itu terasa lebih panjang daripada seluruh malam sebelumnya, dan kamu mulai menghitung sudah berapa lama ia begitu.') },
       { id: 'terjadi', title: 'Yang sebenarnya terjadi', body:
         p('Ada dua kerusakan, dan yang pertama menutupi yang kedua. Selama data tidak masuk, alarm memang tidak punya alasan untuk berbunyi. Diamnya terlihat wajar. Baru ketika data kembali, diamnya menjadi aneh, dan hanya terlihat oleh orang yang sengaja memancingnya.',
           'Aplikasi yang lama tidak ditengok sering seperti ini. Berbulan-bulan tanpa pemeriksaan memberi waktu bagi beberapa hal untuk rusak sendiri-sendiri. Kerusakan yang ketahuan hanyalah yang paling berisik.') +
@@ -118,7 +120,8 @@ export const points: Point[] = [
       { id: 'lain', title: 'Di bengkel dan di klinik', body:
         p('Montir yang baik tidak menyerahkan mobil begitu mesinnya menyala. Ia membawanya berputar sebentar, mengerem, menikung, dan mendengarkan. Keluhan awalnya “mobil mogok”, tetapi yang dibutuhkan pemilik adalah sampai di rumah.',
           'Klinik melakukan hal serupa dengan jadwal kontrol. Demam yang turun adalah kabar baik, dan pasien tetap diminta datang lagi beberapa hari kemudian. Ada masalah yang baru terlihat setelah masalah pertama mereda.',
-          'Keduanya memisahkan dua pertanyaan: apakah gejalanya hilang, dan apakah fungsinya kembali. Programmer sering hanya sempat menjawab yang pertama, sebab laporan yang masuk memang berisi gejala.') },
+          'Keduanya memisahkan dua pertanyaan: apakah gejalanya hilang, dan apakah fungsinya kembali. Programmer sering hanya sempat menjawab yang pertama, sebab laporan yang masuk memang berisi gejala.') +
+        p('Karena itu fungsinya harus kamu tanyakan sendiri, walaupun tidak ada yang memintanya.') },
       { id: 'tingkat', title: 'Tiga tingkat kata “selesai”', body:
         table(['Tingkat', 'Buktinya', 'Yang boleh kamu katakan'],
           ['Gejala hilang', 'Error tidak muncul lagi', '“Penyebabnya ketemu, sedang kami uji.”'],
@@ -170,7 +173,8 @@ export const points: Point[] = [
         p('Ada tempat yang memang memakai sertifikat buatan sendiri, misalnya server uji di laptop. Bahkan di sana ada cara yang lebih baik, yaitu memasukkan penerbit buatanmu ke daftar yang dipercaya, khusus di lingkungan uji. Pemeriksaannya tetap hidup.',
           'Alat diagnosa juga boleh mengabaikan pemeriksaan untuk melihat isi jawaban, seperti ' + c('curl -k') + ', selama kamu tidak mengirim rahasia lewat sana dan perintahnya tidak menetap di skrip.',
           'Kalau kamu mewarisi proyek, cari jejaknya sekarang. Kata kunci seperti ' + c('rejectUnauthorized: false') + ' atau ' + c('verify=False') + ' sering tertinggal dari pagi yang panik beberapa tahun lalu.') +
-        quote('“Kita perbarui sertifikatnya, sekitar setengah jam. Mematikan pemeriksaannya memang lebih cepat, tetapi setelah itu aplikasi tidak bisa lagi membedakan server kita dari server palsu.”') },
+        quote('“Kita perbarui sertifikatnya, sekitar setengah jam. Mematikan pemeriksaannya memang lebih cepat, tetapi setelah itu aplikasi tidak bisa lagi membedakan server kita dari server palsu.”') +
+        p('Hapus dengan hati-hati setelah sertifikatnya sehat.') },
     ],
   },
   {
@@ -237,7 +241,8 @@ export const points: Point[] = [
           'Token akses yang mati di tengah presentasi.',
           'Masa percobaan gratis yang diam-diam berubah menjadi tagihan.',
           'Kartu bank yang diganti, lalu tiga langganan berhenti menyusul.') +
-        p('Pilih satu yang paling merepotkan, lalu jawab bagian berikutnya dengan kejadian itu di kepala.') },
+        p('Pilih satu yang paling merepotkan, lalu jawab bagian berikutnya dengan kejadian itu di kepala.') +
+        p('Kejadian kecil juga boleh, asal kamu masih ingat urutannya.') },
       { id: 'tanya', title: 'Empat pertanyaan', body:
         ol(b('Siapa yang pertama menyadarinya?') + ' Kamu, rekan, pelanggan, atau petugas di loket?',
           b('Apakah sebenarnya ada peringatan?') + ' Kalau ada, sampai ke mana dan kenapa tidak bergerak dari sana?',

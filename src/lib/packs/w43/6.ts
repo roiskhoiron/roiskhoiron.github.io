@@ -18,10 +18,12 @@ export const points: Point[] = [
       { id: 'gambar', title: 'Satu gambar', body:
         p('Gambarnya boleh dua piring di meja, coretan di kertas, foto rak, atau tangkapan satu layar. Syaratnya, orang bisa menebak maksudnya sebelum kamu selesai bicara.',
           'Uji dengan menutup keterangannya. Kalau tanpa keterangan gambarnya tidak berarti apa-apa, yang bekerja selama ini adalah keterangannya. Cari gambar lain.',
-          'Benda nyata sering mengalahkan slide. Benda bisa dipegang dan digeser oleh siapa pun, sehingga orang lain juga bisa ikut menjelaskan. Slide hanya bisa digeser olehmu.') },
+          'Benda nyata sering mengalahkan slide. Benda bisa dipegang dan digeser oleh siapa pun, sehingga orang lain juga bisa ikut menjelaskan. Slide hanya bisa digeser olehmu.') +
+        p('Foto dari tempat kerja mereka sendiri punya tenaga tambahan. Orang langsung mengenali rak, meja, dan sudutnya, lalu mulai membetulkan: “Itu foto pagi, kalau siang penuh.” Minta izin sebelum memotret, dan pastikan tidak ada wajah atau data pelanggan yang ikut terlihat.') },
       { id: 'akibat', title: 'Satu akibat', body:
         p('Sebutkan siapa yang mengalaminya, kapan, dan apa yang ia rasakan. “Pembeli kedua sudah bayar, lalu ayamnya habis.” Satu kalimat, satu orang.',
-          'Kamu mungkin punya lima akibat. Pilih yang paling dekat dengan orang di ruangan. Untuk pemilik usaha, barangkali uang yang harus dikembalikan. Untuk kasir, wajah pembeli yang marah. Sisanya disimpan, dan dikeluarkan kalau ditanya.') },
+          'Kamu mungkin punya lima akibat. Pilih yang paling dekat dengan orang di ruangan. Untuk pemilik usaha, barangkali uang yang harus dikembalikan. Untuk kasir, wajah pembeli yang marah. Sisanya disimpan, dan dikeluarkan kalau ditanya.') +
+        p('Uji pilihanmu dengan bertanya siapa yang akan bereaksi paling cepat. Kalau semua akibat hanya menyebut “sistem” atau “laporan”, cari lagi sampai ada orangnya. Akibat yang terlalu besar juga kurang membantu. “Usaha bisa rugi” terdengar serius, tetapi tidak menunjuk kejadian mana pun yang bisa diingat.') },
       { id: 'pilihan', title: 'Satu pilihan, lengkap dengan harganya', body:
         p('“Satu pilihan” berarti satu hal yang harus diputuskan, dengan beberapa jawaban yang mungkin. Setiap jawaban punya harga, dan harga itu diucapkan sebelum orang memilih.') +
         table(['Jawaban', 'Yang didapat', 'Yang dibayar'],
@@ -29,12 +31,14 @@ export const points: Point[] = [
           ['Sisa tiga, tanya dapur', 'Porsi terakhir dipastikan', 'Antrean sedikit lebih lambat'],
           ['Biarkan seperti sekarang', 'Tidak ada pekerjaan baru', 'Kasir terus menanggung keluhan']) +
         p('Selalu sertakan pilihan untuk tidak melakukan apa-apa. Itu jawaban yang sah, dan menyebutkannya menunjukkan bahwa kamu tidak sedang menjual sesuatu.',
-          'Kalau kamu punya saran, sampaikan juga beserta alasannya. Orang datang kepadamu karena pengetahuanmu, jadi menyembunyikan pendapat tidak menolong. Pisahkan saja dengan jelas mana fakta dan mana saranmu.') },
+          'Kalau kamu punya saran, sampaikan juga beserta alasannya. Orang datang kepadamu karena pengetahuanmu, jadi menyembunyikan pendapat tidak menolong. Pisahkan saja dengan jelas mana fakta dan mana saranmu.') +
+        p('Urutannya boleh kamu atur, tetapi panjang uraiannya sebaiknya seimbang. Pilihan yang kamu sukai cenderung mendapat tiga kalimat hangat, dan yang lain satu kalimat dingin. Pendengar menangkap condongnya tanpa bisa menyebutnya.') },
       { id: 'tutup', title: 'Ganti kalimat penutupnya', body:
         fig('Pertanyaan yang membuka mulut', 'Orang lebih mudah bercerita daripada mengaku bingung.',
           row(node('“Ada pertanyaan?”', 'Harus mengaku belum paham'), arr('ganti'), node('“Pernah terjadi di sini?”', 'Tinggal mengingat', true)),
           row(ask('Mereka bercerita?'), arr('ya'), node('Dengarkan, lalu pilih bersama'))) +
-        p('Kalau jawabannya cerita, kamu tahu mereka menangkap maksudmu. Kalau jawabannya “belum pernah”, kamu mendapat informasi yang sama pentingnya: mungkin masalah ini belum layak dibayar mahal.') },
+        p('Kalau jawabannya cerita, kamu tahu mereka menangkap maksudmu. Kalau jawabannya “belum pernah”, kamu mendapat informasi yang sama pentingnya: mungkin masalah ini belum layak dibayar mahal.') +
+        p('Setelah pilihannya diambil, minta satu orang mengucapkannya kembali dan sepakati kapan dilihat lagi. “Kita coba dua akhir pekan, lalu kita hitung lagi kejadiannya.” Keputusan yang punya tanggal tinjau terasa lebih ringan diambil, karena semua orang tahu masih ada kesempatan membetulkannya. Tulis tanggal itu di pesan penutup rapat.') },
       { id: 'batas', title: 'Yang tidak boleh ikut dibuang', body:
         p('Kesederhanaan punya dua pagar. Yang pertama: ' + b('jangan membuang bagian yang mengubah keputusan.') + ' Kemungkinan jual ganda yang masih tersisa harus tetap disebut, walaupun merusak kalimat yang sudah rapi.',
           'Yang kedua menyangkut nada. Jangan memakai suara seperti sedang bicara kepada anak kecil. Orang di hadapanmu ahli di bidangnya, dan belum mendengar istilahmu. Itu saja bedanya.',
@@ -60,12 +64,14 @@ export const points: Point[] = [
       { id: 'kenapa', title: 'Kenapa coretan jelek bekerja', body:
         p('Gambar di tisu lahir di depan mata mereka. Setiap garis muncul bersamaan dengan kata yang menjelaskannya, sehingga tidak ada yang harus mengejar. Diagram yang sudah jadi datang sekaligus, dan orang tidak tahu harus mulai melihat dari mana.',
           'Bentuknya yang kasar juga memberi izin. Orang segan mengubah slide yang rapi, tetapi tidak segan merebut pena dan menambahkan satu garis pada tisu. Ketika itu terjadi, gambarnya sudah menjadi milik bersama.',
-          'Terakhir, tisu itu kecil. Kamu terpaksa memilih satu hal untuk digambar, dan pilihan itulah yang selama ini kurang di slidemu.') },
+          'Terakhir, tisu itu kecil. Kamu terpaksa memilih satu hal untuk digambar, dan pilihan itulah yang selama ini kurang di slidemu.') +
+        p('Ada hal kecil lain yang bekerja: mata semua orang turun ke meja yang sama. Pada slide, semua wajah menghadap layar dan kamu berdiri sendirian di sampingnya. Pada tisu, kalian membungkuk bersama, dan jarak antara penjelas dan pendengar ikut mengecil.') },
       { id: 'tanda', title: 'Tanda bahwa kamu perlu pena', body:
         ul('Kamu sudah dua kali berkata “bayangkan saja”.',
           'Dua orang setuju, tetapi ternyata membayangkan hal yang berbeda.',
           'Ada yang bertanya “yang mana?” sambil menunjuk udara.',
-          'Pembahasannya menyangkut urutan, jarak, atau waktu tunggu.') },
+          'Pembahasannya menyangkut urutan, jarak, atau waktu tunggu.') +
+        p('Tanda kedua sering baru terlihat belakangan. Pengelola dan admin sama-sama berkata “nanti dapur dikabari”, yang satu membayangkan telepon, yang lain membayangkan pesan grup. Begitu kamu menggambar panah dari pesanan ke dapur dan bertanya lewat apa, perbedaannya muncul di atas kertas.') },
       { id: 'sepuluh', title: 'Sepuluh menit dengan selembar tisu', body:
         story('Menggambar tanpa bakat menggambar', 'Lingkaran, garis, dan angka jam sudah cukup.',
           { at: 'Menit 0', title: 'Pilih satu kejadian', text: 'Pesanan masuk, dapur terlambat tahu. Jangan menggambar seluruh sistem.' },
@@ -74,7 +80,8 @@ export const points: Point[] = [
           { at: 'Menit 3', title: 'Bertanya, lalu letakkan pena', text: '“Pernah terjadi di sini?” Pena ditaruh di tengah meja.', mood: 'up' },
           { at: 'Menit 4–8', title: 'Biarkan mereka mengubahnya', text: 'Tambahkan HP, pasar, dan baterai kalau mereka menyebutnya.', mood: 'up' },
           { at: 'Menit 9', title: 'Potret hasilnya', text: 'Kirim ke grup dengan satu kalimat keputusan.' }) +
-        p('Menaruh pena di tengah meja adalah undangan tanpa kata. Kalau pena tetap di tanganmu, gambarnya tetap punyamu.') },
+        p('Menaruh pena di tengah meja adalah undangan tanpa kata. Kalau pena tetap di tanganmu, gambarnya tetap punyamu.') +
+        p('Kalau tanganmu gugup, latih tiga bentuk saja: lingkaran untuk benda, kotak untuk tempat, garis untuk perpindahan. Beri nama dengan huruf besar supaya terbaca dari seberang meja. Selebihnya biarkan ucapanmu yang bekerja. Orang akan mengingat angka tiga dan empat, dan tidak ada yang mengingat apakah piringmu bulat.') },
       { id: 'simpan', title: 'Tisu mudah hilang', body:
         p('Coretan yang hidup di rapat bisa menjadi teka-teki besok pagi. Orang yang tidak hadir hanya melihat lingkaran dan angka. Jadi kirim fotonya beserta isi pembicaraannya:') +
         quote('“Hasil obrolan tadi: pesanan luar kota masuk pukul tiga, dapur baru melihat pukul empat karena HP dibawa ke pasar. Diputuskan: HP dapur diganti baterainya besok, dan setiap pesanan baru berbunyi di sana. Yang belum terjawab: siapa yang memegang waktu juru masak libur?”') +
@@ -103,11 +110,13 @@ export const points: Point[] = [
         p('Kita jarang menghapus risiko karena licik. Alasannya sering terdengar mulia: tidak mau membuat orang khawatir, tidak mau memperpanjang rapat, atau merasa orangnya tidak akan mengerti.',
           'Alasan ketiga perlu diwaspadai. Di dalamnya ada keputusan yang kamu ambil atas nama orang lain: “Ia tidak sanggup menghadapi ini.” Kamu sudah merendahkannya, walaupun nadamu hangat.') +
         iceberg('Di balik “tenang saja”', 'Pendengar hanya menerima bagian atas, dan mengira itu seluruhnya.', '“Tenang saja, aman”',
-          'Ada keadaan yang belum diuji', 'Biaya yang akan muncul tiga bulan lagi', 'Pilihan lain yang tidak disebut', 'Dugaan bahwa mereka tidak akan paham') },
+          'Ada keadaan yang belum diuji', 'Biaya yang akan muncul tiga bulan lagi', 'Pilihan lain yang tidak disebut', 'Dugaan bahwa mereka tidak akan paham') +
+        p('Ada juga dorongan yang lebih sederhana: kamu ingin disukai. Kabar baik membuat pertemuan hangat, dan kamu pulang dengan perasaan enak. Biayanya ditagih kemudian, kepada orang yang tidak pernah tahu bahwa ia sedang berutang.') },
       { id: 'domain', title: 'Contoh dari tukang bangunan', body:
         p('Kamu merenovasi kamar mandi. Tukangnya berkata, “Kalau pipa lama tidak diganti sekarang, bisa saja masih kuat lima tahun. Bisa juga bocor tahun depan, dan keramiknya harus dibongkar lagi. Ganti sekarang nambah sekian. Aku sendiri akan menggantinya.”',
           'Tidak ada istilah di sana. Risikonya disebut, ketidakpastiannya disebut, harganya disebut, dan sarannya terpisah dari faktanya. Kamu mungkin memilih tidak mengganti, dan kalau tahun depan bocor kamu tidak akan merasa ditipu.',
-          'Bandingkan dengan tukang yang hanya berkata “pipanya masih oke”. Kalimatnya lebih menenangkan pada hari itu, dan jauh lebih mahal pada hari bocornya.') },
+          'Bandingkan dengan tukang yang hanya berkata “pipanya masih oke”. Kalimatnya lebih menenangkan pada hari itu, dan jauh lebih mahal pada hari bocornya.') +
+        p('Perhatikan bahwa tukang itu tidak menakut-nakuti. Ia menyebut dua kemungkinan dengan bobot yang sama, masih kuat atau bocor. Pilihannya tetap di tanganmu. Rasa hormatnya terletak di sana: ia percaya kamu sanggup menimbang sendiri setelah tahu apa yang ia tahu.') },
       { id: 'apa', title: 'Bagian yang wajib ikut', body:
         p('Tidak semua rincian perlu disampaikan. Kamu masih harus memilih. Patokannya: kalau orang itu mengetahuinya, mungkinkah ia memilih berbeda?') +
         table(['Rincian', 'Bisa mengubah pilihan?', 'Sampaikan?'],
@@ -115,7 +124,8 @@ export const points: Point[] = [
           ['Biaya naik tiap bulan', 'Ya', 'Ya, di awal'],
           ['Sulit dibatalkan kalau sudah jalan', 'Ya', 'Ya, dengan jelas'],
           ['Kamu belum yakin soal satu hal', 'Ya', 'Ya, beserta kapan kamu akan tahu'],
-          ['Pustaka yang dipakai', 'Hampir tidak pernah', 'Hanya kalau ditanya']) },
+          ['Pustaka yang dipakai', 'Hampir tidak pernah', 'Hanya kalau ditanya']) +
+        p('Kalau kamu ragu, sampaikan saja dalam satu kalimat. Menambahkan satu risiko yang ternyata tidak dipedulikan hanya memakan beberapa detik. Menghilangkan satu risiko yang ternyata penting bisa memakan hubungan kerja. Tulis juga di ringkasan rapat, supaya orang bisa membacanya lagi saat pikirannya lebih tenang.') },
       { id: 'cara', title: 'Menyampaikan kabar tidak enak dengan bahasa mudah', body:
         ol('Sebutkan kejadiannya dulu, tanpa pengantar yang panjang.',
           'Beri ukuran: seberapa sering, seberapa lama, berapa banyak.',
@@ -144,18 +154,21 @@ export const points: Point[] = [
           ['Memastikan maksudnya sama', 'dua pesan balasan'],
           ['Mencari bahan bacaan', 'kata kunci yang salah'],
           ['Menulis nama tesnya', 'kalimat dua baris']) +
-        p('Istilah yang baik membawa makna yang sudah disepakati, lengkap dengan cara mencarinya, contoh kasusnya, dan daftar penyembuhannya. Di antara orang yang mengenalnya, menggantinya dengan cerita justru menghilangkan ketelitian. “Dua proses saling mendahului” bisa berarti beberapa masalah yang berbeda.') },
+        p('Istilah yang baik membawa makna yang sudah disepakati, lengkap dengan cara mencarinya, contoh kasusnya, dan daftar penyembuhannya. Di antara orang yang mengenalnya, menggantinya dengan cerita justru menghilangkan ketelitian. “Dua proses saling mendahului” bisa berarti beberapa masalah yang berbeda.') +
+        p('Istilah juga memberi pegangan bersama untuk belajar. Ketika kamu menulis “race condition” di catatan perbaikan, rekan yang membacanya setahun kemudian bisa mencari buku, tulisan, dan contoh kode dengan dua kata itu. Cerita tentang ayam terakhir membuatnya mengerti kejadiannya, tetapi tidak menuntunnya ke pengetahuan yang lebih luas.') },
       { id: 'harga', title: 'Harga menghindarinya sama sekali', body:
         ul(b('Rekanmu harus menebak.') + ' Mereka menerjemahkan balik cerita halusmu ke istilah yang seharusnya, dan terjemahannya bisa berbeda-beda.',
           b('Orang baru tidak belajar.') + ' Anggota baru yang tidak pernah mendengar istilahnya akan kesulitan membaca dokumentasi dan mencari jawaban sendiri.',
           b('Terdengar merendahkan.') + ' Bercerita tentang piring dan ayam kepada sesama teknisi membuat mereka bertanya-tanya kamu menganggap mereka apa.') +
-        p('Yang ketiga ironis. Cara bicara yang menghormati di satu ruangan bisa menyinggung di ruangan lain, tanpa satu kata pun berubah.') },
+        p('Yang ketiga ironis. Cara bicara yang menghormati di satu ruangan bisa menyinggung di ruangan lain, tanpa satu kata pun berubah.') +
+        p('Di dalam tim, cara terbaik sering kali memakai keduanya. Judul catatan memakai istilahnya supaya bisa dicari, dan kalimat pertamanya memakai kejadian supaya terasa. Rekan lama membaca judulnya saja. Rekan baru membaca keduanya dan mempelajari satu kata.') },
       { id: 'periksa', title: 'Pertanyaan yang menggantikan larangan', body:
         p('Buang aturan “hindari istilah”. Pakai satu pertanyaan: ' + b('apakah semua orang yang harus mengerti di sini mengenal kata ini?')) +
         quad('Pakai atau terjemahkan?', 'Kotak yang disorot adalah tempat salah paham paling mahal.',
           ['Semua mengenal', 'Ada yang belum'], ['Tidak memutuskan', 'Harus memutuskan'],
           [['Pakai saja', 'Obrolan tim sehari-hari.'], ['Artikan singkat', 'Rekan baru yang ikut menyimak.'], ['Pakai dengan tepat', 'Ulasan rancangan.'], ['Terjemahkan dulu', 'Pemilik usaha, bagian lain.']], 3) +
-        p('Ruangan campuran paling sering terjadi, misalnya tiga teknisi dan satu orang keuangan yang memegang anggaran. Ikuti kebutuhan orang yang memutuskan. Teknisi tidak dirugikan oleh satu kalimat tambahan, sementara orang keuangan dirugikan oleh satu kata yang terlewat.') },
+        p('Ruangan campuran paling sering terjadi, misalnya tiga teknisi dan satu orang keuangan yang memegang anggaran. Ikuti kebutuhan orang yang memutuskan. Teknisi tidak dirugikan oleh satu kalimat tambahan, sementara orang keuangan dirugikan oleh satu kata yang terlewat.') +
+        p('Kalau kamu tidak yakin, tanyakan dengan ringan di awal: “Aku akan sering memakai kata ‘staging’. Perlu kuterangkan dulu?” Ajukan kepada ruangan, jangan kepada satu orang. Lebih aman lagi, langsung sertakan artinya tanpa bertanya, karena tidak semua orang mau mengaku. Tambahan lima detik itu hampir tidak pernah dikeluhkan.') },
       { id: 'cara', title: 'Memperkenalkan istilah dengan sopan', body:
         p('Kadang kata itu akan dipakai berkali-kali, dan orang di luar tim perlu mengenalnya. Beri kejadiannya dulu, baru namanya:') +
         anatomy('Memperkenalkan satu istilah', 'Setelah ini, kata “rollback” boleh dipakai bebas sepanjang rapat.',
@@ -167,7 +180,8 @@ export const points: Point[] = [
       { id: 'benar', title: 'Kapan menghindari memang lebih baik', body:
         p('Ada tempat yang pembacanya tidak bisa kamu periksa: pesan galat untuk umum, halaman bantuan, pengumuman gangguan, dan formulir. Di sana anggap saja selalu ada yang belum mengenal istilahmu, lalu tulis dengan kata biasa.',
           'Istilah yang hanya dipakai timmu sendiri juga patut dicurigai. Nama proyek internal atau singkatan buatan sendiri tidak dikenal siapa pun di luar, bahkan oleh teknisi berpengalaman yang baru bergabung.',
-          'Selebihnya, pakailah istilahmu dengan tenang di rumahnya sendiri. Tugasmu hanya melihat siapa yang sedang duduk di ruang tamu sebelum mulai bicara.') },
+          'Selebihnya, pakailah istilahmu dengan tenang di rumahnya sendiri. Tugasmu hanya melihat siapa yang sedang duduk di ruang tamu sebelum mulai bicara.') +
+        p('Kontrak dan surat resmi berada di tengah. Di sana istilah sering wajib ada, jadi tambahkan keterangan singkat pada pemakaian pertama.') },
     ],
   },
   {
@@ -186,7 +200,8 @@ export const points: Point[] = [
         p('Kartu ini alat untukmu, tidak untuk dibagikan. Kamu mengisinya sebelum berangkat, melirik sekali di depan pintu, lalu berbicara sambil menatap orang.') },
       { id: 'kasus', title: 'Kasusnya', body:
         p('Pengurus sebuah perumahan ingin gerbang yang dibuka dengan kartu. Kamu diminta memasangnya. Setelah memeriksa, kamu menemukan satu persoalan: pembaca kartunya membutuhkan internet untuk memastikan kartu masih berlaku, sedangkan internet di pos satpam sering putus saat hujan.',
-          'Di catatanmu tertulis “perlu keputusan fail-open atau fail-closed saat otorisasi offline”. Kalimat itu tepat, dan tidak akan menolong siapa pun di balai warga nanti malam.') },
+          'Di catatanmu tertulis “perlu keputusan fail-open atau fail-closed saat otorisasi offline”. Kalimat itu tepat, dan tidak akan menolong siapa pun di balai warga nanti malam.') +
+        p('Sebelum mengisi kartu, pastikan dulu keputusannya memang milik warga. Merek pembaca kartu dan cara menyimpan datanya bisa kamu putuskan bersama pengurus. Perilaku gerbang saat internet putus menyentuh keamanan dan kenyamanan semua penghuni, jadi pantas dibawa ke balai warga.') },
       { id: 'isi', title: 'Mengisi kartunya', body:
         p(b('Gambar.') + ' Bawa satu kartu kosong dan sebuah payung. Dua benda itu sudah menceritakan hujan dan gerbang.',
           b('Akibat.') + ' “Pukul enam sore hujan deras, internet pos putus. Warga pulang kerja, menempelkan kartu, dan gerbangnya tidak tahu harus membuka atau tidak.”',
@@ -194,7 +209,8 @@ export const points: Point[] = [
         fig('Pilihan di tengah hujan', 'Tidak ada jawaban yang gratis. Itu sebabnya warga yang memutuskan.',
           row(ask('Internet putus. Gerbang bagaimana?')),
           row(node('Tetap terbuka', 'Warga lancar, tetapi orang asing bisa ikut masuk'), node('Tetap tertutup', 'Lebih aman, tetapi warga kehujanan menunggu satpam'))) +
-        p(b('Penutup.') + ' “Terakhir hujan besar, di pos kejadiannya bagaimana?” Pertanyaan itu bisa dijawab satpam, ibu yang membawa anak, maupun ketua RT.') },
+        p(b('Penutup.') + ' “Terakhir hujan besar, di pos kejadiannya bagaimana?” Pertanyaan itu bisa dijawab satpam, ibu yang membawa anak, maupun ketua RT.') +
+        p('Kalau kamu punya saran, tulis di balik kartu, jangan di depannya. Sampaikan setelah warga bercerita. Misalnya: “Setelah mendengar tadi, menurutku tertutup lebih cocok, asalkan satpam selalu ada.” Saran yang datang sesudah mendengarkan terdengar seperti kesimpulan. Saran yang datang di menit pertama terdengar seperti keputusan yang sudah jadi.') },
       { id: 'jadi', title: 'Kartu yang sudah jadi', body:
         quote(b('Gambar:') + ' kartu dan payung.', b('Akibat:') + ' pukul 6 sore, hujan, internet putus, warga di depan gerbang yang bingung.', b('Pilihan:') + ' terbuka (orang asing bisa masuk) atau tertutup (warga menunggu satpam).', b('Penutup:') + ' terakhir hujan besar, kejadiannya bagaimana?') +
         p('Di balai warga, pembicaraan bisa melahirkan jawaban ketiga: gerbang tertutup, tetapi satpam memegang tombol manual dan ada atap kecil di depan pembaca kartu. Kartumu tidak perlu meramalkannya. Ia hanya perlu membuat orang mulai bicara tentang hal yang benar.',
@@ -206,7 +222,8 @@ export const points: Point[] = [
           ['Akibat bercampur dengan cara kerja', 4, 'Pindahkan cara kerja ke catatan tim.'],
           ['Pilihannya lebih dari tiga', 3, 'Buang yang tidak akan kamu sarankan.'],
           ['Masalahnya memang besar', 2, 'Butuh beberapa pertemuan, bukan huruf kecil.']) +
-        p('Pada contoh gerbang, pembahasan soal siapa yang boleh memegang kartu tamu juga penting. Itu keputusan lain, dengan akibat lain. Buatkan kartu kedua dan sebutkan bahwa akan dibahas terpisah.') },
+        p('Pada contoh gerbang, pembahasan soal siapa yang boleh memegang kartu tamu juga penting. Itu keputusan lain, dengan akibat lain. Buatkan kartu kedua dan sebutkan bahwa akan dibahas terpisah.') +
+        p('Kartu yang terlalu kosong juga perlu dicurigai. Kalau kotak akibat hanya berisi “warga tidak nyaman”, kembalilah ke pos satpam dan tanyakan apa yang terjadi pada hujan terakhir. Lima belas menit di sana biasanya cukup untuk mengisi kotaknya dengan jam, orang, dan kejadian yang benar.') },
       { id: 'periksa', title: 'Periksa di depan pintu', body:
         checks('Kartuku siap kalau',
           'Gambarnya dimengerti sebelum kujelaskan.',
@@ -227,7 +244,8 @@ export const points: Point[] = [
     sections: [
       { id: 'kumpul', title: 'Tangkap basah kata-katamu', body:
         p('Buka percakapanmu dengan orang di luar tim: pelanggan, atasan dari bagian lain, atau keluarga. Baca sepuluh pesan terakhir dan salin setiap kata yang mungkin tidak mereka pakai sendiri.',
-          'Kamu mungkin menemukan kata besar seperti “deploy”. Yang lebih menarik adalah kata kecil yang terasa biasa: update, bug, akun, server, error, sinkron. Semakin biasa sebuah kata bagimu, semakin kecil peluangmu memeriksanya.') },
+          'Kamu mungkin menemukan kata besar seperti “deploy”. Yang lebih menarik adalah kata kecil yang terasa biasa: update, bug, akun, server, error, sinkron. Semakin biasa sebuah kata bagimu, semakin kecil peluangmu memeriksanya.') +
+        p('Kalau pesan tertulismu bersih, ingat percakapan teleponmu. Saat bicara, kita jarang menyunting. Minta rekan yang duduk di dekatmu mencatat setiap istilah yang ia dengar sepanjang satu panggilan. Hasilnya sering mengejutkan, dan lebih jujur daripada ingatanmu sendiri.') },
       { id: 'jawab', title: 'Pilih satu, lalu jawab', body:
         p('Ambil kata yang paling sering muncul. Jawab tiga pertanyaan ini sebelum menerjemahkannya:') +
         ol('Orang yang terakhir mendengarnya dariku, apa yang ia lakukan sesudahnya?',
@@ -246,7 +264,8 @@ export const points: Point[] = [
           ['Server down', 'Semua kasir di semua cabang tidak bisa menyimpan nota sampai kami betulkan.'],
           ['Bug', 'Tombolnya ditekan sekali, tetapi pesanannya tercatat dua. Itu salah di aplikasinya, bukan di jarimu.'],
           ['Sinkronisasi', 'Catatan di HP ini belum sampai ke HP yang lain, tunggu sampai tandanya hijau.']) +
-        p('Perhatikan contoh bug. Orang di luar bidang kita sering menyangka merekalah yang salah. Terjemahan yang baik sekaligus mengangkat beban itu.') },
+        p('Perhatikan contoh bug. Orang di luar bidang kita sering menyangka merekalah yang salah. Terjemahan yang baik sekaligus mengangkat beban itu.') +
+        p('Uji kalimatmu dengan membayangkan balasannya. Kalau nenekmu mungkin menjawab “terus aku harus bagaimana?”, tambahkan tindakannya. Kalau ia mungkin bertanya “itu bahaya tidak?”, tambahkan kabar bahwa datanya aman, selama itu benar. Dua pertanyaan tersebut hampir selalu ada di kepala orang, dan jarang diucapkan.') },
       { id: 'nilai', title: 'Nilai terjemahanmu', body:
         dots('Contoh penilaian satu kalimat', 'Buat versimu sendiri. Baris terendah menunjukkan apa yang diperbaiki.',
           ['Ada orangnya', 4, 'Jelas siapa yang mengalami.'],
@@ -257,7 +276,8 @@ export const points: Point[] = [
       { id: 'pinjam', title: 'Pinjam dari orang lain', body:
         p('Tunjukkan istilah yang sama kepada dua atau tiga rekan dan minta mereka menerjemahkannya tanpa melihat punyamu. Lalu bandingkan. Mana yang langsung kamu mengerti seandainya kamu tidak tahu apa-apa?',
           'Perbedaannya sering mengungkap hal lain. Kalau tiga orang menerjemahkan “selesai” menjadi tiga kejadian yang berbeda, masalahnya bukan pada orang luar. Timmu sendiri belum sepakat, dan itu layak dibicarakan.',
-          'Kumpulkan yang terbaik dalam satu catatan bersama. Orang yang menjawab pelanggan akan berterima kasih, begitu juga anggota baru.') },
+          'Kumpulkan yang terbaik dalam satu catatan bersama. Orang yang menjawab pelanggan akan berterima kasih, begitu juga anggota baru.') +
+        p('Simpan juga terjemahan yang gagal beserta alasannya. “Cache itu ingatan HP” terdengar bagus, sampai seseorang mengira foto-fotonya akan terhapus. Catatan kegagalan mencegah rekan lain mengulanginya, dan mengingatkan bahwa kalimat pendek pun perlu diuji pada orang sungguhan.') },
       { id: 'langkah', title: 'Satu langkah', body:
         p('Pakai terjemahanmu pada kesempatan pertama, dan lihat apa yang dilakukan orangnya. Contoh untuk kalimat pembuka tadi:') +
         quote('“HP-nya masih menyimpan halaman lama. Coba tutup aplikasinya, tarik layar ke bawah sekali, lalu lihat apakah harganya sudah berubah. Tidak ada data yang terhapus.”') +

@@ -28,13 +28,15 @@ export const points: Point[] = [
           ['“Laporannya harus ditarik dua kali”', 'Data baru masuk belum tentu terbaca'],
           ['“Kalau Senin pagi jangan disentuh”', 'Halaman berat saat pemakaian padat'],
           ['“Harus keluar dulu baru masuk lagi”', 'Data lama masih tersimpan di layar']) +
-        p('Kolom kanan hanya dugaan awal. Setiap pasangan tetap perlu diperiksa, karena gejala yang sama bisa punya beberapa sebab.') },
+        p('Kolom kanan hanya dugaan awal. Setiap pasangan tetap perlu diperiksa, karena gejala yang sama bisa punya beberapa sebab.') +
+        p('Perantara di antara kalian juga ikut mengaburkan. Keluhan apotek melewati admin, lalu kepala operasional, lalu tiket. Di setiap perhentian ada rincian yang gugur, terutama jam kejadiannya. Padahal jam itulah petunjuk terpenting bagimu. Saat tiketnya sampai, yang tersisa hanya dua kata: “stok selisih”.') },
       { id: 'jembatan', title: 'Membangun jembatannya', body:
         ol(b('Kumpulkan keluhan apa adanya.') + ' Tulis kata-kata mereka, jangan langsung menerjemahkan.',
           b('Cocokkan dengan daftar utang teknismu.') + ' Tandai yang tampak bertemu, dan beri tanda tanya kalau belum yakin.',
           b('Buktikan satu pasangan.') + ' Ambil satu keluhan dengan tanggal, lalu telusuri di catatan aplikasi sampai kelihatan apa yang terjadi.',
           b('Bicarakan dengan nama mereka.') + ' Pekerjaannya sekarang bernama “menghentikan stok dijanjikan dua kali”.') +
-        p('Langkah ketiga yang paling sering dilompati. Tanpa bukti, kamu hanya mengganti satu dugaan dengan dugaan lain, dan kali ini tim teknis yang menuduh sembarangan.') },
+        p('Langkah ketiga yang paling sering dilompati. Tanpa bukti, kamu hanya mengganti satu dugaan dengan dugaan lain, dan kali ini tim teknis yang menuduh sembarangan.') +
+        p('Sediakan waktu yang terbatas untuk langkah ini, misalnya setengah hari. Satu pasangan yang terbukti sudah cukup untuk memulai percakapan, dan pasangan berikutnya biasanya datang sendiri setelah orang tahu bahwa kamu mau mendengar.') },
       { id: 'gudang', title: 'Orang yang ikut dibebaskan', body:
         p('Temuan ini punya akibat di luar anggaran. Ada staf gudang yang selama berbulan-bulan dituduh lalai. Kalau kodenya yang menjanjikan satu kotak kepada dua orang, katakan itu dengan terang kepada orang yang menegur mereka, tanpa menunggu perbaikannya selesai.',
           'Mengatakannya memang mengarahkan sorotan ke tim teknis. Tidak nyaman, dan tetap lebih baik daripada membiarkan orang lain menanggungnya. Dalam jangka panjang, tim yang berani berkata “ini dari kami” juga lebih didengar ketika berkata “yang ini bukan dari kami”.') },
@@ -58,7 +60,8 @@ export const points: Point[] = [
         ul(b('Ingin langsung mengaku.') + ' Terasa mulia, tetapi kamu belum memeriksa kejadian yang ini. Bisa jadi gudang memang salah catat.',
           b('Ingin diam dulu.') + ' Terasa aman, sampai seseorang ditegur sementara kamu tahu ada kemungkinan lain.',
           b('Ingin menjelaskan mekanismenya.') + ' Terasa membantu, padahal orang yang sedang kesal tidak sedang mencari kuliah.') +
-        p('Ketiganya bisa dimengerti, dan ketiganya melompati pertanyaan yang sama: apakah kejadian ini benar-benar berasal dari sana? Kamu punya dugaan yang kuat. Itu cukup untuk menahan sebuah tuduhan, dan belum cukup untuk menggantinya dengan kepastian baru.') },
+        p('Ketiganya bisa dimengerti, dan ketiganya melompati pertanyaan yang sama: apakah kejadian ini benar-benar berasal dari sana? Kamu punya dugaan yang kuat. Itu cukup untuk menahan sebuah tuduhan, dan belum cukup untuk menggantinya dengan kepastian baru.') +
+        p('Ada juga rasa sungkan yang jarang diakui. Kamu datang untuk urusan lain, dan kepala toko tidak meminta pendapatmu. Ikut bicara terasa mencampuri. Ingatlah bahwa kamu memegang satu informasi yang tidak dimiliki siapa pun di ruangan itu, dan informasi itu menyangkut nama baik seseorang. Itu alasan yang cukup untuk menyela dengan sopan.') },
       { id: 'tanda', title: 'Cara mengenali momen ini lebih sering', body:
         p('Kebetulan seperti ini lebih banyak terjadi daripada yang kita sadari. Pasang telinga pada kalimat dengan pola berikut:') +
         table(['Pola kalimat', 'Kenapa patut dicurigai'],
@@ -72,14 +75,16 @@ export const points: Point[] = [
           { at: 'Menit 2–4', title: 'Minta teguran ditunda', text: '“Boleh tahan dulu sampai saya periksa? Ada kemungkinan ini dari aplikasinya.”', tag: 'paling mendesak', mood: 'up' },
           { at: 'Menit 4–8', title: 'Ambil satu kejadian', text: 'Minta nomor nota kedua pembeli kalau ada. Tanpa nomor, minta jamnya.' },
           { at: 'Menit 8–10', title: 'Beri jam kabar', text: '“Nanti sore jam empat saya kabari, ketemu atau tidak.”', mood: 'up' }) +
-        p('Kata “kemungkinan” membawa beban penting di sana. Ia cukup kuat untuk melindungi rekan di gudang, dan cukup jujur kalau nanti dugaanmu meleset.') },
+        p('Kata “kemungkinan” membawa beban penting di sana. Ia cukup kuat untuk melindungi rekan di gudang, dan cukup jujur kalau nanti dugaanmu meleset.') +
+        p('Kalau kepala toko sudah telanjur menegur, lakukan langkah yang sama. Teguran yang ditarik kembali sore itu masih jauh lebih ringan daripada teguran yang dibiarkan menjadi cap. Jangan pula menjanjikan bahwa aplikasinya pasti penyebabnya hanya karena kamu merasa kasihan.') },
       { id: 'sore', title: 'Kabar jam empat, dalam dua versi', body:
         p('Buka catatan transaksi dan lihat dua penjualan keramik itu. Kalau keduanya tersimpan hampir bersamaan dan keduanya membaca sisa yang sama, dugaanmu terbukti untuk kejadian ini.') +
         chat('Kalau dugaannya benar', 'Sebab, siapa yang tidak bersalah, dan langkah sementara.',
           { who: 'Kamu', text: 'Sudah ketemu. Dua kasir menyimpan di detik yang sama, dan aplikasi mengizinkan keduanya. Gudang mencatat dengan benar.', me: true },
           { who: 'Kepala toko', text: 'Jadi selama ini aplikasinya?' },
           { who: 'Kamu', text: 'Untuk yang ini iya. Dua kejadian sebelumnya sedang saya cek. Sementara itu, stok di bawah lima dus tolong ditelepon dulu ke gudang.', me: true }) +
-        p('Kalau dugaannya salah, kabarnya tetap harus datang jam empat: “Saya periksa, dua penjualan itu berjarak dua jam dan hitungannya benar. Kemungkinan selisihnya di tempat lain. Coba cocokkan dengan barang rusak.” Kamu tidak rugi. Orang kini tahu bahwa kamu memeriksa sebelum menyimpulkan, ke arah mana pun hasilnya.') },
+        p('Kalau dugaannya salah, kabarnya tetap harus datang jam empat: “Saya periksa, dua penjualan itu berjarak dua jam dan hitungannya benar. Kemungkinan selisihnya di tempat lain. Coba cocokkan dengan barang rusak.” Kamu tidak rugi. Orang kini tahu bahwa kamu memeriksa sebelum menyimpulkan, ke arah mana pun hasilnya.') +
+        p('Usahakan petugas gudang mendengar kabar itu langsung, bisa dengan mengajaknya ikut melihat catatan. Ia mungkin punya kejadian lain yang selama ini tidak pernah ia ceritakan karena merasa tidak akan dipercaya.') },
       { id: 'pulang', title: 'Yang kamu bawa kembali ke meja', body:
         p('Buka lagi daftar tugas itu dan ubah barisnya. Label rendah tadi diberikan ketika kamu mengira akibatnya hanya kode yang kurang rapi. Tambahkan tanggal, barang, dan siapa yang terkena. Kalau perbaikannya kecil, usulkan untuk segera dikerjakan. Kalau besar, kamu sekarang punya bahan yang jauh lebih kuat daripada kata “tidak aman”.',
           'Lalu lihat baris lain yang berlabel rendah. Mungkin ada satu dua yang juga punya pemilik keluhan, dan pemiliknya belum pernah kamu temui.') },
@@ -103,7 +108,8 @@ export const points: Point[] = [
           ['Petugas mengakali', 'Alamat dibacakan lewat telepon.'],
           ['Keluhan berhenti', 'Perjalanan tetap sampai tujuan.'],
           ['Tim mengira beres', 'Perbaikan turun ke urutan bawah.']) +
-        p('Buku tulis itu bernilai lebih daripada semua diagrammu. Ia menunjukkan biaya yang dibayar setiap hari, dan menjelaskan kenapa tidak pernah ada laporan masuk.') },
+        p('Buku tulis itu bernilai lebih daripada semua diagrammu. Ia menunjukkan biaya yang dibayar setiap hari, dan menjelaskan kenapa tidak pernah ada laporan masuk.') +
+        p('Tanyakan sedikit lebih jauh dan biayanya mulai terlihat. Setiap pesanan memakan satu telepon tambahan. Pada jam pulang sekolah, telepon itu mengantre, dan penumpang berikutnya menunggu lebih lama. Petugasnya tidak pernah melapor karena ia bangga pekerjaannya tetap lancar. Dari luar, kelancaran itu terbaca sebagai aplikasi yang baik.') },
       { id: 'kenapa', title: 'Kenapa urutannya penting', body:
         p('Kalau kamu menjelaskan lebih dulu, orang akan menjawab dalam kerangka yang kamu berikan. Kamu bertanya, “Format alamatnya mengganggu tidak?”, dan ia menjawab, “Biasa saja,” karena baginya masalahnya bernama telepon.',
           'Kalau kamu mendengar lebih dulu, kamu mendapat kerangkanya. Sesudah itu kamu bisa menyambungkan: “Soal alamat yang harus dibacakan itu, sebabnya sudah ketemu.” Percakapan dimulai dari hal yang sudah ia pedulikan.',
@@ -111,13 +117,15 @@ export const points: Point[] = [
       { id: 'cara', title: 'Mendengar yang menghasilkan bahan', body:
         p('Mendengar di sini berarti mengamati pekerjaan yang sedang berlangsung, lebih dari sekadar bertanya pendapat. Beberapa pertanyaan yang membuka pintu:') +
         ul('“Tadi kenapa dicatat di buku dulu?”', '“Kapan terakhir kali ini bikin repot?”', '“Kalau saya tidak ada di sini, biasanya diapakan?”', '“Apa yang Ibu ajarkan ke orang baru, yang tidak ada di petunjuknya?”') +
-        p('Pertanyaan terakhir sangat subur. Pesan turun-temurun kepada pegawai baru sering berupa daftar lubang yang harus dilompati. Hindari “fiturnya sudah oke belum?”, karena orang akan menjawab sopan dan kamu pulang dengan tangan kosong.') },
+        p('Pertanyaan terakhir sangat subur. Pesan turun-temurun kepada pegawai baru sering berupa daftar lubang yang harus dilompati. Hindari “fiturnya sudah oke belum?”, karena orang akan menjawab sopan dan kamu pulang dengan tangan kosong.') +
+        p('Catat dengan kata-kata mereka, dan tahan keinginan untuk memperbaiki istilahnya. Kalau petugas menyebutnya “gangnya hilang”, pakai sebutan itu ketika kamu kembali membawa kabar. Ia akan langsung tahu apa yang kamu maksud, dan ia juga tahu bahwa kamu benar-benar menyimak.') },
       { id: 'lain', title: 'Dokter sudah lama tahu ini', body:
         p('Di ruang periksa, dokter yang baik bertanya “apa yang dirasakan?” sebelum membuka hasil laboratorium. Hasil laboratorium lebih teliti, tetapi keluhan pasien menentukan angka mana yang perlu diperhatikan. Kolesterol yang sedikit naik dan nyeri dada yang datang saat naik tangga adalah dua urusan dengan kecepatan yang berbeda.',
           'Daftar utang teknismu mirip hasil laboratorium. Isinya bisa benar semua. Keluhan memberi tahu baris mana yang sedang menyakiti seseorang.') },
       { id: 'batas', title: 'Kapan mendengar saja tidak cukup', body:
         p('Ada risiko yang tidak pernah dikeluhkan karena korbannya belum ada. Kata sandi yang disimpan tanpa perlindungan tidak akan muncul dalam obrolan sejam dengan siapa pun, dan tetap wajib dibereskan. Untuk urusan semacam ini, pengetahuan teknismulah satu-satunya alarm.',
-          'Keluhan juga condong kepada orang yang vokal. Bagian yang diam mungkin paling terbebani, atau paling pasrah. Jadi pilih tempat dudukmu dengan sengaja: sesekali datangi tim yang tidak pernah mengirim laporan apa pun, dan perhatikan apakah di meja mereka ada buku tulis.') },
+          'Keluhan juga condong kepada orang yang vokal. Bagian yang diam mungkin paling terbebani, atau paling pasrah. Jadi pilih tempat dudukmu dengan sengaja: sesekali datangi tim yang tidak pernah mengirim laporan apa pun, dan perhatikan apakah di meja mereka ada buku tulis.') +
+        p('Terakhir, mendengar menimbulkan harapan. Orang yang sudah bercerita akan menunggu sesuatu terjadi. Kalau ternyata perbaikannya belum bisa dikerjakan, kembalilah dan katakan alasannya. Kunjungan yang tidak pernah diikuti kabar membuat orang malas bercerita pada kunjungan berikutnya.') },
     ],
   },
   {
@@ -146,7 +154,8 @@ export const points: Point[] = [
           ['Berjarak beberapa jam', 'Stok sudah salah sejak awal', 'Telusuri penerimaan dan pengembalian barang'],
           ['Hanya ada satu pesanan', 'Barang hilang, rusak, atau salah rak', 'Hitung fisik bersama gudang'],
           ['Selisih muncul usai impor data', 'Data masuk dua kali', 'Periksa berkas impornya']) +
-        p('Jarak yang rapat adalah petunjuk, belum vonis. Buka kodenya dan pastikan apakah pembacaan dan pengurangan stok memang dilakukan dalam dua langkah terpisah tanpa penjagaan.') },
+        p('Jarak yang rapat adalah petunjuk, belum vonis. Buka kodenya dan pastikan apakah pembacaan dan pengurangan stok memang dilakukan dalam dua langkah terpisah tanpa penjagaan.') +
+        p('Tanyakan juga satu hal kepada bagian penjualan: apakah selisih itu lebih sering muncul pada hari diskon atau jam ramai? Tabrakan membutuhkan dua pesanan yang datang berdekatan, jadi peluangnya naik ketika pembeli menumpuk. Kesalahan pencatatan biasanya lebih merata, atau mengikuti jadwal petugas tertentu.') },
       { id: 'harga', title: 'Biaya dari tuduhan yang salah alamat', body:
         p('Kerugian pertama menimpa orangnya. Petugas yang ditegur atas kesalahan yang tidak ia buat akan mulai mencatat dua kali, memotret rak, atau berhenti melapor sama sekali.',
           'Kerugian kedua menimpa toko. Selama semua orang mengawasi gudang, penyebab aslinya tetap bekerja. Prosedur baru ditambahkan, formulir diperbanyak, dan pada hari diskon berikutnya kejadiannya terulang karena tidak satu pun dari itu menyentuh tabrakan tadi.') },
@@ -154,7 +163,8 @@ export const points: Point[] = [
         p('Untuk stok, penjagaan yang paling sederhana adalah menyatukan pemeriksaan dan pengurangan dalam satu perintah basis data:') +
         pre('UPDATE stok\nSET sisa = sisa - 1\nWHERE produk_id = 40 AND sisa >= 1;') +
         p('Basis data melayani perubahan pada baris yang sama secara bergiliran. Pesanan kedua akan mendapati syaratnya tidak lagi terpenuhi, sehingga tidak ada baris yang berubah. Aplikasi wajib membaca hasil itu: kalau jumlah baris yang berubah nol, beri tahu pembeli bahwa barangnya habis. Cara lain adalah mengunci baris stok lebih dulu dengan ' + c('SELECT ... FOR UPDATE') + ' di dalam transaksi, berguna ketika ada beberapa pemeriksaan yang harus terjadi sebelum pengurangan.',
-          'Uji dengan dua pesanan yang sengaja dikirim bersamaan. Mencoba satu per satu dengan tangan tidak akan pernah memperlihatkan masalahnya.') },
+          'Uji dengan dua pesanan yang sengaja dikirim bersamaan. Mencoba satu per satu dengan tangan tidak akan pernah memperlihatkan masalahnya.') +
+        p('Sesudah celahnya tertutup, hitung ulang stok fisiknya sekali. Perbaikan kode mencegah selisih baru, sedangkan angka yang sudah telanjur keliru tetap keliru sampai ada yang membetulkannya. Kalau langkah ini dilewati, pekan depannya gudang akan kembali dituduh karena selisih peninggalan lama.') },
       { id: 'benar', title: 'Dan ketika memang salah catat', body:
         p('Kadang gudang memang keliru, dan memeriksa aplikasi lebih dulu tidak menghapus kemungkinan itu. Bila jam pesanan berjauhan, kodenya terjaga, dan selisihnya berulang di satu rak atau satu giliran kerja, arahkan perhatian ke proses pencatatannya. Itu pun jangan berhenti di nama orang. Tanyakan apakah layarnya terlalu kecil, jumlah barang yang datang terlalu banyak untuk satu petugas, atau kodenya mirip.',
           'Aturan yang adil untuk kedua arah: sebelum menyebut nama, sebutkan dulu jam dan urutan kejadiannya. Kalau urutannya belum diketahui, berarti belum ada yang boleh disalahkan.') },
@@ -183,7 +193,8 @@ export const points: Point[] = [
         ol(b('Mengajari.') + ' “Sebenarnya ada pintasannya, Bu.” Simpan sampai akhir. Kalau pintasan itu tidak ditemukan, itu juga temuan.',
           b('Membela.') + ' “Itu karena servernya lama.” Ia tidak bertanya, dan kalimatmu menutup keluhan berikutnya.',
           b('Menjanjikan.') + ' “Nanti saya perbaiki.” Kamu belum tahu ukurannya, dan ia akan mengingat janji itu.') +
-        p('Kalau perlu bersuara, pakai pertanyaan pendek: “Tadi itu kenapa?” Tanyakan ketika antrean kosong. Lima menit terakhir, ucapkan terima kasih, bacakan dua atau tiga catatanmu, dan tanyakan apakah kamu salah menangkap.') },
+        p('Kalau perlu bersuara, pakai pertanyaan pendek: “Tadi itu kenapa?” Tanyakan ketika antrean kosong. Lima menit terakhir, ucapkan terima kasih, bacakan dua atau tiga catatanmu, dan tanyakan apakah kamu salah menangkap.') +
+        p('Kalau ada kejadian yang benar-benar berbahaya, misalnya data pasien terbuka untuk orang lain, aturan diam tidak berlaku. Sampaikan saat itu juga dengan tenang. Untuk selebihnya, anggap dirimu tamu di dapur orang: kamu boleh melihat cara mereka memasak, dan belum waktunya mengatur letak pancinya.') },
       { id: 'cocokkan', title: 'Kembali ke meja: cari kode di baliknya', body:
         p('Kerjakan di hari yang sama. Untuk setiap catatan, telusuri bagian aplikasi yang berkaitan, lalu cocokkan dengan daftar utang teknismu.') +
         vs('Dari catatan ke kode', 'Catatan di loket', 'Temuan di kode',
@@ -191,7 +202,8 @@ export const points: Point[] = [
           ['Kertas kode poli', 'Urutan pilihan memakai data lama'],
           ['Senin menunggu', 'Pencarian membaca seluruh riwayat; ada di daftar utang'],
           ['Dua jendela', 'Belum ada tampilan gabungan; ini kebutuhan baru']) +
-        p('Hasilnya biasanya terbagi tiga. Ada perbaikan kecil yang bisa selesai hari itu, seperti urutan kode poli. Ada kebutuhan yang belum pernah diminta. Dan ada yang cocok dengan daftar utangmu. Yang terakhir itulah bahan percakapan dengan atasan, karena sekarang ia punya tempat, jam, dan orang.') },
+        p('Hasilnya biasanya terbagi tiga. Ada perbaikan kecil yang bisa selesai hari itu, seperti urutan kode poli. Ada kebutuhan yang belum pernah diminta. Dan ada yang cocok dengan daftar utangmu. Yang terakhir itulah bahan percakapan dengan atasan, karena sekarang ia punya tempat, jam, dan orang.') +
+        p('Sebagian catatan tidak akan ketemu pasangannya. Jangan dibuang. Tulis dugaanmu di sampingnya dan tanyakan kepada rekan yang lebih lama merawat aplikasi. Bisa jadi penyebabnya ada di luar kode, seperti jaringan yang lemah di pojok loket atau papan ketik yang sudah aus. Temuan seperti itu pun layak diteruskan ke orang yang bisa menanganinya, dan biasanya lebih cepat beres.') },
       { id: 'balik', title: 'Kembali membawa sesuatu', body:
         p('Jangan biarkan kunjungan itu menguap. Dalam beberapa hari, perbaiki satu hal kecil dan kabari loketnya secara langsung. Kertas tempel di monitor yang akhirnya bisa dilepas akan membuat kunjungan berikutnya disambut dengan daftar yang sudah disiapkan.',
           'Untuk hal besar, sampaikan statusnya dengan jujur: “Soal Senin pagi, penyebabnya sudah ketemu. Perbaikannya perlu waktu dan sedang saya ajukan.” Orang bisa menerima penantian yang ada penjelasannya.') +
@@ -216,7 +228,8 @@ export const points: Point[] = [
         p('Ambil satu bug yang pernah kamu perbaiki. Kamu mungkin ingat penyebab dan cara membetulkannya. Sekarang coba ingat jalan ceritanya sebelum sampai kepadamu. Siapa yang pertama kali terkena? Siapa yang menyampaikan? Berapa hari jaraknya?',
           'Di minimarket, harga diskon yang tidak terbaca akan membuat pembeli memprotes kasir. Kasir memanggil kepala toko. Kepala toko mungkin menyuruhnya mengganti selisih. Barulah berhari-hari kemudian ada tiket berjudul “promo tidak muncul”.') +
         iceberg('Satu tiket “promo tidak muncul”', 'Tiketnya satu baris. Isinya beberapa hari milik orang lain.', 'Tiket: promo tidak muncul',
-          'Pembeli yang merasa ditipu di depan antrean', 'Kasir yang dianggap lupa memasukkan promo', 'Uang selisih yang mungkin diganti sendiri', 'Kepala toko yang menambah aturan baru') },
+          'Pembeli yang merasa ditipu di depan antrean', 'Kasir yang dianggap lupa memasukkan promo', 'Uang selisih yang mungkin diganti sendiri', 'Kepala toko yang menambah aturan baru') +
+        p('Kalau kamu tidak ingat jalan ceritanya, tanyakan kepada orang yang membuka tiketnya. Pertanyaannya cukup sederhana: “Waktu itu kamu tahunya dari siapa?” Ulangi sampai kamu bertemu orang pertama. Biasanya hanya perlu dua atau tiga kali bertanya, dan jaraknya hampir selalu lebih panjang daripada dugaanmu.') },
       { id: 'tahu', title: 'Bagaimana akhirnya ketahuan?', body:
         p('Jawaban atas pertanyaan ini banyak bercerita tentang tempat kerjamu.') +
         table(['Ketahuan karena', 'Yang mungkin perlu diperhatikan'],
@@ -230,11 +243,13 @@ export const points: Point[] = [
         p('Jujurlah, tidak ada yang membaca. Barangkali kamu lega karena bug-nya mudah diperbaiki, lalu menutup tiketnya. Barangkali kamu sempat berkata, “Pasti salah pakai.” Barangkali kamu memang tidak pernah diberi tahu bahwa ada orang yang ditegur.') +
         ul('Kalau reaksi pertamamu mencurigai pemakai, tanyakan seberapa sering kecurigaan itu terbukti. Hitungan kecil dari tiket lama bisa menjawabnya.',
           'Kalau kamu memperbaiki tetapi tidak mengabari siapa pun, ada kemungkinan orangnya masih dianggap bersalah sampai sekarang.',
-          'Kalau kamu tidak tahu ada yang terkena, pertanyaannya bergeser: siapa yang bisa memberitahumu lain kali?') },
+          'Kalau kamu tidak tahu ada yang terkena, pertanyaannya bergeser: siapa yang bisa memberitahumu lain kali?') +
+        p('Renungkan juga reaksi orang di sekitarmu. Adakah yang berkata “kasirnya memang begitu” dan tidak ada yang membantah? Kebiasaan kecil di percakapan tim membentuk ke mana kecurigaan mengarah lebih dulu, dan kamu punya andil di dalamnya, setidaknya dengan bertanya “sudah dicek dari sisi kita?”.') },
       { id: 'pulihkan', title: 'Bagian yang tidak ikut diperbaiki oleh kode', body:
         p('Menutup bug menghentikan kejadian berikutnya. Nama baik orang yang telanjur disalahkan, uang yang telanjur diganti, dan teguran di catatan pegawai tidak ikut pulih dengan sendirinya. Itu memerlukan sebuah pesan.') +
         quote('“Selisih promo tanggal [tanggal] ternyata berasal dari aplikasi. [Nama] sudah memasukkan promonya dengan benar. Kalau ada potongan atau teguran karena kejadian itu, mohon dibatalkan. Penyebabnya sudah kami perbaiki hari ini.”') +
-        p('Kirim ke orang yang memberi teguran, dan pastikan orang yang ditegur juga menerima salinannya. Cukup sekali, tanpa penjelasan mekanisme yang panjang. Bagi penerimanya, pesan ini sering lebih berarti daripada perbaikannya.') },
+        p('Kirim ke orang yang memberi teguran, dan pastikan orang yang ditegur juga menerima salinannya. Cukup sekali, tanpa penjelasan mekanisme yang panjang. Bagi penerimanya, pesan ini sering lebih berarti daripada perbaikannya.') +
+        p('Mungkin kamu khawatir pesan seperti ini membuat tim teknis terlihat buruk. Bisa jadi ada yang mengomel sehari dua hari. Sesudah itu orang belajar bahwa laporan mereka akan diperiksa dengan adil, dan kesalahan berikutnya dilaporkan lebih cepat.') },
       { id: 'rancang', title: 'Bisakah aplikasinya ikut bersaksi?', body:
         p('Ada pertanyaan lanjutan yang lebih berguna daripada rasa bersalah: seandainya terjadi lagi, apa yang akan membuat penyebabnya terlihat dalam sehari?',
           'Mungkin catatan perubahan yang bisa dibaca kepala toko. Mungkin layar kasir yang menampilkan “promo ini belum aktif” alih-alih diam saja. Mungkin nomor kejadian di pesan kesalahan, sehingga kasir punya bukti untuk ditunjukkan. Aplikasi yang diam membuat manusia di depannya menjadi satu-satunya penjelasan yang tersedia.') },

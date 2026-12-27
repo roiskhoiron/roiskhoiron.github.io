@@ -32,7 +32,8 @@ export const points: Point[] = [
         p('Bacalah tabel itu bersama satu orang lain. Orang yang tidak ikut menulisnya akan bertanya hal sederhana seperti “kalau tablet pangkalan hilang, bagaimana?”, dan pertanyaan seperti itu menambah baris baru. Setelah itu pilih satu baris yang paling membuat kalian berdua diam. Baris itu pekerjaan pertama, dan sisanya boleh menunggu giliran.') },
       { id: 'geser', title: 'Yang berubah di kepalamu', body:
         p('Sebelum ada daftar, merawat aplikasi berarti merawat kode. Kamu membayangkan berkas, fungsi, dan bug. Sesudahnya terlihat bahwa kode hanya salah satu penghuni, dan sebagian besar penghuni lain bekerja menurut kalender milik orang.',
-          'Perubahan itu juga menggeser pembagian tugas. Memperpanjang domain, membaca surel penyedia, atau memastikan kartu kantor aktif tidak membutuhkan programmer. Admin yang teliti bisa memegangnya dengan baik, asalkan barisnya tertulis.') },
+          'Perubahan itu juga menggeser pembagian tugas. Memperpanjang domain, membaca surel penyedia, atau memastikan kartu kantor aktif tidak membutuhkan programmer. Admin yang teliti bisa memegangnya dengan baik, asalkan barisnya tertulis.') +
+        p('Yang dibutuhkan hanya kejelasan tentang siapa dan kapan.') },
       { id: 'jaga', title: 'Supaya tidak basi', body:
         p('Daftar seperti ini punya musuh yang sama dengan aplikasinya, yaitu didiamkan. Beberapa kebiasaan kecil menolong:') +
         ul('Simpan di tempat yang bisa dibuka saat servermu mati. Daftar yang tersimpan di server itu sendiri tidak akan menolong.',
@@ -92,7 +93,8 @@ export const points: Point[] = [
         p('Sertakan pula angka pembandingnya. “Terkirim: 6 dari 6 jadwal besok” bisa dinilai oleh siapa saja, termasuk orang baru. Angka enam sendirian hanya berarti bagi orang yang hafal jadwalnya. Tambahan tiga kata itu mengubah laporan menjadi pemeriksaan kecil yang selesai dalam sekali lihat.') },
       { id: 'batas', title: 'Tidak semua kekosongan harus diisi', body:
         p('Kalau bagian yang senyap itu hanya menghitung jumlah pengunjung halaman galeri, menemukannya tiga pekan kemudian tidak merugikan siapa pun. Tulis “kosong, dibiarkan” beserta alasannya, lalu lewati. Keputusan sadar seperti itu berbeda dengan kekosongan yang tidak pernah dilihat.',
-          'Sisihkan tenagamu untuk baris yang diam dan mahal. Biasanya hanya dua atau tiga dari seluruh daftar. Kamu akan mengenalinya dari rasa tidak enak yang muncul begitu pulpenmu berhenti.') },
+          'Sisihkan tenagamu untuk baris yang diam dan mahal. Biasanya hanya dua atau tiga dari seluruh daftar. Kamu akan mengenalinya dari rasa tidak enak yang muncul begitu pulpenmu berhenti.') +
+        p('Tinjau lagi keputusan itu kalau kelak ada orang yang mulai bergantung pada angkanya.') },
     ],
   },
   {
@@ -122,7 +124,8 @@ export const points: Point[] = [
           'Ada satu jebakan yang perlu dihindari. Pesan peringatan yang dikirim lewat layanan yang sedang mati tidak akan pernah tiba. Kalau pemancarnya yang rusak, jangan umumkan kerusakan lewat siaran.') },
       { id: 'domain', title: 'Mobilmu sudah melakukannya', body:
         p('Panel mobil menyalakan semua lampu indikator sebentar ketika kontak diputar. Lampu rem, oli, dan mesin berpijar bersama lalu padam. Banyak orang menganggapnya hiasan. Padahal itu uji tanda: mobil sedang menunjukkan bahwa bohlam peringatannya masih hidup.',
-          'Tanpa momen itu, lampu oli yang mati akan terlihat sama persis dengan oli yang sehat. Perancangnya paham bahwa tanda juga bisa rusak, dan tanda yang rusak lebih menyesatkan daripada tidak ada tanda, karena kamu telanjur mengandalkannya.') },
+          'Tanpa momen itu, lampu oli yang mati akan terlihat sama persis dengan oli yang sehat. Perancangnya paham bahwa tanda juga bisa rusak, dan tanda yang rusak lebih menyesatkan daripada tidak ada tanda, karena kamu telanjur mengandalkannya.') +
+        p('Karena itu tanda perlu diuji secara berkala, dengan cara semurah memutar kunci kontak. Beberapa detik setiap kali berangkat sudah cukup untuk menjaganya tetap jujur.') },
       { id: 'isi', title: 'Mengisi kolom yang kosong', body:
         p('Saat menemukan baris tanpa tanda, jangan langsung membeli alat pemantau. Cocokkan dulu dengan bentuk kegagalannya:') +
         table(['Kalau gagalnya berupa', 'Tanda yang cocok', 'Contoh'],
@@ -147,7 +150,8 @@ export const points: Point[] = [
     sections: [
       { id: 'benar', title: 'Kenapa keyakinan ini wajar', body:
         p('Istilahnya sendiri mengarahkan ke sana. Di berkas proyek ada bagian bernama ' + c('dependencies') + ', dan isinya pustaka. Alat keamanan memindai bagian itu. Tutorial menjelaskan bagian itu. Setelah bertahun-tahun, kata “ketergantungan” dan isi berkas tersebut menyatu di kepala.',
-          'Berkas itu juga enak dilihat. Ada versi, ada kunci, ada perintah untuk memperbarui. Hal-hal lain yang menopang aplikasi tidak punya kemewahan serupa. Mereka tersebar di kotak surel, laci admin, dan ingatan orang.') },
+          'Berkas itu juga enak dilihat. Ada versi, ada kunci, ada perintah untuk memperbarui. Hal-hal lain yang menopang aplikasi tidak punya kemewahan serupa. Mereka tersebar di kotak surel, laci admin, dan ingatan orang.') +
+        p('Wajar kalau mata kita berhenti di tempat yang paling rapi, karena di sana pekerjaan terasa punya ujung.') },
       { id: 'luput', title: 'Yang tidak ada di berkas', body:
         p('Lihat aplikasi rental mobil. Pustakanya terkunci dan sudah diperiksa. Coba bandingkan dengan sisanya:') +
         iceberg('Ketergantungan aplikasi rental', 'Yang di atas air bisa dilihat dengan satu perintah.', 'Pustaka di berkas proyek',
@@ -218,7 +222,8 @@ export const points: Point[] = [
         anatomy('Pesan meminta akses', 'Ramah, jelas, dan mudah dikerjakan dalam sekali duduk.',
           ['Halo, terima kasih aplikasinya masih kami pakai tiap hari.', 'Hubungan baik lebih dulu. Ia sudah menolong gratis.'],
           ['Boleh tambahkan surel pengurus ini ke akun server dan penyimpanan?', 'Satu permintaan spesifik, tanpa meminta kata sandinya.'],
-          ['Kalau sempat sebelum Jumat, kami bantu lewat telepon.', 'Ada waktu dan ada tawaran bantuan.']) },
+          ['Kalau sempat sebelum Jumat, kami bantu lewat telepon.', 'Ada waktu dan ada tawaran bantuan.']) +
+        p('Kalau pemegang akun tidak bisa dihubungi, catat juga itu sebagai tugas tersendiri, karena memulihkan akses lewat penyedia biasanya makan waktu lama dan butuh bukti kepemilikan.') },
       { id: 'tutup', title: 'Menit 28–30: tutup dengan rapi', body:
         checks('Sebelum pengatur waktu berbunyi',
           'Keempat pintu sudah dibuka, atau dicatat sebagai tidak punya akses.',

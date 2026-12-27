@@ -13,7 +13,8 @@ export const points: Point[] = [
         p('Biaya yang mudah dilihat adalah biaya yang dicatat: gaji, server, langganan. Aplikasi yang tidak dikerjakan siapa pun hanya menyisakan tagihan server, sehingga angkanya kecil dan tenang.',
           'Padahal selama ia diam, sesuatu terus bertambah. Jarak antara versi yang ia pakai dan versi yang didukung melebar. Orang yang paham caranya berkurang. Tanggal-tanggal habis mendekat. Tidak satu pun muncul sebagai angka, sampai suatu hari semuanya ditagih bersamaan.') +
         receipt('Tagihan yang belum dikirim', 'Contoh untuk aplikasi pendaftaran lomba yang tiga tahun tidak disentuh.', 'jatuh tempo tanpa pemberitahuan',
-          ['Pustaka tertinggal beberapa versi', 'naik tiap bulan'], ['Pembuatnya pindah kerja', 'sekali, permanen'], ['Laptop untuk merilis sudah dijual', 'baru ketahuan nanti'], ['Peserta yang gagal mendaftar', 'tidak tercatat']) },
+          ['Pustaka tertinggal beberapa versi', 'naik tiap bulan'], ['Pembuatnya pindah kerja', 'sekali, permanen'], ['Laptop untuk merilis sudah dijual', 'baru ketahuan nanti'], ['Peserta yang gagal mendaftar', 'tidak tercatat']) +
+        p('Yang mendaftar pun tidak pernah diberi tahu.') },
       { id: 'bunga', title: 'Biayanya berbunga', body:
         p('Naik satu versi biasanya mudah, karena panduannya ditulis untuk loncatan itu. Naik lima versi sekaligus berarti lima panduan yang saling bertumpuk, dan sebagian sudah dihapus dari internet. Waktu yang tertunda tidak menunggu dengan sabar. Ia membuat pekerjaannya sendiri lebih sulit.',
           'Yang paling cepat hilang justru pengetahuan. Sebulan setelah rilis, kamu masih ingat kenapa ada baris aneh di berkas pengaturan. Setahun kemudian kamu menatap baris yang sama seperti tulisan orang lain.') +
@@ -40,7 +41,8 @@ export const points: Point[] = [
         p('Pilihan kedua sering dianggap malas, padahal bisa sangat masuk akal. Aplikasi yang akan diganti dua bulan lagi cukup dicek sekali, lalu dibiarkan. Yang membedakannya dari pengabaian adalah catatan pendek: kita tahu risikonya, kita memilih menerimanya, dan kita akan melihatnya lagi pada tanggal ini. Tunjukkan catatan itu kepada pemakainya, karena merekalah yang akan menanggung akibatnya kalau pilihan itu keliru.') },
       { id: 'mulai', title: 'Tiga puluh menit pertama', body:
         p('Pilih satu aplikasi yang sudah lama tidak kamu buka. Tulis semua hal di luar kodemu yang membuatnya jalan, lalu cari tanggal habisnya. Untuk setiap baris, jawab satu pertanyaan: kalau ini mati malam ini, siapa yang pertama tahu?',
-          'Setiap jawaban “pengguna” adalah pekerjaan yang bisa dimulai besok. Kamu tidak perlu menyelesaikan semuanya. Mengubah satu jawaban dari “pengguna” menjadi “kami” sudah mengurangi biaya yang selama ini tidak kelihatan.') },
+          'Setiap jawaban “pengguna” adalah pekerjaan yang bisa dimulai besok. Kamu tidak perlu menyelesaikan semuanya. Mengubah satu jawaban dari “pengguna” menjadi “kami” sudah mengurangi biaya yang selama ini tidak kelihatan.') +
+        p('Ulangi bulan berikutnya untuk satu baris lain.') },
       { id: 'batas', title: 'Jangan berubah menjadi cemas', body:
         p('Setelah melihat biayanya, ada godaan untuk memandang setiap aplikasi tenang sebagai bom waktu. Sebagian besar tidak begitu. Banyak alat sederhana berjalan bertahun-tahun, dan ketenangannya adalah buah dari rancangan yang baik.',
           'Yang perlu berubah hanya cara membaca ketenangan itu. Diam bisa berarti sehat, bisa berarti belum ada yang memeriksa. Sekali tengok sudah cukup untuk mengetahui yang mana, dan setelah itu kamu boleh membiarkannya diam dengan hati yang lebih ringan.') },
@@ -120,7 +122,8 @@ export const points: Point[] = [
       { id: 'lain', title: 'Kamus, resep, dan peta kertas', body:
         p('Peta kota yang dicetak sepuluh tahun lalu masih sama persis sampai ke titik tintanya. Yang berubah adalah kotanya. Jalan menjadi satu arah, jembatan baru dibuka, terminal pindah. Peta itu tidak rusak, dan mengikutinya akan membuatmu tersesat.',
           'Resep nenek juga begitu. Tulisannya tetap, sementara ukuran gelas di dapurmu berbeda dan tepung yang dijual sekarang lebih halus. Orang yang mengikuti resep dengan patuh bisa mendapat kue yang gagal. Orang yang mencicipi adonannya akan berhasil.',
-          'Mencicipi adalah padanan dari menjalankan aplikasi. Kamu membandingkan hasil dengan kenyataan hari ini, tidak hanya dengan tulisannya.') },
+          'Mencicipi adalah padanan dari menjalankan aplikasi. Kamu membandingkan hasil dengan kenyataan hari ini, tidak hanya dengan tulisannya.') +
+        p('Kenyataan itulah yang menentukan kuenya jadi atau tidak.') },
       { id: 'pakai', title: 'Cara memakai prinsip ini', body:
         ul(b('Ganti kalimat laporanmu.') + ' “Tidak ada perubahan” menjadi “terakhir dijalankan dan lolos pada tanggal sekian”.',
           b('Catat dua tanggal per aplikasi.') + ' Kapan terakhir diubah, dan kapan terakhir dibuktikan bekerja. Jarak keduanya bercerita banyak.',
@@ -159,7 +162,8 @@ export const points: Point[] = [
         quad('Empat bentuk pengawasan', 'Hanya kotak yang disorot pantas membangunkan orang.',
           ['Bisa menunggu Senin', 'Harus ditangani malam ini'], ['Akibatnya berat', 'Akibatnya ringan'],
           [['Tugas otomatis', 'Sertifikat habis 20 hari lagi'], ['Alarm berbunyi', 'Kunci kamar gagal'], ['Tidak dipantau', 'Galeri agak lambat'], ['Catat saja', 'Blog mati sebentar']]) +
-        p('Alat kecil untuk mengganti nama berkas di laptopmu masuk kotak kiri bawah. Tidak memantaunya adalah keputusan yang benar, dan kamu tidak perlu merasa bersalah.') },
+        p('Alat kecil untuk mengganti nama berkas di laptopmu masuk kotak kiri bawah. Tidak memantaunya adalah keputusan yang benar, dan kamu tidak perlu merasa bersalah.') +
+        p('Tulis pertimbangannya dalam satu baris, misalnya “tidak dipantau, akibatnya hanya aku yang repot”, supaya orang lain tidak memasangkan alarm kembali karena mengira kamu lupa.') },
       { id: 'syarat', title: 'Ujian untuk setiap alarm', body:
         p('Sebelum alarm baru dipasang, minta ia lolos tiga pertanyaan:') +
         ol(b('Apa yang harus dilakukan penerimanya?') + ' Kalau jawabannya “melihat-lihat dulu”, ia lebih cocok menjadi catatan.',
@@ -210,7 +214,8 @@ export const points: Point[] = [
           ['Akun toko aplikasi', '9 Mei', 'Halaman akun pengembang'],
           ['Domain server', '28 Februari', 'Pencarian WHOIS atau panel domain'],
           ['Layanan notifikasi', 'Belum diketahui', 'Kemungkinan terkait masalah tadi']) +
-        p('Tiga baris cukup untuk kunjungan pertama. Yang ketiga menjadi awal penyelidikan, dan kamu sudah tahu gejalanya.') },
+        p('Tiga baris cukup untuk kunjungan pertama. Yang ketiga menjadi awal penyelidikan, dan kamu sudah tahu gejalanya.') +
+        p('Kunjungan berikutnya boleh menambah tiga baris lagi.') },
       { id: 'pengingat', title: 'Menit 27–30: satu pengingat, satu kabar', body:
         p('Buat pengingat untuk tanggal terdekat, yaitu domain, dengan jeda beberapa pekan. Kemudian kirim satu pesan supaya kunjungan ini meninggalkan jejak:') +
         quote('“Aku baru mengecek aplikasi iuran. Unggah bukti lancar, notifikasi ke bendahara mati. Untuk sementara tetap cek manual, ya. Perbaikannya kujadwalkan Kamis. Domain habis 28 Februari, pengingatnya sudah kupasang.”') +
@@ -263,7 +268,8 @@ export const points: Point[] = [
         p('Barangkali kamu tidak perlu membayangkan, karena punya kejadian sungguhan. Bandingkan filmnya dengan keadaan hari ini. Setelah kejadian itu, apa yang berubah pada jalur kabarnya? Banyak tim memperbaiki penyebab dengan rapi dan membiarkan jalur kabarnya persis seperti dulu.',
           'Kamu bisa mengujinya dengan satu pertanyaan: kalau kerusakan ' + b('lain') + ' terjadi malam ini di tempat yang sama, apakah kamu akan tahu lebih cepat? Kalau tidak, yang tertutup hanya satu lubang.') +
         vs('Dua jenis perbaikan', 'Memperbaiki penyebab', 'Memperpendek jeda',
-          ['Mencegah kejadian yang sama', 'Menangkap kejadian yang belum terpikir'], ['Butuh tahu apa yang salah', 'Cukup tahu bahwa ada yang salah'], ['Selesai sekali', 'Perlu diuji berkala']) },
+          ['Mencegah kejadian yang sama', 'Menangkap kejadian yang belum terpikir'], ['Butuh tahu apa yang salah', 'Cukup tahu bahwa ada yang salah'], ['Selesai sekali', 'Perlu diuji berkala']) +
+        p('Lubang di sebelahnya masih terbuka, dan kabarnya akan tetap datang lewat jalan yang sama.') },
       { id: 'langkah', title: 'Pendekkan satu jeda', body:
         p('Pilih satu titik di filmmu dan majukan. Tidak harus dengan alat pemantau. Beberapa perubahan kecil yang bisa dikerjakan hari ini:') +
         ul('Minta gudang menelepon kalau pesanan pukul empat kurang dari separuh biasanya.',

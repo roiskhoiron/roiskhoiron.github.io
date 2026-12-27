@@ -233,7 +233,7 @@ export const entries: PointEntry[] = [
   "slug": "w43-15-istilah-menutupi-celah-dari-diri-sendiri",
   "title": "Hafal Namanya, Belum Tentu Paham Kejadiannya",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Belajar",
@@ -248,7 +248,7 @@ export const entries: PointEntry[] = [
   "slug": "w43-16-mitos-istilah-teknis-bikin-dipercaya",
   "title": "Mitos: Istilah Teknis Membuatmu Lebih Dipercaya",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Kepercayaan",
@@ -263,7 +263,7 @@ export const entries: PointEntry[] = [
   "slug": "w43-17-lima-pertanyaan-di-balik-istilah",
   "title": "Lima Pertanyaan untuk Membuka Satu Istilah",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Persiapan",
@@ -323,7 +323,7 @@ export const entries: PointEntry[] = [
   "slug": "w43-21-akibat-mengajak-orang-berpikir",
   "title": "Sebut Akibatnya, dan Orang Ikut Berpikir",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Komunikasi",
@@ -338,7 +338,7 @@ export const entries: PointEntry[] = [
   "slug": "w43-22-mitos-bahasa-mudah-pasti-kurang-tepat",
   "title": "Mitos: Bahasa yang Mudah Pasti Kurang Tepat",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Menulis",
@@ -368,7 +368,7 @@ export const entries: PointEntry[] = [
   "slug": "w43-24-akal-akalan-pengguna-yang-belum-kamu-tahu",
   "title": "Akal-akalan Pengguna Mana yang Sudah Kamu Temukan?",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Refleksi",
@@ -398,7 +398,7 @@ export const entries: PointEntry[] = [
   "slug": "w43-26-perumpamaan-yang-gagal-malam-sebelum-rapat",
   "title": "Perumpamaanmu Gagal, dan Rapatnya Besok Pagi",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Persiapan",
@@ -413,7 +413,7 @@ export const entries: PointEntry[] = [
   "slug": "w43-27-penjelasan-diuji-dari-cerita-ulang",
   "title": "Penjelasan Baru Terbukti Saat Diceritakan Ulang",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Umpan balik",
@@ -428,7 +428,7 @@ export const entries: PointEntry[] = [
   "slug": "w43-28-mitos-perumpamaan-selalu-memudahkan",
   "title": "Mitos: Pakai Perumpamaan, Pasti Lebih Mudah",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Komunikasi",
@@ -473,7 +473,7 @@ export const entries: PointEntry[] = [
   "slug": "w43-31-satu-gambar-satu-akibat-satu-pilihan",
   "title": "Satu Gambar, Satu Akibat, Satu Pilihan",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Rapat",
@@ -518,7 +518,7 @@ export const entries: PointEntry[] = [
   "slug": "w43-34-mitos-istilah-harus-selalu-dihindari",
   "title": "Mitos: Istilah Teknis Harus Selalu Dihindari",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Komunikasi",
@@ -533,7 +533,7 @@ export const entries: PointEntry[] = [
   "slug": "w43-35-kartu-persiapan-rapat",
   "title": "Kartu Persiapan Rapat yang Muat di Saku",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Template",
@@ -548,7 +548,7 @@ export const entries: PointEntry[] = [
   "slug": "w43-36-terjemahkan-istilah-yang-sering-diucapkan",
   "title": "Istilah Apa yang Paling Sering Lolos dari Mulutmu?",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Refleksi",
@@ -563,7 +563,7 @@ export const entries: PointEntry[] = [
   "slug": "w43-38-satu-halaman-sebelum-menjelaskan",
   "title": "Satu Halaman untuk Dibaca Sebelum Kamu Menjelaskan",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Ringkasan",

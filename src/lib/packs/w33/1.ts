@@ -29,7 +29,8 @@ export const points: Point[] = [
           ['Refactor modul antrean', 'Nomor yang sama tidak lagi terpanggil dua kali'],
           ['Refactor lanjutan', 'Loket baru bisa ditambah tanpa mematikan aplikasi'],
           ['Rapikan antrean', 'Belum terasa pengguna; menyiapkan antrean daring']) +
-        p('Baris ketiga patut diperhatikan. Tidak semua pekerjaan punya hasil yang terasa hari itu, dan mengakuinya lebih baik daripada mengarang manfaat. Cukup sebutkan pekerjaan berikutnya yang dimungkinkan olehnya.') },
+        p('Baris ketiga patut diperhatikan. Tidak semua pekerjaan punya hasil yang terasa hari itu, dan mengakuinya lebih baik daripada mengarang manfaat. Cukup sebutkan pekerjaan berikutnya yang dimungkinkan olehnya.') +
+        p('Tulis perubahan itu selagi pekerjaannya berjalan. Menjelang rapat, ingatanmu tinggal nama modul dan rasa capek, sementara kejadian yang membuatmu memulai sudah terlupakan.') },
       { id: 'sebelum', title: 'Percakapan yang seharusnya lebih awal', body:
         p('Menulis laporan dengan bagus hanya menolong separuh. Kesalahan yang lebih besar terjadi dua pekan sebelumnya, ketika pekerjaan sebesar itu dimulai tanpa pemberitahuan. Orang yang baru tahu di akhir akan merasa waktunya dipakai diam-diam, walaupun niatmu baik.',
           'Untuk pekerjaan yang memakan lebih dari sekitar dua hari, kabari di awal dengan tiga hal:') +
@@ -58,14 +59,16 @@ export const points: Point[] = [
         p('Kesimpulan di baris terakhir disusun dari bahan yang kamu berikan sendiri. Itu sebabnya sulit dibantah, dan itu juga sebabnya rasanya tidak adil.') },
       { id: 'terjadi', title: 'Apa yang sebenarnya sedang dinilai', body:
         p('Yang dipersoalkan di ruangan itu adalah pemakaian waktu. Manajer melihat dua pekan gaji dan mencari hasilnya, seperti pemilik rumah yang mencari bekas kerja tukang. Kemampuanmu menulis kode tidak sedang diuji, walaupun rasanya seperti itu.',
-          'Perbedaan ini berguna, sebab ia menentukan jawaban yang menolong. Membela diri dengan menunjukkan betapa sulitnya kode itu akan menjawab pertanyaan tentang kemampuan. Pertanyaan tentang waktu dijawab dengan menyebut apa yang dibeli oleh dua pekan tersebut.') },
+          'Perbedaan ini berguna, sebab ia menentukan jawaban yang menolong. Membela diri dengan menunjukkan betapa sulitnya kode itu akan menjawab pertanyaan tentang kemampuan. Pertanyaan tentang waktu dijawab dengan menyebut apa yang dibeli oleh dua pekan tersebut.') +
+        p('Ada pula urusan harga diri di kedua sisi. Kamu merasa dua pekan kerja keras diringkas menjadi lelucon. Manajer mungkin merasa baru tahu paling akhir tentang sesuatu yang menjadi tanggung jawabnya. Kalau kamu bisa melihat yang kedua, nada jawabanmu akan ikut berubah.') },
       { id: 'tanda', title: 'Tanda bahwa kamu sedang menuju ke sana', body:
         p('Momen ini biasanya bisa dikenali sehari sebelumnya. Periksa tanda berikut saat menyiapkan laporan:') +
         ul('Barismu berisi kata kerja teknis dan nama modul, tanpa menyebut satu orang pun yang terbantu.',
           'Kamu berharap tidak ada yang bertanya tentang baris tertentu.',
           'Kata “lanjutan” muncul dua kali atau lebih untuk pekerjaan yang sama.',
           'Kamu ingin menambahkan “sebenarnya ini penting” tetapi belum tahu lanjutan kalimatnya.') +
-        p('Tanda kedua paling jujur. Harapan agar tidak ditanya berarti kamu sudah tahu jawabannya belum siap.') },
+        p('Tanda kedua paling jujur. Harapan agar tidak ditanya berarti kamu sudah tahu jawabannya belum siap.') +
+        p('Kalau tanda itu muncul malam sebelumnya, kamu masih punya waktu. Kirim satu pesan pendek kepada manajer: “Besok laporanku lebih banyak soal pembenahan pemesanan. Alasannya kursi ganda bulan lalu. Boleh kujelaskan dua menit sebelum rapat?” Pembicaraan berdua jauh lebih ringan daripada pembelaan di depan sepuluh orang.') },
       { id: 'sepuluh', title: 'Sepuluh menit sesudah kalimat itu', body:
         p('Dorongan pertama adalah menjelaskan panjang lebar saat itu juga. Tahan. Penjelasan yang disusun sambil malu cenderung penuh istilah. Pakai waktunya begini:') +
         story('Dari malu ke tindak lanjut', 'Menitnya hanya ancar-ancar. Bagian terpentingnya adalah janji kabar yang punya jam.',
@@ -77,7 +80,8 @@ export const points: Point[] = [
       { id: 'besok', title: 'Isi setengah halaman yang kamu janjikan', body:
         p('Buka catatan keluhan, percakapan dengan loket, atau riwayat perbaikan darurat. Cari apa yang pernah terjadi di bagian pemesanan kursi. Lalu tulis empat hal: kejadiannya, bagian yang sudah selesai, bagian yang tersisa, dan apa yang bisa dihentikan tanpa kerugian besar.') +
         quote('“Dalam tiga bulan terakhir ada empat kursi yang terjual ganda, semuanya saat libur panjang. Bagian yang menutup celah itu butuh dua hari lagi. Sisanya hanya merapikan, dan bisa ditunda sampai jadwal lebaran selesai dikerjakan.”') +
-        p('Angka di atas contoh; punyamu harus berasal dari catatan. Perhatikan kalimat terakhirnya. Menawarkan bagian yang bisa ditunda membuat bagian yang kamu pertahankan terdengar lebih serius.') },
+        p('Angka di atas contoh; punyamu harus berasal dari catatan. Perhatikan kalimat terakhirnya. Menawarkan bagian yang bisa ditunda membuat bagian yang kamu pertahankan terdengar lebih serius.') +
+        p('Kirim tepat pada jam yang kamu sebut, walaupun hitungannya belum sempurna. Sebutkan bagian yang masih dicari. Janji kecil yang ditepati memperbaiki kesan rapat kemarin lebih cepat daripada isi dokumennya.') },
       { id: 'mungkin', title: 'Kalau ternyata kalimat itu benar', body:
         p('Setelah mencari, bisa jadi kamu tidak menemukan apa-apa. Tidak ada kursi ganda, tidak ada keluhan, tidak ada fitur yang tertahan. Katakan apa adanya: “Saya periksa lagi, ini belum mendesak. Saya simpan pekerjaannya dan pindah ke jadwal lebaran.”',
           'Pengakuan seperti itu terasa seperti kalah dua kali. Efeknya justru sebaliknya. Orang yang pernah mendengarmu berkata “ini belum mendesak” akan lebih percaya ketika suatu hari kamu datang dan berkata “yang ini tidak bisa menunggu”.') },
@@ -100,17 +104,20 @@ export const points: Point[] = [
           ['Berhenti salah', 'Denda tidak lagi dihitung pada hari libur'],
           ['Menjadi mungkin', 'Cabang kedua bisa memakai katalog yang sama'],
           ['Tidak perlu dikhawatirkan', 'Data peminjaman kini bisa dipulihkan kalau server mati']) +
-        p('Jawaban ketiga paling sering terlupa karena menyangkut hal yang belum terjadi. Kalau pencadangan data baru dipasang, tidak ada yang merasakan bedanya sampai suatu hari buruk datang. Justru karena tidak terasa, ia perlu ditulis.') },
+        p('Jawaban ketiga paling sering terlupa karena menyangkut hal yang belum terjadi. Kalau pencadangan data baru dipasang, tidak ada yang merasakan bedanya sampai suatu hari buruk datang. Justru karena tidak terasa, ia perlu ditulis.') +
+        p('Kadang satu pekerjaan memberi dua jawaban sekaligus. Menyatukan hitungan denda, misalnya, menghentikan kesalahan hari libur dan membuat aturan baru untuk pelajar menjadi mungkin. Pilih yang paling dekat dengan urusan pembacamu saat ini. Petugas peminjaman peduli pada yang pertama, kepala perpustakaan mungkin sedang menunggu yang kedua.') },
       { id: 'kenapa', title: 'Kenapa prinsip ini bekerja', body:
         p('Pembaca laporan biasanya juga penulis laporan. Manajermu akan membawa barismu ke rapat lain, di depan orang yang makin jauh dari kode. Kalau barismu sulit ia ulangi, ia punya dua pilihan: menerjemahkannya sendiri dengan risiko keliru, atau melewatkannya. Keduanya merugikanmu.') +
         anatomy('Satu baris yang bisa diteruskan', 'Bagian kedua dan ketiga bisa diucapkan ulang oleh siapa pun tanpa bantuanmu.',
           ['Memindahkan hitungan denda ke satu tempat,', 'Tindakan, cukup singkat. Tim teknis tahu bagian mana yang berubah.'],
           ['supaya hari libur tidak lagi ikut dihitung.', 'Akibatnya bagi peminjam dan petugas.'],
           ['Peminjaman lama belum dikoreksi.', 'Batasnya, supaya tidak ada yang mengira semuanya beres.']) +
-        p('Ada manfaat kedua yang mengarah kepadamu sendiri. Kalau kalimat “supaya...” tidak kunjung ketemu, mungkin pekerjaannya memang belum punya alasan yang kuat. Lebih baik kamu yang menemukannya, sebelum orang lain bertanya.') },
+        p('Ada manfaat kedua yang mengarah kepadamu sendiri. Kalau kalimat “supaya...” tidak kunjung ketemu, mungkin pekerjaannya memang belum punya alasan yang kuat. Lebih baik kamu yang menemukannya, sebelum orang lain bertanya.') +
+        p('Laporan juga dibaca di waktu yang berbeda. Enam bulan lagi seseorang mencari tahu kenapa anggaran bulan ini habis untuk pekerjaan teknis. Ia tidak bisa bertanya kepadamu saat itu juga, mungkin kamu sudah pindah tim. Baris yang memuat akibat masih bisa dipahami. Baris yang hanya memuat nama modul sudah kehilangan artinya, bahkan bagi rekan setimmu yang baru.') },
       { id: 'retak', title: 'Di mana prinsip ini berhenti berlaku', body:
         p('Pembaca yang berbeda butuh baris yang berbeda. Di catatan perubahan kode atau tiket tim, “ekstrak perhitungan denda ke fungsi terpisah” adalah kalimat yang tepat, karena pembacanya rekan yang akan memeriksa kodenya. Mengubahnya menjadi bahasa umum justru menghilangkan informasi yang ia perlukan.',
-          'Terjemahan juga bisa kebablasan. “Supaya peminjam lebih bahagia” terdengar ramah dan tidak bisa diperiksa. Sebutkan akibat yang bisa dilihat orang, lalu berhenti. Kalau pekerjaanmu hanya mempermudah tim, tulis begitu: “supaya perubahan aturan denda berikutnya selesai dalam sehari.” Kemudahan tim adalah manfaat yang sah selama ukurannya jujur.') },
+          'Terjemahan juga bisa kebablasan. “Supaya peminjam lebih bahagia” terdengar ramah dan tidak bisa diperiksa. Sebutkan akibat yang bisa dilihat orang, lalu berhenti. Kalau pekerjaanmu hanya mempermudah tim, tulis begitu: “supaya perubahan aturan denda berikutnya selesai dalam sehari.” Kemudahan tim adalah manfaat yang sah selama ukurannya jujur.') +
+        p('Kalau laporanmu dibaca dua kelompok sekaligus, tulis akibatnya di awal lalu taruh nomor tiket atau istilah teknisnya di ujung baris. Pembaca umum berhenti di tengah dan sudah mendapat yang ia perlukan. Rekan teknis terus membaca sampai ujung.') },
       { id: 'coba', title: 'Uji cepat sebelum mengirim', body:
         p('Ambil satu baris dari laporan terakhirmu dan bayangkan atasan dari atasanmu bertanya, “Lalu kenapa?” Kalau jawabannya sudah ada di baris itu, kirim. Kalau jawabannya baru muncul di kepalamu, pindahkan ke dalam tulisan.',
           'Lakukan untuk satu baris saja, yang paling banyak memakan waktu. Baris itulah yang paling mungkin ditanyakan, dan memperbaikinya butuh waktu lebih singkat daripada menjelaskannya di rapat. Setelah beberapa kali, pertanyaan “lalu kenapa?” akan muncul sendiri sebelum kamu mulai mengetik, bahkan kadang sebelum kamu mulai mengerjakan.') },
@@ -134,7 +141,8 @@ export const points: Point[] = [
           ['Halaman lebih cepat', 4, 'Terasa saat dicoba di depan orang.'],
           ['Salah hitung berhenti', 2, 'Perlu catatan sebelum dan sesudahnya.'],
           ['Risiko berkurang', 1, 'Tidak terlihat sama sekali kecuali diceritakan.']) +
-        p('Fitur menang karena bisa ditunjuk dengan jari. Dua baris terbawah sama bernilainya, hanya butuh seseorang yang membuatnya bisa ditunjuk. Orang yang mampu melakukannya adalah yang tahu isinya, jadi tugas itu jatuh kepadamu.') },
+        p('Fitur menang karena bisa ditunjuk dengan jari. Dua baris terbawah sama bernilainya, hanya butuh seseorang yang membuatnya bisa ditunjuk. Orang yang mampu melakukannya adalah yang tahu isinya, jadi tugas itu jatuh kepadamu.') +
+        p('Perhatikan apa yang terjadi kalau rantai itu putus di tengah. Pengurus bertanya, manajer tidak punya jawaban, dan ia menjawab sebisanya: “Tim sedang merapikan sesuatu.” Bagi pengurus itu terdengar seperti tim tanpa arah. Pada rapat berikutnya manajer datang kepadamu dengan pertanyaan yang lebih tajam, dan kamu mengira ia berubah menjadi galak.') },
       { id: 'harga', title: 'Harga dari mempercayainya', body:
         p('Keyakinan bahwa mereka tidak peduli mengubah caramu bertindak. Kamu berhenti melapor, karena apa gunanya. Lalu kamu mulai mengerjakan pembenahan diam-diam dan menyelipkannya di taksiran fitur lain.') +
         receipt('Biaya bekerja diam-diam', 'Tidak ada satu pun yang muncul di hari pertama.', 'kepercayaan yang harus dibangun ulang',
@@ -146,7 +154,8 @@ export const points: Point[] = [
       { id: 'ganti', title: 'Keyakinan pengganti yang lebih berguna', body:
         p('Coba pegang yang ini: ' + b('atasan peduli pada akibat, dan fitur adalah akibat yang paling mudah mereka lihat.') + ' Anggota yang ditagih dua kali juga akibat. Petugas yang lembur menghitung ulang bunga juga akibat. Begitu dibicarakan dalam bentuk itu, pembenahan masuk ke daftar yang sama dengan fitur.',
           'Mulailah kecil. Di laporan berikutnya, tambahkan satu baris berjudul “risiko yang berkurang” atau “risiko yang kami lihat”. Isinya satu kalimat, tanpa permintaan apa-apa. Tujuannya membiasakan orang mendengar kabar semacam ini sebelum kamu perlu meminta waktu.',
-          'Kamu juga bisa membalik pertanyaannya: “Kalau pengurus bertanya soal bulan ini, bagian mana yang paling ingin Bapak atau Ibu bisa jawab?” Jawabannya memberi tahu bahan apa yang ia butuhkan darimu.') },
+          'Kamu juga bisa membalik pertanyaannya: “Kalau pengurus bertanya soal bulan ini, bagian mana yang paling ingin Bapak atau Ibu bisa jawab?” Jawabannya memberi tahu bahan apa yang ia butuhkan darimu.') +
+        p('Pilih satu contoh yang mudah dibayangkan untuk memulai. “Bunga dihitung di empat tempat” masih abstrak. “Kalau bunga berubah dan satu tempat terlewat, anggota menerima dua angka berbeda” langsung menimbulkan pertanyaan yang tepat.') },
       { id: 'benar', title: 'Kapan mitos ini ada benarnya', body:
         p('Ada atasan yang sudah diberi tahu dengan jelas, sudah melihat kejadian dan angkanya, dan tetap memilih fitur setiap kali. Kadang ia punya alasan yang belum kamu dengar, misalnya kontrak dengan tanggal yang tidak bisa digeser. Tanyakan itu dulu.',
           'Kalau alasannya memang tidak ada, catat keputusannya secara tertulis: risikonya apa, siapa yang memutuskan, kapan akan ditinjau lagi. Catatan itu melindungi semua pihak ketika kejadiannya datang. Bila pola itu berlangsung lama dan kamu terus yang membereskan akibatnya di malam hari, persoalannya sudah bergeser dari cara menjelaskan ke cara tempat itu bekerja, dan itu bahan pertimbangan yang berbeda.') },
@@ -167,14 +176,16 @@ export const points: Point[] = [
           'Kita akan memakai contoh aplikasi rapor sebuah sekolah. Tiga barisnya: “migrasi tabel nilai”, “refactor validasi form”, dan “upgrade dependensi”.') },
       { id: 'tandai', title: 'Langkah 1: tandai kata milik programmer', body:
         p('Beri warna pada setiap kata yang tidak akan dipahami wali kelas atau staf tata usaha. Jangan menilai dulu, tandai saja. Pada contoh ini hampir semuanya berwarna: migrasi, tabel, refactor, validasi, form, upgrade, dependensi.',
-          'Baris yang seluruhnya berwarna adalah calon terbaik untuk ditulis ulang. Kalau hanya satu kata yang berwarna, sering kali cukup kata itu yang diganti.') },
+          'Baris yang seluruhnya berwarna adalah calon terbaik untuk ditulis ulang. Kalau hanya satu kata yang berwarna, sering kali cukup kata itu yang diganti.') +
+        p('Mintalah bantuan kalau ragu. Kata seperti “server”, “bug”, atau “deploy” terasa umum karena kamu mendengarnya setiap hari. Kirim barismu ke satu guru yang kamu kenal dan tanyakan kata mana yang ia lewati saat membaca. Kata yang dilewati lebih berbahaya daripada kata yang ditanyakan, sebab tidak ada yang memberitahumu bahwa ia tidak dipahami.') },
       { id: 'pola', title: 'Langkah 2: isi polanya', body:
         p('Untuk tiap baris, lengkapi kalimat ini: ' + b('“supaya [siapa atau apa] tidak lagi [kejadian yang mengganggu]”') + '. Dua tempat kosong itu punya tugas masing-masing. Yang pertama memaksamu menyebut orang atau pekerjaan, yang kedua memaksamu menyebut kejadian.') +
         vs('Tiga baris rapor', 'Sebelum', 'Sesudah',
           ['Migrasi tabel nilai', 'Supaya cetak rapor tidak lagi macet saat semua kelas mencetak bersamaan'],
           ['Refactor validasi form', 'Supaya guru tidak lagi kehilangan isian ketika satu kolom salah'],
           ['Upgrade dependensi', 'Supaya aplikasi tetap mendapat perbaikan keamanan']) +
-        p('Baris ketiga tidak memakai “tidak lagi”, dan itu disengaja. Belum pernah ada kejadian yang mengganggu, jadi memaksakan pola akan menghasilkan karangan. Untuk pekerjaan pencegahan, pakai bentuk “supaya tetap...”.') },
+        p('Baris ketiga tidak memakai “tidak lagi”, dan itu disengaja. Belum pernah ada kejadian yang mengganggu, jadi memaksakan pola akan menghasilkan karangan. Untuk pekerjaan pencegahan, pakai bentuk “supaya tetap...”.') +
+        p('Hindari mengisi tempat pertama dengan “sistem”. “Supaya sistem tidak lagi lambat” belum menyebut siapa pun. Ganti dengan orang yang menunggu: wali kelas yang mencetak rapor, orang tua yang membuka nilai dari ponsel, atau staf yang memasukkan data siswa pindahan.') },
       { id: 'buktikan', title: 'Langkah 3: periksa kebenarannya', body:
         p('Kalimat baru lebih mudah dipahami, artinya juga lebih mudah ditagih. Sebelum memakainya, tanyakan tiga hal pada setiap baris.') +
         table(['Pertanyaan', 'Contoh temuan', 'Akibatnya pada kalimat'],
@@ -190,7 +201,8 @@ export const points: Point[] = [
       { id: 'mandek', title: 'Kalau kalimat “supaya” tidak keluar', body:
         p('Ini hasil yang paling berharga dari latihan ini. Coba tiga jalan sebelum menyerah: tanyakan kepada orang yang membuat tiketnya, cari keluhan yang memicunya, atau lihat pekerjaan apa yang menunggu di belakangnya. Kalau ketiganya kosong, tulis apa adanya: “perapian, belum ada dampak ke pengguna.” Lalu batasi waktunya.') +
         checks('Siap dikirim kalau',
-          'Setiap baris menyebut siapa atau apa yang terpengaruh.', 'Tidak ada klaim yang belum kuperiksa.', 'Yang belum selesai ditulis terang.', 'Satu orang di luar tim bisa mengulang isinya.') },
+          'Setiap baris menyebut siapa atau apa yang terpengaruh.', 'Tidak ada klaim yang belum kuperiksa.', 'Yang belum selesai ditulis terang.', 'Satu orang di luar tim bisa mengulang isinya.') +
+        p('Baris yang mandek juga boleh dibawa ke rekan yang lebih lama bekerja di sana. Sering kali alasannya pernah ada, lalu hilang ketika tiketnya disalin berkali-kali. Kalau rekanmu pun tidak tahu, kalian baru saja menemukan pekerjaan yang layak ditanyakan ulang sebelum dilanjutkan.') },
     ],
   },
   {
@@ -207,7 +219,8 @@ export const points: Point[] = [
         p('Sebutkan orangnya. Petugas resepsionis, bagian keuangan, rekan yang biasanya berjaga malam, atau dirimu sendiri.') +
         ul('Kalau kamu bisa menyebut orang di luar tim, kamu punya cerita yang tinggal disampaikan. Mungkin ia sudah merasakan perubahannya tanpa tahu dari mana asalnya.',
           'Kalau yang terbantu hanya tim, itu tetap manfaat. Ukur dengan bahasa waktu: pekerjaan apa yang sekarang lebih cepat?',
-          'Kalau kamu hanya bisa menjawab “kodenya jadi lebih bagus”, tahan dulu penilaianmu dan lanjut ke pertanyaan berikutnya.') },
+          'Kalau kamu hanya bisa menjawab “kodenya jadi lebih bagus”, tahan dulu penilaianmu dan lanjut ke pertanyaan berikutnya.') +
+        p('Kalau kamu bingung memilih, bayangkan pekerjaan itu dibatalkan dan semuanya kembali seperti semula. Siapa yang pertama kali akan mengirim pesan kepadamu? Orang itulah jawabannya. Kalau tidak ada yang mengirim pesan selama berbulan-bulan, catat juga hal itu. Untuk pekerjaan pencegahan, seperti cadangan data, kesunyian memang wajar, dan orang yang terbantu adalah mereka yang akan kena seandainya musibah datang.') },
       { id: 'jawab', title: 'Pertanyaan 2: apa yang kamu ucapkan waktu ditanya?', body:
         p('Ingat kembali kalimat persisnya. Banyak orang mengecilkan pekerjaannya sendiri tanpa sadar: “cuma beres-beres”, “tidak ada yang menarik”, “masih yang kemarin”. Kalimat semacam itu menutup percakapan sebelum orang sempat bertanya.') +
         table(['Yang kamu ucapkan', 'Yang mungkin ada di baliknya'],
@@ -218,7 +231,8 @@ export const points: Point[] = [
         p('Tidak ada baris yang memalukan. Masing-masing hanya menunjuk ke perbaikan yang berbeda: keberanian menyebut, latihan meringkas, memecah pekerjaan, atau mencari pendengar lain.') },
       { id: 'awal', title: 'Pertanyaan 3: siapa yang tahu sejak awal?', body:
         p('Kalau jawabannya “tidak ada”, sebagian dari rasa tidak dihargai itu berasal dari sana. Orang sulit menghargai hasil dari pekerjaan yang keberadaannya baru mereka dengar setelah selesai.',
-          'Kalau ada yang tahu, tanyakan apakah ia tahu alasannya atau hanya judulnya. Atasan yang mengetahui “sedang migrasi” tidak otomatis tahu bahwa tanpa migrasi itu pemesanan kamar bisa berhenti pada akhir tahun.') },
+          'Kalau ada yang tahu, tanyakan apakah ia tahu alasannya atau hanya judulnya. Atasan yang mengetahui “sedang migrasi” tidak otomatis tahu bahwa tanpa migrasi itu pemesanan kamar bisa berhenti pada akhir tahun.') +
+        p('Ada kalanya kamu memang sengaja tidak memberi tahu karena menduga akan dilarang. Kalau begitu, pertanyaannya bergeser: apa yang kamu khawatirkan dari jawaban “jangan dulu”? Mungkin kekhawatiran itu beralasan, dan mungkin juga satu percakapan pendek sudah cukup untuk mendapat waktu yang lebih lega daripada waktu yang kamu curi-curi.') },
       { id: 'ulang', title: 'Pertanyaan 4: satu kalimat mana yang akan kamu ganti?', body:
         p('Bayangkan rapat yang sama diulang besok, dan kamu hanya boleh mengganti satu kalimat. Tulis kalimat barunya sekarang, dengan kata yang memang biasa kamu ucapkan. Hindari kalimat yang terdengar seperti brosur.') +
         quote('Misalnya, “Masih memindahkan data” diganti menjadi “Bulan ini saya memindahkan data tamu, supaya resepsionis tidak perlu lagi mencari di dua layar. Sudah separuh, dan belum terasa sampai semuanya pindah.”') +
