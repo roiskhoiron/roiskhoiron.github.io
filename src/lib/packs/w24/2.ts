@@ -1,4 +1,4 @@
-import { p, ul, ol, b, c, quote, table, vs, checks, story, chat, anatomy, fig, node, arr, row, stack, receipt } from '../../blog-html';
+import { p, ul, ol, b, quote, table, vs, checks, story, chat, anatomy, fig, node, arr, row, receipt } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -30,6 +30,10 @@ export const points: Point[] = [
       { id: 'percaya', title: 'Kenapa rekanmu ikut lewat', body:
         p('Orang yang mendengar biasanya mempertimbangkan siapa yang bicara, bukan hanya isinya. Kamu yang menulis kodenya, jadi kamu dianggap paling tahu. Itu jalan pintas yang wajar dan hampir selalu menghemat waktu.',
           'Hanya saja, penulis kode adalah orang yang paling hafal ' + b('maksud') + ' kode itu, sehingga ia juga yang paling mudah melihat maksudnya alih-alih perilakunya. Dua orang yang saling percaya bisa menghasilkan satu pemeriksaan yang tidak pernah terjadi. Masing-masing mengira yang lain sudah melakukannya.') },
+      { id: 'periksa', title: 'Bukti yang masih segar', body:
+        p('Ada satu pertanyaan lagi yang jarang diajukan: buktinya diambil kapan? Kamu mungkin memang pernah menguji pembaruan stok itu dengan teliti. Pengujian tersebut menjawab keadaan pada hari itu, dengan cara berjualan pada hari itu. Setelah apotek menambah jalur penjualan, jawabannya perlu diminta ulang.',
+          'Bandingkan tanggal bukti dengan tanggal perubahan terakhir di sekitarnya. Kalau buktinya lebih tua, keyakinanmu turun pangkat menjadi dugaan yang bagus. Ia masih boleh dipakai untuk menentukan urutan pencarian, tetapi belum cukup untuk menutup sebuah tempat.',
+          'Pada kasus ini pembuktiannya sederhana. Catat satu penjualan lewat pesan singkat, lihat angka stoknya sebelum dan sesudah. Dua menit, dan kalian berdua melihat angka yang tidak bergerak itu dengan mata sendiri.') },
       { id: 'ganti', title: 'Kalimat yang menjaga pencarian tetap terbuka', body:
         p('Kamu tidak perlu menghapus keyakinan dari obrolan. Cukup sertakan asal-usulnya, supaya pendengar bisa menilai sendiri.') +
         table(['Yang biasa diucapkan', 'Versi yang menyebut buktinya'],
@@ -71,6 +75,10 @@ export const points: Point[] = [
           'Tawarkan diri melakukan percobaannya: “Biar aku yang jalankan, kamu lanjut baca.”',
           'Kalau tetap dilewati, tulis barisnya di kertas. Kamu bisa kembali ke sana nanti.',
           'Akui alasannya dulu. “Masuk akal, kuncinya memang bagus. Boleh lihat sekali?”') },
+      { id: 'melebar', title: 'Kalau pemeriksaannya ternyata mahal', body:
+        p('Tidak semua pertanyaan “sudah dicek?” bisa dijawab dengan dua jendela peramban. Kadang pembuktiannya butuh data besar, akses server, atau orang yang sedang cuti. Jangan jadikan itu alasan untuk kembali berkata “pasti”.',
+          'Gunakan status ketiga di antara sudah dan belum: ' + b('belum terbukti, dan ini cara membuktikannya') + '. Tulis di daftar beserta perkiraan waktunya, lalu lanjutkan ke bagian lain yang lebih murah. Kalau semua yang murah sudah habis dan bugnya masih ada, kalian tidak perlu berdebat ke mana harus pergi berikutnya.',
+          'Sering kali ada pula versi kecilnya. Untuk kunci kursi, kalian tidak perlu ribuan pembeli serentak. Cukup dua permintaan yang dikirim ke dua server berbeda. Tanyakan, “Apa percobaan terkecil yang akan gagal kalau keyakinanku salah?” Jawabannya biasanya jauh lebih sederhana daripada simulasi lengkap yang terbayang pertama kali.') },
       { id: 'malu', title: 'Kalau ternyata belum pernah dicek', body:
         p('Akan ada saatnya kamu membuka catatan dan menemukan bahwa bagian itu memang belum pernah dicoba. Rasanya sedikit panas di telinga. Katakan saja: “Ternyata belum. Bagus kamu tanya.”',
           'Kalimat itu murah dan dampaknya panjang. Rekanmu belajar bahwa bertanya kepadamu aman, sehingga lain kali ia akan menunjuk lebih banyak baris. Tim yang anggotanya berani menunjuk baris “sepele” akan menemukan bug lebih cepat daripada tim yang semua orangnya takut terdengar meremehkan.',
@@ -105,6 +113,10 @@ export const points: Point[] = [
           ['Di laptopku jalan', 'jadi di server jalan', 'Versi dan pengaturannya sama'],
           ['Pengguna menekan simpan', 'jadi datanya tersimpan', 'Tidak ada yang gagal setelah tombol ditekan']) +
         p('Perhatikan bahwa semua fakta di kolom kiri boleh jadi benar. Itulah sebabnya kalimat seperti ini lolos dari pendengar yang teliti. Mereka memeriksa bagian yang mudah diperiksa, mendapatinya benar, lalu menerima sisanya.') },
+      { id: 'rantai', title: 'Ketika satu kesimpulan jadi fakta berikutnya', body:
+        p('Dugaan yang lolos sekali akan naik jabatan. Kesimpulan “pembayaran masuk” dipakai sebagai fakta untuk kalimat berikutnya: “Pembayarannya masuk, jadi masalahnya di pengiriman tiket.” Dari sana muncul dugaan ketiga tentang layanan email. Kamu sekarang berada tiga lompatan dari hal terakhir yang benar-benar kamu lihat.',
+          'Rantai seperti itu terasa kokoh karena setiap sambungannya masuk akal. Namun kekuatannya mengikuti sambungan yang paling lemah, dan yang paling lemah biasanya yang pertama, sebab ia diucapkan paling awal dan paling jarang ditengok kembali.',
+          'Kalau pencarian terasa makin jauh dari gejalanya, berjalanlah mundur. Tanyakan pada setiap kesimpulan, “Ini kulihat, atau kusimpulkan?” Berhentilah di kesimpulan pertama yang belum pernah dilihat siapa pun. Mulai lagi dari sana, sekalipun rasanya seperti kembali ke pagi hari.') },
       { id: 'luar', title: 'Contoh di luar layar', body:
         p('Lampu teras tetangga menyala, jadi mereka ada di rumah. Lampunya fakta. “Ada di rumah” bertumpu pada jembatan bahwa lampu hanya menyala kalau ada orang. Pengatur waktu otomatis mematahkannya.',
           'Dalam kehidupan sehari-hari kita hidup dari ribuan jembatan semacam ini, dan sebagian besar kuat. Otak yang harus membuktikan semuanya tidak akan sempat sarapan. Lompatan cepat adalah kemampuan yang berguna, dan masalahnya baru muncul ketika hasilnya sudah tidak cocok dengan kenyataan.') },
@@ -149,6 +161,9 @@ export const points: Point[] = [
           ['Versi pustaka naik', 'Nilai bawaannya tetap'],
           ['Lebih dari satu server', 'Data di memori bisa dilihat semua proses']) +
         p('Pertanyaan ini jauh lebih murah daripada membaca ulang seluruh kode lama. Kalau tidak ada yang berubah di sekitarnya, kepercayaanmu beralasan. Kalau ada, uji khusus pada titik perubahannya.') },
+      { id: 'titik', title: 'Memeriksa titik temunya saja', body:
+        p('Pada absensi sekolah tadi, kamu tidak perlu mengaudit tiga tahun kode. Cukup ambil satu siswa yang datang pukul 07.10, jalankan hitungannya di ponsel dan di server, lalu bandingkan. Ponsel berkata terlambat, server berkata tepat waktu. Dengan masukan yang sama dan rumus yang sama, perbedaannya pasti berasal dari tempatnya.',
+          'Membandingkan tempat lama dan tempat baru dengan data yang sama adalah cara paling jujur untuk menguji pindahan. Kalau memungkinkan, biarkan keduanya berjalan berdampingan beberapa hari dan catat setiap selisih.') },
       { id: 'benar', title: 'Kapan umur memang bisa dipegang', body:
         p('Ada keadaan ketika “dari dulu juga begitu” adalah bukti yang lumayan. Kalau gejalanya baru muncul hari ini, bagian lama itu tidak tersentuh, dan lingkungannya juga tidak berubah, wajar bila ia diletakkan di urutan belakang. Menulis ulang kode lama hanya karena usianya pun ide yang buruk. Kamu akan menukar bug yang sudah diketahui dengan yang belum.') +
         vs('Membaca umur dengan lebih teliti', 'Kesimpulan cepat', 'Kesimpulan yang lebih aman',
@@ -193,6 +208,10 @@ export const points: Point[] = [
       { id: 'urut', title: 'Mengurutkan yang ditunda', body:
         p('Kalau daftar yang mahal lebih dari satu, dahulukan yang memenuhi dua syarat: kalau salah, ia bisa menjelaskan gejalanya, dan alasannya hanya “dari dulu begitu”. Keyakinan yang punya catatan pengujian boleh antre di belakang.',
           'Batasi juga durasi sesinya, misalnya empat puluh menit. Setelah itu dua orang yang lelah akan mulai saling mengangguk, dan pencatat tanpa sadar berhenti mencatat.') },
+      { id: 'macet', title: 'Kalau sesinya mulai macet', body:
+        p('Dua hal paling sering merusak permainan ini. Yang pertama, pencerita melompat ke dugaan. “Menurutku ini gara-gara nomor kosong” membuat pencatat ikut mengejar dugaan itu dan berhenti mendengar. Tarik kembali dengan kalimat ringan: “Simpan dulu. Setelah nomornya diambil, terjadi apa?”',
+          'Yang kedua, pencatat tergoda menjadi hakim. Alis yang terangkat pada setiap “pasti” membuat pencerita memilih kata yang lebih hati-hati, sehingga keyakinannya masih ada tetapi tidak lagi terdengar. Kamu ingin mendengar “pasti” sebanyak mungkin, sebab setiap kemunculannya adalah tempat yang bisa diperiksa.',
+          'Kalau kertasnya masih kosong setelah sepuluh menit, biasanya ceritanya terlalu umum. Minta pencerita mengikuti satu keluarga, satu jadwal, dan satu pesan yang tidak sampai.') },
       { id: 'sendiri', title: 'Kalau kamu sendirian', body:
         p('Rekam suaramu saat menjelaskan bugnya, lalu dengarkan ulang sambil memegang kertas. Atau tulis penjelasannya seperti pesan untuk rekan, kemudian lingkari kata-kata penandanya. Terasa canggung di menit pertama, dan sangat ampuh di menit ketiga.') +
         checks('Kartu untuk sesi berikutnya',
@@ -234,6 +253,10 @@ export const points: Point[] = [
           'Apakah ada orang lain yang juga mengangguk, sehingga keraguanmu terasa berlebihan?',
           'Apakah membukanya berarti mengakui bahwa kamu pernah salah bicara?') +
         p('Kalau pertanyaan kedua yang paling mengena, kamu termasuk kebanyakan orang. Kalimat “pasti” yang mahal jarang berisi alasan bodoh. Alasannya cukup kuat untuk menghentikan orang pintar.') },
+      { id: 'sekarang', title: 'Adakah “pasti” yang sedang berjalan?', body:
+        p('Kejadian lama berguna karena sudah aman untuk dibicarakan. Sekarang geser pertanyaannya ke hari ini: adakah sesuatu di pekerjaanmu yang sedang kamu lewati karena seseorang berkata “itu pasti beres”?',
+          'Cari di tempat yang ada serah terimanya. Cadangan data yang “pasti jalan tiap malam”. Sertifikat situs yang “pasti diperpanjang otomatis”. Rekan yang “pasti sudah memberi tahu pelanggan”. Kalimat seperti ini tidak menimbulkan keributan, dan karena itu ia bisa bertahan lama tanpa ada yang mengeceknya.',
+          'Pilih satu yang akibatnya paling menyakitkan kalau ternyata keliru, lalu cek. Jangan pilih yang paling mencurigakan. Yang paling mencurigakan biasanya sudah ada yang mengawasi.') },
       { id: 'pembuka', title: 'Apa yang akhirnya membuka bagian itu?', body:
         p('Di antara semua yang bisa kamu bawa pulang, jawaban ini yang paling praktis. Lihat polanya:') +
         vs('Pembuka pagar dan artinya', 'Yang terjadi', 'Yang bisa diulang',

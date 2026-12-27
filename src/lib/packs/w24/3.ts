@@ -13,7 +13,7 @@ export const points: Point[] = [
         p('Museum kecil mencatat 214 tiket dari loket pada hari Sabtu. Laporan harian di kantor menyebut 213. Selisihnya satu tiket anak, sepuluh ribu rupiah.',
           'Kamu sudah memastikan penjumlahannya benar, jadi hari ini kamu menghitung jumlah tiketnya. Data mentah berisi 214 baris. Laporan memakai 213. Untuk pertama kalinya selisih itu punya bentuk: ada satu tiket yang tidak ikut.',
           'Kamu mencocokkan nomornya dan menemukan yang hilang, tiket nomor 1. Lalu kamu membuka laporan Jumat, sekadar untuk berjaga-jaga. Di sana malah kelebihan satu. Uangnya tidak lenyap. Ia tercatat di hari yang salah.') +
-        p('Kamu membuka tiket nomor 1. Waktunya tertulis Jumat, 23.40. Petugas loket tertawa ketika ditanya. Museum tutup pukul empat sore. Tiket itu dijual Sabtu pagi pukul 06.40, untuk rombongan sekolah yang datang sebelum gerbang dibuka.') },
+        p('Kamu membuka tiket nomor 1. Waktunya tertulis Jumat, 23.40. Petugas loket tertawa ketika ditanya. Museum tutup pukul empat sore. Tiket itu dijual Sabtu pagi pukul 06.40, untuk seorang murid yang datang sebelum gerbang dibuka.') },
       { id: 'jajar', title: 'Jajarkan petunjuknya', body:
         hub('Empat petunjuk mengelilingi satu tempat', 'Tidak ada satu pun yang menunjuk ke rumus atau ke jaringan.', 'Pemilihan tanggal', 'cara laporan menentukan “hari Sabtu”',
           ['Satu baris kurang', 'Hitungannya benar, bahannya tidak lengkap.'],
@@ -34,6 +34,9 @@ export const points: Point[] = [
           ['Mundur tepat 7 jam', 'Tidak', 'Tidak', 'Ya']) +
         p('Terlambat kirim akan mendorong tiket ke hari ' + b('sesudahnya') + '. Petunjuknya malah mundur. Satu baris itu saja sudah cukup menggugurkan dugaan tersebut, dan kamu bisa melihatnya karena semuanya tertulis di tempat yang sama.',
           'Kolom terakhir penuh. Itu belum bukti, tetapi itu undangan yang sangat jelas untuk membuka lagi bagian yang sudah dicentang.') },
+      { id: 'bias', title: 'Petunjuk yang tidak cocok lebih berharga', body:
+        p('Perhatikan bagaimana dugaan “terlambat kirim” gugur. Ia menjelaskan satu petunjuk dengan baik, dan seandainya kamu berhenti di sana, dugaan itu terasa cukup. Yang menjatuhkannya adalah petunjuk yang tidak bisa ia jelaskan.',
+          'Karena itu, saat menimbang sebuah dugaan, cari dulu baris yang bertanda “tidak”. Satu ketidakcocokan yang jelas memberi lebih banyak informasi daripada tiga kecocokan yang samar. Kalau tergoda menambahkan alasan supaya “tidak” itu berubah menjadi “ya”, tulis alasan tersebut sebagai dugaan baru yang harus dibuktikan sendiri.') },
       { id: 'buka', title: 'Membuka tanpa merasa mundur', body:
         p('Membuka centang lama terasa seperti kehilangan kemajuan. Coba lihat dari sisi lain: kemarin kamu mencoret bagian itu tanpa empat petunjuk ini. Sekarang kamu punya informasi baru, sehingga keputusan lama memang layak ditinjau.') +
         ol('Tulis semua petunjuk, termasuk yang terasa tidak penting.',
@@ -48,7 +51,7 @@ export const points: Point[] = [
     title: 'Satu Paket, Dua Jam yang Berbeda di Layar',
     excerpt: 'Kurir bilang Sabtu pagi, sistem bilang Jumat malam. Sebelum menyalahkan salah satunya, coba dulu kemungkinan bahwa keduanya sedang berkata benar.',
     tags: ['Waktu', 'Debugging'],
-    lead: 'Di satu layar tertulis Jumat pukul 22.15. Di pesan kurir tertulis Sabtu, lewat seperempat setelah subuh. Paketnya satu, tanda terimanya satu, dan kamu menatap dua jam itu bergantian.',
+    lead: 'Di satu layar tertulis Jumat pukul 22.15. Di pesan kurir tertulis Sabtu pukul 05.15. Paketnya satu, tanda terimanya satu, dan kamu menatap dua jam itu bergantian.',
     sections: [
       { id: 'menatap', title: 'Momen ketika dua sumber bertengkar', body:
         p('Pelanggan mengeluh karena aplikasi menyatakan paketnya dipindai semalam, padahal ia baru menyerahkannya pagi ini. Kamu menghubungi kurir. Jawabannya mantap: “Pagi tadi, Kak. Habis subuh. Saya ingat karena masih gelap.”',
@@ -76,6 +79,12 @@ export const points: Point[] = [
           { at: 'Menit 6–8', title: 'Lihat nilai mentahnya', text: 'Cari penanda di belakang jam, misalnya Z atau +07:00.' },
           { at: 'Menit 8–10', title: 'Tulis kesimpulan', text: '“Kejadiannya sama. Layar menampilkan jam server.”', mood: 'up' }) +
         p('Langkah keempat berguna karena layar sering membuang keterangan penting. ' + c('2027-06-18T22:15:00Z') + ' dan ' + c('2027-06-19T05:15:00+07:00') + ' menunjuk ke saat yang sama. Huruf Z berarti UTC. Ketika keduanya dipotong menjadi “22:15” dan “05:15”, pertengkarannya dimulai.') },
+      { id: 'dua', title: 'Menentukan mana yang perlu dibetulkan', body:
+        p('Setelah kedua jam terbukti menunjuk ke saat yang sama, tentukan di lapisan mana kekeliruannya. Ada tiga tempat, dan perbaikannya berbeda.') +
+        ul(b('Penyimpanan:') + ' waktunya tersimpan tanpa penanda zona, atau dengan penanda yang salah. Ini yang paling serius, karena data lama ikut meragukan.',
+          b('Pengelompokan:') + ' waktunya benar, tetapi tanggalnya diambil menurut jam server. Laporan harian yang terkena.',
+          b('Tampilan:') + ' semuanya benar di belakang layar, dan hanya tulisannya yang lupa diterjemahkan ke jam setempat.') +
+        p('Pada kasus paket, nilai mentahnya berakhiran Z dan cocok dengan ingatan kurir. Jadi penyimpanannya sehat. Mulailah dari tampilan, lalu cek apakah ada laporan yang mengelompokkan paket per hari dengan cara yang sama.') },
       { id: 'jawab', title: 'Menjawab orang yang bertanya', body:
         p('Pelangganmu tidak butuh pelajaran tentang UTC. Cukup katakan: “Paketnya memang dipindai Sabtu pukul 05.15. Aplikasi kami menampilkannya dengan jam yang keliru, dan sedang kami betulkan. Pengirimannya tidak terganggu.”',
           'Kepada kurir, sampaikan bahwa ingatannya benar. Kalimat itu terdengar sepele, tetapi orang lapangan yang berkali-kali dianggap salah oleh sistem akan berhenti melapor. Laporan mereka adalah petunjuk gratis yang tidak ingin kamu kehilangan.',
@@ -111,6 +120,10 @@ export const points: Point[] = [
         ul(b('Kalau keyakinanku salah, apa yang akan kulihat?') + ' Tulis jawabannya sebelum menengok data. Kalau yang kamu lihat ternyata sama persis dengan tulisan itu, keyakinanmu sedang goyah.',
           b('Kalau orang lain membawa petunjuk ini kepadaku, ke mana aku akan menyuruhnya?') + ' Kita sering memberi nasihat yang lebih lurus kepada orang lain daripada kepada diri sendiri.') +
         p('Pada kasus voucher, jawaban pertama berbunyi: “Kalau tombolnya bisa ditekan dua kali, aku akan melihat dua permintaan dengan jarak sangat dekat.” Itu persis isi petunjuknya.') },
+      { id: 'orang', title: 'Meminjam mata yang belum yakin', body:
+        p('Cara paling cepat keluar dari keyakinan sendiri adalah menunjukkan petunjuknya kepada orang yang belum mendengar ceritamu. Urutannya menentukan. Kalau kamu membuka dengan “tombolnya sudah aman, tetapi voucher terpotong dua kali”, orang itu akan ikut menjaga tombolnya bersamamu.',
+          'Bukalah hanya dengan pengamatan: “Ada dua potongan, pembeli yang sama, selisih satu detik. Menurutmu kenapa?” Lalu diamlah. Jawaban pertama yang keluar dari orang luar sering menunjuk persis ke bagian yang kamu lindungi, karena baginya bagian itu belum pernah diberi tanda aman.',
+          'Kamu boleh tidak setuju dengan jawabannya. Yang perlu diperhatikan adalah dorongan untuk segera membantah. Semakin cepat bantahan itu datang, semakin pantas tempatnya dibuka sekali lagi.') },
       { id: 'batas', title: 'Penjelasan sederhana juga bisa keliru', body:
         p('Prinsip ini memberi urutan, tidak memberi vonis. Penjelasan yang sederhana didatangi lebih dulu karena murah diperiksa dan tidak bergantung pada banyak kebetulan. Setelah diperiksa, ia bisa saja gugur. Sistem yang besar memang kadang rusak karena tiga hal kecil yang bertemu di hari yang sama.') +
         vs('Dua cara memperlakukan petunjuk', 'Melindungi keyakinan', 'Mengikuti petunjuk',
@@ -147,6 +160,10 @@ export const points: Point[] = [
           [9, 'Total tidak cocok'], [6, 'Jumlah barisnya cocok atau tidak?'], [3, 'Kurang atau dobel?'], [1, 'Baris yang mana?']) +
         p('Bandingkan dengan jalan lewat rumus. Kamu harus membaca diskon, denda, pembulatan, dan pengecualian satu per satu, dan masing-masing meminta data uji sendiri. Untuk selisih yang ternyata berasal dari satu baris hilang, seluruh pekerjaan itu tidak menghasilkan apa pun.',
           'Nilai selisihnya juga berbicara. Selisih yang persis sama dengan nilai satu transaksi menunjuk ke baris yang hilang atau dobel. Selisih yang berupa persentase dari total lebih mungkin berasal dari rumus. Pada contoh ini selisihnya Rp50.000, tepat satu kali iuran bulanan.') },
+      { id: 'contoh', title: 'Mengikuti Rp50.000 sampai ketemu', body:
+        p('Lanjutkan contoh iuran warga. Jumlah barisnya 83, padahal seharusnya 84, dan selisihnya senilai satu iuran. Kamu mencocokkan nama dan menemukan satu keluarga yang baru pindah bulan ini. Pembayarannya ada, tetapi laporan mengambil daftar warga dari data awal bulan.',
+          'Perhatikan bentuk perbaikannya. Rumus sama sekali tidak disentuh. Yang berubah adalah aturan tentang siapa yang ikut dihitung, dan aturan itu perlu disetujui bendahara: apakah warga yang pindah di tengah bulan masuk laporan bulan berjalan?',
+          'Seandainya kamu “membetulkan” rumusnya dengan menambah Rp50.000 supaya cocok, laporan Juni akan terlihat benar dan laporan Juli salah lagi. Selisih yang ditambal di hasil akhir selalu kembali, dengan angka yang berbeda.') },
       { id: 'benar', title: 'Kapan rumus memang pantas dicurigai', body:
         ul('Jumlah barisnya cocok, dan setiap nomornya juga cocok.',
           'Selisihnya muncul hanya pada jenis tertentu, misalnya yang terkena denda.',
@@ -179,20 +196,20 @@ export const points: Point[] = [
       { id: 'banding', title: 'Langkah 2: bandingkan nomornya', body:
         p('Tanyakan kepada database, nomor mana yang ada di sumber dan tidak ada di laporan:') +
         pre("SELECT s.nomor, s.jumlah\nFROM setoran s\nLEFT JOIN laporan_setoran l ON l.nomor = s.nomor\nWHERE s.bulan = '2027-05' AND l.nomor IS NULL;") +
-        p('Hasilnya satu baris: nomor 87, Rp18.500. Nilainya persis sama dengan selisihnya, dan itu konfirmasi yang bagus. Untuk mencari yang dobel, kelompokkan menurut nomor lalu cari yang muncul lebih dari sekali:') +
-        pre('SELECT nomor, COUNT(*) FROM laporan_setoran\nGROUP BY nomor HAVING COUNT(*) &gt; 1;'.replace('&gt;', '>')) +
+        p('Hasilnya satu baris: nomor 1162, Rp18.500. Nilainya persis sama dengan selisihnya, dan itu konfirmasi yang bagus. Untuk mencari yang dobel, kelompokkan menurut nomor lalu cari yang muncul lebih dari sekali:') +
+        pre('SELECT nomor, COUNT(*) FROM laporan_setoran\nGROUP BY nomor HAVING COUNT(*) > 1;') +
         p('Tidak ada akses ke database? Ekspor keduanya ke lembar kerja, urutkan menurut nomor, dan letakkan berdampingan. Baris yang bergeser akan terlihat oleh mata. Yang penting, cocokkan dengan nomor yang unik. Mencocokkan lewat nama atau nominal akan menyesatkanmu begitu ada dua setoran dengan angka yang sama.') },
       { id: 'lihat', title: 'Langkah 3: baca semua kolomnya', body:
         p('Jangan berhenti saat nomornya ketemu. Buka baris itu lengkap, lalu bandingkan dengan satu tetangganya yang selamat.') +
-        table(['Kolom', 'Nomor 87 (hilang)', 'Nomor 88 (ada)'],
+        table(['Kolom', 'Nomor 1162 (hilang)', 'Nomor 1161 (ada)'],
           ['jumlah', 'Rp18.500', 'Rp21.000'],
           ['jenis', 'kardus', 'kardus'],
-          [b('waktu'), b('31 Mei, 23.52'), '1 Juni, 08.10'],
+          [b('waktu'), b('31 Mei, 23.52'), '31 Mei, 16.10'],
           ['status', 'diterima', 'diterima']) +
         p('Tetangga membuat perbedaan menonjol. Tanpa pembanding, waktu “23.52” hanya angka biasa. Dengan pembanding, ia menjadi satu-satunya hal yang berbeda. Kolom yang paling sering bicara adalah waktu, status, dan kolom yang kosong.') },
       { id: 'tetangga', title: 'Langkah 4: periksa laporan di sebelahnya', body:
-        p('Sebelum menyebut sebuah baris hilang, lihat bulan sebelum dan sesudahnya. Pada kasus ini, nomor 87 ternyata muncul di laporan Juni. Ia tidak hilang. Pada sistem ini, laporan dikelompokkan menurut waktu server memproses kiriman, dan kiriman menjelang tengah malam baru diproses setelah hari berganti.') +
-        story('Perjalanan nomor 87', 'Satu baris, dua cara menentukan bulannya.',
+        p('Sebelum menyebut sebuah baris hilang, lihat bulan sebelum dan sesudahnya. Pada kasus ini, nomor 1162 ternyata muncul di laporan Juni. Ia tidak hilang. Pada sistem ini, laporan dikelompokkan menurut waktu server memproses kiriman, dan kiriman menjelang tengah malam baru diproses setelah hari berganti.') +
+        story('Perjalanan nomor 1162', 'Satu baris, dua cara menentukan bulannya.',
           { at: '23.52', title: 'Ditimbang di pos', text: 'Waktu kejadian: 31 Mei.' },
           { at: '00.03', title: 'Diproses server', text: 'Waktu proses: 1 Juni.', tag: 'batas bulan', mood: 'down' },
           { at: 'Laporan', title: 'Masuk Juni', text: 'Mei kurang Rp18.500, Juni lebih Rp18.500.' }) +
@@ -204,7 +221,8 @@ export const points: Point[] = [
           'Nomor yang hilang atau dobel sudah disebut satu per satu',
           'Baris itu dibandingkan dengan tetangga yang selamat',
           'Laporan sebelum dan sesudahnya sudah dibuka') +
-        p('Kalau yang hilang ada ratusan, jangan membuka semuanya. Ambil lima, cari kesamaannya, lalu uji apakah kesamaan itu berlaku untuk sisanya. Dan selama mencari, pakai perintah yang hanya membaca. Godaan untuk “sekalian membetulkan” satu baris akan menghapus bukti terbaikmu.') },
+        p('Kalau yang hilang ada ratusan, jangan membuka semuanya. Ambil lima, cari kesamaannya, lalu uji apakah kesamaan itu berlaku untuk sisanya. Dan selama mencari, pakai perintah yang hanya membaca. Godaan untuk “sekalian membetulkan” satu baris akan menghapus bukti terbaikmu.',
+          'Setelah penyebabnya jelas, simpan kedua perintah hitung tadi. Dijalankan setiap awal bulan, keduanya bisa memberi tahu bahwa jumlah sumber dan laporan berbeda sebelum pengurus menemukannya. Beri tahu juga pengurus tentang nomor 1162, supaya mereka tidak mencari uang yang sebenarnya hanya tercatat di bulan sebelah. Lalu tanyakan aturan yang mereka inginkan: laporan mengikuti waktu penimbangan, atau waktu data diterima? Dari sudut pandang warga yang menyetor pada malam terakhir bulan Mei, jawabannya hampir pasti waktu penimbangan. Namun keputusan itu milik pengurus, dan sebaiknya tertulis.') },
     ],
   },
   {
@@ -238,6 +256,10 @@ export const points: Point[] = [
         quad('Petunjuk aneh, mau diapakan?', 'Kotak yang disorot layak didatangi saat itu juga.', ['Mahal diperiksa', 'Murah diperiksa'], ['Menyentuh gejala', 'Tidak menyentuh gejala'],
           [['Jadwalkan', 'Tulis, lalu siapkan waktu khusus.'], ['Periksa sekarang', 'Lima menit bisa menghemat hari.'], ['Catat saja', 'Buka lagi kalau muncul dua kali.'], ['Lihat sambil lewat', 'Cek kalau memang sedang di sana.']], 1) +
         p('Banyak petunjuk yang ditepis ternyata tinggal di kotak kanan atas: berhubungan dengan gejala, dan pemeriksaannya hanya butuh beberapa menit. Kalau petunjukmu ada di kotak kiri bawah, keputusanmu waktu itu mungkin sudah wajar. Kamu boleh berhenti menyesalinya.') },
+      { id: 'cerita', title: 'Ceritakan petunjuknya, simpan jawabannya', body:
+        p('Ada latihan lanjutan yang menyenangkan dan sedikit menyakitkan. Ceritakan masalah lama itu kepada seorang teman, hanya petunjuk-petunjuknya, sesuai urutan kemunculannya. Jangan sebutkan penyebabnya. Lalu tanyakan ke mana ia akan mencari.',
+          'Kalau temanmu juga melewatkan petunjuk penting itu, barangkali ia memang tampak biasa pada waktunya. Kamu perlu cara mencatat yang lebih baik, dan tidak perlu menyalahkan ketajaman matamu. Kalau temanmu langsung berhenti di petunjuk tersebut, tanyakan apa yang membuatnya berhenti. Jawabannya sering berupa pengalaman yang belum kamu punya, dan sekarang bisa kamu pinjam.',
+          'Bandingkan juga reaksimu saat mendengarnya. Kalau kamu ingin menyela dengan “iya, tapi waktu itu kan...”, tulis kelanjutan kalimat itu. Di sanalah alasan aslimu tinggal.') },
       { id: 'langkah', title: 'Satu tempat untuk hal yang aneh', body:
         p('Langkah berikutnya sederhana. Mulai pencarian bug berikutnya dengan satu halaman berjudul “Aneh”. Setiap kali melihat sesuatu yang tidak cocok, tulis satu baris di sana dan lanjutkan bekerja. Kamu tidak wajib menjelaskannya. Kamu hanya dilarang membuangnya.') +
         vs('Nasib satu keanehan', 'Tanpa halaman “Aneh”', 'Dengan halaman “Aneh”',

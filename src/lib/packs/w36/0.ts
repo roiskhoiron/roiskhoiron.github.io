@@ -61,7 +61,8 @@ export const points: Point[] = [
           'Yang ketiga, pustaka PDF, harus diganti. Kamu lebih dulu membuat satu fungsi milik sendiri yang dipanggil semua layar, lalu menukar isinya.') +
         fig('Bungkus, lalu tukar', 'Dua langkah kecil, dirilis terpisah. Setiap langkah punya satu hal untuk diperiksa.',
           row(node('30 berkas', 'memanggil langsung'), arr(), node(c('buatPdf()'), 'satu pintu, isi lama', true), arr(), node('Pustaka baru', 'satu berkas berubah'))) +
-        p('Penggantiannya memakan sembilan hari pada contoh ini. Sebagian besar habis untuk mencetak templat lama dan baru, menjajarkannya, dan membetulkan yang bergeser. Sebagai gantinya, ketiga akalan terhapus. Lebihan tiga milimeter sekarang hanya satu angka di pengaturan, persis seperti yang kamu bayangkan di awal.') },
+        p('Penggantiannya memakan sembilan hari pada contoh ini. Sebagian besar habis untuk mencetak templat lama dan baru, menjajarkannya, dan membetulkan yang bergeser. Sebagai gantinya, ketiga akalan terhapus. Lebihan tiga milimeter sekarang hanya satu angka di pengaturan, persis seperti yang kamu bayangkan di awal.') +
+        p('Ketika hasil lama dan baru dijajarkan, sebagian besar kartunya sama persis. Beberapa bergeser tipis, dan hanya mata serta penggaris yang menemukannya. Semua tes otomatis sudah lulus sejak kemarin.') },
       { id: 'sebelum', title: 'Sebelum baris berikutnya', body:
         p('Pembuat pustaka itu tidak bersalah. Ia memberi sesuatu secara gratis, lalu hidupnya bergerak. Yang bisa kamu perbaiki adalah bagianmu: memasang dalam satu menit dan tidak pernah menengok selama tiga tahun.',
           'Lain kali, jawab lima pertanyaan ini sebelum menekan Enter:') +
@@ -92,7 +93,8 @@ export const points: Point[] = [
         p('Permintaannya lebihan tiga milimeter pada kartu nama. Yang ditemukan adalah pustaka PDF yang ditinggalkan dua tahun, tiga akalan di sekelilingnya, dan celah yang tidak akan ditambal siapa pun.') +
         fig('Dari curiga ke keputusan', 'Menutup pintu datang sebelum mengganti. Urutan itu yang memberi waktu berpikir.',
           row(node('Curiga', 'balasan lama'), arr(), node('Tutup pintu', 'yang berbahaya', true), arr(), node('Nilai', 'siapa yang merawat?'), arr(), node('Putuskan', 'buang, rawat, ganti'))) +
-        p('Tidak ada langkah yang memerlukan keahlian khusus. Sebagian besar hanya membaca halaman yang selama ini tidak pernah dibuka, lalu menuliskan apa yang terlihat.') },
+        p('Tidak ada langkah yang memerlukan keahlian khusus. Sebagian besar hanya membaca halaman yang selama ini tidak pernah dibuka, lalu menuliskan apa yang terlihat.') +
+        p('Yang membuatnya sulit hanyalah waktunya. Setiap langkah terasa tidak mendesak sampai hari ketika semuanya menjadi mendesak bersamaan. Karena itu ringkasan ini dibagi dua: apa yang dilakukan ketika keadaan sudah genting, dan kebiasaan kecil yang membuat keadaan genting itu jarang datang.') },
       { id: 'enam', title: 'Enam gagasan dalam satu tabel', body:
         table(['Gagasan', 'Yang perlu diingat', 'Kalimat siap pakai'],
           ['Komentar lama', 'Lihat tanggalnya sebelum merasa lega.', '“Balasan terakhirnya dua tahun lalu, jadi kita tidak menunggu.”'],
@@ -100,7 +102,8 @@ export const points: Point[] = [
           ['Celah tanpa tambalan', 'Tutup jalannya dulu, ganti kemudian.', '“SVG ditolak sejak sore ini, PNG tetap jalan.”'],
           ['Kesehatan pustaka', 'Tanyakan siapa yang akan memperbaiki.', '“Untuk yang ini, jawabannya kita.”'],
           ['Tiga nasib', 'Mulai dari pertanyaan termurah: masih dipakai?', '“Bungkus dulu, tukar isinya minggu berikutnya.”'],
-          ['Pustaka baru', 'Yang memasang adalah yang menengok.', '“Siapa yang melihat ini enam bulan lagi?”']) },
+          ['Pustaka baru', 'Yang memasang adalah yang menengok.', '“Siapa yang melihat ini enam bulan lagi?”']) +
+        p('Kalau hanya sanggup mengingat satu baris, ambil baris keempat. Pertanyaan “siapa yang akan memperbaiki?” membuka hampir semua gagasan lain. Jawabannya memberi tahu apakah kamu boleh menunggu, apakah akalanmu akan bertambah, dan seberapa mudah celah berikutnya ditutup.') },
       { id: 'periksa', title: 'Dua daftar periksa', body:
         p('Daftar pertama untuk hari yang tegang. Daftar kedua untuk sore yang tenang.') +
         checks('Saat menemukan pustaka yang ditinggalkan',

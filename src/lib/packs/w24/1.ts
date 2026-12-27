@@ -34,6 +34,10 @@ export const points: Point[] = [
           ['Per dokter', '2 dokter, 5 pasien', '2 dan 3', 'Teruji'],
           ['Filter status', '(kosong)', '(kosong)', b('Belum diperiksa')]) +
         p('Baris yang kolom tengahnya kosong langsung menonjol. Kamu tidak perlu lebih pintar untuk menemukannya. Kamu hanya perlu catatan yang tidak bisa menyembunyikannya.') },
+      { id: 'bersama', title: 'Kalau yang memeriksa lebih dari satu orang', body:
+        p('Masalahnya berlipat ketika daftar itu dibagi. Rekanmu mencentang berkas satu sampai tujuh, kamu delapan sampai empat belas, dan di akhir kalian saling melihat kertas yang penuh. Tidak ada yang tahu bahwa “sudah” milik rekanmu berarti dijalankan, sedangkan “sudah” milikmu berarti dibaca.',
+          'Sebelum berbagi tugas, sepakati dulu arti centangnya. Satu kalimat cukup: “Kita hanya mencentang kalau ada angka yang masuk dan angka yang keluar.” Setelah itu bertukarlah pada bagian yang paling membosankan. Orang yang tidak menulis filter tersebut lebih mungkin bertanya, “Status lainnya apa saja?”',
+          'Pertanyaan itu terdengar remeh, dan pada kasus klinik tadi ia akan langsung menyebut pasien rujukan.') },
       { id: 'mulai', title: 'Langkah untuk putaran berikutnya', body:
         ol(b('Berhenti mengulang dari atas.') + ' Membaca urutan yang sama akan membuatmu melompat di tempat yang sama.',
           b('Tulis masukan dan hasil') + ' untuk tiap bagian yang sudah kamu centang. Yang tidak bisa kamu isi, hapus centangnya.',
@@ -77,6 +81,10 @@ export const points: Point[] = [
           { at: 'Menit 6–9', title: 'Pilih yang menyaring', text: 'Dahulukan baris yang menentukan data mana yang ikut dihitung.', tag: 'tersangka utama' },
           { at: 'Menit 9–10', title: 'Siapkan satu percobaan', text: 'Lima perjalanan masuk, berapa yang keluar?', mood: 'up' }) +
         p('Pada contoh saldo tadi, percobaan itu langsung bicara. Lima perjalanan masuk, empat yang dihitung. Satu perjalanan yang uang parkirnya kosong ikut terbuang bersama filter yang kelihatan tidak berbahaya. Nilainya empat ribu rupiah.') },
+      { id: 'kabar', title: 'Kabar yang bisa kamu berikan', body:
+        p('Di jam seperti ini biasanya ada orang yang menunggu: pengemudi yang saldonya kurang, atau atasan yang ingin tahu kapan selesai. Menjawab “masih dicek” untuk keempat kalinya membuat kalian sama-sama gelisah. Audit centang memberimu bahan yang lebih baik, sekalipun bugnya belum ketemu.',
+          'Misalnya: “Dari empat belas bagian, sepuluh sudah kubuktikan benar dengan contoh kecil. Empat sisanya sedang kucoba satu per satu. Kabar berikutnya pukul satu.” Orang yang membacanya tahu bahwa ruang pencariannya mengecil, dan kamu tidak perlu menebak tanggal selesai.',
+          'Untuk pengemudinya, kalimatnya berbeda. Ia tidak peduli jumlah berkas. Katakan bahwa selisih empat ribu itu sudah tercatat, bahwa ia tidak perlu melapor ulang, dan kapan ia akan mendengar darimu lagi. Uangnya memang kecil. Rasa tidak dipercaya oleh aplikasi tempat ia mencari nafkah jauh lebih besar daripada itu.') },
       { id: 'jangan', title: 'Yang sebaiknya ditahan', body:
         p('Jangan mengubah kode “sekadar mencoba” pada saat ini. Ketika tidak ada dugaan yang jelas, perubahan acak menambah kemungkinan baru ke daftar yang sudah melelahkan. Kalau angkanya kebetulan cocok, kamu malah tidak tahu alasannya.',
           'Tahan juga dorongan untuk melebarkan daftar ke hal-hal jauh. Database dan jaringan memang bisa salah, tetapi periksa dulu yang ada di kertas ini. Kalau setelah audit semua centang benar-benar punya angka, barulah masuk akal mempertanyakan apakah empat belas berkas itu kurungan yang tepat.',
@@ -108,6 +116,14 @@ export const points: Point[] = [
         p('Membaca dengan sungguh-sungguh itu melelahkan. Setelah tiga jam, tenaga yang keluar terasa seperti jaminan mutu. “Aku sudah menghabiskan satu jam di berkas ini” diam-diam berubah menjadi “berkas ini sudah kuperiksa”.',
           'Padahal lamanya waktu mengukur usaha, dan usaha tidak menyentuh kebenaran kodenya. Satu percobaan tiga puluh detik bisa membawa lebih banyak kepastian daripada satu jam memandang layar.',
           'Karena itu pertanyaan yang berguna untuk setiap centang cukup pendek: aku mengujinya dengan angka apa? Kalau jawabannya berupa angka, centangnya sah. Kalau jawabannya “sudah kubaca kok”, kamu baru punya pendapat.') },
+      { id: 'kecil', title: 'Memeriksa tidak harus besar', body:
+        p('Banyak orang tetap membaca karena membayangkan memeriksa itu mahal: menyiapkan data, menulis tes, menyalakan seluruh aplikasi. Padahal bentuk terkecilnya sering cukup.') +
+        ul('Cetak satu nilai tepat sebelum dan sesudah baris yang dicurigai.',
+          'Jalankan satu kueri di database uji, dengan data yang bisa dihitung jari.',
+          'Panggil fungsinya langsung dari konsol dengan tiga angka: di bawah batas, tepat di batas, dan di atasnya.',
+          'Ubah sementara masukannya, lalu lihat apakah hasilnya ikut berubah.') +
+        p('Butir terakhir patut dicoba saat kamu ragu apakah sebuah baris benar-benar dijalankan. Kalau masukan diganti dan hasilnya tetap sama, mungkin kamu sedang membaca kode yang tidak pernah dipanggil. Tidak ada jumlah pembacaan yang bisa memberi tahu hal itu dengan secepat ini.',
+          'Dugaan hasilnya perlu ada di kepala sebelum tombol ditekan. Tanpa dugaan, kamu hanya menonton program berjalan, dan tontonan pun mudah terlihat wajar.') },
       { id: 'lain', title: 'Prinsip yang sama di dapur', body:
         p('Koki yang membaca ulang resep sup tidak akan tahu supnya keasinan. Ia harus mencicipi. Resepnya bisa benar, takaran garamnya bisa benar, dan supnya tetap asin karena kaldu yang dipakai hari itu sudah bergaram.',
           'Membaca resep memeriksa rencana. Mencicipi memeriksa hasil rencana itu bersama bahan yang sebenarnya. Kode juga begitu: baris yang benar menurut rencana masih harus bertemu data nyata, dan data nyata suka membawa garamnya sendiri.') },
@@ -149,6 +165,9 @@ export const points: Point[] = [
           ['Punya banyak tes', 'Sering tanpa tes'],
           ['Ditanya saat tinjauan', '“Oh, itu cuma filter”'],
           ['Salah hitung untuk sebagian kasus', 'Salah pilih untuk seluruh hitungan']) },
+      { id: 'cari', title: 'Mengenali baris pendek yang berkuasa', body:
+        p('Cara cepat menemukannya adalah membayangkan baris itu dihapus. Kalau hilangnya hanya mengubah tampilan sebuah angka, pengaruhnya kecil. Kalau hilangnya mengubah jumlah data yang mengalir ke semua baris di bawahnya, kamu sedang melihat keran utama.',
+          'Kamu juga bisa berjalan mundur. Mulai dari angka yang salah di layar, lalu tanyakan dari mana bahannya datang, dan dari mana bahan itu berasal. Pada laporan tiket tadi, dua kali mundur sudah membawamu ke baris pemilih data. Fungsi harga yang panjang bahkan belum tersentuh, karena ia hanya menerima apa yang sudah dipilihkan.') },
       { id: 'ganti', title: 'Pegangan yang lebih berguna', body:
         p('Ganti pertanyaan “mana yang paling rumit?” dengan “mana yang paling sedikit diuji, tetapi paling menentukan?”. Jawabannya sering jatuh pada jenis baris yang sama:') +
         ul(b('Yang memilih data') + ': filter, penggabungan tabel, batas halaman.',
@@ -190,6 +209,10 @@ export const points: Point[] = [
         p('Baris kedua kosong. Kamu ingat tadi melihatnya dan merasa tidak ada yang aneh. Sekarang coba betulan: beri lima nota dengan status berbeda. Yang keluar empat. Nota yang sudah dibayar tetapi belum diambil ternyata tidak ikut, dan nilainya tepat Rp12.000.') +
         halve('Daftar tersangka menyusut', 'Contoh hitungan pada kasus ini.',
           [6, 'Semua bagian ditulis'], [1, 'Lima sudah punya angka, satu kosong'], [1, 'Bagian kosong diuji, pelakunya ketemu']) },
+      { id: 'lisan', title: 'Cara menulis hasil yang tidak menipu', body:
+        p('Tulis apa yang tampak, dan simpan tafsirannya di tempat lain. “Keluar empat nota, yang hilang nomor 3” adalah hasil. “Hampir benar” adalah pendapat. Dua jam kemudian, catatan pertama masih bisa dipakai, sedangkan catatan kedua memaksamu mengulang percobaan karena kamu lupa seberapa hampir.',
+          'Sertakan juga tempatnya kalau ada lebih dari satu: laptopmu, server uji, atau data asli. Pemeriksaan di laptop tidak membuktikan apa pun tentang server yang memakai pengaturan berbeda. Pada tabel di atas, cukup tambahkan huruf L atau S di belakang hasilnya.',
+          'Kalau sebuah bagian lulus dengan satu masukan tetapi kamu masih ragu, jangan menghapus barisnya. Tambahkan baris kedua dengan masukan lain. Dua baris untuk satu bagian adalah tanda yang sehat, sebab keraguanmu berubah menjadi percobaan.') },
       { id: 'masukan', title: 'Memilih masukan yang bisa membantah', body:
         p('Catatan ini hanya sebaik masukannya. Kalau kelima nota berstatus “selesai”, pemilihan status akan tampak sempurna. Masukan yang berguna selalu mengandung minimal satu data yang seharusnya diperlakukan berbeda.') +
         ul('Untuk filter: sertakan satu yang harus lolos dan satu yang harus tertahan.',
@@ -241,6 +264,12 @@ export const points: Point[] = [
           b('Kamu beristirahat:') + ' kelelahan ikut bermain. Tetapkan batas waktu sebelum mulai mencari.',
           b('Kebetulan:') + ' ini jawaban yang sah, dan alasan terkuat untuk punya cara yang tidak bergantung pada keberuntungan.') +
         p('Tidak ada jawaban yang memalukan di sini. Orang yang sangat berpengalaman pun masih tertipu baris pendek. Yang biasanya berubah dengan pengalaman adalah seberapa cepat mereka curiga pada rasa yakinnya sendiri.') },
+      { id: 'kode', title: 'Apa yang bisa dilakukan pada barisnya sendiri', body:
+        p('Refleksi tentang kebiasaan mencari sebaiknya ditemani satu pertanyaan tentang kodenya: apa yang membuat baris itu mudah dilewati? Kadang jawabannya bisa diperbaiki, sehingga orang berikutnya tidak perlu tertipu di tempat yang sama.') +
+        ul('Kalau aturannya tersembunyi, beri nama. “Pesanan yang dihitung” lebih mengundang pertanyaan daripada deretan syarat tanpa nama.',
+          'Kalau batasnya pernah keliru, tulis satu tes tepat di garis batas.',
+          'Kalau alasannya aneh tetapi benar, tinggalkan satu kalimat komentar tentang sebabnya.') +
+        p('Tidak semua baris butuh perlakuan ini. Lakukan pada baris yang sudah pernah memakan waktumu. Ia sudah menunjukkan kemampuannya untuk bersembunyi, dan kemungkinan besar akan dibaca lagi oleh seseorang yang sama terburu-burunya dengan kamu waktu itu. Bisa jadi orang itu kamu sendiri, setahun dari sekarang.') },
       { id: 'satu', title: 'Satu langkah untuk dibawa', body:
         p('Buka kode yang sedang kamu kerjakan dan temukan satu baris pendek yang memutuskan data mana yang ikut. Pilih yang membuatmu ingin berkata “ah, itu sih jelas”.',
           'Beri baris itu tiga masukan: satu yang harus lolos, satu yang harus ditolak, dan satu yang tepat berada di batasnya. Tulis dugaanmu, jalankan, lalu bandingkan.') +

@@ -25,7 +25,8 @@ export const points: Point[] = [
         p('Karena tidak ada pengumuman, aplikasimu juga tidak memberi tahu. Tidak ada galat, tidak ada peringatan. Kamu baru tahu ketika membutuhkan sesuatu yang belum ada.') },
       { id: 'ikut', title: 'Yang ikut bergantung padanya', body:
         p('Pustaka yang dipasang di awal proyek punya posisi istimewa. Ia dipilih ketika semuanya masih longgar, sering kali dalam beberapa menit, lalu semua hal lain dibangun di atasnya. Di aplikasi travel tadi, setiap tiket yang pernah dicetak melewati pustaka itu.',
-          'Artinya pertanyaan “apakah pustaka ini masih dirawat?” sebenarnya pertanyaan tentang produkmu. Kalau tiket tidak bisa dicetak, penumpang tidak berangkat. Mereka tidak akan peduli bahwa kesalahannya ada di kode orang lain, dan mereka benar.') },
+          'Artinya pertanyaan “apakah pustaka ini masih dirawat?” sebenarnya pertanyaan tentang produkmu. Kalau tiket tidak bisa dicetak, penumpang tidak berangkat. Mereka tidak akan peduli bahwa kesalahannya ada di kode orang lain, dan mereka benar.') +
+        p('Coba bayangkan percakapannya pada hari itu. Penumpang berdiri di terminal, petugas loket menelepon, dan jawabanmu adalah “menunggu pembuat pustakanya”. Kalimat itu benar secara teknis, dan tidak menolong siapa pun yang sedang memegang koper.') },
       { id: 'tanda', title: 'Membaca tanda dengan adil', body:
         p('Halaman yang sepi belum tentu berarti ditinggalkan. Perawat berlibur, dan sebagian proyek memang berjalan pelan. Jadi kumpulkan beberapa tanda sebelum menyimpulkan:') +
         table(['Yang kamu lihat', 'Kemungkinan artinya'],
@@ -70,7 +71,8 @@ export const points: Point[] = [
           `${b('Ada kabar pribadi di dalamnya.')} Pindah kerja, sibuk, sedang sakit. Orang yang menulisnya sedang jujur bahwa proyek ini turun prioritas.`,
           `${b('Komentar terbaru bernada bertanya.')} “Masih dirawat?” hanya ditulis orang yang sudah mencari jawabannya ke mana-mana.`,
           `${b('Tidak ada tautan ke perubahan kode.')} Laporan yang dikerjakan biasanya berujung pada sesuatu yang bisa diklik.`) +
-        p('Satu tanda belum membuktikan apa-apa. Dua atau tiga sekaligus sudah cukup untuk mengubah cara kamu mengabari orang lain.') },
+        p('Satu tanda belum membuktikan apa-apa. Dua atau tiga sekaligus sudah cukup untuk mengubah cara kamu mengabari orang lain.') +
+        p('Bandingkan dengan balasan yang memang bisa dipegang: “Sudah ketemu penyebabnya, perbaikannya ada di perubahan ini, rilis akhir bulan.” Di sana ada penyebab, tautan, dan waktu. Kalau kamu membaca balasan semacam itu dan akhir bulannya belum lewat, menunggu adalah keputusan yang masuk akal.') },
       { id: 'sepuluh', title: 'Sepuluh menit pertama', body:
         p('Kerjakan ini sebelum menutup tab. Urutannya disusun supaya kamu bisa berhenti begitu jawabannya jelas.') +
         story('Dari lega ke tahu', 'Pembagian menitnya contoh.',
@@ -84,7 +86,8 @@ export const points: Point[] = [
         p('Petugas gudang tidak perlu tahu soal pustaka. Mereka perlu tahu apa yang harus dilakukan besok pagi. Hindari kalimat “sedang diperbaiki pembuatnya”, karena kamu baru saja menemukan bahwa itu tidak bisa dijanjikan.') +
         quote('“Penyebabnya sudah ketemu: bagian pembaca kode di aplikasi kita tidak cocok dengan sistem ponsel yang baru, dan perbaikan dari luar tidak bisa kita andalkan. Untuk besok, pakai kolom ketik nomor barang. Hari Kamis kukabari pilihan perbaikannya.”') +
         p('Pesan itu memuat penyebab, jalan sementara, dan waktu kabar berikutnya. Tidak ada satu pun yang bergantung pada orang yang sudah pindah kerja.',
-          'Bagaimana kalau kamu sudah telanjur bilang “tinggal tunggu versi baru”? Ralat secepatnya. Sebutkan bahwa balasan yang kamu baca ternyata sudah lama. Orang mudah memaafkan informasi yang diperbaiki sore itu juga.') },
+          'Bagaimana kalau kamu sudah telanjur bilang “tinggal tunggu versi baru”? Ralat secepatnya. Sebutkan bahwa balasan yang kamu baca ternyata sudah lama. Orang mudah memaafkan informasi yang diperbaiki sore itu juga.') +
+        p('Simpan juga tautan laporannya di tiketmu, bersama kalimat tentang tanggal balasannya. Rekan yang mengerjakan masalah serupa beberapa bulan lagi akan menemukan halaman yang sama, dan tanpa catatanmu ia akan mengalami rasa lega yang sama juga.') },
       { id: 'boleh', title: 'Kapan boleh benar-benar lega', body:
         p('Kalau balasannya kemarin, orangnya menyebut kapan akan mengerjakan, dan rilis sebelumnya memang terbit teratur, percayalah. Banyak perawat bekerja dengan sangat baik, dan mencurigai semuanya hanya membuatmu lelah.',
           'Selama menunggu, bantu mereka dengan cara yang berguna: kirim contoh kode batang yang gagal, sebutkan versi ponselnya, lalu biarkan mereka bekerja. Komentar “sama, saya juga” tidak menambah informasi, dan ikut menenggelamkan laporan yang penting.') },
@@ -106,7 +109,8 @@ export const points: Point[] = [
           ['Balasan terakhir perawat', 'Apakah masih ada orang yang mendengar?', 'Bot atau sesama pemakai bisa tampak seperti perawat'],
           ['Perubahan kode terakhir', 'Apakah masih ada yang bekerja?', 'Perubahan otomatis dari robot pembaru']) +
         p('Ketiganya saling melengkapi. Kode yang berubah bulan ini tetapi belum dirilis berarti perbaikannya ada, hanya belum sampai kepadamu. Balasan yang rajin tanpa perubahan kode berarti perawatnya masih peduli, tetapi mungkin kehabisan waktu.',
-          'Perhatikan kolom paling kanan. Banyak proyek memakai robot untuk menaikkan versi alat bantu secara berkala. Daftar perubahannya jadi tampak sibuk padahal tidak ada manusia yang menyentuhnya. Lihat nama di sebelah tanggalnya.') },
+          'Perhatikan kolom paling kanan. Banyak proyek memakai robot untuk menaikkan versi alat bantu secara berkala. Daftar perubahannya jadi tampak sibuk padahal tidak ada manusia yang menyentuhnya. Lihat nama di sebelah tanggalnya.') +
+        p('Untuk membedakan perawat dari pemakai biasa, cari lencana di samping nama akunnya. Halaman proyek umumnya menandai pemilik dan anggota. Sesama pemakai bisa sangat membantu dan jawabannya sering benar, tetapi mereka tidak bisa menerbitkan versi baru untukmu.') },
       { id: 'kombinasi', title: 'Membaca kombinasinya', body:
         p('Kamu tidak perlu rumus. Cukup kenali beberapa pola yang sering muncul:') +
         fig('Dari tiga tanggal ke satu rencana', 'Pertanyaan penentunya ada di balasan manusia, karena hanya manusia yang bisa merilis perbaikan.',
@@ -115,7 +119,8 @@ export const points: Point[] = [
         ul(`${b('Rilis tua, balasan baru.')} Proyek yang tenang. Tanyakan langsung apakah masalahmu masuk rencana mereka.`,
           `${b('Rilis tua, kode baru.')} Cari tahu kapan rilis berikutnya. Kadang cukup satu pertanyaan sopan.`,
           `${b('Ketiganya tua.')} Anggap kode yang kamu pegang sekarang adalah bentuk akhirnya.`) +
-        p('Pola ketiga tidak otomatis buruk. Kalau bentuk akhirnya sudah memenuhi kebutuhanmu, kamu bisa terus memakainya sambil waspada. Ia menjadi masalah ketika rencanamu memerlukan sesuatu yang belum ada di sana.') },
+        p('Pola ketiga tidak otomatis buruk. Kalau bentuk akhirnya sudah memenuhi kebutuhanmu, kamu bisa terus memakainya sambil waspada. Ia menjadi masalah ketika rencanamu memerlukan sesuatu yang belum ada di sana.') +
+        p('Misalkan kamu merawat aplikasi jadwal puskesmas keliling, dan pustaka kalendernya salah menampilkan hari pertama pekan. Rilisnya sebelas bulan lalu, balasan perawatnya pekan kemarin, kodenya berubah tiga hari lalu. Itu pola kedua dan pertama sekaligus. Satu pertanyaan sopan tentang jadwal rilis kemungkinan besar akan dijawab, dan kamu bisa menunggu dengan alasan yang jelas.') },
       { id: 'lain', title: 'Prinsip yang sama di ruang tunggu klinik', body:
         p('Seorang petugas klinik membuka berkas pasien dan membaca “tidak ada alergi obat”. Catatan itu berguna. Namun petugas yang teliti melihat kapan ditulis. Kalau sepuluh tahun lalu, ia bertanya lagi, karena tubuh orang berubah dan catatan tidak.',
           'Begitu pula dengan papan “sebentar kembali” di pintu sebuah kios. Kalau tintanya masih segar, kamu menunggu. Kalau kertasnya sudah menguning, kamu mencari kios lain. Tulisannya sama persis di kedua papan. Umurnya yang memberi tahu apa yang sebaiknya kamu lakukan.') },
@@ -139,7 +144,8 @@ export const points: Point[] = [
       { id: 'masuk-akal', title: 'Kenapa keyakinan ini terasa benar', body:
         p('Di banyak tempat lain, keramaian memang petunjuk yang bagus. Rumah makan yang penuh biasanya masakannya enak. Toko yang ramai biasanya barangnya ada. Pemilik keduanya mendapat uang dari keramaian itu, sehingga ia punya alasan dan kemampuan untuk menjaga mutu.',
           'Pustaka gratis memutus hubungan tersebut. Bertambahnya pemakai tidak menambah penghasilan pembuatnya. Yang bertambah justru laporan, pertanyaan, dan permintaan fitur. Keramaian yang di rumah makan menjadi modal, di sini menjadi beban.',
-          'Ada juga rasa aman karena bersama-sama. Kalau pustaka ini bermasalah, tentu orang lain sudah ribut duluan. Setiap pemakai berpikir demikian, dan setiap pemakai menunggu yang lain memeriksa.') },
+          'Ada juga rasa aman karena bersama-sama. Kalau pustaka ini bermasalah, tentu orang lain sudah ribut duluan. Setiap pemakai berpikir demikian, dan setiap pemakai menunggu yang lain memeriksa.') +
+        p('Lagi pula, angka itu mudah dijadikan alasan di depan orang lain. “Kita pilih yang paling banyak dipakai” hampir tidak pernah dibantah dalam rapat. Kalau kelak ada masalah, kesalahannya terasa ditanggung bersama ribuan tim lain. Keputusan yang mudah dibela sering disangka sebagai keputusan yang sudah diperiksa.') },
       { id: 'dua-angka', title: 'Dua angka yang sering tertukar', body:
         vs('Yang terpampang dan yang perlu dicari', 'Angka pemakai', 'Angka perawat',
           ['Unduhan per minggu', 'Orang yang meninjau perubahan'],
@@ -160,7 +166,8 @@ export const points: Point[] = [
         ol('Siapa saja yang menggabungkan perubahan dalam beberapa bulan terakhir?',
           'Apakah ada lebih dari satu orang yang pernah merilis versi?',
           'Apakah ada lembaga, perusahaan, atau pendanaan yang menopang waktunya?') +
-        p('Kalau jawabannya “satu orang, malam hari, tanpa bayaran”, kamu tetap boleh memakainya. Banyak kode terbaik di dunia lahir dari orang seperti itu. Kamu hanya perlu masuk dengan mata terbuka: siapkan jalan keluar sejak awal, dan kalau perusahaanmu sanggup, bantu dengan dana atau tenaga.') },
+        p('Kalau jawabannya “satu orang, malam hari, tanpa bayaran”, kamu tetap boleh memakainya. Banyak kode terbaik di dunia lahir dari orang seperti itu. Kamu hanya perlu masuk dengan mata terbuka: siapkan jalan keluar sejak awal, dan kalau perusahaanmu sanggup, bantu dengan dana atau tenaga.') +
+        p('Pertanyaan pertama bisa dijawab dari daftar perubahan: buka beberapa yang terbaru, lalu lihat nama orang yang menyetujuinya. Kalau selalu nama yang sama, kamu sudah tahu jawabannya. Tuliskan hasilnya di tempat yang sama dengan alasan memilih pustaka itu, supaya kata “populer” tidak berdiri sendirian di sana. Orang yang membacanya nanti akan melihat dua hal: seberapa banyak yang bergantung, dan seberapa sedikit yang menjaga.') },
       { id: 'benar', title: 'Kapan mitos ini ternyata benar', body:
         p('Keramaian memang memberi beberapa keuntungan nyata. Pustaka yang dipakai banyak perusahaan lebih mungkin menemukan penerus ketika pembuatnya berhenti, karena ada pihak yang berkepentingan menyelamatkannya. Bug yang umum juga lebih cepat ketahuan, dan jalan sementaranya sering sudah ditulis seseorang.',
           'Pustaka populer yang dipelihara yayasan atau tim dengan beberapa perawat aktif juga layak dipercaya. Di sana keramaian dan perawatan kebetulan berjalan bersama.',
@@ -183,7 +190,8 @@ export const points: Point[] = [
           `${b('Catat tanggal rilis terakhir (30 detik).')} Untuk paket npm, perintah ${c('npm view nama-paket time.modified')} memberi petunjuk cepat kapan datanya terakhir berubah. Daftar versi di halamannya lebih jelas untuk dibaca.`,
           `${b('Cari balasan perawat (2 menit).')} Buka laporan bug, urutkan dari yang terbaru, lalu telusuri sampai kamu menemukan komentar dari orang dengan lencana pemilik atau anggota proyek.`,
           `${b('Cari pemberitahuan (1 menit).')} Baca bagian atas halaman dan README. Kata yang dicari: diarsipkan, pindah, tidak dirawat, mencari perawat baru, atau padanan bahasa Inggrisnya.`,
-          `${b('Tulis satu kalimat (1 menit).')} Simpan di catatan tim, lengkap dengan tanggal hari ini.`) },
+          `${b('Tulis satu kalimat (1 menit).')} Simpan di catatan tim, lengkap dengan tanggal hari ini.`) +
+        p('Kalau langkah ketiga terasa lama karena laporannya ratusan, pakai kolom pencarian halaman itu dan saring menurut nama perawatnya. Kamu hanya membutuhkan satu balasan yang paling baru. Baca sekilas isinya, karena “ini di luar cakupan kami” tetap jawaban dari manusia yang hadir, walaupun mengecewakan pelapornya.') },
       { id: 'contoh', title: 'Dikerjakan sampai selesai', body:
         p('Begini kira-kira hasilnya untuk pustaka pembaca lembar kerja tadi. Semua tanggalnya contoh.') +
         table(['Langkah', 'Temuan'],
@@ -192,7 +200,8 @@ export const points: Point[] = [
           ['Balasan perawat', 'Empat belas bulan lalu; sesudahnya hanya sesama pemakai'],
           ['Pemberitahuan', 'Tidak ada di atas, tetapi README menunjuk paket penerus'],
           ['Kesimpulan', 'Jangan berharap versi baru; nilai penerusnya']) +
-        p('Langkah keempat ternyata yang paling berharga. Tautan ke penerusnya sudah ada di sana, hanya tidak pernah dibaca siapa pun di tim karena mereka memasang paket itu tiga tahun lalu dan tidak kembali lagi.') },
+        p('Langkah keempat ternyata yang paling berharga. Tautan ke penerusnya sudah ada di sana, hanya tidak pernah dibaca siapa pun di tim karena mereka memasang paket itu tiga tahun lalu dan tidak kembali lagi.') +
+        p('Perhatikan juga bahwa kesimpulannya belum memerintahkan penggantian. Tim sekolah cukup menilai penerusnya dengan satu berkas nyata: apakah nama siswa dengan tanda petik terbaca, apakah tanggal lahirnya tetap benar. Pekerjaan itu punya ukuran yang jelas dan bisa dijadwalkan di luar masa penerimaan siswa.') },
       { id: 'kalimat', title: 'Kalimat kesimpulan yang berguna', body:
         p('“Kayaknya aman” tidak menolong siapa pun enam bulan lagi. Kesimpulan yang baik berisi keadaan, bukti, dan tindakan.') +
         anatomy('Satu baris di catatan tim', 'Cukup pendek untuk ditulis sekarang, cukup lengkap untuk dibaca orang lain nanti.',
@@ -223,7 +232,7 @@ export const points: Point[] = [
     tags: ['Refleksi', 'Dependensi'],
     lead: 'Buka daftar pustaka proyekmu dan cari baris yang paling lama tidak berubah. Kemungkinan besar semua orang memakainya setiap hari, dan tidak seorang pun ingat bagaimana ia sampai di sana.',
     sections: [
-      { id: 'cari', title: 'Temukan dulu orangnya, eh, barisnya', body:
+      { id: 'cari', title: 'Temukan dulu barisnya', body:
         p('Umur di sini berarti dua hal: kapan pustaka itu masuk ke proyekmu, dan kapan versi yang kamu pakai diterbitkan. Keduanya mudah dicari. Riwayat perubahan pada berkas daftar pustaka menunjukkan kapan sebuah baris muncul dan siapa yang menambahkannya.',
           'Jangan heran kalau namanya milik orang yang sudah lama pindah, atau milikmu sendiri. Tujuan mencarinya hanya untuk memulihkan alasan. Kalau orangnya masih bisa dihubungi, satu pesan ringan sudah cukup: “Dulu kenapa pilih yang ini?”',
           'Pegang satu nama pustaka, lalu jawab pertanyaan di bawah dengan pustaka itu di kepala. Jawaban umum tentang “pustaka-pustaka kami” biasanya terlalu sopan untuk berguna.') },
@@ -240,7 +249,8 @@ export const points: Point[] = [
           ['Tidak ada yang tahu alasannya', 'Keputusan hilang; tulis ulang sebelum mengubah apa pun'],
           ['Kalau dicabut, semuanya berhenti', 'Perlu dikenali lebih dalam bulan ini'],
           ['Tidak ada yang tahu apa yang terjadi', 'Mulai dari mencari di mana ia dipanggil']) +
-        p('Baris kedua sering memberi kejutan menyenangkan. Aplikasi pendaftaran perpustakaan, misalnya, mungkin masih membawa pustaka untuk memformat tanggal yang kini bisa dikerjakan peramban sendiri. Tidak ada yang rusak, tidak ada yang mendesak, dan mencabutnya bisa selesai dalam satu sore.') },
+        p('Baris kedua sering memberi kejutan menyenangkan. Aplikasi pendaftaran perpustakaan, misalnya, mungkin masih membawa pustaka untuk memformat tanggal yang kini bisa dikerjakan peramban sendiri. Tidak ada yang rusak, tidak ada yang mendesak, dan mencabutnya bisa selesai dalam satu sore.') +
+        p('Baris keempat dan kelima mudah tertukar. “Semuanya berhenti” adalah pengetahuan, karena seseorang pernah melihat akibatnya. “Tidak tahu” adalah ruang kosong. Ruang kosong itu lebih berisiko, sebab kamu tidak bisa menyiapkan apa pun untuk akibat yang belum pernah dibayangkan.') },
       { id: 'perasaan', title: 'Perhatikan juga reaksimu', body:
         p('Reaksi pertama terhadap pustaka itu juga menyimpan informasi. Coba kenali yang paling mendekati:') +
         dots('Seberapa hati-hati kamu perlu melangkah', 'Titik lebih banyak berarti makin perlu mencari tahu sebelum bertindak. Ini gambaran, tanpa pengukuran.',
@@ -248,7 +258,8 @@ export const points: Point[] = [
           ['“Jangan disentuh”', 5, 'Ada pengalaman buruk di baliknya. Minta ceritanya.'],
           ['“Itu apa, ya?”', 4, 'Pustaka tanpa pemilik. Kenali dulu.'],
           ['“Sudah lama mau dibuang”', 3, 'Niatnya ada. Yang kurang mungkin hanya jadwal.']) +
-        p('“Jangan disentuh” adalah yang paling layak dibicarakan. Ketakutan seperti itu biasanya lahir dari satu kejadian nyata, lalu diwariskan sebagai aturan tanpa penjelasan. Orang baru di tim menaatinya tanpa tahu apa yang sebenarnya dihindari.') },
+        p('“Jangan disentuh” adalah yang paling layak dibicarakan. Ketakutan seperti itu biasanya lahir dari satu kejadian nyata, lalu diwariskan sebagai aturan tanpa penjelasan. Orang baru di tim menaatinya tanpa tahu apa yang sebenarnya dihindari.') +
+        p('Mintalah ceritanya kepada orang yang paling lama berada di tim: “Dulu apa yang terjadi waktu ini disentuh?” Sering kali penyebabnya sudah hilang, misalnya server lama yang kini tidak dipakai. Kalau penyebabnya masih ada, kamu mendapat bahan untuk satu tes yang tepat. Dalam kedua keadaan, larangannya berubah menjadi penjelasan.') },
       { id: 'langkah', title: 'Satu langkah dari sini', body:
         p('Pilih satu saja, sesuai jawabanmu:') +
         ul('Kalau alasannya masih berlaku, tulis dua kalimat tentang alasan itu di dekat kodenya atau di dokumentasi proyek.',

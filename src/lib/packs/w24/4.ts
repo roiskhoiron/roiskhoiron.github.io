@@ -1,4 +1,4 @@
-import { p, ul, ol, b, c, pre, quote, table, vs, checks, story, chat, fig, node, arr, row, ask, screens, cycle, range, anatomy } from '../../blog-html';
+import { p, ul, ol, b, c, pre, quote, table, vs, checks, story, chat, cycle, range, anatomy } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -10,13 +10,13 @@ export const points: Point[] = [
     lead: 'Berjam-jam kamu dan layar saling menatap tanpa hasil. Lalu seseorang yang tidak bisa membaca kodemu bertanya, “Maksudnya hari ini itu dari kapan?” dan seluruh masalahnya terbuka.',
     sections: [
       { id: 'langkah', title: 'Hitungan langkah yang melompat', body:
-        p('Sebuah aplikasi kebugaran memberi lencana untuk orang yang berjalan sepuluh ribu langkah sehari. Beberapa pengguna yang rajin lari subuh mengeluh lencananya tidak muncul. Kamu sudah memeriksa penghitung langkah, rumus lencana, dan pengirimannya. Semuanya benar.',
+        p('Sebuah aplikasi kebugaran memberi lencana untuk orang yang berjalan sepuluh ribu langkah sehari. Beberapa pengguna yang sesekali lari subuh mengeluh lencananya tidak muncul pada hari itu. Kamu sudah memeriksa penghitung langkah, rumus lencana, dan pengirimannya. Semuanya benar.',
           'Seorang teman dari bagian konten mampir dan menanyakan kabar. Ia tidak menulis kode, jadi kamu bercerita dengan bahasa biasa.') +
         chat('Percakapan di samping mesin kopi', 'Kalimat ketiga tidak pernah selesai, dan di situlah jawabannya.',
           { who: 'Kamu', text: 'Langkahnya dikirim ke server. Tiap malam server menjumlahkan langkah hari itu, lalu memberi lencana.', me: true },
           { who: 'Teman', text: 'Hari itu dihitung dari jam berapa?' },
           { who: 'Kamu', text: 'Ya dari jam dua belas ma...', me: true }) +
-        p('Jam dua belas malam di mana? Server memakai UTC. Bagi pengguna di Jakarta, hari versi server baru dimulai pukul tujuh pagi. Lari pukul 05.30 dihitung sebagai langkah kemarin. Pagi orang itu terbelah dua, dan tidak satu pun belahannya mencapai sepuluh ribu.') },
+        p('Jam dua belas malam di mana? Server memakai UTC. Bagi pengguna di Jakarta, hari versi server baru dimulai pukul tujuh pagi. Lari pukul 05.30 dihitung sebagai langkah kemarin. Hari orang itu terbelah dua, dan tidak satu pun belahannya mencapai sepuluh ribu.') },
       { id: 'kenapa', title: 'Yang dilakukan penjelasan dan tidak dilakukan membaca', body:
         p('Selama membaca kode, kamu berpindah dari baris ke baris dengan kecepatanmu sendiri. Kata “hari” lewat begitu saja karena artinya terasa jelas. Tidak ada yang memaksamu berhenti.',
           'Bercerita mengubah aturannya. Orang di depanmu tidak punya potongan yang ada di kepalamu, jadi kamu harus membangunnya dari awal, berurutan, dengan kata yang ia kenal. Setiap lompatan akan membuatnya mengerutkan dahi. Kamu dipaksa mengisi celah yang selama ini kamu loncati.',
@@ -37,6 +37,9 @@ export const points: Point[] = [
           b('Berhenti setiap dua atau tiga kalimat.') + ' Beri ruang supaya pendengar bisa menyela.',
           b('Kalau kamu tersendat, catat.') + ' Tempat kamu tersendat lebih berharga daripada seluruh cerita yang lancar.') +
         p('Perhatikan bahwa tidak ada langkah “jelaskan solusinya”. Kamu sedang memeriksa ceritamu, dan pendengar membantu dengan menjadi orang yang belum tahu.') },
+      { id: 'tulis', title: 'Menangkap hasil percakapannya', body:
+        p('Percakapan yang berguna mudah menguap. Lima menit kemudian kamu sudah di meja, tenggelam lagi dalam kode, dan yang tersisa hanya kesan bahwa tadi ada hal penting. Tulis dua hal sebelum duduk: kata yang membuatmu berhenti, dan pertanyaan yang tidak bisa kamu jawab.',
+          'Untuk kasus langkah kaki, catatannya cukup satu baris: “hari = menurut jam siapa?” Setelah bugnya selesai, jawaban atas pertanyaan itu layak dipindahkan ke tempat yang dibaca semua orang, misalnya di dekat kode yang menghitung lencana. Kata biasa yang pernah menipu satu orang akan menipu orang berikutnya, kecuali artinya sudah dituliskan.') },
       { id: 'batas', title: 'Kapan cara ini tidak cukup', body:
         p('Penjelasan menemukan anggapan yang salah. Ia tidak menemukan hal yang sama sekali tidak kamu ketahui, misalnya kerusakan di layanan pihak lain atau data yang rusak sejak bulan lalu. Untuk itu kamu tetap perlu mengukur dan melihat catatan.',
           'Temuan dari percakapan juga baru berupa dugaan yang bagus. Setelah rasa “aha” itu, kembali ke meja dan buktikan: ambil satu lari pukul 05.30, lihat ia masuk ke tanggal berapa. Banyak momen “aha” yang ternyata salah, dan terasa sama meyakinkannya.',
@@ -72,6 +75,10 @@ export const points: Point[] = [
           { at: 'Menit 3–8', title: 'Coba satu data', text: 'Buku yang dipinjam 07.30, dikembalikan 08.00. Didenda?', tag: 'bukti' },
           { at: 'Menit 8–10', title: 'Kabari pendengar', text: '“Ketemu dari pertanyaan Ibu tadi.”', mood: 'up' }) +
         p('Perhatikan bahwa solusi belum muncul. Di titik ini kamu baru punya pertanyaan yang tepat, dan itu jauh lebih bernilai daripada perbaikan cepat. Bisa jadi aturannya memang belum pernah ditentukan oleh siapa pun, sehingga jawabannya ada pada pengelola perpustakaan, tidak pada kode.') },
+      { id: 'pendengar', title: 'Kalau kamu yang sedang mendengarkan', body:
+        p('Pendengar punya peran besar pada detik-detik ini. Naluri kita adalah mengisi keheningan, entah dengan menebak kata yang hilang atau menawarkan solusi. Keduanya menarik temanmu kembali ke permukaan sebelum ia sempat meraih apa yang dilihatnya.',
+          'Tunggu saja. Kalau sudah lama dan ia tampak kehilangan jejak, ulangi kata terakhirnya dengan nada bertanya: “Lewat sehari?” Itu mengembalikan ia ke tepi celah tanpa menambahkan gagasan baru milikmu.',
+          'Setelah ia menulis sesuatu, barulah bertanya. “Kamu lihat apa?” biasanya cukup. Biarkan penjelasannya berantakan. Pikiran yang baru lahir memang belum rapi, dan memintanya rapi terlalu cepat akan membuatnya memilih versi lama yang sudah lancar. Kalau ternyata tidak ada apa-apa, tidak ada pula yang rugi selain beberapa detik yang hening.') },
       { id: 'jebakan', title: 'Dua hal yang sebaiknya ditahan', body:
         p(b('Berlari ke meja dan langsung mengubah kode.') + ' Rasa lega setelah buntu lama itu kuat, dan ia membuat dugaan pertama terasa seperti kebenaran. Coba dulu dengan satu data nyata. Kalau dugaannya meleset, kamu hanya kehilangan lima menit.',
           b('Menganggap pertanyaannya remeh.') + ' “Sehari itu bagaimana maksudnya?” terdengar terlalu sederhana untuk menjadi sumber masalah berhari-hari. Justru karena sederhana, tidak ada yang pernah menuliskan jawabannya.') +
@@ -107,6 +114,10 @@ export const points: Point[] = [
           ['Bebek atau catatan', 'Selalu ada, tidak menghakimi', 'Tidak pernah bertanya'],
           ['Rekan satu tim', 'Mengenal sistemnya', 'Punya anggapan yang sama denganmu'],
           ['Orang luar', 'Menanyakan hal dasar', 'Perlu pembukaan sedikit lebih panjang']) },
+      { id: 'tulisan', title: 'Menulis berada di antara keduanya', body:
+        p('Tulisan memaksa urutan seperti ucapan, tetapi memberi waktu untuk melihat ulang seperti bacaan. Karena itu menulis penjelasan masalah sering ampuh untuk orang yang canggung bicara dengan bebek karet. Kalimat harus selesai, dan kalimat yang tidak bisa diselesaikan menunjukkan tempat yang belum dipahami.',
+          'Syaratnya, tulis kalimat utuh. Daftar kata kunci seperti “token, kedaluwarsa, ulang” masih mengizinkanmu melompat, karena sambungannya hanya ada di kepalamu. Bandingkan dengan “Kalau token kedaluwarsa, aplikasi meminta yang baru, lalu mengulang permintaan tadi.” Pertanyaan langsung muncul: mengulang berapa kali, dan bagaimana kalau permintaan pertama sebenarnya sudah berhasil?',
+          'Kata sambung bekerja paling keras di sini. “Lalu”, “kalau”, “karena”, dan “kecuali” memaksamu menyebut hubungan antarbagian, tempat yang paling suka dilewati mata.') },
       { id: 'lain', title: 'Terjadi juga di luar kode', body:
         p('Guru sering berkata bahwa mereka baru benar-benar mengerti suatu pelajaran setelah mengajarkannya. Orang yang menyiapkan pidato menemukan bagian yang lemah saat latihan di depan cermin. Pasangan yang membahas rencana pindah rumah baru sadar belum membicarakan uang muka ketika menjelaskan rencananya kepada orang tua.',
           'Di semua kejadian itu, tidak ada informasi baru yang masuk. Yang berubah hanya bentuknya: dari sesuatu yang dirasakan menjadi sesuatu yang harus tersusun.') },
@@ -148,6 +159,12 @@ export const points: Point[] = [
           ['Batas akhir pendaftaran', 'Zona yang diumumkan, tertulis di layar'],
           ['Tanggal lahir', 'Tanpa zona. Simpan sebagai tanggal saja.']) +
         p('Baris terakhir sering mengejutkan. Tanggal lahir tidak punya jam, sehingga menyimpannya sebagai waktu UTC bisa membuat ulang tahun seseorang mundur sehari di layar. Tidak semua tanggal adalah sebuah saat.') },
+      { id: 'ujung', title: 'Tanda bahwa kamu sedang mengalaminya', body:
+        ul('Angka harian berubah setelah pukul tujuh pagi, padahal harinya sudah lewat.',
+          'Laporan harian meleset, sedangkan laporan bulanan hampir selalu cocok.',
+          'Pengguna di Indonesia timur melaporkan lebih banyak kejanggalan daripada yang di barat.',
+          'Tes hijau di siang hari dan gagal kalau dijalankan dini hari.') +
+        p('Tanda kedua mudah dimengerti: di tengah bulan, data yang pindah sehari tetap berada di bulan yang sama. Selisihnya baru muncul di tanggal satu.') },
       { id: 'kapan', title: 'Kapan mitosnya boleh dibiarkan', body:
         p('Kalau aplikasinya hanya dipakai satu kantor di satu kota, dan servernya sengaja memakai zona yang sama, “hari ini” memang cukup jelas. Tidak perlu membangun pengaturan zona untuk pengguna yang tidak ada. Cukup tulis anggapan itu di satu tempat yang mudah ditemukan, supaya orang yang kelak memindahkan servernya tahu ada yang harus dicek.') +
         checks('Sebelum menulis “per hari”',
@@ -190,6 +207,9 @@ export const points: Point[] = [
           { who: 'Kamu', text: '... ia kirim lagi.', me: true }) +
         p('Petugas itu tidak tahu apa-apa tentang pengecek otomatis. Ia tahu dokternya sering lama. Pertanyaannya lahir dari ruang tunggu, sesuatu yang tidak terlihat dari layar kode.',
           'Catatanmu sekarang berisi satu kalimat: “Apa yang mencegah pesan terkirim dua kali untuk nomor yang sama?” Kembali ke meja, dan jawabannya bisa dicari dalam hitungan menit. Kalau tidak ada yang mencegah, kamu sudah menemukan penyebab yang layak diuji. Kalau ada, periksa kenapa ia tidak bekerja selama empat menit itu.') },
+      { id: 'salah', title: 'Dua kesalahan yang sering terjadi', body:
+        p(b('Memulai dari kode.') + ' “Jadi ada tabel antrean, kolomnya status...” membuat orang luar berhenti mengikuti di detik kesepuluh, lalu mengangguk. Mulailah dari pasien yang duduk memegang nomor. Kalau pendengarmu bisa membayangkan orangnya, ia bisa bertanya.',
+          b('Memperbaiki sambil bercerita.') + ' Begitu pertanyaan bagus muncul, tanganmu ingin segera membuka laptop. Selesaikan dulu ceritanya. Bisa jadi ada celah kedua di belakang celah pertama, dan kamu hanya punya telinga orang itu selama lima menit.') },
       { id: 'setelah', title: 'Mengolah pertanyaan yang tersisa', body:
         table(['Pertanyaan yang tercatat', 'Tindakan berikutnya'],
           ['Tidak bisa kujawab sama sekali', 'Periksa pertama. Di sini biasanya letak celahnya.'],
@@ -242,6 +262,10 @@ export const points: Point[] = [
           ['“Oh, itu aku pernah”', '“Maksudnya aktif itu apa?”'],
           ['Mengisi setiap jeda', 'Membiarkan ia diam sebentar']) +
         p('Pendengar yang baik memberi ruang untuk pertanyaan polos dan tidak tersinggung ketika bantuannya terlihat seperti tidak melakukan apa-apa. Kalau kamu sering memberi solusi dalam sepuluh detik pertama, cobalah menunggu sampai ceritanya selesai sekali saja. Kamu mungkin akan melihat orang itu berhenti sendiri di tengah kalimat.') },
+      { id: 'kapan', title: 'Kapan bantuan jenis ini kamu butuhkan?', body:
+        p('Tidak setiap kebuntuan butuh pendengar. Kalau kamu buntu karena tidak tahu cara memakai sebuah alat, yang kamu perlukan adalah dokumentasi atau orang yang pernah memakainya. Bercerita panjang kepada orang awam hanya menunda.',
+          'Pendengar paling menolong ketika kamu punya semua bagiannya, setiap bagian tampak benar, dan hasil akhirnya tetap salah. Itu tanda bahwa ada sambungan yang belum pernah kamu ucapkan. Coba ingat kejadian yang kamu tulis tadi. Termasuk jenis yang mana?',
+          'Kalau kamu terbiasa membedakan keduanya, kamu akan tahu ke meja siapa harus berjalan, dan permintaanmu lebih mudah dikabulkan karena bentuknya jelas.') },
       { id: 'langkah', title: 'Daftar dua nama', body:
         p('Langkah berikutnya: tulis dua nama. Satu orang yang mengerti pekerjaanmu, dan satu orang yang sama sekali tidak. Beri tahu keduanya sebelum kamu butuh: “Kalau suatu hari aku datang dan cerita panjang soal masalah kerja, kamu cukup tanya bagian yang tidak jelas ya.”') +
         checks('Isi catatan refleksimu',

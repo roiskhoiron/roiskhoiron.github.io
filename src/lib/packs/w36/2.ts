@@ -31,11 +31,13 @@ export const points: Point[] = [
           ['Yang diperbaiki', 'Penyebabnya', 'Akibatnya, satu tempat'],
           ['Yang ikut terbantu', 'Semua pemakai', 'Satu layar'],
           ['Terlihat sebagai', 'Pekerjaan', 'Komentar aneh'],
-          ['Kalau pustaka berubah', 'Tesnya memberi tahu', 'Akalannya diam-diam jadi bug']) },
+          ['Kalau pustaka berubah', 'Tesnya memberi tahu', 'Akalannya diam-diam jadi bug']) +
+        p('Ada satu akibat lagi yang jarang diperhitungkan. Kalau suatu hari pustakanya diperbaiki, misalnya oleh penerus yang mengambil alih, pergeseran dua belas titikmu akan membuat logo yang sudah benar menjadi terlalu tinggi. Akalan yang menolong hari ini berubah menjadi bug pada hari penyebab aslinya hilang, dan gejalanya akan tampak seperti kesalahan versi baru.') },
       { id: 'akui', title: 'Mengakuinya mengubah keputusan', body:
         p('Selama perawatan itu tidak diakui, setiap pilihan terlihat timpang. Di satu sisi ada penggantian yang memakan seminggu. Di sisi lain ada akalan dua puluh menit. Tentu akalan selalu menang, untuk keempat kali, kelima kali, dan seterusnya.',
           `Begitu diakui, perbandingannya berubah menjadi ${b('seminggu sekali bayar, atau setengah hari setiap beberapa bulan tanpa ujung')}. Mungkin kamu tetap memilih yang kedua. Setidaknya kamu memilihnya sambil melihat angka yang sebenarnya.`,
-          'Cara mengakuinya sederhana. Beri setiap akalan penanda yang sama, tulis di satu tempat berapa jumlahnya, dan sebutkan jumlah itu ketika seseorang meminta fitur baru di bagian yang sama. Tidak perlu presentasi. Satu kalimat di tiket sudah cukup.') },
+          'Cara mengakuinya sederhana. Beri setiap akalan penanda yang sama, tulis di satu tempat berapa jumlahnya, dan sebutkan jumlah itu ketika seseorang meminta fitur baru di bagian yang sama. Tidak perlu presentasi. Satu kalimat di tiket sudah cukup.') +
+        p('Untuk aplikasi kasir tadi, kalimatnya bisa seperti ini: “Logo bisa selesai hari ini. Ini akalan ketiga untuk pencetak struk, dan setiap printer baru perlu diuji ulang karenanya.” Pemilik produk tidak perlu mengerti soal titik dan jeda. Ia menangkap bahwa ada biaya berulang, dan bahwa suatu saat ia akan ditanya apakah mau membayarnya sekaligus.') },
       { id: 'batas', title: 'Akalan pertama tetap boleh', body:
         p('Akalan adalah alat yang sah. Ia membuat warung bisa berjualan sore ini. Pustaka yang dirawat dengan baik pun kadang perlu diakali sebentar sambil menunggu versi baru, dan akalan semacam itu punya hari pensiun yang jelas.',
           'Ada juga pustaka mati yang memang tidak layak diganti. Kalau aplikasinya akan dipensiunkan akhir tahun, menambal dari luar adalah keputusan yang hemat.',
@@ -64,7 +66,8 @@ gambarKalender()`) +
       { id: 'artinya', title: 'Kenapa momen ini berharga', body:
         p('Sebentar lagi kamu akan lupa. Besok akalanmu sudah menyatu dengan pemandangan, sama seperti dua yang lain bagi orang sebelum kamu. Hari ini kamu masih ingat gejalanya, sudah mencoba beberapa jalan, dan tahu persis kenapa satu menit itu perlu.',
           'Pengetahuan itu mahal dan cepat menguap. Kedua pendahulumu mungkin juga memilikinya, lalu menyimpannya dalam satu komentar pendek yang kini tidak bisa kamu pahami.',
-          'Tiga orang pernah berdiri di titik yang sama tanpa saling tahu. Kamu orang pertama yang melihat ketiganya sekaligus.') },
+          'Tiga orang pernah berdiri di titik yang sama tanpa saling tahu. Kamu orang pertama yang melihat ketiganya sekaligus.') +
+        p('Nilai lainnya ada pada perbandingan. Ketiga gejala itu mungkin berasal dari satu sebab, misalnya kalender yang menghitung waktu dengan zona berbeda dari server. Selama masing-masing dilihat terpisah, sebab itu tidak akan terlihat. Ketika ketiganya berada di satu layar, kamu punya kesempatan pertama untuk bertanya apakah mereka bersaudara.') },
       { id: 'dorongan', title: 'Dua dorongan yang perlu ditahan', body:
         p('Dorongan pertama adalah menyimpan dan pergi. Pekerjaannya selesai, orang lapangan sudah menunggu, dan komentar tua itu urusan orang lain.',
           'Dorongan kedua datang dari arah berlawanan: membongkar semuanya sore ini. Kamu kesal, jadi kamu ingin mengganti kalendernya sekarang juga. Penggantian yang dimulai dari rasa kesal biasanya berhenti di tengah, dan menyisakan dua kalender yang sama-sama setengah dipakai.') +
@@ -83,12 +86,13 @@ gambarKalender()`) +
 // Hapus kalau: pustaka diganti, atau tes "sewa tengah malam"
 // lulus tanpa baris ini.
 mulai = tambahMenit(mulai, 1)`) +
-        p('Empat baris itu memberi orang berikutnya sesuatu yang tidak kamu dapatkan dari pendahulumu: cara untuk tahu kapan akalannya sudah tidak perlu.') },
+        p('Empat baris itu memberi orang berikutnya sesuatu yang tidak kamu dapatkan dari pendahulumu: cara untuk tahu kapan akalannya sudah tidak perlu.') +
+        p('Kalau riwayatnya tidak menolong karena pesan perubahannya hanya “fix”, jangan menggali lebih dari tiga menit. Tulis “asalnya belum diketahui” dan lanjutkan. Catatan yang mengakui bagian gelapnya tetap berguna. Orang berikutnya tahu bahwa jalan itu sudah kamu coba, sehingga ia bisa langsung bertanya kepada orangnya atau mencoba menghapusnya di mesin sendiri.') },
       { id: 'pesan', title: 'Mengabari tim tanpa terdengar mengeluh', body:
         chat('Pesan setelah perbaikan terkirim', 'Hitungan dan usulan kecil lebih mudah dijawab daripada keluhan.',
           { who: 'Kamu', text: 'Jam tengah malam sudah beres. Ini akalan ketiga untuk pustaka kalender, ketiganya kucatat di tiket.', me: true },
           { who: 'Rekan', text: 'Yang jeda 300 itu aku. Aku lupa kenapa.' },
-          { who: 'Kamu', text: 'Boleh kita sisihkan satu jam minggu depan untuk melihat pilihan lain? Hasilnya cukup satu paragraf.', me: true }) +
+          { who: 'Kamu', text: 'Boleh kita sisihkan satu jam hari Selasa untuk melihat pilihan lain? Hasilnya cukup satu paragraf.', me: true }) +
         p('Jawaban rekan itu sering muncul, dan tidak memalukan. Ia justru menunjukkan kenapa catatan lebih bisa dipercaya daripada ingatan.') },
       { id: 'tidak', title: 'Kalau ternyata tidak apa-apa', body:
         p('Mungkin setelah ditelusuri, dua akalan lama itu untuk versi yang sudah lewat dan bisa dihapus dengan aman. Coba hapus satu per satu di mesin sendiri, lihat apakah gejalanya kembali, lalu kirim secara terpisah dari perbaikanmu. Bila kelak ada yang salah, kamu tahu mana yang harus dikembalikan.',
@@ -118,11 +122,13 @@ mulai = tambahMenit(mulai, 1)`) +
           `Sepakati satu bentuk. Misalnya ${c('AKALAN(nama-pustaka)')}, selalu dengan ejaan nama yang sama seperti di daftar pustaka. Sesudah itu satu perintah sudah cukup:`) +
         pre(`grep -rn "AKALAN(" src/ | grep -o "AKALAN([^)]*)" | sort | uniq -c | sort -rn`) +
         p('Keluarannya daftar pendek berisi angka dan nama. Pustaka yang paling sering diakali berada di atas. Tidak perlu alat khusus, dan tidak perlu orang yang rajin memperbarui dokumen terpisah.',
-          'Kesepakatan ini murah untuk dimulai. Terapkan pada akalan baru saja. Akalan lama boleh diberi penanda ketika kebetulan ada yang menyentuhnya.') },
+          'Kesepakatan ini murah untuk dimulai. Terapkan pada akalan baru saja. Akalan lama boleh diberi penanda ketika kebetulan ada yang menyentuhnya.') +
+        p('Tambahkan pula satu kata tentang akibatnya kalau sempat, misalnya “uang”, “data”, atau “tampilan”. Hitungan memberi tahu seberapa sering, sedangkan kata itu memberi tahu seberapa parah. Dengan dua informasi pendek di satu baris komentar, kamu bisa mengurutkan daftar tanpa membuka satu per satu berkasnya lagi.') },
       { id: 'lain', title: 'Montir dan motor tua', body:
         p('Montir yang baik mencatat kunjungan. Motor yang datang sekali karena rantai kendur cukup dikencangkan. Motor yang datang tiga kali dalam setahun, selalu karena rantai, membuat montirnya memeriksa gir. Keluhannya sama persis setiap kali, tetapi kunjungan ketiga membawa informasi yang tidak dimiliki kunjungan pertama.',
           'Tanpa buku catatan, pemilik motor hanya merasa “motor ini agak rewel”. Dengan catatan, ia bisa memutuskan: ganti gir sekarang, atau terus mengencangkan rantai setiap empat bulan.',
-          'Perhatikan bahwa kedua pilihan itu sah. Catatannya tidak memerintahkan apa pun. Ia hanya memastikan pilihan kedua diambil dengan sadar.') },
+          'Perhatikan bahwa kedua pilihan itu sah. Catatannya tidak memerintahkan apa pun. Ia hanya memastikan pilihan kedua diambil dengan sadar.') +
+        p('Montir itu juga tidak menunggu sampai bukunya lengkap. Ia mulai mencatat dari kunjungan hari ini. Kamu bisa meniru sikapnya. Hitungan yang dimulai sekarang akan kurang lengkap selama beberapa bulan, lalu berangsur menjadi gambaran yang layak dipercaya. Menunggu waktu luang untuk mendata semua akalan lama biasanya berakhir tanpa hitungan sama sekali.') },
       { id: 'retak', title: 'Di mana hitungan ini menipu', body:
         table(['Keadaan', 'Kenapa angkanya menyesatkan', 'Yang dilakukan'],
           ['Pustaka besar dipakai di mana-mana', 'Wajar bila akalannya lebih banyak', 'Bandingkan dengan luas pemakaiannya'],
@@ -154,7 +160,8 @@ mulai = tambahMenit(mulai, 1)`) +
           ['Versinya cocok dengan yang diminta', 'Apakah versi itu punya celah yang belum ditambal'],
           ['Salinannya utuh', 'Apakah laporan dibalas'],
           ['Alatmu bisa memasangnya', 'Apakah akan ada versi berikutnya']) +
-        p('Bayangkan buku panduan lama di rak perpustakaan. Kamu bisa meminjamnya, halamannya lengkap, sampulnya bersih. Tidak satu pun dari itu memberi tahu apakah penerbitnya masih mencetak edisi yang diperbaiki.') },
+        p('Bayangkan buku panduan lama di rak perpustakaan. Kamu bisa meminjamnya, halamannya lengkap, sampulnya bersih. Tidak satu pun dari itu memberi tahu apakah penerbitnya masih mencetak edisi yang diperbaiki.') +
+        p('Hal yang sama berlaku untuk tes otomatis di mesin pembangun aplikasi. Setiap hari ia mengunduh pustaka itu, menyusun aplikasimu, dan melaporkan sukses. Ratusan laporan sukses berturut-turut terasa seperti bukti yang menumpuk, padahal semuanya mengulang satu fakta yang sama: berkasnya masih ada dan belum berubah.') },
       { id: 'mutakhir', title: 'Jebakan “sudah versi terbaru”', body:
         p(`Ada bentuk mitos ini yang lebih licin. Kamu menjalankan perintah pemeriksa versi, misalnya ${c('npm outdated')}, dan pustaka itu tidak muncul. Artinya kamu sudah memakai versi terbaru. Rasanya sangat sehat.`,
           'Padahal pustaka yang ditinggalkan akan selamanya terlihat mutakhir, karena tidak pernah ada versi baru yang membuatmu tertinggal. Alat itu membandingkan versimu dengan versi terakhir yang ada. Umur versi terakhir itu tidak ikut ditampilkan.',
@@ -171,7 +178,8 @@ mulai = tambahMenit(mulai, 1)`) +
         p(`Coba ganti dengan: ${b('bisa dipasang berarti aku bisa memulai, ada yang menjawab berarti aku bisa bertahan.')} Dua hal itu diperiksa di tempat berbeda. Yang pertama di terminal, yang kedua di halaman tempat manusia berbicara.`) +
         ul('Lihat siapa yang terakhir menjawab laporan, dan kapan.',
           'Baca peringatan yang muncul saat pemasangan. Pembuat yang sempat berpamitan bisa menandai paketnya usang, dan pesannya sering menyebut pengganti.',
-          'Saat menyiapkan laptop baru, pilih satu pustaka dan tengok halamannya. Kamu toh sedang menunggu unduhan selesai.') },
+          'Saat menyiapkan laptop baru, pilih satu pustaka dan tengok halamannya. Kamu toh sedang menunggu unduhan selesai.') +
+        p('Kebiasaan ini tidak perlu menjadi upacara. Untuk aplikasi tiket tadi, menengok halaman pembuat QR sekali saat menyiapkan laptop baru sudah cukup untuk mengetahui bahwa perawatnya pergi. Timnya lalu bisa mencoba pengganti pada bulan yang sepi, ketika bioskop tidak sedang memutar film yang ditunggu semua orang.') },
       { id: 'benar', title: 'Kapan mitos ini cukup benar', body:
         p('Untuk percobaan akhir pekan, tugas kuliah, atau skrip sekali jalan, “masih bisa dipasang” memang satu-satunya syarat. Umur programnya lebih pendek daripada umur masalahnya.',
           'Mitos ini juga hampir benar untuk pustaka yang tugasnya sempit dan tidak bergantung pada apa pun di luarnya. Fungsi pengubah angka menjadi tulisan rupiah tidak perlu versi baru setiap tahun.',
@@ -197,7 +205,8 @@ mulai = tambahMenit(mulai, 1)`) +
           ['Rencana yang belum dikerjakan', '“TODO: tambah bahasa daerah”', 'Lewati'],
           ['Kata yang kebetulan sama', '“status sementara pasien”', 'Buang'],
           ['Tidak jelas', '“jangan dihapus!!”', 'Cari riwayatnya, maksimal tiga menit']) +
-        p('Untuk kelompok terakhir, lihat siapa yang menulis baris itu dan pesan perubahan yang menyertainya. Kalau setelah tiga menit tetap gelap, catat sebagai “tidak diketahui”. Jumlah baris misterius juga informasi yang layak dibawa.') },
+        p('Untuk kelompok terakhir, lihat siapa yang menulis baris itu dan pesan perubahan yang menyertainya. Kalau setelah tiga menit tetap gelap, catat sebagai “tidak diketahui”. Jumlah baris misterius juga informasi yang layak dibawa.') +
+        p('Pada contoh puskesmas, tahap ini menghasilkan sebelas akalan, dua puluh dua rencana biasa, sembilan kata yang kebetulan sama, dan satu baris misterius. Perhatikan bahwa hampir tiga perempat hasil pencarian boleh dilewati. Karena itu jangan khawatir ketika angka pertamanya terlihat besar. Yang kamu cari hanyalah sebagian kecil di dalamnya.') },
       { id: 'kelompok', title: 'Kelompokkan per pustaka', body:
         p('Sekarang yang tersisa sebelas baris. Untuk setiap baris, tulis nama pustaka yang diakali, gejalanya, dan akibatnya kalau akalan itu hilang. Dari contoh puskesmas tadi, hasilnya begini:') +
         table(['Pustaka', 'Akalan', 'Kalau hilang'],
@@ -214,7 +223,8 @@ mulai = tambahMenit(mulai, 1)`) +
           ['Pustaka pencetak nomor sudah kita akali lima kali.', 'Hitungan yang bisa diperiksa siapa pun.'],
           ['Dua di antaranya mencegah nomor ganda.', 'Akibatnya bagi orang yang datang berobat.'],
           ['Minta setengah hari untuk menilai penggantinya.', 'Permintaan kecil dengan batas waktu.']) +
-        p('Bandingkan dengan “pustaka ini menyebalkan, kita harus ganti”. Isinya mungkin benar, tetapi orang yang mendengar tidak tahu harus berbuat apa, dan percakapannya berakhir di selera pribadi.') },
+        p('Bandingkan dengan “pustaka ini menyebalkan, kita harus ganti”. Isinya mungkin benar, tetapi orang yang mendengar tidak tahu harus berbuat apa, dan percakapannya berakhir di selera pribadi.') +
+        p('Siapkan juga satu contoh yang bisa ditunjukkan, jangan lebih. Buka kodenya, tunjuk akalan yang mencegah nomor ganda, dan jelaskan apa yang dilihat pasien bila baris itu hilang. Satu contoh yang bisa dibayangkan akan diingat lebih lama daripada tabel lengkap, dan rekan yang bukan programmer pun bisa ikut menimbang.') },
       { id: 'jaga', title: 'Supaya perburuan berikutnya lebih mudah', body:
         p('Sesudah tahu bentuk akalan di timmu, sepakati satu penanda untuk seterusnya dan pakai nama pustaka yang konsisten. Pencarian berikutnya tidak lagi membutuhkan tebakan kata.') +
         checks('Daftar kerja perburuan',
@@ -246,7 +256,8 @@ mulai = tambahMenit(mulai, 1)`) +
           `${b('Siapa yang kamu beri tahu?')} Komentar, tiket, obrolan, atau tidak ada?`,
           `${b('Apakah ia masih ada di sana?')} Kalau masih, apakah masih dibutuhkan?`,
           `${b('Apa yang terjadi kalau orang lain menghapusnya?')} Ketahuan segera lewat tes, atau baru lewat keluhan?`) +
-        p('Jawab dengan kalimat pendek. Kalau salah satu terasa tidak nyaman, tandai. Biasanya di sanalah pelajarannya.') },
+        p('Jawab dengan kalimat pendek. Kalau salah satu terasa tidak nyaman, tandai. Biasanya di sanalah pelajarannya.') +
+        p('Untuk pertanyaan ketiga, jawaban “aku berhenti karena kehabisan waktu” sama sahnya dengan “aku sudah menemukan sebabnya”. Yang membantu adalah mengetahui yang mana. Pencarian yang terhenti bisa dilanjutkan orang lain, asalkan ia tahu di mana kamu berhenti.') },
       { id: 'baca', title: 'Apa yang terungkap dari jawabanmu', body:
         table(['Pola jawaban', 'Artinya mungkin'],
           ['Penyebabnya diketahui, tercatat, masih perlu', 'Akalan yang baik. Pertahankan.'],
@@ -263,7 +274,8 @@ mulai = tambahMenit(mulai, 1)`) +
           `${b('Dihapus dengan hati-hati.')} Matikan di mesin sendiri, coba di perangkat yang dulu bermasalah, lalu kirim sebagai perubahan tersendiri.`,
           `${b('Dinaikkan menjadi pembicaraan.')} Kalau pustakanya sudah lama tidak dirawat dan akalannya bukan yang pertama, masalahnya lebih besar daripada satu baris.`) +
         cycle('Hidup sebuah akalan yang sehat', 'Yang sering hilang adalah langkah ketiga, sehingga lingkarannya tidak pernah tertutup.', 'Akalan',
-          ['Ditulis', 'untuk masalah hari ini'], ['Diberi nama', 'dan syarat hapusnya'], ['Ditengok', 'saat pustaka berubah'], ['Dihapus', 'atau dibicarakan']) },
+          ['Ditulis', 'untuk masalah hari ini'], ['Diberi nama', 'dan syarat hapusnya'], ['Ditengok', 'saat pustaka berubah'], ['Dihapus', 'atau dibicarakan']) +
+        p('Kalau ragu di antara ketiganya, mulailah dengan yang pertama. Surat lengkap membuat dua pilihan lain lebih mudah diambil kemudian, karena orang yang datang belakangan sudah tahu apa yang harus diuji sebelum menghapusnya.') },
       { id: 'malu', title: 'Tentang rasa malu', body:
         p('Sebagian orang menyembunyikan akalannya. Mereka tidak memberi komentar, atau menulis pesan perubahan yang samar seperti “perbaikan tampilan”. Rasanya lebih aman daripada mengaku tidak menemukan jalan yang lebih baik.',
           'Akibatnya justru menimpa orang yang tidak bersalah. Rekan yang datang setahun kemudian melihat baris aneh itu, menganggapnya sisa ketidaksengajaan, dan menghapusnya dengan niat baik. Lalu ia menghabiskan malam yang sama dengan malam yang pernah kamu lewati.',

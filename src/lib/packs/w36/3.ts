@@ -30,7 +30,8 @@ export const points: Point[] = [
         fig('Jalan dari luar menuju celah', 'Kalau satu mata rantai saja bisa diputus hari ini, putuskan yang paling murah.',
           row(node('Orang luar', 'siapa pun yang punya akun'), arr(), node('Unggah SVG', 'pintunya', true), arr(), node('Pustaka', 'mengikuti rujukan'), arr(), node('Berkas server', 'ikut terbaca'))) +
         p('Di toko sablon, setiap mata rantai tersambung. Siapa pun boleh mengunggah, SVG diterima, pustakanya berjalan di server yang menyimpan rahasia, dan hasilnya dikirim kembali ke pengunggah. Jawabannya jelas: bisa dijangkau.',
-          'Di aplikasi lain, pustaka yang sama mungkin hanya mengolah logo yang dibuat timmu sendiri. Celahnya tetap ada, tetapi jalannya jauh lebih sempit. Kamu punya waktu untuk merencanakan.') },
+          'Di aplikasi lain, pustaka yang sama mungkin hanya mengolah logo yang dibuat timmu sendiri. Celahnya tetap ada, tetapi jalannya jauh lebih sempit. Kamu punya waktu untuk merencanakan.') +
+        p('Kalau kamu tidak yakin apakah sebuah pustaka terjangkau dari luar, cari semua tempat ia dipanggil lalu tanyakan dari mana masukannya berasal. Ikuti sampai ke orang yang mengetik atau mengunggahnya. Pekerjaan ini kadang membosankan, dan hasilnya sangat menentukan apakah kamu perlu bertindak malam ini atau bisa menjadwalkannya.') },
       { id: 'putus', title: 'Putus jalannya sebelum mencari pengganti', body:
         p('Mengganti pustaka butuh waktu. Menutup pintu bisa hari ini. Untuk toko sablon, pintu termurah adalah menolak SVG di server dan hanya menerima PNG untuk sementara.') +
         ul('Tolak di server. Menyembunyikan pilihan di layar tidak menghentikan orang yang mengirim permintaan langsung.',
@@ -62,7 +63,8 @@ export const points: Point[] = [
         ul(`${b('Mencobanya di server sungguhan.')} Supaya yakin. Jangan. Hasilnya bisa memuat rahasia asli yang lalu tersimpan di catatan, tembolok, dan unduhanmu.`,
           `${b('Memberi tahu semua orang sekarang juga.')} Niatnya baik. Kalau ditulis di grup besar lengkap dengan caranya, kamu baru saja menyebarkan petunjuk pakai.`,
           `${b('Memperbaiki diam-diam.')} Tidak ingin membuat panik. Akibatnya tidak ada yang memeriksa apakah celah ini pernah dipakai sebelum hari ini.`) +
-        p('Ketiganya manusiawi. Yang kamu butuhkan sekarang urutan kecil yang bisa diikuti walaupun tanganmu sedikit dingin.') },
+        p('Ketiganya manusiawi. Yang kamu butuhkan sekarang urutan kecil yang bisa diikuti walaupun tanganmu sedikit dingin.') +
+        p('Dorongan pertama paling sulit dilawan karena terdengar seperti ketelitian. Ingat saja bahwa percobaan di laptop sudah menjawab pertanyaan yang penting: pustaka ini memang bisa dibujuk. Apakah server memiliki pengaturan yang sedikit berbeda boleh diperiksa belakangan, setelah pintunya tertutup dan orang yang berwenang sudah tahu.') },
       { id: 'sepuluh', title: 'Sepuluh menit berikutnya', body:
         story('Tenang, tutup, beri tahu', 'Pembagian waktunya contoh. Urutannya yang perlu dijaga.',
           { at: 'Menit 0–2', title: 'Simpan buktinya', text: 'Lambang uji, hasil PDF, versi pustaka. Semua dari laptopmu dengan rahasia palsu.' },
@@ -70,7 +72,8 @@ export const points: Point[] = [
           { at: 'Menit 4–8', title: 'Tutup pintunya', text: 'Matikan unggah lambang di server. Peserta tetap bisa membuat sertifikat tanpa lambang.', mood: 'up' },
           { at: 'Menit 8–10', title: 'Catat waktunya', text: 'Jam ditemukan, jam ditutup, dan apa yang belum diperiksa.' }) +
         p('Pada menit keempat, pilih penutup yang paling cepat dan paling mudah dibatalkan. Kalau aplikasimu punya pengaturan untuk mematikan fitur, inilah gunanya. Kalau belum punya, menolak semua unggahan lambang di satu tempat sudah cukup.',
-          'Perhatikan bahwa memperbaiki pustakanya belum ada dalam daftar. Selama pintunya tertutup, perbaikan bisa dikerjakan besok dengan kepala segar.') },
+          'Perhatikan bahwa memperbaiki pustakanya belum ada dalam daftar. Selama pintunya tertutup, perbaikan bisa dikerjakan besok dengan kepala segar.') +
+        p('Setelah menutup, uji penutupnya dengan lambang yang sama di laptop atau server uji milik sendiri. Kirim permintaannya langsung tanpa lewat layar. Kalau masih diterima, berarti yang tertutup baru tombolnya. Pemeriksaan kecil ini memakan satu menit dan mencegah rasa aman yang keliru sepanjang malam.') },
       { id: 'pesan', title: 'Pesan pertama ke penanggung jawab', body:
         chat('Pendek, jelas, tanpa cara mengulangnya', 'Detail teknis dibagikan kemudian, hanya kepada yang memerlukannya.',
           { who: 'Kamu', text: 'Aku menemukan celah di pembuat sertifikat: lambang khusus bisa membuat isi berkas server ikut tercetak. Baru kucoba di laptop, pakai data palsu.', me: true },
@@ -103,7 +106,8 @@ export const points: Point[] = [
       { id: 'pindah', title: 'Pekerjaan yang berpindah tanpa surat', body:
         p('Ketika perawatnya tidak ada, tahap menambal tidak lenyap. Ia berpindah kepada semua orang yang memakai pustakanya, masing-masing untuk dirinya sendiri. Perpindahan itu terjadi pada hari laporannya terbit.',
           'Tidak ada pemberitahuan. Kamu tidak menandatangani apa pun, tidak ada tiket yang muncul, dan mungkin kamu sedang cuti. Tetapi sejak hari itu, jawaban atas “siapa yang akan menutup ini?” adalah namamu.',
-          'Itulah yang membuatnya berbeda dari utang teknis biasa. Utang teknis umumnya menunggu di tempat sampai kamu menyentuhnya. Celah yang terbuka bisa didatangi orang lain lebih dulu.') },
+          'Itulah yang membuatnya berbeda dari utang teknis biasa. Utang teknis umumnya menunggu di tempat sampai kamu menyentuhnya. Celah yang terbuka bisa didatangi orang lain lebih dulu.') +
+        p('Beban itu juga digandakan. Kalau seribu aplikasi memakai pustaka yang sama, seribu tim masing-masing harus menemukan, memahami, dan menutup celah yang serupa. Satu perawat dengan satu rilis bisa menggantikan seluruh pekerjaan itu. Dari sini terlihat betapa besar jasa orang yang selama ini hanya kamu kenal sebagai nama akun.') },
       { id: 'jarak', title: 'Tiga jarak waktu yang perlu kamu tahu', body:
         table(['Jarak', 'Dari', 'Sampai', 'Siapa yang bisa memendekkannya'],
           ['Tambal', 'Laporan terbit', 'Perbaikan tersedia', 'Perawat, atau kamu kalau perawatnya tiada'],
@@ -114,7 +118,8 @@ export const points: Point[] = [
       { id: 'lain', title: 'Kunci rumah yang pabriknya tutup', body:
         p('Suatu merek gembok ternyata bisa dibuka dengan penjepit kertas, dan videonya beredar. Kalau pabriknya masih ada, mereka menarik produknya dan mengirim pengganti. Kamu menukarkan, selesai.',
           'Kalau pabriknya sudah tutup, gembokmu tidak berubah sedikit pun. Ia masih mengunci, masih bisa dibuka dengan anak kunci, masih terlihat kokoh. Yang berubah adalah apa yang diketahui orang. Tidak ada yang akan mengetuk pintumu untuk mengabarkan. Kamu harus membeli gembok lain, atau memindahkan barang berharga dari ruangan itu.',
-          'Gembok yang sama di kandang ayam kosong tidak membuat siapa pun terburu-buru. Nilai yang dijaga ikut menentukan, dan begitu pula dengan data di balik pustakamu.') },
+          'Gembok yang sama di kandang ayam kosong tidak membuat siapa pun terburu-buru. Nilai yang dijaga ikut menentukan, dan begitu pula dengan data di balik pustakamu.') +
+        p('Bayangkan juga tetangga yang belum mendengar kabarnya. Ia merasa seaman kemarin, dan perasaannya tidak salah berdasarkan apa yang ia ketahui. Begitulah keadaan tim yang tidak pernah menengok. Tidak ada kelalaian yang terasa, tidak ada tanda di pintu, hanya sebuah informasi yang belum sampai.') },
       { id: 'retak', title: 'Di mana prinsip ini melemah', body:
         ul(`${b('Celah yang tidak bisa dijangkau.')} Kalau pustakanya hanya berjalan di komputermu saat membangun aplikasi dan tidak pernah menerima masukan dari luar, risikonya jauh lebih kecil. Tetap catat, tanpa membangunkan orang tengah malam.`,
           `${b('Pustaka yang diadopsi.')} Kadang sekelompok pemakai membuat salinan dan merawatnya. Siklusnya tertutup lagi, dengan nama paket yang berbeda. Periksa siapa mereka sebelum pindah.`,
@@ -154,7 +159,8 @@ export const points: Point[] = [
           ['Skrip', 'Tidak', 'Bisa']) },
       { id: 'harga', title: 'Akibatnya di dua tempat', body:
         p(`${b('Di server.')} Sebuah aplikasi kartu pelajar mengubah logo sekolah menjadi PDF. Kalau alat pengubahnya mengikuti rujukan ke berkas lokal, isi berkas server bisa terbawa ke hasil. Kalau ia mengikuti alamat web, server bisa disuruh menghubungi layanan internal yang seharusnya tidak terjangkau dari luar.`,
-          `${b('Di peramban.')} Kalau SVG unggahan disajikan dari domain yang sama dengan aplikasimu dan seseorang membukanya langsung sebagai halaman, skrip di dalamnya bisa berjalan dengan kedudukan situsmu. Peramban memang mematikan skrip ketika SVG ditampilkan lewat elemen gambar biasa, tetapi kamu tidak selalu mengendalikan cara orang membuka alamatnya.`) },
+          `${b('Di peramban.')} Kalau SVG unggahan disajikan dari domain yang sama dengan aplikasimu dan seseorang membukanya langsung sebagai halaman, skrip di dalamnya bisa berjalan dengan kedudukan situsmu. Peramban memang mematikan skrip ketika SVG ditampilkan lewat elemen gambar biasa, tetapi kamu tidak selalu mengendalikan cara orang membuka alamatnya.`) +
+        p('Kedua akibat itu punya kesamaan: pengunggahnya tidak perlu menembus apa pun. Ia memakai formulir yang memang kamu sediakan, dengan format yang memang kamu izinkan. Di catatan server, permintaannya tampak seperti unggahan logo biasa. Karena itulah masalah ini lebih mudah dicegah di pintu daripada ditemukan sesudahnya.') },
       { id: 'ganti', title: 'Perlakukan sebagai masukan', body:
         p(`Keyakinan yang lebih cocok: ${b('SVG adalah dokumen dari orang asing yang kebetulan digambar.')} Dari situ, penanganannya mengikuti kebiasaan yang sudah kamu kenal untuk masukan lain.`) +
         stack('Lapisan yang saling menjaga', 'Pakai lebih dari satu. Lapisan paling bawah tetap menolong ketika yang di atasnya terlewat.',
@@ -163,7 +169,8 @@ export const points: Point[] = [
           { name: 'Matikan rujukan luar', does: 'Pengubah tidak membaca berkas atau alamat lain.', without: 'server menuruti isi dokumen' },
           { name: 'Proses terpisah', does: 'Berjalan tanpa rahasia dan tanpa akses jaringan.', without: 'satu kesalahan membuka semuanya' }) +
         p('Hati-hati dengan urutannya. Mengubah SVG menjadi PNG berarti ada program yang membaca SVG itu. Kalau program tersebut yang ceroboh, langkah pengubahan justru tempat celahnya bekerja. Karena itu dua lapisan terbawah tetap diperlukan.',
-          'Jangan menulis pembersih sendiri dengan mencari dan menghapus kata tertentu. Cara menulis rujukan dalam XML sangat beragam, dan orang yang berniat buruk punya lebih banyak waktu untuk mencari bentuk yang kamu lewatkan.') },
+          'Jangan menulis pembersih sendiri dengan mencari dan menghapus kata tertentu. Cara menulis rujukan dalam XML sangat beragam, dan orang yang berniat buruk punya lebih banyak waktu untuk mencari bentuk yang kamu lewatkan.') +
+        p('Untuk aplikasi kartu pelajar, susunan yang wajar kira-kira begini. Server menerima logo, alat pembersih yang dirawat membuang bagian yang tidak perlu, lalu proses terpisah tanpa akses jaringan mengubahnya menjadi PNG. Hanya PNG itu yang disimpan dan ditampilkan. Sekolah tetap boleh mengirim SVG, dan dokumen aslinya tidak pernah sampai ke peramban orang lain.') },
       { id: 'paling-mudah', title: 'Pilihan yang paling mudah', body:
         p('Tanyakan dulu apakah kamu membutuhkan SVG dari pengguna. Untuk foto profil atau logo kecil, PNG berukuran cukup besar sudah memadai. Menghapus satu format dari daftar adalah pertahanan yang tidak perlu dirawat.') +
         ul('Tulis daftar format yang boleh, jangan daftar yang dilarang.',
@@ -195,14 +202,16 @@ export const points: Point[] = [
           ['Periksa semua nama berkas sebelum ekstrak', 'Tidak terasa', 'Perlu tes yang teliti'],
           ['Ekstrak di wadah terpisah yang dibuang', 'Tidak terasa', 'Lebih lama disiapkan'],
           ['Matikan seluruh unggahan', 'Pelamar tidak bisa melamar', 'Cepat, sangat mahal']) +
-        p('Tim memilih baris pertama untuk hari itu. Penolakannya dipasang di server, layarnya diberi penjelasan, dan pelamar tetap bisa mengirim lamaran. Baris kedua menggoda karena tidak terasa, tetapi memeriksa nama berkas dengan benar punya banyak jebakan. Sebaiknya jangan ditulis tergesa-gesa.') },
+        p('Tim memilih baris pertama untuk hari itu. Penolakannya dipasang di server, layarnya diberi penjelasan, dan pelamar tetap bisa mengirim lamaran. Baris kedua menggoda karena tidak terasa, tetapi memeriksa nama berkas dengan benar punya banyak jebakan. Sebaiknya jangan ditulis tergesa-gesa.') +
+        p('Beri tahu juga orang yang menjawab pertanyaan pengguna. Pada aplikasi lowongan, itu tim dukungan pelamar. Kirimkan satu kalimat yang boleh mereka pakai: “Untuk sementara lamaran diterima dalam bentuk satu berkas PDF.” Mereka tidak perlu menyebut alasan keamanannya, dan pelamar tidak perlu menebak kenapa berkasnya ditolak.') },
       { id: 'tiga', title: 'Langkah 3 dan 4: periksa jejak, beri tahu orangnya', body:
         p('Setelah pintunya tertutup, kabari penanggung jawab, lalu bersama-sama mencari tanda bahwa celah itu pernah dipakai. Kalau tim punya orang keamanan, ia bisa dikabari lebih awal lagi. Yang tidak boleh terjadi hanyalah pintu dibiarkan terbuka sambil menunggu balasan.') +
         ul('Arsip yang masih tersimpan: apakah ada nama berkas yang memuat titik ganda atau diawali garis miring?',
           'Berkas aplikasi: apakah ada yang tanggal ubahnya tidak cocok dengan jadwal rilis?',
           'Catatan server: apakah ada galat ekstrak yang berulang dari satu akun?') +
         quote('“Celah pada pembuka arsip lamaran. Terbukti di laptop dengan data palsu. ZIP ditolak sejak pukul 15.40, PDF tetap diterima. Arsip 90 hari terakhir sedang diperiksa, hasilnya sebelum pukul 18.00. Mohon tidak diteruskan ke grup umum dulu.”') +
-        p('Pesan itu memisahkan yang sudah terbukti, yang sudah dilakukan, dan yang belum diketahui. Penanggung jawab bisa mengambil keputusan dari sana tanpa menebak seberapa besar masalahnya.') },
+        p('Pesan itu memisahkan yang sudah terbukti, yang sudah dilakukan, dan yang belum diketahui. Penanggung jawab bisa mengambil keputusan dari sana tanpa menebak seberapa besar masalahnya.') +
+        p('Perhatikan batas dari pencarian ini. Kalau arsip lama sudah dihapus atau catatannya hanya disimpan dua minggu, katakan terus terang bahwa sebelum tanggal itu kalian tidak tahu. “Tidak ditemukan tanda selama 90 hari terakhir” adalah pernyataan yang jujur. “Tidak pernah dipakai” tidak bisa dibuktikan oleh data yang ada.') },
       { id: 'lima', title: 'Langkah 5: ganti dengan tenang', body:
         p('Dengan ZIP ditolak, tekanannya turun. Sekarang barulah pertanyaan besar layak dibahas: pustaka pengganti mana, siapa yang mengerjakan, dan apakah ZIP memang masih diperlukan. Pada contoh ini, ternyata hampir semua pelamar tidak keberatan mengirim satu PDF. Fiturnya tidak pernah dikembalikan, dan pustakanya dicabut.') +
         story('Satu sore, satu minggu', 'Waktu contoh. Bagian mendesaknya selesai pada hari pertama.',
@@ -233,7 +242,8 @@ export const points: Point[] = [
     sections: [
       { id: 'jejak', title: 'Lacak satu kabar terakhir', body:
         p('Pilih satu kejadian. Kalau tidak ada, itu juga jawaban, dan kita akan membahasnya. Tulis urutannya: kapan laporannya terbit, kapan kamu tahu, lewat apa, dan kapan aplikasimu aman.',
-          'Jangan khawatir kalau tanggalnya hanya kira-kira. Yang kamu cari adalah jarak terpanjang di antara titik-titik itu, karena di sanalah perbaikan paling terasa.') },
+          'Jangan khawatir kalau tanggalnya hanya kira-kira. Yang kamu cari adalah jarak terpanjang di antara titik-titik itu, karena di sanalah perbaikan paling terasa.') +
+        p('Contoh catatannya bisa sesederhana ini: laporan terbit 3 Mei, robot memberi tahu 4 Mei, dibaca 20 Mei, dirilis 21 Mei. Dari empat tanggal itu langsung terlihat bahwa memperbaikinya hanya butuh sehari. Enam belas hari hilang di kotak masuk. Memasang pemindai yang lebih canggih tidak akan memendekkan jarak itu.') },
       { id: 'jalur', title: 'Kenali jalurnya', body:
         table(['Jalur', 'Kelebihan', 'Yang sering lolos'],
           ['Peringatan otomatis', 'Tidak bergantung pada ingatan orang', 'Celah yang belum masuk basis data resmi'],
@@ -256,7 +266,8 @@ export const points: Point[] = [
         chat('Kabar yang berhenti di lobi', 'Semua orang di sini berniat baik. Tidak ada yang memegang tugasnya.',
           { who: 'Robot', text: 'Peringatan: pustaka pembaca berkas punya celah tingkat tinggi.' },
           { who: 'Rekan A', text: 'Kayaknya sudah ada yang pegang.' },
-          { who: 'Rekan B', text: 'Kukira itu punyamu.' }) },
+          { who: 'Rekan B', text: 'Kukira itu punyamu.' }) +
+        p('Pilih orang bergiliran itu dengan tugas yang ringan dan jelas: membaca, memilah, lalu meneruskan. Ia tidak wajib memperbaiki semuanya sendiri. Kalau tugasnya terasa seperti hukuman, dalam tiga bulan gilirannya akan menjadi nama kosong di kalender.') },
       { id: 'tidak-pernah', title: 'Kalau kamu tidak pernah mendengar apa pun', body:
         p('Ada dua kemungkinan. Aplikasimu sangat sederhana dan pustakanya sedikit, sehingga memang jarang ada kabar. Atau kabarnya ada, dan tidak ada jalur yang membawanya kepadamu.',
           `Membedakannya mudah. Jalankan pemindai bawaan ekosistemmu sekali, misalnya ${c('npm audit')} untuk proyek npm. Kalau hasilnya penuh, kamu tahu selama ini jalurnya yang kosong. Kalau hasilnya bersih, kamu mendapat ketenangan yang berdasar, setidaknya untuk celah yang sudah diumumkan.`,
