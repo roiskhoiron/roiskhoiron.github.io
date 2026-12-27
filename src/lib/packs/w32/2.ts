@@ -75,7 +75,7 @@ export const points: Point[] = [
       { id: 'cabut', title: 'Cabut obat yang tidak bekerja', body:
         p('Kalau usaha tambahan tidak menghasilkan, hentikan dengan terbuka. Membiarkannya berjalan karena sungkan akan menguras orang dan mengaburkan petunjuk yang baru kamu dapat.') +
         chat('Pesan Jumat sore', 'Mengakui percobaan gagal jauh lebih murah daripada meneruskannya.',
-          { who: 'Kamu', text: 'Dua minggu ini kita semua kerja lebih keras dan tiket kecil tetap lama. Jadi masalahnya kelihatannya bukan di usaha kita. Mulai Senin jam kerja normal lagi.', me: true },
+          { who: 'Kamu', text: 'Dua minggu terakhir kita semua kerja lebih keras dan tiket kecil tetap lama. Jadi masalahnya kelihatannya bukan di usaha kita. Mulai Senin jam kerja normal lagi.', me: true },
           { who: 'Kamu', text: 'Dari tiga tiket yang kulihat, dua macet di bagian yang sama. Senin aku mau telusuri bagian itu.', me: true },
           { who: 'Rekan', text: 'Bagian perhitungan jadwal ya? Pasti itu.' }) +
         p('Balasan semacam itu sering datang. Orang yang bekerja di sana setiap hari biasanya sudah tahu tempatnya. Mereka hanya belum pernah ditanya dengan cara yang tidak menuduh.') },

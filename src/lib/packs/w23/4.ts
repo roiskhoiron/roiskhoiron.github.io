@@ -22,18 +22,21 @@ export const points: Point[] = [
           'Sudah salah sebelum sampai di layar. Tampilan dan simpanan lama di peramban ikut gugur. Yang tersisa hanya satu tempat, yaitu perhitungan laporan di server.') +
         halve('Enam tempat menjadi satu', 'Angka di dalam batang adalah jumlah tempat yang masih mungkin.',
           [6, 'Semua tempat masih dicurigai'], [3, 'Data tersimpan benar, sisi kiri gugur'], [1, 'Kiriman server sudah salah, tampilan gugur']) +
-        p('Dua pertanyaan. Sekarang kamu membuka kode laporan dengan sasaran yang jelas: dari 480 tiket yang masuk, kenapa yang terjumlah hanya 479?') },
+        p('Dua pertanyaan. Sekarang kamu membuka kode laporan dengan sasaran yang jelas: dari 480 tiket yang masuk, kenapa yang terjumlah hanya 479?') +
+        p('Urutannya juga boleh berbeda. Seandainya pertanyaan pertama dijawab 95.800.000, sisi kanan yang menunggu, dan kamu akan membelah tiga tempat di sebelah kiri. Rencananya simetris, jadi kamu tidak perlu berharap jawabannya jatuh ke arah tertentu.') },
       { id: 'syarat', title: 'Tiga hal yang membuat jawabannya sah', body:
         ol(b('Nilai yang benar sudah diketahui.') + ' Kamu harus tahu bahwa angka seharusnya 96 juta. Tanpa itu, melihat isi titik tengah tidak menjawab apa-apa.',
           b('Kasusnya sama di setiap titik.') + ' Acara yang sama, tanggal yang sama, akun yang sama. Data uji di satu titik dan data asli di titik lain akan menghasilkan coretan palsu.',
           b('Cara memeriksanya terpisah.') + ' Kalau kamu memeriksa penyimpanan lewat fungsi laporan yang rusak, kamu sedang bertanya kepada tersangka.') +
-        p('Syarat ketiga sering dilanggar tanpa terasa, sebab fungsi yang ada memang paling mudah dipanggil. Kueri singkat yang kamu tulis sendiri biasanya lebih dapat dipercaya untuk keperluan ini, walaupun hanya dipakai sekali.') },
+        p('Syarat ketiga sering dilanggar tanpa terasa, sebab fungsi yang ada memang paling mudah dipanggil. Kueri singkat yang kamu tulis sendiri biasanya lebih dapat dipercaya untuk keperluan ini, walaupun hanya dipakai sekali.') +
+        p('Coba langgar syarat kedua sebentar di kepalamu. Kamu melihat data tersimpan di komputermu, lalu melihat halaman panitia di server asli. Yang pertama berisi 480, yang kedua 479. Kesimpulan “perhitungannya salah” terasa kuat, padahal kamu membandingkan dua dunia yang berbeda.') },
       { id: 'pilih', title: 'Tengah menurut apa?', body:
         p('Tengah tidak harus tepat secara hitungan. Pilih titik yang membagi kecurigaanmu kira-kira seimbang dan bisa dilihat dalam hitungan menit. Penyimpanan sering menjadi pilihan bagus karena isinya diam dan mudah ditanyai. Batas antara server dan aplikasi juga baik, karena apa yang lewat di sana bisa direkam.',
           'Kalau titik terbaik butuh satu jam untuk dibuka, sementara tetangganya butuh dua menit, ambil tetangganya. Dua belahan yang sedikit miring tetap lebih cepat daripada satu belahan sempurna yang tidak kunjung selesai.') },
       { id: 'setelah', title: 'Setelah tinggal satu tempat', body:
         p('Pembelahan memberi alamat. Penyebabnya masih harus dipahami. Untuk tiket konser, mungkin ada satu pembelian yang lunas lewat tengah malam dan jatuh di luar rentang laporan. Mungkin satu pembeli memakai nama kosong dan terbuang saat penggabungan.',
-          'Sesudah diperbaiki, periksa sekali lagi dari ujung: halaman panitia harus menampilkan 96 juta. Pemeriksaan ujung ini menangkap keadaan yang tidak bisa dilihat dari tengah, yaitu dua kesalahan yang sebelumnya tampak seperti satu.') },
+          'Sesudah diperbaiki, periksa sekali lagi dari ujung: halaman panitia harus menampilkan 96 juta. Pemeriksaan ujung ini menangkap keadaan yang tidak bisa dilihat dari tengah, yaitu dua kesalahan yang sebelumnya tampak seperti satu.') +
+        p('Simpan juga cara kamu melihat kedua titik tadi. Kueri dan alamat permintaannya hanya beberapa baris, dan pada konser berikutnya pemeriksaan yang sama bisa selesai sebelum panitia sempat panik.') },
     ],
   },
   {
@@ -55,24 +58,28 @@ export const points: Point[] = [
           ['15 tersimpan', 'Pindai, kirim, simpan', 'Lihat hasil hitungan stok bebas'],
           ['12 tersimpan', 'Hitung, kirim, tampil', 'Lihat catatan pindaian yang tiba'],
           ['Angka lain', 'Belum mencoret apa pun', 'Cari kemungkinan dua masalah sekaligus']) +
-        p('Baris ketiga jarang dipikirkan orang. Menuliskannya sebelum hasil keluar mencegahmu memaksa angka 13 agar cocok dengan salah satu cerita.') },
+        p('Baris ketiga jarang dipikirkan orang. Menuliskannya sebelum hasil keluar mencegahmu memaksa angka 13 agar cocok dengan salah satu cerita.') +
+        p('Rekan yang bertanya “sedang apa” juga mendapat jawaban yang jelas. Kamu bisa menunjuk satu kotak dan berkata, “Kalau di sini 15, masalahnya di kanan.” Ia langsung bisa ikut berpikir, atau setidaknya tahu bahwa kamu tidak sedang melamun.') },
       { id: 'goda', title: 'Godaan selama menunggu', body:
         ul('Membuka kode laporan “sambil menunggu”, lalu tenggelam di sana.',
           'Menjalankan pemeriksaan kedua sebelum yang pertama selesai, sehingga hasilnya tertukar.',
           'Mengubah satu hal kecil karena kelihatannya jelas salah.',
           'Menebak jawabannya, lalu kecewa ketika keliru.') +
-        p('Tahan sebentar. Kalau kuerinya butuh waktu, pakai untuk menulis pertanyaan kedua bagi masing-masing jawaban. Persiapan itu membuat langkah sesudahnya berjalan tanpa jeda.') },
+        p('Tahan sebentar. Kalau kuerinya butuh waktu, pakai untuk menulis pertanyaan kedua bagi masing-masing jawaban. Persiapan itu membuat langkah sesudahnya berjalan tanpa jeda.') +
+        p('Godaan ketiga paling merusak. Kalau kamu mengubah kode saat pemeriksaan masih berjalan, hasil berikutnya tidak lagi bercerita tentang bug yang sama. Pembeli melihat 12 karena keadaan tadi pagi. Keadaan itu perlu tetap utuh sampai letaknya kamu ketahui, kecuali ada kerugian yang harus segera dihentikan.') },
       { id: 'sepuluh', title: 'Sepuluh menit menuju posisi ini', body:
         story('Dari bingung ke satu garis', 'Pembagian waktu contoh untuk stok yang selisih tiga.',
           { at: 'Menit 0–2', title: 'Tulis kedua ujung', text: 'Kiri: 15 di rak. Kanan: 12 di toko. Sertakan kode barang dan jam melihatnya.' },
           { at: 'Menit 2–5', title: 'Gambar tempat di antaranya', text: 'Paling banyak delapan kotak. Kalau ragu, tulis tanda tanya.' },
           { at: 'Menit 5–6', title: 'Tarik garis', text: 'Pilih kotak dekat tengah yang isinya bisa dibuka sekarang.', tag: 'titik tengah' },
           { at: 'Menit 6–8', title: 'Tulis arti jawabannya', text: 'Dua jawaban yang diharapkan dan satu untuk kejutan.' },
-          { at: 'Menit 8–10', title: 'Jalankan', text: 'Baca saja datanya. Belum ada yang diubah.', mood: 'up' }) },
+          { at: 'Menit 8–10', title: 'Jalankan', text: 'Baca saja datanya. Belum ada yang diubah.', mood: 'up' }) +
+        p('Menit kedua sampai kelima biasanya paling lama untuk sistem yang asing. Jangan mengejar gambar yang lengkap. Kotak “hitung stok bebas” boleh berisi sepuluh fungsi. Selama kamu tahu apa yang masuk dan apa yang keluar, satu kotak sudah cukup untuk sekarang.') },
       { id: 'hasil', title: 'Ketika angkanya muncul', body:
         p('Layar menampilkan 15. Kamu mencoret tiga kotak kiri dan merasakan kelegaan yang agak lucu, karena sebenarnya belum ada yang diperbaiki. Nikmati, lalu tarik garis berikutnya.',
           'Di sisi kanan ada perhitungan stok bebas, yaitu stok di rak dikurangi barang yang sudah dipesan tetapi belum dikirim. Kamu melihat tiga pasang ditahan untuk pesanan yang ternyata sudah batal. Angka 12 itu hasil hitungan yang tepat dari penahanan yang lupa dilepas.',
-          'Seandainya pagi tadi kamu mulai dari “tampilannya pasti menyimpan data lama”, kamu mungkin membersihkan simpanan, memuat ulang, dan tetap mendapat 12 sambil makin bingung.') },
+          'Seandainya pagi tadi kamu mulai dari “tampilannya pasti menyimpan data lama”, kamu mungkin membersihkan simpanan, memuat ulang, dan tetap mendapat 12 sambil makin bingung.') +
+        p('Ada godaan untuk langsung memperbaiki stok sepatu itu menjadi 15 dengan tangan. Kalau pembeli sedang menunggu, boleh saja, asalkan kamu mencatatnya. Setelah itu tetap cari kenapa pesanan batal tidak melepas tahanannya, karena besok barang lain akan mengalami hal yang sama.') },
       { id: 'macet', title: 'Kalau tidak sampai ke posisi itu', body:
         p('Sepuluh menit bisa habis tanpa garis. Biasanya karena salah satu dari tiga hal: kamu belum tahu nilai yang benar, tidak tahu tempat apa saja yang dilewati, atau tidak punya jalan untuk melihat isinya. Ketiganya bisa ditanyakan kepada orang lain dengan kalimat pendek.') +
         quote('“Aku butuh melihat stok tersimpan untuk satu kode sepatu. Kamu tahu cara tercepat membukanya?”') +
@@ -90,18 +97,22 @@ export const points: Point[] = [
         p('Bagi dua seribu berulang kali: 500, 250, 125, dan seterusnya. Setelah sekitar sepuluh kali, tinggal satu. Dua ribu kemungkinan hanya menambah satu pertanyaan. Inilah alasan pencarian dengan membelah tetap ringan walaupun sistemnya besar.') +
         table(['Tempat yang mungkin', 'Pertanyaan yang dibutuhkan'],
           ['8', '3'], ['16', '4'], ['64', '6'], ['1.000', 'sekitar 10']) +
-        p('Bandingkan dengan pertanyaan “apa penyebabnya?” Jawabannya terbuka, tidak ada batas, dan satu jawaban yang gugur tidak memberi tahu apa-apa tentang sisanya.') },
+        p('Bandingkan dengan pertanyaan “apa penyebabnya?” Jawabannya terbuka, tidak ada batas, dan satu jawaban yang gugur tidak memberi tahu apa-apa tentang sisanya.') +
+        p('Angka itu juga menjelaskan kenapa sistem yang terlihat rumit tidak perlu membuatmu gentar. Menambah dua kali lebih banyak bagian hanya menambah satu pertanyaan. Yang memperlambat pencarian biasanya mahalnya setiap pertanyaan, misalnya data yang sulit dibuka, dan jumlah bagiannya jarang menjadi masalah utama.') },
       { id: 'syarat', title: 'Satu syarat yang membuatnya sah', body:
         p('Ada anggapan yang diam-diam menopang semuanya: ' + b('sekali nilainya salah, ia tetap salah sampai ujung.') + ' Sebelum titik kerusakan semuanya benar, sesudahnya semuanya salah. Dengan bentuk seperti itu, satu titik yang benar menjamin seluruh hulunya, dan satu titik yang salah menunjuk ke hulu.',
-          'Misalnya aplikasi beasiswa menampilkan nominal 2 juta padahal seharusnya 2,5 juta. Kalau angka tersimpan 2,5 juta, pasti ada perubahan sesudah penyimpanan. Kesimpulan itu tidak bergantung pada pengalaman atau naluri, sehingga orang baru di tim bisa mencapainya secepat orang lama.') },
+          'Misalnya aplikasi beasiswa menampilkan nominal 2 juta padahal seharusnya 2,5 juta. Kalau angka tersimpan 2,5 juta, pasti ada perubahan sesudah penyimpanan. Kesimpulan itu tidak bergantung pada pengalaman atau naluri, sehingga orang baru di tim bisa mencapainya secepat orang lama.') +
+        p('Perhatikan betapa kecil pengetahuan yang dibutuhkan. Kamu tidak perlu tahu bagaimana nominal dihitung, siapa yang menulis kodenya, atau bahasa apa yang dipakai. Kamu hanya perlu tahu nilai yang seharusnya dan cara melihat nilai yang ada.') },
       { id: 'arah', title: 'Benar dan salah menunjuk arah berbeda', body:
         fig('Membaca jawaban di titik tengah', 'Kotak yang disorot adalah titik yang diperiksa.',
           row(node('Kalau salah', 'Cari di sini, sebelum titik'), arr(), node('Titik tengah', 'Benar atau salah?', true), arr(), node('Kalau benar', 'Cari di sini, sesudah titik'))) +
         p('Mudah terbalik ketika lelah. Nilai yang ' + b('salah') + ' di titik tengah tidak berarti titik itu pelakunya. Ia bisa saja hanya meneruskan nilai yang sudah rusak sebelumnya. Yang boleh kamu tinggalkan untuk sementara adalah bagian sesudahnya.',
-          'Kata “sementara” dipilih dengan sengaja. Bagian sesudah titik itu belum terbukti sehat. Ia hanya belum perlu diperiksa, karena yang masuk ke sana sudah keliru.') },
+          'Kata “sementara” dipilih dengan sengaja. Bagian sesudah titik itu belum terbukti sehat. Ia hanya belum perlu diperiksa, karena yang masuk ke sana sudah keliru.') +
+        p('Cara mudah mengingatnya: bayangkan sungai yang keruh. Kalau di jembatan airnya sudah keruh, berjalanlah ke hulu. Kalau di jembatan masih jernih, sumber keruhnya ada di hilir, di antara jembatan dan tempat kamu pertama kali melihatnya.') },
       { id: 'lain', title: 'Pipa, kabel, dan antrean', body:
         p('Tukang ledeng memakai pikiran yang sama. Air di rumah tidak mengalir. Ia membuka keran di dekat meteran. Kalau di sana deras, masalahnya ada di dalam rumah. Kalau kering, tidak ada gunanya membongkar kamar mandi.',
-          'Orang yang mencari bagian kabel yang putus juga mengukur di tengah, lalu pindah ke separuh yang mati. Di kedua contoh itu ada sesuatu yang mengalir dari satu ujung ke ujung lain, dan ada cara mengukur di tengahnya. Begitu kamu melihat bentuk itu pada sebuah masalah, membelah hampir selalu layak dicoba.') },
+          'Orang yang mencari bagian kabel yang putus juga mengukur di tengah, lalu pindah ke separuh yang mati. Di kedua contoh itu ada sesuatu yang mengalir dari satu ujung ke ujung lain, dan ada cara mengukur di tengahnya. Begitu kamu melihat bentuk itu pada sebuah masalah, membelah hampir selalu layak dicoba.') +
+        p('Yang membuat contoh-contoh itu berhasil adalah ukuran yang jelas di titik tengah. Air mengalir atau tidak. Kabel tersambung atau putus. Kalau di aplikasimu titik tengahnya hanya bisa dijawab “kelihatannya baik”, perbaiki dulu ukurannya sampai jawabannya tegas.') },
       { id: 'retak', title: 'Bentuk masalah yang membuatnya menipu', body:
         ul(b('Dua kesalahan saling menutupi.') + ' Di satu tempat nilainya bertambah seribu, di tempat lain berkurang seribu. Titik di antaranya salah, ujungnya tampak benar.',
           b('Data bercabang lalu bertemu lagi.') + ' Titik yang kamu periksa hanya melihat satu cabang. Gambar kedua cabangnya, lalu belah masing-masing.',
@@ -123,7 +134,8 @@ export const points: Point[] = [
     sections: [
       { id: 'rasa', title: 'Kenapa urutan terasa benar', body:
         p('Cerita dibaca dari awal. Resep diikuti dari langkah satu. Kita dilatih mengerjakan sesuatu berurutan, dan orang yang melompat sering dianggap ceroboh. Memeriksa bug dari langkah pertama mendapat pujian yang sama: teliti, sabar, tidak ada yang terlewat.',
-          'Cara ini juga memberi kenyamanan pada setiap langkah. Setiap “beres” terasa seperti kemajuan. Kamu punya centang hijau yang berjajar, dan centang itu nyata. Hanya nilainya yang kecil.') },
+          'Cara ini juga memberi kenyamanan pada setiap langkah. Setiap “beres” terasa seperti kemajuan. Kamu punya centang hijau yang berjajar, dan centang itu nyata. Hanya nilainya yang kecil.') +
+        p('Ditambah lagi, berjalan dari depan tidak menuntut keputusan. Kamu selalu tahu langkah berikutnya, yaitu nomor selanjutnya. Memilih titik tengah meminta kamu menggambar jalurnya dan mempertanggungjawabkan pilihan itu. Rasa aman dari urutan sebagian berasal dari kebebasan untuk tidak memilih.') },
       { id: 'hitung', title: 'Harga setiap centang hijau', body:
         p('Ambil contoh pengajuan izin usaha di aplikasi pemerintah kota. Berkas pemohon melewati enam belas langkah, dari unggahan sampai surat terbit. Di surat, nama usahanya terpotong. Langkah mana yang memotongnya?') +
         range('Pemeriksaan untuk enam belas langkah', 'Dari kasus paling beruntung sampai paling sial, jika ujung akhirnya sudah pasti salah.', 'pemeriksaan', 16,
@@ -139,7 +151,8 @@ export const points: Point[] = [
           ['Berhenti saat kebetulan ketemu', 'Berhenti setelah empat belahan']) },
       { id: 'ganti', title: 'Yang sebaiknya kamu percaya', body:
         p('Pegang kalimat ini: ' + b('mulai dari tempat yang jawabannya paling banyak menghapus.') + ' Tanpa petunjuk, tempat itu ada di tengah. Dengan petunjuk, ia bergeser.',
-          'Untuk nama yang terpotong, misalnya, kamu tahu surat dibuat dari satu templat pada langkah lima belas. Kalau pemotongan sering terjadi di templat, periksa tepat sebelum langkah itu. Kalau di sana namanya utuh, hanya dua langkah tersisa. Kalau sudah terpotong, kamu kembali ke separuh awal dengan kerugian satu pemeriksaan.') },
+          'Untuk nama yang terpotong, misalnya, kamu tahu surat dibuat dari satu templat pada langkah lima belas. Kalau pemotongan sering terjadi di templat, periksa tepat sebelum langkah itu. Kalau di sana namanya utuh, hanya dua langkah tersisa. Kalau sudah terpotong, kamu kembali ke separuh awal dengan kerugian satu pemeriksaan.') +
+        p('Kerugian satu pemeriksaan itulah yang membuat petunjuk boleh dicoba. Selama kamu kembali membelah sesudahnya, tebakan yang meleset tidak menyeretmu terlalu jauh. Yang mahal adalah berpindah dari petunjuk ke petunjuk tanpa pernah kembali ke gambar jalurnya.') },
       { id: 'benar', title: 'Kapan mulai dari depan memang tepat', body:
         ul('Jalurnya pendek. Untuk tiga langkah, urutan apa pun hampir sama saja.',
           'Kamu belum mengenal jalurnya. Berjalan sekali dari awal sampai akhir adalah cara belajar yang baik, dan setelah itu kamu bisa membelah.',
@@ -176,19 +189,23 @@ export const points: Point[] = [
           ['6', 'Berat dibulatkan', 'Jalankan fungsinya'],
           ['7', 'Permintaan ke ekspedisi', 'Log keluar'],
           ['8', 'Tagihan ekspedisi', 'Surat tagihan']) +
-        p('Kalau tempatnya lebih dari delapan, gabungkan yang berdekatan. Kotak besar bisa dibuka lagi belakangan. Kolom ketiga penting: kotak yang tidak punya cara dilihat tidak bisa dipakai sebagai titik belah.') },
+        p('Kalau tempatnya lebih dari delapan, gabungkan yang berdekatan. Kotak besar bisa dibuka lagi belakangan. Kolom ketiga penting: kotak yang tidak punya cara dilihat tidak bisa dipakai sebagai titik belah.') +
+        p('Mengisi kolom ketiga sering memakan waktu lebih lama daripada menggambar kotaknya. Tidak apa-apa. Kalau dua atau tiga kotak kosong kolomnya, kamu masih bisa bekerja dengan sisanya. Tandai yang kosong itu sebagai bahan perbaikan setelah bugnya selesai, sebab di sanalah pencarian berikutnya akan tersendat.') },
       { id: 'ujung', title: 'Langkah 2: tulis nilai di kedua ujung', body:
         p('Kiri: 1,2 kilogram. Kanan: 12 kilogram. Tulis satuannya, dan tulis juga nomor pesanannya. Mulai sekarang semua pemeriksaan memakai pesanan itu saja.',
-          'Pastikan ujung kiri benar-benar benar. Lihat tangkapan layar atau minta penjual menunjukkan isiannya. Kalau ternyata ia mengetik 12, pekerjaanmu selesai di sini, dan yang perlu diperbaiki mungkin petunjuk di formulirnya.') },
+          'Pastikan ujung kiri benar-benar benar. Lihat tangkapan layar atau minta penjual menunjukkan isiannya. Kalau ternyata ia mengetik 12, pekerjaanmu selesai di sini, dan yang perlu diperbaiki mungkin petunjuk di formulirnya.') +
+        p('Sekalian tulis kapan kamu melihat kedua nilai itu. Kalau penjual sempat mengedit pesanannya setelah tagihan keluar, isian yang kamu lihat sekarang bukan lagi isian yang dulu dikirim. Jam yang tercatat akan menyelamatkanmu dari kesimpulan yang tergesa-gesa.') },
       { id: 'belah', title: 'Langkah 3 dan 4: periksa tengah, coret separuh', body:
         p('Buka kotak keempat dengan kueri langsung. Hindari halaman admin untuk pemeriksaan ini, sebab halaman itu melewati kode penggabungan yang juga dicurigai.') +
         halve('Tiga belahan untuk paket 1,2 kilogram', 'Angka adalah jumlah kotak yang masih mungkin mengubah beratnya.',
           [8, 'Kedua ujung diketahui'], [4, 'Kotak 4 berisi 12. Sudah salah, kotak 5 sampai 8 menunggu'], [2, 'Kotak 2 berisi teks “1,2”. Masih benar, kotak 1 dan 2 dicoret'], [1, 'Kotak 3 menerima teks “1,2”. Masih benar, tinggal kotak 4']) +
         p('Belahan pertama mengejutkan: berat yang tersimpan sudah 12. Ekspedisi, pembulatan, dan penggabungan tidak ikut bersalah untuk kasus ini. Belahan kedua melihat kiriman peramban, dan di sana masih tertulis “1,2” dengan koma. Belahan ketiga menunjukkan server menerima teks yang sama.',
-          'Yang tersisa adalah langkah dari teks menjadi angka yang tersimpan. Kamu membuka bagian itu dan menemukan pembersih angka yang membuang semua tanda selain digit. “1,2” menjadi “12”. Untuk berat bulat seperti “3”, pembersih itu bekerja sempurna, sehingga tidak pernah ada yang mengeluh.') },
+          'Yang tersisa adalah langkah dari teks menjadi angka yang tersimpan. Kamu membuka bagian itu dan menemukan pembersih angka yang membuang semua tanda selain digit. “1,2” menjadi “12”. Untuk berat bulat seperti “3”, pembersih itu bekerja sempurna, sehingga tidak pernah ada yang mengeluh.') +
+        p('Perhatikan bahwa belahan ketiga hanya menyisakan dua kotak untuk dipilih, sehingga satu pemeriksaan langsung menentukan. Kamu tidak perlu membuktikan bahwa kotak keempat bersalah dengan cara lain. Masukannya terlihat benar, simpanannya terlihat salah, dan tidak ada tempat lain di antaranya.') },
       { id: 'tutup', title: 'Langkah 5: buktikan dari ujung ke ujung', body:
         p('Perbaiki cara membaca angkanya, lalu ulangi pesanan 1,2 kilogram dari isian penjual sampai permintaan ke ekspedisi. Coba juga “1.2”, “0,5”, dan “3”. Pemeriksaan dari ujung memastikan tidak ada kesalahan kedua yang bersembunyi di belakang yang pertama.',
-          'Kemudian cari pesanan lain yang mungkin terkena. Semua berat dengan koma sejak pembersih itu dipasang layak dilihat. Karena alamat bugnya sudah jelas, kueri untuk mencarinya juga bisa ditulis dengan jelas.') },
+          'Kemudian cari pesanan lain yang mungkin terkena. Semua berat dengan koma sejak pembersih itu dipasang layak dilihat. Karena alamat bugnya sudah jelas, kueri untuk mencarinya juga bisa ditulis dengan jelas.') +
+        p('Kabari penjual dan ekspedisi dengan kalimat yang menyebut letaknya: “Angka 1,2 terbaca sebagai 12 saat disimpan di aplikasi kami.” Kalimat itu mengakhiri saling tuduh dengan cepat, karena kedua pihak mendapati bahwa keterangan mereka memang benar.') },
       { id: 'lembar', title: 'Lembar kerja', body:
         checks('Satu sesi membelah',
           'Paling banyak delapan kotak, masing-masing punya cara dilihat.',
@@ -215,7 +232,8 @@ export const points: Point[] = [
           ['Lampu meja mati', 'Stopkontak lain', 'Listrik dan lampu'],
           ['Internet putus', 'HP lain di wifi yang sama', 'Jaringan dan perangkat'],
           ['Suara video hilang', 'Pasang penyuara telinga', 'Pengeras suara dan videonya'],
-          ['Kue bantat', 'Resep sama, oven tetangga', 'Adonan dan oven']) },
+          ['Kue bantat', 'Resep sama, oven tetangga', 'Adonan dan oven']) +
+        p('Perhatikan juga apa yang tidak kamu lakukan. Kamu tidak membuka setrika dengan obeng, tidak membaca buku petunjuknya dari halaman satu, dan tidak menulis empat belas dugaan. Kamu mencoba satu hal murah, lalu keputusan berikutnya menjadi jelas.') },
       { id: 'beda', title: 'Lalu apa yang terjadi di depan kode?', body:
         p('Ingat bug terakhirmu. Apa hal pertama yang kamu lakukan di sana? Jawab dengan jujur, lalu lihat pilihan yang paling dekat.') +
         ul(b('Aku mengubah sesuatu.') + ' Kamu memperbaiki sebelum mencari. Di rumah, ini seperti membeli lampu baru sebelum mencoba stopkontak lain.',

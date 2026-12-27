@@ -12,7 +12,7 @@ export const points: Point[] = [
       { id: 'pinggir', title: 'Menulis di pinggir kertas', body:
         p('Cetak satu gambar rancangan, misalnya halaman kurir di aplikasi pengiriman paket. Di tengahnya ada foto kurir, nama, nomor telepon, dan perkiraan jam tiba. Semua terisi, semua pendek, semua rapi. Itulah mockup: gambar rancangan yang memperlihatkan tampilan pada satu keadaan.',
           'Ambil pulpen dan tulis keadaan lain di pinggirnya. Nama satu kata. Nama lima kata. Foto belum diunggah. Foto gelap. Nomor telepon kosong. Kurir belum ditentukan. Perkiraan jam tidak diketahui. Huruf HP diperbesar. Data sedang dimuat. Data gagal dimuat.',
-          'Sepuluh keadaan dalam beberapa menit, dan hanya nol yang punya gambar. Pinggir kertas itu sekarang lebih penuh daripada tengahnya.') +
+          'Sepuluh keadaan dalam beberapa menit, dan tidak satu pun punya gambar. Pinggir kertas itu sekarang lebih penuh daripada tengahnya.') +
         hub('Satu gambar dan keadaan di sekitarnya', 'Yang di tengah digambar dan disetujui. Yang di sekeliling tetap akan dilihat orang.', 'Mockup', 'Semua data ada dan pendek',
           ['Terlalu panjang', 'Nama dan alamat meluap'], ['Terlalu pendek', 'Ruang kosong yang janggal'], ['Kosong', 'Foto atau nomor tidak ada'],
           ['Belum lengkap', 'Kurir belum ditentukan'], ['Sedang dimuat', 'Orang menunggu tanpa kabar'], ['Gagal', 'Sinyal putus di tengah jalan']) },

@@ -30,7 +30,8 @@ export const points: Point[] = [
       { id: 'nasib', title: 'Nasib daftar itu', body:
         p('Mari jujur soal akhirnya. Hampir semua isi daftar tidak pernah selesai. Gimnya berhenti di layar pembuka. Peramal nilai hanya mengeluarkan angka acak. Orang yang mau dibuatkan pencatat utang tetap memakai kertas, dan kertasnya bekerja dengan baik.',
           'Kalau daftar itu kamu nilai sebagai kumpulan janji, hasilnya menyedihkan. Coba nilai sebagai alasan untuk datang lagi, dan angkanya berubah. Setiap ide memberimu satu pertanyaan yang benar-benar ingin kamu jawab. “Bagaimana cara membuat gambar bergerak?” terasa berbeda ketika ada karakter yang harus kamu larikan.',
-          'Latihan dari buku jarang punya tarikan seperti itu. Menghitung luas segitiga dengan kode tetap bermanfaat, tetapi tidak ada yang begadang menulis daftar luas segitiga.') },
+          'Latihan dari buku jarang punya tarikan seperti itu. Menghitung luas segitiga dengan kode tetap bermanfaat, tetapi tidak ada yang begadang menulis daftar luas segitiga.',
+          'Ada pula ide yang diam-diam berganti bentuk. Pencatat utang yang gagal bisa membuatmu paham cara menyimpan data, lalu dua tahun kemudian pengetahuan itu terpakai untuk daftar hadir pengajian. Kamu tidak akan menyadari hubungannya kecuali sengaja menengok ke belakang.') },
       { id: 'sekarang', title: 'Kalau kamu sedang di malam itu', body:
         p('Biarkan daftarnya panjang. Jangan coret ide yang terdengar mustahil, dan jangan minta pendapat orang tentang semuanya. Yang kamu butuhkan hanya dua hal:') +
         ol('Pilih satu ide yang paling membuatmu senyum. Ukuran dan kegunaannya diabaikan dulu.',
@@ -75,6 +76,9 @@ export const points: Point[] = [
           { at: 'Menit 7–8', title: 'Tanya satu hal', text: '“Tadi waktu berhenti, kamu mikir apa?”' },
           { at: 'Menit 9–10', title: 'Tulis satu temuan', text: 'Satu kalimat tentang kejadian, dengan kata-katanya sendiri.', mood: 'up' }) +
         p('Godaan terbesar adalah menunjuk layar dan berkata “tekan yang itu”. Begitu kamu melakukannya, ia berhenti membaca programmu dan mulai mengikuti jarimu. Kamu kehilangan satu-satunya kesempatan melihat orang bertemu programmu untuk pertama kali.') },
+      { id: 'jenis', title: 'Memilih siapa yang dipanggil pertama', body:
+        p('Kalau ada pilihan, panggil orang yang tidak bisa koding dan tidak sungkan kepadamu. Teman yang juga belajar akan langsung bertanya memakai bahasa apa. Ia melewati bagian yang ingin kamu lihat, yaitu orang biasa yang bertemu layar asing.',
+          'Penjaga kantin, sepupu, atau bapak yang sedang menunggu cucian selesai adalah pencoba yang baik. Mereka tidak tahu apa yang seharusnya terjadi, jadi mereka akan melakukan hal yang tidak terpikir olehmu. Cukup pastikan ia sedang punya waktu dan boleh berhenti kapan saja. Orang yang dipaksa mencoba hanya akan menekan tombol secepat mungkin supaya bisa pergi.') },
       { id: 'jawab', title: 'Kalau reaksinya biasa saja', body:
         p('Tidak semua penonton terkejut. Ada yang melihat, mengangguk, lalu kembali ke gorengannya. Ada yang bertanya kenapa tidak dibuat berwarna. Rasanya seperti menunjukkan foto bayi kepada orang yang sedang mengejar bus.',
           'Reaksi datar tidak mengukur programmu, apalagi dirimu. Ia tidak tahu kemarin kamu belum bisa apa-apa. Kalau mau, ceritakan bagian itu: “Kemarin ini masih kosong.” Perubahan dari kosong ke jalan lebih mudah dihargai daripada hasilnya sendiri.',
@@ -113,7 +117,8 @@ export const points: Point[] = [
           ['Ditanggung sendiri', 'Ditanggung orang lain'], ['Mudah dibatalkan', 'Sulit dibatalkan'],
           [['Nekat saja', 'Gim untuk dimainkan sendiri'], ['Beri tahu batasnya', 'Halaman jadwal untuk teman sekelas'], ['Pikir dua kali', 'Berhenti kerja demi satu ide'], ['Hitung dulu', 'Menyimpan uang atau data orang']], 0) +
         p('Menerima bayaran untuk sistem kasir setelah dua pekan belajar berada di pojok kanan bawah. Pemilik warung akan memakai angkanya untuk belanja. Di sana rasa yakin harus diganti dengan kalimat jujur tentang apa yang sudah dan belum pernah kamu buat.',
-          'Percaya diri juga berhenti menolong ketika ia menolak bukti. Kalau potongan pertama gagal lima kali dan kamu tetap menjanjikan tanggal yang sama, koreksi otomatis tadi sedang kamu matikan.') },
+          'Percaya diri juga berhenti menolong ketika ia menolak bukti. Kalau potongan pertama gagal lima kali dan kamu tetap menjanjikan tanggal yang sama, koreksi otomatis tadi sedang kamu matikan.',
+          'Sebaliknya, taksiran yang terlalu rendah tentang diri sendiri juga salah hitung. Orang yang yakin tidak akan pernah bisa tidak mendapat koreksi apa pun, karena ia tidak pernah mencoba. Di antara dua kekeliruan itu, yang pertama setidaknya menghasilkan percobaan.') },
       { id: 'pakai', title: 'Menanggapi rencana yang kebesaran', body:
         p('Suatu saat kamu akan berada di pagar kebun itu, mendengarkan rencana orang lain. Ada tanggapan yang menjaga apinya sekaligus menurunkan ukurannya.') +
         table(['Yang sering diucapkan', 'Yang lebih menolong'],
@@ -152,6 +157,10 @@ export const points: Point[] = [
           ['Tujuh proyek gagal', 'Tujuh hal yang pernah dicoba'],
           ['Malu dibuka', 'Dibuka saat butuh contoh'],
           ['“Harus kulanjutkan”', '“Bagian mana yang terpakai?”']) },
+      { id: 'hitung', title: 'Tentukan arti selesai sejak awal', body:
+        p('Sebagian besar rasa gagal muncul karena garis akhirnya tidak pernah ditulis. “Membuat gim” tidak punya ujung. Selalu ada tingkat baru, musik, atau karakter yang bisa ditambahkan, jadi kapan pun kamu berhenti, rasanya selalu di tengah.',
+          'Coba tulis tujuannya sebagai hal yang ingin kamu ketahui: “Aku ingin tahu cara membuat karakter melompat dan jatuh lagi.” Begitu karakternya melompat dan mendarat, pertanyaannya terjawab. Proyek itu selesai menurut ukuranmu sendiri, walaupun orang lain hanya melihat kotak yang naik turun.',
+          'Cara ini juga membantu membedakan dua jenis pekerjaan. Yang satu dibuat untuk menjawab rasa penasaran, yang satu dibuat untuk dipakai orang. Keduanya sah, dan hanya yang kedua yang perlu dinilai dari peluncuran.') },
       { id: 'benar', title: 'Kapan tidak selesai memang masalah', body:
         p('Mitos ini tidak sepenuhnya kosong. Menyelesaikan sesuatu mengajarkan hal yang tidak pernah muncul di awal: merapikan kasus aneh, menulis petunjuk, memasang di perangkat orang lain, dan menerima bahwa hasilnya tidak sempurna. Kalau semua proyekmu berhenti di titik yang sama, misalnya tepat ketika harus menyimpan data, kemungkinan ada satu keterampilan yang sedang kamu hindari.',
           'Tidak selesai juga jadi persoalan ketika ada orang yang bergantung. Kamu menjanjikan halaman pendaftaran lomba untuk karang taruna, lalu menghilang. Dalam keadaan itu yang wajib diselesaikan minimal kabarnya, supaya mereka bisa menyiapkan formulir kertas.',
@@ -205,6 +214,10 @@ export const points: Point[] = [
           'Pemain kedua: kotak lain dengan tombol lain.',
           'Tombol ulang, supaya tidak perlu memuat ulang halaman.') +
         p('Urutan ini sengaja membuat setiap berhenti menjadi tempat berhenti yang layak. Kalau kamu bosan setelah garis akhir, kamu tetap punya permainan satu orang yang bisa ditamatkan.') },
+      { id: 'lain', title: 'Saringan yang sama untuk ide lain', body:
+        p('Cara ini tidak hanya berlaku untuk gim. Untuk aplikasi pencatat utang pulsa, hal pertama yang harus terlihat adalah satu nama dan satu angka yang bertambah saat tombol ditekan. Halaman masuk, daftar pelanggan, dan pengingat jatuh tempo menyusul.',
+          'Untuk bot pengingat minum obat, potongan pertamanya adalah satu kalimat yang muncul setelah sepuluh detik. Jadwal tiga kali sehari belum perlu. Setelah kalimat itu muncul, kamu sudah tahu cara membuat komputer menunggu, dan sisanya adalah mengganti angka serta memutuskan ke mana pesannya dikirim.',
+          'Perhatikan bahwa kedua potongan itu diambil dari tengah, dari kejadian yang menjadi alasan programnya ada. Pemula sering memulai dari layar masuk karena itulah layar pertama yang dilihat pemakai. Padahal layar masuk menghabiskan sorenya tanpa menjawab apakah idenya menarik.') },
       { id: 'pakai', title: 'Pakai untuk idemu sendiri', body:
         checks('Ide sudah cukup kecil kalau',
           'Batas selesainya satu kalimat, dijawab ya atau tidak.',
@@ -245,7 +258,8 @@ export const points: Point[] = [
           b('Berhenti karena buntu.') + ' Coba lihat lagi kebuntuannya sekarang. Hal yang dulu menghentikanmu selama sebulan mungkin hari ini hanya butuh satu pencarian. Mengukur diri dengan cara ini lebih adil daripada membandingkan diri dengan orang lain.',
           b('Berhenti karena waktu.') + ' Ujian, pekerjaan, atau komputer yang rusak. Idenya tidak pernah benar-benar ditolak, hanya tertinggal.',
           b('Berhenti karena diremehkan.') + ' Ini yang paling berat. Perhatikan apakah kalimat orang itu masih kamu ucapkan kepada dirimu sendiri saat punya ide baru.') +
-        p('Dua orang dengan ide yang sama bisa berhenti karena alasan yang berbeda, dan langkah berikutnya ikut berbeda. Karena itu jangan lompat ke kesimpulan “aku memang tidak pernah menyelesaikan apa-apa”.') },
+        p('Dua orang dengan ide yang sama bisa berhenti karena alasan yang berbeda, dan langkah berikutnya ikut berbeda. Karena itu jangan lompat ke kesimpulan “aku memang tidak pernah menyelesaikan apa-apa”.',
+          'Kalau idemu ternyata sempat jadi, walaupun kecil dan jelek, beri tempat khusus dalam ingatanmu. Tanyakan apa yang membuat ide yang satu itu bertahan sementara yang lain gugur. Sering jawabannya sepele: ada teman yang menagih, waktunya bertepatan dengan liburan, atau potongan pertamanya kebetulan kecil. Syarat sepele seperti itu bisa kamu siapkan lagi dengan sengaja.') },
       { id: 'surat', title: 'Kalimat untuk dirimu yang dulu', body:
         p('Sekarang bayangkan ia datang membawa ide itu, matanya berbinar, kemampuannya baru satu kata di layar. Kamu tahu seberapa jauh jaraknya. Apa yang akan kamu katakan?') +
         quote('“Ide [nama ide] itu besar sekali, dan kamu belum tahu sebesar apa. Tidak apa-apa. Coba bikin [satu bagian kecil] dulu, lalu tunjukkan kepadaku.”') +

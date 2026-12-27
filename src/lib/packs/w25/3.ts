@@ -13,7 +13,8 @@ export const points: Point[] = [
         p('Kamu merawat aplikasi pembukuan toko. Server menyimpan semua waktu dalam UTC, satu patokan yang sama untuk semua orang. Itu kebiasaan yang baik. Beberapa minggu lalu ada laporan harian yang meleset, sebab server memotong hari menurut jam UTC. Toko di Jakarta yang melayani pembeli sebelum pukul tujuh pagi mendapati penjualannya masuk ke hari sebelumnya.',
           'Perbaikanmu waktu itu satu baris. Waktunya digeser tujuh jam dulu, baru diambil tanggalnya:') +
         pre("WHERE DATE(waktu + INTERVAL '7 hours') = :tanggal") +
-        p('Toko pelapor langsung benar. Sekarang sebuah warung 24 jam di Makassar melapor kurang seribu. Kamu menghitung struknya dan menemukan kopi saset itu.') },
+        p('Toko pelapor langsung benar. Sekarang sebuah warung 24 jam di Makassar melapor kurang seribu. Kamu menghitung struknya dan menemukan kopi saset itu.') +
+        p('Pemilik warung itu tidak salah hitung. Tepat tengah malam ia membalik halaman buku tulisnya, dan pembeli kopi menjadi baris pertama di halaman yang baru.') },
       { id: 'hitung', title: 'Menghitung ulang dengan jari', body:
         p('Makassar memakai WITA, delapan jam di depan UTC. Ikuti perjalanan satu struk:') +
         fig('Perjalanan kopi pukul 00.25', 'Kotak terakhir seharusnya berbunyi 00.25 tanggal 12. Kurang satu jam, dan kehilangan satu hari.',
@@ -30,7 +31,8 @@ export const points: Point[] = [
           'Itulah ongkos tersembunyi sebuah tambalan: ia mengurangi jumlah korban sekaligus ' + b('mengurangi jumlah saksi') + '. Yang tersisa makin sedikit, makin jarang bersuara, dan makin sulit dipercaya.') },
       { id: 'asal', title: 'Dari mana angka tujuh datang', body:
         p('Angka tujuh diambil dari jam dinding di toko pelapor. Untuk toko itu, angkanya tepat. Kesalahannya terletak pada tempat ia disimpan: di dalam kode yang dipakai semua toko, tanpa keterangan bahwa ia milik satu wilayah.',
-          'Coba baca kembali barisnya sebagai orang lain. Tidak ada kata Jakarta, tidak ada kata WIB. Hanya “7 hours”, seolah tujuh adalah sifat bumi. Orang yang menyalinnya ke laporan bulanan tidak punya alasan untuk curiga.') },
+          'Coba baca kembali barisnya sebagai orang lain. Tidak ada kata Jakarta, tidak ada kata WIB. Hanya “7 hours”, seolah tujuh adalah sifat bumi. Orang yang menyalinnya ke laporan bulanan tidak punya alasan untuk curiga.') +
+        p('Angka seperti ini juga cepat beranak. Ia disalin ke laporan bulanan supaya hasilnya sama dengan laporan harian, lalu ke berkas ekspor supaya sama dengan laporan bulanan. Setiap salinan dibuat dengan niat baik, dan setiap salinan membawa anggapan yang sama tanpa keterangannya.') },
       { id: 'kenali', title: 'Mengenali tambalan dari bentuknya', body:
         p('Tambalan jarang mengaku. Ada beberapa ciri yang membuatnya bisa dikenali:') +
         ul('Ia memuat ' + b('angka atau nama yang diketik tangan') + ': tujuh, “Makassar”, kode satu pelanggan.',
@@ -61,7 +63,8 @@ export const points: Point[] = [
           { who: 'Kasir', text: 'Kata yang di Surabaya, tidak pernah.' }) },
       { id: 'terjadi', title: 'Yang tersembunyi di dalam jawabannya', body:
         p('Ada tiga keterangan di percakapan itu. Kesalahannya berada tepat di sekitar pergantian hari. Ia hilang sebelum pukul dua pagi. Dan ia tidak terjadi di kota yang jamnya berbeda satu jam dari Denpasar.',
-          'Gabungan itu hampir berupa tanda tangan. Bug yang hidup di sekitar tengah malam, punya jendela dengan panjang jam yang bulat, dan bergantung pada kota, hampir selalu berurusan dengan zona waktu. Bandingkan dengan sinkronisasi yang terlambat: ia akan muncul pada jam berapa pun, asal internetnya buruk.') },
+          'Gabungan itu hampir berupa tanda tangan. Bug yang hidup di sekitar tengah malam, punya jendela dengan panjang jam yang bulat, dan bergantung pada kota, hampir selalu berurusan dengan zona waktu. Bandingkan dengan sinkronisasi yang terlambat: ia akan muncul pada jam berapa pun, asal internetnya buruk.') +
+        p('Perhatikan bahwa kasir tidak perlu menyebut kata “zona waktu”. Ia hanya menjawab jam dan kota. Penerjemahannya menjadi dugaan teknis adalah bagianmu, dan bagian itu lebih mudah kalau pertanyaannya sederhana.') },
       { id: 'tanda', title: 'Tanda yang bisa dilihat dari luar', body:
         table(['Yang terlihat', 'Kemungkinan besar'],
           ['Salah hanya antara 00.00 dan 00.59', 'Selisih satu jam, misalnya WITA dihitung sebagai WIB'],
@@ -69,7 +72,8 @@ export const points: Point[] = [
           ['Salah dari 00.00 sampai 06.59 di WIB', 'Hari dipotong menurut UTC'],
           ['Salah hanya di HP tertentu', 'Pengaturan jam atau zona di HP itu'],
           ['Tanggal lahir mundur sehari', 'Tanggal tanpa jam ikut digeser zona waktu']) +
-        p('Untuk mengisi kolom kiri, kamu butuh dua contoh: transaksi terakhir yang salah dan transaksi pertama yang benar. Jarak di antaranya memberitahumu panjang jendelanya.') },
+        p('Untuk mengisi kolom kiri, kamu butuh dua contoh: transaksi terakhir yang salah dan transaksi pertama yang benar. Jarak di antaranya memberitahumu panjang jendelanya.') +
+        p('Kalau kasir hanya bisa memberi satu contoh, mintalah daftar penjualan antara pukul dua belas dan tiga pagi. Batasnya biasanya langsung terlihat dari daftar itu, seperti garis pasang di pantai.') },
       { id: 'sepuluh', title: 'Sepuluh menit pertama', body:
         ol(b('Catat satu transaksi lengkap.') + ' Nomor struk, jam di struk kertas, kota, dan tanggal yang muncul di laporan.',
           b('Lihat waktu yang tersimpan.') + ' Buka baris itu di basis data dan salin apa adanya, termasuk keterangan zonanya. Untuk struk 00.10 di Denpasar, yang benar adalah 16.10 UTC hari sebelumnya.',
@@ -95,7 +99,8 @@ export const points: Point[] = [
     sections: [
       { id: 'prinsip', title: 'Sembuh sebagian adalah keadaan yang licik', body:
         p('Kita terbiasa membagi bug menjadi dua: masih ada atau sudah hilang. Di antaranya ada keadaan ketiga yang jauh lebih sering terjadi, yaitu berkurang. Perbaikan yang menutup sembilan dari sepuluh kejadian terasa seperti keberhasilan, dan untuk sembilan orang memang begitu.',
-          'Prinsipnya: ' + b('jumlah keluhan turun lebih cepat daripada tingkat bahaya penyebabnya') + '. Penyebabnya masih utuh. Yang berubah hanyalah syarat supaya ia terlihat, dan syarat itu kini lebih rumit.') },
+          'Prinsipnya: ' + b('jumlah keluhan turun lebih cepat daripada tingkat bahaya penyebabnya') + '. Penyebabnya masih utuh. Yang berubah hanyalah syarat supaya ia terlihat, dan syarat itu kini lebih rumit.') +
+        p('Bayangkan tim yang melihat grafik keluhan. Garisnya jatuh tajam, lalu mendatar sedikit di atas nol. Mata kita membaca bagian yang jatuh. Bagian yang mendatar itulah yang masih menyimpan pertanyaan, dan ia tidak akan turun lagi dengan sendirinya.') },
       { id: 'kode', title: 'Contoh: kode masuk yang tidak sampai', body:
         p('Aplikasi dompet digital mengirim kode enam angka lewat SMS. Suatu hari banyak orang mengeluh kodenya datang setelah kedaluwarsa. Tim memperpanjang masa berlaku dari dua menit menjadi lima menit. Keluhan turun drastis, dan pekerjaan dianggap rampung.',
           'Penyebab aslinya: kode dikirim lewat antrean yang sama dengan pesan promosi. Saat promosi dikirim ke banyak orang, kode ikut mengantre. Lima menit cukup untuk promosi kecil. Pada malam gajian, promosinya besar, dan antreannya tujuh menit.') +
@@ -114,7 +119,8 @@ export const points: Point[] = [
           ['Ditutup karena tidak terulang', 'Dibiarkan terbuka sampai malam gajian berikutnya']) },
       { id: 'atap', title: 'Hal yang sama pada atap bocor', body:
         p('Atap yang bocor di lima titik memaksa pemilik rumah memanggil tukang. Setelah empat titik diolesi pelapis, tinggal satu tetesan kecil yang hanya muncul ketika hujan disertai angin dari barat. Ember diletakkan, hidup berjalan. Sementara itu, air dari genteng yang bergeser tetap masuk dan merembes ke kayu penyangga.',
-          'Lima titik bocor sebenarnya memberi keterangan yang lebih baik daripada satu. Polanya menunjuk ke satu barisan genteng. Dengan mengoles empat di antaranya, pemilik rumah menghemat biaya hari itu dan menghapus peta yang bisa menuntunnya.') },
+          'Lima titik bocor sebenarnya memberi keterangan yang lebih baik daripada satu. Polanya menunjuk ke satu barisan genteng. Dengan mengoles empat di antaranya, pemilik rumah menghemat biaya hari itu dan menghapus peta yang bisa menuntunnya.') +
+        p('Tukang yang teliti akan memotret kelima titik itu sebelum mengoles apa pun. Fotonya tidak menghentikan air, tetapi ia menyimpan pola untuk hari ketika atapnya benar-benar dibongkar.') },
       { id: 'jaga', title: 'Menjaga agar sisa tetap terlihat', body:
         p('Kamu tetap boleh menambal. Tiga kebiasaan kecil membuat sisanya tidak lenyap dari pandangan:') +
         ul(b('Catat jumlah sebelum dan sesudah.') + ' “Dari sekitar 80 keluhan sehari menjadi 3” jauh lebih jujur daripada “sudah beres”. Angka tiga itu mengundang pertanyaan.',
@@ -138,14 +144,16 @@ export const points: Point[] = [
         table(['Zona', 'Selisih dari UTC', 'Contoh kota', 'Nama IANA'],
           ['WIB', '+7', 'Jakarta, Medan, Pontianak', c('Asia/Jakarta')],
           ['WITA', '+8', 'Makassar, Denpasar, Balikpapan', c('Asia/Makassar')],
-          ['WIT', '+9', 'Jayapura, Ambon', c('Asia/Jayapura')]) },
+          ['WIT', '+9', 'Jayapura, Ambon', c('Asia/Jayapura')]) +
+        p('Menariknya, orang di Jayapura jarang membuat mitos ini. Sejak kecil mereka terbiasa menambah dua jam pada jadwal siaran televisi. Bagi mereka, selisih itu bagian dari hidup sehari-hari.') },
       { id: 'biaya', title: 'Apa saja yang ikut meleset', body:
         p('Kalau hanya jam di layar yang keliru satu jam, orang masih bisa menebak. Yang lebih merugikan adalah keputusan yang dibuat dari jam itu:') +
         ul('Ujian dibuka dan ditutup pada saat yang salah untuk siswa di dua zona lain.',
           'Laporan harian memindahkan transaksi lewat tengah malam ke hari sebelumnya.',
           'Promosi “hanya hari ini” berakhir satu atau dua jam lebih lambat di timur.',
           'Pengingat minum obat berbunyi pada jam yang keliru, dan pasien mengikutinya.') +
-        p('Semua kesalahan itu condong ke arah yang sama. Pengguna di WITA dan WIT menanggungnya, sementara orang yang membuat aplikasinya tidak merasakan apa-apa. Mitos ini tidak menyakiti pembuatnya, dan karena itu ia awet.') },
+        p('Semua kesalahan itu condong ke arah yang sama. Pengguna di WITA dan WIT menanggungnya, sementara orang yang membuat aplikasinya tidak merasakan apa-apa. Mitos ini tidak menyakiti pembuatnya, dan karena itu ia awet.') +
+        p('Coba jumlahkan dari sisi satu siswa di Jayapura: menunggu dua jam, mengira internetnya bermasalah, lalu mengerjakan ujian dalam keadaan lelah. Nilainya tercatat rapi, sedangkan penyebab nilainya tidak tercatat di mana pun.') },
       { id: 'ganti', title: 'Simpan zonanya, hitung dari sana', body:
         p('Penggantinya terdiri dari dua hal. Simpan saat kejadian dalam UTC, dan simpan ' + b('nama zona') + ' di tempat yang memang memilikinya: sekolah, toko, cabang, atau pengguna. Hari dan jam setempat dihitung dari keduanya. Di PostgreSQL, bila kolomnya bertipe ' + c('timestamptz') + ':') +
         pre('SELECT *\nFROM transaksi t\nJOIN toko k ON k.id = t.toko_id\nWHERE (t.waktu AT TIME ZONE k.zona_waktu)::date = :tanggal') +
@@ -156,7 +164,8 @@ export const points: Point[] = [
         quote('Kalau ragu, tanyakan: apakah aku sedang menyimpan fakta tentang tempat, atau hasil hitungan tentang tempat itu pada hari ini?') },
       { id: 'benar', title: 'Kapan tujuh jam memang cukup', body:
         p('Ada aplikasi yang benar-benar hidup di satu zona. Sistem antrean untuk satu puskesmas di Bandung, misalnya. Memakai WIB secara tetap di sana wajar. Lebih baik lagi kalau ditulis sekali sebagai pengaturan bernama ' + c('ZONA_PUSKESMAS = "Asia/Jakarta"') + ' ketimbang angka tujuh yang tersebar, supaya pembaca tahu itu pilihan.',
-          'Ada pula tanggal yang tidak boleh digeser sama sekali. Tanggal lahir dan tanggal merah adalah tanggal di kalender, tanpa jam. Kalau disimpan sebagai tengah malam UTC lalu diubah ke zona di barat UTC, ulang tahun seseorang mundur sehari. Simpan sebagai tipe tanggal, dan jangan sentuh dengan zona waktu.') },
+          'Ada pula tanggal yang tidak boleh digeser sama sekali. Tanggal lahir dan tanggal merah adalah tanggal di kalender, tanpa jam. Kalau disimpan sebagai tengah malam UTC lalu diubah ke zona di barat UTC, ulang tahun seseorang mundur sehari. Simpan sebagai tipe tanggal, dan jangan sentuh dengan zona waktu.') +
+        p('Mitos ini juga cukup aman untuk skrip sekali pakai yang datanya kamu kenal seluruhnya. Hitung, lihat hasilnya, buang skripnya. Bahayanya baru dimulai ketika skrip itu dijadwalkan berjalan setiap malam.') },
       { id: 'uji', title: 'Satu percobaan untuk membongkarnya', body:
         p('Buat satu data uji milik Jayapura pada pukul 00.30 waktu setempat, dan satu milik Jakarta pada pukul 23.30. Buka laporannya untuk kedua hari itu. Kalau keduanya jatuh di tanggal yang benar, aplikasimu cukup sehat. Kalau tidak, kamu menemukannya sebelum seorang siswa atau pemilik toko di timur harus menjelaskannya kepadamu.',
           'Pasangan itu dipilih karena berada di dua tepi hari yang berlawanan. Tambah tujuh yang diganti menjadi tambah sembilan akan lulus untuk Jayapura dan langsung gagal untuk Jakarta, jadi tidak ada angka tetap yang bisa lolos dari keduanya.') },
@@ -178,11 +187,14 @@ export const points: Point[] = [
           [c('+07:00'), 'Selisih WIB', 'Format tanggal, API'],
           [c('-420'), 'Selisih WIB dalam menit, tandanya terbalik', c('getTimezoneOffset()')],
           [c('17:00:00'), 'Tengah malam WIB dalam UTC', 'Jadwal otomatis']) +
-        p('Baris terakhir paling mudah lolos. Jadwal yang berbunyi “jalankan pukul 17.00” terlihat seperti pilihan biasa, sampai kamu sadar servernya memakai UTC dan yang dimaksud adalah pergantian hari di Jakarta.') },
+        p('Baris terakhir paling mudah lolos. Jadwal yang berbunyi “jalankan pukul 17.00” terlihat seperti pilihan biasa, sampai kamu sadar servernya memakai UTC dan yang dimaksud adalah pergantian hari di Jakarta.') +
+        p('Tidak semua angka ini salah. Sebagian memang pilihan yang sah, dan sebagian lagi kebetulan. Tugasmu di putaran ini adalah membuat setiap angka bisa menjelaskan dirinya, lalu menandai yang tidak bisa.') },
       { id: 'cari', title: 'Langkah 1: jalankan pencarian', body:
         p('Dari akar proyek, dua perintah ini cukup untuk putaran pertama:') +
         pre('grep -rnE "25200|\\+07:00|\'7 hours?\'|-420" src/\ngrep -rniE "(waktu|tanggal|jam|date|time).*[+*-] *7\\b" src/') +
-        p('Yang pertama mencari bentuk khas. Yang kedua mencari angka tujuh yang berdekatan dengan kata waktu, dan hasilnya pasti memuat banyak kebetulan, misalnya hitungan tujuh hari. Sesuaikan ' + c('src/') + ' dengan folder milikmu, dan jangan lupa menengok berkas kueri, jadwal otomatis, serta konfigurasi server.') },
+        p('Yang pertama mencari bentuk khas. Yang kedua mencari angka tujuh yang berdekatan dengan kata waktu, dan hasilnya pasti memuat banyak kebetulan, misalnya hitungan tujuh hari. Sesuaikan ' + c('src/') + ' dengan folder milikmu, dan jangan lupa menengok berkas kueri, jadwal otomatis, serta konfigurasi server.') +
+        p('Simpan hasilnya ke sebuah berkas sebelum mulai membaca. Kamu akan mencoret baris demi baris, dan bekerja di atas daftar tetap jauh lebih tenang daripada menjalankan ulang pencarian setiap kali terganggu.',
+          'Batasi juga waktunya. Dua puluh menit untuk membaca hasil sudah cukup untuk proyek berukuran sedang, sisanya boleh menunggu sesi berikutnya.') },
       { id: 'asal', title: 'Langkah 2: tulis asal-usulnya', body:
         p('Contoh kita aplikasi pengelola kos dengan pencarian yang menghasilkan lima temuan. Untuk masing-masing, tulis satu kalimat: dari mana angka ini berasal?') +
         table(['Temuan', 'Asalnya', 'Siapa yang membuatnya salah?'],
@@ -190,8 +202,9 @@ export const points: Point[] = [
           ['Tagihan: jatuh tempo + 7 hari', 'Aturan pemilik', 'Pemilik yang ingin 10 hari'],
           ['Pengingat: jadwal 01.00 UTC', 'Pukul 08.00 WIB', 'Penghuni di Denpasar, terkirim 09.00'],
           ['Ekspor berkas: +07:00', 'Disalin dari laporan', 'Kos di luar WIB'],
-          ['Ulasan: 7 bintang terakhir', 'Tampilan', 'Tidak ada']) +
-        p('Riwayat perubahan menolong di langkah ini. Jalankan ' + c('git blame') + ' pada barisnya dan baca pesan commit. Kalau pesannya berbunyi “fix laporan”, asal-usulnya memang tidak pernah ditulis, dan itu juga jawaban.') },
+          ['Beranda: 7 ulasan terbaru', 'Tampilan', 'Tidak ada']) +
+        p('Riwayat perubahan menolong di langkah ini. Jalankan ' + c('git blame') + ' pada barisnya dan baca pesan commit. Kalau pesannya berbunyi “fix laporan”, asal-usulnya memang tidak pernah ditulis, dan itu juga jawaban.') +
+        p('Dua baris pada tabel itu berbagi asal yang sama: laporan dan ekspor. Tulis keduanya dalam satu tiket. Kalau hanya laporannya yang dibetulkan, pemilik kos akan memegang dua dokumen dengan tanggal berbeda, dan bertanya mana yang benar.') },
       { id: 'nilai', title: 'Langkah 3: tanyakan siapa yang akan membuatnya salah', body:
         p('Kolom ketiga adalah inti latihan. Setiap angka tetap benar untuk sekelompok orang. Bayangkan orang pertama yang berada di luar kelompok itu, lalu putuskan:') +
         ol(b('Orangnya sudah ada.') + ' Ini bug yang sedang berjalan. Pada contoh ini, dua kos di Denpasar terdaftar sejak tahun lalu. Buat tiketnya hari ini.',
@@ -222,12 +235,14 @@ export const points: Point[] = [
     sections: [
       { id: 'cerita', title: 'Mulai dari satu kejadian', body:
         p('Hampir setiap aplikasi yang menyimpan tanggal punya cerita tentang jam. Pengingat latihan paduan suara berbunyi pukul tiga pagi. Laporan bergeser sehari. Seseorang mendapat ucapan selamat ulang tahun pada malam sebelumnya. Undangan rapat daring dengan kolega di Singapura meleset satu jam.',
-          'Ambil satu yang pernah terjadi di proyekmu. Tulis tiga hal saja: apa yang dilihat orangnya, di kota mana ia berada, dan jam berapa saat itu di kotamu. Kalau kamu tidak tahu kotanya, tulis “tidak tahu”. Itu akan berguna sebentar lagi.') },
+          'Ambil satu yang pernah terjadi di proyekmu. Tulis tiga hal saja: apa yang dilihat orangnya, di kota mana ia berada, dan jam berapa saat itu di kotamu. Kalau kamu tidak tahu kotanya, tulis “tidak tahu”. Itu akan berguna sebentar lagi.') +
+        p('Kalau yang teringat justru cerita dari aplikasi orang lain, itu juga boleh. Jadwal penerbangan, siaran langsung konser, atau batas waktu pengumpulan tugas sering menyimpan kejadian yang sama. Tuliskan apa yang waktu itu kamu lakukan untuk mengakalinya.') },
       { id: 'tanya', title: 'Empat pertanyaan lanjutan', body:
         ol(b('Siapa yang pertama kali menyadarinya?') + ' Kamu, rekan di kota lain, atau pengguna yang menghitung dengan jarinya sendiri?',
           b('Berapa lama ia sudah terjadi sebelum itu?') + ' Kira-kira saja. Sehari, sebulan, sejak awal?',
           b('Apa yang kalian ubah?') + ' Angka, pengaturan, atau cara menyimpan?',
-          b('Kalau penggunanya pindah kota besok, apa yang terjadi?')) },
+          b('Kalau penggunanya pindah kota besok, apa yang terjadi?')) +
+        p('Pertanyaan keempat sengaja dibuat berandai-andai. Orang memang pindah, dan data lamanya ikut pindah. Apakah latihan yang ia catat pukul enam pagi di Medan tetap berbunyi pukul enam ketika ia sudah tinggal di Ambon? Tidak ada satu jawaban yang selalu benar. Yang penting, kamu tahu jawaban mana yang sedang dipakai aplikasimu.') },
       { id: 'baca', title: 'Apa yang dikatakan jawabanmu', body:
         table(['Jawaban', 'Yang diungkapkannya'],
           ['Pengguna yang menyadari, setelah lama', 'Tidak ada seorang pun di tim yang melihat aplikasi dari kota lain.'],
@@ -242,7 +257,8 @@ export const points: Point[] = [
         story('Lingkar anggapan', 'Contoh bagaimana satu keputusan kecil melebar. Tidak ada satu pun langkah yang terasa keliru saat dibuat.',
           { at: 'Awal', title: 'Pengguna pertama sekota denganmu', text: 'Jamnya sama, jadi zona tidak pernah dibicarakan.' },
           { at: 'Tumbuh', title: 'Kota lain ikut mendaftar', text: 'Ada yang ganjil, dan mereka menyesuaikan diri diam-diam.', tag: 'sepi', mood: 'down' },
-          { at: 'Suatu hari', title: 'Satu orang bertanya', text: '“Ini jam mana, ya?”', tag: 'hadiah', mood: 'up' }) },
+          { at: 'Suatu hari', title: 'Satu orang bertanya', text: '“Ini jam mana, ya?”', tag: 'hadiah', mood: 'up' }) +
+        p('Pertanyaan seperti ini tidak dimaksudkan untuk membuatmu merasa bersalah. Semua orang harus mulai dari suatu tempat. Ia berguna untuk menunjukkan di mana titik mulaimu, supaya kamu tahu ke arah mana harus melihat berikutnya.') },
       { id: 'hargai', title: 'Berterima kasih kepada penghitung', body:
         p('Ingat lagi orang yang pertama menyadarinya. Ia mungkin sudah berbulan-bulan menambah satu jam di kepala setiap kali membuka aplikasimu. Beberapa orang menulis catatan kecil di samping kasir: “jam di aplikasi kurang satu”. Mereka memperbaiki bug itu dengan tenaga sendiri, setiap hari, tanpa pernah masuk papan tiketmu.',
           'Kalau orang itu masih bisa dihubungi, tanyakan apa lagi yang selama ini ia hitung sendiri. Pertanyaan itu sering membuka hal yang tidak ada hubungannya dengan jam, misalnya ongkos yang ia bulatkan atau nama barang yang ia singkat.') +
