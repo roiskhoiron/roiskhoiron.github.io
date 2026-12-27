@@ -20,7 +20,8 @@ export const points: Point[] = [
           ['Permintaan kepala sekolah', 4, 'Akan ditanyakan lagi besok.'],
           ['Perbaikan kecil di layar', 3, 'Mudah dan memberi rasa selesai.'],
           ['Format wajib delapan pekan lagi', 1, 'Tidak ada yang bertanya hari ini.']) +
-        p('Karena itu, mengandalkan semangat atau ingatan tidak akan menolong. Selama urutan kerja ditentukan oleh siapa yang paling keras meminta, pekerjaan yang diam selalu berada di bawah. Menariknya, posisinya tidak naik perlahan. Ia tetap di bawah sampai tiba-tiba melompat ke puncak, pada saat pilihannya sudah hampir habis.') },
+        p('Karena itu, mengandalkan semangat atau ingatan tidak akan menolong. Selama urutan kerja ditentukan oleh siapa yang paling keras meminta, pekerjaan yang diam selalu berada di bawah. Menariknya, posisinya tidak naik perlahan. Ia tetap di bawah sampai tiba-tiba melompat ke puncak, pada saat pilihannya sudah hampir habis.') +
+        p('Ada akibat lain yang jarang disadari. Karena pekerjaan diam tidak pernah menang, orang yang mengusulkannya lama-lama berhenti mengusulkan. Ia sudah tiga kali menyebut format data di rapat dan tiga kali melihat topiknya digeser. Pada pekan keempat ia memilih diam, lalu tim kehilangan satu-satunya suara yang mengingatkan.') },
       { id: 'mengecil', title: 'Taksiran satu hari yang belum pernah dibuka', body:
         p('“Masih lama” hampir selalu ditemani pasangannya: “paling sehari”. Taksiran itu muncul dari judul pengumuman, sebelum ada yang membaca isinya. Mengganti format data terdengar seperti mengganti nama kolom.',
           'Gabungan keduanya menghasilkan hitungan yang menenangkan. Kalau butuh sehari dan tersedia delapan pekan, memulainya pada pekan ketujuh pun aman. Hitungan ini runtuh begitu salah satu angkanya salah, dan angka “sehari” itu belum pernah diuji.',
@@ -32,7 +33,8 @@ export const points: Point[] = [
           ['“Paling sehari.”', '“Boleh kubuka satu jam dulu untuk memastikan?”'],
           ['“Habis rapor saja.”', '“Oke. Tanggal berapa? Kutulis di kalender.”']) +
         p('Ketiganya tidak menolak penundaan. Mereka mengubah penundaan yang samar menjadi penundaan yang punya tanggal. Kalau pada tanggal itu tim memutuskan menunda lagi, setidaknya itu keputusan kedua yang disadari.',
-          'Satu jam untuk membaca adalah investasi paling murah di seluruh proses ini. Hasilnya bukan pekerjaan yang selesai, tetapi ukuran yang bisa dipercaya.') },
+          'Satu jam untuk membaca adalah investasi paling murah di seluruh proses ini. Pekerjaannya belum selesai, tetapi ukurannya sudah bisa dipercaya.') +
+        p('Kalau kamu yang memimpin rapat, kebiasaan ini bisa dibuat lebih ringan lagi. Sediakan satu baris tetap di akhir catatan rapat berjudul “tanggal dari luar”. Bacakan baris itu setiap kali, meskipun tidak ada perubahan. Lima belas detik dibacakan sudah cukup memberi tenggat yang diam sebuah suara.') },
       { id: 'benar', title: 'Kadang memang masih lama', body:
         p('Memulai terlalu cepat juga punya biaya. Aturan yang baru diumumkan bisa berubah, panduannya bisa belum lengkap, dan alat pendukungnya bisa belum siap. Tim yang langsung mengerjakan semuanya pada hari pertama sering mengerjakan ulang.',
           'Jadi, pisahkan dua hal: ' + b('memahami') + ' dan ' + b('mengerjakan') + '. Memahami sebaiknya dilakukan segera, karena murah dan membuka kejutan. Mengerjakan boleh menunggu sampai waktunya tepat, asalkan waktunya sudah ditentukan.',
@@ -52,7 +54,8 @@ export const points: Point[] = [
           { who: 'Pemandu rapat', text: 'Sesuaikan format laporan bulanan. Ini masih, ya?' },
           { who: 'Rekan', text: 'Masih. Belum ada yang pegang.' },
           { who: 'Pemandu rapat', text: 'Oke, lanjut. Berikutnya tombol cetak kuitansi.' }) +
-        p('Percakapan itu terdengar tertib. Tiketnya dibahas, statusnya dikonfirmasi, rapat maju. Kalau dibaca lagi, sebenarnya baru saja terjadi penundaan tujuh hari, tanpa satu orang pun mengusulkannya.') },
+        p('Percakapan itu terdengar tertib. Tiketnya dibahas, statusnya dikonfirmasi, rapat maju. Kalau dibaca lagi, sebenarnya baru saja terjadi penundaan tujuh hari, tanpa satu orang pun mengusulkannya.') +
+        p('Pemandu rapat juga tidak bersalah. Tugasnya menjaga agar rapat selesai tepat waktu, dan tiket tanpa keterangan memang paling mudah digulir. Kalau setiap tiket dibuka sampai jelas, rapatnya tidak akan pernah berakhir. Jadi perbaikannya harus terjadi di dalam tiket, sebelum tiket itu tampil di layar.') },
       { id: 'hilang', title: 'Informasi yang tertinggal di tempat lain', body:
         p('Tiket itu dibuat oleh orang yang tahu tenggatnya. Ia baru saja membaca surat pemberitahuannya, sehingga menulis tanggal terasa berlebihan. Beberapa hari kemudian tanggal itu hanya hidup di surat yang tertimbun dan di ingatan yang mulai kabur.',
           'Orang lain yang melihat layar tidak punya cara untuk membedakan tiket ini dari tiket “ganti warna tombol”. Keduanya satu baris, keduanya tanpa pemilik, keduanya berstatus belum. Padahal salah satunya punya batas yang ditentukan pihak luar dan tidak bisa ditawar di rapat Senin.',
@@ -70,7 +73,8 @@ export const points: Point[] = [
           { at: 'Menit 4–6', title: 'Tulis akibatnya', text: 'Satu kalimat: apa yang berhenti kalau tanggal ini lewat.' },
           { at: 'Menit 6–8', title: 'Hitung hari kerja', text: 'Lihat kalender sungguhan, kurangi libur dan janji lain.', mood: 'down' },
           { at: 'Menit 8–10', title: 'Minta lima menit', text: 'Ajukan ke pemandu rapat atau atasan hari ini juga.', mood: 'up' }) +
-        p('Bagian menghitung hari sering membuat orang terdiam. Lima pekan terdengar lapang sampai kamu mencoret libur bersama, penutupan buku, dan dua hari pelatihan yang sudah dijadwalkan.') },
+        p('Bagian menghitung hari sering membuat orang terdiam. Lima pekan terdengar lapang sampai kamu mencoret libur bersama, penutupan buku, dan dua hari pelatihan yang sudah dijadwalkan.') +
+        p('Kalau sumbernya tidak ketemu dalam tiga menit, jangan habiskan sepuluh menitmu untuk berburu. Tulis di tiket bahwa batas waktunya belum diketahui dan siapa yang sedang mencarinya. Kalimat “batas belum diketahui, sedang dicari” jauh lebih berisik daripada sebuah strip, dan itulah yang kamu inginkan.') },
       { id: 'ucap', title: 'Membawanya kembali tanpa drama', body:
         p('Kamu tidak perlu meminta maaf atas nama semua orang, dan tidak perlu menakut-nakuti. Berikan informasi yang tadi hilang dari layar:') +
         quote('“Tiket format laporan yang tadi kita lewati ternyata punya batas dari pengawas, [tanggal]. Kalau lewat, laporan bulan itu ditolak. Hari kerja yang tersisa [jumlah]. Aku usul satu orang membacanya hari ini, lalu besok kita putuskan mulainya kapan.”') +
@@ -105,11 +109,13 @@ export const points: Point[] = [
       { id: 'gigi', title: 'Gigi yang tidak sakit', body:
         p('Pemeriksaan gigi bekerja dengan cara yang sama. Hampir tidak ada orang yang memutuskan membiarkan giginya berlubang. Jadwalnya hanya selalu bertabrakan dengan sesuatu, dan karena tidak sakit, tidak ada yang mendesak. Rasa sakit akhirnya datang sebagai pengingat yang sangat efektif dan sangat terlambat.',
           'Klinik yang baik memahami ini. Sebelum pasien pulang, petugas menawarkan tanggal kunjungan berikutnya. Pasien boleh memindahkannya, tetapi memindahkan menuntut tindakan: menelepon, memilih hari lain. Pergeseran yang tadinya gratis sekarang butuh satu keputusan kecil.',
-          'Itulah rahasianya. Kamu tidak perlu memaksa orang mengerjakan sekarang. Cukup buat pergeseran menjadi terlihat.') },
+          'Itulah rahasianya. Kamu tidak perlu memaksa orang mengerjakan sekarang. Cukup buat pergeseran menjadi terlihat.') +
+        p('Hal serupa berlaku pada perpanjangan surat izin mengemudi, servis motor, atau uji kelayakan alat pemadam di gedung kantor. Semuanya jarang ditolak dan sering terlambat. Benda yang paling patuh jadwal biasanya punya stiker tanggal di badannya, tepat di tempat orang lewat. Stiker itu mengubah kelalaian yang tidak terlihat menjadi sesuatu yang bisa ditunjuk.') },
       { id: 'pakai', title: 'Tiga kata yang mengubahnya', body:
         p('Untuk membuat penundaan menjadi keputusan, tim cukup mengucapkan tiga keterangan: ' + b('sampai kapan') + ', ' + b('kata siapa') + ', dan ' + b('akibatnya apa') + '. Contohnya: “Ditunda sampai Senin tanggal sembilan, diputuskan oleh kepala operasional, dengan risiko waktu uji tinggal empat hari.”',
           'Mengucapkannya sering terasa kikuk, dan rasa kikuk itu berguna. Ketika seseorang harus berkata lantang bahwa waktu ujinya tinggal empat hari, ia kadang berubah pikiran di tengah kalimat. Penundaan yang tidak nyaman diucapkan biasanya memang tidak layak dilakukan.',
-          'Tempat menulisnya tidak penting, asalkan sama setiap kali. Komentar di tiketnya sendiri paling praktis, karena orang yang membukanya tiga pekan lagi langsung menemukan ceritanya.') },
+          'Tempat menulisnya tidak penting, asalkan sama setiap kali. Komentar di tiketnya sendiri paling praktis, karena orang yang membukanya tiga pekan lagi langsung menemukan ceritanya.') +
+        p('Perhatikan juga siapa yang berhak menunda. Kalau akibatnya mengenai pelanggan, programmer yang sedang sibuk sebaiknya tidak memutuskan sendirian, begitu pula sebaliknya. Orang yang menanggung akibat perlu ikut mendengar tanggal barunya, meski hanya lewat satu pesan.') },
       { id: 'batas', title: 'Jangan ubah semuanya jadi sidang', body:
         p('Kalau setiap tugas yang meleset sehari harus disertai tiga keterangan tadi, tim akan lelah dan mulai mengisi asal-asalan. Prinsip ini layak dipakai untuk pekerjaan dengan akibat nyata: tenggat dari pihak luar, keamanan, uang, dan janji kepada orang yang menunggu.',
           'Ada pula penundaan yang sehat tanpa upacara. Ide yang setelah dua bulan tidak lagi dibicarakan siapa pun mungkin memang tidak dibutuhkan. Biarkan ia mati dengan tenang, atau hapus dari daftar.',
@@ -125,7 +131,8 @@ export const points: Point[] = [
     sections: [
       { id: 'terasa', title: 'Kenapa angkanya terasa besar', body:
         p('Ketika mendengar “tujuh pekan”, kamu membayangkan tujuh kotak kosong yang berjajar. Gambaran itu wajar, karena masa depan selalu tampak lebih kosong daripada masa kini. Pekan ini penuh sesak, sedangkan bulan depan belum ada isinya.',
-          'Sayangnya bulan depan akan terisi dengan cara yang sama seperti bulan ini. Rapatnya belum dijadwalkan, orang yang akan sakit belum tahu dirinya akan sakit, dan gangguan yang akan datang belum memberi kabar. Kosongnya kalender berarti belum dicatat, dan itu berbeda jauh dari tersedia.') },
+          'Sayangnya bulan depan akan terisi dengan cara yang sama seperti bulan ini. Rapatnya belum dijadwalkan, orang yang akan sakit belum tahu dirinya akan sakit, dan gangguan yang akan datang belum memberi kabar. Kosongnya kalender berarti belum dicatat, dan itu berbeda jauh dari tersedia.') +
+        p('Ada penyebab lain: satuan yang dipakai. “Tujuh pekan” terdengar seperti jarak, sesuatu yang membentang di depan. “Tiga puluh lima hari kerja” sudah terasa lebih sempit. “Sembilan hari kosong” langsung membuat orang mencari kalender. Ketiganya bisa menggambarkan keadaan yang sama, dan yang paling sering diucapkan di rapat adalah yang paling menenangkan.') },
       { id: 'kurang', title: 'Hitungan yang jujur', body:
         p('Misalkan kamu merawat aplikasi pemesanan tiket travel antarkota. Penyedia peta mengumumkan bahwa cara lama memanggil layanannya akan ditutup tujuh pekan lagi. Kamu satu-satunya programmer yang memahami bagian itu.') +
         receipt('Struk tujuh pekan', 'Contoh untuk satu orang. Angkamu pasti berbeda, cara menghitungnya sama.', '9 hari kerja',
@@ -148,13 +155,15 @@ export const points: Point[] = [
           'Hitung hari utuh yang tersisa. Potongan satu atau dua jam jangan ikut dihitung.',
           'Sisihkan sebagian untuk gangguan. Lihat pekan-pekan terakhirmu, berapa hari yang biasanya hilang tanpa rencana.') +
         p('Langkah ini butuh sekitar sepuluh menit. Hasilnya satu angka yang bisa dibandingkan langsung dengan taksiran pekerjaanmu. Kalau taksirannya delapan hari dan sisanya sembilan, kamu tahu tidak ada ruang untuk kejutan, jauh sebelum kejutannya datang.') +
-        quote('“Tenggatnya tujuh pekan lagi, tapi hari kosongku cuma sembilan dan terpencar. Kalau pekerjaannya lebih dari seminggu, ada janji lain yang harus digeser. Boleh kita pilih yang mana?”') },
+        quote('“Tenggatnya tujuh pekan lagi, tapi hari kosongku cuma sembilan dan terpencar. Kalau pekerjaannya lebih dari seminggu, ada janji lain yang harus digeser. Boleh kita pilih yang mana?”') +
+        p('Hitungan ini sebaiknya dilakukan per orang, terutama untuk pekerjaan yang hanya dipahami satu orang. Tim beranggotakan lima tidak otomatis punya lima kali lipat waktu kalau empat di antaranya harus belajar dulu. Kalau kamu ingin menambah tangan, masukkan waktu mengajari mereka sebagai baris di struk.') },
       { id: 'benar', title: 'Kapan tujuh pekan memang banyak', body:
         p('Mitos ini berubah menjadi kebenaran kalau beberapa syarat terpenuhi. Pekerjaannya sudah pernah dilakukan sehingga ukurannya diketahui. Ada orang yang jadwalnya sungguh dikosongkan untuk itu. Tidak ada pihak luar yang harus memeriksa atau menyetujui hasilnya.',
           'Pekerjaan sekecil mengganti satu alamat di pengaturan juga tidak perlu diaudit sampai ke hari kerja. Kerjakan saja sekarang, dan tujuh pekan itu kembali menjadi milikmu.',
           'Ada satu jebakan di sini: merasa pekerjaannya kecil sebelum membukanya. Kalau keyakinanmu berasal dari judul pengumuman, luangkan satu jam membaca isinya lebih dulu. Setelah itu barulah kata “banyak” punya dasar.') },
       { id: 'cek', title: 'Periksa kalendermu sekarang', body:
-        p('Pilih satu tenggat yang sedang berjalan, apa pun bidangnya. Tebak dulu berapa hari kosong yang kamu punya dan tulis angkanya. Lalu buka kalender dan hitung sungguhan. Selisih kedua angka itu menunjukkan seberapa besar kamu perlu mendiskon setiap “masih lama” yang akan kamu dengar atau ucapkan berikutnya.') },
+        p('Pilih satu tenggat yang sedang berjalan, apa pun bidangnya. Tebak dulu berapa hari kosong yang kamu punya dan tulis angkanya. Lalu buka kalender dan hitung sungguhan. Selisih kedua angka itu menunjukkan seberapa besar kamu perlu mendiskon setiap “masih lama” yang akan kamu dengar atau ucapkan berikutnya.') +
+        p('Lakukan lagi beberapa kali untuk tenggat lain. Lama-lama kamu punya perkiraan pribadi tentang berapa hari utuh yang benar-benar tersedia dalam sepekan. Angka itu mungkin mengecewakan, tetapi rencana yang dibangun di atasnya jauh lebih jarang mengejutkanmu.') },
     ],
   },
   {
@@ -180,16 +189,18 @@ export const points: Point[] = [
       { id: 'mulai', title: 'Isian 4: tanggal paling lambat untuk mulai', body:
         p('Isian ini satu-satunya yang harus kamu hitung. Cara kasarnya cukup untuk tahap awal: ambil tenggat, kurangi waktu cadangan, waktu menunggu, waktu uji, dan taksiran pengerjaan.') +
         table(['Bagian', 'Contoh', 'Mundur sampai'],
-          ['Cadangan sebelum tenggat', '5 hari kerja', 'Jumat, 24 September'],
+          ['Cadangan sebelum tenggat', '4 hari kerja', 'Jumat, 24 September'],
           ['Pemeriksaan toko', '5 hari kerja', 'Jumat, 17 September'],
           ['Uji transaksi sungguhan', '5 hari kerja', 'Jumat, 10 September'],
           ['Pengerjaan', '10 hari kerja', 'Mulai Senin, 30 Agustus']) +
-        p('Setiap baris menghabiskan satu atau dua pekan kerja, dan kolom kanan menyebut hari terakhir pekerjaan sebelumnya harus selesai. Angka sepuluh hari pasti berubah setelah kodenya dibuka. Tulis saja, lalu beri keterangan “taksiran awal, diperiksa ulang 13 Agustus”. Tanggal kasar yang akan diperbaiki lebih berguna daripada kolom kosong yang menunggu kepastian.') },
+        p('Bacalah dari atas ke bawah sebagai langkah mundur: kolom kanan menyebut hari terakhir pekerjaan sebelumnya harus selesai. Angka sepuluh hari pasti berubah setelah kodenya dibuka. Tulis saja, lalu beri keterangan “taksiran awal, diperiksa ulang 13 Agustus”. Tanggal kasar yang akan diperbaiki lebih berguna daripada kolom kosong yang menunggu kepastian.') +
+        p('Kalau hasil hitunganmu jatuh pada tanggal yang sudah lewat, jangan mengubah angkanya supaya terlihat muat. Tulis apa adanya. Tiket dengan tanggal mulai di masa lalu adalah bahan pembicaraan yang kuat untuk memangkas cakupan atau menggeser janji lain, sedangkan tiket yang dipaksa muat akan membuat semua orang tenang sampai pekan terakhir.') },
       { id: 'nama', title: 'Isian 5: satu nama', body:
         p('Tulis satu orang, tanpa nama tim. Orang ini memegang nasib tiketnya: memastikan taksirannya diperiksa, mengabarkan perubahan, dan berteriak kalau tanggal mulainya hampir lewat. Ia boleh menyerahkan pengerjaannya kepada orang lain.',
           'Minta persetujuannya sebelum menulis. Nama yang ditempelkan diam-diam hanya akan menghasilkan orang yang terkejut di pekan terakhir.') +
         quote(b('[Batas 1 Okt] Pindah ke pembayaran versi baru, atau karcis tidak bisa dibayar'),
-          'Tenggat: 1 Oktober, 00.00 waktu penyedia', 'Sumber: [tautan] dan tangkapan layar', 'Akibat: pembayaran di aplikasi gagal, penonton harus ke loket', 'Paling lambat mulai: Senin, 30 Agustus (taksiran awal, periksa 13 Agustus)', 'Pemegang: [nama]') },
+          'Tenggat: 1 Oktober, 00.00 waktu penyedia', 'Sumber: [tautan] dan tangkapan layar', 'Akibat: pembayaran di aplikasi gagal, penonton harus ke loket', 'Paling lambat mulai: Senin, 30 Agustus (taksiran awal, periksa 13 Agustus)', 'Pemegang: [nama]') +
+        p('Bandingkan dengan versi tiga kata di awal. Penerima tiket ini tahu harus berbuat apa tanpa bertanya. Pengelola bioskop bisa ikut membacanya dan menyiapkan loket tambahan sebagai rencana cadangan. Kalau pemegangnya sakit pada pertengahan September, penggantinya tidak perlu mencari surat lama untuk memahami apa yang dipertaruhkan.') },
       { id: 'periksa', title: 'Periksa sebelum menekan simpan', body:
         checks('Tiketmu siap kalau',
           'Judulnya memuat tanggal dan akibat.',
@@ -213,7 +224,8 @@ export const points: Point[] = [
     sections: [
       { id: 'kumpul', title: 'Kumpulkan dulu kalimatnya', body:
         p('Selama sehari dua hari, dengarkan percakapan tim seperti pemulung kata. Catat setiap kalimat yang menggeser pekerjaan tanpa menyebut tanggal. Jangan mengoreksi siapa pun, cukup catat.',
-          'Kalau ingin lebih cepat, cari di riwayat obrolan: “nanti”, “habis ini”, “kapan-kapan”, “longgar”. Perhatikan juga tulisanmu sendiri. Kebanyakan orang menemukan bahwa mereka punya satu kalimat favorit yang diulang hampir tanpa sadar.') },
+          'Kalau ingin lebih cepat, cari di riwayat obrolan: “nanti”, “habis ini”, “kapan-kapan”, “longgar”. Perhatikan juga tulisanmu sendiri. Kebanyakan orang menemukan bahwa mereka punya satu kalimat favorit yang diulang hampir tanpa sadar.') +
+        p('Satu hal yang perlu dijaga: jangan jadikan daftar ini bahan ejekan. Begitu orang merasa kalimatnya dikumpulkan untuk ditertawakan, mereka akan berhenti bicara jujur di rapat. Kalau mau dibagikan, bagikan kalimatmu sendiri lebih dulu.') },
       { id: 'arti', title: 'Apa yang disembunyikan tiap kalimat', body:
         p('Kalimat penunda jarang berisi kebohongan. Ia menutupi sesuatu yang lebih sulit diucapkan. Cocokkan temuanmu:') +
         table(['Kalimat', 'Yang mungkin ingin dikatakan'],
@@ -222,7 +234,8 @@ export const points: Point[] = [
           ['“Bulan depan agak longgar.”', 'Aku berharap keadaannya berubah sendiri.'],
           ['“Nanti sekalian.”', 'Pekerjaan ini membosankan kalau dikerjakan sendirian.'],
           ['“Tunggu kabar dari sana.”', 'Aku tidak yakin ini tugasku.']) +
-        p('Kolom kanan lebih tidak nyaman dan jauh lebih berguna. “Aku belum membaca isinya” bisa diselesaikan dalam satu jam. “Aku tidak yakin ini tugasku” bisa diselesaikan dengan satu pertanyaan. Selama yang terucap hanya kolom kiri, tidak ada yang bisa membantu.') },
+        p('Kolom kanan lebih tidak nyaman dan jauh lebih berguna. “Aku belum membaca isinya” bisa diselesaikan dalam satu jam. “Aku tidak yakin ini tugasku” bisa diselesaikan dengan satu pertanyaan. Selama yang terucap hanya kolom kiri, tidak ada yang bisa membantu.') +
+        p('Coba tebak dulu sebelum bertanya kepada orangnya, lalu tanyakan dengan nada ingin membantu: “Bagian mana yang bikin ini susah dimulai?” Pertanyaan itu memberi ruang untuk jawaban dari kolom kanan. “Kenapa belum dikerjakan?” hampir selalu menghasilkan kalimat penunda berikutnya.') },
       { id: 'jejak', title: 'Telusuri satu yang pernah berakhir buruk', body:
         p('Pilih satu pekerjaan yang ujungnya lembur, permintaan maaf, atau keduanya. Lalu jawab beberapa pertanyaan ini di kertas:') +
         ol('Siapa yang pertama kali mengucapkan kalimat penundanya, dan siapa yang mengangguk?',
