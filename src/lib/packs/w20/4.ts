@@ -32,6 +32,10 @@ export const points: Point[] = [
       { id: 'menit', title: 'Berapa lama menulisnya', body:
         p('Menulis tiga kalimat seperti ini bisa selesai dalam beberapa menit. Yang lama adalah masa sebelum menulis, ketika semua orang mengira bahannya belum ada. Coba periksa gangguan terakhirmu: kapan fakta terakhir yang dipakai di kabar pertama sebenarnya diketahui? Selisih antara jam itu dan jam kabar terkirim adalah waktu yang bisa kamu hemat.',
           'Kalau selisihnya besar, penyebabnya jarang pada kemampuan menulis. Lebih sering karena tidak ada yang merasa bertugas menulis, atau tidak ada yang berani menekan kirim.') },
+      { id: 'pertama', title: 'Kenapa kabar pertama paling menentukan', body:
+        p('Kabar kedua dan seterusnya dibaca oleh orang yang sudah tahu ada yang mengurus. Kabar pertama dibaca oleh orang yang belum tahu apa-apa, sering kali sambil berdiri, dengan satu tangan, dan dengan klakson di belakangnya. Ia tidak punya waktu untuk mencari bagian yang penting.',
+          'Karena itu urutannya juga berarti. Kalimat keadaan membuat ia yakin bahwa pesan ini tentang dirinya. Kalimat tindakan menggerakkannya. Kalimat waktu membolehkannya berhenti memantau. Kalau kalimat waktu dipasang di depan, ia akan bertanya-tanya jam itu untuk apa. Kalau kalimat tindakan ditaruh setelah paragraf panjang, mungkin ia sudah telanjur membayar lagi.',
+          'Kamu bisa mengujinya dengan membacakan teksnya kepada seseorang tanpa memperlihatkan layar. Setelah selesai, minta ia mengulang apa yang harus dilakukan. Bila ia bisa menjawab tanpa meminta dibacakan ulang, kabarnya siap.') },
       { id: 'batas', title: 'Batas tiga kalimat', body:
         p('Angka tiga hanya pegangan. Kalau ada dua kelompok yang harus melakukan hal berbeda, tulis dua kabar terpisah daripada satu kabar yang bercabang. Kalau keselamatan terlibat, peringatannya didahulukan dan orang yang berwenang ikut memeriksa.',
           'Kabar pertama juga menciptakan utang. Kalimat ketiganya menyebut jam, dan jam itu akan datang. Jangan mengirimnya kalau tidak ada yang mau memegang tugas pukul 17.15.',
@@ -74,6 +78,10 @@ export const points: Point[] = [
       { id: 'jauh', title: 'Kalau ia tidak satu ruangan', body:
         p('Meletakkan laptop di atas papan ketik orang tentu tidak bisa dilakukan dari jauh. Versi jarak jauhnya: kirim draf dalam satu pesan utuh, tulis bahwa kamu hanya memerlukan jawaban atas “mana yang salah?”, lalu telepon sebentar untuk memberi tahu bahwa pesannya menunggu.',
           'Jangan memecah draf menjadi beberapa pesan pendek. Orang yang sibuk mungkin hanya membaca potongan terakhir dan menyetujui sesuatu yang belum ia lihat seluruhnya.') },
+      { id: 'alasan', title: 'Kalau jawabannya “jangan dulu” lagi', body:
+        p('Kadang ia sudah membaca, tidak menemukan yang salah, dan tetap berkata jangan dulu. Tanyakan apa yang akan ia ketahui nanti dan belum ia ketahui sekarang. Mungkin jawabannya masuk akal: lima menit lagi hasil uji cetak ulang keluar, dan itu akan mengubah kalimat kedua. Baik, tunggu lima menit.',
+          'Kalau ia tidak bisa menyebutkannya, tawarkan pembagian yang ringan. Kalimat pertama dikirim sekarang, sisanya menyusul. Cabang jadi tahu bahwa masalahnya sudah diketahui, dan ia tetap memegang bagian yang membuatnya ragu.',
+          'Kamu juga boleh bertanya siapa yang bisa memutuskan kalau ia terlalu sibuk. Memindahkan keputusan kepada orang yang punya waktu sering menjadi kelegaan bagi kalian berdua. Programmer yang sedang mengejar penyebab jarang ingin menjadi penjaga gerbang untuk kata-kata.') },
       { id: 'hati', title: 'Yang perlu dijaga', body:
         p('Cara ini tidak boleh berubah menjadi paksaan. Kalau ia berkata satu kalimat salah, hapus, walau kalimat itu favoritmu. Kalau ia meminta satu menit untuk memeriksa data, beri satu menit, karena pertanyaanmu memang mengundang pemeriksaan.',
           'Pilih juga waktunya. Jangan menutup layar orang yang sedang mengetik perintah ke sistem yang dipakai pembeli. Lihat dulu tangannya. Tunggu sampai ia berhenti mengetik, dan baru sodorkan.',
@@ -110,6 +118,10 @@ export const points: Point[] = [
           ['Tim layanan', 4, 'Punya kalimat yang seragam.'],
           ['Tim yang memperbaiki', 3, 'Lebih jarang disela, lebih berani teliti.'],
           ['Kerusakannya sendiri', 0, 'Tidak berubah sama sekali.']) },
+      { id: 'isi', title: 'Pendek boleh, kosong jangan', body:
+        p('Kabar tidak harus panjang untuk mengubah penantian, tetapi ia harus mengangkat setidaknya satu tebakan. “Kami menyadari adanya kendala” hanya menjawab tebakan pertama, dan itu pun setengah, karena pemain belum tahu apakah kendalanya sama dengan yang ia alami.',
+          'Coba hitung dengan cara ini. Ambil kabarmu, lalu cocokkan dengan tiga baris di tabel tadi. Kalimat yang tidak mengangkat satu baris pun boleh dibuang. Kalau hasilnya hanya dua kalimat, berarti dua kalimat memang cukup.',
+          'Panjang justru bisa menambah beban. Orang yang cemas akan membaca pengumuman panjang sambil mencari satu kepastian yang ia perlukan, dan setiap paragraf yang tidak memuatnya menambah kecurigaan bahwa ada sesuatu yang disembunyikan.') },
       { id: 'lain', title: 'Di luar aplikasi pun berlaku', body:
         p('Tukang yang memperbaiki atap rumahmu berkata, “Hari ini baru membongkar, jadi nanti malam masih bocor. Pindahkan kasur ke kamar depan, besok sore saya tutup.” Atapmu belum lebih baik. Malammu sudah.',
           'Guru yang belum selesai memeriksa ujian bisa menulis, “Baru setengah yang terkoreksi. Nilai kubagikan Kamis, dan tidak ada yang perlu remedial sebelum itu.” Murid tetap belum tahu nilainya, tetapi mereka bisa berhenti mengira-ngira apakah harus belajar malam ini.') },
@@ -121,10 +133,10 @@ export const points: Point[] = [
   },
   {
     no: 22, kind: 'Mitos', slug: 'w20-22-mohon-maaf-atas-ketidaknyamanan',
-    title: 'Mitos: “Mohon Maaf atas Ketidaknyamanannya” Sudah Cukup',
-    excerpt: 'Kalimat itu sopan, aman, dan hampir tidak berisi apa-apa. Kenapa permintaan maaf perlu diletakkan setelah informasi, dan cara membuatnya terdengar sungguhan.',
+    title: 'Mitos: Permintaan Maaf yang Sopan Sudah Cukup Jadi Kabar',
+    excerpt: '“Mohon maaf atas ketidaknyamanannya” sopan tetapi kosong. Kenapa permintaan maaf perlu diletakkan setelah informasi, dan cara membuatnya terdengar sungguhan.',
     tags: ['Menulis', 'Empati'],
-    lead: 'Kamu pasti pernah menerimanya. Mungkin kamu bahkan bisa mengucapkannya tanpa melihat teks. Justru karena itu, kalimatnya sudah tidak lagi terdengar.',
+    lead: '“Mohon maaf atas ketidaknyamanannya.” Kamu pasti pernah menerimanya. Mungkin kamu bahkan bisa mengucapkannya tanpa melihat teks. Justru karena itu, kalimatnya sudah tidak lagi terdengar.',
     sections: [
       { id: 'nyaman', title: 'Kenapa kalimat ini begitu disukai', body:
         p('Tidak ada yang akan menegurmu karena menulis “mohon maaf atas ketidaknyamanannya”. Kalimatnya sopan, bisa dipakai untuk semua kejadian, dan tidak menjanjikan apa pun. Bagi orang yang takut salah bicara, ia adalah tempat berlindung yang sempurna.',
@@ -135,7 +147,7 @@ export const points: Point[] = [
         p('Ia membaca tiga kalimat dan tidak membawa pulang apa pun. Kendala apa? Apakah tiketnya masih sah? Apakah ia harus tetap berdiri di sini? Permintaan maaf itu ditujukan kepadanya, tetapi tidak menjawab satu pun kecemasannya.',
           'Kata “ketidaknyamanan” malah menambah jarak. Bagi orang yang membeli tiket berbulan-bulan lalu dan mendengar lagu pertama dari luar pagar, kejadiannya jauh lebih besar daripada rasa tidak nyaman. Terima kasih atas kesabaran yang belum ia berikan juga terdengar seperti perintah.') },
       { id: 'biaya', title: 'Yang hilang bersama kalimat kosong', body:
-        p('Kerugiannya bukan sekadar soal rasa. Karena sudah ada pengumuman, tim merasa kewajibannya selesai. Halaman bantuan tampak terisi, sehingga tidak ada yang sadar bahwa informasi terpentingnya belum ditulis. Pengumuman kosong bisa lebih berbahaya daripada halaman kosong, sebab ia menghentikan orang mencari.',
+        p('Kerugiannya lebih dari soal rasa. Karena sudah ada pengumuman, tim merasa kewajibannya selesai. Halaman bantuan tampak terisi, sehingga tidak ada yang sadar bahwa informasi terpentingnya belum ditulis. Pengumuman kosong bisa lebih berbahaya daripada halaman kosong, sebab ia menghentikan orang mencari.',
           'Kerugian berikutnya baru terasa lain kali. Permintaan maaf yang dipakai untuk semua hal kehilangan bobotnya. Saat kamu benar-benar perlu meminta maaf atas kesalahan yang serius, kata-katanya sudah aus.') },
       { id: 'susun', title: 'Letakkan maaf setelah tiga hal', body:
         p('Kamu tidak perlu membuang permintaan maaf. Pindahkan saja. Informasi lebih dulu, karena itulah yang sedang dicari. Setelah kebutuhannya terjawab, orang punya ruang untuk mendengar bahwa kamu menyesal.') +
@@ -150,6 +162,9 @@ export const points: Point[] = [
           'Hindari “apabila ada yang merasa dirugikan”. Kata “apabila” meragukan pengalaman mereka.',
           'Jangan menyelipkan pembelaan. “Maaf, tetapi ini di luar kendali kami” akan terbaca mulai dari kata “tetapi”.',
           'Kalau ada hal yang bisa diganti, sebutkan caranya. Untuk yang belum diputuskan, katakan kapan keputusannya keluar.') },
+      { id: 'ganti', title: 'Membersihkan templat lama', body:
+        p('Kalimat semacam ini sering hidup di tempat yang tidak diperiksa siapa pun: balasan otomatis, halaman galat, atau dokumen templat yang dibuat bertahun-tahun lalu. Cari kata “ketidaknyamanan” di semua tempat itu, lalu lihat apa yang ada di sekitarnya.',
+          'Untuk setiap temuan, tambahkan satu informasi yang berguna. Halaman galat bisa menyebut bahwa isian orang belum hilang. Balasan otomatis bisa menyebut kapan manusia akan membacanya. Kalau tidak ada informasi yang bisa ditambahkan, pertimbangkan apakah pesan itu perlu dikirim sama sekali.') },
       { id: 'benar', title: 'Kapan maaf boleh berdiri paling depan', body:
         p('Mitos ini punya sisi benar. Permintaan maaf memang penting, dan ada saat ia harus datang paling awal. Kalau kamu membalas satu orang yang kehilangan sesuatu karena kesalahanmu, membuka dengan “ini salah kami” lebih pantas daripada langsung menyodorkan prosedur. Dalam percakapan langsung, kamu bisa membaca wajah dan menyesuaikan urutannya.',
           'Untuk layanan tertentu, permintaan maaf juga punya akibat hukum atau aturan yang mengikat. Kalau tempatmu seperti itu, tanyakan dulu kepada orang yang berwenang soal kata-katanya.',
@@ -193,6 +208,11 @@ export const points: Point[] = [
           'Ada orang yang akan mengirim kabar pada jam yang disebut.',
           'Teks di ketiga tempat sama persis.') +
         p('Butir pertama terdengar sepele, sampai kamu menerima pesan dari sebuah layanan yang berbunyi “sejak pukul [jam]”. Tidak ada yang lebih cepat mengubah kabar menjadi bahan tertawaan.') },
+      { id: 'kedua', title: 'Menyiapkan penyambungnya sekalian', body:
+        p('Templat pertama selalu berujung pada kabar kedua, jadi simpan pasangannya di dokumen yang sama. Ada dua bentuk yang paling sering dipakai.') +
+        ul(b('Belum selesai:') + ' “Pukul [jam] ini [apa yang gagal] masih belum bisa. [Yang bisa dilakukan] tetap berlaku. Yang sudah kami pastikan: [satu fakta]. Kabar berikutnya pukul [jam].”',
+          b('Sudah pulih:') + ' “Sejak pukul [jam], [melakukan apa] sudah bisa lagi. [Hal yang perlu diperiksa pengguna, atau tidak perlu melakukan apa-apa].”') +
+        p('Untuk laundry tadi, kabar penutupnya perlu menyebut pelanggan yang telanjur memesan lewat balasan pesan. Mereka harus tahu bahwa jemputannya sudah tercatat, supaya tidak memesan sekali lagi lewat aplikasi begitu jadwalnya tampil kembali.') },
       { id: 'ubah', title: 'Menyesuaikan tanpa merusak', body:
         p('Ganti sapaannya supaya cocok dengan cara timmu berbicara. “Kak”, “Bapak/Ibu”, atau tanpa sapaan sama sekali, semuanya boleh. Permintaan maaf bisa ditambahkan di akhir. Kalau pembacamu campuran beberapa bahasa, siapkan terjemahannya sekarang, jangan saat gangguan.',
           'Yang sebaiknya tidak diubah adalah urutannya. Orang yang panik sering hanya membaca dua baris pertama, jadi keadaan dan jalan keluarnya harus berada di sana.',
@@ -222,6 +242,11 @@ export const points: Point[] = [
           b('Kata mana yang hanya dimengerti rekanmu?') + ' Lingkari, lalu ganti.',
           b('Kalimat mana yang tidak berani kamu kirim sendirian?') + ' Tulis nama orang yang ingin kamu tanyai. Itulah jalur persetujuanmu yang sebenarnya, entah pernah disepakati atau belum.',
           b('Kalau kamu menerima pesan ini, apa pertanyaan pertamamu?') + ' Tambahkan jawabannya, atau buang kalimat yang menimbulkannya.') },
+      { id: 'baca', title: 'Apa yang terbaca dari jawabanmu', body:
+        p('Kalau kamu menulis penyebab lebih dulu, tidak apa-apa. Itu bagian yang paling lama kamu pikirkan, wajar ia keluar pertama. Biasakan saja menulisnya di baris lain, lalu mencoretnya sebelum mengirim.',
+          'Kalau kamu melingkari banyak kata, coba minta bantuan orang yang tidak pernah membuka kode. Mereka cepat menemukan kata yang kamu kira biasa. “Server”, “sinkronisasi”, dan “sesi” terdengar sehari-hari hanya di mejamu.',
+          'Kalau kamu tidak berani mengirimnya sendirian, periksa apa yang kamu takutkan. Takut faktanya keliru bisa diselesaikan dengan satu pertanyaan kepada orang yang tepat. Takut dimarahi karena melangkahi memerlukan kesepakatan, dan tidak akan hilang dengan menulis lebih baik.',
+          'Dan kalau pertanyaan keempat tidak menghasilkan apa-apa, bacakan drafmu kepada orang di rumah. Mereka tidak punya alasan untuk berpura-pura mengerti.') },
       { id: 'banding', title: 'Bandingkan dengan yang terjadi', body:
         p('Sekarang ingat kabar yang benar-benar dikirim waktu itu, kalau ada. Letakkan berdampingan dengan tulisanmu.') +
         vs('Contoh: absensi Senin pagi', 'Yang dulu dikirim', 'Tiga kalimat versi latihan',
