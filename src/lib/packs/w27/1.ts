@@ -23,7 +23,8 @@ export const points: Point[] = [
         p('Sebuah proyek yang sudah dipakai orang menyimpan lebih banyak daripada berkas. Sebagian mudah dimasukkan ke folder. Sisanya tersebar di kepala pemegang lama, di percakapan, dan di kebiasaan orang yang memakainya.') +
         iceberg('Isi serah terima', 'Bagian atas pindah dengan satu tautan. Bagian bawah harus ditanyakan.', 'Folder, README, akses ke server',
           'Pengecualian yang dibuat karena satu orang atau satu kejadian', 'Kesepakatan lisan dengan pemilik usaha', 'Pekerjaan rutin yang masih dilakukan dengan tangan', 'Akun yang terdaftar atas nama pribadi', 'Hal yang membuat pemegang lama waswas') +
-        p('Pemegang lama jarang menyembunyikannya. Ia sudah begitu lama hidup dengan pengecualian itu sampai lupa bahwa itu pengecualian. Bagi dirinya, kamar 7 memang begitu. Ia tidak menyebutnya karena tidak terpikir ada yang perlu disebut.') },
+        p('Pemegang lama jarang menyembunyikannya. Ia sudah begitu lama hidup dengan pengecualian itu sampai lupa bahwa itu pengecualian. Bagi dirinya, kamar 7 memang begitu. Ia tidak menyebutnya karena tidak terpikir ada yang perlu disebut.') +
+        p('Karena itu pertanyaan “ada lagi yang perlu kutahu?” jarang menolong. Jawabannya jujur dan kosong: “kayaknya sudah semua.” Pertanyaan yang lebih tajam baru lahir setelah kamu menemukan keganjilan pertamamu, seperti baris kamar 7 tadi. Dengan benda nyata di tangan, ingatan orang jauh lebih mudah terpancing.') },
       { id: 'jawab', title: 'Yang bisa kamu katakan di telepon', body:
         p('Tekanan pertama datang dari keinginan terlihat sanggup. Ada dua jawaban yang terasa meyakinkan dan sama-sama berbahaya: “Oh, itu bug, saya perbaiki sekarang” dan “Memang begitu aturannya, Bu.” Keduanya tebakan yang diucapkan dengan nada pasti.',
           'Jawaban yang jujur justru cukup singkat:') +
@@ -59,14 +60,17 @@ export const points: Point[] = [
           ['Ingin cepat berguna', 4, 'Ini hari pertama, dan kemenangan kecil menggoda.'],
           ['Barisnya terlihat jelek', 3, 'Angka yang ditulis langsung mudah disangka sisa percobaan.'],
           ['Tahu sebab baris itu ada', 0, 'Satu-satunya alasan yang seharusnya menentukan.']) +
-        p('Perhatikan baris terakhir. Selama titiknya masih nol, keyakinanmu datang dari suasana.') },
+        p('Perhatikan baris terakhir. Selama titiknya masih nol, keyakinanmu datang dari suasana.') +
+        p('Rasa puas itu juga menular. Petugas yang mendengar “sudah ketemu, Bu” akan langsung menganggap urusannya selesai, dan mungkin sudah menyuruh orang duduk di loket 3. Sejak saat itu, kamu merasa harus menepati sesuatu yang belum kamu pahami. Jadi pilih kata dengan hati-hati: “sudah ketemu tempatnya, sedang kucari alasannya.”') },
       { id: 'tanda', title: 'Tanda bahwa baris itu disengaja', body:
         p('Sisa kode dan pengecualian yang disengaja sering tampak serupa, tetapi keduanya meninggalkan jejak berbeda. Beberapa petunjuk mengarah ke kesengajaan:') +
         ul('Syaratnya sangat khusus: satu nomor, satu nama, satu tanggal. Orang jarang mengetik angka 3 tanpa sebab.',
           'Barisnya hidup di jalur utama yang dilalui setiap hari, sehingga pasti ada yang pernah melihat akibatnya.',
           'Perubahannya dikirim sendirian, tanpa ikut perubahan lain. Itu ciri permintaan mendadak.',
           'Bagian lain dari sistem ikut menyesuaikan diri, misalnya layar tunggu yang hanya menyediakan tiga kolom loket.') +
-        p('Sebaliknya, fungsi yang tidak dipanggil dari mana pun atau blok yang dikomentari lebih mungkin benar-benar sisa. Itu pun tetap dugaan sampai kamu memeriksanya.') },
+        p('Sebaliknya, fungsi yang tidak dipanggil dari mana pun atau blok yang dikomentari lebih mungkin benar-benar sisa. Itu pun tetap dugaan sampai kamu memeriksanya.') +
+        p('Kamu juga bisa bertanya pada kalender. Kalau baris itu sudah berumur berbulan-bulan dan baru hari ini ada yang mengeluh, sesuatu di dunia nyata baru saja berubah. Mungkin petugas loket 3 baru dipindahkan ke sana pagi ini. Kodenya tetap sama, keadaannya yang bergeser, dan itu petunjuk tentang alasan lamanya.',
+          'Perbedaan ini mengarahkan pertanyaanmu. Untuk keanehan yang baru dikeluhkan, tanyakan “apa yang berubah belakangan ini?” sebelum “siapa yang menulis ini?”. Orang di meja pendaftaran biasanya bisa menjawab yang pertama tanpa membuka catatan apa pun.') },
       { id: 'sepuluh', title: 'Sepuluh menit pertama', body:
         story('Dari kaget ke pertanyaan yang jelas', 'Pembagian menit ini contoh. Tidak ada langkah yang mengubah kode.',
           { at: 'Menit 0–2', title: 'Balas petugasnya', text: 'Sebutkan bahwa penyebabnya sudah ditemukan dan alasannya sedang dicari.' },
@@ -99,7 +103,8 @@ export const points: Point[] = [
         anatomy('Satu baris di aplikasi perpustakaan', 'Baris ini terlihat lengkap. Tiap potongannya menyimpan pertanyaan.',
           ['Maksimal pinjam', 'Kenapa dibatasi? Koleksi terbatas, atau buku sering tidak kembali?'],
           ['3 buku', 'Kenapa tiga? Pernah dicoba lima, atau menyalin aturan kartu lama?'],
-          ['kecuali guru', 'Siapa yang meminta, dan berapa batas untuk guru?'])  },
+          ['kecuali guru', 'Siapa yang meminta, dan berapa batas untuk guru?']) +
+        p('Ambil contoh batas tiga buku itu. Mungkin dulu batasnya lima, lalu rak cerita anak kosong setiap libur sekolah. Mungkin ada yang mengusulkan masa pinjam lebih pendek, dan usul itu ditolak karena banyak anggota tinggal jauh. Kamu yang baru datang bisa mengusulkan hal yang sama besok, tanpa tahu bahwa perdebatannya pernah selesai. Tim mengulang rapat lama karena hasilnya tersimpan, sedangkan perdebatannya tidak.') },
       { id: 'tingkat', title: 'Lapisan pemahaman', body:
         p('Pengetahuan tentang sebuah sistem bertumpuk. Lapisan paling atas mudah dicapai pada hari pertama, dan karena itu sering disangka seluruhnya.') +
         stack('Empat lapisan pemahaman', 'Dari yang tercepat didapat sampai yang paling lama.',
@@ -110,7 +115,8 @@ export const points: Point[] = [
         p('Folder proyek mengantarmu sampai lapisan pertama, dan dengan membaca tekun sampai lapisan kedua. Dua lapisan sisanya memerlukan orang, atau catatan yang pernah dibuat orang.') },
       { id: 'akibat', title: 'Apa yang terjadi tanpa lapisan terakhir', body:
         p('Proyek yang kehilangan alasannya jarang langsung rusak. Ia mengeras. Pemegang baru tidak tahu apa yang aman dihapus, maka ia menambahkan syarat baru di samping syarat lama. Pemegang berikutnya melihat dua syarat yang saling bertentangan dan menambahkan yang ketiga.',
-          'Di perpustakaan tadi, aturan “kecuali guru” bisa hidup bertahun-tahun setelah kartu guru dihapuskan. Tidak ada yang berani menyentuhnya. Orang berkata kodenya rumit, padahal sebagian besar kerumitannya adalah ' + b('keraguan yang menumpuk') + '.') },
+          'Di perpustakaan tadi, aturan “kecuali guru” bisa hidup bertahun-tahun setelah kartu guru dihapuskan. Tidak ada yang berani menyentuhnya. Orang berkata kodenya rumit, padahal sebagian besar kerumitannya adalah ' + b('keraguan yang menumpuk') + '.') +
+        p('Tandanya bisa kamu dengar dalam percakapan sehari-hari. “Jangan disentuh, nanti rusak” adalah kalimat orang yang kehilangan alasan. “Jangan disentuh sebelum tanggal lima, karena laporan bulanan membacanya” adalah kalimat orang yang masih memilikinya. Kalimat kedua memberi batas, sehingga orang lain tahu kapan ia boleh bergerak.') },
       { id: 'luar', title: 'Berlaku juga di luar kode', body:
         p('Pergantian ketua RT memberi gambaran yang serupa. Buku kas dan daftar warga diserahkan dalam map yang rapi. Tiga bulan kemudian ada yang bertanya kenapa satu rumah tidak pernah ditarik iuran kebersihan. Mungkin rumah itu meminjamkan lahannya untuk tempat sampah. Mungkin juga tidak ada yang pernah menagih.',
           'Buku kasnya benar. Isinya hanya tidak membedakan kesepakatan dari kelalaian. Ketua baru yang langsung menagih bisa merusak hubungan baik, dan yang membiarkannya bisa meneruskan ketidakadilan. Keduanya baru bisa bertindak dengan tenang setelah tahu ceritanya.') },
@@ -145,7 +151,8 @@ export const points: Point[] = [
         p('Kolom kiri menjawab pertanyaan tentang laptopmu. Kolom kanan menjawab pertanyaan tentang sistemnya. Penumpang yang kursinya terjual dua kali hanya peduli pada kolom kanan.') },
       { id: 'harga', title: 'Ongkos dari kata “beres”', body:
         p('Begitu serah terima dinyatakan selesai, perilaku semua orang berubah. Pemegang lama merasa bebas, dan menghubunginya mulai terasa seperti meminta tolong. Atasan menghitungmu sebagai orang yang siap menerima fitur baru. Pengguna mengira keluhannya akan ditangani secepat biasanya.',
-          'Lalu suatu sore admin travel menulis: “Penumpang jurusan pagi tidak dapat pesan konfirmasi.” Kamu membuka proyeknya dan menemukan empat tempat yang mungkin mengirim pesan. Kamu tidak tahu yang mana yang dipakai. Menebak satu per satu memakan malam itu, sedangkan minggu lalu pertanyaan yang sama bisa dijawab dalam satu kalimat oleh orang yang masih duduk di sebelahmu.') },
+          'Lalu suatu sore admin travel menulis: “Penumpang jurusan pagi tidak dapat pesan konfirmasi.” Kamu membuka proyeknya dan menemukan empat tempat yang mungkin mengirim pesan. Kamu tidak tahu yang mana yang dipakai. Menebak satu per satu memakan malam itu, sedangkan minggu lalu pertanyaan yang sama bisa dijawab dalam satu kalimat oleh orang yang masih duduk di sebelahmu.') +
+        p('Yang membuatnya lebih mahal, kerugian itu tidak tercatat sebagai akibat serah terima. Di laporan, malam yang habis tadi akan tertulis sebagai “perbaikan konfirmasi pemesanan”. Tidak ada yang menghubungkannya dengan tangkapan layar yang dirayakan sebulan sebelumnya, jadi serah terima berikutnya akan berjalan dengan cara yang sama.') },
       { id: 'ganti', title: 'Ujian yang lebih jujur', body:
         p('Ganti pertanyaan “sudah jalan?” dengan ' + b('“bisakah kamu menjawab satu keluhan pengguna tanpa menebak?”') + ' Cara mengujinya murah. Ambil satu keluhan lama dari kotak masuk, yang jawabannya sudah diketahui, lalu telusuri sendiri selagi pemegang lama masih bisa dihubungi.') +
         table(['Yang terjadi', 'Artinya', 'Langkahmu'],
@@ -153,7 +160,9 @@ export const points: Point[] = [
           ['Kamu menemukannya setelah berputar-putar', 'Petanya setengah jadi', 'Tanyakan jalan pintas pemegang lama'],
           ['Kamu tidak tahu mulai dari mana', 'Yang pindah baru berkasnya', 'Tunda kata “beres”, minta satu sesi lagi'],
           ['Jawabannya tidak ada di kode', 'Ada pekerjaan tangan atau kesepakatan', 'Catat sebagai temuan paling berharga']) +
-        p('Tiga keluhan dengan jenis berbeda biasanya cukup untuk memperlihatkan bagian yang kosong. Pilih satu tentang uang, satu tentang pesan yang tidak sampai, dan satu tentang data yang terlihat salah.') },
+        p('Tiga keluhan dengan jenis berbeda biasanya cukup untuk memperlihatkan bagian yang kosong. Pilih satu tentang uang, satu tentang pesan yang tidak sampai, dan satu tentang data yang terlihat salah.') +
+        p('Pilih keluhan yang pernah selesai, jangan yang masih terbuka. Dengan begitu kamu punya kunci jawaban, dan pemegang lama bisa berkata, “Betul, tetapi biasanya aku mulai dari log pengiriman.” Satu kalimat seperti itu sering lebih berguna daripada satu halaman panduan, sebab ia memindahkan cara berpikir, lengkap dengan jalan pintasnya.',
+          'Lakukan sambil bersuara. Ucapkan apa yang kamu cari dan kenapa kamu membuka berkas tertentu. Pemegang lama akan menyela tepat pada saat dugaanmu berbelok ke arah yang keliru, dan selaan itulah pengetahuan yang tadinya tidak akan pernah ia sebut.') },
       { id: 'benar', title: 'Kapan mitos ini ada benarnya', body:
         p('Menjalankan aplikasi tetap langkah pertama yang tidak bisa dilewati. Kalau itu saja belum berhasil, membicarakan alasan-alasan lama hanya akan menguap. Jadi rayakan tangkapan layarmu, dengan nama yang tepat: pemasangan selesai.',
           'Ada juga proyek yang memang nyaris selesai pada titik itu. Halaman promosi yang akan ditutup setelah musim liburan, misalnya, atau alat internal yang kamu ikut tulis sejak awal. Di sana tidak ada banyak hal tersembunyi untuk dipindahkan.',
@@ -169,7 +178,8 @@ export const points: Point[] = [
     sections: [
       { id: 'ide', title: 'Kenapa rasa heran perlu ditulis', body:
         p('Orang baru punya satu kelebihan yang cepat habis: ia belum terbiasa. Ia melihat tombol yang salah tempat, angka tanpa asal, dan folder bernama “baru2”. Orang lama sudah berhenti melihatnya.',
-          'Sayangnya, orang baru juga sungkan. Setiap kali berpikir “lho, kok begini?”, ia menyimpannya karena takut terdengar bodoh. Buku tanya memberi tempat bagi pikiran itu tanpa harus mengucapkannya saat itu juga. Kamu mengumpulkan dulu, memilih kemudian.') },
+          'Sayangnya, orang baru juga sungkan. Setiap kali berpikir “lho, kok begini?”, ia menyimpannya karena takut terdengar bodoh. Buku tanya memberi tempat bagi pikiran itu tanpa harus mengucapkannya saat itu juga. Kamu mengumpulkan dulu, memilih kemudian.') +
+        p('Ada manfaat lain yang baru terasa belakangan. Keheranan yang ditulis berkumpul menjadi pola. Kalau tujuh dari sebelas catatanmu berada di satu folder, kamu tahu bagian mana yang paling banyak menyimpan cerita, dan di sanalah kamu perlu paling berhati-hati saat mendapat tugas pertama.') },
       { id: 'format', title: 'Siapkan catatannya', body:
         p('Buka satu berkas kosong. Boleh di aplikasi catatan, boleh di kertas, asal satu tempat. Setiap keheranan mendapat satu baris dengan empat isian:') +
         table(['Isian', 'Contoh'],
@@ -185,7 +195,9 @@ export const points: Point[] = [
           { at: 'Hari 1', title: 'Sebelas keheranan', text: 'Pembulatan nilai, kelas bernama “X-Lama”, tombol cetak yang muncul dua kali, dan delapan lainnya.' },
           { at: 'Hari 2', title: 'Empat terjawab sendiri', text: 'Tombol cetak ternyata untuk dua ukuran kertas. Tiga lainnya jelas setelah membaca modul sebelah.', mood: 'up' },
           { at: 'Hari 3', title: 'Tiga pertanyaan baru', text: 'Semakin paham, semakin tajam: kenapa rapor dikunci hari Kamis, padahal rapat wali kelas hari Jumat?' },
-          { at: 'Sore ketiga', title: 'Penyaringan', text: 'Sepuluh yang tersisa dikelompokkan dan diurutkan menurut akibatnya.', tag: 'siap ditanyakan', mood: 'up' }) },
+          { at: 'Sore ketiga', title: 'Penyaringan', text: 'Sepuluh yang tersisa dikelompokkan dan diurutkan menurut akibatnya.', tag: 'siap ditanyakan', mood: 'up' }) +
+        p('Hari kedua dan ketiga sengaja diberi ruang. Banyak keheranan gugur sendiri begitu kamu melihat bagian lain dari sistemnya, dan kamu terhindar dari menanyakan hal yang jawabannya hanya berjarak satu berkas. Sebaliknya, pertanyaan yang bertahan sampai sore ketiga hampir pasti layak mengambil waktu orang lain.',
+          'Selama tiga hari itu kamu tetap bekerja seperti biasa. Buku tanya hanya menampung yang lewat, beberapa detik setiap kali. Kalau kamu mendapati dirimu duduk khusus untuk mencari keanehan, berhentilah. Yang dicari muncul sendiri saat kamu memakai sistemnya untuk tugas nyata.') },
       { id: 'tahan', title: 'Jangan perbaiki apa pun dulu', body:
         p('Ini bagian tersulit. Menemukan pembulatan yang ganjil membuatmu ingin membetulkannya saat itu juga. Tahan. Bisa jadi rapat guru pernah sepakat bahwa selisih setengah angka dari batas lulus diberi kelonggaran. Kalau kamu “merapikannya”, sejumlah siswa berubah status tanpa ada yang memutuskan.',
           'Menunda perbaikan tiga hari juga membuat catatanmu tetap jujur. Begitu kamu mulai memperbaiki, perhatianmu menyempit ke satu baris dan sepuluh keheranan lain lewat begitu saja.',
@@ -223,7 +235,8 @@ export const points: Point[] = [
         chat('Barangkali mirip ini', 'Kedua pihak merasa percakapannya selesai dengan baik.',
           { who: 'Pemegang lama', text: 'Semua ada di folder ya. Kalau bingung kabari aja.' },
           { who: 'Kamu', text: 'Oke, aman. Makasih!', me: true }) +
-        p('Kalau kamu menjawab “aman” sebelum membuka foldernya, catat itu. Artinya kesempatan bertanya kamu tutup sendiri, mungkin demi sopan santun. Kalau kamu sempat bertanya satu hal, ingat apa yang kamu tanyakan. Biasanya tentang cara memakai, jarang tentang sebabnya.') },
+        p('Kalau kamu menjawab “aman” sebelum membuka foldernya, catat itu. Artinya kesempatan bertanya kamu tutup sendiri, mungkin demi sopan santun. Kalau kamu sempat bertanya satu hal, ingat apa yang kamu tanyakan. Biasanya tentang cara memakai, jarang tentang sebabnya.') +
+        p('Perhatikan juga apa yang tidak dikatakan siapa pun. Apakah ada yang menyebut kapan bantuan masih boleh diminta? Tawaran “kabari aja” terdengar terbuka, tetapi tanpa batas waktu orang jadi ragu. Seminggu kemudian kamu mungkin berpikir sudah terlambat untuk bertanya, padahal pemegang lama masih menunggu kabar dan mengira semuanya baik.') },
       { id: 'seminggu', title: 'Apa yang baru kamu tahu seminggu kemudian?', body:
         p('Inilah inti tinjauannya. Cari satu fakta yang datang terlambat, lalu cocokkan jenisnya:') +
         table(['Yang terlambat kamu tahu', 'Yang waktu itu hilang'],
@@ -232,7 +245,9 @@ export const points: Point[] = [
           ['Ternyata tagihannya memakai kartu orang lain', 'Kepemilikan akun'],
           ['Ternyata cara ini dipilih karena yang lama pernah gagal', 'Sejarah kerusakan'],
           ['Ternyata ada orang yang menunggu hasilnya', 'Siapa yang bergantung']) +
-        p('Kalau jawabanmu jatuh di baris yang sama lebih dari sekali dalam hidupmu, kamu sudah menemukan pertanyaan pertama yang wajib diajukan lain kali.') },
+        p('Kalau jawabanmu jatuh di baris yang sama lebih dari sekali dalam hidupmu, kamu sudah menemukan pertanyaan pertama yang wajib diajukan lain kali.') +
+        p('Lalu tanyakan kelanjutannya: kalau fakta itu kamu ketahui sejak hari pertama, apa yang akan kamu lakukan berbeda? Kalau jawabannya “tidak ada”, serah terima singkat itu memang cukup. Kalau jawabannya “aku tidak akan menjanjikan tanggal itu” atau “aku akan menyiapkan akun baru”, kamu baru saja menaksir harga dari beberapa menit yang dihemat waktu itu.',
+          'Tuliskan harganya dalam bentuk yang nyata: satu malam lembur, satu pelanggan yang menunggu, satu permintaan maaf. Lain kali seseorang berkata “singkat aja ya”, kamu punya pembanding yang lebih baik daripada rasa sungkan.') },
       { id: 'siapa', title: 'Siapa yang akhirnya memberi tahu?', body:
         p('Bedakan sumbernya. Kalau pemegang lama yang memberi tahu, berarti jalur bertanya masih terbuka, hanya terlambat dipakai. Kalau pengguna yang memberi tahu lewat keluhan, orang luar telah menanggung sebagian biaya serah terimamu. Kalau kamu menemukannya sendiri saat sesuatu rusak, kamu yang menanggung semuanya, kemungkinan pada jam yang tidak menyenangkan.',
           'Ada juga jawaban yang lebih menarik: rekan yang duduk di sebelahmu sudah tahu sejak awal. Ia tidak mengatakan apa-apa karena mengira kamu sudah diberi tahu. Itu petunjuk bahwa pengetahuannya sebetulnya ada di ruangan. Tidak ada yang tahu bahwa kamu belum memilikinya.') },
@@ -243,7 +258,7 @@ export const points: Point[] = [
           'Apakah penggantimu pernah bertanya, dan bagaimana nadamu saat menjawab?') +
         p('Kalau jawabanmu agak tidak nyaman, itu wajar. Dari kursi orang yang pergi, sembilan menit terasa cukup karena semua hal penting ada di kepalamu. Dari kursi yang ditinggali, sembilan menit yang sama terasa seperti pintu yang ditutup pelan-pelan.',
           'Kebanyakan orang pernah berada di kedua kursi, dan memakai ukuran berbeda untuk masing-masing. Menyadari perbedaan itu sudah separuh perbaikan.') },
-      { id: 'langkah', title: 'Satu langkah minggu ini', body:
+      { id: 'langkah', title: 'Satu langkah kecil sekarang', body:
         p('Jangan berhenti pada kenangan. Pilih satu sesuai hasil tinjauanmu:') +
         ol('Kalau ada pekerjaan yang ' + b('kamu terima') + ' dan masih menyimpan lubang, kirim satu pertanyaan kepada pemegang lamanya. Terlambat setahun pun sering tetap dijawab.',
           'Kalau ada pekerjaan yang ' + b('kamu tinggalkan') + ', kirim satu fakta yang dulu lupa kamu sebut. Penggantimu mungkin sedang mencarinya.',
