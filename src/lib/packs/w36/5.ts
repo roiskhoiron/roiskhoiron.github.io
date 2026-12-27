@@ -93,7 +93,8 @@ export const points: Point[] = [
         p('Jawaban kedua itu hadiah. Kamu mendapat satu syarat baru yang selama ini tidak tertulis di mana pun.') },
       { id: 'lain-kali', title: 'Supaya lain kali mejanya lebih kecil', body:
         p('Contoh yang bermasalah layak disimpan sebagai tes. Buat gambar dari hasilnya, lalu bandingkan otomatis dengan gambar rujukan dengan toleransi kecil. Tambahkan nama terpanjang, nama kosong, dan huruf yang jarang dipakai ke data uji.',
-          'Pemeriksaan dengan mata tetap berguna untuk penggantian sebesar ini, tetapi tidak perlu dilakukan setiap hari. Untuk perubahan kecil, lihat beberapa contoh yang memang sulit. Rapi di puluhan label mudah tidak banyak membuktikan apa-apa. Tiga label tersulit sudah bercerita banyak.') },
+          'Pemeriksaan dengan mata tetap berguna untuk penggantian sebesar ini, tetapi tidak perlu dilakukan setiap hari. Untuk perubahan kecil, lihat beberapa contoh yang memang sulit. Rapi di puluhan label mudah tidak banyak membuktikan apa-apa. Tiga label tersulit sudah bercerita banyak.') +
+        p('Yang sulit itulah yang pantas mendapat tempat di meja lebih dulu.') },
     ],
   },
   {
@@ -191,7 +192,8 @@ Tengok   : setiap enam bulan`) +
         ul('Simpan salinan pertama sebagai satu perubahan tersendiri, sebelum kamu mengubah apa pun. Dengan begitu perbedaannya selalu bisa dilihat.',
           'Bawa juga tesnya kalau ada. Kamu akan membutuhkannya lebih daripada kodenya.',
           'Ikuti halaman aslinya. Laporan baru di sana tetap berlaku untuk salinanmu.',
-          'Buang bagian yang tidak kamu pakai. Kode yang tidak ada tidak perlu dirawat.') },
+          'Buang bagian yang tidak kamu pakai. Kode yang tidak ada tidak perlu dirawat.') +
+        p('Isi catatan itu saat ingatanmu masih segar, sebelum menutup pekerjaan hari itu.') },
       { id: 'benar', title: 'Kapan menyalin memang jawaban yang tepat', body:
         dots('Seberapa cocok untuk disalin', 'Gambaran untuk membandingkan, tanpa pengukuran.',
           ['Kecil dan bisa kamu jelaskan', 5, 'Kamu sudah siap menjadi perawatnya.'],

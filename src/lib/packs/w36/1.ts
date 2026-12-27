@@ -131,7 +131,8 @@ export const points: Point[] = [
       { id: 'tunggu', title: 'Kalau memutuskan menunggu', body:
         p('Menunggu adalah pilihan yang sah selama punya ujung. Tulis tanggal batasnya dan apa yang kamu lakukan sesudahnya.') +
         quote('“Menunggu rilis perbaikan sampai tanggal 20. Kalau belum ada, kita pakai jalan sementara dan mulai mencari pengganti.”') +
-        p('Kalimat seperti itu mengembalikan kendali kepadamu. Kamu tetap memberi ruang kepada perawatnya, sementara jadwal produkmu tidak lagi digantungkan pada kata “nanti” yang ditulis orang lain, entah kapan.') },
+        p('Kalimat seperti itu mengembalikan kendali kepadamu. Kamu tetap memberi ruang kepada perawatnya, sementara jadwal produkmu tidak lagi digantungkan pada kata “nanti” yang ditulis orang lain, entah kapan.') +
+        p('Taruh tanggal batas itu di kalender, karena batas yang hanya diingat biasanya ikut mundur bersama kesibukan.') },
     ],
   },
   {

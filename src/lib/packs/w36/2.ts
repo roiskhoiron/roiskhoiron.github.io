@@ -74,7 +74,8 @@ gambarKalender()`) +
         vs('Tiga jawaban untuk momen yang sama', 'Reaksi spontan', 'Yang lebih menolong',
           ['Simpan, pura-pura tidak lihat', 'Simpan, lalu catat ketiganya'],
           ['Hapus akalan lama supaya bersih', 'Biarkan sampai tahu alasannya'],
-          ['Ganti pustakanya hari ini', 'Usulkan waktu untuk menilainya']) },
+          ['Ganti pustakanya hari ini', 'Usulkan waktu untuk menilainya']) +
+        p('Kolom kanan memberi jarak antara menemukan dan bertindak, dan jarak itu cukup pendek untuk tidak dilupakan.') },
       { id: 'sepuluh', title: 'Sepuluh menit yang cukup', body:
         ol(`${b('Kirim dulu perbaikanmu (2 menit).')} Pengguna menunggu hasilnya. Catatan bisa menyusul tepat sesudahnya.`,
           `${b('Lengkapi komentarmu (2 menit).')} Sebut nama pustaka, versinya, gejalanya, dan kapan akalan ini boleh dihapus.`,
@@ -140,7 +141,8 @@ mulai = tambahMenit(mulai, 1)`) +
       { id: 'pakai', title: 'Memakai angkanya', body:
         p('Hitungan paling berguna ketika ada pekerjaan baru di sekitar pustaka itu. Saat menaksir, sebutkan angkanya bersama taksiranmu.') +
         quote('“Fitur ini dua hari. Pustaka kalender di bawahnya sudah punya empat akalan, dan fitur ini mungkin menambah yang kelima. Kalau mau sekalian kita nilai penggantinya, tambah satu hari.”') +
-        p('Orang yang mendengarnya mendapat pilihan yang konkret. Dan kalau jawabannya “nanti dulu”, kamu tetap punya catatan yang akan berbicara lagi di permintaan berikutnya, dengan angka yang mungkin sudah bertambah.') },
+        p('Orang yang mendengarnya mendapat pilihan yang konkret. Dan kalau jawabannya “nanti dulu”, kamu tetap punya catatan yang akan berbicara lagi di permintaan berikutnya, dengan angka yang mungkin sudah bertambah.') +
+        p('Kalau angkanya tidak pernah bertambah selama setahun, itu juga kabar yang layak disampaikan kepada tim.') },
     ],
   },
   {
@@ -165,7 +167,8 @@ mulai = tambahMenit(mulai, 1)`) +
       { id: 'mutakhir', title: 'Jebakan “sudah versi terbaru”', body:
         p(`Ada bentuk mitos ini yang lebih licin. Kamu menjalankan perintah pemeriksa versi, misalnya ${c('npm outdated')}, dan pustaka itu tidak muncul. Artinya kamu sudah memakai versi terbaru. Rasanya sangat sehat.`,
           'Padahal pustaka yang ditinggalkan akan selamanya terlihat mutakhir, karena tidak pernah ada versi baru yang membuatmu tertinggal. Alat itu membandingkan versimu dengan versi terakhir yang ada. Umur versi terakhir itu tidak ikut ditampilkan.',
-          `Pemeriksa kerentanan seperti ${c('npm audit')} juga punya batas serupa. Ia mencocokkan daftar pustakamu dengan basis data celah yang sudah diumumkan. Laporan yang masih berupa obrolan di halaman proyek belum tentu ada di sana.`) },
+          `Pemeriksa kerentanan seperti ${c('npm audit')} juga punya batas serupa. Ia mencocokkan daftar pustakamu dengan basis data celah yang sudah diumumkan. Laporan yang masih berupa obrolan di halaman proyek belum tentu ada di sana.`) +
+        p('Karena itu, bacalah hasil bersih dari keduanya sebagai “belum ada kabar buruk yang tercatat”.') },
       { id: 'harga', title: 'Harga memercayainya', body:
         p('Sebuah aplikasi tiket bioskop memakai pustaka pembuat kode QR. Setiap laptop baru memasangnya tanpa masalah, jadi pustaka itu tidak pernah masuk pembicaraan. Suatu hari versi baru lingkungan pemrogramannya mengubah cara menangani data biner, dan pustaka itu gagal saat dijalankan.',
           'Barulah tim mengetahui perawatnya sudah lama pergi. Kini mereka punya tiga pekerjaan mendadak sekaligus: menahan pembaruan, mencari pengganti, dan menjelaskan mengapa pembaruan keamanan bahasa pemrogramannya harus tertunda. Semuanya bisa dikerjakan tenang setahun sebelumnya.') +

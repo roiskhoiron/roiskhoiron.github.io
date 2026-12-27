@@ -112,7 +112,8 @@ export const points: Point[] = [
         ul(`${b('Tugasnya bisa ditulis dalam satu kalimat.')} Mengubah nama warna menjadi kode, menghitung angka pemeriksa pada nomor kartu, mengurutkan teks dengan aturan tertentu.`,
           `${b('Aturannya tidak berubah.')} Cara menghitung angka pemeriksa sama saja sejak dulu. Tampilan peramban, sistem ponsel, dan tarif pajak sebaliknya terus bergerak.`,
           `${b('Ia hampir tidak bergantung pada yang lain.')} Pustaka yang membawa dua puluh pustaka lain tidak bisa diam, karena isinya ikut menua.`) +
-        p('Bandingkan dengan pustaka peta untuk aplikasi pelacak bus sekolah. Penyedia petanya mengubah aturan, perambannya berganti versi, dan perangkatnya makin beragam. Pustaka seperti itu tidak akan pernah selesai. Kalau ia diam dua tahun, kemungkinan besar sudah ditinggalkan.') },
+        p('Bandingkan dengan pustaka peta untuk aplikasi pelacak bus sekolah. Penyedia petanya mengubah aturan, perambannya berganti versi, dan perangkatnya makin beragam. Pustaka seperti itu tidak akan pernah selesai. Kalau ia diam dua tahun, kemungkinan besar sudah ditinggalkan.') +
+        p('Kalau hanya dua syarat yang terpenuhi, anggap pustakanya belum selesai.') },
       { id: 'lain', title: 'Resep lama dan papan jadwal', body:
         p('Resep rendang di buku tulis nenek tidak diperbarui selama tiga puluh tahun. Tidak ada yang kurang. Bahannya sama, apinya sama, dan kalau kamu bingung dengan takarannya, masih ada bibi yang bisa ditelepon.',
           'Papan jadwal kereta yang tidak diperbarui selama tiga puluh hari sudah berbahaya. Dunia yang digambarkannya bergerak setiap pekan. Umurnya jauh lebih muda daripada resep tadi, dan kamu justru tidak boleh memercayainya.',
