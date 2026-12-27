@@ -155,7 +155,7 @@ export const points: Point[] = [
         p('Gantilah “butuh berapa orang?” dengan ' + b('“di mana tiket kita mengantre?”') + '. Jawabannya menentukan apa yang masuk akal dilakukan.') +
         quad('Banyak pekerjaan atau sempit jalannya?', 'Kotak yang disorot adalah tempat orang tambahan paling cepat terasa gunanya.',
           ['Tiket saling berebut tempat', 'Tiket bisa dikerjakan terpisah'], ['Pekerjaan menumpuk', 'Pekerjaan biasa saja'],
-          [['Rapikan dulu', 'Buka pintunya, baru tambah orang'], ['Tambah orang', 'Setiap orang punya bagiannya']], 1).replace('</figure>', '</figure>') +
+          [['Rapikan dulu', 'Buka pintunya, baru tambah orang'], ['Tambah orang', 'Setiap orang punya bagiannya'], ['Rapikan pelan-pelan', 'Sambil mengerjakan tiket biasa'], ['Biarkan', 'Tim sudah cukup']], 1) +
         p('Memeriksanya mudah. Ambil lima tiket yang sedang berjalan dan tulis berkas utama yang disentuh masing-masing. Kalau empat dari lima menyebut berkas yang sama, orang keenam akan berdiri di belakang mereka.') },
       { id: 'benar', title: 'Kapan menambah orang memang tepat', body:
         p('Mitos ini punya sisi yang benar, dan cukup luas:') +

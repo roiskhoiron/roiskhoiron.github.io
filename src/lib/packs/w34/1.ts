@@ -16,7 +16,7 @@ export const points: Point[] = [
           { at: 'Februari', title: 'Rapor berganti format', text: 'Perapian pindah ke April.', mood: 'down' },
           { at: 'April', title: 'Pendaftaran dimajukan', text: 'Perapian pindah ke Juni.', mood: 'down' },
           { at: 'Juni', title: 'Ujian akhir', text: 'Perapian pindah ke Agustus.', mood: 'down' },
-          { at: 'Agustus', title: 'Orang tua ingin melihat absensi', text: 'Dan fiturnya dibangun di atas kode yang paling ingin dirapikan.', tag: 'lingkarannya tertutup', mood: 'down' })) },
+          { at: 'Agustus', title: 'Orang tua ingin melihat absensi', text: 'Dan fiturnya dibangun di atas kode yang paling ingin dirapikan.', tag: 'lingkarannya tertutup', mood: 'down' }) },
       { id: 'janji', title: 'Yang disetujui baru niatnya', body:
         p('Anggukan di rapat awal tahun itu tulus. Hampir tidak ada orang yang menolak kalimat “kode kita perlu dirapikan”. Persetujuannya mudah karena pada saat itu belum ada yang harus dikorbankan.',
           'Harganya baru terasa ketika tanggalnya tiba. Pada hari itu, menjalankan rencana berarti mengatakan kepada wali kelas bahwa rapor terlambat. Pertanyaannya sudah berubah. Dulu orang ditanya “apakah ini baik?”, sekarang mereka ditanya “apakah ini lebih baik daripada rapor yang tepat waktu?”.',
