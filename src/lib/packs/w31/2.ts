@@ -12,7 +12,8 @@ export const points: Point[] = [
       { id: 'catatan', title: 'Bukti di buku catatan', body:
         p('Kamu mengurus sistem pemesanan tiket bus antarkota. Beberapa tahun lalu kamu menulis daftar terminal langsung di dalam kode, dengan niat memindahkannya ke halaman pengaturan. Sekarang ada terminal baru, dan daftar itu masih di tempat yang sama.',
           'Penjelasan pertama yang muncul biasanya, “Dulu aku lupa.” Penjelasan itu nyaman. Lupa bisa terjadi pada siapa saja, dan obatnya sederhana.',
-          'Lalu kamu membuka catatan kerja dari masa itu. Tugasnya ada. Minggu pertama tertulis “rapikan daftar terminal”. Minggu berikutnya tertulis lagi. Minggu ketiga diberi tanda seru. Kamu ingat betul, tiga kali berturut-turut, dan tetap tidak mengerjakannya.') },
+          'Lalu kamu membuka catatan kerja dari masa itu. Tugasnya ada. Minggu pertama tertulis “rapikan daftar terminal”. Minggu berikutnya tertulis lagi. Minggu ketiga diberi tanda seru. Kamu ingat betul, tiga kali berturut-turut, dan tetap tidak mengerjakannya.') +
+        p('Penemuan ini mengubah obatnya. Kalau masalahnya ingatan, kamu butuh pengingat yang lebih nyaring. Kalau pengingatnya sudah tiga kali berbunyi dan tetap tidak menolong, ada kekuatan lain yang sedang bekerja.') },
       { id: 'kalah', title: 'Lawan yang selalu punya wajah', body:
         p('Sekarang lihat tugas lain di halaman yang sama, yaitu yang akhirnya selesai.') +
         story('Tiga pertandingan yang tidak seimbang', 'Contoh dari satu buku catatan. Lihat siapa yang berdiri di belakang setiap pemenang.',
@@ -24,7 +25,8 @@ export const points: Point[] = [
           'Kamu juga tidak salah memilih. Kalau antrean penumpang mengular, merapikan daftar terminal memang harus menepi. Masalahnya, pilihan yang benar untuk satu minggu itu diulang terus sampai menjadi keputusan yang tidak pernah kamu ambil.') },
       { id: 'hilang', title: 'Menghilang tanpa keputusan', body:
         p('Minggu keempat layak dilihat lebih dekat. Tidak ada garis yang mencoret, tidak ada catatan “batal”. Tugas itu berhenti disalin, lalu lenyap.',
-          'Padahal ada dua keadaan yang sangat berbeda di sini. Tugas yang dibatalkan punya alasan, dan alasannya bisa diperiksa lagi nanti. Tugas yang menguap meninggalkan kesan bahwa semuanya beres. Kodenya masih menyimpan daftar lama, komentarnya masih berbunyi “nanti dipindah”, dan tidak ada orang yang merasa sedang berutang.') },
+          'Padahal ada dua keadaan yang sangat berbeda di sini. Tugas yang dibatalkan punya alasan, dan alasannya bisa diperiksa lagi nanti. Tugas yang menguap meninggalkan kesan bahwa semuanya beres. Kodenya masih menyimpan daftar lama, komentarnya masih berbunyi “nanti dipindah”, dan tidak ada orang yang merasa sedang berutang.') +
+        p('Akibatnya terasa ketika ada yang bertanya. “Kenapa terminal baru tidak bisa langsung dijual?” Kamu tidak bisa menunjukkan keputusan apa pun, karena memang tidak pernah ada. Yang bisa kamu tunjukkan hanya tiga halaman berisi niat baik.') },
       { id: 'kenapa', title: 'Kenapa minggu depan terasa lebih lapang', body:
         p('Hari ini terlihat penuh karena kamu tahu isinya. Minggu depan terlihat kosong karena gangguannya belum datang. Kamu membandingkan hari yang nyata dengan hari yang masih berupa bayangan, dan bayangan selalu menang.',
           'Coba periksa beberapa pekan ke belakang. Berapa pekan yang benar-benar berjalan tanpa permintaan mendadak? Kalau hampir tidak ada, pekan berikutnya kemungkinan besar serupa. Rencana yang bergantung pada pekan yang sepi adalah rencana untuk tidak mengerjakannya.') },
@@ -35,7 +37,8 @@ export const points: Point[] = [
           b('Tumpangkan.') + ' Kalau pekan ini kamu memang sedang membuka berkas terminal untuk urusan lain, kerjakan sebagian di sana.',
           b('Kecilkan.') + ' Memindahkan daftar ke satu berkas terpisah mungkin cuma sejam, dan halaman pengaturannya menyusul.') +
         quote('“Daftar terminal masih ditulis di kode. Selama begitu, membuka rute dari terminal baru butuh rilis dari kami. Kalau ada rencana terminal baru, tolong kabari sebulan sebelumnya supaya kami rapikan dulu.”') +
-        p('Pesan itu tidak meminta waktu pengerjaan. Ia hanya membuat akibatnya diketahui oleh orang yang memegang rencananya.') },
+        p('Pesan itu tidak meminta waktu pengerjaan. Ia hanya membuat akibatnya diketahui oleh orang yang memegang rencananya.') +
+        p('Dari empat cara itu, dua yang pertama mendatangkan alasan dari luar, dan dua yang terakhir menurunkan harganya. Kalau tugasmu besar sekaligus sunyi, kamu mungkin perlu satu dari masing-masing kelompok.') },
       { id: 'batas', title: 'Kalau tidak ada yang bisa menunggunya', body:
         p('Kadang kamu mencari dan memang tidak menemukan siapa pun yang akan dirugikan. Itu jawaban yang bagus. Coret tugasnya, tulis alasannya, dan berhenti menyalinnya. Daftar yang lebih pendek membuat sisanya lebih dipercaya.',
           'Jadi lain kali kamu hendak menulis “minggu depan”, berhentilah sebentar dan tanyakan: ' + b('apa yang akan berbeda minggu depan?') + ' Kalau tidak ada, kamu sedang menulis tugas yang akan kalah lagi.') },
@@ -51,13 +54,15 @@ export const points: Point[] = [
       { id: 'momen', title: 'Kenali momennya', body:
         p('Katakanlah kamu mengurus aplikasi kasir sebuah kantin sekolah. Kamu yakin dulu lupa memperbarui pustaka cetak struk yang sekarang mulai bermasalah. Untuk memastikan, kamu membuka daftar tugas dari masa itu.',
           'Ternyata tugasnya ada. Halaman pertama: “perbarui pustaka cetak”. Halaman kedua: kalimat yang sama. Halaman ketiga: ditambah tanda seru, seolah tanda baca bisa menggantikan waktu. Di halaman keempat ia tidak ada, dan tidak ada coretan yang menjelaskan ke mana perginya.',
-          'Ada rasa tidak enak yang khas di sini. Kamu kehilangan alasan “aku lupa”.') },
+          'Ada rasa tidak enak yang khas di sini. Kamu kehilangan alasan “aku lupa”.') +
+        p('Alasan itu ternyata cukup berjasa selama ini. Lupa membuatmu tidak perlu menjelaskan apa-apa. Tiga halaman tadi meminta penjelasan yang lebih jujur.') },
       { id: 'arti', title: 'Yang sebenarnya kamu temukan', body:
         p('Halaman-halaman itu rekaman pilihan yang tidak kamu sadari sebagai pilihan. Tiap awal pekan kamu menilai tugas itu penting, dan tiap akhir pekan kamu memilih yang lain. Setiap pilihan terasa sekali saja, sehingga tidak pernah tampak sebagai pola.') +
         fig('Jalan satu tugas dari halaman ke halaman', 'Tidak satu pun kotak di sini berbunyi “diputuskan”.',
           row(node('Ditulis', 'Terasa penting'), arr(), node('Tergeser', 'Ada yang lebih mendesak'), arr(), node('Disalin', 'Niatnya masih ada'), arr(), node('Tidak disalin', 'Lenyap diam-diam', true)),
           loop('Tiga langkah pertama bisa berputar berkali-kali.')) +
-        p('Tanda serunya juga bercerita. Orang menambah penekanan ketika sudah merasa tugas itu akan kalah lagi. Kalau kamu melihat dirimu menebalkan sebuah tugas tanpa mengubah hal lain, itu isyarat bahwa kamu sudah tahu hasilnya.') },
+        p('Tanda serunya juga bercerita. Orang menambah penekanan ketika sudah merasa tugas itu akan kalah lagi. Kalau kamu melihat dirimu menebalkan sebuah tugas tanpa mengubah hal lain, itu isyarat bahwa kamu sudah tahu hasilnya.') +
+        p('Yang juga terlihat dari sana: tidak ada orang lain yang muncul di ketiga halaman itu. Tidak ada nama yang bertanya, tidak ada tanggal yang dijanjikan. Seluruh pergulatannya terjadi antara kamu dan bukumu sendiri, sehingga ketika tugasnya lenyap pun tidak ada saksi.') },
       { id: 'tanda', title: 'Mengenalinya sebelum tahunan', body:
         p('Kamu beruntung kalau menemukan pola ini setelah sebulan. Beberapa tanda awal yang bisa dilihat di catatanmu yang sekarang:') +
         ul('Kalimatnya persis sama dengan pekan lalu, tanpa informasi baru.',
@@ -65,7 +70,8 @@ export const points: Point[] = [
           'Kamu tidak bisa menyebut siapa yang akan bertanya kalau tugas itu tidak selesai.',
           'Kata kerjanya kabur: rapikan, benahi, tinjau, perbarui.',
           'Kamu merasa sedikit bersalah setiap kali membacanya, lalu cepat-cepat pindah ke baris lain.') +
-        p('Tanda terakhir paling mudah dipakai. Rasa bersalah yang muncul berulang adalah penanda baris mana yang butuh keputusan.') },
+        p('Tanda terakhir paling mudah dipakai. Rasa bersalah yang muncul berulang adalah penanda baris mana yang butuh keputusan.') +
+        p('Kalau dua atau tiga tanda muncul pada satu baris, jangan tunggu halaman berikutnya. Perlakukan ia seolah sudah kalah tiga kali, karena kemungkinan besar arahnya memang ke sana.') },
       { id: 'sepuluh', title: 'Sepuluh menit sebelum menutup buku', body:
         ol(b('Catat berapa kali ia muncul.') + ' Tiga halaman berarti tiga kali kalah. Angka ini berguna saat kamu menjelaskannya ke orang lain.',
           b('Tulis lawannya.') + ' Di setiap halaman, tugas apa yang menang? Cukup satu dua kata.',
@@ -80,7 +86,8 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Akibatnya struk panjang terpotong. Petugas menulis ulang dengan tangan.', me: true },
           { who: 'Koordinator', text: 'Oh, itu sebabnya? Berapa lama kerjanya?' },
           { who: 'Kamu', text: 'Kira-kira dua hari. Kalau Rabu dan Kamis, laporan bulanan mundur ke Senin. Boleh?', me: true }) +
-        p('Pertanyaan di akhir penting. Ia menunjukkan apa yang harus menepi, sehingga orang yang berwenang bisa memilih dengan mata terbuka.') },
+        p('Pertanyaan di akhir penting. Ia menunjukkan apa yang harus menepi, sehingga orang yang berwenang bisa memilih dengan mata terbuka.') +
+        p('Kalau koordinatormu menjawab “nanti saja”, terima, lalu minta satu hal lagi: kapan pertanyaan ini boleh diajukan kembali. Dengan begitu penundaannya menjadi keputusan bersama yang punya tanggal.') },
       { id: 'maaf', title: 'Bersikap adil pada dirimu yang dulu', body:
         p('Jangan memakai temuan ini untuk memarahi diri. Lihat lagi daftar lawannya. Mungkin memang ada kasir yang tidak bisa menerima pembayaran, dan kamu benar mendahulukannya. Yang perlu diperbaiki adalah minggu keempat, ketika tugas itu pergi tanpa pamit.',
           'Maka satu kebiasaan kecil sudah cukup sebagai oleh-oleh: jangan biarkan tugas hilang di antara dua halaman. Kalau tidak kamu bawa, coret, dan tulis “batal karena…” di sebelahnya. Sepuluh detik, dan dirimu tahun depan tidak perlu menebak.') },
@@ -102,7 +109,8 @@ export const points: Point[] = [
           'Tugas sunyi tidak punya ketiganya. Tidak ada hari yang salah untuk mengerjakannya, maka tidak ada hari yang tepat. Hasilnya berupa sesuatu yang tidak terjadi, seperti gangguan yang batal muncul, dan hampir tidak ada orang yang mengucapkan terima kasih untuk itu.') +
         quad('Empat jenis tugas di mejamu', 'Kotak yang disorot adalah tempat pekerjaan penting menghilang.', ['Ada penunggu', 'Tanpa penunggu'], ['Penting', 'Kurang penting'],
           [['Selesai tepat waktu', 'Pembayaran yang gagal'], ['Terus mundur', 'Uji pemulihan data'], ['Selesai juga', 'Warna grafik untuk rapat'], ['Hilang sendiri', 'Ganti nama folder']], 1) +
-        p('Lihat kotak kiri bawah. Hal yang kurang penting pun bisa selesai lebih dulu, cukup karena ada yang menunggunya besok pagi.') },
+        p('Lihat kotak kiri bawah. Hal yang kurang penting pun bisa selesai lebih dulu, cukup karena ada yang menunggunya besok pagi.') +
+        p('Itu sebabnya nasihat “dahulukan yang penting” sering gagal di hari yang sibuk. Semua orang setuju tugas sunyi itu penting. Persetujuan itu tidak mengetuk pintu pada hari Kamis sore, sedangkan pelanggan yang kebingungan mengetuk.') },
       { id: 'carikan', title: 'Penunggu bisa dicarikan', body:
         p('Kabar baiknya, penunggu tidak harus datang sendiri. Kamu bisa mengundangnya, dan caranya tidak memerlukan jabatan apa pun. Cukup beri tahu satu orang tiga hal: apa akibatnya kalau tugas itu tidak dikerjakan, kapan kamu akan melapor, dan apa yang akan kamu tunjukkan.') +
         vs('Tugas yang sama, dengan penunggu', 'Sunyi', 'Ditunggu',
@@ -132,13 +140,15 @@ export const points: Point[] = [
     sections: [
       { id: 'terasa', title: 'Kenapa solusinya terasa tepat', body:
         p('Pengingat memang menolong untuk banyak hal. Minum obat, mengambil cucian, membayar iuran sebelum tanggal sepuluh. Semua itu gagal karena kamu tidak memikirkannya pada saat yang tepat, dan begitu diingatkan kamu langsung bisa bertindak.',
-          'Karena sering berhasil, kita memakainya untuk semua tugas yang tidak selesai. Dugaannya: tidak dikerjakan berarti tidak ingat. Memasangnya juga cepat dan memberi rasa sudah berbuat sesuatu. Sepuluh detik, dan hatimu lebih ringan.') },
+          'Karena sering berhasil, kita memakainya untuk semua tugas yang tidak selesai. Dugaannya: tidak dikerjakan berarti tidak ingat. Memasangnya juga cepat dan memberi rasa sudah berbuat sesuatu. Sepuluh detik, dan hatimu lebih ringan.') +
+        p('Ada bonus yang halus: memasang pengingat membuatmu tidak perlu mengaku apa pun. Kamu tidak berkata “aku memilih tidak mengerjakannya”. Kamu berkata “nanti diingatkan”, dan pilihan itu bergeser ke ponsel.') },
       { id: 'beda', title: 'Dua penyakit dengan gejala yang sama', body:
         p('Tugas yang belum selesai bisa berasal dari dua sebab. Kamu lupa, atau kamu ingat dan memilih yang lain. Dari luar terlihat serupa, tetapi obatnya berbeda.') +
         fig('Pengingat atau keputusan?', 'Satu pertanyaan memisahkan keduanya.',
           row(node('Tugas mundur lagi'), arr(), ask('Waktu itu kamu ingat?'), arr('tidak'), node('Pasang pengingat', 'Masalahnya memang lupa')),
           row(node('Kamu ingat', 'lalu memilih yang lain', true), arr(), ask('Siapa yang rugi kalau batal?'), arr(), node('Putuskan', 'Kerjakan, kecilkan, serahkan, atau hapus'))) +
-        p('Cara mengujinya mudah. Saat notifikasinya muncul, perhatikan reaksimu. Kalau kamu berkata “oh iya!”, itu lupa. Kalau kamu mengembuskan napas dan menekan Tunda, kamu tidak pernah lupa.') },
+        p('Cara mengujinya mudah. Saat notifikasinya muncul, perhatikan reaksimu. Kalau kamu berkata “oh iya!”, itu lupa. Kalau kamu mengembuskan napas dan menekan Tunda, kamu tidak pernah lupa.') +
+        p('Ada bentuk ketiga yang menyamar sebagai lupa. Kamu ingat, kamu mau, tetapi tidak tahu langkah pertamanya. Pengingat yang berbunyi “rapikan data” akan selalu bertemu kebingungan yang sama. Dalam keadaan itu, tulis langkah pertamanya: “buka daftar anggota, urutkan menurut nomor telepon, lihat yang kembar”.') },
       { id: 'biaya', title: 'Kerugian dari pengingat keempat', body:
         p('Satu pengingat yang diabaikan kelihatannya tidak merugikan. Setelah beberapa pekan, tagihannya mulai terlihat.') +
         receipt('Struk pengingat yang terus ditunda', 'Tidak ada angka di sini, karena bayarnya memakai hal lain.', 'tugasnya masih di tempat semula',
@@ -147,7 +157,8 @@ export const points: Point[] = [
           ['Pengingat penting ikut dilewati', 'jadwal rapat, minum obat'],
           ['Keputusan yang tidak diambil', 'makin lama makin canggung']) +
         p('Baris ketiga paling berbahaya. Kamu sedang melatih jempol untuk menyingkirkan notifikasi tanpa membaca. Lama-lama yang benar-benar mendesak pun ikut tersingkir oleh gerakan yang sama.',
-          'Baris terakhir juga nyata. Makin lama ditunda, makin sulit mengaku bahwa tugas itu sebetulnya tidak akan kamu kerjakan.') },
+          'Baris terakhir juga nyata. Makin lama ditunda, makin sulit mengaku bahwa tugas itu sebetulnya tidak akan kamu kerjakan.') +
+        p('Pada titik itu notifikasinya menjadi semacam basa-basi harian antara kamu dan ponselmu.') },
       { id: 'ganti', title: 'Pertanyaan pengganti', body:
         p('Lihat contoh merapikan data anggota sebuah pusat kebugaran. Kamu sudah menundanya tiga kali. Alih-alih menjadwalkan yang keempat, tanyakan: ' + b('siapa yang dirugikan kalau tugas ini batal selamanya?')) +
         table(['Jawabanmu', 'Yang sebaiknya dilakukan'],
@@ -155,14 +166,16 @@ export const points: Point[] = [
           ['Ada, tapi baru terasa saat cabang baru dibuka', 'Ikatkan pada rencana cabang, simpan di sana'],
           ['Aku sendiri, karena risih melihatnya', 'Kerjakan sebentar saat senggang, atau relakan'],
           ['Tidak ada', 'Coret dengan sadar dan tulis alasannya']) +
-        p('Baris terakhir sering terasa seperti menyerah. Padahal mencoret adalah keputusan kerja yang wajar. Tenagamu terbatas, dan setiap tugas yang kamu lepas dengan sadar memberi tempat bagi yang kamu pilih.') },
+        p('Baris terakhir sering terasa seperti menyerah. Padahal mencoret adalah keputusan kerja yang wajar. Tenagamu terbatas, dan setiap tugas yang kamu lepas dengan sadar memberi tempat bagi yang kamu pilih.') +
+        p('Kalau kamu tidak yakin dengan jawabannya, tanyakan langsung ke orang yang kamu duga terkena. Resepsionis mungkin berkata nama ganda itu merepotkannya setiap hari, atau malah berkata ia sudah punya cara sendiri dan tidak terganggu. Satu obrolan singkat menggantikan tebakan yang sudah kamu bawa berminggu-minggu.') },
       { id: 'benar', title: 'Kapan pengingat memang obatnya', body:
         p('Jangan membuang semua pengingatmu. Ia bekerja sangat baik ketika tiga syarat terpenuhi: tugasnya kecil, tindakannya jelas, dan waktunya tepat. “Kirim berkas ke notaris pukul dua” memenuhi ketiganya. “Rapikan data” tidak memenuhi satu pun.',
           'Pengingat juga cocok untuk memanggil sebuah ' + b('keputusan') + '. Tulis “hari ini putuskan: data anggota dikerjakan atau dicoret”, dan jadwalkan pada jam kamu biasanya punya tenaga. Isinya bisa selesai dalam lima menit, sehingga tidak ada alasan untuk menundanya.',
           'Sebagian orang juga hidup dengan ingatan yang memang mudah lepas, dan bagi mereka pengingat adalah alat bantu yang sangat berarti. Yang diuji di sini adalah dugaannya, apakah penyebabnya lupa. Alatnya sendiri tidak bersalah.') },
       { id: 'praktik', title: 'Bersih-bersih lima menit', body:
         p('Buka daftar pengingatmu sekarang. Cari yang sudah kamu tunda lebih dari dua kali. Untuk masing-masing, pilih salah satu: ubah menjadi tindakan kecil dengan jam yang jelas, ubah menjadi keputusan, atau hapus.',
-          'Setelah itu, perhatikan bunyi notifikasi berikutnya. Kalau setiap getaran kembali berarti ada sesuatu yang perlu dilakukan, kamu baru saja memperbaiki alat yang selama ini kamu salahkan karena tidak mempan.') },
+          'Setelah itu, perhatikan bunyi notifikasi berikutnya. Kalau setiap getaran kembali berarti ada sesuatu yang perlu dilakukan, kamu baru saja memperbaiki alat yang selama ini kamu salahkan karena tidak mempan.') +
+        p('Ulangi sebulan sekali, atau setiap kali kamu sadar menekan Tunda tanpa membaca.') },
     ],
   },
   {
@@ -198,7 +211,8 @@ export const points: Point[] = [
           'Pulihkan ke basis data kosong bernama “uji_restore”.',
           'Bandingkan jumlah anggota dan total simpanan dengan laporan hari itu.',
           'Tulis langkahnya di satu halaman, sertakan berapa lama prosesnya.') +
-        p('Hanya potongan pertama yang masuk daftar pekan ini, dan ia mulai lagi tanpa garis. Potongan lain menunggu di bawahnya. Karena datanya milik orang sungguhan, pakai komputer uji yang terkunci dan hapus salinannya setelah selesai.') },
+        p('Hanya potongan pertama yang masuk daftar pekan ini, dan ia mulai lagi tanpa garis. Potongan lain menunggu di bawahnya. Karena datanya milik orang sungguhan, pakai komputer uji yang terkunci dan hapus salinannya setelah selesai.') +
+        p('Perhatikan bahwa potongan ketiga menjawab pertanyaan yang membuat tugas aslinya terasa berat, yaitu bagaimana tahu pemulihannya berhasil. Potongan yang baik selalu berakhir dengan sesuatu yang bisa diperiksa. “Pelajari proses restore” belum memenuhi syarat itu, karena kamu tidak akan tahu kapan ia selesai.') },
       { id: 'hapus', title: 'Cara menghapus yang benar', body:
         p('Tugas lain di daftar yang sama, “ganti ikon menu”, juga sudah tiga garis. Tidak ada yang akan kesulitan kalau batal. Maka ia dihapus, dengan satu kalimat:') +
         quote('“Ganti ikon menu: dihapus. Tidak ada anggota yang mengeluh, dan menu akan dirombak saat versi ponsel dibuat.”') +
@@ -206,7 +220,8 @@ export const points: Point[] = [
       { id: 'macet', title: 'Kalau aturannya mulai bocor', body:
         p(b('Kamu mengganti nama tugasnya.') + ' “Coba restore” menjadi “tinjau cadangan”, dan garisnya kembali nol. Bawa garis lama ke nama baru, kecuali isinya benar-benar dipecah.',
           b('Semua tugas sampai ke garis ketiga.') + ' Daftarmu lebih panjang daripada waktumu. Kurangi yang masuk, sebab memecah semuanya hanya akan menghasilkan daftar yang lebih panjang.',
-          b('Keputusannya milik orang lain.') + ' Bawa garisnya sebagai bukti: “Ini sudah tiga kali tergeser. Mau didahulukan atau dilepas?”') },
+          b('Keputusannya milik orang lain.') + ' Bawa garisnya sebagai bukti: “Ini sudah tiga kali tergeser. Mau didahulukan atau dilepas?”') +
+        p('Kebocoran jenis kedua sering muncul di bulan pertama, dan itu kabar yang berguna. Aturannya sedang menunjukkan berapa banyak janji yang selama ini kamu buat kepada dirimu sendiri tanpa menghitung jamnya.') },
       { id: 'pakai', title: 'Mulai dari daftar yang sekarang', body:
         checks('Setiap tugas bergaris tiga',
           'Tidak kupindahkan lagi ke minggu berikutnya.',
@@ -226,7 +241,8 @@ export const points: Point[] = [
     sections: [
       { id: 'sebut', title: 'Sebutkan dengan nama aslinya', body:
         p('Tulis tugas itu apa adanya. Menulis dokumentasi serah terima. Memperbarui pustaka yang sudah tertinggal beberapa versi. Memindahkan arsip foto kegiatan dari ponsel pribadi. Menutup akun mantan pengurus.',
-          'Lalu tambahkan dua keterangan: sudah berapa lama ia berpindah halaman, dan kapan terakhir kamu benar-benar membukanya, walau cuma lima menit. Jarak antara dua angka itu menarik. Ada tugas yang ditulis dua puluh kali dan belum pernah dibuka sekali pun.') },
+          'Lalu tambahkan dua keterangan: sudah berapa lama ia berpindah halaman, dan kapan terakhir kamu benar-benar membukanya, walau cuma lima menit. Jarak antara dua angka itu menarik. Ada tugas yang ditulis dua puluh kali dan belum pernah dibuka sekali pun.') +
+        p('Kalau yang muncul lebih dari satu, pilih yang paling membuatmu ingin berganti topik. Biasanya itu yang paling banyak bercerita.') },
       { id: 'lawan', title: 'Siapa yang selalu menang?', body:
         p('Ingat tiga penundaan terakhir. Apa yang kamu kerjakan sebagai gantinya? Kelompokkan jawabannya.') +
         table(['Yang mengalahkannya', 'Yang mungkin ditunjukkan'],
@@ -234,7 +250,8 @@ export const points: Point[] = [
           ['Permintaan orang lain', 'Tugasmu tidak punya orang yang menunggu'],
           ['Pekerjaan kecil yang cepat selesai', 'Tugasnya terasa besar, dan kamu mencari rasa berhasil'],
           ['Tugas lain yang juga sunyi', 'Kamu mungkin menghindari tugas yang satu ini']) +
-        p('Kalau pemenangnya selalu gangguan, membahas disiplin pribadi tidak akan membantu. Bicarakan berapa banyak gangguan yang datang dan dari mana. Kalau pemenangnya adalah merapikan kotak masuk, ada hal lain yang layak dilihat.') },
+        p('Kalau pemenangnya selalu gangguan, membahas disiplin pribadi tidak akan membantu. Bicarakan berapa banyak gangguan yang datang dan dari mana. Kalau pemenangnya adalah merapikan kotak masuk, ada hal lain yang layak dilihat.') +
+        p('Perhatikan juga waktunya. Apakah tugas itu selalu dijadwalkan pada jam yang sama, misalnya Jumat sore? Jam yang sudah lelah akan mengalahkan tugas apa pun, siapa pun lawannya. Kadang yang perlu dipindah hanya harinya.') },
       { id: 'hindari', title: 'Apa yang sebenarnya kamu hindari?', body:
         p('Tugas yang terus mundur sering menyimpan satu bagian yang tidak nyaman. Bagian itu biasanya kecil, dan jarang tertulis di nama tugasnya. Beri nilai untuk dirimu sendiri. Titik di bawah ini hanya contoh untuk tugas “menutup akun mantan pengurus”.') +
         dots('Bagian yang membuatnya berat', 'Contoh pengisian. Punyamu bisa sangat berbeda.',
@@ -243,14 +260,16 @@ export const points: Point[] = [
           ['Harus menghubungi orang', 5, 'Canggung meminta akses kepada mantan ketua.'],
           ['Membosankan', 2, 'Hanya beberapa akun.']) +
         p('Pada contoh ini, yang ditunda sebenarnya satu percakapan. Pekerjaan teknisnya cuma menumpang. Begitu bagian itu disebut, langkah berikutnya juga berubah: tulis pesannya dulu, dan jangan membuka daftar akun sebelum pesannya terkirim.',
-          'Kalau yang tertinggi adalah “tidak tahu mulai dari mana”, buka tugasnya selama sepuluh menit hanya untuk menulis tiga langkah pertama. Kalau “takut merusak”, cari cara mencobanya di salinan.') },
+          'Kalau yang tertinggi adalah “tidak tahu mulai dari mana”, buka tugasnya selama sepuluh menit hanya untuk menulis tiga langkah pertama. Kalau “takut merusak”, cari cara mencobanya di salinan.') +
+        p('Kalau yang tertinggi adalah “membosankan”, jangan mencari motivasi. Beri batas waktu dua puluh lima menit, kerjakan sebanyak yang muat, lalu berhenti walaupun belum habis. Pekerjaan membosankan lebih mudah dicicil daripada dicintai.') },
       { id: 'batal', title: 'Bayangkan ia batal selamanya', body:
         p('Sekarang uji dari arah lain. Seandainya hari ini ada yang berkata, “Tugas itu tidak perlu lagi,” apa perasaan pertamamu?') +
         ul(b('Lega, titik.') + ' Barangkali kamu menyimpannya karena merasa seharusnya peduli. Coba cari orang yang akan rugi. Kalau tidak ada, lepaskan.',
           b('Lega, lalu cemas.') + ' Cemasnya menunjuk pada risiko nyata. Tulis risikonya dalam satu kalimat, karena itulah alasan yang bisa kamu bawa ke orang lain.',
-          b('Kecewa.') + ' Kamu sungguh ingin mengerjakannya. Ia pantas mendapat jam yang jelas, bukan sisa waktu.',
+          b('Kecewa.') + ' Kamu sungguh ingin mengerjakannya. Beri ia jam yang jelas, jangan sisa waktu.',
           b('Bingung kenapa ia ada di daftar.') + ' Ia sudah kehilangan alasan. Hapus sekarang juga.') +
-        p('Reaksi kedua sering paling berharga. Banyak orang menunda sesuatu bertahun-tahun tanpa pernah menuliskan apa yang mereka khawatirkan, sehingga orang di sekitarnya tidak tahu ada yang perlu dikhawatirkan.') },
+        p('Reaksi kedua sering paling berharga. Banyak orang menunda sesuatu bertahun-tahun tanpa pernah menuliskan apa yang mereka khawatirkan, sehingga orang di sekitarnya tidak tahu ada yang perlu dikhawatirkan.') +
+        p('Boleh jadi reaksimu campuran dari beberapa. Pilih yang datang paling cepat, sebelum pikiranmu sempat menyusun jawaban yang terdengar bertanggung jawab.') },
       { id: 'tim', title: 'Kalau dibawa ke tim', body:
         p('Pertanyaan ini juga bagus ditanyakan bergiliran di akhir rapat pendek: “Apa tugas minggu depan milikmu?” Dengarkan tanpa menawarkan solusi dulu. Kadang dua orang menyebut tugas yang sama, masing-masing mengira yang lain sedang mengurusnya.',
           'Hindari memakainya sebagai alat menagih. Begitu orang merasa jawabannya akan dicatat sebagai kekurangan, mereka akan menyebut tugas yang aman, dan kamu kehilangan jawaban yang jujur.') },

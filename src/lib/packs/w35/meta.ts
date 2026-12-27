@@ -9,7 +9,7 @@ export const notes: BlogPost[] = [
   "slug": "w35-prolog-tidak-diubah-tetapi-rusak",
   "title": "Tidak Diubah, tetapi Rusak",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Perawatan",

@@ -9,7 +9,7 @@ export const notes: BlogPost[] = [
   "slug": "w50-prolog-alat-berganti-pekerjaan-bergeser",
   "title": "Alat Berganti, Pekerjaannya Bergeser",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Asisten AI",

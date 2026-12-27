@@ -1,4 +1,4 @@
-import { p, ul, ol, b, c, pre, quote, table, vs, checks, story, chat, quad, fig, node, arr, row, hub, stack, dots, receipt, iceberg } from '../../blog-html';
+import { p, ul, ol, b, pre, quote, table, vs, checks, story, chat, quad, hub, stack, dots, receipt } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -18,7 +18,8 @@ export const points: Point[] = [
           { name: 'Bisakah aku menjelaskan setiap barisnya?', does: 'Memastikan ada manusia yang mengerti.', without: 'perbaikan berikutnya dimulai dari menebak.' },
           { name: 'Apa yang terjadi tepat di batasnya?', does: 'Mencari nol, kosong, dan hari terakhir.', without: 'orang di ujung aturan yang menemukannya.' },
           { name: 'Dari mana aku tahu aturannya benar?', does: 'Menunjuk sumber dan orang yang memastikan.', without: 'kode yang rapi menjalankan tebakan.' }) +
-        p('Perhatikan bahwa tidak satu pun menanyakan siapa yang mengetik. Pertanyaan ini berlaku sama untuk kode dari rekan, dari contoh di internet, dan dari dirimu sendiri tahun lalu.') },
+        p('Perhatikan bahwa tidak satu pun menanyakan siapa yang mengetik. Pertanyaan ini berlaku sama untuk kode dari rekan, dari contoh di internet, dan dari dirimu sendiri tahun lalu.') +
+        p('Kalau salah satunya belum bisa dijawab, kamu tidak harus membuang kodenya. Tulis apa yang kurang, tahan bagian itu, dan lanjutkan yang lain. Kode yang tertahan dengan alasan jelas jauh lebih aman daripada kode yang masuk dengan harapan akan diperiksa nanti.') },
       { id: 'takar', title: 'Tidak semua kode perlu dijaga seketat itu', body:
         p('Kalau semua kode diperiksa habis-habisan, kamu akan lelah pada hari Selasa dan melonggar justru pada kode yang penting. Tenaga memeriksa itu terbatas. Belanjakan menurut akibat.') +
         table(['Contoh', 'Kalau salah', 'Cara memeriksa'],
@@ -38,7 +39,8 @@ export const points: Point[] = [
           ['Kunci akses di dalam konfigurasi', 'Diganti tulisan RAHASIA']) },
       { id: 'tim', title: 'Dipikul bersama, tetap punya pemilik', body:
         p('Memegang tanggung jawab tidak berarti menanggungnya sendirian. Tim yang sehat punya peninjau, tes, dan cara membatalkan rilis. Kalau sebuah kesalahan lolos, perbaiki juga pagar yang membiarkannya, dan jangan berhenti di nama satu orang.',
-          'Meskipun begitu, setiap perubahan perlu seseorang yang berkata “ini aku yang pegang”. Tanpa itu, setiap orang merasa sudah ada yang mengurus.') },
+          'Meskipun begitu, setiap perubahan perlu seseorang yang berkata “ini aku yang pegang”. Tanpa itu, setiap orang merasa sudah ada yang mengurus.') +
+        p('Pemilik itu juga perlu diganti dengan sadar. Ketika kamu pindah proyek atau cuti panjang, serahkan pengertiannya, bersama catatan dan contoh yang kamu pakai. Nama di riwayat tidak ikut berubah, jadi tuliskan siapa yang sekarang bisa ditanya. Setengah jam serah terima sebelum pergi menghemat banyak telepon kepada orang yang sudah tidak lagi ingat.') },
       { id: 'tetap', title: 'Yang tetap berlaku saat alatnya berganti', body:
         p('Mungkin tahun depan caranya sudah lain. Kamu tidak lagi menekan Tab, cukup menjelaskan tujuan dan melihat hasilnya tumbuh. Tiga pertanyaan tadi akan menyesuaikan diri: baris mungkin berubah menjadi keputusan, dan batas mungkin berubah menjadi keadaan yang tidak pernah dicoba.',
           'Pertanyaan “benarkah ini?” akan tetap menunggu seseorang yang mau menjawabnya. Kalau kamu terbiasa menjadi orang itu sekarang, pada hal-hal kecil, kamu tidak perlu menebak apa peranmu nanti.') },
@@ -62,7 +64,8 @@ export const points: Point[] = [
       { id: 'dorongan', title: 'Kenapa kita ingin menunjuk alatnya', body:
         p('Dorongan itu manusiawi. Kamu merasa dituduh atas sesuatu yang tidak kamu ketik. Ada juga ketakutan bahwa mengaku “aku yang pegang” sama dengan mengaku “aku yang salah”.',
           'Dua hal itu terpisah. Memegang sebuah perubahan berarti kamu menjadi titik mulai penyelidikan. Penyebabnya bisa saja data meteran yang terlambat masuk, atau aturan yang memang baru. Kamu belum tahu, dan kamu boleh mengatakannya.',
-          'Asal kode dari alat tetap informasi yang berguna, pada waktu dan pendengar yang tepat. Sampaikan di catatan tim, ketika membahas mengapa ia lolos.') },
+          'Asal kode dari alat tetap informasi yang berguna, pada waktu dan pendengar yang tepat. Sampaikan di catatan tim, ketika membahas mengapa ia lolos.') +
+        p('Ingat pula bahwa penelepon mungkin sudah menempuh jalan panjang sebelum sampai kepadamu. Ia menerima keluhan warga, mencari siapa yang mengubah sistem, lalu memberanikan diri menelepon. Kalimat pertama yang ia dengar menentukan apakah lain kali ia akan menelepon lebih cepat, atau menyimpan kejanggalannya sampai terlalu besar.') },
       { id: 'sepuluh', title: 'Sepuluh menit di telepon dan sesudahnya', body:
         story('Dari telepon ke kabar pertama', 'Kecepatan kabar pertama lebih penting daripada kelengkapannya.',
           { at: 'Menit 0–3', title: 'Dengarkan', text: 'Rumah mana, bulan mana, angka lama dan baru. Minta satu contoh lengkap.' },
@@ -70,7 +73,8 @@ export const points: Point[] = [
           { at: 'Menit 4–5', title: 'Janjikan waktu', text: 'Sebut jam untuk kabar berikutnya. Jangan menebak penyebab.' },
           { at: 'Menit 5–8', title: 'Periksa contohnya', text: 'Hitung B12 dengan tangan dari angka meteran, lalu bandingkan.' },
           { at: 'Menit 8–10', title: 'Tahan kerusakan', text: 'Kalau memang salah, minta tagihan yang belum terkirim ditahan dulu.', mood: 'up' }) +
-        p('Pada contoh di atas, 14 dan 41 patut dicurigai sebagai angka terbalik saat pencatatan. Kalau kamu telanjur bilang “maaf, kode dari AI memang begitu”, orang akan mengutak-atik kode yang tidak bersalah.') },
+        p('Pada contoh di atas, 14 dan 41 patut dicurigai sebagai angka terbalik saat pencatatan. Kalau kamu telanjur bilang “maaf, kode dari AI memang begitu”, orang akan mengutak-atik kode yang tidak bersalah.') +
+        p('Satu contoh yang lengkap juga lebih berguna daripada daftar seratus rumah. Dengan satu rumah, kamu bisa menelusuri angka dari meteran sampai tagihan tanpa tersesat. Setelah tahu di mana ia berbelok, barulah kamu mencari rumah lain dengan pola yang sama dan menghitung berapa banyak yang terkena.') },
       { id: 'kalimat', title: 'Kalimat yang layak disiapkan', body:
         p('Ada tiga keadaan, dan masing-masing butuh kalimat berbeda:') +
         quote(b('Belum tahu:') + ' “Aku yang pegang perubahan itu. Penyebabnya belum kutahu. Sebelum jam dua kukabari apa yang kutemukan.”',
@@ -83,7 +87,8 @@ export const points: Point[] = [
           ['Aturan apa yang berubah, dan dari mana', 'Kamu bisa menunjuk sumbernya'],
           ['Satu contoh hitungan sebelum dan sesudah', 'Penelepon bisa mencocokkan sendiri'],
           ['Cara mengembalikan ke versi lama', 'Kerusakan cepat berhenti'],
-          ['Hal yang belum dicoba', 'Kamu tahu di mana mencari lebih dulu']) },
+          ['Hal yang belum dicoba', 'Kamu tahu di mana mencari lebih dulu']) +
+        p('Catatan itu tidak perlu panjang. Empat kalimat di deskripsi perubahan sudah cukup, dan paling mudah ditulis pada hari yang sama. Seminggu kemudian kamu akan membutuhkan waktu berlipat untuk menyusun ulang hal yang tadinya masih segar di kepala.') },
       { id: 'kecuali', title: 'Kalau memang bukan kamu yang tahu', body:
         p('Kadang namamu muncul hanya karena kamu merapikan spasi atau memindahkan berkas. Tidak apa-apa mengatakannya, asalkan penelepon diantar sampai ke orang yang tepat: “Hitungannya dikerjakan rekanku. Kusambungkan sekarang, dan kupastikan kamu dapat jawaban hari ini.”',
           'Kalau kantormu punya jalur keluhan resmi, arahkan ke sana sesudah kamu menampung isinya. Yang membuat orang lelah adalah ditransfer berkali-kali sambil mengulang cerita dari awal. Jadilah tempat ceritanya berhenti berputar.') },
@@ -98,7 +103,8 @@ export const points: Point[] = [
     sections: [
       { id: 'prinsip', title: 'Dua hal yang berjalan bersama selama ini', body:
         p('Dulu mengetik dan mengerti sulit dipisahkan. Untuk menulis sebuah fungsi, kamu terpaksa memahaminya, setidaknya selama menulis. Pengertian datang sebagai hasil samping, tanpa perlu diminta.',
-          'Dengan asisten AI, keduanya bisa berpisah. Kodenya ada, pengertiannya belum tentu. Prinsipnya: ' + b('serahkan pengerjaannya, dan pastikan pengertiannya tetap hadir pada seseorang yang bisa ditanya.') + ' Sekarang pengertian harus dijadwalkan karena ia tidak lagi ikut dengan sendirinya.') },
+          'Dengan asisten AI, keduanya bisa berpisah. Kodenya ada, pengertiannya belum tentu. Prinsipnya: ' + b('serahkan pengerjaannya, dan pastikan pengertiannya tetap hadir pada seseorang yang bisa ditanya.') + ' Sekarang pengertian harus dijadwalkan karena ia tidak lagi ikut dengan sendirinya.') +
+        p('Kata “hadir” di sana penting. Dokumen yang menjelaskan segalanya tidak cukup kalau tidak seorang pun pernah membacanya. Begitu juga percakapan panjang dengan asisten yang tersimpan rapi di riwayat. Pengertian baru hadir ketika ada orang yang bisa menjawab pertanyaan yang belum tertulis di mana pun.') },
       { id: 'kenapa', title: 'Mengapa pengertian harus ada pada orang', body:
         p('Orang yang tagihannya salah atau pengajuannya ditolak tidak peduli siapa yang mengetik. Ia membutuhkan tiga kemampuan dari pihakmu, dan semuanya bersandar pada pengertian.') +
         hub('Yang dibutuhkan orang yang dirugikan', 'Ketiganya tidak bisa dipinjam mendadak saat keluhan datang.', 'Seseorang yang mengerti', 'dan bersedia ditanya',
@@ -109,7 +115,8 @@ export const points: Point[] = [
       { id: 'lain', title: 'Belajar dari kokpit dan ruang masak', body:
         p('Pesawat modern terbang dengan bantuan pilot otomatis di sebagian besar perjalanan. Pilotnya tetap dilatih menerbangkan secara manual dan memantau apa yang dilakukan sistem. Ketika alat itu menyerahkan kendali, biasanya keadaannya sedang sulit, dan tidak ada waktu untuk membuka buku dari halaman pertama.',
           'Kepala dapur sebuah katering tidak memotong semua bawang. Kalau seorang tamu bertanya apakah sambalnya mengandung kacang, ia harus tahu jawabannya saat itu. “Nanti kutanyakan kepada yang memasak” tidak cukup untuk orang yang alergi.',
-          'Kesamaannya: pengerjaan boleh berpindah tangan sejauh orang yang bertanggung jawab masih memegang gambaran utuhnya.') },
+          'Kesamaannya: pengerjaan boleh berpindah tangan sejauh orang yang bertanggung jawab masih memegang gambaran utuhnya.') +
+        p('Ada perbedaan yang perlu diakui. Pilot dan juru masak bekerja di bidang yang punya latihan dan pemeriksaan resmi. Di banyak tim perangkat lunak, tidak ada yang menguji apakah kamu masih memegang gambaran utuh. Kamu harus menanyakannya sendiri, sebelum keadaan yang menanyakannya.') },
       { id: 'kadar', title: 'Seberapa dalam harus mengerti', body:
         p('Mengerti tidak berarti hafal setiap huruf. Ukur dari pertanyaan yang mungkin datang.') +
         table(['Tingkat', 'Kamu bisa menjawab', 'Cukup untuk'],
@@ -117,7 +124,8 @@ export const points: Point[] = [
           ['Tahu aturannya', '“Pekan pertama gratis karena garansi”', 'Sebagian besar kode timmu'],
           ['Tahu tepinya', '“Kalau notanya hilang, ia menolak”', 'Uang, hak, data pribadi'],
           ['Tahu alasannya', '“Cara lain pernah dicoba dan gagal”', 'Bagian yang akan sering diubah']) +
-        p('Untuk pustaka yang dipakai luas, tingkat pertama biasanya memadai. Kamu memercayai pemeliharanya, catatan perbaikannya, dan banyaknya pemakai lain. Kode yang baru lahir dari percakapanmu tadi pagi tidak punya semua itu. Pemakai pertamanya adalah kamu.') },
+        p('Untuk pustaka yang dipakai luas, tingkat pertama biasanya memadai. Kamu memercayai pemeliharanya, catatan perbaikannya, dan banyaknya pemakai lain. Kode yang baru lahir dari percakapanmu tadi pagi tidak punya semua itu. Pemakai pertamanya adalah kamu.') +
+        p('Tingkat itu boleh naik turun menurut waktu. Bagian yang bulan ini jarang disentuh cukup dipahami aturannya. Ketika ada rencana mengubahnya, naikkan ke tingkat alasan sebelum mulai. Lebih baik meluangkan sejam untuk membaca keputusan lama daripada menghapus sesuatu yang ternyata melindungi orang.') },
       { id: 'jadwalkan', title: 'Menjadwalkan pengertian', body:
         ul('Setelah menerima potongan yang cukup besar, tutup layarnya dan tulis tiga kalimat tentang apa yang dilakukannya. Buka lagi dan cocokkan.',
           'Tulis alasannya di pesan perubahan, selagi masih segar.',
@@ -148,7 +156,8 @@ export const points: Point[] = [
           ['Teks bantuan', '20 menit'],
           ['Pengembalian uang tiket batal', '“kelihatannya oke”']) +
         p('Perhatian manusia menipis sepanjang hari. Kalau dibagi rata, bagian yang berbahaya menerima jatah yang sama dengan warna tombol, dan sering kali sisa sore.',
-          'Setelah beberapa minggu muncul akibat kedua. Orang mulai mengeklik setuju tanpa membaca, karena aturan yang tidak bisa dipenuhi akan dipenuhi secara pura-pura. Tanda setuju tetap terkumpul dua, dan artinya sudah hilang.') },
+          'Setelah beberapa minggu muncul akibat kedua. Orang mulai mengeklik setuju tanpa membaca, karena aturan yang tidak bisa dipenuhi akan dipenuhi secara pura-pura. Tanda setuju tetap terkumpul dua, dan artinya sudah hilang.') +
+        p('Yang paling dirugikan adalah orang yang sungguh-sungguh. Ia mencoba memenuhi aturan itu apa adanya, pekerjaannya tertinggal, dan ia merasa kurang cakap. Padahal aturannya yang meminta sesuatu di luar jangkauan perhatian manusia.') },
       { id: 'ganti', title: 'Timbang akibat dan kemudahan membatalkan', body:
         p('Gantinya, ajukan dua pertanyaan sebelum mulai memeriksa. Kalau ini salah, seberapa parah akibatnya bagi orang? Dan kalau sudah telanjur, seberapa mudah dibatalkan?') +
         quad('Seketat apa harus diperiksa', 'Kotak yang disorot layak mendapat jam terbaikmu, bukan sisa sore.',
@@ -161,7 +170,8 @@ export const points: Point[] = [
           ['Sedang', 'Baca alurnya, coba dua kasus canggung', 'Halaman biasa, laporan internal'],
           ['Penuh', 'Jelaskan tiap baris, uji batas, pastikan aturannya, mata kedua', 'Uang, hak orang, data pribadi, penghapusan']) +
         p('Sepakati tingkat itu di awal, ketika tiketnya dibuat. Kalau diputuskan setelah kodenya jadi, semua orang sudah lelah dan segala hal akan tampak ringan.',
-          'Kalau ragu di antara dua tingkat, ambil yang lebih ketat untuk kali pertama. Turunkan setelah beberapa kali tidak menemukan apa-apa.') },
+          'Kalau ragu di antara dua tingkat, ambil yang lebih ketat untuk kali pertama. Turunkan setelah beberapa kali tidak menemukan apa-apa.') +
+        p('Tuliskan tingkatnya di tiket bersama satu kata alasan, misalnya “penuh, uang” atau “ringan, sekali pakai”. Dengan alasan itu, rekan bisa membantah lebih awal. Mungkin ia tahu bahwa laporan yang kamu sebut internal ternyata dikirim ke pemilik gedung setiap Senin, dan tingkatnya harus naik.') },
       { id: 'jebakan', title: 'Ketika yang ringan diam-diam menjadi berat', body:
         p('Tingkat melekat pada pemakaian, dan pemakaian bisa berubah. Tiga perpindahan yang sering terjadi:') +
         ul('Purwarupa dipakai sungguhan karena acaranya dimajukan.',
@@ -205,13 +215,15 @@ export const points: Point[] = [
           ['1 jam setelah berangkat', 'Rp0', b('Rp50.000')],
           ['25 jam, Rp85.555', b('Pembulatan belum diatur'), 'Rp76.999,5'],
           ['Harga Rp0 (tiket promo)', 'Rp0', 'Rp0']) +
-        p('Dari enam percobaan, satu salah dan dua ternyata belum punya aturan. Setengah rupiah pada baris kelima tampak lucu di layar, dan akan membuat bagian keuangan mengernyit ketika laporannya tidak cocok.') },
+        p('Dari enam percobaan, satu salah dan dua ternyata belum punya aturan. Setengah rupiah pada baris kelima tampak lucu di layar, dan akan membuat bagian keuangan mengernyit ketika laporannya tidak cocok.') +
+        p('Kolom “menurut aturan” diisi lebih dulu, sebelum kode dijalankan. Kalau urutannya dibalik, Rp50.000 pada baris keempat akan terlihat wajar karena sudah telanjur muncul di layar.') },
       { id: 'tiga', title: 'Pertanyaan ketiga: sumber', body:
         p('Aturannya dibaca dari situs. Itu sumber yang lumayan, tetapi siapa yang memutuskan dua hal yang belum jelas? Kirim pesan kepada penanggung jawab layanan tiket:') +
         quote('“Halo, sedang merapikan pengembalian uang. Dua hal belum tertulis. 1) Batal tepat pada jam berangkat, masih 50% atau sudah hangus? 2) Pecahan rupiah dibulatkan ke bawah, atau ke atas untuk penumpang? Kalau ada orang lain yang berhak memutuskan, tolong arahkan ya.”') +
         p('Misalkan jawabannya: hangus sejak jam berangkat, dan dibulatkan ke bawah. Simpan jawaban itu di tiket bersama tanggal dan jabatan yang menjawab. Sekarang kodenya bisa diselesaikan, entah olehmu atau oleh asisten:') +
         pre('// Aturan: halaman Pembatalan + jawaban layanan tiket, 14 Des\nfunction uangKembali(harga, jamSebelumBerangkat) {\n  if (jamSebelumBerangkat <= 0) return 0;\n  const persen = jamSebelumBerangkat > 24 ? 90 : 50;\n  return Math.floor((harga * persen) / 100);\n}') +
-        p('Persentasenya ditulis sebagai bilangan bulat supaya hitungannya tidak membawa pecahan aneh sebelum dibulatkan. Komentar di atasnya menunjuk sumber, sehingga orang berikutnya tidak perlu mengulang percakapan yang sama.') },
+        p('Persentasenya ditulis sebagai bilangan bulat supaya hitungannya tidak membawa pecahan aneh sebelum dibulatkan. Komentar di atasnya menunjuk sumber, sehingga orang berikutnya tidak perlu mengulang percakapan yang sama.') +
+        p('Lihat seberapa sedikit yang berubah. Kode akhirnya hanya bertambah beberapa bagian kecil, sedangkan pengetahuan di belakangnya bertambah banyak: kapan hak penumpang berakhir, siapa yang menanggung pecahan, dan siapa yang boleh mengubah keduanya. Semua itu tidak bisa ditemukan dengan menatap usulan pertama lebih lama. Setelah selesai, jadikan enam percobaan di tabel tadi sebagai tes supaya jawabannya tidak hilang.') },
       { id: 'putus', title: 'Terima, ubah, atau tahan', body:
         checks('Sebelum digabungkan',
           'Kalimat penjelasanku tidak berhenti di kata “sisanya” atau “dan seterusnya”.',
@@ -241,7 +253,8 @@ export const points: Point[] = [
           ['Merancang dari kertas kosong', 'Kemungkinan yang belum ditutup'],
           ['Mengajari rekan', 'Melihat orang lain mengerti'],
           ['Menulis kode itu sendiri', 'Irama tangan dan pikiran yang sejalan']) +
-        p('Kolom kanan lebih awet daripada kolom kiri. Alat bisa saja menemukan bug lebih cepat darimu, tetapi kesukaanmu pada teka-teki bisa pindah ke tempat lain: menyelidiki mengapa pelanggan berhenti kembali, misalnya. Mengenali yang kamu cintai memberi ruang untuk bergerak ketika bentuk pekerjaannya berubah.') },
+        p('Kolom kanan lebih awet daripada kolom kiri. Alat bisa saja menemukan bug lebih cepat darimu, tetapi kesukaanmu pada teka-teki bisa pindah ke tempat lain: menyelidiki mengapa pelanggan berhenti kembali, misalnya. Mengenali yang kamu cintai memberi ruang untuk bergerak ketika bentuk pekerjaannya berubah.') +
+        p('Kalau pilihanmu tidak ada di tabel, tulis barisnya sendiri. Lengkapi kalimat, “Aku menyukai bagian ini karena setelahnya aku merasa ___.” Kata yang mengisi titik-titik itu biasanya lebih jujur daripada penjelasan panjang.') },
       { id: 'tanya', title: 'Empat pertanyaan lanjutan', body:
         ol('Kapan terakhir kali kamu mengerjakan bagian itu?',
           'Apa yang biasanya menggesernya dari jadwalmu?',
@@ -258,11 +271,13 @@ export const points: Point[] = [
           ['Memastikan aturan ke pemakai', 2, 'Kurang suka, tetapi harus tetap dipegang.'],
           ['Mencari bug', 4, 'Suka, dan sekaligus menjaga kemampuan memeriksa.'],
           ['Menulis berkas konfigurasi', 1, 'Lepaskan dengan senang hati.']) +
-        p('Baris kedua perlu dilihat baik-baik. Menyimpan yang kamu sukai tidak memberimu izin melepas yang wajib. Orang yang hanya mengambil bagian menyenangkan akan meninggalkan bagian sulit kepada rekan, atau kepada alat yang tidak bisa memegangnya.') },
+        p('Baris kedua perlu dilihat baik-baik. Menyimpan yang kamu sukai tidak memberimu izin melepas yang wajib. Orang yang hanya mengambil bagian menyenangkan akan meninggalkan bagian sulit kepada rekan, atau kepada alat yang tidak bisa memegangnya.') +
+        p('Bagi yang bekerja dalam tim, tukar daftar kalian. Hampir selalu ada yang dengan senang hati mengambil bagian yang membuatmu mengantuk. Bagian yang tidak disukai siapa pun perlu dibagi terbuka atau digilir, supaya tidak diam-diam jatuh kepada orang yang paling sulit menolak.') },
       { id: 'ruang', title: 'Memberinya tempat', body:
         p('Kesenangan yang tidak dijadwalkan akan habis oleh pekerjaan. Buat perjanjian kecil dengan dirimu, dan kalau perlu dengan tim:') +
         quote('“Setiap [hari] pagi, [lama waktu], aku mengerjakan [bagian] tanpa bantuan. Kalau ada yang genting, kupindahkan ke hari lain dan tidak kuhapus.”') +
-        p('Kalau tempat kerjamu tidak memberi ruang, bawalah ke luar jam kerja dalam takaran kecil: proyek mainan, atau membantu kegiatan warga. Jaga supaya tetap ringan. Begitu ia terasa sebagai kewajiban kedua, kesenangannya ikut pergi.') },
+        p('Kalau tempat kerjamu tidak memberi ruang, bawalah ke luar jam kerja dalam takaran kecil: proyek mainan, atau membantu kegiatan warga. Jaga supaya tetap ringan. Begitu ia terasa sebagai kewajiban kedua, kesenangannya ikut pergi.') +
+        p('Beri tahu orang lain mengapa kamu melakukannya. Rekan yang tahu bahwa Kamis pagi adalah waktumu merapikan kode lama akan lebih segan mengisinya dengan rapat, dan mungkin ikut memilih pagi untuk dirinya sendiri.') },
       { id: 'tutup', title: 'Satu pertanyaan untuk dibawa pergi', body:
         p('Tanyakan pertanyaan yang sama kepada satu rekan saat makan siang: “Kalau boleh menyimpan satu bagian, kamu pilih apa?” Dengarkan alasannya. Mungkin ia menyukai bagian yang kamu benci, dan kalian bisa bertukar sejak besok.',
           'Pilihanmu juga boleh berubah. Simpan tulisan satu baris tadi, beri tanggal, dan buka lagi setahun mendatang. Alatnya pasti sudah berbeda waktu itu. Menarik untuk melihat apakah yang kamu cintai masih sama.') },

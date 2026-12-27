@@ -8,7 +8,7 @@ export const entries: PointEntry[] = [
   "slug": "w50-prolog-alat-berganti-pekerjaan-bergeser",
   "title": "Alat Berganti, Pekerjaannya Bergeser",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Asisten AI",
@@ -563,7 +563,7 @@ export const entries: PointEntry[] = [
   "slug": "w50-38-satu-halaman-bekerja-dengan-ai",
   "title": "Satu Halaman untuk Bekerja Bersama Asisten AI",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Ringkasan",

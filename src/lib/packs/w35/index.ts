@@ -8,7 +8,7 @@ export const entries: PointEntry[] = [
   "slug": "w35-prolog-tidak-diubah-tetapi-rusak",
   "title": "Tidak Diubah, tetapi Rusak",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Perawatan",
@@ -104,7 +104,7 @@ export const entries: PointEntry[] = [
    "Refleksi",
    "Perawatan"
   ],
-  "excerpt": "Hampir setiap tim punya satu aplikasi yang sudah beres dan tak pernah dibuka lagi. Tujuh menit pertanyaan jujur untuk menemukan punyamu."
+  "excerpt": "Hampir setiap tim punya satu aplikasi yang sudah beres dan tak pernah dibuka lagi. Beberapa pertanyaan jujur untuk menemukan punyamu."
  },
  {
   "no": 7,
@@ -218,7 +218,7 @@ export const entries: PointEntry[] = [
   "slug": "w35-14-datanya-kembali-alarmnya-tetap-diam",
   "title": "Datanya Sudah Kembali, Alarmnya Tetap Diam",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Penanganan insiden",
@@ -338,7 +338,7 @@ export const entries: PointEntry[] = [
   "slug": "w35-22-ketergantungan-cuma-pustaka",
   "title": "Mitos: Ketergantungan Itu Cuma Pustaka",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Perawatan",
@@ -518,7 +518,7 @@ export const entries: PointEntry[] = [
   "slug": "w35-34-semua-aplikasi-harus-dipantau-ketat",
   "title": "Mitos: Semua Aplikasi Harus Dipantau Ketat",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Pemantauan",
@@ -563,7 +563,7 @@ export const entries: PointEntry[] = [
   "slug": "w35-38-satu-halaman-merawat-aplikasi-diam",
   "title": "Satu Halaman untuk Merawat Aplikasi yang Diam",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Ringkasan",

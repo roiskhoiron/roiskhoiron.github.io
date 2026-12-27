@@ -1,4 +1,4 @@
-import { p, ul, ol, b, quote, table, vs, checks, story, screens, iceberg, cycle, fig, node, arr, row } from '../../blog-html';
+import { p, ul, b, quote, table, vs, checks, story, screens, iceberg, cycle, fig, node, arr, row } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -33,7 +33,8 @@ export const points: Point[] = [
         p('Kalimat itu benar, dan ia mendorongmu ke arah yang salah. Karena kodenya sama, kamu menyuruh petugas memeriksa sensor. Baterai diganti, kotak dinyalakan ulang, kabel dirapikan. Satu jam habis, sementara petugas lain memindahkan ikan sambil membawa termometer.',
           'Yang membelokkan pencarian adalah jam. Tiga ruang dengan tiga sensor berhenti mengirim data pada malam yang sama, dalam selisih beberapa menit. Tiga baterai tidak mungkin sepakat habis bersama. Penyebabnya pasti berada di tempat yang dilewati ketiganya.') +
         fig('Rusak bersama, cari titik temunya', 'Memeriksa kotak di tengah menghemat tiga kali perjalanan ke ujung.',
-          row(node('Tiga sensor', 'semuanya sehat'), arr('data'), node('Server penerima', 'dilewati semua', true), arr(), node('Aplikasi', 'menyimpan angka lama'))) },
+          row(node('Tiga sensor', 'semuanya sehat'), arr('data'), node('Server penerima', 'dilewati semua', true), arr(), node('Aplikasi', 'menyimpan angka lama'))) +
+        p('Orang yang memeriksa sensor itu tidak salah bekerja. Mereka mengikuti dugaan yang diberikan kepadanya. Karena itu, sebelum menyuruh siapa pun membongkar alat, tanyakan dulu jam berhenti dan siapa lagi yang terkena. Dua jawaban itu bisa menghemat satu jam tenaga orang lain pada pagi ketika tenaga mereka paling dibutuhkan.') },
       { id: 'geser', title: 'Tiga hal yang bergeser sendiri', body:
         p('Di server penerima itu jawabannya menunggu. Sertifikatnya, semacam kartu identitas yang bertanggal, habis masa berlakunya tepat pada pergantian hari. Sensor menolak tersambung, dan penolakan itu memang tugasnya.',
           'Setengah jam kemudian sertifikat baru terpasang dan data mengalir. Kamu hampir menutup laptop, lalu iseng menghangatkan sensor uji dengan telapak tangan. Angkanya naik melewati batas. Alarm di HP tetap diam.',
@@ -77,7 +78,8 @@ export const points: Point[] = [
       { id: 'inti', title: 'Kejadiannya dalam lima kalimat', body:
         p('Aplikasi suhu gudang menampilkan angka bagus sementara ruangannya menghangat. Kodenya tidak berubah hampir setahun, jadi sensor yang dituduh. Penyebab sebenarnya sertifikat yang habis, dan di baliknya ada izin notifikasi yang mati. Daftar ketergantungan mengungkap hal-hal lain yang bisa berhenti tanpa tanda. Pemeriksaan satu jam setiap bulan menjaga daftar itu tetap hidup.') +
         fig('Dari kejutan ke kebiasaan', 'Kotak yang disorot mengubah kejadian tunggal menjadi pengetahuan.',
-          row(node('Kejutan', 'pengguna tahu duluan'), arr(), node('Daftar', 'penopang, tanggal, tanda', true), arr(), node('Pemeriksaan', 'terjadwal, bergantian'), arr(), node('Kabar', 'kamu tahu duluan'))) },
+          row(node('Kejutan', 'pengguna tahu duluan'), arr(), node('Daftar', 'penopang, tanggal, tanda', true), arr(), node('Pemeriksaan', 'terjadwal, bergantian'), arr(), node('Kabar', 'kamu tahu duluan'))) +
+        p('Kalau kamu hanya sempat membawa satu hal, bawalah pertanyaan tentang siapa yang pertama tahu. Hampir semua gagasan di sini adalah cara untuk memperbaiki jawabannya: layar yang jujur membuat pemakai cepat sadar, daftar menunjukkan bagian yang senyap, dan pemeriksaan rutin membuktikan bahwa kabarnya masih sampai.') },
       { id: 'enam', title: 'Enam gagasan', body:
         table(['Gagasan', 'Yang perlu diingat', 'Kalimat siap pakai'],
           ['Aplikasi yang didiamkan', 'Data basi harus terlihat basi.', '“Untuk sekarang jangan pakai angka di aplikasi. Ukur langsung.”'],
@@ -112,7 +114,9 @@ export const points: Point[] = [
         p('Untuk aplikasi yang kamu pilih, jawab satu pertanyaan secara tertulis: kalau ia berhenti malam ini, siapa yang pertama tahu, dan pukul berapa? Kemudian lakukan satu hal yang membuat jawabannya lebih baik. Bisa berupa umur data di layar, nomor telepon di halaman bantuan, atau satu pengingat tanggal habis.') +
         quote('“Mulai hari ini, kalau [aplikasi] berhenti, [siapa] akan tahu dalam [berapa lama] lewat [tanda apa].”') +
         p('Tempelkan kalimat itu di atas daftar penopangnya. Bulan berikutnya, uji apakah masih benar.',
-          'Sebagian besar kunjunganmu akan berakhir tanpa temuan, dan itu hasil yang baik. Aplikasi yang tenang memang menyenangkan. Bedanya, kini ketenangannya punya tanggal pemeriksaan terakhir, dan kamu tahu persis kapan harus menengoknya lagi.') },
+          'Sebagian besar kunjunganmu akan berakhir tanpa temuan, dan itu hasil yang baik. Aplikasi yang tenang memang menyenangkan. Bedanya, kini ketenangannya punya tanggal pemeriksaan terakhir, dan kamu tahu persis kapan harus menengoknya lagi.') +
+        p('Kalau kamu bekerja dalam tim, bacakan kalimat itu dalam rapat berikutnya dan lihat apakah semua orang sepakat. Perbedaan jawaban tentang siapa yang akan tahu adalah temuan yang berharga, dan jauh lebih murah ditemukan di ruang rapat daripada pada Senin pagi. Setelah sepakat, tentukan siapa yang akan menengok lagi dan kapan.',
+          'Kemudian ulangi untuk aplikasi kedua, tanpa terburu-buru.') },
     ],
   },
 ];

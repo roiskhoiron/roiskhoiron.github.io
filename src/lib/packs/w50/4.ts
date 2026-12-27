@@ -19,7 +19,8 @@ export const points: Point[] = [
           { name: 'Berdiri di belakangnya', does: 'Menjawab ketika telepon berbunyi, dan memperbaiki akibatnya.', without: 'orang yang dirugikan dilempar ke sana kemari.' },
           { name: 'Memastikan kodenya melakukan itu', does: 'Mencocokkan perilaku dengan aturan, terutama di batas.', without: 'aturannya benar di kertas dan salah di layar.' },
           { name: 'Mencari tahu apa yang benar', does: 'Menemukan aturan, alasannya, dan siapa yang berhak memutuskan.', without: 'dua lapisan di atas menjaga tebakan.' }) +
-        p('Alat bisa membantu di setiap lapisan. Ia bisa menyusun daftar pertanyaan, mencari tempat aturan itu dipakai, dan menulis tes. Yang tidak bisa ia lakukan adalah menjadi pihak yang tahu, yang berhak, atau yang dimintai jawaban.') },
+        p('Alat bisa membantu di setiap lapisan. Ia bisa menyusun daftar pertanyaan, mencari tempat aturan itu dipakai, dan menulis tes. Yang tidak bisa ia lakukan adalah menjadi pihak yang tahu, yang berhak, atau yang dimintai jawaban.') +
+        p('Lapisan paling bawah sering dianggap tugas orang lain, misalnya analis atau pemilik produk. Kalau timmu memang memiliki orang itu, syukurlah. Kamu tetap perlu memahami jawabannya, sebab kamulah yang akan menemukan kasus yang belum terpikir ketika aturan bertemu kode. Orang yang hanya menerima hasil akhir tidak tahu kapan harus kembali bertanya.') },
       { id: 'turun', title: 'Kenapa harus menemui orangnya', body:
         p('Kamu bisa bertanya kepada asisten dan mendapat jawaban lancar. Jawaban itu disusun dari pola umum, sebab kebiasaan kantormu tidak pernah kamu berikan kepadanya. Untuk pertanyaan “bagaimana biasanya”, itu berguna. Untuk pertanyaan “bagaimana di sini”, sumbernya ada di lantai dua.',
           'Satu jam duduk di samping orang bagian klaim memberimu hal yang tidak ada di editor:') +
@@ -27,7 +28,8 @@ export const points: Point[] = [
           b('Alasan.') + ' Batas 30 hari dipilih karena rumah sakit butuh waktu mengeluarkan berkas.',
           b('Perselisihan.') + ' Kejadian lewat tengah malam ternyata masih diperdebatkan setiap bulan.',
           b('Pemilik keputusan.') + ' Kamu akhirnya tahu nama jabatan yang boleh memutuskan perdebatan itu.') +
-        p('Butir ketiga adalah temuan terbesar. Kamu datang mencari jawaban dan menemukan bahwa jawabannya belum ada. Tidak ada alat yang bisa membacakan aturan yang belum disepakati.') },
+        p('Butir ketiga adalah temuan terbesar. Kamu datang mencari jawaban dan menemukan bahwa jawabannya belum ada. Tidak ada alat yang bisa membacakan aturan yang belum disepakati.') +
+        p('Percakapan itu juga membuka jalan untuk berikutnya. Orang yang pernah kamu datangi akan lebih mudah mengabari ketika aturannya berubah. Bulan depan ia mungkin mengirim pesan, “Batasnya mau jadi 45 hari untuk kasus rawat inap,” sebelum perubahan itu berlaku. Tanpa hubungan tersebut, kamu baru mengetahuinya dari keluhan. Alat tidak bisa membangun hubungan ini untukmu, dan ia juga tidak akan memberi tahu bahwa hubungan itu belum ada.') },
       { id: 'pembagian', title: 'Membagi kerja dengan sadar', body:
         table(['Tugas', 'Boleh diserahkan', 'Tetap di kamu'],
           ['Mencari aturan', 'Menyusun daftar pertanyaan', 'Bertanya kepada orangnya'],
@@ -62,7 +64,8 @@ export const points: Point[] = [
           'Kalau fakta yang dibutuhkan sudah ada di dalam pertanyaan atau dikenal luas, mengubah susunan kata jarang mengubah jawaban. Kalau jawabannya berayun, ada celah yang sedang diisi dengan tebakan. Dua tebakan yang sama-sama wajar menandakan bahwa informasinya ada di tempat lain.') +
         fig('Membaca jawaban yang berayun', 'Kotak yang disorot adalah tempat keputusanmu.',
           row(node('Dua jawaban', 'sama lancar'), arr(), node('Ini kebiasaan setempat?', 'atau fakta umum?', true)),
-          row(node('Fakta umum', 'cek dokumentasi resmi'), ask('atau'), node('Kebiasaan setempat', 'temui orangnya'))) },
+          row(node('Fakta umum', 'cek dokumentasi resmi'), ask('atau'), node('Kebiasaan setempat', 'temui orangnya'))) +
+        p('Sebaliknya juga perlu diingat. Dua jawaban yang sama tidak membuktikan kebenaran. Alat bisa mengulang tebakan yang paling lazim dengan sangat konsisten. Perbedaan memberi tahu kamu harus mencari. Kesamaan hanya berarti kamu belum menemukan celahnya dengan cara ini.') },
       { id: 'tanda', title: 'Tanda kecil sebelum kamu bertanya ulang', body:
         p('Sayangnya kamu jarang bertanya dua kali. Biasanya jawaban pertama langsung dipakai. Jadi kenali tanda bahwa satu jawaban saja sudah berisi tebakan:') +
         ul('Ada kata “biasanya” atau “umumnya” untuk hal yang menyangkut aturan tempatmu.',
@@ -79,7 +82,8 @@ export const points: Point[] = [
           { at: 'Menit 10', title: 'Tandai tiketnya', text: 'Tulis “menunggu kepastian jatuh tempo” dan kerjakan bagian lain.', mood: 'up' }) +
         p('Pesan pada menit keenam bisa sesingkat ini:') +
         quote('“Bu, kalau ada yang masuk tanggal 17 Mei, bayaran berikutnya tanggal 17 Juni atau 1 Juni? Pernah ada yang aturannya lain?”') +
-        p('Pertanyaan terakhir sering membuka pintu. Bisa jadi jawabannya, “Biasanya 17, tapi anak lantai dua semuanya tanggal 1 karena dulu masuk bareng.”') },
+        p('Pertanyaan terakhir sering membuka pintu. Bisa jadi jawabannya, “Biasanya 17, tapi anak lantai dua semuanya tanggal 1 karena dulu masuk bareng.”') +
+        p('Selama menunggu balasan, jangan membangun jatuh tempo dengan salah satu tebakan lalu berniat menggantinya nanti. Kode sementara punya kebiasaan menetap. Kerjakan daftar penghuni, tampilan kuitansi, atau hal lain yang tidak bergantung pada tanggal. Kalau terpaksa mengisi, buat tempatnya terang-terangan kosong, sehingga siapa pun yang membuka aplikasi tahu bahwa bagian itu memang belum diputuskan.') },
       { id: 'kembali', title: 'Kembali ke alat dengan bekal', body:
         p('Setelah aturannya di tangan, asistennya menjadi jauh lebih berguna. Tuliskan jawabannya di dalam permintaanmu: jatuh tempo mengikuti tanggal masuk, kecuali kamar yang ditandai tanggal 1, dan yang masuk tanggal 31 membayar pada hari terakhir bulan yang lebih pendek. Sekarang jawabannya berhenti berayun karena celahnya sudah kamu isi.',
           'Simpan juga aturannya di tiket atau dokumen proyek. Besok kamu akan bertanya hal lain, dan orang lain akan bertanya hal yang sama.') },
@@ -111,7 +115,8 @@ export const points: Point[] = [
           ['Istilah', 'Kata yang artinya khusus di sini'],
           ['Urutan', 'Apa yang harus terjadi lebih dulu'],
           ['Kuasa', 'Siapa yang boleh berkata lain']) +
-        p('Bagian “istilah” sering menjebak. Di satu toko, “lunas” berarti uang sudah masuk. Di toko lain, “lunas” berarti pembeli sudah berjanji dan dikenal baik.') },
+        p('Bagian “istilah” sering menjebak. Di satu toko, “lunas” berarti uang sudah masuk. Di toko lain, “lunas” berarti pembeli sudah berjanji dan dikenal baik.') +
+        p('Kelima bagian itu jarang muncul sekaligus. Untuk satu aturan kecil, biasanya dua atau tiga saja yang berisi. Tanyakan kelimanya dengan cepat, lalu habiskan waktu pada bagian yang membuat orang itu mencondongkan badan dan berkata, “Nah, kalau itu ceritanya panjang.”') },
       { id: 'gali', title: 'Mencari, bertanya, menuliskan', body:
         p('Tugasmu di sini menyerupai penerjemah: memindahkan pengetahuan dari kepala ke tulisan supaya orang dan alat sama-sama bisa memakainya.') +
         ol('Mulai dari contoh, jangan dari aturan. “Ceritakan garansi terakhir yang ribet” menghasilkan lebih banyak daripada “apa aturan garansinya?”.',
@@ -119,7 +124,8 @@ export const points: Point[] = [
           'Tanyakan alasannya dengan nada ingin tahu. Alasan membantumu menebak kasus yang belum pernah terjadi.',
           'Tulis dalam kalimat pendek dan kirim kembali untuk dikoreksi.') +
         p('Langkah keempat jangan dilewati. Orang jauh lebih pandai mengoreksi daripada mengingat dari nol. Tulisan yang agak salah sering memancing pengecualian yang tadi terlupa.',
-          'Setelah tertulis, taruh di tempat yang bisa ditemukan: di dekat kodenya, di dokumen proyek, atau di berkas petunjuk yang dibaca asistenmu. Pengetahuan yang tersimpan di percakapan pribadi hanya pindah kepala.') },
+          'Setelah tertulis, taruh di tempat yang bisa ditemukan: di dekat kodenya, di dokumen proyek, atau di berkas petunjuk yang dibaca asistenmu. Pengetahuan yang tersimpan di percakapan pribadi hanya pindah kepala.') +
+        p('Beri tanggal pada tulisannya. Aturan yang hidup di kepala orang juga berubah, dan catatan tanpa tanggal akan terlihat sama segarnya walaupun sudah tiga tahun.') },
       { id: 'retak', title: 'Di mana prinsip ini perlu ditahan', body:
         p('Tidak semua kebiasaan layak menjadi aturan di dalam sistem. Kelonggaran untuk pelanggan lama mungkin memang harus tetap menjadi keputusan manusia. Kalau dituliskan mentah-mentah, ia bisa berubah menjadi hak yang ditagih, atau malah perlakuan yang tidak adil.',
           'Ada juga kebiasaan yang sebenarnya keliru, tetapi sudah lama dibiarkan. Ketika kamu menuliskannya, orang baru menyadari bahwa dua cabang memperlakukan pelanggan dengan cara berbeda. Jangan memutuskannya sendirian lewat kode. Bawa ke orang yang berhak.',
@@ -146,14 +152,16 @@ export const points: Point[] = [
       { id: 'biaya', title: 'Harga mengikuti jawaban paling mantap', body:
         p('Bayangkan rapat menentukan cara mengirim undangan imunisasi di aplikasi puskesmas. Seseorang membacakan jawaban alat: “Undangan wajib dikirim tujuh hari sebelumnya sesuai ketentuan.” Kedengarannya resmi, jadi dibangunlah. Tidak ada yang bertanya ketentuan yang mana.',
           'Kerugiannya tidak berhenti pada kemungkinan salah angka. Begitu sebuah kalimat mantap masuk notulen, ia memperoleh sumber baru, yaitu notulen itu sendiri. Orang berikutnya akan berkata “kan sudah diputuskan di rapat”. Tebakan telah berganti pakaian menjadi keputusan.',
-          'Ada biaya lain yang menimpa manusia. Rekan yang berkata “aku kurang yakin, coba kita cek” kalah oleh yang bersuara tegas, padahal ia yang paling berhati-hati.') },
+          'Ada biaya lain yang menimpa manusia. Rekan yang berkata “aku kurang yakin, coba kita cek” kalah oleh yang bersuara tegas, padahal ia yang paling berhati-hati.') +
+        p('Bayangkan akibatnya di puskesmas tadi. Kalau ternyata undangan seharusnya dikirim tiga hari sebelumnya karena jadwal vaksin baru pasti saat itu, orang tua akan datang pada hari yang salah sambil menggendong bayi. Semua orang di rapat yakin, dan tidak seorang pun pernah membuka ketentuannya.') },
       { id: 'ganti', title: 'Tiga pertanyaan yang menggantikan nada', body:
         anatomy('Menguji satu kalimat mantap', 'Ajukan kepada alat, dokumen, maupun orang, dengan nada yang sama ramahnya.',
           ['Tertulis di mana?', 'Mencari sumber yang bisa kamu buka sendiri, dengan nama dan tanggal.'],
           ['Siapa yang memutuskan?', 'Mencari orang atau lembaga yang berhak menentukan.'],
           ['Bisa dicek ke siapa?', 'Mencari jalan kedua yang tidak bergantung pada jawaban pertama.']) +
         p('Jawaban yang benar tahan terhadap ketiganya, walaupun orangnya terdengar gugup. Jawaban yang hanya lancar mulai goyah pada pertanyaan pertama. Ia mengulang isinya dengan kata lain, atau menyebut sumber yang ketika dicari tidak ada.',
-          'Kemungkinan terakhir itu perlu diawasi. Asisten AI bisa menyebut judul dokumen, nomor pasal, atau alamat laman yang kedengarannya nyata. Karena itu pertanyaan “tertulis di mana?” baru selesai ketika kamu ' + b('membuka') + ' sumbernya dan menemukan kalimatnya.') },
+          'Kemungkinan terakhir itu perlu diawasi. Asisten AI bisa menyebut judul dokumen, nomor pasal, atau alamat laman yang kedengarannya nyata. Karena itu pertanyaan “tertulis di mana?” baru selesai ketika kamu ' + b('membuka') + ' sumbernya dan menemukan kalimatnya.') +
+        p('Kalau sumbernya tidak bisa ditemukan dalam beberapa menit, turunkan statusnya menjadi dugaan. Dugaan tetap boleh dipakai untuk bekerja, asalkan semua orang tahu namanya dugaan.') },
       { id: 'beda', title: 'Pisahkan yakin dari tahu', body:
         quad('Empat jenis penjawab', 'Kotak yang disorot paling sering diikuti orang, dan paling jarang dicek.',
           ['Tidak tahu', 'Tahu'], ['Terdengar yakin', 'Terdengar ragu'],
@@ -188,7 +196,8 @@ export const points: Point[] = [
           ['Kasus apa yang paling sering bikin bingung?', 'Garis batas yang kabur', '“Terakhir kali terjadi, ujungnya bagaimana?”'],
           ['Kapan aturan ini dikecualikan?', 'Cabang yang tidak tertulis', '“Pernah ada yang minta tapi ditolak?”'],
           ['Siapa yang memutuskan kalau ada perselisihan?', 'Pemilik keputusan', '“Kalau beliau tidak ada?”']) +
-        p('Kolom susulan sering lebih berharga daripada pertanyaan utamanya. Minta kejadian nyata setiap kali jawabannya terdengar seperti bunyi aturan. Orang mengingat kejadian dengan rinci, sedangkan aturan mereka ringkas.') },
+        p('Kolom susulan sering lebih berharga daripada pertanyaan utamanya. Minta kejadian nyata setiap kali jawabannya terdengar seperti bunyi aturan. Orang mengingat kejadian dengan rinci, sedangkan aturan mereka ringkas.') +
+        p('Hindari pertanyaan yang bisa dijawab “ya” saja, seperti “aturannya sudah jelas, kan?”. Orang akan mengiyakan karena sopan. Hindari juga menawarkan solusi di tengah cerita. Begitu kamu berkata “nanti kita buatkan tombol”, percakapan berpindah ke tombol, dan pengecualian yang belum disebut akan tertinggal.') },
       { id: 'jalan', title: 'Jalannya satu jam', body:
         story('Di belakang loket binatu', 'Contoh jalannya obrolan dan apa yang muncul di setiap bagian.',
           { at: 'Menit 0–5', title: 'Pembukaan', text: 'Jelaskan tujuannya: supaya aplikasi tidak menyulitkan loket. Tidak ada penilaian kerja.' },
@@ -197,7 +206,8 @@ export const points: Point[] = [
           { at: 'Menit 40–50', title: 'Perselisihan', text: 'Sampai jumlah tertentu diputuskan kepala cabang. Di atasnya, pemilik.' },
           { at: 'Menit 50–60', title: 'Membacakan ulang', text: 'Kamu membacakan catatan, petugas membetulkan dua hal.', mood: 'up', tag: 'wajib' }) +
         p('Diam sejenak setelah setiap jawaban. Banyak pengecualian muncul pada detik ketiga, diawali dengan “oh ya, sama satu lagi”.',
-          'Lihat juga apa yang ada di meja. Buku tulis berisi catatan kerusakan, stiker warna di kantong, atau kalkulator dengan tombol yang aus adalah bagian dari aturan, walau tidak ada yang menyebutnya.') },
+          'Lihat juga apa yang ada di meja. Buku tulis berisi catatan kerusakan, stiker warna di kantong, atau kalkulator dengan tombol yang aus adalah bagian dari aturan, walau tidak ada yang menyebutnya.') +
+        p('Kalau obrolannya melebar ke keluhan lain, catat di halaman terpisah dan kembali ke aturan yang sedang digali. Keluhan itu mungkin berharga untuk nanti. Sampaikan bahwa kamu sudah menuliskannya, supaya petugasnya tahu ia didengar, lalu lanjutkan dengan kalimat, “Boleh kembali ke kemeja yang tadi?”') },
       { id: 'tulis', title: 'Memindahkannya ke tiket hari itu juga', body:
         p('Ingatanmu tentang percakapan memudar cepat. Tulis sebelum pulang, dalam bentuk yang bisa diperiksa orang lain:') +
         quote(b('Aturan ganti rugi, hasil bicara dengan petugas loket [cabang], [tanggal]'),
@@ -237,20 +247,23 @@ export const points: Point[] = [
           ['“Jangan diproses hari Jumat.”', 'Urutan kerja dengan bagian lain'],
           ['“Yang ini harus lewat Bu Kepala.”', 'Batas kewenangan yang tidak tertulis'],
           ['“Itu pengecualian lama, biarkan saja.”', 'Janji yang pernah dibuat kepada seseorang']) +
-        p('Asisten AI yang kamu pasang di sebelahnya tidak akan tahu satu pun dari ini sampai ada yang menuliskannya. Hal yang sama berlaku untuk rekan yang baru masuk Senin lalu.') },
+        p('Asisten AI yang kamu pasang di sebelahnya tidak akan tahu satu pun dari ini sampai ada yang menuliskannya. Hal yang sama berlaku untuk rekan yang baru masuk Senin lalu.') +
+        p('Karena bentuknya hubungan, pengetahuan itu sulit dipindahkan lewat daftar. Daftar akan berisi seratus pengecualian tanpa penjelasan mana yang masih berlaku. Cerita singkat tentang satu kejadian justru membawa alasannya sekalian, sehingga orang yang membacanya bisa menilai sendiri ketika keadaannya sedikit berbeda.') },
       { id: 'rapuh', title: 'Seberapa rapuh keadaannya?', body:
         p('Bayangkan orang itu mendapat kabar baik dan pindah kota dengan pemberitahuan dua minggu. Jawab dengan jujur:') +
         ul('Berapa banyak pekerjaan yang tetap jalan tanpa bertanya kepada siapa pun?',
           'Di mana orang akan mencari jawaban, dan apakah tempat itu ada isinya?',
           'Pernahkah kamu melihat isi mapnya?') +
-        p('Kalau jawabannya membuatmu gelisah, perhatikan bahwa keadaan itu juga berat baginya. Orang yang menjadi satu-satunya sumber jawaban sulit cuti dengan tenang. Ponselnya berbunyi saat ia sedang menunggui anaknya sakit.') },
+        p('Kalau jawabannya membuatmu gelisah, perhatikan bahwa keadaan itu juga berat baginya. Orang yang menjadi satu-satunya sumber jawaban sulit cuti dengan tenang. Ponselnya berbunyi saat ia sedang menunggui anaknya sakit.') +
+        p('Coba juga lihat dari sisi pelanggan. Ketika orang itu tidak masuk, apakah pelanggan mendapat jawaban berbeda, atau diminta datang lagi besok? Kalau ya, kerapuhannya sudah terasa sampai ke luar kantor, walaupun di dalam semua orang menganggapnya biasa.') },
       { id: 'dekati', title: 'Mendekati tanpa membuatnya merasa dikuras', body:
         p('Permintaan “tolong tuliskan semua yang kamu tahu” hampir selalu gagal. Terlalu besar, dan terdengar seperti persiapan untuk menggantikannya. Mulailah dari yang kecil dan beri sesuatu sebagai balasan.') +
         chat('Pembuka yang lebih ringan', 'Satu kasus, satu waktu, dan kamu yang menulis.',
           { who: 'Kamu', text: 'Kasus kemarin yang dari cabang utara itu menarik. Boleh aku duduk sepuluh menit dan mencatat caranya?', me: true },
           { who: 'Orang lama', text: 'Boleh. Tapi itu cuma kebiasaan, tidak ada aturannya.' },
           { who: 'Kamu', text: 'Justru itu. Kutulis, nanti tolong dikoreksi. Biar besok mereka tidak perlu meneleponmu saat cuti.', me: true }) +
-        p('Cantumkan namanya sebagai sumber di catatan itu. Pengakuan kecil semacam ini sering kali belum pernah ia terima.') },
+        p('Cantumkan namanya sebagai sumber di catatan itu. Pengakuan kecil semacam ini sering kali belum pernah ia terima.') +
+        p('Lakukan satu kasus setiap kali, dan biarkan ia yang menentukan mana yang paling merepotkan. Setelah beberapa catatan terkumpul, tunjukkan bahwa seseorang sudah memakainya untuk menyelesaikan kasus tanpa menelepon. Bukti kecil itu lebih membujuk daripada ajakan mana pun.') },
       { id: 'hatihati', title: 'Yang perlu dijaga', body:
         p('Map berisi kasus ganjil biasanya memuat nama, alamat, dan cerita orang. Tulis polanya, tinggalkan identitasnya. Dan jangan menyalin isinya ke alat mana pun sebelum tahu kebijakan kantormu.',
           'Bersiaplah juga menemukan kebiasaan yang tidak sejalan dengan aturan resmi. Tugasmu mencatat dan membawanya kepada orang yang berwenang, dengan cara yang tidak menjebak orang yang sudah berbaik hati bercerita. Katakan kepadanya lebih dulu.') },

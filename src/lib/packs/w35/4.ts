@@ -1,4 +1,4 @@
-import { p, ul, ol, b, c, quote, table, vs, checks, story, chat, hub, iceberg, quad, anatomy, dots, fig, node, arr, row, ask } from '../../blog-html';
+import { p, ul, ol, b, c, quote, table, vs, checks, story, chat, hub, iceberg, quad, anatomy, dots, fig, node, arr, row } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -15,7 +15,8 @@ export const points: Point[] = [
         hub('Yang menopang satu tiket', 'Baru enam. Daftar lengkapnya bisa dua kali lipat.', 'Tiket travel', 'kode kita di tengah',
           ['Nama domain', 'diperpanjang tahunan'], ['Sertifikat', 'masa berlaku pendek'], ['Gerbang bayar', 'aturannya milik penyedia'],
           ['Notifikasi', 'lewat layanan OS'], ['Akun toko aplikasi', 'dipegang satu orang'], ['Kartu kantor', 'membayar separuhnya']) +
-        p('Lanjutkan, dan muncul lagi: versi OS di HP penumpang, pustaka pembuat kode QR, kartu data di tablet petugas pangkalan, jam server, tempat cadangan data, dan satu lembar kerja daring tempat jadwal disalin setiap pagi oleh admin. Yang terakhir itu biasanya membuat ruangan hening sebentar.') },
+        p('Lanjutkan, dan muncul lagi: versi OS di HP penumpang, pustaka pembuat kode QR, kartu data di tablet petugas pangkalan, jam server, tempat cadangan data, dan satu lembar kerja daring tempat jadwal disalin setiap pagi oleh admin. Yang terakhir itu biasanya membuat ruangan hening sebentar.') +
+        p('Mengikuti satu penumpang lebih ampuh daripada mengingat-ingat dari meja, karena kamu dipaksa melewati setiap langkah. Lakukan juga perjalanan kedua sebagai petugas pangkalan. Orang yang bekerja di balik layar sering memakai alat dan kebiasaan yang tidak pernah terlihat oleh penumpang.') },
       { id: 'kolom', title: 'Tiga kolom yang membuatnya berguna', body:
         p('Daftar nama saja akan terasa memuaskan lalu dilupakan. Tambahkan tiga kolom di samping setiap baris:') +
         table(['Kolom', 'Pertanyaannya', 'Kenapa perlu'],
@@ -27,7 +28,8 @@ export const points: Point[] = [
         p('Setelah penuh, jangan langsung memperbaiki dari baris pertama. Bacalah menurut kolom. Kolom pemegang yang berisi nama sama di banyak baris berarti satu orang tidak boleh sakit. Kolom tanggal yang berdekatan berarti ada bulan yang berat. Kolom tanda yang kosong berarti pemakai akan tahu lebih dulu daripada kamu.') +
         quad('Baris mana yang didahulukan', 'Mulai dari yang paling merusak dan paling senyap.',
           ['Ada tandanya', 'Tanpa tanda'], ['Akibatnya besar', 'Akibatnya kecil'],
-          [['Siapkan rencana', 'Gerbang bayar mati'], ['Kerjakan dulu', 'Lembar jadwal tidak tersalin'], ['Biarkan', 'Peta gagal dimuat'], ['Catat saja', 'Statistik kunjungan berhenti']]) },
+          [['Siapkan rencana', 'Gerbang bayar mati'], ['Kerjakan dulu', 'Lembar jadwal tidak tersalin'], ['Biarkan', 'Peta gagal dimuat'], ['Catat saja', 'Statistik kunjungan berhenti']]) +
+        p('Bacalah tabel itu bersama satu orang lain. Orang yang tidak ikut menulisnya akan bertanya hal sederhana seperti “kalau tablet pangkalan hilang, bagaimana?”, dan pertanyaan seperti itu menambah baris baru. Setelah itu pilih satu baris yang paling membuat kalian berdua diam. Baris itu pekerjaan pertama, dan sisanya boleh menunggu giliran.') },
       { id: 'geser', title: 'Yang berubah di kepalamu', body:
         p('Sebelum ada daftar, merawat aplikasi berarti merawat kode. Kamu membayangkan berkas, fungsi, dan bug. Sesudahnya terlihat bahwa kode hanya salah satu penghuni, dan sebagian besar penghuni lain bekerja menurut kalender milik orang.',
           'Perubahan itu juga menggeser pembagian tugas. Memperpanjang domain, membaca surel penyedia, atau memastikan kartu kantor aktif tidak membutuhkan programmer. Admin yang teliti bisa memegangnya dengan baik, asalkan barisnya tertulis.') },
@@ -66,7 +68,8 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Kalau pengingat mati, ketahuannya dari log.', me: true },
           { who: 'Rekan', text: 'Siapa yang membuka log-nya?' },
           { who: 'Kamu', text: '...tidak ada yang rutin.', me: true },
-          { who: 'Rekan', text: 'Berarti tandanya belum ada. Tulis kosong saja.' }) },
+          { who: 'Rekan', text: 'Berarti tandanya belum ada. Tulis kosong saja.' }) +
+        p('Bedakan juga tanda dari akibat. “Studio sepi” adalah akibat, dan akibat bisa punya banyak penyebab: hujan, tanggal tua, atau pesaing baru di seberang jalan. Orang akan lebih dulu menduga penyebab yang mereka kenal. Tanda yang baik menunjuk langsung ke bagian yang mati, tanpa menyuruh siapa pun menebak.') },
       { id: 'tanda', title: 'Cara mengenali bagian yang senyap', body:
         p('Bagian yang membuatmu buntu umumnya punya ciri serupa:') +
         ul('Berjalan di latar belakang atau pada malam hari.',
@@ -80,11 +83,13 @@ export const points: Point[] = [
           b('Perkirakan jedanya.') + ' Kalau berhenti hari ini, berapa lama sampai seseorang curiga? Untuk studio itu mungkin dua atau tiga pekan.',
           b('Pilih tanda termurah.') + ' Pakai pesan harian sederhana: “Pengingat terkirim hari ini: 6”.',
           b('Lanjutkan ke baris keenam.') + ' Selesaikan daftarnya dulu. Mungkin ada kekosongan yang lebih parah di bawah.') +
-        p('Langkah kedua sering dilupakan karena kita sedang dalam suasana mendata. Sisihkan satu menit untuk memastikannya. Temuan “ternyata sudah mati sejak bulan lalu” akan mengubah seluruh rencana hari itu.') },
+        p('Langkah kedua sering dilupakan karena kita sedang dalam suasana mendata. Sisihkan satu menit untuk memastikannya. Temuan “ternyata sudah mati sejak bulan lalu” akan mengubah seluruh rencana hari itu.') +
+        p('Kalau kamu mendata bersama tim, ucapkan kebuntuan itu keras-keras. “Aku tidak tahu apa tandanya, ada yang tahu?” Kadang resepsionis studio menjawab bahwa ia selalu menerima balasan “oke” dari pelanggan, dan akhir-akhir ini balasan itu jarang datang. Tanda yang kamu cari ternyata sudah ada di HP seseorang, hanya belum pernah dianggap sebagai tanda.') },
       { id: 'hitungan', title: 'Kenapa angka harian bekerja', body:
         fig('Mengubah ketiadaan menjadi kabar', 'Angka nol dan pesan yang tidak datang kini sama-sama punya arti.',
           row(node('Pengingat jalan'), arr(), node('“Terkirim: 6”', 'normal'), arr(), node('“Terkirim: 0”', 'ada yang salah', true), arr(), node('Tidak ada pesan', 'pelapornya mati'))) +
-        p('Pesan ini punya kelemahan. Setelah beberapa pekan orang berhenti membacanya, dan hilangnya sebuah pesan sulit disadari manusia. Anggap sebagai langkah awal. Selanjutnya, biarkan mesin lain yang memperhatikan bila angkanya nol atau kabarnya tidak datang.') },
+        p('Pesan ini punya kelemahan. Setelah beberapa pekan orang berhenti membacanya, dan hilangnya sebuah pesan sulit disadari manusia. Anggap sebagai langkah awal. Selanjutnya, biarkan mesin lain yang memperhatikan bila angkanya nol atau kabarnya tidak datang.') +
+        p('Sertakan pula angka pembandingnya. “Terkirim: 6 dari 6 jadwal besok” bisa dinilai oleh siapa saja, termasuk orang baru. Angka enam sendirian hanya berarti bagi orang yang hafal jadwalnya. Tambahan tiga kata itu mengubah laporan menjadi pemeriksaan kecil yang selesai dalam sekali lihat.') },
       { id: 'batas', title: 'Tidak semua kekosongan harus diisi', body:
         p('Kalau bagian yang senyap itu hanya menghitung jumlah pengunjung halaman galeri, menemukannya tiga pekan kemudian tidak merugikan siapa pun. Tulis “kosong, dibiarkan” beserta alasannya, lalu lewati. Keputusan sadar seperti itu berbeda dengan kekosongan yang tidak pernah dilihat.',
           'Sisihkan tenagamu untuk baris yang diam dan mahal. Biasanya hanya dua atau tiga dari seluruh daftar. Kamu akan mengenalinya dari rasa tidak enak yang muncul begitu pulpenmu berhenti.') },
@@ -99,7 +104,8 @@ export const points: Point[] = [
     sections: [
       { id: 'prinsip', title: 'Rusak dan ketahuan adalah dua kejadian', body:
         p('Pemancar mati pukul sebelas. Seorang pendengar menelepon pukul dua belas. Di antara keduanya ada satu jam yang tidak tercatat di mana pun, dan justru di situ kerugiannya terkumpul.',
-          'Kita sering membahas seberapa sering sesuatu rusak. Sama pentingnya, seberapa lama ia rusak sebelum ada yang tahu. Prinsipnya: ' + b('setiap hal yang kamu andalkan perlu punya cara memberi kabar ketika ia berhenti') + '. Tanpa itu, tugas memberi kabar jatuh ke orang yang dirugikan.') },
+          'Kita sering membahas seberapa sering sesuatu rusak. Sama pentingnya, seberapa lama ia rusak sebelum ada yang tahu. Prinsipnya: ' + b('setiap hal yang kamu andalkan perlu punya cara memberi kabar ketika ia berhenti') + '. Tanpa itu, tugas memberi kabar jatuh ke orang yang dirugikan.') +
+        p('Jeda itu juga menentukan ukuran perbaikannya. Kalau studio tahu setelah satu menit, penyiar cukup mengulang satu kalimat. Setelah satu jam, ada tamu yang wawancaranya hilang dan pengiklan yang harus diberi penjelasan. Kerusakannya sama persis, dan yang membesarkannya hanyalah waktu.') },
       { id: 'rantai', title: 'Apa yang layak disebut tanda', body:
         p('Tanda yang baik memenuhi empat syarat. Ia muncul sendiri tanpa dicari, sampai kepada orang yang bisa bertindak, datang cukup cepat, dan mengatakan sesuatu yang jelas.') +
         dots('Menilai beberapa calon tanda', 'Penilaian kasar untuk kasus radio tadi.',
@@ -124,7 +130,8 @@ export const points: Point[] = [
           ['Pekerjaan malam tidak jalan', 'Laporan hadir yang ditunggu', 'Cadangan wajib lapor sebelum pukul enam'],
           ['Hasilnya ada tetapi keliru', 'Pemeriksaan kewajaran', 'Total harian nol, atau sepuluh kali biasanya'],
           ['Akan habis pada tanggal tertentu', 'Pengingat beberapa pekan lebih awal', 'Domain dan sertifikat']) +
-        p('Baris kedua sering paling mengubah keadaan. Kebiasaan umum adalah mengirim kabar saat gagal. Pekerjaan yang tidak pernah dimulai tidak akan sempat gagal, jadi lebih aman mewajibkannya lapor saat berhasil, lalu membunyikan alarm kalau laporannya tidak datang.') },
+        p('Baris kedua sering paling mengubah keadaan. Kebiasaan umum adalah mengirim kabar saat gagal. Pekerjaan yang tidak pernah dimulai tidak akan sempat gagal, jadi lebih aman mewajibkannya lapor saat berhasil, lalu membunyikan alarm kalau laporannya tidak datang.') +
+        p('Tulis tanda itu sebagai kalimat lengkap di kolomnya: siapa menerima apa, lewat mana, dan dalam berapa lama. “Penjaga studio menerima pesan di HP dalam lima menit” bisa diuji. “Ada notifikasi” tidak bisa, karena tidak menyebut siapa yang akan bangun ketika notifikasi itu datang.') },
       { id: 'batas', title: 'Batas dari prinsip ini', body:
         p('Setiap tanda menuntut perhatian, dan perhatian terbatas. Kalau semua baris kamu beri alarm, orang akan membisukan semuanya. Untuk hal yang akibatnya ringan, tanda berupa catatan yang dibaca sebulan sekali sudah cukup.',
           'Ada pula kegagalan yang tidak bisa ditangkap mesin. Siaran bisa berjalan jernih dengan lagu yang salah. Untuk itu kamu tetap butuh manusia yang sesekali mendengarkan.',
@@ -146,7 +153,8 @@ export const points: Point[] = [
         iceberg('Ketergantungan aplikasi rental', 'Yang di atas air bisa dilihat dengan satu perintah.', 'Pustaka di berkas proyek',
           'Domain dan sertifikat', 'Akun pengembang di toko aplikasi', 'Kartu data pada pelacak di mobil', 'Kartu kredit pembayar server', 'Jam server untuk menghitung denda', 'Admin yang menyetujui dokumen tiap pagi') +
         p('Baris jam server mungkin membuatmu mengernyit. Denda keterlambatan dihitung dari selisih waktu. Kalau jam server meleset satu jam, pelanggan yang tepat waktu ditagih, dan kodenya benar sampai huruf terakhir.',
-          'Baris admin lebih mengejutkan lagi. Kalau satu orang harus menekan Setuju sebelum mobil keluar, aplikasi itu bergantung pada kehadirannya. Ketika ia cuti tanpa pengganti, bagi pelanggan rasanya persis seperti server mati.') },
+          'Baris admin lebih mengejutkan lagi. Kalau satu orang harus menekan Setuju sebelum mobil keluar, aplikasi itu bergantung pada kehadirannya. Ketika ia cuti tanpa pengganti, bagi pelanggan rasanya persis seperti server mati.') +
+        p('Baris kartu data lebih sederhana dan sama merepotkannya. Pelacak di mobil mengirim posisi lewat kartu prabayar. Saat masa aktifnya lewat, mobil itu seolah berhenti di tempat terakhir. Peta di kantor tetap menampilkan titik yang rapi, dan orang akan mencari mobilnya di sana.') },
       { id: 'biaya', title: 'Harga dari definisi yang sempit', body:
         p('Tim yang memegang definisi sempit akan rajin di satu tempat dan kosong di tempat lain. Mereka memperbarui pustaka setiap bulan, lalu suatu pagi aplikasinya hilang dari toko karena akun pengembangnya ditutup. Surel verifikasinya dikirim ke karyawan yang sudah pindah.') +
         table(['Yang putus', 'Lama memperbaiki', 'Kenapa'],
@@ -154,7 +162,8 @@ export const points: Point[] = [
           ['Sertifikat habis', 'Jam', 'Perbarui, asal aksesnya ada'],
           ['Akun terkunci', 'Hari sampai pekan', 'Menunggu verifikasi pihak lain'],
           ['Domain diambil orang', 'Bisa selamanya', 'Bergantung pada pemilik baru']) +
-        p('Angka waktunya perkiraan umum. Polanya yang penting: makin jauh ketergantungan dari kode, makin sedikit yang bisa kamu lakukan sendiri saat ia putus. Pustaka punya tombol mundur. Akun dan domain tidak.') },
+        p('Angka waktunya perkiraan umum. Polanya yang penting: makin jauh ketergantungan dari kode, makin sedikit yang bisa kamu lakukan sendiri saat ia putus. Pustaka punya tombol mundur. Akun dan domain tidak.') +
+        p('Ada kerugian lain yang lebih halus. Karena pustaka terlihat terurus, tim merasa urusan ketergantungan sudah selesai. Laporan pemindai keamanan berwarna hijau, rapat berjalan lancar, dan tidak ada yang bertanya siapa pemilik akun pengembangnya. Rasa aman dari satu bagian ikut menutupi bagian yang belum pernah dilihat.') },
       { id: 'ganti', title: 'Definisi yang lebih berguna', body:
         p('Pakai yang ini: ' + b('ketergantungan adalah segala hal yang bisa menghentikan aplikasi walau tidak satu baris kode pun berubah.') + ' Dengan definisi itu, pencariannya memakai pertanyaan, dan perintah terminal hanya menjawab sebagian.') +
         ul('Apa yang harus dibayar supaya ini tetap jalan?',
@@ -162,7 +171,9 @@ export const points: Point[] = [
           'Benda apa di lapangan yang harus menyala?',
           'Siapa yang harus melakukan sesuatu dengan tangan, setiap hari atau setiap bulan?',
           'Aturan siapa yang harus kita patuhi supaya tetap diizinkan?') +
-        p('Pertanyaan terakhir menangkap aturan toko aplikasi, ketentuan penyedia pesan, sampai peraturan pemerintah. Mereka jarang disebut ketergantungan, padahal bisa menutup aplikasi dalam sehari.') },
+        p('Pertanyaan terakhir menangkap aturan toko aplikasi, ketentuan penyedia pesan, sampai peraturan pemerintah. Mereka jarang disebut ketergantungan, padahal bisa menutup aplikasi dalam sehari.') +
+        p('Bertanyalah juga kepada orang di luar tim teknis. Bagian keuangan mengenal ketergantungan dalam bentuk tagihan, bagian operasional mengenalnya dalam bentuk benda, dan admin mengenalnya dalam bentuk pekerjaan pagi. Gabungan tiga sudut pandang itu lebih lengkap daripada berkas mana pun di repositori.',
+          'Setelah terkumpul, simpan hasilnya di dekat kode, misalnya dalam satu halaman di repositori. Dengan begitu orang yang membuka berkas pustaka juga menemukan sisanya.') },
       { id: 'saat-benar', title: 'Kapan daftar pustaka memang cukup', body:
         p('Kalau kamu membuat pustaka kecil untuk dipakai programmer lain, tanpa server dan tanpa akun, berkas proyekmu hampir menceritakan semuanya. Tambahkan versi bahasa dan alat pembangunnya, lalu selesai. Latihan kuliah yang berjalan di laptop sendiri juga begitu.',
           'Pustaka juga tetap layak diawasi. Ia membawa celah keamanan dan bisa ditinggalkan pembuatnya. Mitos ini keliru karena kurang luas, jadi jangan berhenti memperhatikan bagian yang sudah kamu kenal.',
@@ -186,7 +197,8 @@ export const points: Point[] = [
           { at: 'Pintu 2', title: 'Tagihan bulanan', text: 'Mutasi kartu dan faktur. Ketemu biaya domain dan layanan surel yang tidak disebut siapa pun.', tag: 'sering mengejutkan' },
           { at: 'Pintu 3', title: 'Izin di HP', text: 'Kamera, notifikasi, penyimpanan. Setiap izin berarti bergantung pada aturan OS.' },
           { at: 'Pintu 4', title: 'Kotak surel penyedia', text: 'Cari kata “berakhir”, “expire”, dan “perubahan”. Ketemu satu pengumuman yang belum dibaca.', tag: 'temuan', mood: 'down' }) +
-        p('Kalau kamu tidak punya akses ke salah satu pintu, itu pun sebuah temuan. Tulis baris “akses surel penyedia: dipegang wali murid lama” dan lanjutkan.') },
+        p('Kalau kamu tidak punya akses ke salah satu pintu, itu pun sebuah temuan. Tulis baris “akses surel penyedia: dipegang wali murid lama” dan lanjutkan.') +
+        p('Saat menelusuri, catat dan lanjutkan. Kamu akan menemukan hal yang ingin segera dibetulkan, misalnya pengumuman yang belum dibaca tadi. Tulis saja satu baris. Begitu kamu berhenti untuk memperbaikinya, pintu berikutnya tidak akan sempat dibuka, dan mungkin justru di sana ada yang lebih mendesak.') },
       { id: 'hasil', title: 'Hasil sementaranya', body:
         table(['Nama', 'Untuk apa', 'Pemegang', 'Habis', 'Tanda kalau mati'],
           ['Server', 'Semua data', 'Wali murid lama', 'Tagihan tgl 5', 'Aplikasi gagal dibuka'],
@@ -195,7 +207,8 @@ export const points: Point[] = [
           ['Domain', 'Alamat server', 'Bendahara', '20 Juni', ''],
           ['Akun toko aplikasi', 'Merilis versi baru', '', '', ''],
           ['Layanan surel', 'Lupa kata sandi', 'Wali murid lama', '', '']) +
-        p('Tahan keinginan untuk mengisi sel kosong dengan dugaan. ' + b('Sel kosong adalah hasil kerjamu') + ', sama berharganya dengan sel yang terisi. Isian “mungkin bendahara” akan dibaca orang lain sebagai “bendahara”.') },
+        p('Tahan keinginan untuk mengisi sel kosong dengan dugaan. ' + b('Sel kosong adalah hasil kerjamu') + ', sama berharganya dengan sel yang terisi. Isian “mungkin bendahara” akan dibaca orang lain sebagai “bendahara”.') +
+        p('Baca tabelnya menurun, kolom demi kolom. Tiga kali nama wali murid lama muncul, dan kolom terakhir kosong pada empat baris. Dua pola itu tidak terlihat ketika informasinya masih tersebar di kotak surel dan ingatan orang, padahal semua datanya sudah ada sejak dulu.') },
       { id: 'ubah', title: 'Menit 22–28: ubah kekosongan menjadi tugas', body:
         p('Baca tabelnya sekali lagi dan pilih paling banyak tiga tugas. Pakai urutan ini: hal yang tidak ada pemegangnya, lalu yang tanggalnya paling dekat, lalu yang mati tanpa tanda.') +
         ol('Minta wali murid lama menambahkan satu pengurus ke akun server dan penyimpanan. Ini didahulukan, karena tiga baris bertumpu pada satu orang yang sudah tidak terlibat.',
@@ -239,7 +252,8 @@ export const points: Point[] = [
           'Kalau semua kartu pembayaran kantor diganti hari ini, apa yang ikut mati?',
           'Apa yang kamu kerjakan rutin dan belum pernah kamu ceritakan, karena rasanya terlalu sepele?',
           'Apa yang dulu dipasang dengan kata “sementara” dan masih ada?') +
-        p('Perhatikan pertanyaan yang membuatmu tertawa kecil atau langsung menyebut satu nama. Tawa itu biasanya tanda kamu sudah lama tahu, hanya belum pernah menuliskannya.') },
+        p('Perhatikan pertanyaan yang membuatmu tertawa kecil atau langsung menyebut satu nama. Tawa itu biasanya tanda kamu sudah lama tahu, hanya belum pernah menuliskannya.') +
+        p('Beri waktu untuk menjawab. Jawaban pertama biasanya hal yang sudah dikenal semua orang. Yang mengejutkan muncul setelah jeda, sering diawali kata “eh, sebenarnya”. Kalau kamu mengajukan pertanyaan ini dalam rapat, minta orang menuliskannya dulu supaya yang pendiam juga terdengar.') },
       { id: 'arti', title: 'Membaca jawabanmu', body:
         quad('Seberapa genting temuanmu?', 'Kotak yang disorot perlu dibicarakan dengan orang lain secepatnya.',
           ['Mudah diganti', 'Sulit diganti'], ['Banyak yang bertumpu', 'Sedikit yang bertumpu'],
@@ -247,7 +261,8 @@ export const points: Point[] = [
         table(['Kalau yang muncul...', 'Coba tanyakan lebih jauh'],
           ['Sebuah benda', 'Apa yang dikerjakannya, dan bisakah dijalankan di tempat yang diawasi?'],
           ['Seorang manusia', 'Apakah ia ingin terus memegangnya, dan siapa yang bisa belajar darinya?'],
-          ['Tidak ada sama sekali', 'Kepada siapa pertanyaan ini belum diajukan? Bagian keuangan dan admin sering tahu lebih banyak.']) },
+          ['Tidak ada sama sekali', 'Kepada siapa pertanyaan ini belum diajukan? Bagian keuangan dan admin sering tahu lebih banyak.']) +
+        p('Pikirkan juga berapa lama hal itu sudah menopang pekerjaan orang. Tumpuan yang bertahan lima tahun tanpa masalah tidak otomatis aman, karena benda menua dan orang berpindah. Lamanya justru menunjukkan seberapa banyak kebiasaan yang telah tumbuh di atasnya, dan itu yang membuat penggantiannya perlu dilakukan pelan-pelan.') },
       { id: 'hormat', title: 'Hati-hati saat menemukannya', body:
         p('Di balik setiap solusi aneh ada orang yang pernah menyelesaikan masalah dengan alat yang tersedia. Laptop di bawah meja itu mungkin dipasang dalam satu malam supaya gaji bisa dibayarkan keesokan harinya. Bertahan lima tahun adalah pencapaian, walaupun tidak direncanakan.',
           'Kalau kamu membuka obrolan dengan “siapa yang memasang ini?”, orang akan berhenti bercerita. Cerita itulah yang kamu perlukan untuk menggantinya dengan aman.') +
@@ -261,7 +276,8 @@ export const points: Point[] = [
         p('Ajukan pertanyaan nomor empat kepada satu orang di luar tim teknis: “Apa yang kamu kerjakan rutin supaya sistem ini tetap jalan?” Dengarkan sampai selesai. Lalu tulis satu baris berisi nama hal itu, siapa yang memegang, dan apa yang terjadi kalau berhenti.') +
         quote('“[Hal ini] dikerjakan [siapa] setiap [kapan]. Kalau berhenti, [akibatnya], dan yang pertama tahu adalah [siapa].”') +
         p('Jangan memperbaikinya hari ini juga. Mengganti tumpuan lama tanpa memahaminya sering menimbulkan kerusakan baru. Untuk sekarang cukup buat ia terlihat, dan beri tahu orangnya bahwa pekerjaan sunyi itu penting.',
-          'Kalau yang kamu temukan adalah dirimu sendiri, yaitu semuanya bertumpu padamu, langkahnya berbeda sedikit. Pilih satu hal, tuliskan caranya, lalu minta orang lain menjalankannya sambil kamu hanya menonton.') },
+          'Kalau yang kamu temukan adalah dirimu sendiri, yaitu semuanya bertumpu padamu, langkahnya berbeda sedikit. Pilih satu hal, tuliskan caranya, lalu minta orang lain menjalankannya sambil kamu hanya menonton.') +
+        p('Setelah kalimatnya jadi, bacakan kembali kepada orang yang bercerita. Ia hampir pasti akan mengoreksi satu bagian kecil, misalnya bahwa pada akhir bulan caranya berbeda. Koreksi kecil seperti itu sulit ditemukan dengan cara lain, dan sering menjadi bagian yang paling menentukan ketika suatu hari pekerjaannya harus dipindahkan.') },
     ],
   },
 ];

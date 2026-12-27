@@ -65,7 +65,8 @@ export const points: Point[] = [
         p('Percakapan ini hampir berakhir dengan buruk. Kamu memeriksa aplikasi dengan aplikasi itu sendiri, lalu memakai hasilnya untuk menenangkan orang yang berdiri di depan kulkas.') },
       { id: 'terjadi', title: 'Yang sedang terjadi', body:
         p('Dua sumber informasi berselisih, dan keduanya tidak setara. Perawat itu punya pengamatan langsung. Aplikasi punya laporan tentang pengamatan, yang harus menempuh sensor, jaringan, server, dan penyimpanan di HP sebelum sampai ke matamu. Setiap persinggahan bisa menahan kabar lama.',
-          'HP-mu yang menampilkan angka sama juga tidak menambah bukti. Dua HP membaca dari server yang sama, jadi keduanya akan keliru dengan cara yang sama. Rasanya seperti bertanya kepada dua orang yang membaca koran edisi kemarin, lalu menyimpulkan beritanya terbukti.') },
+          'HP-mu yang menampilkan angka sama juga tidak menambah bukti. Dua HP membaca dari server yang sama, jadi keduanya akan keliru dengan cara yang sama. Rasanya seperti bertanya kepada dua orang yang membaca koran edisi kemarin, lalu menyimpulkan beritanya terbukti.') +
+        p('Keraguan pelapor juga perlu dibaca. Ia menulis “maaf” dan “mungkin” karena layar tampak lebih berwibawa daripada tangannya sendiri. Kalau kamu ikut membela layar, kamu menguatkan keraguan itu, dan pengamatan terbaik yang tersedia pagi itu akan ditarik kembali oleh pemiliknya.') },
       { id: 'tanda', title: 'Tanda bahwa angkanya basi', body:
         p('Ada beberapa ciri yang bisa kamu lihat tanpa membuka kode:') +
         ul('Angkanya sama persis dengan yang kamu lihat tadi, sampai ke belakang koma. Suhu sungguhan selalu bergoyang sedikit.',
@@ -80,7 +81,8 @@ export const points: Point[] = [
           { at: 'Menit 4–5', title: 'Kabari pemakai lain', text: 'Tempat lain mungkin sedang percaya pada angka yang sama.' },
           { at: 'Menit 5–7', title: 'Simpan bukti', text: 'Tangkapan layar, jam pembaruan terakhir, versi aplikasi, dan model HP.' },
           { at: 'Menit 7–10', title: 'Cek lebarnya', text: 'Satu kulkas atau semua? Satu puskesmas atau semua? Jawabannya menentukan arah pencarian.' }) +
-        p('Perbaikan belum muncul di daftar itu. Dalam sepuluh menit pertama, tugasmu adalah memastikan tidak ada orang yang mengambil keputusan berdasarkan angka mati. Setelah itu kamu boleh mencari penyebab dengan tenang, dan mungkin butuh waktu lama.') },
+        p('Perbaikan belum muncul di daftar itu. Dalam sepuluh menit pertama, tugasmu adalah memastikan tidak ada orang yang mengambil keputusan berdasarkan angka mati. Setelah itu kamu boleh mencari penyebab dengan tenang, dan mungkin butuh waktu lama.') +
+        p('Kalau kamu berdua dengan rekan, bagi perannya sejak awal. Satu orang hanya berbicara dengan lapangan, satu orang lagi hanya menelusuri sistem. Orang yang mengerjakan keduanya sekaligus biasanya tenggelam di layar, lalu lupa mengabari pukul yang sudah dijanjikan. Kalau kamu sendirian, pasang pengingat untuk kabar berikutnya sebelum membuka apa pun di server. Kabar “belum ketemu, masih dicari” tetap membantu orang yang sedang menjaga kulkas.') },
       { id: 'balasan', title: 'Balasan yang lebih berguna', body:
         p('Kembali ke percakapan tadi. Ganti tebakan dengan permintaan yang bisa dikerjakan:') +
         quote('“Terima kasih, laporan ini penting. Untuk sekarang jangan pakai angka di aplikasi. Boleh ukur dengan termometer kulkas dan ikuti prosedur suhu meragukan? Aku cek dari sisi server dan mengabari lagi lima belas menit lagi, ketemu atau belum.”') +
@@ -115,7 +117,8 @@ export const points: Point[] = [
           ['Kurs untuk gambaran', '1 jam', '1 hari', '1 minggu'],
           ['Jam buka kantor', '1 bulan', '6 bulan', 'Setelah libur nasional baru']) +
         p('Tiga tingkat itu bisa langsung diterjemahkan ke tampilan. Segar: tampil biasa. Diragukan: umur muncul di dekat angka dengan warna peringatan. Jangan dipakai: angkanya memudar atau hilang, digantikan kalimat tentang apa yang sebaiknya dilakukan.',
-          'Letakkan umur ' + b('di sebelah angkanya') + '. Tulisan di pojok bawah umumnya baru dibaca sesudah ada kejadian. Pakai juga bahasa jarak, seperti “12 menit lalu”, karena “07.48” memaksa orang melihat jam dan mengurangi sendiri.') },
+          'Letakkan umur ' + b('di sebelah angkanya') + '. Tulisan di pojok bawah umumnya baru dibaca sesudah ada kejadian. Pakai juga bahasa jarak, seperti “12 menit lalu”, karena “07.48” memaksa orang melihat jam dan mengurangi sendiri.') +
+        p('Jangan menebak angka itu sendirian. Tanyakan kepada pemakainya, “Kalau angka ini terlambat setengah jam, apa yang bisa salah?” Jawaban mereka sering mengejutkan. Penumpang mungkin memaafkan jadwal yang meleset semenit, sedangkan penjaga toko tidak akan memaafkan stok yang salah satu barang pun saat pembelinya sudah berdiri di depan kasir.') },
       { id: 'lain', title: 'Prinsip yang sama di dapur', body:
         p('Dapur restoran yang tertib menempelkan label tanggal pada setiap wadah. Sup kemarin dan sup tadi pagi bisa terlihat identik. Tanpa label, juru masak harus mencium, menebak, atau bertanya kepada orang yang sedang libur.',
           'Label itu tidak membuat supnya lebih segar. Ia hanya membuat umur terlihat, sehingga keputusan membuang atau memakai bisa diambil siapa saja. Aplikasi yang menampilkan umur data bekerja dengan cara yang sama: datanya tetap lama, tetapi orang bisa memutuskan dengan benar.') },
@@ -127,7 +130,8 @@ export const points: Point[] = [
       { id: 'batas', title: 'Kapan umur tidak perlu ditampilkan', body:
         p('Resep masakan, artikel, atau nama provinsi tidak butuh label menit. Menempelkan umur pada semuanya justru melatih orang mengabaikannya, termasuk di tempat yang penting.',
           'Menyimpan data terakhir juga tetap ide yang baik. Aplikasi yang bisa dibuka tanpa sinyal sangat menolong, dan prinsip ini tidak melarangnya. Yang diminta hanya kejujuran kecil di samping angka.',
-          'Untuk menguji apakah suatu layar membutuhkannya, bayangkan angkanya berasal dari kemarin dan tidak ada yang memberi tahu. Kalau seseorang bisa mengambil langkah yang keliru karenanya, tampilkan umurnya.') },
+          'Untuk menguji apakah suatu layar membutuhkannya, bayangkan angkanya berasal dari kemarin dan tidak ada yang memberi tahu. Kalau seseorang bisa mengambil langkah yang keliru karenanya, tampilkan umurnya.') +
+        p('Kalau kamu harus memilih satu layar untuk dimulai, ambil yang angkanya sering dibacakan kepada orang lain, misalnya lewat telepon atau pengeras suara. Begitu sebuah angka diucapkan, umurnya hilang sama sekali. Orang yang mendengarnya tidak bisa melihat tulisan kecil apa pun, jadi pembacanya harus lebih dulu sadar bahwa angka itu sudah tua.') },
     ],
   },
   {
@@ -147,13 +151,15 @@ export const points: Point[] = [
           'Ia ' + b('merasa perlu') + ' melapor, dan punya waktu untuk itu.',
           'Ia ' + b('tahu ke mana') + ' harus melapor, dan laporannya diteruskan.') +
         p('Sekarang ambil contoh formulir pendaftaran di situs sebuah kursus menjahit. Calon peserta mengisi, menekan Kirim, dan membaca “Terima kasih, kami akan menghubungi Anda”. Di belakang layar, surel ke pengelola gagal terkirim sejak kata sandi akun surelnya diganti.',
-          'Periksa rantainya. Kerusakannya tidak terlihat, karena layarnya berterima kasih. Calon peserta mengira kursusnya lambat membalas, lalu mendaftar di tempat lain. Pengelola mengira peminat sedang sepi. Dua pihak sama-sama kehilangan, dan tidak ada satu pun yang punya alasan untuk mengeluh.') },
+          'Periksa rantainya. Kerusakannya tidak terlihat, karena layarnya berterima kasih. Calon peserta mengira kursusnya lambat membalas, lalu mendaftar di tempat lain. Pengelola mengira peminat sedang sepi. Dua pihak sama-sama kehilangan, dan tidak ada satu pun yang punya alasan untuk mengeluh.') +
+        p('Ada satu lagi yang sering terjadi. Orang melapor kepada pihak terdekat, misalnya resepsionis atau grup alumni, lalu laporannya berhenti di sana. Menurut pelapor, ia sudah mengeluh. Menurutmu, tidak ada keluhan. Keduanya jujur, dan jarak di antara mereka tidak terlihat dari sisi mana pun.') },
       { id: 'biaya', title: 'Harga yang dibayar diam-diam', body:
         quad('Sepi keluhan, siapa yang terkena?', 'Kotak yang disorot paling lama ketahuan, padahal kerusakannya sungguhan.',
           ['Pemakai banyak', 'Pemakai sedikit'], ['Kerusakan terlihat', 'Kerusakan tersamar'],
           [['Cepat ketahuan', 'Tombol bayar mati'], ['Menunggu satu orang', 'Laporan bulanan kosong'], ['Ketahuan dari angka', 'Surel konfirmasi hilang'], ['Bisa berbulan-bulan', 'Formulir kursus tadi']], 3) +
         p('Biaya utamanya adalah lamanya waktu. Kerusakan yang diketahui dalam sejam menyisakan beberapa pendaftar untuk dihubungi ulang. Kerusakan yang sama selama tiga bulan menyisakan pertanyaan yang tidak bisa dijawab: berapa orang yang sudah pergi?',
-          'Ada juga biaya kepercayaan. Orang yang akhirnya melapor sering menambahkan, “sebenarnya sudah lama begini”. Kalimat itu berarti mereka lebih dulu menyimpulkan bahwa tidak ada yang peduli.') },
+          'Ada juga biaya kepercayaan. Orang yang akhirnya melapor sering menambahkan, “sebenarnya sudah lama begini”. Kalimat itu berarti mereka lebih dulu menyimpulkan bahwa tidak ada yang peduli.') +
+        p('Cobalah menghitung balik untuk kursus itu. Kalau biasanya ada delapan pendaftar sebulan, sekadar contoh, tiga bulan sunyi berarti sekitar dua puluh empat orang yang merasa diabaikan. Sebagian mungkin sudah bercerita kepada temannya. Angka itu tidak akan muncul di laporan mana pun, karena sistemnya sendiri tidak tahu bahwa ia gagal.') },
       { id: 'ganti', title: 'Ganti dengan tombol uji', body:
         p('Alarm kebakaran punya tombol kecil yang sengaja memicu bunyi. Aplikasimu perlu padanannya: cara membuktikan bahwa ia bekerja, tanpa menunggu kejadian sungguhan.') +
         table(['Yang diam', 'Tombol ujinya'],
@@ -162,7 +168,8 @@ export const points: Point[] = [
           ['Cadangan data', 'Pulihkan satu berkas ke tempat terpisah'],
           ['Pengingat jadwal', 'Buat jadwal lima menit lagi untuk akun sendiri']) +
         p('Selain diuji sesekali, tandai juga kesepian yang tidak wajar. Kalau kursus itu biasanya menerima beberapa pendaftar setiap pekan, sepekan tanpa satu pun layak menimbulkan pertanyaan. Kabar otomatis semacam “tujuh hari tanpa pendaftar baru” sering lebih berguna daripada catatan error yang tidak pernah dibuka.',
-          'Lalu perpendek jalan melapor. Kalimat “Belum dihubungi dalam dua hari? Kirim pesan ke nomor ini” memberi pengguna patokan tentang kapan mereka berhak curiga.') },
+          'Lalu perpendek jalan melapor. Kalimat “Belum dihubungi dalam dua hari? Kirim pesan ke nomor ini” memberi pengguna patokan tentang kapan mereka berhak curiga.') +
+        p('Tentukan juga siapa yang menekan tombol itu dan kapan. Tombol uji yang tidak pernah ditekan sama diamnya dengan alarm yang baterainya habis. Untuk kursus tadi, cukup satu orang di hari pertama setiap bulan, dengan nama samaran yang mudah dikenali supaya tidak tercampur dengan peserta sungguhan.') },
       { id: 'saat-benar', title: 'Kapan mitos ini ternyata benar', body:
         p('Kalau aplikasinya dipakai banyak orang setiap jam, kerusakannya langsung menghalangi mereka, dan pintu melapornya jelas, sepi keluhan memang petunjuk yang cukup kuat. Tetap saja ia hanya petunjuk untuk bagian yang ramai. Halaman ganti nomor telepon di aplikasi yang sama mungkin dibuka segelintir orang.',
           'Untuk alat kecil yang kamu pakai sendiri, mitos ini juga berlaku penuh. Kamu pemakai sekaligus perawatnya, jadi kerusakan langsung sampai ke orang yang tepat.',
@@ -186,7 +193,8 @@ export const points: Point[] = [
           'Dari sisi lain, ubah datanya. Minta kasir uji memotong Rp40.000. Sekarang kenyataannya Rp2.000.',
           'Tunggu sepuluh menit, buka lagi aplikasinya, dan jangan sentuh apa-apa.',
           'Berikan HP itu kepada teman yang tidak ikut membuatnya. Tanyakan: “Saldo anak ini berapa sekarang? Dari kapan angkanya?”') +
-        p('Langkah keempat sering dilewatkan karena sedikit merepotkan. Tanpanya, angka di layar kebetulan masih benar dan pengujian terasa lolos. Kamu ingin ada selisih yang bisa ditunjuk.') },
+        p('Langkah keempat sering dilewatkan karena sedikit merepotkan. Tanpanya, angka di layar kebetulan masih benar dan pengujian terasa lolos. Kamu ingin ada selisih yang bisa ditunjuk.') +
+        p('Pilih teman yang mirip dengan pemakaimu. Sesama programmer akan mencari tanda jaringan di pojok layar dan langsung menduga jebakannya. Orang tua murid, tetangga, atau rekan dari bagian keuangan memberi jawaban yang lebih berguna. Sampaikan bahwa yang diuji adalah layarnya, supaya ia tidak merasa sedang ujian.') },
       { id: 'baca', title: 'Baca jawabannya', body:
         p('Dengarkan kalimat pertama yang keluar. Orang yang berpikir lama sebelum menjawab juga sedang memberi informasi.') +
         table(['Jawaban teman', 'Artinya', 'Tindakan'],
@@ -202,7 +210,8 @@ export const points: Point[] = [
           { name: 'Diragukan', state: 'loading', text: 'Rp42.000 · 10 menit lalu', button: 'Muat ulang' },
           { name: 'Gagal dimuat', state: 'error', text: 'Saldo terbaru belum terbaca', button: 'Coba lagi' }) +
         p('Aturannya bisa ditulis sependek ini: bandingkan waktu data dengan waktu sekarang, lalu pilih tampilan. Misalnya ' + c('umur > 5 menit') + ' masuk keadaan kedua, dan ' + c('umur > 1 jam') + ' masuk keadaan ketiga dengan angka lama ditampilkan samar.',
-          'Setelah itu ulangi pengujian dengan orang berbeda. Teman pertama sudah tahu jawabannya, jadi matanya tidak lagi polos.') },
+          'Setelah itu ulangi pengujian dengan orang berbeda. Teman pertama sudah tahu jawabannya, jadi matanya tidak lagi polos.') +
+        p('Perhatikan bahwa angka lama tidak langsung dibuang. Orang tua yang sedang berada di tempat tanpa sinyal tetap terbantu dengan mengetahui saldo semalam, selama ia tahu itu saldo semalam. Dari sana ia bisa memutuskan sendiri, misalnya membekali anaknya uang tunai untuk berjaga-jaga.') },
       { id: 'variasi', title: 'Tiga variasi yang layak dicoba', body:
         p('Mode pesawat hanya mewakili satu jenis gangguan. Setelah lolos, naikkan kesulitannya:') +
         ul(b('Jaringan ada, server mati.') + ' HP merasa tersambung, sehingga peringatan “tidak ada internet” tidak akan muncul. Arahkan versi uji ke alamat yang tidak menjawab.',
@@ -222,17 +231,18 @@ export const points: Point[] = [
   {
     no: 6, kind: 'Refleksi', slug: 'w35-06-aplikasi-yang-paling-lama-kamu-diamkan',
     title: 'Aplikasi Mana yang Paling Lama Kamu Diamkan?',
-    excerpt: 'Hampir setiap tim punya satu aplikasi yang sudah beres dan tak pernah dibuka lagi. Tujuh menit pertanyaan jujur untuk menemukan punyamu.',
+    excerpt: 'Hampir setiap tim punya satu aplikasi yang sudah beres dan tak pernah dibuka lagi. Beberapa pertanyaan jujur untuk menemukan punyamu.',
     tags: ['Refleksi', 'Perawatan'],
     lead: 'Coba sebutkan semua yang pernah kamu rilis dan masih dipakai orang. Nama yang muncul paling akhir, atau yang baru teringat setelah kamu merasa daftarnya selesai, patut diperhatikan.',
     sections: [
-      { id: 'temukan', title: 'Temukan dulu orangnya, eh, aplikasinya', body:
+      { id: 'temukan', title: 'Temukan dulu yang terlupakan', body:
         p('Aplikasi yang didiamkan jarang masuk obrolan tim, jadi ia sulit muncul kalau kamu hanya mengandalkan ingatan. Pancing dengan pertanyaan yang lebih konkret:') +
         ul('Apa yang akan ditanyakan orang kepadamu kalau mendadak mati, padahal namanya tidak ada di papan tugas?',
           'Tagihan bulanan apa yang masih berjalan untuk sesuatu yang sudah tidak dikerjakan siapa pun?',
           'Ikon apa di HP-mu yang kamu lewati setiap hari dan tidak pernah kamu ketuk?',
           'Proyek mana yang selalu kamu perkenalkan dengan kalimat “itu sudah lama jalan, aman”?') +
-        p('Mungkin jawabannya sistem peminjaman buku di perpustakaan sekolah yang kamu bantu tiga tahun lalu. Mungkin skrip pengirim laporan yang kamu tulis dalam satu sore. Ukurannya tidak penting. Yang penting, ada orang yang masih mengandalkannya.') },
+        p('Mungkin jawabannya sistem peminjaman buku di perpustakaan sekolah yang kamu bantu tiga tahun lalu. Mungkin skrip pengirim laporan yang kamu tulis dalam satu sore. Ukurannya tidak penting. Yang penting, ada orang yang masih mengandalkannya.') +
+        p('Tanyakan juga ke luar tim. Orang keuangan tahu tagihan mana yang masih dibayar, dan orang layanan tahu aplikasi mana yang masih ditanyakan pelanggan. Satu pertanyaan di grup kerja, “ada yang masih memakai sesuatu buatan kami yang jarang kami sebut?”, kadang memunculkan nama yang sudah kamu kira mati.') },
       { id: 'tanya', title: 'Lima pertanyaan untuk satu aplikasi', body:
         p('Pilih satu nama. Jawab tanpa membuka apa pun, karena yang sedang diuji adalah pengetahuanmu saat ini.') +
         ol('Kapan terakhir kali kamu membukanya sebagai pemakai?',
@@ -250,11 +260,13 @@ export const points: Point[] = [
         p('Jawaban yang buruk di sini tidak berarti kamu ceroboh. Aplikasi yang beres memang berhak mendapat perhatian lebih sedikit. Masalahnya baru muncul saat “lebih sedikit” berubah menjadi “tidak sama sekali” tanpa ada yang memutuskan.') +
         fig('Lingkaran yang membuatnya makin jauh', 'Satu kunjungan pendek sudah cukup untuk memutusnya.',
           row(node('Jarang dibuka'), arr(), node('Lupa caranya'), arr(), node('Enggan membuka', 'takut menemukan masalah', true)),
-          loop('makin enggan, makin jarang dibuka')) },
+          loop('makin enggan, makin jarang dibuka')) +
+        p('Kalau hanya satu jawaban yang mengganggumu, kerjakan yang itu. Kalau semuanya mengganggu, mulai dari pertanyaan ketiga. Selama kerusakan bisa menyamar sebagai keadaan normal, perbaikan di tempat lain sulit dinilai hasilnya, karena kamu tetap tidak akan tahu ketika sesuatu berhenti.') },
       { id: 'enggan', title: 'Kalau kamu merasa enggan', body:
         p('Mungkin saat membaca ini ada satu nama yang membuatmu sedikit tidak nyaman. Perasaan itu petunjuk yang bagus. Biasanya kamu sudah menduga ada yang tidak beres, dan memilih tidak memastikan karena belum punya waktu untuk memperbaikinya.',
           'Pisahkan dua hal itu. Menengok tidak mewajibkanmu memperbaiki hari ini. Kamu boleh membuka aplikasinya, menemukan tiga masalah, menuliskannya, lalu menutupnya kembali. Tiga masalah yang tertulis bisa dibicarakan, ditaksir, dan dijadwalkan. Firasat hanya bisa mengganggu.',
-          'Kamu juga boleh sampai pada kesimpulan lain: aplikasi ini sebaiknya ditutup. Kalau pemakainya tinggal satu orang dan ada cara yang lebih sederhana, mengakhirinya dengan baik adalah bentuk perawatan juga.') },
+          'Kamu juga boleh sampai pada kesimpulan lain: aplikasi ini sebaiknya ditutup. Kalau pemakainya tinggal satu orang dan ada cara yang lebih sederhana, mengakhirinya dengan baik adalah bentuk perawatan juga.') +
+        p('Beri batas waktu supaya kunjungan itu terasa ringan. Lima belas menit cukup untuk membuka, mencoba satu hal, dan menulis tiga baris. Setelah waktunya habis, tutup laptopnya walaupun masih penasaran. Kunjungan pendek yang selesai lebih mudah diulang daripada kunjungan panjang yang membuatmu lelah.') },
       { id: 'langkah', title: 'Satu langkah untuk hari ini', body:
         p('Buka aplikasi yang kamu pilih, jalankan satu hal yang paling sering dilakukan pemakainya, dan catat apa yang terjadi. Berhenti di sana. Belasan menit umumnya cukup.',
           'Setelah itu kirim satu pesan kepada pemakainya:') +

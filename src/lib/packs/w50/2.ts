@@ -1,4 +1,4 @@
-import { p, ul, ol, b, c, quote, table, vs, checks, story, chat, iceberg, hub, cycle, receipt, fig, node, arr, row, dots } from '../../blog-html';
+import { p, ul, ol, b, quote, table, vs, checks, story, chat, iceberg, hub, cycle, receipt, fig, node, arr, row, dots } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -27,13 +27,15 @@ export const points: Point[] = [
           ['Membaca lebih sedikit', 'karena waktunya habis.'],
           ['Tidak bisa menjelaskan', 'kode dengan nama sendiri.'],
           ['Merasa makin mudah diganti', 'dan kembali ke awal.']) +
-        p('Langkah keempat biasanya yang pertama kali terasa. Seseorang bertanya mengapa sebuah fungsi ditulis begitu, dan kamu membacanya seperti orang luar.') },
+        p('Langkah keempat biasanya yang pertama kali terasa. Seseorang bertanya mengapa sebuah fungsi ditulis begitu, dan kamu membacanya seperti orang luar.') +
+        p('Ngebut juga menular. Satu orang menutup tiket dua kali lipat, orang lain merasa harus menyusul, dan tinjauan kode menjadi formalitas karena antreannya terlalu panjang. Dalam suasana seperti itu, orang yang berhenti untuk bertanya terlihat seperti penghambat.') },
       { id: 'keluar', title: 'Menguatkan bagian yang masih menunggu', body:
         p('Putaran itu bisa dipotong pada langkah kedua. Kalau alat memberimu waktu, belanjakan sebagian untuk hal yang tidak ikut selesai ketika kodenya muncul. Tiga contoh yang bisa dimulai tanpa izin siapa pun:') +
         ul(b('Pengertian tentang bidangnya.') + ' Kalau kamu membuat aplikasi klinik, pahami bagaimana antrean pagi berjalan dan siapa yang kewalahan.',
           b('Kemampuan memeriksa.') + ' Latih menemukan kasus yang tidak terpikir oleh kode maupun tesnya.',
           b('Kemampuan menjelaskan.') + ' Tulis alasan sebuah keputusan dalam tiga kalimat yang dimengerti orang di luar tim.') +
-        p('Ketiganya berguna dengan alat apa pun, dan tetap berguna seandainya ramalan yang paling muram ternyata meleset. Itu ciri investasi yang masuk akal ketika masa depan belum jelas.') },
+        p('Ketiganya berguna dengan alat apa pun, dan tetap berguna seandainya ramalan yang paling muram ternyata meleset. Itu ciri investasi yang masuk akal ketika masa depan belum jelas.') +
+        p('Mulai dari yang paling dekat dengan pekerjaanmu sekarang. Kalau besok kamu mengubah halaman pendaftaran, habiskan dua puluh menit melihat orang memakainya sebelum menyentuh kode.') },
       { id: 'jujur', title: 'Yang tidak bisa dijanjikan', body:
         p('Tulisan ini tidak menjanjikan bahwa semua orang akan aman asalkan rajin berpikir. Sebagian tugas memang akan menyusut. Sebagian perusahaan akan menghitung dari jumlah baris, dan orang baik bisa terkena keputusan yang kurang bijak. Mengatakan sebaliknya hanya akan membuatmu merasa bersalah kalau hal buruk terjadi.',
           'Ada juga masa ketika bekerja lebih cepat memang dibutuhkan. Kalau rilis menjelang hari besar tinggal dua hari, percepat, dan pakai semua bantuan yang ada. Bedakan saja ' + b('kecepatan karena tenggat') + ' dan ' + b('kecepatan karena takut') + '. Yang pertama punya tanggal selesai. Yang kedua tidak pernah merasa cukup.') },
@@ -62,7 +64,8 @@ export const points: Point[] = [
         vs('Dua jenis asing', 'Lupa', 'Belum pernah tahu',
           ['Terasa kenal setelah beberapa baris', 'Tetap datar sampai baris terakhir'],
           ['Alasannya bisa dilacak ke percakapan', 'Tidak ada percakapan untuk dilacak'],
-          ['Cukup menyegarkan ingatan', 'Perlu memeriksa apakah aturannya benar']) },
+          ['Cukup menyegarkan ingatan', 'Perlu memeriksa apakah aturannya benar']) +
+        p('Ada ujian cepat untuk membedakannya. Tutup layar dan sebutkan dengan siapa kamu membicarakan bagian ini. Kalau ada nama atau percakapan yang muncul, kamu kemungkinan hanya lupa. Kalau yang muncul cuma ingatan tentang menekan Tab, kamu sedang berada di kolom kanan, dan membaca ulang saja tidak akan cukup. Kode bisa menjelaskan apa yang dilakukannya. Ia tidak bisa menjelaskan mengapa klinik menghendakinya.') },
       { id: 'jangan', title: 'Jangan menambal dengan tebakan', body:
         p('“Mungkin supaya pasien baru cepat didata” terdengar masuk akal. Rekanmu akan mengangguk dan membawa kalimat itu pergi. Seminggu kemudian tebakan spontan tadi sudah berubah menjadi kebijakan klinik, tertulis di dokumen, dengan namamu sebagai sumbernya.',
           'Kejujuran di sini jauh lebih murah:') +
@@ -77,7 +80,8 @@ export const points: Point[] = [
         p('Kalau sudah tayang dan merugikan pasien, langkah menahan kerusakan maju ke depan. Kembalikan dulu ke urutan lama, baru cari penjelasannya.') },
       { id: 'sekitar', title: 'Periksa tetangganya', body:
         p('Satu fungsi yang asing jarang sendirian. Hari ketika kamu menerimanya mungkin hari yang sibuk, dan potongan lain dari hari yang sama lewat dengan cara yang sama. Buka daftar perubahanmu pada hari itu, lalu tandai setiap berkas dengan satu dari tiga tanda: bisa kujelaskan, kira-kira tahu, atau gelap.',
-          'Yang gelap tidak perlu dibereskan malam ini. Urutkan dari yang paling dekat dengan orang: jadwal, uang, data kesehatan. Jadwalkan satu berkas untuk Senin pagi. Berkas berikutnya menyusul.') },
+          'Yang gelap tidak perlu dibereskan malam ini. Urutkan dari yang paling dekat dengan orang: jadwal, uang, data kesehatan. Jadwalkan satu berkas untuk Senin pagi. Berkas berikutnya menyusul.') +
+        p('Beri tahu tim bahwa kamu sedang menelusuri. Cukup satu kalimat di percakapan bersama: “Aku sedang membaca ulang perubahan antrean hari Selasa, kalau menemukan urutan yang aneh tolong kabari.” Orang lain mungkin sudah melihat kejanggalan dan menyimpannya karena mengira itu disengaja. Kalimat pendek itu memberi mereka izin untuk bertanya sebelum pasien yang bertanya.') },
       { id: 'wajar', title: 'Kapan rasa asing ini boleh dibiarkan', body:
         p('Tidak setiap baris perlu bisa kamu ceritakan. Berkas konfigurasi hasil generator, kode yang dibuat otomatis dari skema, atau gaya tampilan halaman statis boleh tetap asing selama kamu tahu cara membuatnya ulang dan cara mengeceknya.',
           'Yang tidak boleh asing adalah ' + b('keputusan') + '. Kalau sebuah baris menentukan siapa didahulukan, siapa ditolak, atau siapa ditagih, harus ada manusia yang bisa menjawab “kenapa begitu?”. Pada Jumat sore seperti ini, manusia itu kebetulan kamu. Untungnya masih ada lima belas menit sebelum pulang.') },
@@ -94,11 +98,13 @@ export const points: Point[] = [
         p('Sebuah pekerjaan terdiri atas beberapa bagian yang saling menunggu. Kalau salah satunya mendadak murah, orang tidak lagi membayar untuk bagian itu. Mereka mulai merasakan hambatan pada bagian yang tersisa.',
           'Prinsipnya: ' + b('ketika satu langkah dipercepat, hasil akhir ditentukan oleh langkah yang tidak ikut cepat.') + ' Menghasilkan lebih banyak di langkah yang sudah murah hampir tidak mengubah apa-apa. Tumpukannya hanya berpindah tempat.') +
         fig('Sumbatan yang bergeser', 'Kode mengalir lebih deras, lalu menumpuk di depan orang yang harus memastikan.',
-          row(node('Memahami masalah', 'secepat biasanya'), arr(), node('Menulis kode', 'jauh lebih cepat'), arr(), node('Memastikan benar', 'antreannya di sini', true), arr(), node('Dipakai orang'))) },
+          row(node('Memahami masalah', 'secepat biasanya'), arr(), node('Menulis kode', 'jauh lebih cepat'), arr(), node('Memastikan benar', 'antreannya di sini', true), arr(), node('Dipakai orang'))) +
+        p('Pemilik warung makan memahami hal ini tanpa istilah apa pun. Membeli kompor kedua tidak menambah pelanggan yang dilayani kalau yang mencuci piring tetap satu orang. Makanan matang lebih cepat, lalu menunggu piring bersih. Orang yang ingin berguna di dapur itu sebaiknya melihat ke tempat cucian.') },
       { id: 'takut', title: 'Mengapa rasa takut menunjuk arah yang salah', body:
         p('Ketika merasa terancam, kita cenderung mempertahankan apa yang sedang diserang. Kalau yang ditiru alat adalah kecepatan mengetik, kita mempercepat ketikan. Reaksi ini wajar, seperti mengeratkan genggaman saat sesuatu mau diambil.',
           'Sayangnya, justru bagian yang diserang itulah yang harganya sedang turun. Dua kali lebih cepat di sana tidak menambah banyak, sebab alatnya bisa sepuluh kali lebih cepat besok. Sementara itu, langkah di sebelah kanan gambar tadi kekurangan orang.',
-          'Rasa takut juga menyukai hasil yang bisa dihitung sore ini. Jumlah tiket naik dalam sehari. Pengertian tentang alur pembayaran naik dalam hitungan minggu, tanpa grafik. Jadi walaupun arahnya benar, ia terasa seperti tidak melakukan apa-apa.') },
+          'Rasa takut juga menyukai hasil yang bisa dihitung sore ini. Jumlah tiket naik dalam sehari. Pengertian tentang alur pembayaran naik dalam hitungan minggu, tanpa grafik. Jadi walaupun arahnya benar, ia terasa seperti tidak melakukan apa-apa.') +
+        p('Karena itu, waspadai minggu ketika kamu merasa sangat produktif sekaligus sangat cemas. Dua perasaan itu jarang datang bersama kalau kerjamu memang menuju tempat yang tepat. Tanyakan apakah tambahan hasilmu benar-benar sampai kepada pemakai, atau hanya memperpanjang antrean orang yang harus memeriksanya. Jawabannya biasanya terlihat dari jumlah perubahan yang masih menunggu ditinjau.') },
       { id: 'lain', title: 'Penerjemah dan tukang foto', body:
         p('Penerjemah sudah lebih dulu berhadapan dengan mesin yang menghasilkan draf dalam sekejap. Untuk petunjuk pemakaian kipas angin, draf itu sering cukup. Untuk perjanjian sewa atau surat keterangan medis, orang masih mencari seseorang yang tahu bahwa satu kata bisa mengubah siapa yang menanggung biaya. Bagian yang diperebutkan bergeser dari menyalin kalimat ke memahami akibatnya.',
           'Fotografer mengalami versi lain. Tidak ada lagi orang yang membayar hanya karena seseorang memiliki kamera. Orang membayar karena ia tahu harus berdiri di mana ketika ijab kabul diucapkan, dan tahu kapan harus menyingkir.',
@@ -132,7 +138,8 @@ export const points: Point[] = [
         p('Ambil perubahan yang sangat kecil di aplikasi pemesanan lapangan futsal: jam terakhir yang bisa dipesan diganti dari 22 ke 21. Satu angka. Sekarang susuri apa yang terjadi sebelum angka itu diketik.') +
         iceberg('Mengganti 22 menjadi 21', 'Bagian atas bisa ditulis siapa saja, termasuk alat. Bagian bawah yang membuat angkanya tepat.', 'Satu angka, dua ketukan',
           'Membaca keluhan warga soal lampu malam', 'Bertanya: berhenti main, atau berhenti pesan?', 'Menemukan pesanan jam 22 yang sudah dibayar', 'Memutuskan aturan berlaku mulai tanggal berapa', 'Menulis kabar untuk pelanggan tetap') +
-        p('Mungkin seluruhnya makan waktu setengah hari, dan dua ketukan itu hanya bagian penutupnya. Kalau seseorang menghitung pekerjaanmu dari jumlah karakter, hari itu kamu hampir tidak bekerja.') },
+        p('Mungkin seluruhnya makan waktu setengah hari, dan dua ketukan itu hanya bagian penutupnya. Kalau seseorang menghitung pekerjaanmu dari jumlah karakter, hari itu kamu hampir tidak bekerja.') +
+        p('Tanyakan juga apa yang terjadi kalau bagian bawah itu dilewati. Angkanya tetap berubah menjadi 21, dan pada malam pertama ada satu tim futsal yang sudah membayar lalu diusir penjaga. Kodenya bekerja sempurna. Yang gagal adalah pekerjaan yang tidak pernah ditulis di tiket karena semua orang mengira tugasnya hanya mengganti angka.') },
       { id: 'biaya', title: 'Harga dari salah menakar diri', body:
         receipt('Yang dibayar kalau kamu percaya mitos ini', 'Sebagian besar tagihannya datang diam-diam.', 'pekerjaan yang terasa makin sempit',
           ['Bertanya terasa membuang waktu', 'salah bangun'],
@@ -144,7 +151,8 @@ export const points: Point[] = [
       { id: 'ganti', title: 'Takaran yang lebih pas', body:
         p('Coba rumusan ini: pekerjaanmu adalah ' + b('membuat perubahan yang benar terjadi, dengan akibat yang bisa dipertanggungjawabkan') + '. Kode adalah salah satu caranya. Kadang caranya menghapus kode, mengubah pengaturan, atau membujuk orang agar tidak membangun apa pun.',
           'Dengan takaran itu, alat yang pandai mengetik menempati posisi yang jelas. Ia membantu satu langkah. Kamu boleh senang karenanya tanpa merasa separuh dirimu dicuri.',
-          'Takaran itu juga mengubah cara bercerita tentang hari kerja. Alih-alih “aku menulis dua ratus baris”, coba “pelanggan yang sudah bayar jam 22 tidak terusir, dan warga dapat malam yang lebih gelap”. Kalimat kedua lebih sulit ditulis, dan lebih sulit digantikan.') },
+          'Takaran itu juga mengubah cara bercerita tentang hari kerja. Alih-alih “aku menulis dua ratus baris”, coba “pelanggan yang sudah bayar jam 22 tidak terusir, dan warga dapat malam yang lebih gelap”. Kalimat kedua lebih sulit ditulis, dan lebih sulit digantikan.') +
+        p('Takaran ini berguna juga saat menaksir waktu. Kalau kamu hanya menghitung lamanya mengetik, taksiranmu akan selalu kependekan. Hitung pula waktu untuk menunggu jawaban, mencoba, dan memberi kabar. Dengan begitu, orang lain ikut melihat bahwa bagian tersebut ada, dan tidak heran ketika perubahan satu angka memakan setengah hari.') },
       { id: 'benar', title: 'Kapan mitosnya mendekati benar', body:
         p('Ada tugas yang memang sebagian besar mengetik. Memindahkan ratusan teks ke berkas terjemahan, menulis ulang pola lama ke gaya baru, membuat formulir kedelapan yang mirip dengan tujuh formulir sebelumnya. Kalau seluruh harimu berisi tugas seperti ini, kecemasanmu punya dasar, dan mengabaikannya tidak membantu.',
           'Pada tahap awal belajar, mengetik juga memegang porsi besar. Jari yang belum lancar membuat pikiran tersendat. Latihan menulis kode berulang-ulang masuk akal di sana.',
@@ -171,7 +179,8 @@ export const points: Point[] = [
           ['Menguji', 'Mencoba, memecahkan, membandingkan hasil'],
           ['Menjelaskan', 'Menulis atau berbicara supaya orang lain paham'],
           ['Memutuskan', 'Memilih, membatalkan, menentukan urutan']) +
-        p('Jangan mencatat menit yang terlewat atau menghakimi isinya. Kalau satu jam habis untuk melamun, tulis “melamun”. Kertas ini tidak akan dibaca siapa pun.') },
+        p('Jangan mencatat menit yang terlewat atau menghakimi isinya. Kalau satu jam habis untuk melamun, tulis “melamun”. Kertas ini tidak akan dibaca siapa pun.') +
+        p('Kalau kamu lupa mencatat selama beberapa jam, jangan mengarang dari ingatan. Beri garis kosong, lalu lanjutkan dari sekarang. Garis kosong lebih jujur, dan biasanya jatuh pada saat kamu paling tenggelam atau paling terganggu. Keduanya layak diketahui.') },
       { id: 'contoh', title: 'Contoh satu hari', body:
         p('Ini catatan contoh seseorang yang mengerjakan fitur tukar jadwal di aplikasi kursus mengemudi. Permintaannya: siswa bisa memindah jadwal latihan sendiri.') +
         story('Kertas pukul lima sore', 'Catatan aslinya hanya jam dan kata. Keterangannya ditambahkan supaya mudah diikuti.',
@@ -193,7 +202,8 @@ export const points: Point[] = [
           b('Menguji') + ' menjadi: sebelum menyatakan selesai, coba satu keadaan ketika dua orang melakukan hal yang sama.',
           b('Membaca') + ' menjadi: setiap pagi, jelaskan satu fungsi lama dalam dua kalimat.',
           b('Menjelaskan') + ' menjadi: setiap perubahan disertai satu kalimat alasan yang dipahami admin.') +
-        p('Satu latihan saja. Dua latihan sekaligus biasanya berakhir menjadi nol pada hari Kamis.') },
+        p('Satu latihan saja. Dua latihan sekaligus biasanya berakhir menjadi nol pada hari Kamis.') +
+        p('Pada contoh kursus mengemudi, orang itu bisa memilih bertanya. Kalimat latihannya: “Sebelum menulis kode jadwal, aku bertanya kepada instruktur tentang satu hari yang paling kacau.” Setelah sebulan, ia tinggal melihat apakah kejutan seperti dua siswa untuk satu mobil datang lebih awal. Itu ukuran yang cukup. Tidak perlu grafik, dan tidak perlu dilaporkan kepada siapa pun.') },
       { id: 'template', title: 'Lembar yang bisa disalin', body:
         checks('Satu hari mencatat',
           'Kertas dan daftar enam kata sudah ada di meja sebelum mulai kerja.',
@@ -217,7 +227,8 @@ export const points: Point[] = [
         dots('Seberapa banyak yang bisa kamu lakukan sendiri', 'Titik ini gambaran kasar untuk membandingkan, tanpa pengukuran.',
           ['Kehilangan pekerjaan', 2, 'Sebagian ditentukan pasar dan keputusan orang lain.'],
           ['Kehilangan keterampilan', 5, 'Hampir seluruhnya bergantung pada kebiasaanmu.'],
-          ['Kehilangan rasa senang', 4, 'Kamu bisa memilih bagian mana yang tetap dikerjakan sendiri.']) },
+          ['Kehilangan rasa senang', 4, 'Kamu bisa memilih bagian mana yang tetap dikerjakan sendiri.']) +
+        p('Coba urutkan ketiganya dari yang paling sering lewat di kepalamu. Urutannya bisa berubah menurut keadaan. Orang yang baru punya cicilan rumah mungkin menaruh pekerjaan di atas. Orang yang sudah lama mengasah keahlian mungkin lebih terusik oleh dua yang di bawah, walaupun ia jarang mengatakannya karena terdengar kurang penting.') },
       { id: 'jawab', title: 'Lima pertanyaan, dijawab dengan tangan', body:
         p('Tulis jawabannya, jangan hanya dipikirkan. Kalimat yang tertulis lebih sulit berputar-putar.') +
         ol('Kapan terakhir kali cemas itu lewat, dan apa yang baru saja terjadi sebelumnya?',
@@ -238,7 +249,8 @@ export const points: Point[] = [
           ['Keterampilan', 'Pilih satu tugas kecil dan selesaikan dengan dokumentasi saja.'],
           ['Kesenangan', 'Tandai satu bagian yang tetap kamu kerjakan sendiri, walau lebih lambat.'],
           ['Tercampur semua', 'Ceritakan kepada satu orang, lalu pilih yang paling sering kamu sebut.']) +
-        p('Langkah pada baris pertama terdengar dingin, tetapi angka yang jelas biasanya lebih menenangkan daripada bayangan. Kalau hasilnya mengkhawatirkan, setidaknya kamu mengetahuinya sekarang, saat masih punya waktu.') },
+        p('Langkah pada baris pertama terdengar dingin, tetapi angka yang jelas biasanya lebih menenangkan daripada bayangan. Kalau hasilnya mengkhawatirkan, setidaknya kamu mengetahuinya sekarang, saat masih punya waktu.') +
+        p('Pilih tanggalnya sekarang juga. Langkah tanpa tanggal akan kembali menjadi kecemasan, kali ini ditambah rasa bersalah karena belum dikerjakan. Setelah selesai, tulis satu kalimat tentang apa yang berubah pada perasaanmu. Mungkin tidak banyak. Kalau cemasnya tetap sama besar, itu petunjuk bahwa kamu mengerjakan jenis yang keliru, dan boleh mencoba baris lain di tabel tadi.') },
       { id: 'obrolan', title: 'Kalau ingin membicarakannya', body:
         p('Memulai percakapan ini di kantor bisa terasa canggung. Orang takut terlihat lemah, atau takut disangka menolak perubahan. Kalimat pembuka yang spesifik membantu:') +
         quote('“Sejak memakai asisten itu, aku agak khawatir kemampuanku mencari bug menurun. Kamu merasa begitu juga tidak? Mau coba satu bug bareng tanpa bantuan, hari Kamis?”') +

@@ -45,7 +45,8 @@ export const points: Point[] = [
           'Layanan luar punya halaman pengumuman dan alamat surel terdaftar. Pastikan surelnya sampai ke lebih dari satu orang.',
           'OS punya jadwal rilis besar tahunan dan versi uji. Siapkan satu HP yang selalu naik lebih dulu.') +
         p('Untuk aplikasi yang tidak terhubung ke jaringan, dua yang pertama bisa dicoret. Untuk aplikasi web, ganti OS dengan peramban, yang perubahannya lebih sering tetapi jarang sedrastis itu.',
-          'Kamu tidak akan bisa menghentikan jam milik orang lain. Kamu bisa meletakkan ketiganya di dinding yang sama, tempat timmu melihatnya setiap hari.') },
+          'Kamu tidak akan bisa menghentikan jam milik orang lain. Kamu bisa meletakkan ketiganya di dinding yang sama, tempat timmu melihatnya setiap hari.') +
+        p('Satu orang tidak harus memegang ketiganya. Yang penting setiap jam punya penunggu yang namanya diketahui.') },
     ],
   },
   {
@@ -63,13 +64,15 @@ export const points: Point[] = [
         p('Ada dua kerusakan, dan yang pertama menutupi yang kedua. Selama data tidak masuk, alarm memang tidak punya alasan untuk berbunyi. Diamnya terlihat wajar. Baru ketika data kembali, diamnya menjadi aneh, dan hanya terlihat oleh orang yang sengaja memancingnya.',
           'Aplikasi yang lama tidak ditengok sering seperti ini. Berbulan-bulan tanpa pemeriksaan memberi waktu bagi beberapa hal untuk rusak sendiri-sendiri. Kerusakan yang ketahuan hanyalah yang paling berisik.') +
         fig('Dua putus di satu jalur', 'Memperbaiki yang kiri tidak menyentuh yang kanan.',
-          row(node('Sensor'), arr('putus 1'), node('Layar', 'sudah pulih'), arr(), node('Aturan batas', 'mendeteksi'), arr('putus 2'), node('HP penjaga', 'izin notifikasi mati', true))) },
+          row(node('Sensor'), arr('putus 1'), node('Layar', 'sudah pulih'), arr(), node('Aturan batas', 'mendeteksi'), arr('putus 2'), node('HP penjaga', 'izin notifikasi mati', true))) +
+        p('Urutannya hampir selalu begini. Orang melaporkan apa yang mereka lihat, dan yang terlihat adalah bagian paling depan. Kamu membetulkan bagian depan, lalu laporannya ditutup. Bagian belakang tidak punya pelapor, karena tidak ada seorang pun yang bisa melihat sebuah alarm yang tidak berbunyi.') },
       { id: 'tanda', title: 'Tanda kamu sedang berhenti terlalu cepat', body:
         ul('Kamu menyebut gejalanya hilang, tetapi belum menyebut tujuan aplikasinya bekerja lagi.',
           'Bukti pemulihanmu berupa layar milik sendiri, belum HP orang yang bertugas malam ini.',
           'Kamu berkata “harusnya alarmnya ikut normal”. Kata “harusnya” berarti belum dicoba.',
           'Tidak ada yang bisa menyebut kapan alarm itu terakhir berbunyi.') +
-        p('Tanda terakhir paling berat bobotnya. Alarm yang tidak punya tanggal bunyi terakhir belum pernah terbukti hidup.') },
+        p('Tanda terakhir paling berat bobotnya. Alarm yang tidak punya tanggal bunyi terakhir belum pernah terbukti hidup.') +
+        p('Coba juga dengarkan pertanyaan orang lain. Kalau penjaga kolam bertanya, “berarti malam ini aman?”, ia sedang meminta jawaban tentang alarm, sementara kamu baru bisa menjawab tentang data. Jangan mengangguk hanya karena pertanyaannya terdengar ringan. Katakan bagian mana yang sudah kamu lihat sendiri.') },
       { id: 'sepuluh', title: 'Sepuluh menit setelah perbaikan berhasil', body:
         story('Dari pulih ke terbukti', 'Kerjakan selagi semua orang masih berkumpul. Besok perhatiannya sudah pindah.',
           { at: 'Menit 0–1', title: 'Umumkan status sementara', text: '“Data sudah masuk. Alarm sedang kami uji, jangan ditinggal dulu.”' },
@@ -77,7 +80,8 @@ export const points: Point[] = [
           { at: 'Menit 3–5', title: 'Lihat di HP penerima', text: 'Tanya orangnya langsung: berbunyi atau tidak, dan apa tulisannya?', tag: 'di sini ketahuan', mood: 'down' },
           { at: 'Menit 5–8', title: 'Telusuri dari ujung', text: 'Izin, mode senyap, nomor penerima, lalu mundur ke server.' },
           { at: 'Menit 8–10', title: 'Tetapkan penjaga manual', text: 'Kalau belum pulih, seseorang mengecek kolam berkala sampai alarmnya terbukti.', mood: 'up' }) +
-        p('Sebelum memancing alarm, beri tahu semua penerimanya. Alarm uji yang tidak diumumkan bisa membuat seseorang berlari ke kolam tengah malam, atau lebih buruk, membuatnya terbiasa mengabaikan bunyi itu.') },
+        p('Sebelum memancing alarm, beri tahu semua penerimanya. Alarm uji yang tidak diumumkan bisa membuat seseorang berlari ke kolam tengah malam, atau lebih buruk, membuatnya terbiasa mengabaikan bunyi itu.') +
+        p('Kalau alarmnya berbunyi pada percobaan pertama, tetap catat jamnya dan siapa yang mendengar. Catatan itu menjadi titik awal untuk pemeriksaan berikutnya. Lakukan juga satu percobaan lagi pada jam HP penjaga biasanya dalam mode senyap. Alarm yang hanya berbunyi di siang hari belum menjaga kolam pada pukul tiga pagi, dan justru pada jam seperti itulah oksigen di kolam sering turun.') },
       { id: 'kabar', title: 'Kabar yang tidak menyesatkan', body:
         p('Kata “sudah beres” akan diterjemahkan pemilik kolam menjadi “malam ini aku boleh tidur”. Kalau alarmnya belum terbukti, terjemahan itu berbahaya. Tulis apa yang sudah pulih dan apa yang belum:') +
         quote('“Data oksigen sudah tampil lagi sejak 08.20. Alarm ke HP belum berbunyi saat kami uji, jadi malam ini tolong tetap cek kolam tiap dua jam. Aku kabari begitu alarmnya lolos uji.”') +
@@ -103,12 +107,14 @@ export const points: Point[] = [
         ul(b('Kerusakan pertama menutupi yang kedua.') + ' Kalau pesanan tidak masuk sama sekali, tidak ada yang bisa melihat bahwa cetakan untuk dapur juga salah.',
           b('Waktu tunggu menumpuk masalah.') + ' Dalam setahun tanpa pemeriksaan, beberapa hal kecil sempat berubah sendiri-sendiri.',
           b('Kerusakan atau perbaikannya meninggalkan bekas.') + ' Selama layanan mati, antrean menumpuk. Saat dihidupkan, ratusan pesan lama terkirim sekaligus.') +
-        p('Poin ketiga sering mengejutkan. Pelanggan katering yang menerima “pesanan Anda sedang dimasak” untuk acara yang sudah lewat akan bingung, walaupun secara teknis sistemnya telah pulih.') },
+        p('Poin ketiga sering mengejutkan. Pelanggan katering yang menerima “pesanan Anda sedang dimasak” untuk acara yang sudah lewat akan bingung, walaupun secara teknis sistemnya telah pulih.') +
+        p('Karena itu, saat menemukan satu kerusakan pada aplikasi lama, anggap ia sebagai undangan untuk melihat sekelilingnya. Penyebab yang membuat satu bagian luput, misalnya tidak ada yang memeriksa selama setahun, juga berlaku untuk bagian di sebelahnya. Kamu belum tentu menemukan kerusakan kedua, tetapi peluangnya lebih besar daripada di hari biasa.') },
       { id: 'contoh', title: 'Menelusuri satu pesanan katering', body:
         p('Misalkan halaman pemesanan katering sempat menolak semua pelanggan, dan kamu sudah memperbaikinya. Sebelum menyebutnya selesai, ikuti satu pesanan uji sampai ujung:') +
         cycle('Satu putaran penuh', 'Setiap titik diperiksa di tempat hasilnya muncul, oleh orang yang memakainya.', 'Pesanan',
           ['Masuk', 'pelanggan mendapat nomor'], ['Dibayar', 'uang tercatat di laporan'], ['Dapur', 'lembar masak tercetak'], ['Antar', 'kurir melihat alamat'], ['Kabar', 'pelanggan menerima pesan']) +
-        p('Mungkin lima titik itu hijau semua, dan kamu menghabiskan sepuluh menit untuk ketenangan. Mungkin juga kamu menemukan dapur tidak menerima apa-apa, karena printer dapurnya ikut berganti alamat. Lebih baik kamu yang menemukannya daripada pelanggan yang menunggu nasi kotak pukul sebelas siang.') },
+        p('Mungkin lima titik itu hijau semua, dan kamu menghabiskan sepuluh menit untuk ketenangan. Mungkin juga kamu menemukan dapur tidak menerima apa-apa, karena printer dapurnya ikut berganti alamat. Lebih baik kamu yang menemukannya daripada pelanggan yang menunggu nasi kotak pukul sebelas siang.') +
+        p('Kerjakan pemeriksaan itu di tempat hasilnya muncul. Untuk dapur, datanglah atau telepon orang yang berdiri di samping printernya. Status “terkirim ke dapur” di layar admin adalah pendapat sistem tentang dirinya sendiri. Lembar yang ada di tangan juru masak adalah buktinya.') },
       { id: 'lain', title: 'Di bengkel dan di klinik', body:
         p('Montir yang baik tidak menyerahkan mobil begitu mesinnya menyala. Ia membawanya berputar sebentar, mengerem, menikung, dan mendengarkan. Keluhan awalnya “mobil mogok”, tetapi yang dibutuhkan pemilik adalah sampai di rumah.',
           'Klinik melakukan hal serupa dengan jadwal kontrol. Demam yang turun adalah kabar baik, dan pasien tetap diminta datang lagi beberapa hari kemudian. Ada masalah yang baru terlihat setelah masalah pertama mereda.',
@@ -118,7 +124,8 @@ export const points: Point[] = [
           ['Gejala hilang', 'Error tidak muncul lagi', '“Penyebabnya ketemu, sedang kami uji.”'],
           ['Alur utuh', 'Satu kasus uji sampai ke ujung', '“Sudah bisa dipakai lagi.”'],
           ['Akibatnya beres', 'Data yang tertinggal sudah diurus', '“Selesai. Pesanan semalam sudah kami hubungi satu per satu.”']) +
-        p('Tingkat ketiga paling sering terlupakan. Sistem yang pulih tidak otomatis memulihkan orang yang terkena saat ia mati. Selalu tanyakan apa yang terjadi pada mereka yang datang selama gangguan.') },
+        p('Tingkat ketiga paling sering terlupakan. Sistem yang pulih tidak otomatis memulihkan orang yang terkena saat ia mati. Selalu tanyakan apa yang terjadi pada mereka yang datang selama gangguan.') +
+        p('Tiga tingkat ini juga menolong saat kamu harus bergantian dengan rekan. “Tingkat dua, sisa menghubungi pelanggan semalam” jauh lebih jelas daripada “sudah hampir beres”, dan orang yang melanjutkan tahu persis harus mulai dari mana.') },
       { id: 'retak', title: 'Kapan prinsip ini berlebihan', body:
         p('Menelusuri sampai ujung butuh waktu, dan sebagian alur tidak bisa diuji tanpa akibat. Kamu tidak ingin memasak lima puluh porsi demi satu percobaan. Untuk itu siapkan penanda uji yang dikenali semua bagian, atau berhenti tepat sebelum langkah yang mahal dan tanyakan langsung kepada orangnya.',
           'Untuk aplikasi yang diuji otomatis dari ujung ke ujung setiap hari, ulangan manualnya bisa dipersingkat. Bukti segar sudah tersedia.',
@@ -141,10 +148,12 @@ export const points: Point[] = [
         p('Pemeriksaan sertifikat menjawab satu pertanyaan sebelum data dikirim: apakah yang di seberang benar pemilik nama ini? Tanpa jawaban itu, enkripsi masih berjalan, tetapi kamu bisa saja mengenkripsi percakapan dengan orang yang salah.',
           'Bayangkan teller memakai Wi-Fi yang jalurnya dikuasai orang lain. Orang itu menjawab “akulah server koperasi” dengan sertifikat buatan sendiri. Aplikasi yang sehat akan menolak. Aplikasi dengan pemeriksaan dimatikan akan menyerahkan nama pengguna, kata sandi, dan data simpanan, lalu meneruskannya ke server asli sehingga tidak ada yang curiga.') +
         fig('Orang di tengah jalan', 'Dari layar teller, semuanya tampak normal.',
-          row(node('Aplikasi teller', 'percaya siapa saja'), arr('kata sandi'), node('Server palsu', 'membaca, lalu meneruskan', true), arr(), node('Server koperasi', 'menerima seperti biasa'))) },
+          row(node('Aplikasi teller', 'percaya siapa saja'), arr('kata sandi'), node('Server palsu', 'membaca, lalu meneruskan', true), arr(), node('Server koperasi', 'menerima seperti biasa'))) +
+        p('Yang membuatnya sulit disadari adalah tampilannya. Alamat tetap diawali HTTPS, data tetap teracak di jaringan, dan aplikasi terasa lebih lancar daripada sebelumnya. Tidak ada satu pun tanda di layar teller yang menunjukkan bahwa penjaga pintunya sudah pulang.') },
       { id: 'menetap', title: 'Kenapa “sementara” jarang sementara', body:
         p('Jalan pintas ini menghapus tanda bahayanya sendiri. Setelah baris itu dipasang, tidak ada lagi error yang mengingatkanmu untuk mencabutnya. Sertifikat yang kedaluwarsa pun tidak lagi mengganggu siapa-siapa, jadi pembaruannya ikut terlupakan.',
-          'Di aplikasi HP, keadaannya lebih buruk. Kamu harus merilis versi yang tidak aman, lalu merilis lagi untuk membatalkannya, dan sebagian orang tidak akan pernah memperbarui. Untuk satu pagi yang macet, kamu meninggalkan pintu terbuka di sejumlah perangkat selama waktu yang tidak bisa kamu tentukan.') },
+          'Di aplikasi HP, keadaannya lebih buruk. Kamu harus merilis versi yang tidak aman, lalu merilis lagi untuk membatalkannya, dan sebagian orang tidak akan pernah memperbarui. Untuk satu pagi yang macet, kamu meninggalkan pintu terbuka di sejumlah perangkat selama waktu yang tidak bisa kamu tentukan.') +
+        p('Orang yang datang setelahmu akan mewarisinya tanpa tahu ceritanya. Ia melihat satu baris aneh, menduga ada alasan penting, lalu memilih tidak menyentuhnya. Begitulah pengecualian satu pagi berubah menjadi bagian resmi dari sistem.') },
       { id: 'cepat', title: 'Jalan yang benar hampir sama cepatnya', body:
         p('Yang rusak ada di server, jadi perbaiki di server. Tidak ada aplikasi yang perlu dirilis.') +
         ol('Pastikan masalahnya memang tanggal habis. Lihat pesan lengkapnya, karena “nama tidak cocok” atau “penerbit tidak dikenal” punya obat yang berbeda.',
@@ -155,7 +164,8 @@ export const points: Point[] = [
           { name: 'Perbarui sertifikat', from: 10, to: 40 },
           { name: 'Pasang jalan pintas', from: 5, to: 15, note: 'belum termasuk rilis' },
           { name: 'Rilis, lalu cabut lagi', from: 60, to: 120 }) +
-        p('Sementara menunggu, buka jalur manual: nota tulis tangan, atau transaksi yang dicatat dan dimasukkan setelah pulih. Antrean yang lambat jauh lebih mudah dijelaskan daripada simpanan yang bocor.') },
+        p('Sementara menunggu, buka jalur manual: nota tulis tangan, atau transaksi yang dicatat dan dimasukkan setelah pulih. Antrean yang lambat jauh lebih mudah dijelaskan daripada simpanan yang bocor.') +
+        p('Kalau aksesnya ada di tangan orang yang belum bangun, telepon orangnya. Itulah hambatan yang sebenarnya pada banyak kejadian seperti ini, dan jalan pintas di kode hanya menyembunyikannya. Setelah pulih, tambahkan orang kedua yang memegang akses, lalu pasang pengingat tanggal habis. Dua pekerjaan kecil itu menghapus alasan untuk tergoda lagi.') },
       { id: 'benar', title: 'Kapan pengecualian bisa diterima', body:
         p('Ada tempat yang memang memakai sertifikat buatan sendiri, misalnya server uji di laptop. Bahkan di sana ada cara yang lebih baik, yaitu memasukkan penerbit buatanmu ke daftar yang dipercaya, khusus di lingkungan uji. Pemeriksaannya tetap hidup.',
           'Alat diagnosa juga boleh mengabaikan pemeriksaan untuk melihat isi jawaban, seperti ' + c('curl -k') + ', selama kamu tidak mengirim rahasia lewat sana dan perintahnya tidak menetap di skrip.',
@@ -178,7 +188,8 @@ export const points: Point[] = [
         p('Itulah tanggal habisnya. Perhatikan GMT di ujungnya: untuk Jakarta, tambahkan tujuh jam. Bagian ' + c('-servername') + ' juga penting, karena satu mesin sering melayani banyak nama dan bisa memberi sertifikat yang keliru bila tidak diberi tahu nama yang kamu maksud.') },
       { id: 'baca', title: 'Kalau tidak bisa memakai terminal', body:
         p('Buka alamatnya di peramban, klik ikon di sebelah kiri alamat, lalu cari rincian sertifikat. Letak persisnya berbeda-beda di setiap peramban, dan yang kamu cari adalah tanggal “berlaku sampai”.',
-          'Cara ini cukup untuk situs yang punya halaman. Untuk alamat API yang hanya dipakai aplikasi, peramban tetap bisa membaca sertifikatnya walaupun halamannya kosong atau berisi pesan error.') },
+          'Cara ini cukup untuk situs yang punya halaman. Untuk alamat API yang hanya dipakai aplikasi, peramban tetap bisa membaca sertifikatnya walaupun halamannya kosong atau berisi pesan error.') +
+        p('Selagi di sana, perhatikan juga nama yang tercantum. Sertifikat berlaku untuk nama tertentu, dan alamat baru yang kamu tambahkan belakangan belum tentu ikut tercakup. Kalau nama yang kamu buka tidak ada di daftarnya, masalahnya akan muncul walaupun tanggalnya masih jauh.') },
       { id: 'contoh', title: 'Contoh: aplikasi bimbingan belajar', body:
         p('Sebuah bimbel punya aplikasi untuk siswa. Kalau ditanya, timnya akan menjawab servernya satu. Kita telusuri alamat yang sungguh dihubungi aplikasi, dari berkas pengaturannya, dan hasilnya empat:') +
         table(['Alamat', 'Dipakai untuk', 'Habis', 'Pembaruan'],
@@ -187,7 +198,8 @@ export const points: Point[] = [
           ['video.contoh.id', 'Rekaman kelas', '2 Feb', 'Manual, dibeli tahunan'],
           ['uji.contoh.id', 'Percobaan versi baru', 'Sudah lewat', 'Tidak ada yang tahu']) +
         p('Nilai tabel ini ada di dua baris terbawah. Server video diurus vendor lain dan pembaruannya manual. Server uji sudah lewat tanggal, dan itu menjelaskan kenapa tim diam-diam berhenti mencoba versi baru di sana.',
-          'Aplikasi bimbel ini juga menghubungi layanan milik orang lain, seperti pembayaran. Sertifikat mereka diurus pemiliknya, jadi tidak perlu masuk tabelmu.') },
+          'Aplikasi bimbel ini juga menghubungi layanan milik orang lain, seperti pembayaran. Sertifikat mereka diurus pemiliknya, jadi tidak perlu masuk tabelmu.') +
+        p('Kolom pembaruan sengaja dibuat terpisah dari tanggal. Tanggal yang dekat pada baris otomatis biasanya hal yang wajar, karena pembaruannya memang berjalan beberapa pekan sebelum habis. Tanggal yang dekat pada baris manual berarti seseorang harus bergerak sekarang.') },
       { id: 'ingat', title: 'Pengingat yang datang cukup awal', body:
         p('Pasang dua pengingat untuk setiap baris manual: sebulan sebelum habis untuk memulai, dan dua pekan sebelum habis untuk memastikan selesai. Pengingat pada hari-H sama gunanya dengan alarm kebakaran yang berbunyi setelah rumah habis.') +
         story('Garis waktu server video', 'Tanggalnya contoh, mengikuti tabel di atas.',
@@ -199,7 +211,8 @@ export const points: Point[] = [
       { id: 'otomatis', title: 'Naikkan satu tingkat', body:
         p('Setelah tabelnya ada, pindahkan sebanyak mungkin baris dari manual ke otomatis. Banyak penyedia hosting sudah menyediakannya, tinggal diaktifkan. Untuk server sendiri, ada alat gratis yang memperbarui sertifikat terjadwal.',
           'Lalu jadwalkan pemeriksaan dari luar. Perintah tadi bisa ditambah ' + c('-checkend 1209600') + ' pada bagian ' + c('openssl x509') + '. Angka itu adalah dua pekan dalam detik, dan perintahnya akan memberi kode gagal bila sertifikat habis dalam rentang tersebut. Hubungkan kegagalannya ke pesan tim.') +
-        p('Untuk satu situs pribadi, langkah ini mungkin berlebihan. Tabel satu baris dan pengingat kalender sudah memadai.') },
+        p('Untuk satu situs pribadi, langkah ini mungkin berlebihan. Tabel satu baris dan pengingat kalender sudah memadai.') +
+        p('Jangan berhenti pada status “sudah otomatis”. Baca lagi tanggalnya setelah pembaruan pertama yang seharusnya terjadi. Kalau tanggalnya tidak maju, kemungkinan sertifikat baru sudah ada di mesin tetapi layanan webnya belum memuat ulang. Kesalahan ini umum, dan hanya terlihat jika kamu bertanya dari luar seperti yang dilakukan aplikasi.') },
       { id: 'daftar', title: 'Selesai kalau', body:
         checks('Pemeriksaan sertifikat',
           'Semua alamat diambil dari pengaturan aplikasi, tidak dari ingatan.',
@@ -229,23 +242,26 @@ export const points: Point[] = [
         ol(b('Siapa yang pertama menyadarinya?') + ' Kamu, rekan, pelanggan, atau petugas di loket?',
           b('Apakah sebenarnya ada peringatan?') + ' Kalau ada, sampai ke mana dan kenapa tidak bergerak dari sana?',
           b('Apa yang membuat perbaikannya lama?') + ' Kata sandi yang hilang, orang yang cuti, atau pembayaran yang butuh tanda tangan?',
-          b('Apa yang berubah sesudahnya?') + ' Sebuah pengingat, sebuah aturan, atau hanya niat?') },
+          b('Apa yang berubah sesudahnya?') + ' Sebuah pengingat, sebuah aturan, atau hanya niat?') +
+        p('Tulis jawabannya dengan kata-kata biasa, tanpa mencari siapa yang salah. Untuk pertanyaan kedua, telusuri perjalanannya seperti melacak paket: dikirim kapan, tiba di mana, berhenti di tangan siapa. Umumnya kamu akan menemukan peringatan itu benar-benar ada, lengkap, dan terbaca oleh nol orang.') },
       { id: 'pola', title: 'Menemukan pola lupamu', body:
         table(['Yang terjadi', 'Pola di baliknya', 'Yang bisa dicoba'],
           ['Peringatan masuk ke surel yang tidak dibuka', 'Kabar sampai ke alamat, tidak sampai ke orang', 'Arahkan ke alamat bersama yang dibaca bergantian'],
-          ['Kamu tahu, lalu menunda', 'Tanggalnya terasa masih jauh', 'Pengingat yang memuat langkah pertama, bukan hanya tanggal'],
+          ['Kamu tahu, lalu menunda', 'Tanggalnya terasa masih jauh', 'Pengingat yang memuat langkah pertama di samping tanggalnya'],
           ['Tidak ada yang merasa memegang', 'Barang bersama tanpa nama', 'Tulis satu nama dan satu cadangan'],
           ['Hanya satu orang yang bisa memperbaiki', 'Akses menumpuk', 'Bagikan akses sebelum dibutuhkan'],
           ['Tidak ada yang tahu benda itu punya tanggal', 'Tidak pernah dicatat', 'Tambahkan ke daftar saat pertama kali membuatnya']) +
         p('Baris kedua cukup umum dan jarang diakui. Pengingat “perpanjang domain” mudah digeser ke besok, karena kamu harus memikirkan caranya dulu. Pengingat “buka tautan ini, bayar dengan kartu kantor” meminta jauh lebih sedikit tenaga.',
-          'Kalau kejadianmu cocok dengan beberapa baris, pilih baris yang paling sering muncul di kejadian lain juga. Di sanalah satu perubahan akan menolong berkali-kali.') },
+          'Kalau kejadianmu cocok dengan beberapa baris, pilih baris yang paling sering muncul di kejadian lain juga. Di sanalah satu perubahan akan menolong berkali-kali.') +
+        p('Perhatikan juga hari kejadiannya. Tanggal habis tidak mengenal hari libur, sedangkan orang yang bisa memperbaikinya mengenal. Kalau kejadianmu jatuh pada akhir pekan, tambahkan satu aturan kecil: batas pengerjaan selalu ditaruh pada hari kerja, paling lambat dua pekan sebelum tanggal aslinya.') },
       { id: 'sesudah', title: 'Soal pertanyaan keempat', body:
         p('Jawaban yang paling sering muncul adalah “sesudah itu kami lebih hati-hati”. Hati-hati bertahan beberapa pekan. Yang bertahan setahun biasanya berupa benda: baris di daftar, janji di kalender, atau pembaruan otomatis yang diawasi.') +
         screens('Setahun setelah kejadian', 'Tiga hasil yang mungkin dari kejadian yang sama.',
           { name: 'Hanya niat', state: 'error', text: 'Habis lagi di tanggal yang sama' },
           { name: 'Pengingat di satu HP', state: 'loading', text: 'Muncul saat orangnya cuti' },
           { name: 'Pengingat bersama', state: 'ok', text: 'Diperpanjang tiga pekan lebih awal' }) +
-        p('Coba periksa sekarang: apakah hal yang dulu habis itu sudah punya tanggal berikutnya yang tercatat? Kalau kamu harus mencari-cari, kejadian itu sedang bersiap mengulang dirinya.') },
+        p('Coba periksa sekarang: apakah hal yang dulu habis itu sudah punya tanggal berikutnya yang tercatat? Kalau kamu harus mencari-cari, kejadian itu sedang bersiap mengulang dirinya.') +
+        p('Kamu juga boleh menghapus tanggalnya sama sekali. Sebagian hal tidak perlu diperpanjang. Akun percobaan yang tidak dipakai atau domain untuk proyek yang sudah berhenti sebaiknya dilepas dengan sengaja, setelah dipastikan tidak ada yang bergantung padanya. Setiap benda yang dilepas adalah satu tanggal yang tidak perlu kamu ingat lagi.') },
       { id: 'langkah', title: 'Satu langkah', body:
         p('Ambil benda dari kejadianmu, atau benda lain yang tiba-tiba membuatmu ragu. Cari tanggal habisnya hari ini. Lalu buat satu undangan kalender untuk dua orang, dengan isi seperti ini:') +
         quote('“[Nama benda] habis pada [tanggal]. Perpanjang di [tempat], login dengan akun [nama akun], bayar memakai [cara bayar]. Kalau sudah, buat undangan yang sama untuk tahun berikutnya.”') +
