@@ -28,7 +28,8 @@ export const points: Point[] = [
         iceberg('Mengganti satu tulisan', 'Bagian bawah hanya perlu dibayar sekali untuk setiap wilayah kode.', '“Kirim” menjadi “Kirim Pesanan”',
           'Menjalankan aplikasinya di laptop sendiri', 'Mencari di mana teks layar disimpan', 'Mengerti kenapa tesnya jadi merah', 'Tahu cara mengirim perubahan untuk diperiksa', 'Tahu siapa yang bisa menyetujuinya') +
         p('Pekerjaan yang tidak tertulis itulah yang menghabiskan jam-jam pertamamu. Kabar baiknya, sebagian besar tidak perlu diulang. Lingkungan kerja cukup dipasang sekali. Alur pemeriksaan cukup dipahami sekali, lalu tinggal diikuti.',
-          'Sayangnya, pekerjaan ini juga tidak terlihat oleh orang lain. Di papan tugas, kartumu masih berada di kolom yang sama sejak pagi. Karena itu ada baiknya kamu ceritakan. “Sudah ketemu empat belas tempat, dua yang perlu diganti, satu masih kutanyakan” terdengar seperti orang yang bekerja, sebab memang begitu kenyataannya.') },
+          'Sayangnya, pekerjaan ini juga tidak terlihat oleh orang lain. Di papan tugas, kartumu masih berada di kolom yang sama sejak pagi. Karena itu ada baiknya kamu ceritakan. “Sudah ketemu empat belas tempat, dua yang perlu diganti, satu masih kutanyakan” terdengar seperti orang yang bekerja, sebab memang begitu kenyataannya.') +
+        p('Rekan yang mendengar kalimat seperti itu juga tahu persis di mana ia bisa membantu. Ia tidak perlu menebak apakah kamu sedang lancar, sedang menunggu, atau sudah berputar-putar sejak tadi.') },
       { id: 'langkah', title: 'Cara melewati tugas pertama', body:
         ol(b('Jalankan dulu tanpa mengubah apa-apa.') + ' Pastikan kamu bisa membuka halaman itu di laptopmu. Kalau belum bisa, itulah tugas pertamamu yang sebenarnya.',
           b('Ubah satu tempat, lalu lihat.') + ' Ganti tulisannya menjadi sesuatu yang mencolok, misalnya “Kirim ZZZ”, dan periksa apakah layarnya ikut berubah. Cara ini lebih cepat daripada menebak dari nama berkas.',
@@ -59,7 +60,8 @@ export const points: Point[] = [
       { id: 'terjadi', title: 'Yang sedang terjadi di dua kepala', body:
         p('Di kepalamu, “sudah?” terdengar seperti penilaian. Di kepalanya, kemungkinan besar itu hanya cara memulai percakapan. Mungkin ia hendak mengajak makan siang. Mungkin pekerjaannya menunggu perubahanmu. Mungkin ia teringat pernah tersesat di tempat yang sama.',
           'Kata “gampang” yang ia ucapkan tadi pagi juga punya dua makna. Ia bermaksud menenangkan: tugas ini aman untuk orang baru, tidak akan merusak apa-apa. Yang sampai kepadamu justru sebuah batas waktu yang tidak pernah ia sebutkan.',
-          'Jadi kamu sedang berpacu dengan tenggat yang kamu susun sendiri dari satu kata. Coba periksa tiketnya. Sering kali di sana tidak ada jam sama sekali.') },
+          'Jadi kamu sedang berpacu dengan tenggat yang kamu susun sendiri dari satu kata. Coba periksa tiketnya. Sering kali di sana tidak ada jam sama sekali.') +
+        p('Tentu ada kemungkinan ia memang menunggu dengan tidak sabar. Kamu bisa mengetahuinya tanpa menebak. Tanyakan saja, “Ini ditunggu jam berapa?” Kalau jawabannya “santai, pekan depan juga boleh”, seluruh ketegangan pagi itu ternyata hanya terjadi di pihakmu.') },
       { id: 'tanda', title: 'Tanda kamu mulai bersembunyi', body:
         p('Rasa malu jarang mengumumkan dirinya. Ia muncul lewat gerak-gerik kecil:') +
         ul('Kamu berpindah ke jendela lain setiap kali ada yang lewat di belakang kursi.',
@@ -79,7 +81,8 @@ export const points: Point[] = [
           { who: 'Rekan sebelah', text: 'Sudah?' },
           { who: 'Kamu', text: 'Belum. Tulisannya ada di empat belas tempat. Aku yakin dua, yang di folder ini aku ragu.', me: true },
           { who: 'Rekan sebelah', text: 'Oh, itu halaman lama. Abaikan. Harusnya sudah kuhapus.' }) +
-        p('Lihat kalimat terakhirnya. Kebingunganmu ternyata menemukan sisa pekerjaan orang lain. Hal begini cukup sering terjadi, sebab orang baru membaca hal-hal yang sudah lama dilewati mata semua orang.') },
+        p('Lihat kalimat terakhirnya. Kebingunganmu ternyata menemukan sisa pekerjaan orang lain. Hal begini cukup sering terjadi, sebab orang baru membaca hal-hal yang sudah lama dilewati mata semua orang.') +
+        p('Kalau ia menawarkan untuk duduk sebentar, terimalah. Minta ia menunjukkan bagaimana ia akan mencari teks itu dari awal. Yang kamu butuhkan adalah caranya mencari, karena besok kata yang dicari akan berbeda.') },
       { id: 'lain', title: 'Kalau tanggapannya tidak ramah', body:
         p('Ada kemungkinan ia menjawab, “Masa begitu saja lama?” Sekali-sekali itu bisa keluar dari orang yang sedang lelah. Jawab dengan fakta, “Aku baru kenal bagian ini, tinggal satu tempat yang belum pasti,” lalu lanjutkan.',
           'Kalau tanggapan seperti itu datang setiap kali, carilah orang lain untuk pertanyaan harianmu dan ceritakan polanya kepada atasan atau pembimbingmu. Kamu tetap perlu bertanya untuk bisa bekerja, jadi yang dicari adalah jalur yang aman untuk melakukannya.',
@@ -104,7 +107,8 @@ export const points: Point[] = [
           ['Mengerti cara datanya lewat', '0', '60 menit', '10 menit'],
           ['Mengubah kodenya', '20 menit', '35 menit', '25 menit'],
           ['Menguji dan mengirim', '10 menit', '50 menit', '15 menit']) +
-        p('Bandingkan baris ketiga. Dalam urusan menulis kode, jarak kalian tidak seberapa. Yang membuat totalnya berlipat ada di baris-baris lain, dan baris-baris itu menyusut paling cepat setiap kali kamu kembali ke tempat yang sama.') },
+        p('Bandingkan baris ketiga. Dalam urusan menulis kode, jarak kalian tidak seberapa. Yang membuat totalnya berlipat ada di baris-baris lain, dan baris-baris itu menyusut paling cepat setiap kali kamu kembali ke tempat yang sama.') +
+        p('Perhatikan juga bahwa kolom terakhir belum menyamai kolom orang lama, dan itu tidak masalah. Yang penting adalah arahnya. Kalau pada kunjungan ketiga waktu mencarimu masih sama dengan kunjungan pertama, ada sesuatu yang menghalangi peta itu terbentuk, misalnya struktur yang terus berubah atau catatan yang tidak pernah ditulis.') },
       { id: 'kenapa', title: 'Kenapa orang lama tidak melihatnya', body:
         p('Pengetahuan yang sudah lama dipakai berhenti terasa sebagai pengetahuan. Coba jelaskan cara mengikat tali sepatu lewat telepon. Kamu bisa melakukannya tanpa berpikir, dan justru karena itu kamu kesulitan menyebutkan langkahnya.',
           'Hal serupa terjadi pada orang yang bertahun-tahun merawat satu proyek. Ia tahu folder bernama “v2” sebenarnya sudah tidak dipakai. Ia tahu harus menjalankan satu perintah tambahan sebelum tes. Kalau kamu bertanya, “Ada yang perlu kuketahui?” ia akan menjawab “tidak ada” dengan tulus, sebab hal-hal itu tidak lagi terlihat olehnya.',
@@ -118,7 +122,8 @@ export const points: Point[] = [
           ['Aku selalu lambat', 'Aku baru pertama kali lewat sini']) },
       { id: 'pakai', title: 'Memakai prinsip ini saat menaksir', body:
         p('Begitu kamu memisahkan dua bagian itu, cara menjawab “kira-kira berapa lama?” ikut berubah. Kamu bisa berkata, “Mengubahnya mungkin setengah hari. Aku belum pernah menyentuh bagian ini, jadi kutambah setengah hari untuk mengenalinya.”',
-          'Kalimat seperti itu lebih mudah diterima daripada angka besar tanpa penjelasan. Ia juga membuka tawaran yang berguna. Orang lama bisa menemanimu lima belas menit di awal dan memangkas sebagian besar tambahan waktunya.') },
+          'Kalimat seperti itu lebih mudah diterima daripada angka besar tanpa penjelasan. Ia juga membuka tawaran yang berguna. Orang lama bisa menemanimu lima belas menit di awal dan memangkas sebagian besar tambahan waktunya.') +
+        p('Sesudah tugasnya selesai, simpan jejak perjalananmu dalam beberapa baris: berkas yang ternyata penting, berkas yang menyesatkan, dan perintah yang dipakai. Catatan itu mengubah ongkos sekali bayar menjadi milik bersama. Orang berikutnya yang masuk ke bagian saringan pencarian tidak perlu berputar tujuh puluh menit seperti kamu.') },
       { id: 'batas', title: 'Di mana prinsip ini berhenti berlaku', body:
         p('Tidak semua kelambatan berasal dari tempat yang asing. Ada tugas yang memang sulit untuk siapa saja, misalnya mencari bug yang hanya muncul ketika dua orang menekan tombol bersamaan. Ada juga dasar yang memang belum kamu kuasai, dan itu perlu dipelajari dengan sengaja.',
           'Cara membedakannya sederhana. Setelah seseorang menunjukkan tempatnya, apakah kamu bisa melanjutkan sendiri? Kalau bisa, yang kurang tadi adalah peta. Kalau kamu masih macet di dalam berkas yang benar, catat konsep apa yang menghalangi. Itu bahan belajar yang jauh lebih jelas daripada kesimpulan “aku kurang pintar”.',
@@ -144,7 +149,8 @@ export const points: Point[] = [
           { at: 'Rabu', title: 'Duduk di rapat', text: 'Tiga singkatan baru, satu di antaranya nama tim lain.' },
           { at: 'Kamis', title: 'Membeli tiket uji', text: 'Kamu melihat alurnya dari sisi penumpang.', mood: 'up' },
           { at: 'Jumat', title: 'Tugas pertama dibaca', text: 'Kamu sudah tahu halamannya dan orang yang bisa ditanya.', mood: 'up' }) +
-        p('Mengenal siapa mengurus apa, memasang alat, dan memahami alur pemakai adalah pekerjaan. Yang tidak ada hanyalah bukti yang mudah difoto.') },
+        p('Mengenal siapa mengurus apa, memasang alat, dan memahami alur pemakai adalah pekerjaan. Yang tidak ada hanyalah bukti yang mudah difoto.') +
+        p('Coba bayangkan kalau lima hari itu dilewati dan kamu langsung menulis kode pada Senin siang. Kamu akan mengubah halaman pembelian tiket tanpa pernah membeli tiket, lalu meminta persetujuan dari orang yang ternyata mengurus bagian lain. Pekerjaannya tetap harus dilakukan, hanya saja dalam urutan yang lebih melelahkan.') },
       { id: 'harga', title: 'Harga dari terburu-buru membuktikan diri', body:
         p('Orang yang mengejar hasil di hari ketiga biasanya mengambil jalan pintas yang sama. Langkah pemasangan yang gagal dilewati dengan cara darurat, lalu menjadi sumber error aneh sebulan kemudian. Tugas diambil sebelum mengerti siapa pemakainya. Kebingungan disembunyikan karena dianggap mengurangi nilai.',
           'Yang paling sayang adalah hilangnya masa ketika bertanya hal dasar masih terasa ringan. “Aku baru di sini, ini artinya apa?” diterima dengan senang hati pada pekan pertama. Bertanya hal yang sama enam bulan kemudian tetap boleh, hanya lidahmu akan terasa lebih berat.') },
@@ -152,7 +158,8 @@ export const points: Point[] = [
         p('Kamu memegang satu hal yang tidak dimiliki siapa pun di ruangan itu: mata yang belum terbiasa. Kamu masih terganggu oleh tombol yang namanya aneh, panduan yang loncat, dan folder yang isinya tidak sesuai judul. Orang lama sudah berhenti melihatnya.',
           'Mata seperti itu akan menyesuaikan diri, kadang dalam beberapa pekan saja. Maka catat selagi masih segar.') +
         quote('“Panduan pemasangan kurang langkah membuat berkas pengaturan. Aku berhenti di sini 40 menit. Kalau ditambah satu baris, orang berikutnya bisa lewat.”') +
-        p('Kalau kamu ingin sekali menghasilkan sesuatu, inilah calon yang bagus. Perbaiki panduan di titik kamu tersandung. Kecil risikonya, nyata gunanya, dan kamu satu-satunya orang yang pengetahuannya masih lengkap tentang letak lubangnya.') },
+        p('Kalau kamu ingin sekali menghasilkan sesuatu, inilah calon yang bagus. Perbaiki panduan di titik kamu tersandung. Kecil risikonya, nyata gunanya, dan kamu satu-satunya orang yang pengetahuannya masih lengkap tentang letak lubangnya.') +
+        p('Tidak semua keanehan perlu langsung diusulkan untuk diubah. Sebagian punya alasan yang belum kamu dengar. Tulis sebagai pertanyaan lebih dulu, dan simpan usulannya sampai kamu tahu kisah di belakangnya. Orang lebih mudah menerima masukan dari pendatang yang sudah bertanya.') },
       { id: 'ganti', title: 'Ukuran yang lebih masuk akal', body:
         p('Ganti pertanyaan “sudah menghasilkan apa?” dengan beberapa hal yang bisa kamu periksa sendiri.') +
         checks('Di akhir pekan pertama',
@@ -197,19 +204,22 @@ ORANG
 
 PERINTAH
 - menyalakan aplikasi : bun run dev
-- mengisi data contoh : ? (tadi dibantu, belum dicatat)`) },
+- mengisi data contoh : ? (tadi dibantu, belum dicatat)`) +
+        p('Tanda tanya di belakang titik dua itu sengaja dibiarkan mencolok. Saat sore tiba, kamu tidak perlu membaca ulang seluruh catatan. Cukup cari tanda tanyanya, dan daftar pertanyaanmu sudah jadi.') },
       { id: 'sore', title: 'Setiap sore, tanyakan tiga sekaligus', body:
         p('Pilih tiga baris yang masih bertanda tanya, lalu tanyakan kepada satu orang dalam satu pesan. Tiga cukup sedikit untuk dijawab sambil minum teh, dan cukup banyak agar kamu tidak mengetuk mejanya enam kali sehari.') +
         chat('Pesan sore hari', 'Sertakan dugaanmu. Membetulkan dugaan jauh lebih ringan daripada menjelaskan dari nol.',
           { who: 'Kamu', text: 'Tiga hal dari hari ini: SKU itu kode unik per barang, ya? UAT artinya apa? Dan perintah untuk mengisi data contoh yang tadi apa?', me: true },
           { who: 'Penguji', text: 'SKU betul. UAT itu uji oleh pemakainya langsung sebelum rilis. Perintahnya kukirim sebentar lagi.' }) +
         p('Pilih orangnya dari bagian kedua catatanmu. Pertanyaan soal retur lebih cepat dijawab admin gudang daripada programmer paling senior sekalipun.',
-          'Kecualikan hal yang benar-benar menghentikanmu. Kalau tanpa jawabannya kamu tidak bisa bekerja, tanyakan saat itu juga.') },
+          'Kecualikan hal yang benar-benar menghentikanmu. Kalau tanpa jawabannya kamu tidak bisa bekerja, tanyakan saat itu juga.') +
+        p('Begitu jawabannya datang, tulis dengan kalimatmu sendiri. Menyalin balasan mentah-mentah terasa rapi, tetapi sering menyembunyikan bagian yang sebetulnya belum kamu mengerti. Kalau kamu kesulitan menuliskannya ulang, itu pertanda perlu satu pertanyaan lanjutan.') },
       { id: 'lima', title: 'Bagaimana isinya tumbuh', body:
         p('Pada hari ketiga, sesuatu yang menarik biasanya terlihat. Kata yang baru kamu pelajari muncul di dalam penjelasan kata lain. Kamu mulai bisa menebak arti sebelum bertanya, dan tebakanmu lebih sering tepat.',
           'Pada hari kelima, baca semuanya dari atas. Tandai yang sudah kamu hafal, dan perhatikan sisanya. Baris yang belum terjawab setelah ditanyakan kepada dua orang patut dicurigai. Mungkin memang tidak ada yang tahu pasti artinya, dan temuan semacam itu layak disampaikan ke tim.') +
         fig('Perjalanan satu baris', 'Baris yang sampai ke kotak terakhir menolong orang setelahmu.',
-          row(node('Dengar', '“Masuk jalur hijau saja”'), arr(), node('Tulis', 'Dengan konteks'), arr(), node('Tanya', 'Bersama dugaan', true), arr(), node('Bagikan', 'Masuk panduan tim'))) },
+          row(node('Dengar', '“Masuk jalur hijau saja”'), arr(), node('Tulis', 'Dengan konteks'), arr(), node('Tanya', 'Bersama dugaan', true), arr(), node('Bagikan', 'Masuk panduan tim'))) +
+        p('Kamu juga akan melihat nama yang sama muncul berkali-kali di bagian orang. Hati-hati agar satu orang baik hati itu tidak menanggung semua pertanyaanmu. Mintalah ia menyebut orang lain yang juga paham, lalu sebar pertanyaanmu.') },
       { id: 'rawat', title: 'Batas dan perawatannya', body:
         p('Ada hal yang jangan masuk ke catatan ini: kata sandi, kunci akses, dan data pelanggan. Untuk itu pakai penyimpan kata sandi yang disediakan tempatmu bekerja. Kalau catatannya hendak dibagikan, periksa juga bagian orang. “Tahu alur retur” aman dibaca siapa saja. Komentar tentang sifat seseorang sebaiknya tidak ditulis sejak awal.',
           'Jangan pula menghabiskan waktu merapikannya. Kamus ini alat sementara. Setelah satu atau dua bulan kamu akan jarang membukanya, dan itu tanda ia berhasil.') +
@@ -230,7 +240,8 @@ PERINTAH
     sections: [
       { id: 'kumpulkan', title: 'Tuliskan dulu, tanpa disaring', body:
         p('Ambil kertas dan tulis semua yang membingungkan dari hari-hari awalmu bekerja, atau dari pekerjaanmu sekarang kalau kamu sedang di sana. Jangan pilih yang terdengar penting. Folder bernama “baru-final-2”, istilah di rapat, kebiasaan makan siang yang tidak kamu pahami, semuanya boleh masuk.',
-          'Targetkan delapan sampai sepuluh. Kalau berhenti di angka tiga, coba ingat jam-jam ketika kamu mengangguk sambil berharap tidak ditanya. Biasanya ada satu atau dua yang tersimpan di sana.') },
+          'Targetkan delapan sampai sepuluh. Kalau berhenti di angka tiga, coba ingat jam-jam ketika kamu mengangguk sambil berharap tidak ditanya. Biasanya ada satu atau dua yang tersimpan di sana.') +
+        p('Tulis juga di mana kamu mengalaminya: saat rapat, saat membaca kode, atau saat menunggu persetujuan. Keterangan tempat ini akan membantumu mengingat detailnya ketika daftar itu dibaca lagi, sekaligus memperlihatkan jam-jam mana yang paling sering membuatmu tersesat.') },
       { id: 'jenis', title: 'Beri setiap baris satu dari empat label', body:
         p('Sekarang tandai setiap baris. Labelnya berguna karena tiap jenis kebingungan sembuh dengan cara yang berbeda.') +
         table(['Label', 'Bunyinya', 'Yang menolong'],
@@ -238,7 +249,8 @@ PERINTAH
           ['Tempat', '“Di mana biaya pengiriman dihitung?”', 'Ditemani melihat kodenya sekali'],
           ['Orang', '“Siapa yang boleh memutuskan ini?”', 'Bertanya pada orang yang lama di sana'],
           ['Aturan', '“Kenapa rilis tidak boleh hari Jumat?”', 'Mendengar cerita di baliknya']) +
-        p('Kebingungan tentang aturan sering disimpan paling lama. Bertanya “kenapa” kepada orang yang lebih senior terasa seperti membantah. Kamu bisa menggesernya sedikit: “Aku ingin mengikuti aturannya dengan benar. Dulu apa yang membuat aturan ini ada?”') },
+        p('Kebingungan tentang aturan sering disimpan paling lama. Bertanya “kenapa” kepada orang yang lebih senior terasa seperti membantah. Kamu bisa menggesernya sedikit: “Aku ingin mengikuti aturannya dengan benar. Dulu apa yang membuat aturan ini ada?”') +
+        p('Kalau satu baris terasa cocok dengan dua label, pecah menjadi dua baris. “Aku bingung soal retur” mungkin berisi satu kata yang belum kamu kenal dan satu aturan yang belum pernah dijelaskan. Setelah dipisah, keduanya menjadi pertanyaan yang jauh lebih pendek, dan barangkali ditujukan kepada orang yang berbeda.') },
       { id: 'baca', title: 'Baca polanya', body:
         p('Lihat label mana yang paling banyak, lalu cocokkan dengan uraian ini.') +
         ul(b('Kebanyakan kata.') + ' Kamu masih di lapisan paling luar, dan ini lapisan yang paling cepat selesai. Kumpulkan, tanyakan sekaligus, lanjutkan.',
@@ -252,7 +264,8 @@ PERINTAH
           ['Jarang muncul', 'Muncul tiap hari'], ['Menghentikan kerjamu', 'Hanya mengganggu'],
           [['Tanya saat terjadi', 'Misalnya cara meminta akses ke server uji.'], ['Tanya besok pagi', 'Misalnya letak berkas yang selalu kamu cari.'],
            ['Biarkan dulu', 'Misalnya asal-usul nama ruang rapat.'], ['Masukkan daftar sore', 'Misalnya singkatan yang sering lewat.']], 1) +
-        p('Banyak orang mendapati bahwa hal yang paling mereka pikirkan berada di kotak kiri bawah, sementara yang menghentikan pekerjaannya setiap hari belum pernah ditanyakan sekali pun. Biasanya karena yang terakhir itu terasa memalukan.') },
+        p('Banyak orang mendapati bahwa hal yang paling mereka pikirkan berada di kotak kiri bawah, sementara yang menghentikan pekerjaannya setiap hari belum pernah ditanyakan sekali pun. Biasanya karena yang terakhir itu terasa memalukan.') +
+        p('Perhatikan pula baris yang berpindah kotak seiring waktu. Letak berkas yang dulu hanya mengganggu bisa menjadi penghenti begitu kamu dipercaya menangani laporan pelanggan. Karena itu peta ini layak digambar ulang setiap dua atau tiga pekan selama kamu masih merasa baru.') },
       { id: 'balik', title: 'Kalau kamu sudah lama di sana', body:
         p('Lakukan latihan yang sama dengan arah terbalik. Apa yang dulu membuatmu bingung dan sekarang tidak pernah kamu pikirkan lagi? Masihkah hal itu menunggu orang baru berikutnya?') +
         ol('Ingat satu kebingungan dari hari-hari pertamamu.',

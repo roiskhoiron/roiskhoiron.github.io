@@ -38,6 +38,9 @@ export const points: Point[] = [
           ['Mungkin laporanku tidak masuk', 'Mereka sudah tahu'],
           ['Mungkin aku salah nomor', 'Warung lain juga begitu'],
           ['Harus kuurus sendiri', 'Aku tunggu sampai 14.40']) },
+      { id: 'dalam', title: 'Berlaku juga di dalam ruangan', body:
+        p('Tafsir yang sama tumbuh di antara rekan sendiri. Kalau kamu memeriksa sesuatu selama empat puluh menit tanpa sepatah kata, rekan di sebelahmu tidak tahu apakah kamu maju, buntu, atau sedang mengerjakan hal lain. Ia mungkin memeriksa hal yang sama, atau diam-diam mengambil alih.',
+          'Satu baris di grup sudah cukup: “Aku periksa pengiriman ke operator, sepuluh menit lagi kulaporkan.” Kebiasaan ini juga melatih otot yang sama. Tim yang terbiasa memberi tanda ke dalam biasanya lebih ringan memberi tanda ke luar.') },
       { id: 'batas', title: 'Kabar tanpa kerja juga akan ketahuan', body:
         p('Satu peringatan. Kabar hanya berguna kalau ada pekerjaan di belakangnya. Tim yang rajin menulis “sedang kami tangani” tanpa ada yang menangani akan ketahuan setelah dua atau tiga kali, dan sesudah itu kalimat yang jujur pun tidak lagi dipercaya.',
           'Diam juga tidak selalu dibaca buruk. Kalau kamu pernah berjanji menulis pada jam tertentu dan selalu menepatinya, diam di antara jam-jam itu terbaca sebagai bekerja. Tafsirnya dibentuk oleh riwayatmu.',
@@ -75,6 +78,10 @@ export const points: Point[] = [
           b('Beri pilihan yang terbatas.') + ' Misalnya, toko dijeda lima belas menit lewat tombol resmi, sehingga pesanan yang sudah masuk tetap aman.',
           b('Sebutkan jam panggilan berikutnya.') + ' Lalu pasang pengingat sebelum menutup telepon.') +
         p('Langkah keempat sering memberi hadiah tak terduga. Orang di lapangan melihat pola yang tidak muncul di layarmu, misalnya bahwa pesanan kembar selalu berasal dari satu jenis pembayaran.') },
+      { id: 'contoh', title: 'Bunyi panggilan yang meredakan', body:
+        p('Seluruh panggilan itu bisa selesai dalam satu menit. Kira-kira begini bunyinya: “Betul, dua puluh menit saya tidak mengabari, maaf. Masalahnya belum selesai dan masih kami kerjakan. Di dapur sekarang bagaimana, kelihatan tidak mana yang kembar?”',
+          'Lalu diam dan dengarkan. Mungkin ia akan mengomel dulu. Biarkan, karena sesudah itu biasanya keluar kalimat yang berguna, seperti “yang kembar itu nomornya berurutan”. Tutup dengan pilihan: “Mau tokonya dijeda lima belas menit supaya dapur bisa mengejar? Pukul satu kurang lima saya telepon lagi.”',
+          'Kamu tidak menawarkan kepastian yang belum ada. Kamu menawarkan dua hal yang bisa dipegang, yaitu jeda dan jam.') },
       { id: 'jaga', title: 'Mencegah jeda yang sama', body:
         p('Ketika meminta bantuan darurat, selesaikan empat hal dalam panggilan pertama. Apa yang diminta, sampai kapan, siapa yang bisa dihubungi kalau ada kesulitan, dan kapan kamu akan menelepon lagi.') +
         fig('Permintaan tolong yang lengkap', 'Kotak terakhir paling sering hilang, dan paling menentukan nasib tiga kotak sebelumnya.',
@@ -122,6 +129,9 @@ export const points: Point[] = [
           'Balas permintaan dengan “sudah kubaca, kujawab besok siang” walau jawabannya belum ada.',
           'Kalau pekerjaan berpindah tangan, kabari peminta bahwa orangnya berganti.') +
         p('Semua contoh itu bisa selesai sebelum kamu sempat merasa terganggu.') },
+      { id: 'hasil', title: 'Tanda untuk pekerjaan yang belum berhasil', body:
+        p('Bagian tersulit adalah memberi tanda ketika kamu belum maju. Rasanya lebih baik menunggu sampai ada kemajuan. Justru di sanalah tandanya paling berguna, karena orang yang menunggu akan merencanakan sesuatu berdasarkan dugaan bahwa semuanya lancar.',
+          'Kamu bisa menyebut apa yang sudah gugur. “Dua kemungkinan sudah diperiksa dan tidak terbukti, sekarang memeriksa yang ketiga” menunjukkan pekerjaan tanpa berpura-pura berhasil. Bagi rekan satu tim, daftar yang sudah gugur bahkan menghemat waktu mereka.') },
       { id: 'batas', title: 'Batasnya: sinyal jangan sampai jadi pekerjaan', body:
         p('Prinsip ini bisa dibelokkan. Kalau yang dihargai hanya yang terlihat, orang akan mulai sibuk terlihat sibuk: laporan setiap jam, rapat untuk melaporkan rapat, pesan larut malam supaya dikira rajin. Sinyal seperti itu menghabiskan tenaga yang seharusnya dipakai bekerja.',
           'Pegangannya ada pada penerima. Beri tanda kepada orang yang sedang menunggu sesuatu darimu, sebanyak yang ia perlukan untuk memutuskan langkahnya. Kalau tidak ada yang menunggu, tidak ada yang perlu ditandai.',
@@ -140,7 +150,7 @@ export const points: Point[] = [
           'Ada faktor kelelahan juga. Setelah satu jam dikejar pertanyaan, kotak masuk yang diam adalah hadiah. Tidak ada yang ingin mencurigai hadiah. Jadi kamu menerima penjelasan yang paling menyenangkan dan melewatkan penjelasan lain yang sama masuk akalnya.') },
       { id: 'arti', title: 'Empat arti dari sepi', body:
         p('Ambil contoh aplikasi pendaftaran beasiswa kampus pada malam terakhir. Unggahan berkas gagal sejak pukul delapan. Pukul sepuluh, pesan berhenti masuk. Orang yang tadinya bertanya mungkin sekarang:') +
-        quad('Sepi yang mana?', 'Keempatnya menghasilkan kotak masuk yang sama persis.', ['Tidak bertanya lagi', 'Tidak bertanya lagi'], ['Urusannya beres', 'Urusannya tidak beres'],
+        quad('Sepi yang mana?', 'Keempatnya menghasilkan kotak masuk yang sama persis.', ['Terlihat di data', 'Tidak terlihat'], ['Urusan beres', 'Belum beres'],
           [['Tertolong', 'Berkasnya akhirnya terunggah'], ['Menemukan jalan lain', 'Mengirim lewat surel panitia'], ['Mengulang sendiri', 'Terdaftar dua kali, belum sadar'], ['Menyerah', 'Menutup laptop dan batal mendaftar']], 3) +
         p('Kotak kanan bawah adalah yang paling merugikan, dan paling diam. Orang yang menyerah tidak mengirim surat perpisahan. Ia cuma tidak kembali.') },
       { id: 'biaya', title: 'Harga dari salah membaca sepi', body:
@@ -160,6 +170,9 @@ export const points: Point[] = [
         p('Menyapa orang yang tidak lagi mengeluh terasa seperti membangunkan masalah. Banyak yang ragu di sini. Tetapi pesan yang tepat biasanya disambut dengan lega: “Tadi malam unggahan berkas Anda gagal karena gangguan di sistem kami. Sekarang sudah bisa, dan batas waktunya diperpanjang sampai besok pukul 12.00.”',
           'Pesan itu mengembalikan kesempatan yang dikira sudah hilang. Pastikan perpanjangannya memang sudah disetujui panitia sebelum ditulis, dan kirim hanya kepada orang yang datanya menunjukkan kegagalan. Mengirimnya ke semua pendaftar akan membuat orang yang sudah berhasil ikut cemas.',
           'Kalau kamu tidak punya data kegagalan per orang, gunakan perbandingan kasar. Hitung pendaftar pada jam-jam itu lalu bandingkan dengan malam terakhir periode sebelumnya. Hasilnya tidak presisi, dan tetap lebih jujur daripada menebak dari sepinya pesan. Catat juga kekurangan data itu sebagai pekerjaan berikutnya.') },
+      { id: 'jalan-lain', title: 'Dengarkan juga yang menemukan jalan lain', body:
+        p('Satu kelompok sering dihitung sebagai masalah yang selesai, yaitu pendaftar yang mengirim berkas lewat surel panitia. Urusan mereka memang beres, tetapi ada pekerjaan baru di sana. Berkasnya harus dimasukkan ke sistem dengan tangan, dan kalau tidak ada yang tahu, berkas itu bisa tertinggal di kotak surel.',
+          'Tanyakan kepada panitia, kasir, atau siapa pun yang berhadapan langsung: “Selama gangguan, orang datang ke kamu lewat mana?” Jawabannya menutup sebagian lubang di datamu, dan menunjukkan jalan darurat yang ternyata sudah dipakai orang tanpa kamu siapkan.') },
       { id: 'benar', title: 'Kapan sepi memang berarti tenang', body:
         p('Sepi bisa dipercaya kalau ada bukti lain yang mendukungnya. Misalnya, pesan berhenti tepat setelah kabar yang jelas dikirim, jumlah unggahan kembali seperti malam biasa, dan sebagian besar orang yang gagal sudah berhasil.',
           'Untuk gangguan kecil, pemeriksaan penuh juga berlebihan. Kalau hanya dua orang yang terkena dan keduanya sudah membalas “sudah bisa”, tutup saja.',
@@ -207,6 +220,9 @@ export const points: Point[] = [
           'Pemilik keputusan tahu besarnya dampak, tanpa harus bertanya.',
           'Setiap kelompok juga menerima kabar penutup setelah pulih.') +
         p('Butir terakhir sering terlewat untuk kelompok kedua. Pendamping bus bisa terus menelepon orang tua sampai sore karena tidak ada yang bilang sistemnya sudah normal sejak pukul delapan.') },
+      { id: 'latih', title: 'Uji daftarnya tanpa menunggu gangguan', body:
+        p('Kumpulkan dua atau tiga orang selama lima belas menit. Satu orang membacakan kejadian: “Pukul enam lewat sepuluh, posisi semua bus berhenti bergerak.” Yang lain menyusuri daftar dan menyebutkan siapa yang mereka hubungi, lewat mana, dan apa kalimat pertamanya.',
+          'Lubangnya cepat terlihat. Mungkin semua orang menunggu petugas operasional, padahal ia baru masuk pukul tujuh. Temuan seperti itu murah kalau muncul di latihan.') },
       { id: 'batas', title: 'Jaga supaya daftarnya tetap pendek', body:
         p('Godaan terbesar saat menyusun daftar adalah memasukkan semua orang. Kalau lima belas pihak harus dikabari, tidak ada yang sempat memperbaiki apa pun. Untuk setiap baris, tanyakan keputusan apa yang akan berubah kalau orang ini tahu. Kalau tidak ada, ia cukup membaca ringkasannya nanti.',
           'Untuk aplikasi kecil yang kamu urus sendiri, daftarnya mungkin hanya dua baris, dan itu tidak apa-apa. Tulis tetap, karena pada pagi yang kacau dua baris pun bisa terlupa. Periksa ulang setiap kali ada orang masuk atau keluar dari tim, dan sesudah setiap gangguan tambahkan satu nama yang ternyata tertinggal.') },
@@ -251,7 +267,7 @@ export const points: Point[] = [
           'Jadi pakai ingatan itu untuk menebak perasaannya, lalu tanyakan kepada orang sungguhan untuk detailnya. Satu percakapan dengan pengguna yang pernah tertahan akan memperbaiki banyak tebakan.') },
       { id: 'langkah', title: 'Satu langkah berikutnya', body:
         p('Ambil batas menit yang kamu temukan pada pertanyaan ketiga. Jadikan itu ukuran untuk kabar pertama timmu: kalau kamu sendiri menyerah pada menit kedua puluh lima, usahakan kabar pertama keluar jauh sebelumnya.',
-          'Lalu ceritakan ingatanmu kepada satu rekan dan minta ceritanya. Dua cerita menunggu lebih mudah diingat daripada aturan apa pun tentang waktu tanggap. Saat gangguan berikutnya datang dan seseorang berkata “nanti saja dikabari”, kalian berdua akan teringat kursi tunggu yang sama.') },
+          'Kalau angka itu terasa mustahil dengan cara kerja sekarang, jangan dulu menyerah. Cari bagian yang paling lama. Mungkin kalimatnya sudah ada pada menit kelima dan sisanya habis untuk mencari orang yang boleh menyetujui.','Lalu ceritakan ingatanmu kepada satu rekan dan minta ceritanya. Dua cerita menunggu lebih mudah diingat daripada aturan apa pun tentang waktu tanggap. Saat gangguan berikutnya datang dan seseorang berkata “nanti saja dikabari”, kalian berdua akan teringat kursi tunggu yang sama.') },
     ],
   },
 ];

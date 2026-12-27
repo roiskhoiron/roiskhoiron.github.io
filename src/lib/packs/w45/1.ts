@@ -35,6 +35,9 @@ export const points: Point[] = [
           b('Tanyakan dengan menyebut dugaan itu.') + ' “Maksudnya soal slot yang ditutup setelah dipesan?” lebih mudah dijawab daripada “maksudnya apa?”.',
           b('Tahan perubahan.') + ' Mengubah kode berdasarkan tebakan berisiko memperbaiki hal yang sudah benar.') +
         p('Langkah kedua boleh gagal. Kalau setelah lima menit tidak ada yang terlihat, tanyakan saja apa adanya. Tidak menemukan masalah sendirian adalah alasan mengapa pemeriksaan oleh orang lain itu ada.') },
+      { id: 'balas', title: 'Bentuk balasan yang membuka jalan', body:
+        p('Misalkan lima menit tadi menghasilkan satu dugaan. Balasanmu bisa berbunyi: “Kalau dokter menutup slot yang sudah dipesan, janjinya memang masih muncul di layar pasien. Itu yang kamu maksud, atau ada kasus lain?”',
+          'Rekanmu bisa menjawab “iya, itu” dan urusan selesai. Ia juga bisa menjawab “oh, itu malah belum kulihat, maksudku soal jam istirahat”, dan sekarang kamu tahu dua hal sekaligus.') },
       { id: 'batas', title: 'Komentar pendek tetap perlu diperbaiki', body:
         p('Membaca dengan kepala dingin tidak berarti semua komentar pendek patut dimaklumi. Komentar tanpa alasan membuang waktu dua orang: penerimanya menebak, penulisnya menjawab pertanyaan yang seharusnya sudah terjawab.',
           'Kalau terjadi sekali, cukup tanyakan maksudnya. Kalau berulang, sampaikan sebagai kebutuhan kerja: “Aku lebih cepat memperbaiki kalau ada contoh kasusnya. Boleh ditambahkan satu kalimat?” Permintaan itu menyebut manfaat untuk kalian berdua, dan tidak menuduh siapa pun.',
@@ -68,6 +71,10 @@ export const points: Point[] = [
           'Kamu mencari komentar lama dari orang yang sama untuk dijadikan perbandingan.',
           'Kegiatan kecil di sekitarmu terhenti. Ketel berbunyi, sarapan dingin, dan kamu baru sadar belakangan.') +
         p('Tanda terakhir sering paling jujur. Tubuhmu berhenti lebih dulu sebelum pikiranmu mengakui bahwa komentar itu mengganggu.') },
+      { id: 'godaan', title: 'Dua jalan pintas yang mahal', body:
+        p('Pada titik ini biasanya ada dua dorongan. Yang pertama adalah membalas saat itu juga: “Kurang tepatnya di mana ya? Sudah kucek semua kok.” Balasan itu terkirim sebelum kamu membuka satu berkas pun, sehingga kata “semua” di dalamnya belum tentu benar.',
+          'Yang kedua adalah mengubah sesuatu supaya komentar itu cepat hilang. Kamu mengganti nama variabel, merapikan spasi, lalu mengirim ulang sambil berharap itu yang dimaksud. Kalau tebakanmu meleset, rekanmu harus memeriksa dari awal dan kamu mendapat komentar pendek berikutnya.',
+          'Keduanya punya sumber yang sama, yaitu keinginan supaya rasa tidak nyaman ini segera selesai. Mengenalinya sudah cukup untuk menunda jarimu beberapa menit. Hitungan dendanya sendiri belum ke mana-mana.') },
       { id: 'sepuluh', title: 'Isi sepuluh menit pertama', body:
         p('Sepuluh menit ini tidak ditujukan untuk menyelesaikan masalah. Tujuannya hanya menaruhmu kembali di jalur yang bisa menghasilkan jawaban.') +
         ol(b('Menit 0 sampai 3: selesaikan yang tadi.') + ' Matikan kompor, seduh tehnya, ambil sarapan. Komentar itu tidak punya batas waktu tiga menit.',
@@ -112,6 +119,10 @@ export const points: Point[] = [
           ['Telepon', 4, 'Wajahnya hilang, suaranya masih ada.'],
           ['Pesan panjang', 3, 'Alasan dan salam memberi petunjuk.'],
           ['Komentar tiga kata', 1, 'Hampir semuanya harus ditebak.']) },
+      { id: 'terapkan', title: 'Memakainya saat membaca dan menulis', body:
+        p('Saat membaca, coba teknik kecil ini: ucapkan komentar itu dalam hati dengan tiga suara berbeda. Sekali dengan suara kesal, sekali dengan suara mengantuk, sekali dengan suara penasaran. Kalau ketiganya sama-sama cocok, kamu sudah membuktikan bahwa nadanya tidak ada di teks.',
+          'Setelah itu pilih saluran yang sesuai dengan kebutuhanmu. Pertanyaan soal kasus yang gagal cukup dijawab lewat tulisan. Kalau yang mengganggumu adalah suasana di antara kalian berdua, telepon lima menit akan membawa jauh lebih banyak informasi daripada sepuluh komentar.',
+          'Saat menulis, balik arahnya. Bayangkan penerimanya membaca di pagi yang buruk, lalu tambahkan satu keterangan yang menutup tafsir terburuk. “Ini cuma saran, boleh dilewati” atau “ini perlu dibereskan sebelum rilis” sama-sama membantu, karena pembaca tidak perlu lagi mengira-ngira seberapa serius masalahnya.') },
       { id: 'batas', title: 'Di mana prinsip ini berhenti berlaku', body:
         p('Prinsip ini membahas ketidakpastian, jadi ia melemah ketika buktinya bertambah. Kalau komentar pendek dari orang yang sama selalu dibarengi sindiran, atau hanya ditujukan kepadamu sementara rekan lain mendapat penjelasan, kamu sudah punya pola. Pola layak dibicarakan, sebaiknya langsung dan dengan contoh yang bisa ditunjuk.',
           'Prinsip ini juga tidak membebaskan penulis komentar. Karena ia tahu nadanya akan hilang, tugasnya adalah menambah kata yang menggantikannya. “Ini kurang tepat kalau bukunya kembali di hari libur, lihat baris 12” hanya beberapa detik lebih lama untuk diketik.',
@@ -151,6 +162,8 @@ export const points: Point[] = [
         p('Keyakinan penggantinya bisa dirumuskan begini: lama bekerja membuatmu ahli dalam jalan yang kamu pilih, dan orang luar lebih mudah melihat jalan yang tidak kamu pilih. Kamu butuh keduanya.',
           'Cara memakainya cukup praktis. Sebelum mengirim, tulis dua atau tiga hal yang kamu ' + b('anggap') + ' benar. “Kendaraan keluar di hari yang sama. Jam di mesin selalu tepat. Satu karcis untuk satu kendaraan.” Letakkan di deskripsi. Pemeriksa langsung tahu ke mana harus melihat, dan kamu sendiri sering menemukan satu yang goyah ketika menuliskannya.',
           'Kalau tidak ada orang lain yang bisa memeriksa, buat jarak buatan. Tutup kodenya semalam, lalu baca dari berkas terakhir ke berkas pertama. Urutan yang berbeda sedikit merusak hafalanmu.') },
+      { id: 'dengar', title: 'Saat mata kedua itu datang', body:
+        p('Pertanyaan orang baru sering terdengar terlalu dasar: “Kenapa jam masuknya diambil dari karcis?” Dorongan pertamamu mungkin menjelaskan sejarahnya. Coba jawab dulu sebagai pertanyaan sungguhan. Kalau kamu bisa menjawab dengan satu kejadian (“karena jam di gerbang pernah mati”), asumsimu kuat. Kalau jawabanmu “memang dari dulu begitu”, kamu baru saja menemukan sesuatu yang sudah lama tidak diperiksa.') },
       { id: 'benar', title: 'Kapan mitos ini ada benarnya', body:
         p('Waktu yang panjang memang menurunkan kesalahan kalau dipakai untuk mencari kesalahan. Enam hari yang diisi dengan menulis kasus uji, mencoba data sungguhan, dan bertanya ke petugas parkir akan menghasilkan kode yang lebih tepat daripada enam jam. Yang bekerja di sana adalah jenis kegiatannya.',
           'Orang yang lama berkutat dengan satu bagian juga layak didengar. Kalau rekanmu mengusulkan cara yang sudah kamu coba di hari kedua dan gagal, sampaikan apa yang terjadi waktu itu. Pengalaman itu bukti yang bagus karena isinya kejadian.',
@@ -182,6 +195,10 @@ export const points: Point[] = [
           { who: 'Rekan', text: 'Coba 1 juta selama 3 bulan. Totalnya kurang serupiah.' }) +
         p(b('Langkah 4, uji kasusnya sebelum mengubah.') + ' Satu juta dibagi tiga menjadi Rp333.333. Dikali tiga hasilnya Rp999.999. Rekanmu benar, ada satu rupiah yang hilang. Sekarang masalahnya punya bentuk, dan perbaikannya bisa dibicarakan: selisihnya ditambahkan di cicilan terakhir.',
           b('Langkah 5, tutup lingkarannya.') + ' “Ketemu. Sisa pembulatan kumasukkan ke cicilan terakhir, dan kasus ini kutambahkan ke pengujian.” Penulis komentar tahu masukannya terpakai, dan lain kali lebih mudah baginya menulis contoh sejak awal.') },
+      { id: 'susun', title: 'Mengapa pertanyaannya cukup satu', body:
+        p('Bandingkan dengan versi yang sering terkirim: “Anehnya di mana ya? Pembulatannya sudah kuikuti dari aturan koperasi, dan di percobaan juga aman. Apa harus diganti semua?” Ada tiga hal yang harus ditanggapi di sana, dan salah satunya adalah kekhawatiranmu.',
+          'Satu pertanyaan memberi rekanmu tugas kecil yang bisa ia selesaikan di sela rapat. Kamu juga menunjukkan bahwa kamu sudah mulai memeriksa, karena menyebut angka yang kamu coba. Angka itu berguna untuknya: ia tahu persis kasus mana yang belum tersentuh.',
+          'Kalau kamu masih punya pertanyaan lain, tulis di catatanmu dulu. Sering kali jawaban pertama ikut menjawab yang kedua.') },
       { id: 'tahan', title: 'Tiga kebiasaan yang perlu ditahan', body:
         ul(b('Pembelaan di belakang pertanyaan.') + ' “Boleh sebutkan kasusnya? Soalnya sudah kucoba berkali-kali dan aman.” Kalimat kedua mengubah pertanyaan menjadi bantahan. Cukup sebut kasus yang kamu coba.',
           b('Pertanyaan bertumpuk.') + ' Lima pertanyaan sekaligus biasanya dijawab satu, dan itu pun yang paling mudah.',
@@ -230,6 +247,9 @@ export const points: Point[] = [
           ['Nomor 6: “tidak ada”', 'Komentarnya memang gagal membantu', 'Ingat rasanya saat kamu berkomentar']) +
         p('Kombinasi yang paling umum adalah nomor 3 yang panjang dan nomor 5 yang kosong. Kesimpulannya lengkap, sedangkan maksud aslinya tidak pernah diperiksa. Kalau itu yang kamu temukan, tidak perlu menyalahkan diri. Waktu itu kamu bekerja dengan bahan yang sangat sedikit.',
           'Ada juga yang mendapati jawaban sebaliknya: maksudnya ternyata memang keras, dan tetap keras setelah ditanyakan. Itu temuan yang sah. Kamu membaca dengan benar, dan yang tersisa adalah memutuskan seberapa besar suara orang itu dalam pekerjaanmu sekarang.') },
+      { id: 'contoh', title: 'Contoh isian yang jujur', body:
+        p('Supaya terbayang, begini isian seseorang yang memilih komentar “perbaiki” pada draf skripsinya. Pengerjaannya tiga minggu. Dosennya tidak tahu, karena berkasnya dikirim tanpa pengantar apa pun. Kesimpulan pertama: “aku memang tidak cocok kuliah di sini.” Tindakan setelahnya: tidak membuka berkas itu selama sepuluh hari. Maksud sebenarnya: tidak tahu. Bagian yang berguna: belum ada.',
+          'Perhatikan jarak antara satu kata dan sepuluh hari. Pertanyaan “bagian mana yang sebaiknya kuperbaiki lebih dulu?” mungkin bisa memangkasnya. Contoh ini hanya rekaan untuk menunjukkan cara mengisi, jadi jangan ukur jawabanmu dengannya. Milikmu mungkin lebih ringan, lebih rumit, atau lebih lucu.') },
       { id: 'balik', title: 'Sekarang pindah kursi', body:
         p('Ingat komentar terpendek yang pernah ' + b('kamu') + ' berikan. Mungkin “oke”, “hmm”, atau “ulang ya”. Apa yang sedang kamu lakukan waktu itu? Apa kabar penerimanya setelah itu?') +
         quad('Di mana komentarmu berada', 'Letakkan komentar yang kamu terima dan yang kamu berikan di peta ini.',
