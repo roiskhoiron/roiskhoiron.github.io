@@ -45,7 +45,8 @@ export const points: Point[] = [
       { id: 'jujur', title: 'Adil juga kepada dirimu', body:
         p('Mengakui bahwa penyampaianmu kurang tepat tidak sama dengan berkata kamu buruk dalam pekerjaanmu. Kamu dilatih bertahun-tahun untuk memakai istilah secara teliti di antara orang yang mengerti. Berpindah ke pendengar lain adalah keterampilan terpisah, dan wajar kalau belum terlatih.',
           'Sebaliknya, tidak semua kebingungan adalah tanggunganmu. Ada pendengar yang sedang lelah, sedang memikirkan hal lain, atau memang tidak tertarik. Kamu bisa memperbaiki penjelasan, tetapi tidak bisa memaksa perhatian.',
-          'Yang bisa kamu lakukan adalah mengganti kalimat penutupnya. Dari “memang susah dijelaskan” menjadi “aku belum menemukan cara menjelaskannya”. Kata “belum” menjaga pintunya tetap terbuka, dan besok kamu punya alasan untuk mencoba lagi.') },
+          'Yang bisa kamu lakukan adalah mengganti kalimat penutupnya. Dari “memang susah dijelaskan” menjadi “aku belum menemukan cara menjelaskannya”. Kata “belum” menjaga pintunya tetap terbuka, dan besok kamu punya alasan untuk mencoba lagi.') +
+        p('Lakukan perbaikannya kecil-kecil. Ubah kalimat pembukanya dulu, lalu lihat apa yang terjadi di ruangan.') },
     ],
   },
   {
@@ -81,7 +82,8 @@ export const points: Point[] = [
           { at: 'Menit 4–6', title: 'Perhatikan tangannya', text: 'Dua jari untuk ukuran, telunjuk ke bagian yang dimaksud. Benda ikut menjelaskan.' },
           { at: 'Menit 6–8', title: 'Tanya satu hal', text: '“Kalau terlalu longgar jadinya bagaimana?” Lalu dengarkan.', mood: 'up' },
           { at: 'Menit 8–10', title: 'Catat di ponsel', text: 'Tulis kalimatnya dan satu istilahmu yang mungkin bisa disampaikan dengan pola itu.', mood: 'up' }) +
-        p('Pertanyaan pada menit keenam sebaiknya tulus. Orang senang ditanya soal keahliannya. Kalau kamu bertanya hanya untuk mencari celah menawarkan fitur, mereka akan merasakannya.') },
+        p('Pertanyaan pada menit keenam sebaiknya tulus. Orang senang ditanya soal keahliannya. Kalau kamu bertanya hanya untuk mencari celah menawarkan fitur, mereka akan merasakannya.') +
+        p('Kalau instalasinya selesai lebih cepat, biarkan saja sebentar. Bilah yang sudah penuh tidak akan marah, sedangkan pelajaran di sebelahnya belum tentu terulang besok.') },
       { id: 'pindah', title: 'Memindahkannya ke mejamu', body:
         p('Sore harinya, ambil satu kalimat dari catatanmu dan pinjam bentuknya. Montir tadi menyebut keadaan sehari-hari, bunyi yang akan terdengar, dan akibat bagi pelanggan. Coba terapkan pada sesuatu yang sedang kamu kerjakan:') +
         quote('“Kalau foto kerusakannya diunggah ukuran penuh, di sinyal bengkel gambarnya muter terus. Kasir mengira macet, lalu tekan dua kali, dan notanya jadi dobel. Jadi aplikasinya mengecilkan foto dulu.”') +
@@ -117,7 +119,8 @@ export const points: Point[] = [
           ['Pertanyaanmu', 'Mencari pengetahuan, tidak menguji'],
           ['Risiko', 'Disebut terus terang'],
           ['Istilah', 'Diartikan sekali, lalu boleh dipakai']) +
-        p('Baris terakhir sering mengejutkan. Orang dewasa tidak keberatan belajar kata baru, asal artinya diberikan dan kata itu memang akan dipakai lagi.') },
+        p('Baris terakhir sering mengejutkan. Orang dewasa tidak keberatan belajar kata baru, asal artinya diberikan dan kata itu memang akan dipakai lagi.') +
+        p('Artinya juga harus diberikan tanpa nada mengajar. Cukup selipkan sekali, lalu lanjutkan.') },
       { id: 'lain', title: 'Contoh dari arah sebaliknya', body:
         p('Prinsip yang sama terasa jelas ketika kamu yang menjadi pendatang. Perawat berkata kepada keluargamu, “Pasien puasa mulai jam sepuluh malam. Kalau ada makanan di lambung waktu dibius, bisa naik dan masuk ke paru-paru.”',
           'Ia tidak memakai istilah aspirasi. Ia juga tidak berkata, “Pokoknya jangan makan ya, nanti bahaya.” Kalimat pertamanya memperlakukanmu sebagai orang yang bisa memahami sebab dan akibat. Kalimat kedua memperlakukanmu sebagai anak kecil.',
@@ -162,7 +165,8 @@ export const points: Point[] = [
           ['Tiga istilah baru', 'tiga kebingungan baru'],
           ['Riwayat sistem', 'inti yang tenggelam'],
           ['Nada makin cepat', 'orang makin segan menyela']) +
-        p('Ada biaya lain yang lebih halus. Penjelasan yang terus memanjang mengirim pesan bahwa masalahnya menakutkan. Admin gudang tadi mungkin sebenarnya hanya perlu tahu bahwa pesanan setelah pukul tiga berangkat besok. Sekarang ia pulang dengan kesan bahwa sistem pengirimannya rapuh.') },
+        p('Ada biaya lain yang lebih halus. Penjelasan yang terus memanjang mengirim pesan bahwa masalahnya menakutkan. Admin gudang tadi mungkin sebenarnya hanya perlu tahu bahwa pesanan setelah pukul tiga berangkat besok. Sekarang ia pulang dengan kesan bahwa sistem pengirimannya rapuh.') +
+        p('Kesan itu lalu menyebar. Ia akan bercerita kepada kurir bahwa pengirimannya “lagi ruwet”, dan besok kamu menerima pertanyaan dari orang yang bahkan tidak hadir.') },
       { id: 'kurangi', title: 'Kurangi sampai ada yang berkata “oh, yang itu”', body:
         p('Begitu melihat kening berkerut, lakukan tiga hal ini secara berurutan:') +
         ol(b('Berhenti.') + ' Selesaikan kalimatmu, lalu diam sebentar. Beri ruangan waktu untuk menyusul.',
@@ -220,7 +224,8 @@ export const points: Point[] = [
           ['Berpotensi terjadi duplikasi', 'Kalau kamu tekan cetak lagi, nanti keluar dua label dan pakaian bisa tertukar.'],
           ['Dieksekusi setelah koneksi pulih', 'Tekan tombol nyala, tunggu, labelnya keluar sendiri.']) +
         p('Bacakan keras-keras. Kalau napasmu habis sebelum titik, kalimatnya masih terlalu panjang. Kalau terdengar seperti brosur, ganti kata bendanya dengan kata kerja.',
-          'Lalu tempel hasilnya di dekat printer. Tiga kalimat itu muat di selembar kertas kecil, dan orang yang membutuhkannya sedang berdiri tepat di sana. Tempat membaca sering menentukan apakah sebuah penjelasan berguna.') },
+          'Lalu tempel hasilnya di dekat printer. Tiga kalimat itu muat di selembar kertas kecil, dan orang yang membutuhkannya sedang berdiri tepat di sana. Tempat membaca sering menentukan apakah sebuah penjelasan berguna.') +
+        p('Coba juga membacakannya kepada satu pegawai sambil ia bekerja. Kalau ia harus berhenti melipat untuk mencerna kalimatmu, potong lagi.') },
       { id: 'periksa', title: 'Langkah 5: periksa sebelum dibagikan', body:
         checks('Tiga kalimatmu sudah siap kalau',
           'Kalimat pertama bisa dibuktikan dengan mata atau telinga.',
@@ -241,7 +246,9 @@ export const points: Point[] = [
     sections: [
       { id: 'orang', title: 'Pilih orangnya dulu', body:
         p('Pikirkan satu orang yang pernah membuat hal rumit tiba-tiba terasa masuk akal. Ia tidak harus pandai bicara di depan umum. Mungkin tukang ledeng yang menerangkan kenapa air di lantai atas mengecil, atau bibi yang mengajarimu menghitung laba warung.',
-          'Tulis namanya, tempatnya, dan apa yang ia jelaskan. Kalau ada beberapa, ambil yang pertama muncul. Ingatan yang datang lebih dulu biasanya menyimpan sesuatu.') },
+          'Tulis namanya, tempatnya, dan apa yang ia jelaskan. Kalau ada beberapa, ambil yang pertama muncul. Ingatan yang datang lebih dulu biasanya menyimpan sesuatu.') +
+        p('Boleh juga orang yang hanya kamu temui sekali, seperti petugas loket yang sabar menerangkan formulir pada hari yang melelahkan.',
+          'Lama perkenalan tidak menentukan apa pun di sini.') },
       { id: 'kalimat', title: 'Apa kalimat yang masih kamu ingat?', body:
         p('Coba tulis kalimatnya sedekat mungkin dengan aslinya. Lalu perhatikan apa yang membuatnya menempel.') +
         table(['Kalau yang kamu ingat adalah...', 'Kemungkinan kekuatannya'],

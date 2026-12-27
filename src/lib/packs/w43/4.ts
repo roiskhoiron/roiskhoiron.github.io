@@ -20,7 +20,8 @@ export const points: Point[] = [
           { at: '12.15', title: 'Kabarnya baru sampai', text: 'Layar samping akhirnya menulis 0.' }) },
       { id: 'sama', title: 'Apa yang sebenarnya berubah?', body:
         p('Sistemnya tidak berubah satu baris pun sejak rapat pertama. Jeda lima belas menitnya sama, risikonya sama. Bahkan informasinya kurang lebih sama banyak.',
-          'Yang berubah adalah tokoh utamanya. Pada rapat pertama tokohnya data: ia berpindah dari cache ke antrean ke server. Pada pertemuan kedua tokohnya pembeli yang lapar. Orang di ruangan itu tidak pernah bertemu data, tetapi setiap hari bertemu pembeli.') },
+          'Yang berubah adalah tokoh utamanya. Pada rapat pertama tokohnya data: ia berpindah dari cache ke antrean ke server. Pada pertemuan kedua tokohnya pembeli yang lapar. Orang di ruangan itu tidak pernah bertemu data, tetapi setiap hari bertemu pembeli.') +
+        p('Itulah pekerjaan utamamu di sini: mencari tokoh yang mereka kenal.') },
       { id: 'bantu', title: 'Yang keluar setelah mereka mengerti', body:
         p('Dalam lima menit berikutnya kamu mendapat informasi yang tidak tersimpan di sistem mana pun:') +
         ul('Kejadian ini hanya muncul pada jam makan siang.',
@@ -86,7 +87,8 @@ export const points: Point[] = [
       { id: 'kembali', title: 'Kapan kamu bicara lagi', body:
         p('Kamu akan tahu waktunya: ceritanya mulai berulang, atau seseorang menoleh dan bertanya, “Jadi harus bagaimana?” Pertanyaan itu undangan untuk membicarakan pilihan.',
           'Sebelum menjawab, periksa apakah cerita mereka mengubah pilihan yang kamu bawa. Tadinya kamu mungkin mau mengusulkan pencatatan telepon yang lebih cepat. Setelah tahu bahwa hampir semua kejadian terjadi Jumat sore, menahan dua kursi khusus untuk pesanan telepon pada hari itu barangkali lebih murah.') +
-        quote('“Aku tadinya mau mengusulkan cara lain. Setelah mendengar ini, bagaimana kalau Jumat sore dua kursi disisihkan untuk telepon? Ruginya, kalau tidak ada yang menelepon, dua kursi itu baru dibuka satu jam sebelum berangkat.”') },
+        quote('“Aku tadinya mau mengusulkan cara lain. Setelah mendengar ini, bagaimana kalau Jumat sore dua kursi disisihkan untuk telepon? Ruginya, kalau tidak ada yang menelepon, dua kursi itu baru dibuka satu jam sebelum berangkat.”') +
+        p('Bedanya terasa: usulmu sekarang memakai hari dan benda yang mereka sebut sendiri.') },
       { id: 'jaga', title: 'Kalau selaannya melenceng', body:
         p('Tidak setiap potongan cerita berhubungan. Kadang satu keluhan membuka keluhan lain, dan sepuluh menit kemudian kalian membahas ban serep. Tulis topik itu di pojok kertas, ucapkan bahwa kamu tidak akan melupakannya, lalu kembali ke mobil mainan di meja.',
           'Ada juga ruangan tempat satu orang memonopoli cerita. Ucapkan terima kasih, lalu tanyakan nama orang lain secara langsung.',
@@ -102,7 +104,8 @@ export const points: Point[] = [
     sections: [
       { id: 'prinsip', title: 'Kalimat menentukan siapa yang boleh ikut', body:
         p('Setiap kalimat membawa daftar tamu yang tidak tertulis. Kalimat tentang debit puncak mengundang insinyur. Kalimat tentang dapur rumah nomor tujuh mengundang semua orang yang tinggal di gang itu.',
-          'Prinsipnya: ' + b('menjelaskan akibat membuat orang mengerti, sekaligus memberi mereka bahan untuk membantu.') + ' Bagian kedua sering terlupa. Kita mengira menerjemahkan dilakukan demi mereka, padahal kita sendiri yang paling banyak menerima.') },
+          'Prinsipnya: ' + b('menjelaskan akibat membuat orang mengerti, sekaligus memberi mereka bahan untuk membantu.') + ' Bagian kedua sering terlupa. Kita mengira menerjemahkan dilakukan demi mereka, padahal kita sendiri yang paling banyak menerima.') +
+        p('Coba perhatikan rapat berikutnya. Hitung siapa saja yang bicara setelah kalimat berisi istilah, lalu siapa yang bicara setelah kalimat berisi kejadian. Daftar tamunya akan terlihat jelas, dan sering kali orang yang paling kamu butuhkan hanya muncul di daftar kedua.') },
       { id: 'kenapa', title: 'Kenapa akibat lebih mudah ditimpali', body:
         p('Akibat tersimpan sebagai pengalaman. Ketika mendengar air masuk ke dapur, orang tidak perlu menerjemahkan apa pun. Ingatannya langsung menyodorkan hari, jam, dan tetangga yang mengungsikan kulkas.',
           'Istilah tersimpan sebagai pengetahuan. Untuk menimpalinya, kamu harus pernah mempelajarinya. Orang yang tidak pernah belajar bukannya tidak punya informasi. Ia hanya tidak tahu bahwa informasinya cocok.') +
@@ -169,7 +172,8 @@ export const points: Point[] = [
         screens('Pesan gagal kirim uang', 'Layar pertama kabur, kedua sulit dibaca, ketiga mudah sekaligus teliti.',
           { name: 'Dibuang', state: 'error', text: 'Ada masalah. Coba lagi nanti.' },
           { name: 'Dipadatkan', state: 'error', text: 'Transaksi pending, menunggu settlement.' },
-          { name: 'Diterjemahkan', state: 'ok', text: 'Uang belum sampai. Kalau sampai besok pukul 10 belum masuk, saldo kembali.', button: 'Lihat status' }) },
+          { name: 'Diterjemahkan', state: 'ok', text: 'Uang belum sampai. Kalau sampai besok pukul 10 belum masuk, saldo kembali.', button: 'Lihat status' }) +
+        p('Layar ketiga butuh satu pertanyaan tambahan kepada tim: benarkah saldo kembali pada jam itu? Menulis dengan mudah memaksa kamu memastikan faktanya. Kalau jawabannya belum pasti, tulis yang pasti saja dan jangan mengarang jamnya.') },
       { id: 'ganti', title: 'Yang boleh diganti dan yang harus tinggal', body:
         p('Keyakinan yang lebih berguna: ' + b('ganti katanya sebebas mungkin, pertahankan angkanya, syaratnya, dan ketidakpastiannya.')) +
         table(['Boleh diganti atau dibuang', 'Harus tetap ada'],
@@ -198,7 +202,8 @@ export const points: Point[] = [
     sections: [
       { id: 'rumus', title: 'Rumusnya', body:
         quote('“Pukul [waktu], [siapa] sedang [kegiatan]. Lalu [hal yang terjadi]. Karena sistemnya belum tahu bahwa [fakta yang terlewat], orang itu akan [akibat].”') +
-        p('Setiap titik-titik memaksa satu keputusan. Kamu tidak bisa mengisi “siapa” dengan “user”, dan tidak bisa mengisi “akibat” dengan “terjadi inkonsistensi”. Rumus ini kaku dengan sengaja. Setelah terbiasa, kamu boleh melonggarkannya.') },
+        p('Setiap titik-titik memaksa satu keputusan. Kamu tidak bisa mengisi “siapa” dengan “user”, dan tidak bisa mengisi “akibat” dengan “terjadi inkonsistensi”. Rumus ini kaku dengan sengaja. Setelah terbiasa, kamu boleh melonggarkannya.') +
+        p('Kurung sikunya boleh kamu isi dengan tangan di kertas, tanpa urutan. Banyak orang lebih mudah memulai dari akibat, lalu mundur ke jamnya.') },
       { id: 'isi', title: 'Mengisinya dari sebuah laporan', body:
         p('Kamu merawat aplikasi parkir sebuah pasar. Di papan kerja ada tiket berbunyi: “Status slot tidak ter-update saat gate keluar dibuka manual.” Kamu perlu membahasnya dengan kepala pengelola parkir.') +
         story('Dari tiket menjadi kejadian', 'Isi satu per satu, dan jangan melompat ke akibat.',
@@ -253,7 +258,8 @@ export const points: Point[] = [
           'Lembar hitung tersendiri yang “lebih dipercaya”.',
           'Satu orang yang selalu ditanya, karena hanya ia yang tahu caranya.',
           'Isian asal seperti titik atau angka nol supaya formulir mau tersimpan.') +
-        p('Kalau daftarmu kosong, jangan buru-buru senang. Lebih sering itu berarti belum ada yang bercerita kepadamu.') },
+        p('Kalau daftarmu kosong, jangan buru-buru senang. Lebih sering itu berarti belum ada yang bercerita kepadamu.') +
+        p('Tulis juga perasaanmu saat menemukannya. Kesal, geli, atau kagum? Rasa kagum biasanya tanda bahwa tambalannya lebih pintar daripada rancanganmu.') },
       { id: 'cara', title: 'Bagaimana kamu mengetahuinya?', body:
         table(['Kamu tahu dari...', 'Yang ditunjukkannya'],
           ['Melihat sendiri di tempat kerja', 'Kunjungan langsung bekerja. Kapan yang berikutnya?'],

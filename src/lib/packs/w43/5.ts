@@ -45,7 +45,9 @@ export const points: Point[] = [
           'Jelaskan paling lama dua menit, lalu minta diceritakan ulang.',
           'Perbaiki satu hal yang paling melenceng, lalu coba sekali lagi.',
           'Tanyakan apa yang akan ia pilih, dan kenapa.') +
-        p('Kalau kamu tinggal sendiri, telepon teman lama yang bekerja di bidang lain. Yang kamu butuhkan adalah telinga yang belum terbiasa dengan kata-katamu.') },
+        p('Kalau kamu tinggal sendiri, telepon teman lama yang bekerja di bidang lain. Yang kamu butuhkan adalah telinga yang belum terbiasa dengan kata-katamu.') +
+        p('Catat pertanyaan yang muncul, karena pertanyaan serupa mungkin datang lagi besok pagi.',
+          'Siapkan jawabannya sebelum tidur, walaupun hanya satu baris.') },
       { id: 'batas', title: 'Batasnya', body:
         p('Orang rumah menguji kejelasan. Mereka tidak bisa menguji kebenaran teknisnya, dan mereka tidak mengenal rumah makan itu. Kebenaran tetap diperiksa oleh rekanmu, sedangkan kecocokan diperiksa oleh kasir dan juru masak.',
           'Tidak setiap penjelasan perlu gladi. Simpan untuk pertemuan yang keputusannya mahal atau sulit dibatalkan.',
@@ -66,7 +68,10 @@ export const points: Point[] = [
           { who: 'Adik', text: 'Oh, ada ongkos kirimnya?' },
           { who: 'Kamu', text: 'Tidak, ini cuma perumpamaan.', me: true },
           { who: 'Adik', text: 'Terus kalau paketnya hilang di jalan?' }) +
-        p('Rasa bangga tadi berubah menjadi panas di telinga. Jam menunjukkan setengah sembilan malam.') },
+        p('Rasa bangga tadi berubah menjadi panas di telinga. Jam menunjukkan setengah sembilan malam.') +
+        p('Kamu masih punya waktu, walaupun rasanya tidak begitu.',
+          'Satu percobaan lagi hanya butuh beberapa menit.',
+          'Tarik napas dulu, lalu ambil kertas.') },
       { id: 'arti', title: 'Yang sedang terjadi', body:
         p('Kamu melihat satu kemiripan antara paket dan data: keduanya dikumpulkan sebelum dikirim. Adikmu menerima seluruh paketnya, lengkap dengan ongkos, kurir, dan kemungkinan hilang. Ia tidak tahu bagian mana yang kamu maksud, karena kamu tidak bisa mengirim perumpamaan setengah.',
           'Ini kabar baik yang datang dalam bentuk tidak menyenangkan. Kalau tidak dicoba malam ini, pertanyaan soal paket hilang akan muncul besok di depan dokter dan kepala klinik, dan pembicaraan tentang hasil laboratorium berubah menjadi pembicaraan tentang jasa kirim.') +
@@ -181,7 +186,8 @@ export const points: Point[] = [
           'Kemiripannya ada pada inti yang ingin dijelaskan.',
           'Kamu menyebut batasnya: “Miripnya hanya di bagian ini.”',
           'Ia segera ditinggalkan. Setelah gagasannya masuk, kembalilah membicarakan hal sebenarnya.') +
-        p('Kalau kamu mendapati dirimu memperpanjang perumpamaan sampai ada tukang pos, kantor pos, dan hari libur pos, saatnya turun dari sana.') },
+        p('Kalau kamu mendapati dirimu memperpanjang perumpamaan sampai ada tukang pos, kantor pos, dan hari libur pos, saatnya turun dari sana.') +
+        p('Contoh kotak surat itu pun perlu pagar. Katakan bahwa kuncinya tidak bisa ditiru dengan mudah seperti kunci besi, supaya orang tidak membayangkan tukang duplikat kunci di pasar. Satu kalimat batas seperti ini membuat perumpamaan yang bagus menjadi aman dipakai.') },
       { id: 'coba', title: 'Buang satu', body:
         p('Cari satu perumpamaan yang sering kamu pakai. Tulis tiga hal yang mungkin ikut terbawa bersamanya. Kalau salah satunya bisa membuat orang mengambil keputusan yang salah, ganti dengan kejadian.',
           'Kalau tidak ada satu pun yang berbahaya, simpan perumpamaan itu baik-baik. Yang seperti itu jarang ditemukan.') },
@@ -221,7 +227,8 @@ export const points: Point[] = [
           ['Padahal sistemnya normal', 'Pelanggan tidak diberi tahu soal ini'],
           ['Mengoptimasi rute sekali', 'Urutan antar disusun pukul delapan']) +
         quote('“Urutan antar galon disusun pukul delapan pagi. Kalau orang memesan pukul sembilan, galonnya baru berangkat pukul satu siang. Pelanggan tidak diberi tahu soal ini, jadi mereka menelepon karena mengira pesanannya hilang.”') +
-        p('Kali ini kakakmu mengulangnya dengan benar, lalu bertanya, “Kenapa tidak ditulis saja di aplikasinya, diantar siang?”') },
+        p('Kali ini kakakmu mengulangnya dengan benar, lalu bertanya, “Kenapa tidak ditulis saja di aplikasinya, diantar siang?”') +
+        p('Perhatikan bahwa ia tidak lagi menyalahkan pelanggan. Nadanya ikut berubah bersama kalimatnya.') },
       { id: 'usul', title: 'Dengarkan pertanyaannya juga', body:
         p('Usul seperti itu mudah ditepis, karena kamu sedang memikirkan penyusunan rute yang lebih canggih. Tahan sebentar. Menampilkan perkiraan jam antar mungkin bisa selesai jauh lebih cepat dan sudah mengurangi sebagian besar telepon.',
           'Orang yang tidak tahu batasan sistemmu kadang mengusulkan hal yang memang mustahil. Kadang ia mengusulkan hal yang sudah lama kamu coret karena alasan yang tidak berlaku lagi. Catat keduanya, dan putuskan besok dengan kepala dingin.') +
@@ -283,7 +290,8 @@ export const points: Point[] = [
       { id: 'langkah', title: 'Satu langkah', body:
         p('Pilih satu waktu tetap yang ringan, misalnya makan malam hari Jumat, dan bawa satu cerita berisi satu orang yang terbantu atau satu orang yang sempat repot. Satu saja, tanpa kuliah.',
           'Lalu balikkan pertanyaannya. Minta mereka menceritakan satu hal dari hari mereka yang menurut mereka sulit dijelaskan. Kamu akan berlatih mendengar istilah asing dari sisi yang satunya.',
-          'Soal printer paman, jawab saja. Kadang kamu memang bisa membetulkannya, dan itu juga penjelasan yang bagus.') },
+          'Soal printer paman, jawab saja. Kadang kamu memang bisa membetulkannya, dan itu juga penjelasan yang bagus.') +
+        p('Kalau hari itu tidak ada cerita, tidak apa-apa. Lewati saja.') },
     ],
   },
 ];

@@ -25,7 +25,8 @@ export const points: Point[] = [
           { at: '3', title: 'Istilah sebagai perisai', text: 'Satu pertanyaan pelan membuka lubang yang tidak kamu tahu.', tag: 'titik balik' },
           { at: '4', title: 'Dua piring kosong', text: 'Akibatnya diceritakan, dan semua orang ikut bicara.', mood: 'up' },
           { at: '5', title: 'Gladi di dapur rumah', text: 'Penjelasan diuji sebelum dibawa ke rapat.' },
-          { at: '6', title: 'Tiga hal di dalam tas', text: 'Satu gambar, satu akibat, satu pilihan.', mood: 'up' }) },
+          { at: '6', title: 'Tiga hal di dalam tas', text: 'Satu gambar, satu akibat, satu pilihan.', mood: 'up' }) +
+        p('Kamu bisa membacanya berurutan, atau langsung melompat ke bagian yang paling mirip dengan rapat terakhirmu. Tabel di ujung tulisan membantu memilihnya.') },
       { id: 'hening', title: 'Hening punya dua arti', body:
         p('Orang perlu mengerti sebagian untuk bisa bertanya. Kalau tidak ada satu pun bagian yang tertangkap, yang keluar adalah senyum sopan. Karena itu, ruangan yang hening bisa berarti sangat jelas atau sangat gelap, dan dari depan keduanya terlihat sama.',
           'Keputusan yang lahir dari ruangan gelap tidak kuat menahan beban. Begitu ada pembeli yang marah, pemiliknya akan berkata tidak pernah tahu ada risiko seperti itu. Kamu punya catatan rapat, dan ia tetap benar.') +
@@ -90,7 +91,8 @@ export const points: Point[] = [
           ['Perisai', 'Nama yang tepat bisa menutupi celah.', '“Yang itu aku belum tahu. Kamis kukabari.”'],
           ['Akibat', 'Siapa, kapan, apa yang dialami.', '“Pukul dua belas, pembeli kedua sudah bayar, lalu....”'],
           ['Uji ulang', 'Penjelasan dinilai dari cerita yang kembali.', '“Kalau ditanya rekanmu, kamu akan bilang apa?”'],
-          ['Tiga hal', 'Satu gambar, satu akibat, satu pilihan.', '“Pernah terjadi di sini?”']) },
+          ['Tiga hal', 'Satu gambar, satu akibat, satu pilihan.', '“Pernah terjadi di sini?”']) +
+        p('Tidak perlu menghafal semuanya. Lingkari satu baris yang paling jarang kamu lakukan, lalu ucapkan kalimatnya sekali pada pertemuan berikutnya.') },
       { id: 'periksa', title: 'Daftar periksa', body:
         checks('Sebelum masuk ruangan',
           'Aku tahu satu keputusan yang dibutuhkan hari ini.',

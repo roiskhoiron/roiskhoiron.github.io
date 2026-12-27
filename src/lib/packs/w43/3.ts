@@ -24,7 +24,8 @@ export const points: Point[] = [
         ul(b('Pintu orang lain untuk bertanya.') + ' Mereka tidak tahu bahwa yang dibahas adalah porsi terakhir, jadi mereka tidak tahu bahwa mereka punya pengetahuan tentangnya.',
           b('Pintu orang lain untuk membantu.') + ' Kasir hafal jam ramai dan menu yang cepat habis. Pengetahuan itu tidak pernah diminta, sehingga tidak pernah diberikan.',
           b('Pintumu sendiri untuk ragu.') + ' Menyebut nama sebuah masalah terasa seperti sudah memahaminya.') +
-        p('Pintu ketiga paling jarang disadari. Nama yang tepat memberi rasa selesai, padahal nama hanyalah awal dari pemahaman.') },
+        p('Pintu ketiga paling jarang disadari. Nama yang tepat memberi rasa selesai, padahal nama hanyalah awal dari pemahaman.') +
+        p('Ketiganya terbuka lagi dengan cara yang sama, yaitu dengan menyebut kejadiannya.') },
       { id: 'jujur', title: 'Membuka pintunya lagi', body:
         p('Kamu tidak perlu menunggu orang memberanikan diri mendekatimu. Kamu bisa membukanya sendiri dengan menyebut dua hal: kejadian yang dimaksud, dan bagian yang belum kamu ketahui.') +
         vs('Kalimat yang sama, pintu yang berbeda', 'Menutup', 'Membuka',
@@ -81,7 +82,8 @@ export const points: Point[] = [
           { at: 'Menit 3–6', title: 'Minta kejadiannya', text: 'Siapa yang terakhir pindah? Bagaimana diurus waktu itu?' },
           { at: 'Menit 7', title: 'Akui batasmu', text: '“Aku belum tahu jawabannya. Kucari dan kukabari hari Kamis.”', tag: 'sebut harinya' },
           { at: 'Menit 9', title: 'Minta izin membaginya', text: '“Boleh kusampaikan ke yang lain? Sepertinya mereka juga perlu tahu.”', mood: 'up' }) +
-        p('Meminta izin di akhir penting. Ia memilih bertanya diam-diam, jadi jangan menyebut namanya di grup tanpa persetujuan. Kamu bisa menulis “ada pertanyaan bagus setelah rapat tadi”, dan itu sudah cukup.') },
+        p('Meminta izin di akhir penting. Ia memilih bertanya diam-diam, jadi jangan menyebut namanya di grup tanpa persetujuan. Kamu bisa menulis “ada pertanyaan bagus setelah rapat tadi”, dan itu sudah cukup.') +
+        p('Kalau kamu memang harus segera pergi, katakan terus terang dan minta nomornya. Telepon malam itu juga lebih baik daripada jawaban setengah sambil mencari kunci motor.') },
       { id: 'grup', title: 'Bawa jawabannya ke ruangan', body:
         p('Pertanyaan bisikan yang dijawab secara bisikan hanya menolong satu orang. Setelah jawabannya ada, kirim kepada semua yang hadir, dengan bahasa penanya:') +
         quote('“Ada pertanyaan bagus setelah rapat tadi: bagaimana kalau warga pindah ke desa yang belum memakai aplikasi? Untuk sekarang, namanya tetap di daftar lama dengan tanda ‘pindah’, dan petugas menghubungi desa tujuan lewat telepon. Kalau ada keadaan lain yang belum terpikir, balas di sini atau kirim langsung kepadaku.”') +
@@ -111,7 +113,8 @@ export const points: Point[] = [
           { name: 'Namanya', does: '“Timeout pembayaran.”', without: 'sulit mencari bahan bacaan' },
           { name: 'Definisinya', does: 'Permintaan yang tidak dijawab sampai batas waktu.', without: 'namanya mudah tertukar' },
           { name: 'Kejadiannya', does: 'Pembeli menunggu, layar menyerah, uang mungkin sudah terpotong.', without: 'akibatnya tidak terlihat' },
-          { name: 'Angka dan tindakan', does: 'Seberapa sering, lalu siapa berbuat apa.', without: 'belum bisa mengambil keputusan' }) },
+          { name: 'Angka dan tindakan', does: 'Seberapa sering, lalu siapa berbuat apa.', without: 'belum bisa mengambil keputusan' }) +
+        p('Karena itu, bercerita juga cara belajar yang hemat. Kamu tidak perlu membaca ulang seluruh dokumentasi. Cukup cari sambungan yang hilang, lalu lanjutkan ceritanya sampai ada orang yang sudah tahu harus berbuat apa.') },
       { id: 'contoh', title: 'Menguji satu istilah', body:
         p('Ambil “timeout pembayaran” pada aplikasi tiket konser. Ceritakan tanpa memakai kata itu:') +
         quote('“Pembeli menekan bayar. Aplikasi bertanya ke bank dan menunggu. Setelah tiga puluh detik tidak ada jawaban, aplikasi menampilkan pesan gagal. Lalu uang pembelinya...”') +
@@ -162,7 +165,8 @@ export const points: Point[] = [
         ul(b('Peringatanmu tidak tercatat.') + ' Kamu sudah mengatakannya, tetapi tidak ada yang menerimanya. Pada hari buruk, keduanya sama saja dengan diam.',
           b('Orang berhenti memeriksa.') + ' Mereka mengira kamu sudah memikirkan semuanya, karena kedengarannya begitu.',
           b('Kamu kehilangan masukan.') + ' Pemilik penginapan tahu bahwa Jumat pagi adalah waktu pemesanan paling ramai. Ia tidak tahu bahwa itu relevan.',
-          b('Kamu terjebak mempertahankan kesan.') + ' Semakin ahli kamu terdengar, semakin sulit berkata “aku belum tahu”.') },
+          b('Kamu terjebak mempertahankan kesan.') + ' Semakin ahli kamu terdengar, semakin sulit berkata “aku belum tahu”.') +
+        p('Butir terakhir itu menumpuk pelan-pelan. Setiap singkatan yang tidak dijelaskan menaikkan harapan orang bahwa kamu tahu segalanya, sampai suatu hari pertanyaan biasa terasa seperti ancaman. Bekerja di bawah kesan semacam itu melelahkan, dan tidak ada yang menyuruhmu memikulnya.') },
       { id: 'ganti', title: 'Yang membuat orang percaya', body:
         p('Pikirkan dokter atau montir yang kamu percayai. Kemungkinan besar kamu percaya karena yang ia katakan kemudian terbukti, dan karena ia pernah mengakui batasnya. Keyakinan penggantinya: ' + b('orang percaya kepada penjelas yang peringatannya mereka mengerti dan kemudian cocok dengan kenyataan.')) +
         table(['Yang membangun kesan', 'Yang membangun kepercayaan'],
@@ -208,7 +212,8 @@ export const points: Point[] = [
           row(node('Baris kosong', 'Contoh: seberapa sering'), arr(), ask('Ada catatannya di sistem?')),
           row(node('Ada', 'Cari sebelum rapat', true), node('Tidak ada', 'Jadikan pertanyaan rapat', true)),
           loop('Isi lagi lembarnya setelah mendapat jawaban.')) +
-        p('Untuk apotek ini, “seberapa sering” bisa kamu hitung dari catatan penyesuaian stok. “Tindakan” tidak ada di sistem mana pun. Itu kebiasaan petugas, dan hanya mereka yang tahu.') },
+        p('Untuk apotek ini, “seberapa sering” bisa kamu hitung dari catatan penyesuaian stok. “Tindakan” tidak ada di sistem mana pun. Itu kebiasaan petugas, dan hanya mereka yang tahu.') +
+        p('Tulis nama orang yang akan kamu tanyai di sebelah setiap baris kosong. Pertanyaan tanpa alamat mudah terlupa saat rapat mulai ramai.') },
       { id: 'cari', title: 'Mengisi angka tanpa berlebihan', body:
         p('Kamu tidak butuh penelitian. Hitung dari rentang yang pendek dan sebutkan rentangnya. Misalnya, sebagai contoh, kamu menemukan 9 selisih dalam 30 hari, dan 7 di antaranya terjadi pada malam ketika koneksi cabang B putus.') +
         range('Lama selisih bertahan (angka contoh)', 'Rentang lebih jujur daripada satu angka rata-rata.', 'menit', 180,
@@ -257,7 +262,8 @@ export const points: Point[] = [
           ['Tertawa atau mengalihkan', 'Rasa malu', 'Mencatat pertanyaannya di depan orang itu'],
           ['Mengaku belum tahu', 'Kejujuran', 'Menambahkan kapan kamu akan tahu'],
           ['Merasa kesal', 'Waktu, atau harga diri', 'Bertanya kenapa hal itu penting baginya']) +
-        p('Tidak ada baris yang perlu dihakimi. Reaksi dalam enam detik jarang mewakili dirimu seluruhnya. Tetapi kalau baris yang sama muncul berulang kali, ia layak diperhatikan.') },
+        p('Tidak ada baris yang perlu dihakimi. Reaksi dalam enam detik jarang mewakili dirimu seluruhnya. Tetapi kalau baris yang sama muncul berulang kali, ia layak diperhatikan.') +
+        p('Bandingkan juga dengan reaksimu ketika rekan sendiri yang bertanya.') },
       { id: 'cari', title: 'Apa yang kamu temukan setelahnya?', body:
         p('Bagian ini paling menentukan. Setelah orangnya pergi, apakah kamu mencari jawabannya?') +
         ul(b('Kamu mencari, dan ternyata aman.') + ' Bagus. Sekarang kamu punya jawaban yang bisa dipakai lagi. Apakah penanyanya sudah diberi tahu?',

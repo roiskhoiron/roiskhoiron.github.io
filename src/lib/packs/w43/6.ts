@@ -14,7 +14,8 @@ export const points: Point[] = [
           ['Satu gambar', 'Supaya semua orang melihat hal yang sama'],
           ['Satu akibat', 'Supaya semua orang tahu kenapa peduli'],
           ['Satu pilihan', 'Supaya ada yang bisa dijawab']) +
-        p('Gambar tanpa akibat hanya menjadi hiasan. Akibat tanpa pilihan membuat orang cemas dan tidak tahu harus berbuat apa. Pilihan tanpa keduanya akan dijawab “terserah”.') },
+        p('Gambar tanpa akibat hanya menjadi hiasan. Akibat tanpa pilihan membuat orang cemas dan tidak tahu harus berbuat apa. Pilihan tanpa keduanya akan dijawab “terserah”.') +
+        p('Isi tasnya disusun dari belakang: tentukan pilihannya dulu, lalu cari akibat dan gambar yang mendukungnya.') },
       { id: 'gambar', title: 'Satu gambar', body:
         p('Gambarnya boleh dua piring di meja, coretan di kertas, foto rak, atau tangkapan satu layar. Syaratnya, orang bisa menebak maksudnya sebelum kamu selesai bicara.',
           'Uji dengan menutup keterangannya. Kalau tanpa keterangan gambarnya tidak berarti apa-apa, yang bekerja selama ini adalah keterangannya. Cari gambar lain.',
@@ -85,7 +86,8 @@ export const points: Point[] = [
       { id: 'simpan', title: 'Tisu mudah hilang', body:
         p('Coretan yang hidup di rapat bisa menjadi teka-teki besok pagi. Orang yang tidak hadir hanya melihat lingkaran dan angka. Jadi kirim fotonya beserta isi pembicaraannya:') +
         quote('“Hasil obrolan tadi: pesanan luar kota masuk pukul tiga, dapur baru melihat pukul empat karena HP dibawa ke pasar. Diputuskan: HP dapur diganti baterainya besok, dan setiap pesanan baru berbunyi di sana. Yang belum terjawab: siapa yang memegang waktu juru masak libur?”') +
-        p('Fotonya membantu yang hadir untuk mengingat. Kalimatnya membantu yang tidak hadir untuk mengerti. Kamu membutuhkan keduanya.') },
+        p('Fotonya membantu yang hadir untuk mengingat. Kalimatnya membantu yang tidak hadir untuk mengerti. Kamu membutuhkan keduanya.') +
+        p('Kirim pada hari yang sama, selagi semua orang masih ingat siapa mengatakan apa. Kalau ada yang membetulkan, perbarui kalimatnya di grup itu juga.') },
       { id: 'kapan', title: 'Kapan proyektor tetap menang', body:
         p('Coretan tidak cocok kalau ketelitiannya penting: angka laporan, tampilan yang akan dibuat persis, atau data yang harus dibandingkan. Ruangan berisi tiga puluh orang juga tidak bisa melihat tisumu.',
           'Untuk pertemuan daring, padanannya adalah kertas kosong di depan kamera, atau papan gambar bersama yang masih kosong saat rapat dimulai. Kuncinya sama: gambarnya tumbuh bersama ucapanmu.',
@@ -131,7 +133,8 @@ export const points: Point[] = [
           'Beri ukuran: seberapa sering, seberapa lama, berapa banyak.',
           'Sebutkan apa yang bisa dilakukan kalau itu terjadi.',
           'Beri waktu. Jangan langsung menghibur dengan “tapi jarang kok”.') +
-        p('Langkah keempat terasa kikuk. Orang butuh beberapa detik untuk menimbang, dan hiburan yang terlalu cepat membuat mereka merasa tidak boleh khawatir. Kekhawatiran yang tepat ukuran adalah bagian dari memutuskan dengan baik.') },
+        p('Langkah keempat terasa kikuk. Orang butuh beberapa detik untuk menimbang, dan hiburan yang terlalu cepat membuat mereka merasa tidak boleh khawatir. Kekhawatiran yang tepat ukuran adalah bagian dari memutuskan dengan baik.') +
+        p('Setelah itu, tanyakan apa yang paling mengganggu mereka dari kabar tersebut. Jawabannya menunjukkan bagian mana yang perlu diberi jalan keluar lebih dulu, dan kadang berbeda dari dugaanmu.') },
       { id: 'batas', title: 'Kapan boleh menahan informasi', body:
         p('Jujur tidak sama dengan menumpahkan segalanya. Menyebut dua puluh kemungkinan buruk tanpa ukuran juga bentuk penyembunyian, karena yang penting tenggelam di antaranya. Pilih yang berpengaruh, dan sebutkan bahwa daftar lengkapnya ada.',
           'Ada pula informasi yang memang tidak boleh dibagikan, misalnya data pelanggan lain atau rincian celah keamanan yang belum ditutup. Katakan bahwa ada hal yang belum bisa kamu ceritakan, beserta alasannya. Orang menghargai batas yang diumumkan.',
@@ -176,7 +179,8 @@ export const points: Point[] = [
           ['kita kembalikan ke versi kemarin.', 'Yang terjadi, dengan kata biasa.'],
           ['Butuh sekitar sepuluh menit.', 'Ukuran yang berguna untuk memutuskan.'],
           ['Kami menyebutnya rollback.', 'Namanya, supaya nanti dikenali di pesan.']) +
-        p('Orang dewasa senang mendapat kata baru yang berguna. Pada rapat berikutnya, jangan kaget kalau bagian keuangan yang lebih dulu bertanya, “Kalau gagal, kita rollback, kan?”') },
+        p('Orang dewasa senang mendapat kata baru yang berguna. Pada rapat berikutnya, jangan kaget kalau bagian keuangan yang lebih dulu bertanya, “Kalau gagal, kita rollback, kan?”') +
+        p('Tulis juga kata itu di papan atau di undangan rapat, supaya orang bisa melihat ejaannya dan mencarinya sendiri nanti.') },
       { id: 'benar', title: 'Kapan menghindari memang lebih baik', body:
         p('Ada tempat yang pembacanya tidak bisa kamu periksa: pesan galat untuk umum, halaman bantuan, pengumuman gangguan, dan formulir. Di sana anggap saja selalu ada yang belum mengenal istilahmu, lalu tulis dengan kata biasa.',
           'Istilah yang hanya dipakai timmu sendiri juga patut dicurigai. Nama proyek internal atau singkatan buatan sendiri tidak dikenal siapa pun di luar, bahkan oleh teknisi berpengalaman yang baru bergabung.',
@@ -214,7 +218,8 @@ export const points: Point[] = [
       { id: 'jadi', title: 'Kartu yang sudah jadi', body:
         quote(b('Gambar:') + ' kartu dan payung.', b('Akibat:') + ' pukul 6 sore, hujan, internet putus, warga di depan gerbang yang bingung.', b('Pilihan:') + ' terbuka (orang asing bisa masuk) atau tertutup (warga menunggu satpam).', b('Penutup:') + ' terakhir hujan besar, kejadiannya bagaimana?') +
         p('Di balai warga, pembicaraan bisa melahirkan jawaban ketiga: gerbang tertutup, tetapi satpam memegang tombol manual dan ada atap kecil di depan pembaca kartu. Kartumu tidak perlu meramalkannya. Ia hanya perlu membuat orang mulai bicara tentang hal yang benar.',
-          'Catat hal penting yang harus tetap kamu sampaikan walaupun tidak ditanya. Dalam kasus ini: tombol keluar darurat harus selalu berfungsi, apa pun pilihannya. Itu soal keselamatan dan tidak ikut diperdebatkan.') },
+          'Catat hal penting yang harus tetap kamu sampaikan walaupun tidak ditanya. Dalam kasus ini: tombol keluar darurat harus selalu berfungsi, apa pun pilihannya. Itu soal keselamatan dan tidak ikut diperdebatkan.') +
+        p('Bawa pulang kartunya setelah rapat dan tulis keputusannya di balik kertas. Tumpukan kartu lama menjadi catatan kecil tentang apa yang pernah dipilih, kapan, dan dengan alasan apa.') },
       { id: 'penuh', title: 'Kalau tidak muat', body:
         p('Tulisan yang mengecil sampai ke pinggir kartu adalah sinyal. Mungkin kamu sedang membawa dua rapat sekaligus.') +
         dots('Penyebab kartu kepenuhan', 'Titik menunjukkan seberapa sering layak dicurigai. Gambaran, tanpa hitungan.',
@@ -256,7 +261,8 @@ export const points: Point[] = [
           ['Ia bertanya kepada orang lain', 'Kata itu menambah pekerjaannya'],
           ['Aku tidak tahu', 'Kamu selama ini berbicara tanpa melihat akibatnya'],
           ['Ia bisa kehilangan data', 'Terjemahkan hari ini juga']) +
-        p('Pada “clear cache”, misalnya, orang bisa saja menghapus seluruh riwayat dan sandi yang tersimpan di perambannya. Dua kata pendek, dan sore harinya ia terkunci dari emailnya.') },
+        p('Pada “clear cache”, misalnya, orang bisa saja menghapus seluruh riwayat dan sandi yang tersimpan di perambannya. Dua kata pendek, dan sore harinya ia terkunci dari emailnya.') +
+        p('Kalau pertanyaan pertama tidak bisa kamu jawab, hubungi orangnya dan tanyakan dengan santai apa yang ia lakukan waktu itu. Jawabannya mungkin lucu, mungkin membuatmu meringis. Keduanya akan membantu kamu memilih kata mana yang harus diterjemahkan lebih dulu.') },
       { id: 'tulis', title: 'Terjemahkan untuk satu orang tertentu', body:
         p('Jangan menulis untuk “orang awam”. Pilih satu wajah: kasir langgananmu, petani di desa asalmu, atau nenekmu. Tulis satu kalimat yang menyebut apa yang ia alami.') +
         vs('Beberapa percobaan', 'Istilah', 'Yang dialami orang',

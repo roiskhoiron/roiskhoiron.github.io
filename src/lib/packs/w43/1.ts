@@ -85,7 +85,8 @@ export const points: Point[] = [
           { at: 'Menit 4', title: 'Tanyakan kejadiannya', text: '“Pernah terjadi di sini? Biasanya jam berapa?”', tag: 'lalu diam' },
           { at: 'Menit 5–9', title: 'Dengarkan dan catat', text: 'Tulis kata yang mereka pakai. Itu kosakata untuk sisa pembicaraan.' },
           { at: 'Menit 10', title: 'Baru sebut pilihannya', text: 'Dua saja, dengan akibat masing-masing bagi pasien dan petugas.', mood: 'up' }) +
-        p('Bagian tersulit adalah diam setelah bertanya. Beberapa detik hening terasa panjang, dan kamu akan tergoda mengisinya. Tahan. Orang sedang mencari kejadian di ingatannya, dan itu butuh waktu sebentar.') },
+        p('Bagian tersulit adalah diam setelah bertanya. Beberapa detik hening terasa panjang, dan kamu akan tergoda mengisinya. Tahan. Orang sedang mencari kejadian di ingatannya, dan itu butuh waktu sebentar.') +
+        p('Kalau ada yang bertanya tentang slide yang belum tampil, jawab saja lewat contoh pasien nomor 14. Satu contoh yang dipakai terus sampai akhir lebih mudah diikuti daripada contoh baru di setiap bagian.') },
       { id: 'sesudah', title: 'Kalau kamu baru sadar setelah rapat', body:
         p('Lebih sering lagi, kesadaran itu datang di parkiran. Rapat sudah bubar dan keputusan sudah tercatat. Kirim pesan pendek pada hari yang sama, tujukan kepada orang yang paling terdampak:') +
         quote('“Aku mau memastikan tadi tidak terlalu teknis. Intinya: kalau internet putus, layar tunggu bisa menampilkan nomor yang sudah lewat. Menurutmu petugas depan akan kerepotan di jam berapa?”') +
@@ -107,7 +108,8 @@ export const points: Point[] = [
       { id: 'dua', title: 'Satu kalimat, dua arti', body:
         p('Saat orang yang berwenang berkata “yang menurutmu bagus saja”, ada dua kemungkinan. Pertama, ia mengerti pilihannya, menilai perbedaannya kecil, lalu menitipkan keputusan kepadamu. Itu delegasi, dan delegasi itu sehat.',
           'Kedua, ia tidak menangkap apa yang sedang dipilih. Mengatakannya terus terang terasa memalukan, jadi ia memakai kalimat yang sopan. Itu penyerahan karena gelap.',
-          'Prinsipnya: ' + b('persetujuan hanya bernilai sebesar pemahaman orang yang memberikannya.') + ' Kata yang keluar sama, bobotnya tidak.') },
+          'Prinsipnya: ' + b('persetujuan hanya bernilai sebesar pemahaman orang yang memberikannya.') + ' Kata yang keluar sama, bobotnya tidak.') +
+        p('Menebak mana yang sedang terjadi tidak bisa dari kalimatnya. Kamu perlu melihat apa yang bisa ia ceritakan tentang akibatnya, dan itu baru muncul kalau kamu bertanya.') },
       { id: 'kenapa', title: 'Kenapa persetujuan kosong itu rapuh', body:
         p('Keputusan berguna justru ketika keadaan memburuk. Saat ada keluhan, orang kembali ke keputusan lama dan berkata, “Kita memang memilih ini, dan kita tahu risikonya.” Kalimat itu membuat semua orang bisa langsung mencari jalan keluar.',
           'Persetujuan kosong tidak bisa dipakai seperti itu. Ketika akibatnya muncul, pemberi izin merasa baru pertama kali mendengarnya. Kamu menunjukkan notulen, ia menunjukkan wajah kaget, dan dua-duanya jujur.') +
@@ -162,7 +164,8 @@ export const points: Point[] = [
           'Akhir bulan, laporan mereka kurang belasan pinjaman. Bendahara lembur mencocokkan buku tulis dengan layar. Ia mengira aplikasinya rusak, dan mulai mencatat dobel di kertas “untuk jaga-jaga”. Sejak saat itu, setiap angka dari aplikasimu diperiksa ulang dengan tangan.') +
         ul(b('Kesalahan pindah tempat.') + ' Dari ruang rapat yang murah ke pekerjaan sungguhan yang mahal.',
           b('Kesalahan ganti nama.') + ' Yang tadinya “belum mengerti” dilaporkan sebagai “aplikasinya error”.',
-          b('Kepercayaan ikut turun.') + ' Orang membuat jalan pintas sendiri, dan kamu tidak diberi tahu.') },
+          b('Kepercayaan ikut turun.') + ' Orang membuat jalan pintas sendiri, dan kamu tidak diberi tahu.') +
+        p('Semua itu bermula dari satu kata yang lewat tanpa ditanyakan. Seandainya bendahara diminta mencoba mencatat satu pinjaman saat itu juga, bedanya akan terlihat dalam dua menit. Koreksinya murah, dan tidak ada buku tulis kedua.') },
       { id: 'ganti', title: 'Yang lebih layak dipercaya', body:
         p('Gantilah keyakinan lamanya dengan ini: ' + b('pemahaman terlihat dari apa yang bisa diceritakan orang, bukan dari apa yang tidak ia tanyakan.') + ' Artinya kamu perlu meminta sesuatu keluar dari mulut mereka.',
           'Pertanyaan penutupnya harus bisa dijawab dari pekerjaan sehari-hari, tanpa membuat siapa pun mengaku bingung:') +
@@ -204,7 +207,8 @@ export const points: Point[] = [
           ['Read-only', 'Judul buku masih bisa dicari, tetapi peminjaman belum bisa disimpan'],
           ['Data in-flight, mismatch', 'Buku yang dikembalikan Senin pagi bisa masih tertulis “dipinjam”'],
           ['Go-live', 'Mulai pukul 12, semua pencatatan memakai layar yang baru']) +
-        p('Beberapa kata hilang tanpa pengganti. “Batch” dan “legacy system” tidak mengubah apa pun bagi pustakawan, jadi cukup dicoret. Itu temuan yang menyenangkan: sebagian istilah ternyata tidak perlu diterjemahkan sama sekali.') },
+        p('Beberapa kata hilang tanpa pengganti. “Batch” dan “legacy system” tidak mengubah apa pun bagi pustakawan, jadi cukup dicoret. Itu temuan yang menyenangkan: sebagian istilah ternyata tidak perlu diterjemahkan sama sekali.') +
+        p('Isi kolom kanan bersama orang yang pernah berdiri di meja depan kalau bisa. Tebakanmu tentang apa yang mereka lihat sering meleset sedikit, misalnya soal jam ramai pengembalian.') },
       { id: 'keputusan', title: 'Langkah 3: tulis keputusannya di halaman pertama', body:
         p('Bahan rapat sering menyimpan keputusan di halaman terakhir, setelah semua orang lelah. Pindahkan ke atas, dan tulis sebagai pertanyaan yang bisa dijawab hari itu.') +
         quote('Yang perlu diputuskan hari ini: selama Senin pagi, apakah layanan pinjam ditutup, atau tetap buka dengan catatan kertas yang diketik ulang siangnya?') +
@@ -245,7 +249,8 @@ export const points: Point[] = [
           ['Terburu-buru', 'Waktu terasa bukan milikmu', 'Dua kalimat inti di awal'],
           ['Tidak tahu harus bertanya apa', 'Tidak ada satu pun bagian yang bisa dipegang', 'Satu contoh yang mirip hidupmu'],
           ['Percaya saja', 'Kamu menitipkan keputusan', 'Diberi tahu risiko terbesarnya']) +
-        p('Baris ketiga paling sering luput. Kita mengira orang diam karena segan, padahal kadang mereka sama sekali tidak punya bahan untuk ditanyakan.') },
+        p('Baris ketiga paling sering luput. Kita mengira orang diam karena segan, padahal kadang mereka sama sekali tidak punya bahan untuk ditanyakan.') +
+        p('Kalau jawabanmu lebih dari satu, itu biasa. Malu dan terburu-buru sering datang bersama.') },
       { id: 'sesudah', title: 'Apa yang terjadi setelah kamu pulang?', body:
         p('Lanjutkan ceritanya. Apakah kamu mencari penjelasannya di internet malam itu? Bertanya kepada teman? Atau melupakannya sampai ada masalah?') +
         ul('Kalau kamu ' + b('mencari sendiri') + ', artinya kamu ingin mengerti. Pintu bertanyanya saja yang terasa tertutup.',

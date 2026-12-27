@@ -9,7 +9,7 @@ export const notes: BlogPost[] = [
   "slug": "w43-prolog-ayam-terakhir-yang-terjual-dua-kali",
   "title": "Ayam Terakhir yang Terjual Dua Kali",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Komunikasi",
