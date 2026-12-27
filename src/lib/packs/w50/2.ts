@@ -38,7 +38,8 @@ export const points: Point[] = [
         p('Mulai dari yang paling dekat dengan pekerjaanmu sekarang. Kalau besok kamu mengubah halaman pendaftaran, habiskan dua puluh menit melihat orang memakainya sebelum menyentuh kode.') },
       { id: 'jujur', title: 'Yang tidak bisa dijanjikan', body:
         p('Tulisan ini tidak menjanjikan bahwa semua orang akan aman asalkan rajin berpikir. Sebagian tugas memang akan menyusut. Sebagian perusahaan akan menghitung dari jumlah baris, dan orang baik bisa terkena keputusan yang kurang bijak. Mengatakan sebaliknya hanya akan membuatmu merasa bersalah kalau hal buruk terjadi.',
-          'Ada juga masa ketika bekerja lebih cepat memang dibutuhkan. Kalau rilis menjelang hari besar tinggal dua hari, percepat, dan pakai semua bantuan yang ada. Bedakan saja ' + b('kecepatan karena tenggat') + ' dan ' + b('kecepatan karena takut') + '. Yang pertama punya tanggal selesai. Yang kedua tidak pernah merasa cukup.') },
+          'Ada juga masa ketika bekerja lebih cepat memang dibutuhkan. Kalau rilis menjelang hari besar tinggal dua hari, percepat, dan pakai semua bantuan yang ada. Bedakan saja ' + b('kecepatan karena tenggat') + ' dan ' + b('kecepatan karena takut') + '. Yang pertama punya tanggal selesai. Yang kedua tidak pernah merasa cukup.') +
+        p('Dua kecepatan itu boleh kamu tanyakan langsung kepada dirimu setiap sore.') },
       { id: 'pagi', title: 'Pertanyaan untuk besok pagi', body:
         p('Kecemasan tentang tahun-tahun mendatang terlalu besar untuk dikerjakan. Kecilkan menjadi satu hari: dari semua yang akan kulakukan besok, mana yang membutuhkan aku mengerti sesuatu?',
           'Kerjakan bagian itu lebih dulu, saat tenagamu masih utuh. Sisanya boleh kamu serahkan kepada alat dengan hati lebih ringan. Kalimat rekanmu mungkin masih terngiang, dan tidak apa-apa. Kamu sudah punya hal lain untuk dikerjakan selain mendengarkannya.') },
@@ -77,7 +78,8 @@ export const points: Point[] = [
           { at: 'Menit 3–7', title: 'Telusuri asalnya', text: 'Baca tiket dan percakapanmu dengan asisten. Adakah permintaan soal pasien kontrol?' },
           { at: 'Menit 7–10', title: 'Tanya orang loket', text: 'Satu kalimat: “Pasien kontrol biasanya dipanggil setelah pasien baru, atau sesuai jam datang?”' },
           { at: 'Menit 10–15', title: 'Putuskan', text: 'Aturannya ada: tulis alasannya. Tidak ada: hapus pengecualiannya, tambah tes.', mood: 'up' }) +
-        p('Kalau sudah tayang dan merugikan pasien, langkah menahan kerusakan maju ke depan. Kembalikan dulu ke urutan lama, baru cari penjelasannya.') },
+        p('Kalau sudah tayang dan merugikan pasien, langkah menahan kerusakan maju ke depan. Kembalikan dulu ke urutan lama, baru cari penjelasannya.') +
+        p('Setelah selesai, hampiri lagi rekanmu dan tutup pertanyaannya. Jawaban yang datang lima belas menit kemudian dengan alasan yang benar akan lebih diingat daripada tebakan yang keluar dalam lima detik.') },
       { id: 'sekitar', title: 'Periksa tetangganya', body:
         p('Satu fungsi yang asing jarang sendirian. Hari ketika kamu menerimanya mungkin hari yang sibuk, dan potongan lain dari hari yang sama lewat dengan cara yang sama. Buka daftar perubahanmu pada hari itu, lalu tandai setiap berkas dengan satu dari tiga tanda: bisa kujelaskan, kira-kira tahu, atau gelap.',
           'Yang gelap tidak perlu dibereskan malam ini. Urutkan dari yang paling dekat dengan orang: jadwal, uang, data kesehatan. Jadwalkan satu berkas untuk Senin pagi. Berkas berikutnya menyusul.') +
@@ -114,7 +116,8 @@ export const points: Point[] = [
           ['Apa yang diminta', 'Bisakah kamu menulis tujuannya tanpa menyebut fitur?', 'Tulis ulang satu tiket dalam bahasa pemakainya'],
           ['Mengapa begitu', 'Tahukah kamu cara lain yang pernah ditolak?', 'Tanyakan sejarah satu aturan kepada orang lama'],
           ['Akibat kalau salah', 'Siapa yang pertama kali akan tahu, dan bagaimana?', 'Telusuri satu keluhan sampai ke baris kodenya']) +
-        p('Perhatikan kolom kanan. Semuanya bisa dikerjakan pada kode yang sudah ada, tanpa kursus dan tanpa menunggu proyek baru. Asisten AI malah bisa membantu, misalnya dengan menunjukkan tempat sebuah aturan dipakai. Ia mempercepat pencarian, dan kamu tetap yang harus paham pada akhirnya.') },
+        p('Perhatikan kolom kanan. Semuanya bisa dikerjakan pada kode yang sudah ada, tanpa kursus dan tanpa menunggu proyek baru. Asisten AI malah bisa membantu, misalnya dengan menunjukkan tempat sebuah aturan dipakai. Ia mempercepat pencarian, dan kamu tetap yang harus paham pada akhirnya.') +
+        p('Mulai dari baris yang pertanyaannya paling lama kamu jawab. Di sana latihan setengah jam biasanya sudah terasa hasilnya.') },
       { id: 'retak', title: 'Di mana prinsip ini berhenti berlaku', body:
         ul(b('Kalau kamu masih belajar mengetik.') + ' Pemula butuh jam terbang menulis kode sendiri. Kecepatan bukan tujuannya, keakraban iya. Melompati tahap itu membuat pengertianmu tidak punya pijakan.',
           b('Kalau organisasimu hanya menghitung jumlah.') + ' Nilainya sudah bergeser, tetapi penggarisnya belum. Kamu perlu membuat hasil pemeriksaanmu terlihat, atau kerjamu akan dianggap melambat.',
@@ -156,7 +159,8 @@ export const points: Point[] = [
       { id: 'benar', title: 'Kapan mitosnya mendekati benar', body:
         p('Ada tugas yang memang sebagian besar mengetik. Memindahkan ratusan teks ke berkas terjemahan, menulis ulang pola lama ke gaya baru, membuat formulir kedelapan yang mirip dengan tujuh formulir sebelumnya. Kalau seluruh harimu berisi tugas seperti ini, kecemasanmu punya dasar, dan mengabaikannya tidak membantu.',
           'Pada tahap awal belajar, mengetik juga memegang porsi besar. Jari yang belum lancar membuat pikiran tersendat. Latihan menulis kode berulang-ulang masuk akal di sana.',
-          'Dalam kedua keadaan, pertanyaannya sama: ke mana kamu bisa melangkah dari sini? Orang yang memindahkan ratusan teks bisa menjadi orang pertama yang menyadari tiga istilah dipakai untuk hal yang sama. Mulailah dari pengamatan seperti itu. Sebutkan kepada tim, dan kamu sudah mengerjakan bagian yang tidak ada di papan ketik.') },
+          'Dalam kedua keadaan, pertanyaannya sama: ke mana kamu bisa melangkah dari sini? Orang yang memindahkan ratusan teks bisa menjadi orang pertama yang menyadari tiga istilah dipakai untuk hal yang sama. Mulailah dari pengamatan seperti itu. Sebutkan kepada tim, dan kamu sudah mengerjakan bagian yang tidak ada di papan ketik.') +
+        p('Pengamatan kecil itu sering menjadi awal tanggung jawab yang lebih luas, tanpa menunggu jabatan baru.') },
       { id: 'uji', title: 'Uji pada harimu sendiri', body:
         p('Malam ini, ingat satu keputusan yang kamu buat hari ini dan tidak meninggalkan jejak di kode. Mungkin kamu memilih menunggu jawaban sebelum mulai, atau membatalkan cara yang ternyata merepotkan kasir.',
           'Kalau kamu bisa menyebut satu saja, mitosnya sudah retak. Kalau belum bisa, besok tanyakan “kenapa” sekali sebelum mengerjakan tiket pertama, dan lihat apa yang berubah.') },
@@ -195,7 +199,8 @@ export const points: Point[] = [
       { id: 'lingkari', title: 'Melingkari dua kegiatan', body:
         p('Sore hari, ajukan satu pertanyaan pada setiap baris: ' + b('kalau yang ini dilewati, apakah hasil akhirnya berbeda?') + ' Lingkari dua yang jawabannya paling jelas “ya”.',
           'Pada contoh tadi, lingkarannya jatuh pada menguji pukul 10.10 dan bertanya pukul 10.40. Tanpa keduanya, dua siswa akan datang untuk satu mobil. Mengetik juga penting, hanya saja bagian itu bisa dikerjakan dengan beberapa cara dan hasilnya kurang lebih sama.',
-          'Kegiatan yang paling lama belum tentu yang dilingkari. Bertanya di contoh itu mungkin hanya makan waktu dua puluh menit. Jangan biarkan durasi menentukan jawabannya.') },
+          'Kegiatan yang paling lama belum tentu yang dilingkari. Bertanya di contoh itu mungkin hanya makan waktu dua puluh menit. Jangan biarkan durasi menentukan jawabannya.') +
+        p('Kalau semua baris terasa penting, bayangkan besok kamu hanya punya setengah hari. Dua kegiatan yang tetap kamu pertahankan itulah lingkaranmu.') },
       { id: 'pilih', title: 'Dari lingkaran ke latihan', body:
         p('Sekarang pilih satu dari dua lingkaran untuk dilatih selama sebulan. Pilih yang penting ' + b('dan') + ' belum lancar. Lalu ubah menjadi tindakan yang ukurannya jelas:') +
         ul(b('Bertanya') + ' menjadi: sebelum mengetik, tanyakan satu kasus canggung kepada orang yang menjalankan aturannya.',
@@ -255,7 +260,8 @@ export const points: Point[] = [
         p('Memulai percakapan ini di kantor bisa terasa canggung. Orang takut terlihat lemah, atau takut disangka menolak perubahan. Kalimat pembuka yang spesifik membantu:') +
         quote('“Sejak memakai asisten itu, aku agak khawatir kemampuanku mencari bug menurun. Kamu merasa begitu juga tidak? Mau coba satu bug bareng tanpa bantuan, hari Kamis?”') +
         p('Ajakan itu punya ukuran dan tanggal. Lawan bicaramu tidak dituntut menjawab nasib industri. Ia hanya diajak mencari satu bug.',
-          'Kalau kamu memimpin orang, ingat bahwa diammu juga dibaca. Tim yang tidak pernah mendengar rencana akan mengisi kekosongan dengan dugaan terburuk. “Aku belum tahu, dan begini yang akan kuberitahukan begitu tahu” sudah jauh lebih baik.') },
+          'Kalau kamu memimpin orang, ingat bahwa diammu juga dibaca. Tim yang tidak pernah mendengar rencana akan mengisi kekosongan dengan dugaan terburuk. “Aku belum tahu, dan begini yang akan kuberitahukan begitu tahu” sudah jauh lebih baik.') +
+        p('Kejujuran semacam itu juga membuat orang berani bertanya lagi bulan depan, ketika keadaannya mungkin sudah berubah.') },
       { id: 'sisakan', title: 'Boleh tetap bingung', body:
         p('Mungkin setelah semua ini kamu masih belum punya jawaban. Itu hasil yang sah. Kebingungan yang sudah diberi nama berbeda dengan kebingungan yang dihindari.',
           'Kalau rasa cemas itu sampai mengganggu tidur atau membuatmu tidak bisa bekerja selama berhari-hari, perlakukan sebagai urusan kesehatan dan bicaralah dengan tenaga profesional. Untuk yang lebih ringan, simpan lembar jawabanmu dan buka lagi tiga bulan mendatang. Lihat mana yang mengecil sendiri, dan mana yang masih meminta langkah.') },

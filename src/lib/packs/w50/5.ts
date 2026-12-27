@@ -28,7 +28,8 @@ export const points: Point[] = [
         p('Jalan ketiga sering diremehkan. Kode yang kurang cerdik dan bisa kamu jelaskan akan menang melawan kode cerdik yang harus kamu takuti setiap kali membuka berkasnya.') },
       { id: 'tiga', title: 'Kebiasaan ketiga: berlatih tanpa bantuan', body:
         p('Sisihkan satu waktu tetap, misalnya Rabu pagi, untuk satu tugas kecil tanpa asisten. Tujuannya menjaga kemampuan yang kamu pakai untuk memeriksa. Orang yang tidak pernah lagi menulis pembanding sendiri akan pelan-pelan berhenti ragu di depan tanda pembanding.',
-          'Kecil dan tetap lebih baik daripada besar dan sesekali. Satu tugas dalam dua jam cukup untuk mengingatkan tanganmu bagaimana rasanya tidak tahu.') },
+          'Kecil dan tetap lebih baik daripada besar dan sesekali. Satu tugas dalam dua jam cukup untuk mengingatkan tanganmu bagaimana rasanya tidak tahu.') +
+        p('Kalau pagi itu terasa menyebalkan, catat bagian yang membuatnya begitu. Biasanya di situ pemeriksaanmu selama ini paling tipis.') },
       { id: 'harga', title: 'Harganya tampak di papan', body:
         p('Kebiasaan ini tidak gratis, dan lebih baik kamu mengatakannya sebelum ditanya. Jumlah tiket yang kamu tutup akan turun dibandingkan masa ketika semua usulan langsung diterima.') +
         receipt('Satu kesalahan batas yang lolos', 'Contoh rincian untuk menimbang. Ganti dengan catatan dari timmu.', 'jauh di atas lima belas menit',
@@ -58,7 +59,8 @@ export const points: Point[] = [
         vs('Satu bulan dari dua kursi', 'Di papan tugas', 'Di mejamu',
           ['Kartu selesai berkurang', 'Dua aturan keliru ditemukan sebelum rilis'],
           ['Satu kartu diam tiga hari', 'Menunggu kepastian dari bagian keuangan'],
-          ['Tidak ada kartu “memeriksa”', 'Waktunya terpakai di sana']) },
+          ['Tidak ada kartu “memeriksa”', 'Waktunya terpakai di sana']) +
+        p('Kalau perlu, tanyakan dulu apa yang ia khawatirkan. Jawabannya menentukan bagian mana dari ceritamu yang paling perlu didengar, dan mungkin jauh lebih ringan daripada bayanganmu.') },
       { id: 'jebakan', title: 'Tiga jawaban yang memperburuk keadaan', body:
         ul(b('“Aku jaga kualitas.”') + ' Mungkin benar, tetapi kosong. Orang yang benar-benar lambat pun bisa mengatakannya.',
           b('“Kode dari AI itu berbahaya.”') + ' Terlalu luas, dan terdengar seperti menolak perubahan. Atasanmu mungkin orang yang mengusulkan alat itu.',
@@ -117,7 +119,8 @@ export const points: Point[] = [
         p('Perhatikan pula apa yang tidak ada di dalam permintaan itu. Kamu tidak mengatur nama variabel, cara mengulang, atau pustaka yang dipakai. Karena hasilnya bisa diukur, kamu boleh longgar soal caranya. Orang yang tidak punya penggaris biasanya mengatur cara, sebab hanya itu yang bisa ia lihat.') },
       { id: 'lain', title: 'Prinsip yang sama di dapur dan ruang wawancara', body:
         p('Panitia lomba masak menulis kriteria penilaian sebelum piring pertama datang. Kalau ditulis sesudahnya, kriterianya akan mirip dengan masakan yang paling disukai juri.',
-          'Pewawancara kerja yang teliti juga begitu. Ia menulis tiga hal yang harus bisa dilakukan calon pegawai sebelum bertemu siapa pun. Tanpa itu, calon yang pandai bicara akan membentuk ulang syarat jabatannya di tengah percakapan, dan pewawancara merasa itu idenya sendiri.') },
+          'Pewawancara kerja yang teliti juga begitu. Ia menulis tiga hal yang harus bisa dilakukan calon pegawai sebelum bertemu siapa pun. Tanpa itu, calon yang pandai bicara akan membentuk ulang syarat jabatannya di tengah percakapan, dan pewawancara merasa itu idenya sendiri.') +
+        p('Dalam kedua contoh, menulis kriteria tidak membutuhkan keahlian baru. Yang dibutuhkan hanya mengerjakannya sebelum ada yang memikat mata.') },
       { id: 'retak', title: 'Kapan penggarisnya belum bisa dibuat', body:
         ul(b('Kamu belum mengenal masalahnya.') + ' Kadang perlu melihat bentuk kasar dulu untuk tahu apa yang harus diukur. Minta purwarupa, pelajari, buang, lalu tulis contohnya.',
           b('Hasilnya soal rasa.') + ' Tata letak dan nada tulisan sulit diberi angka. Pakai pembanding: “setenang halaman ini, sepadat halaman itu.”',
@@ -165,7 +168,8 @@ export const points: Point[] = [
           ['Biaya', 4, 'Apa yang terjadi kalau datanya seribu kali lipat.'],
           ['Keamanan dasar', 4, 'Masukan siapa yang dipercaya, rahasia disimpan di mana.'],
           ['Hafalan nama fungsi', 1, 'Dokumentasi dan alat sudah cukup membantu.']) +
-        p('Pilih satu yang paling sering membuatmu bergantung pada harapan. Pelajari lewat kode yang memang sedang kamu kerjakan, supaya langsung terpakai.') },
+        p('Pilih satu yang paling sering membuatmu bergantung pada harapan. Pelajari lewat kode yang memang sedang kamu kerjakan, supaya langsung terpakai.') +
+        p('Keempat baris teratas punya kesamaan: semuanya membantumu membayangkan apa yang terjadi sebelum kode dijalankan. Bayangan itulah yang memunculkan rasa janggal.') },
       { id: 'pakai', title: 'Memakai alat untuk belajar dasar', body:
         p('Asisten AI termasuk guru yang sabar kalau diminta dengan cara yang tepat. Ubah permintaan “kerjakan” menjadi permintaan yang membuatmu tetap berpikir:') +
         ul('“Jangan beri kodenya. Beri aku pertanyaan yang harus kujawab supaya bisa menulisnya.”',
@@ -207,7 +211,8 @@ export const points: Point[] = [
           { at: '09.30', title: 'Menjumlah berat', text: '0,1 + 0,2 tampil 0.30000000000000004. Ingat pernah tahu, lupa alasannya.', tag: 'lupa 3' },
           { at: '09.55', title: 'Selesai', text: 'Kodenya biasa saja dan setiap barisnya bisa dijelaskan.', mood: 'up' }) +
         pre('const totalPerBulan = {};\nfor (const s of setoran) {\n  const bulan = s.tanggal.slice(0, 7); // "2027-03"\n  totalPerBulan[bulan] = (totalPerBulan[bulan] ?? 0) + s.gram;\n}') +
-        p('Hasil akhirnya empat baris. Ia memakai teks tanggal berbentuk ' + c('2027-03-14') + ' supaya terhindar dari urusan bulan nol, dan menyimpan berat dalam gram supaya penjumlahannya bulat. Dua keputusan itu lahir dari hambatan pukul 08.35 dan 09.30.') },
+        p('Hasil akhirnya empat baris. Ia memakai teks tanggal berbentuk ' + c('2027-03-14') + ' supaya terhindar dari urusan bulan nol, dan menyimpan berat dalam gram supaya penjumlahannya bulat. Dua keputusan itu lahir dari hambatan pukul 08.35 dan 09.30.') +
+        p('Dengan asisten menyala, kedua keputusan itu mungkin sudah diambil sebelum kamu tahu ada pilihannya, tanpa ada yang salah.') },
       { id: 'daftar', title: 'Mengubah “Lupa” menjadi daftar belajar', body:
         p('Nyalakan lagi asistenmu setelah selesai. Lihat kertasnya dan pilah:') +
         ul(b('Lupa susunan kata.') + ' Urutan parameter reduce termasuk ini. Cukup tahu tempat mencarinya, tidak perlu dilatih.',
@@ -263,7 +268,8 @@ export const points: Point[] = [
         vs('Mempertajam aturan', 'Kabur', 'Bisa dijalankan',
           ['Pakai seperlunya', 'Untuk hal baru, coba sendiri dua puluh menit dulu'],
           ['Selalu diperiksa', 'Setiap pembanding dicoba di angka batasnya'],
-          ['Hati-hati dengan data', 'Tidak menempelkan data pelanggan, titik']) },
+          ['Hati-hati dengan data', 'Tidak menempelkan data pelanggan, titik']) +
+        p('Baca ulang aturanmu dengan suara. Kalau kamu bisa membayangkan persis kapan ia berlaku, bentuknya sudah cukup baik untuk diuji mulai besok pagi.') },
       { id: 'uji', title: 'Uji selama dua minggu', body:
         p('Tempel satu aturan di tempat yang terlihat. Satu saja. Setiap kali kamu melanggarnya, beri titik di kertas, tanpa penjelasan. Setelah dua minggu, lihat jumlah titiknya.') +
         range('Membaca jumlah pelanggaran', 'Contoh patokan kasar untuk dua minggu kerja. Ubah sesuai seberapa sering pemicunya muncul.', 'titik', 12,

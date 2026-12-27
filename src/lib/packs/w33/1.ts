@@ -84,7 +84,8 @@ export const points: Point[] = [
         p('Kirim tepat pada jam yang kamu sebut, walaupun hitungannya belum sempurna. Sebutkan bagian yang masih dicari. Janji kecil yang ditepati memperbaiki kesan rapat kemarin lebih cepat daripada isi dokumennya.') },
       { id: 'mungkin', title: 'Kalau ternyata kalimat itu benar', body:
         p('Setelah mencari, bisa jadi kamu tidak menemukan apa-apa. Tidak ada kursi ganda, tidak ada keluhan, tidak ada fitur yang tertahan. Katakan apa adanya: “Saya periksa lagi, ini belum mendesak. Saya simpan pekerjaannya dan pindah ke jadwal lebaran.”',
-          'Pengakuan seperti itu terasa seperti kalah dua kali. Efeknya justru sebaliknya. Orang yang pernah mendengarmu berkata “ini belum mendesak” akan lebih percaya ketika suatu hari kamu datang dan berkata “yang ini tidak bisa menunggu”.') },
+          'Pengakuan seperti itu terasa seperti kalah dua kali. Efeknya justru sebaliknya. Orang yang pernah mendengarmu berkata “ini belum mendesak” akan lebih percaya ketika suatu hari kamu datang dan berkata “yang ini tidak bisa menunggu”.') +
+        p('Kepercayaan semacam itu tidak bisa diminta pada hari ketika kamu membutuhkannya.') },
     ],
   },
   {
@@ -120,7 +121,8 @@ export const points: Point[] = [
         p('Kalau laporanmu dibaca dua kelompok sekaligus, tulis akibatnya di awal lalu taruh nomor tiket atau istilah teknisnya di ujung baris. Pembaca umum berhenti di tengah dan sudah mendapat yang ia perlukan. Rekan teknis terus membaca sampai ujung.') },
       { id: 'coba', title: 'Uji cepat sebelum mengirim', body:
         p('Ambil satu baris dari laporan terakhirmu dan bayangkan atasan dari atasanmu bertanya, “Lalu kenapa?” Kalau jawabannya sudah ada di baris itu, kirim. Kalau jawabannya baru muncul di kepalamu, pindahkan ke dalam tulisan.',
-          'Lakukan untuk satu baris saja, yang paling banyak memakan waktu. Baris itulah yang paling mungkin ditanyakan, dan memperbaikinya butuh waktu lebih singkat daripada menjelaskannya di rapat. Setelah beberapa kali, pertanyaan “lalu kenapa?” akan muncul sendiri sebelum kamu mulai mengetik, bahkan kadang sebelum kamu mulai mengerjakan.') },
+          'Lakukan untuk satu baris saja, yang paling banyak memakan waktu. Baris itulah yang paling mungkin ditanyakan, dan memperbaikinya butuh waktu lebih singkat daripada menjelaskannya di rapat. Setelah beberapa kali, pertanyaan “lalu kenapa?” akan muncul sendiri sebelum kamu mulai mengetik, bahkan kadang sebelum kamu mulai mengerjakan.') +
+        p('Itu keuntungan yang tidak terduga dari urusan menulis laporan.') },
     ],
   },
   {
@@ -160,7 +162,8 @@ export const points: Point[] = [
         p('Ada atasan yang sudah diberi tahu dengan jelas, sudah melihat kejadian dan angkanya, dan tetap memilih fitur setiap kali. Kadang ia punya alasan yang belum kamu dengar, misalnya kontrak dengan tanggal yang tidak bisa digeser. Tanyakan itu dulu.',
           'Kalau alasannya memang tidak ada, catat keputusannya secara tertulis: risikonya apa, siapa yang memutuskan, kapan akan ditinjau lagi. Catatan itu melindungi semua pihak ketika kejadiannya datang. Bila pola itu berlangsung lama dan kamu terus yang membereskan akibatnya di malam hari, persoalannya sudah bergeser dari cara menjelaskan ke cara tempat itu bekerja, dan itu bahan pertimbangan yang berbeda.') },
       { id: 'periksa', title: 'Pertanyaan untuk memeriksa diri', body:
-        p('Sebelum memutuskan bahwa mereka tidak peduli, jawab satu hal: kapan terakhir kali kamu menyampaikan satu risiko, dengan satu kejadian nyata, dalam kalimat yang bisa mereka ulangi? Kalau jawabannya belum pernah, kamu belum punya bukti tentang sikap mereka. Yang kamu punya baru dugaan, dan dugaan itu murah untuk diuji.') },
+        p('Sebelum memutuskan bahwa mereka tidak peduli, jawab satu hal: kapan terakhir kali kamu menyampaikan satu risiko, dengan satu kejadian nyata, dalam kalimat yang bisa mereka ulangi? Kalau jawabannya belum pernah, kamu belum punya bukti tentang sikap mereka. Yang kamu punya baru dugaan, dan dugaan itu murah untuk diuji.') +
+        p('Mulailah dari satu risiko yang paling kamu yakini, lalu lihat pertanyaan apa yang kembali kepadamu.') },
     ],
   },
   {
@@ -173,7 +176,8 @@ export const points: Point[] = [
       { id: 'siap', title: 'Bahan dan aturan mainnya', body:
         p('Buka laporan kerja terakhir yang sudah kamu kirim. Pakai yang sungguhan, sebab di situlah kebiasaanmu terlihat. Pilih tiga baris saja, terutama yang memakan waktu paling lama. Sediakan sekitar dua puluh menit.',
           'Satu aturan mengikat seluruh latihan: kalimat baru harus benar. Kalau versi yang enak dibaca ternyata melebihkan, versi lama yang membosankan tetap menang.',
-          'Kita akan memakai contoh aplikasi rapor sebuah sekolah. Tiga barisnya: “migrasi tabel nilai”, “refactor validasi form”, dan “upgrade dependensi”.') },
+          'Kita akan memakai contoh aplikasi rapor sebuah sekolah. Tiga barisnya: “migrasi tabel nilai”, “refactor validasi form”, dan “upgrade dependensi”.') +
+        p('Hasilnya boleh langsung dipakai untuk laporan berikutnya.') },
       { id: 'tandai', title: 'Langkah 1: tandai kata milik programmer', body:
         p('Beri warna pada setiap kata yang tidak akan dipahami wali kelas atau staf tata usaha. Jangan menilai dulu, tandai saja. Pada contoh ini hampir semuanya berwarna: migrasi, tabel, refactor, validasi, form, upgrade, dependensi.',
           'Baris yang seluruhnya berwarna adalah calon terbaik untuk ditulis ulang. Kalau hanya satu kata yang berwarna, sering kali cukup kata itu yang diganti.') +
@@ -239,7 +243,8 @@ export const points: Point[] = [
         p('Kalimat pengganti ini mungkin tidak mengubah keputusan apa pun. Ia mengubah apa yang diingat orang ketika namamu disebut, dan pengaruh itu menumpuk pelan-pelan.') },
       { id: 'pantas', title: 'Pertanyaan 5: apakah pekerjaannya memang perlu?', body:
         p('Ini yang paling berat. Dengan tahu hasilnya sekarang, apakah kamu akan mengerjakannya lagi? Kalau ya, simpan alasannya, karena pekerjaan serupa pasti datang lagi. Kalau tidak, kamu punya pelajaran tentang cara memilih, dan itu lebih murah dipelajari dari satu pekerjaan daripada dari satu tahun.',
-          'Jawaban “sebagian” juga umum. Barangkali tiga hari pertama menyelesaikan masalahnya, dan tujuh hari sisanya hanya mengejar kerapian. Garis di antara dua bagian itu patut kamu kenali, sebab lain kali kamu bisa berhenti tepat di sana.') },
+          'Jawaban “sebagian” juga umum. Barangkali tiga hari pertama menyelesaikan masalahnya, dan tujuh hari sisanya hanya mengejar kerapian. Garis di antara dua bagian itu patut kamu kenali, sebab lain kali kamu bisa berhenti tepat di sana.') +
+        p('Tulis di mana garis itu berada, dalam satu kalimat, supaya penilaianmu hari ini tidak hilang ketika pekerjaan serupa datang dengan nama lain dan rasa penasaran yang sama.') },
       { id: 'langkah', title: 'Satu langkah dari sini', body:
         p('Mulai hari ini, simpan catatan kecil berisi dua kolom: pekerjaan yang tidak kelihatan, dan siapa yang terbantu. Isi satu baris setiap kali selesai, selagi ingatannya masih segar. Kamu tidak perlu mengumumkannya setiap saat. Ketika tiba waktunya melapor, dinilai, atau meminta waktu, bahannya sudah ada dan kamu tidak perlu menggali ingatan sambil gugup.',
           'Kalau ada rekan yang mengerjakan hal serupa, sebutkan namanya di rapat berikutnya bersama hasilnya. Orang yang pekerjaannya tersembunyi jarang meminta itu, dan biasanya mengingatnya lama.') },

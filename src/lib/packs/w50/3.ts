@@ -44,7 +44,8 @@ export const points: Point[] = [
         ol(b('Cari korban lainnya.') + ' Klaim mana saja yang ditolak pada selisih tepat 30 hari sejak kode itu tayang?',
           b('Beri tahu bagian yang menghadapinya.') + ' Mereka perlu daftarnya, bersama kalimat yang jujur tentang penyebabnya.',
           b('Tinggalkan tesnya.') + ' Hari ke-29, 30, dan 31, supaya tidak ada yang mengembalikan tanda lama saat merapikan kode.',
-          b('Cari saudaranya.') + ' Kalau pola ini diterima sekali, mungkin ia diterima juga di batas waktu banding atau perpanjangan polis.') },
+          b('Cari saudaranya.') + ' Kalau pola ini diterima sekali, mungkin ia diterima juga di batas waktu banding atau perpanjangan polis.') +
+        p('Urutan ini sengaja mendahulukan orang. Tes dan perapian kode bisa menunggu satu jam, sedangkan nasabah yang ditolak mungkin sedang menghitung biaya rumah sakit.') },
       { id: 'secukupnya', title: 'Cepat dan benar masih bisa bertemu', body:
         p('Pelajarannya tidak menuntutmu kembali mengetik semuanya. Dengan asisten, fungsi itu selesai dalam semenit, dan memeriksa batasnya mungkin butuh lima menit. Totalnya tetap jauh di bawah setengah hari.',
           'Yang mahal adalah melewatkan lima menit itu. Nasabah yang ditolak pada hari ke-30 tidak melihat kode yang rapi. Ia hanya melihat layar yang berkata tidak, pada hari terakhir ia masih berhak mendengar ya.') },
@@ -81,7 +82,8 @@ export const points: Point[] = [
         p('Memperbaiki kodenya sengaja tidak ada dalam daftar. Itu datang setelah tidak ada lagi orang yang tertahan di depan pintu.') },
       { id: 'kabar', title: 'Kalimat untuk petugas', body:
         quote('“Mohon maaf, situs kami menutup pendaftaran lebih awal dari yang tertulis. Hari ini Bapak/Ibu tetap bisa mendaftar. Silakan coba lagi setelah pukul [jam], atau sebutkan nama anak dan nomor telepon, kami catat sekarang.”') +
-        p('Pesan itu mengakui kesalahan, memastikan haknya, dan memberi dua jalan. Tidak ada kata “UTC” di dalamnya. Penjelasan teknis simpan untuk catatan tim.') },
+        p('Pesan itu mengakui kesalahan, memastikan haknya, dan memberi dua jalan. Tidak ada kata “UTC” di dalamnya. Penjelasan teknis simpan untuk catatan tim.') +
+        p('Bacakan sekali kepada petugasnya dan tanyakan apakah kalimat itu enak diucapkan. Ia yang akan mengulanginya berkali-kali hari ini, dan ia tahu bagian mana yang biasanya memancing pertanyaan lanjutan.') },
       { id: 'sesudah', title: 'Setelah pintunya terbuka', body:
         p('Barulah kamu kembali ke kode. Simpan batasnya sebagai waktu yang lengkap dengan zona, misalnya awal tanggal 21 waktu setempat, lalu tolak hanya bila sudah mencapai saat itu. Kalimat “sebelum tanggal 21 dimulai” jauh lebih sulit disalahartikan daripada “sampai tanggal 20”.') +
         ul('Tambahkan tes untuk pukul 23.59 tanggal 20 dan pukul 00.00 tanggal 21.',
@@ -121,7 +123,8 @@ export const points: Point[] = [
       { id: 'lain', title: 'Perbatasan di luar layar', body:
         p('Lift gedung bertuliskan maksimal 10 orang. Tidak ada yang khawatir ketika isinya tiga. Ketegangan muncul saat orang kesepuluh melangkah masuk, dan semua mata menoleh ke orang kesebelas.',
           'Dalam olahraga, wasit garis berdiri di garis karena di sanalah perselisihan terjadi. Bola di tengah lapangan tidak membutuhkan hakim. Aturan “bola yang menyentuh garis dianggap masuk” dibuat sebelum pertandingan, supaya tidak dirundingkan saat skor sedang ketat.',
-          'Pengujian kode meniru wasit itu. Kamu menempatkan orang di garis, dan kamu menyepakati bunyi aturannya sebelum bola datang.') },
+          'Pengujian kode meniru wasit itu. Kamu menempatkan orang di garis, dan kamu menyepakati bunyi aturannya sebelum bola datang.') +
+        p('Kesepakatan yang dibuat sebelumnya juga melindungi wasitnya. Ia tidak perlu tampak memihak, karena ia hanya membacakan aturan.') },
       { id: 'macam', title: 'Garis yang tidak kelihatan seperti garis', body:
         p('Angka hanya salah satu bentuk perbatasan. Begitu tahu bentuknya, kamu akan melihatnya di banyak tempat:') +
         iceberg('Batas dalam sebuah fitur', 'Yang di atas tertulis di tiket. Yang di bawah harus kamu cari.', 'Angka di dalam aturan',
@@ -155,7 +158,8 @@ export const points: Point[] = [
         ul('Tinjauan menjadi dangkal, karena peninjau melihat “12 tes lolos” dan menganggap bagian itu sudah diurus.',
           'Bug bertahan lebih lama. Saat keluhan datang, orang mencari di bagian yang tidak punya tes.',
           'Jumlah tes menjadi tujuan. Tes bertambah di tempat yang mudah, sementara bagian yang rawan tetap sepi.',
-          'Kepercayaan rusak dua kali: pertama pada kodenya, lalu pada seluruh tesnya.') },
+          'Kepercayaan rusak dua kali: pertama pada kodenya, lalu pada seluruh tesnya.') +
+        p('Kerugian terakhir paling lama pulihnya. Tim yang pernah dikecewakan tesnya sendiri akan mulai mengabaikan warna merah juga, dan pada saat itu tes yang baik pun tidak lagi didengar.') },
       { id: 'ganti', title: 'Baca tes sebagai daftar pertanyaan', body:
         p('Pengganti mitos ini adalah cara membaca. Tutup dulu kodenya, buka berkas tesnya saja, dan terjemahkan setiap tes menjadi pertanyaan. Kemudian tulis pertanyaan yang tidak ada.') +
         table(['Pertanyaan', 'Sudah ada tesnya?'],
@@ -221,7 +225,8 @@ export const points: Point[] = [
           ['Bagasi paling berat 7 kg', '6,9 kg', '7 kg', '7,1 kg'],
           ['Pesan sebelum pukul 15.00', '14.59.59', '15.00.00', '15.00.01']) +
         p('Pada baris bagasi, tanyakan ketelitian timbangannya. Kalau timbangan hanya menunjukkan satu angka di belakang koma, 6,95 kilogram tidak pernah ada bagi sistemmu. Pada baris terakhir, “sebelum” berarti pukul 15.00 tepat sudah ditolak.',
-          'Aturan dengan dua ujung, misalnya usia 5 sampai 12 tahun, butuh resep ini dua kali: sekali di bawah, sekali di atas. Totalnya enam nilai.') },
+          'Aturan dengan dua ujung, misalnya usia 5 sampai 12 tahun, butuh resep ini dua kali: sekali di bawah, sekali di atas. Totalnya enam nilai.') +
+        p('Tulis satuannya di nama tes atau di komentarnya, supaya orang berikutnya tidak perlu menebak mengapa kamu memilih satu rupiah atau satu detik.') },
       { id: 'selesai', title: 'Sebelum kamu menutup berkasnya', body:
         checks('Batas ini sudah dijaga',
           'Kalimat aturannya kutulis dari sumber asli, lengkap dengan kata “maksimal” atau “sebelum”.',
@@ -257,7 +262,8 @@ export const points: Point[] = [
           b('Ketahuan oleh rekan yang berpengalaman.') + ' Ia punya rasa janggal yang belum kamu miliki. Tanyakan apa persisnya yang membuatnya berhenti. Rasa itu bisa dipelajari.',
           b('Ketahuan secara kebetulan.') + ' Ini yang paling patut dipikirkan, karena kebetulan tidak bisa dijadwalkan. Mungkin masih ada saudaranya yang belum tertangkap.',
           b('Ketahuan olehmu sendiri.') + ' Ingat apa yang sedang kamu lakukan waktu itu. Mungkin kamu membacanya keras-keras, atau mencoba angka yang tidak bulat. Itu kebiasaan yang layak diulang.',
-          b('Belum pernah ada yang ketahuan.') + ' Bisa jadi kamu sangat teliti. Bisa juga kabarnya tidak pernah sampai kepadamu. Tanyakan kepada orang yang menerima hasil kerjamu.') },
+          b('Belum pernah ada yang ketahuan.') + ' Bisa jadi kamu sangat teliti. Bisa juga kabarnya tidak pernah sampai kepadamu. Tanyakan kepada orang yang menerima hasil kerjamu.') +
+        p('Jika jawabannya selalu “oleh pemakai”, jangan buru-buru merasa buruk. Itu petunjuk paling jelas tentang di mana tambahan pemeriksaan akan langsung terasa manfaatnya, baik bagimu maupun bagi mereka.') },
       { id: 'pola', title: 'Mencari polamu', body:
         p('Kalau kamu bisa mengingat dua atau tiga kejadian, letakkan berdampingan. Biasanya ada kemiripan yang baru terlihat ketika dijejerkan.') +
         halve('Mempersempit tempat memeriksa', 'Contoh pengelompokan sepuluh kejadian. Jumlahnya karangan untuk memperlihatkan caranya.',

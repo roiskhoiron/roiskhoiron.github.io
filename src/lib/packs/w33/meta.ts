@@ -9,7 +9,7 @@ export const notes: BlogPost[] = [
   "slug": "w33-prolog-menjelaskan-utang-teknis",
   "title": "Menjelaskan Utang Teknis kepada Orang yang Memegang Jadwal",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Utang teknis",

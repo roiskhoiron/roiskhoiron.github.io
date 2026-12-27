@@ -175,7 +175,8 @@ export const points: Point[] = [
         p('Kalau atasanmu termasuk yang mudah khawatir, sepakati aturannya sekali di depan: “Perapian kecil di dalam tiket kukerjakan langsung dan kutulis di keterangannya. Yang lebih dari setengah hari kutanyakan dulu.” Satu percakapan menggantikan puluhan permintaan izin, dan ia tahu batas yang akan kamu jaga.') },
       { id: 'benar', title: 'Kapan persetujuan memang wajar', body:
         p('Sebagian tempat punya alasan kuat untuk mengawasi setiap perubahan: perangkat medis, sistem perbankan inti, atau aplikasi yang sedang dibekukan menjelang hari besar. Di sana, aturan mencatat dan menyetujui melindungi orang, dan mengikutinya adalah bagian dari pekerjaan.',
-          'Begitu pula ketika kamu baru bergabung dan belum tahu apa yang rapuh. Bertanya di pekan-pekan pertama adalah cara belajar yang baik. Seiring waktu, kurangi sendiri. Tanda bahwa kamu sudah mengenal dapurnya adalah ketika kamu tahu mana yang tinggal dilap dan mana yang harus dibicarakan, tanpa perlu menanyakan keduanya.') },
+          'Begitu pula ketika kamu baru bergabung dan belum tahu apa yang rapuh. Bertanya di pekan-pekan pertama adalah cara belajar yang baik. Seiring waktu, kurangi sendiri. Tanda bahwa kamu sudah mengenal dapurnya adalah ketika kamu tahu mana yang tinggal dilap dan mana yang harus dibicarakan, tanpa perlu menanyakan keduanya.') +
+        p('Rekan yang lebih lama di sana biasanya senang menunjukkan perbedaannya.') },
     ],
   },
   {
@@ -188,7 +189,8 @@ export const points: Point[] = [
       { id: 'templat', title: 'Salin templatnya', body:
         quote('1. Yang dialami orang hari ini: ...', '2. Seberapa sering, dan sumbernya: ...', '3. Kalau ditunda: ...', '4. Pilihan dan biayanya (termasuk membiarkan): ...', '5. Saranku: ...') +
         p('Kita isi untuk sebuah aplikasi arisan warga. Masalah menurut kodenya: “status pembayaran dihitung ulang di setiap layar dengan rumus berbeda.” Kalimat itu tidak masuk ke lembar mana pun, tetapi simpan dulu karena dari sana pencariannya dimulai.',
-          'Sediakan sekitar satu jam, dan izinkan isian pertamamu jelek. Isian yang jelek memberi tahu apa yang perlu dicari.') },
+          'Sediakan sekitar satu jam, dan izinkan isian pertamamu jelek. Isian yang jelek memberi tahu apa yang perlu dicari.') +
+        p('Rapikan belakangan, sesudah isinya benar.') },
       { id: 'satu-dua', title: 'Baris 1 dan 2: kejadian dan ukurannya', body:
         vs('Baris 1', 'Isian pertama', 'Setelah diperbaiki',
           ['Status pembayaran tidak konsisten', 'Warga yang sudah membayar masih ditagih bendahara']) +

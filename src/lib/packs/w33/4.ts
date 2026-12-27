@@ -127,7 +127,8 @@ export const points: Point[] = [
         p('Hati-hati pula dengan satu kejadian yang dramatis. Rumah yang ditagih sepuluh kali lipat mudah diingat dan enak diceritakan, sehingga orang mengira itu biasa terjadi. Ceritakan kalau memang menolong, lalu segera sebutkan bahwa itu satu kasus. Kasus tunggal menunjukkan apa yang bisa terjadi. Hitungan menunjukkan seberapa sering, dan keputusan memerlukan keduanya dengan label yang benar.') },
       { id: 'pendapat', title: 'Pendapat tetap punya tempat', body:
         p('Kamu tidak dilarang menilai. Setelah kejadiannya disampaikan, orang sering justru meminta penilaianmu: “Menurutmu separah apa?” Pada saat itu, pengalamanmu berharga, dan pendapatmu punya pijakan yang bisa dilihat semua orang.',
-          'Ada pula risiko yang belum pernah terjadi sehingga tidak bisa dihitung. Untuk yang seperti itu, pendapat ahli memang bahan utamanya. Sebutkan terus terang bahwa ini penilaian, jelaskan dasarnya, dan sebutkan apa yang akan membuatmu berubah pikiran. Pendapat yang tahu batasnya lebih dekat kepada kejadian daripada kepada kata sifat.') },
+          'Ada pula risiko yang belum pernah terjadi sehingga tidak bisa dihitung. Untuk yang seperti itu, pendapat ahli memang bahan utamanya. Sebutkan terus terang bahwa ini penilaian, jelaskan dasarnya, dan sebutkan apa yang akan membuatmu berubah pikiran. Pendapat yang tahu batasnya lebih dekat kepada kejadian daripada kepada kata sifat.') +
+        p('Sampaikan juga siapa yang bisa membantahnya. Rekan yang berbeda pandangan akan memperjelas letak ketidakpastiannya, dan pendengar bisa menimbang dua penilaian yang sama-sama terbuka.') },
     ],
   },
   {
@@ -167,7 +168,8 @@ export const points: Point[] = [
           'Mungkin orangnya salah. Pengurus yang mengisi ulang buku setoran akan lebih cepat bergerak daripada ketuanya.',
           'Mungkin waktunya salah. Tawarkan tanggal untuk meninjau lagi, dan sebutkan tanda yang akan memajukannya.',
           'Mungkin keputusannya memang menerima risiko itu. Minta agar ditulis, dengan nada biasa.') +
-        p('Keputusan tertulis untuk menerima risiko sering kali membuat orang berpikir ulang, tanpa kamu perlu menakuti siapa pun.') },
+        p('Keputusan tertulis untuk menerima risiko sering kali membuat orang berpikir ulang, tanpa kamu perlu menakuti siapa pun.') +
+        p('Beri jarak beberapa pekan sebelum mengulang, dan datanglah dengan sesuatu yang baru, sekecil apa pun.') },
       { id: 'keras', title: 'Saat alarm memang harus keras', body:
         p('Ada keadaan yang menuntut nada mendesak: data warga sedang bocor, uang sedang salah kirim, celah sedang dipakai orang. Di sana, berhati-hati memilih kata justru berbahaya. Katakan singkat, sekarang, dan sebutkan tindakan pertama yang perlu diambil.',
           'Justru demi hari itulah saldo kepercayaan dijaga. Kalau selama setahun kamu selalu berbicara dengan ukuran, orang akan berdiri dari kursinya pada kali pertama kamu berkata “ini tidak bisa menunggu sore”.') +

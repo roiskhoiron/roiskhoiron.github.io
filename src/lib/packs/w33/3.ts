@@ -121,7 +121,8 @@ export const points: Point[] = [
         p('Catat dengan kata-kata mereka, dan tahan keinginan untuk memperbaiki istilahnya. Kalau petugas menyebutnya “gangnya hilang”, pakai sebutan itu ketika kamu kembali membawa kabar. Ia akan langsung tahu apa yang kamu maksud, dan ia juga tahu bahwa kamu benar-benar menyimak.') },
       { id: 'lain', title: 'Dokter sudah lama tahu ini', body:
         p('Di ruang periksa, dokter yang baik bertanya “apa yang dirasakan?” sebelum membuka hasil laboratorium. Hasil laboratorium lebih teliti, tetapi keluhan pasien menentukan angka mana yang perlu diperhatikan. Kolesterol yang sedikit naik dan nyeri dada yang datang saat naik tangga adalah dua urusan dengan kecepatan yang berbeda.',
-          'Daftar utang teknismu mirip hasil laboratorium. Isinya bisa benar semua. Keluhan memberi tahu baris mana yang sedang menyakiti seseorang.') },
+          'Daftar utang teknismu mirip hasil laboratorium. Isinya bisa benar semua. Keluhan memberi tahu baris mana yang sedang menyakiti seseorang.') +
+        p('Tanpa keluhan, semua baris tampak sama pentingnya, dan kamu akan memilih berdasarkan selera sendiri.') },
       { id: 'batas', title: 'Kapan mendengar saja tidak cukup', body:
         p('Ada risiko yang tidak pernah dikeluhkan karena korbannya belum ada. Kata sandi yang disimpan tanpa perlindungan tidak akan muncul dalam obrolan sejam dengan siapa pun, dan tetap wajib dibereskan. Untuk urusan semacam ini, pengetahuan teknismulah satu-satunya alarm.',
           'Keluhan juga condong kepada orang yang vokal. Bagian yang diam mungkin paling terbebani, atau paling pasrah. Jadi pilih tempat dudukmu dengan sengaja: sesekali datangi tim yang tidak pernah mengirim laporan apa pun, dan perhatikan apakah di meja mereka ada buku tulis.') +
@@ -138,7 +139,8 @@ export const points: Point[] = [
       { id: 'terasa', title: 'Kenapa manusia selalu dituduh lebih dulu', body:
         p('Di toko sepatu, stok berkurang lewat banyak tangan: diambil, dicoba, dikembalikan ke rak yang salah, kadang hilang. Salah catat memang sering terjadi, jadi tuduhan itu punya dasar.',
           'Aplikasi punya wibawa lain. Ia menampilkan angka tegas tanpa ragu, dan tidak pernah lelah. Orang lupa bahwa angka itu hasil dari serangkaian langkah yang ditulis manusia juga, dengan anggapan yang bisa meleset saat toko sedang ramai.',
-          'Tambahkan satu hal: petugas gudang bisa ditegur, sedangkan aplikasi tidak. Tuduhan cenderung mengalir ke tempat yang bisa menerimanya.') },
+          'Tambahkan satu hal: petugas gudang bisa ditegur, sedangkan aplikasi tidak. Tuduhan cenderung mengalir ke tempat yang bisa menerimanya.') +
+        p('Karena itu, arah tuduhan jarang menunjukkan letak kesalahannya.') },
       { id: 'mekanisme', title: 'Bagaimana satu pasang terjual dua kali', body:
         p('Sepatu ukuran 40 tersisa satu pasang. Dua pembeli menekan tombol beli dari ponsel masing-masing.') +
         story('Kurang dari satu detik', 'Waktunya contoh. Kedua pesanan mengikuti langkah yang benar, hanya urutannya yang bertabrakan.',
@@ -212,7 +214,8 @@ export const points: Point[] = [
           'Aku tahu data apa yang tidak boleh kucatat.',
           'Semua kutipan ditulis dengan kata mereka.',
           'Catatan dicocokkan ke kode di hari yang sama.',
-          'Satu perbaikan kecil dikirim dan dikabarkan.') },
+          'Satu perbaikan kecil dikirim dan dikabarkan.') +
+        p('Satu kabar pendek per pekan sudah cukup untuk menjaganya.') },
       { id: 'batas', title: 'Batas dari satu jam', body:
         p('Satu jam hanya memperlihatkan satu pagi di satu loket. Jangan menyimpulkan bahwa semua puskesmas mengalami hal yang sama. Pakai hasilnya sebagai petunjuk, lalu ukur dari catatan aplikasi seberapa luas kejadiannya. Pengamatan memberi tahu apa yang perlu dihitung, dan hitungannya memberi tahu seberapa besar.') },
     ],
@@ -252,7 +255,8 @@ export const points: Point[] = [
         p('Mungkin kamu khawatir pesan seperti ini membuat tim teknis terlihat buruk. Bisa jadi ada yang mengomel sehari dua hari. Sesudah itu orang belajar bahwa laporan mereka akan diperiksa dengan adil, dan kesalahan berikutnya dilaporkan lebih cepat.') },
       { id: 'rancang', title: 'Bisakah aplikasinya ikut bersaksi?', body:
         p('Ada pertanyaan lanjutan yang lebih berguna daripada rasa bersalah: seandainya terjadi lagi, apa yang akan membuat penyebabnya terlihat dalam sehari?',
-          'Mungkin catatan perubahan yang bisa dibaca kepala toko. Mungkin layar kasir yang menampilkan “promo ini belum aktif” alih-alih diam saja. Mungkin nomor kejadian di pesan kesalahan, sehingga kasir punya bukti untuk ditunjukkan. Aplikasi yang diam membuat manusia di depannya menjadi satu-satunya penjelasan yang tersedia.') },
+          'Mungkin catatan perubahan yang bisa dibaca kepala toko. Mungkin layar kasir yang menampilkan “promo ini belum aktif” alih-alih diam saja. Mungkin nomor kejadian di pesan kesalahan, sehingga kasir punya bukti untuk ditunjukkan. Aplikasi yang diam membuat manusia di depannya menjadi satu-satunya penjelasan yang tersedia.') +
+        p('Beri ia sedikit suara, dan bebannya terbagi.') },
       { id: 'langkah', title: 'Satu langkah untuk hari ini', body:
         p('Buka daftar bug yang ditutup dalam tiga bulan terakhir, lalu pilih satu yang bersentuhan dengan orang di garis depan. Tanyakan kepada mereka: “Waktu itu ada yang sempat disalahkan?” Kalau tidak ada, pertanyaanmu tetap memberi tahu bahwa kamu peduli. Kalau ada, kirim pesan pemulihannya hari itu juga.',
           'Sesudahnya, tambahkan satu kebiasaan kecil. Setiap menutup bug, sebelum menulis “selesai”, tanyakan siapa yang terakhir kali terkena dan apakah ia sudah tahu. Butuh satu menit, dan bagi seseorang di balik meja kasir, satu menit itu bisa mengakhiri rasa bersalah yang tidak pernah menjadi miliknya.') },

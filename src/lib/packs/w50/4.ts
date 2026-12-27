@@ -37,7 +37,8 @@ export const points: Point[] = [
           ['Menulis tes', 'Bentuk dan variasinya', 'Hasil yang diharapkan'],
           ['Meninjau', 'Menunjuk bagian yang janggal', 'Menyetujui'],
           ['Menangani keluhan', 'Merangkum log dan data', 'Memutuskan dan memberi kabar']) +
-        p('Garis pemisahnya bisa dirangkum begini: serahkan pekerjaan yang hasilnya bisa kamu periksa, simpan pekerjaan yang menentukan arti “benar”. Kalau kamu menyerahkan penentuannya juga, tidak ada lagi yang bisa kamu pakai untuk memeriksa.') },
+        p('Garis pemisahnya bisa dirangkum begini: serahkan pekerjaan yang hasilnya bisa kamu periksa, simpan pekerjaan yang menentukan arti “benar”. Kalau kamu menyerahkan penentuannya juga, tidak ada lagi yang bisa kamu pakai untuk memeriksa.') +
+        p('Baca tabelnya dengan satu tiketmu di samping. Kalau ada baris yang kolom kanannya selama ini kosong, di sanalah penyebab kejutan berikutnya kemungkinan sedang menunggu.') },
       { id: 'batas', title: 'Batasnya bergerak, pertanyaannya tetap', body:
         p('Hati-hati menganggap daftar di atas kekal. Kalau suatu hari aturan klaim ditulis lengkap dan diberikan kepada alat, ia akan menjawab jauh lebih tepat. Sebagian kolom kanan akan pindah ke kolom tengah. Itu bagus, dan kamu yang membuatnya mungkin dengan menuliskan aturan itu.',
           'Tidak semua tiket juga butuh satu jam di lantai lain. Mengubah warna tombol tidak menyimpan aturan rahasia. Pergilah bertanya ketika kodenya memutuskan siapa mendapat apa.',
@@ -72,7 +73,8 @@ export const points: Point[] = [
           'Jawabannya menyebut angka yang tidak pernah kamu berikan.',
           'Kamu sendiri tidak bisa menyebut siapa yang akan membenarkannya.',
           'Jawabannya tidak bertanya balik, padahal informasimu jelas kurang.') +
-        p('Tanda-tanda itu tidak membuktikan jawabannya salah. Mereka memberi tahu bahwa kebenarannya belum diperiksa siapa pun.') },
+        p('Tanda-tanda itu tidak membuktikan jawabannya salah. Mereka memberi tahu bahwa kebenarannya belum diperiksa siapa pun.') +
+        p('Dalam contoh kos tadi, “dengan bulan pertama dihitung sebagian” adalah tandanya. Kamu tidak pernah menyebut hitungan sebagian. Keputusan itu disisipkan di ujung kalimat, dan mudah sekali ikut terbawa ke dalam kode.') },
       { id: 'sepuluh', title: 'Sepuluh menit berikutnya', body:
         story('Dari dua tebakan ke satu jawaban', 'Jangan bertanya untuk ketiga kalinya kepada alat yang sama. Suara terbanyak dari tebakan tetap tebakan.',
           { at: 'Menit 0–2', title: 'Sandingkan', text: 'Salin kedua jawaban. Garis bawahi bagian yang bertentangan.' },
@@ -132,7 +134,8 @@ export const points: Point[] = [
           'Dan jangan menuliskan rahasia. Nama pelanggan, kata sandi, atau kelemahan keamanan tidak boleh ikut masuk ke berkas yang diberikan kepada alat luar.') },
       { id: 'coba', title: 'Cara cepat mengetahui celahmu', body:
         p('Sebelum meminta kode, ajukan satu permintaan lain kepada asisten: “Dari aturan ini, hal apa saja yang belum jelas dan harus kutanyakan?” Ia cukup pandai menunjukkan lubang ketika diminta mencarinya.',
-          'Bawa daftarnya kepada orang yang tepat. Kalau separuh pertanyaannya dijawab dengan “oh, itu sih semua orang tahu”, kamu sudah menggali di tempat yang benar.') },
+          'Bawa daftarnya kepada orang yang tepat. Kalau separuh pertanyaannya dijawab dengan “oh, itu sih semua orang tahu”, kamu sudah menggali di tempat yang benar.') +
+        p('Kalau mereka terdiam lama, itu juga kabar baik. Kamu datang sebelum pelanggan yang menanyakannya.') },
     ],
   },
   {
@@ -173,7 +176,8 @@ export const points: Point[] = [
           'Dalam keadaan darurat, kadang kamu harus mengikuti suara paling tegas karena diam lebih berbahaya. Lakukan, lalu catat bahwa keputusan itu belum diperiksa, dan kembali memeriksanya setelah keadaan tenang.') },
       { id: 'mulai', title: 'Mulai dari kalimatmu sendiri', body:
         p('Cara termudah mengubah suasana adalah memberi label pada ucapanmu. “Aku sudah baca di pedoman halaman 12” berbeda dengan “seingatku begitu”, dan keduanya sah. Kalau kamu meneruskan jawaban alat, katakan demikian: “Ini dari asisten, belum kucek.”',
-          'Label itu tidak membuatmu terdengar lemah. Ia memberi tahu orang lain di mana mereka masih harus melihat. Setidaknya tidak ada lagi yang berakhir di pasar ikan sambil membawa koper.') },
+          'Label itu tidak membuatmu terdengar lemah. Ia memberi tahu orang lain di mana mereka masih harus melihat. Setidaknya tidak ada lagi yang berakhir di pasar ikan sambil membawa koper.') +
+        p('Lama-lama kebiasaan ini menular, dan rapat menjadi lebih pendek karena orang tahu apa yang tinggal dicek.') },
     ],
   },
   {
@@ -190,7 +194,8 @@ export const points: Point[] = [
           'Aturan tertulisnya sudah kubaca dan kubawa.',
           'Aku sudah menulis tiga contoh yang menurutku mudah, untuk memancing koreksi.',
           'Waktunya dipilih oleh narasumber, di luar jam ramai.',
-          'Laptop tertutup, buku catatan terbuka.') },
+          'Laptop tertutup, buku catatan terbuka.') +
+        p('Sampaikan juga lamanya sejak awal. Orang lebih leluasa bercerita ketika tahu kapan percakapannya berakhir dan apa yang akan kamu lakukan dengan catatannya.') },
       { id: 'tiga', title: 'Tiga pertanyaan utama', body:
         table(['Pertanyaan', 'Yang dicari', 'Susulan'],
           ['Kasus apa yang paling sering bikin bingung?', 'Garis batas yang kabur', '“Terakhir kali terjadi, ujungnya bagaimana?”'],
@@ -239,7 +244,8 @@ export const points: Point[] = [
         ol('Kalau ada kasus yang tidak bisa diproses sistem, siapa yang dipanggil?',
           'Siapa yang sering berkata, “Dulu pernah ada yang begini”?',
           'Siapa yang ketika cuti membuat sebuah pekerjaan berhenti?') +
-        p(b('Satu nama untuk ketiganya') + ' berarti pengetahuan pentingmu tinggal di satu kepala. ' + b('Tiga nama berbeda') + ' lebih sehat, asal mereka saling tahu. ' + b('Tidak ada nama') + ' mungkin berarti aturanmu sudah tertulis baik. Mungkin juga kasus anehnya diputuskan asal-asalan dan tidak ada yang sadar.') },
+        p(b('Satu nama untuk ketiganya') + ' berarti pengetahuan pentingmu tinggal di satu kepala. ' + b('Tiga nama berbeda') + ' lebih sehat, asal mereka saling tahu. ' + b('Tidak ada nama') + ' mungkin berarti aturanmu sudah tertulis baik. Mungkin juga kasus anehnya diputuskan asal-asalan dan tidak ada yang sadar.') +
+        p('Tanyakan juga kepada satu orang dari bagian lain. Nama yang mereka sebut bisa berbeda, karena setiap ruangan sering punya penjaga pengecualiannya sendiri, dan mereka belum tentu saling mengenal.') },
       { id: 'isi', title: 'Apa yang sebenarnya ia simpan', body:
         p('Orang mengira isinya hafalan. Kalau diperhatikan lebih dekat, yang ia simpan adalah hubungan antarkejadian: kenapa pelanggan ini boleh begini, dan apa yang terjadi terakhir kali orang memaksakan cara lain.') +
         table(['Yang ia katakan', 'Yang ia simpan'],

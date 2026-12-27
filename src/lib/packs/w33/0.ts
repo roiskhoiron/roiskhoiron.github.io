@@ -55,7 +55,7 @@ export const points: Point[] = [
           ['C. Benahi seluruh modul', '3 pekan', 'Semua tertata, pesan ulang mundur sebulan']) +
         p('“Kamu sarankan yang mana?” Hatimu ada di C, karena dua pekan pekerjaanmu hanya terpakai di sana. Kamu menjawab B. Pertanyaan berikutnya cuma soal tanggal ketujuh kejadian itu, dan kamu membawanya. Keputusan keluar dalam sepuluh menit.',
           'Ada harga yang ditelan. Sebagian besar isi branch itu tidak terpakai, kode yang kusut tinggal lebih lama, dan pemesanan pada jam sibuk menjadi sedikit lebih lambat karena pesanan dilayani bergiliran. Semua itu kamu laporkan apa adanya. Sebagai gantinya, telepon marah berhenti, dan orang gudang mendapat permintaan maaf yang sudah lama menjadi hak mereka.') +
-        p('Bentuk pertanyaannya ikut menolong. “Boleh minta tiga pekan?” hanya menyediakan ya atau tidak, dan tidak selalu lebih mudah. Dengan tiga jalan di atas kertas, orang mulai membandingkan. Pilihan membiarkan, yang tadinya diambil tanpa disadari, sekarang terlihat harganya.') },
+        p('Bentuk pertanyaannya ikut menolong. “Boleh minta tiga pekan?” hanya menyediakan “ya” atau “tidak”, dan “tidak” selalu lebih mudah. Dengan tiga jalan di atas kertas, orang mulai membandingkan. Pilihan membiarkan, yang tadinya diambil tanpa disadari, sekarang terlihat harganya.') },
       { id: 'lembar', title: 'Supaya terjadi lagi tanpa kebetulan', body:
         p('Yang berhasil sekali perlu dijadikan kebiasaan. Bentuknya lima baris yang diisi sebelum meminta rapat:') +
         ol('Apa yang dialami pengguna atau rekan kerja hari ini?', 'Seberapa sering, dan dari mana kita tahu?', b('Kalau ditunda, apa yang terjadi?'), 'Pilihannya apa saja, termasuk membiarkan, dan berapa biayanya?', 'Mana yang disarankan?') +
@@ -68,7 +68,8 @@ export const points: Point[] = [
           ['Disangka membesar-besarkan', '4. Dari istilah ke risiko'],
           ['Hanya mendapat jawaban “nanti dulu”', '5. Tiga pilihan'],
           ['Datang ke rapat tanpa persiapan', '6. Satu lembar']) +
-        p('Kamu tidak perlu pandai bicara untuk semua ini. Yang diperlukan adalah kesediaan duduk sebentar di ruangan orang lain, mendengar apa yang mereka alami, lalu pulang dan mencari sebabnya. Sesudah itu, penjelasanmu akan mulai dari tempat yang sudah mereka kenal.') },
+        p('Kamu tidak perlu pandai bicara untuk semua ini. Yang diperlukan adalah kesediaan duduk sebentar di ruangan orang lain, mendengar apa yang mereka alami, lalu pulang dan mencari sebabnya. Sesudah itu, penjelasanmu akan mulai dari tempat yang sudah mereka kenal.') +
+        p('Baca berurutan kalau waktumu longgar. Kalau rapatnya besok, langsung saja ke gagasan kelima dan keenam, lalu kembali ke yang lain sesudahnya.') },
     ],
   },
   {
@@ -121,7 +122,8 @@ export const points: Point[] = [
           ['“Sistemnya perlu diperbaiki, ya”', 'Masih terlalu umum', 'Cari satu kejadian nyata'],
           ['Balik bertanya “memangnya kenapa?”', 'Akibatnya belum ada', 'Duduk sejam di tempat pemakainya'],
           ['“Itu saya alami juga”', 'Kamu menemukan sekutu', 'Ajak ia saat pembahasan']) +
-        p('Kemungkinan terakhir lebih sering terjadi daripada yang kamu kira. Di suatu ruangan, ada orang yang setiap pekan meminta maaf atas sesuatu yang penyebabnya hanya kamu yang tahu. Begitu kalian duduk di meja yang sama, kamu tidak lagi membawa permintaan seorang diri.') },
+        p('Kemungkinan terakhir lebih sering terjadi daripada yang kamu kira. Di suatu ruangan, ada orang yang setiap pekan meminta maaf atas sesuatu yang penyebabnya hanya kamu yang tahu. Begitu kalian duduk di meja yang sama, kamu tidak lagi membawa permintaan seorang diri.') +
+        p('Mulailah dari ruangan itu. Bawa buku catatan, kosongkan satu jam, dan tinggalkan diagrammu di meja. Diagram itu akan tetap ada ketika seseorang akhirnya bertanya “kok bisa begitu?”, dan pada saat itu mereka benar-benar ingin mendengar jawabannya.') },
     ],
   },
 ];

@@ -83,7 +83,8 @@ export const points: Point[] = [
         p('Beri tahu juga rekan satu tim bahwa branch itu dihentikan. Tanpa kabar, seseorang mungkin menunggunya selesai atau membangun sesuatu di atasnya. Satu pesan pendek berisi letak catatan dan alasannya sudah cukup untuk menutupnya dengan rapi.') },
       { id: 'kalau-c', title: 'Kalau jawabanmu memang C', body:
         p('Kadang setelah disaring dengan jujur, C tetap menang. Mungkin tambalannya hanya bertahan sebulan, atau rencana berikutnya mustahil dibangun tanpa pembenahan. Kalau begitu, sarankan C tanpa ragu, dan tunjukkan alasannya dalam hal yang dirasakan toko. Sebutkan pula bahwa kamu sudah memulai, sehingga ia bisa menimbang apakah penilaianmu condong.',
-          'Yang membuat sebuah saran bisa dipercaya adalah kemungkinan bahwa jawabannya bisa berbeda. Kalau orang pernah melihatmu menyarankan B sambil merelakan pekerjaan sendiri, mereka tidak akan curiga pada hari ketika kamu berkata C.') },
+          'Yang membuat sebuah saran bisa dipercaya adalah kemungkinan bahwa jawabannya bisa berbeda. Kalau orang pernah melihatmu menyarankan B sambil merelakan pekerjaan sendiri, mereka tidak akan curiga pada hari ketika kamu berkata C.') +
+        p('Kepercayaan itu dibangun jauh sebelum kertasnya ada di meja.') },
     ],
   },
   {
@@ -162,7 +163,8 @@ export const points: Point[] = [
           'Dan ada titik ketika tambalan kelima di tempat yang sama menjadi bukti. Bila dalam setengah tahun kamu kembali berkali-kali ke bagian yang sama, hitung total harinya. Angka itu adalah alasan terbaik untuk mengusulkan pembenahan menyeluruh, jauh lebih kuat daripada keluhan bahwa kodenya jelek.') },
       { id: 'ganti', title: 'Ganti kalimatnya', body:
         p('Setiap kali kalimat “percuma kalau tidak total” terlintas, coba lanjutkan dengan satu pertanyaan: ' + b('percuma bagi siapa?') + ' Bagi kodenya mungkin iya, karena tetap kusut. Bagi orang yang menerima slip gaji besok, empat hari kerjamu sama sekali tidak percuma.',
-          'Lalu tulis dua daftar di kertas yang sama: yang berhenti sesudah tambalan, dan yang tetap jelek. Kalau daftar pertama berisi hal yang dikeluhkan orang dan daftar kedua hanya berisi hal yang mengganggumu, kamu sudah tahu harus mulai dari mana.') },
+          'Lalu tulis dua daftar di kertas yang sama: yang berhenti sesudah tambalan, dan yang tetap jelek. Kalau daftar pertama berisi hal yang dikeluhkan orang dan daftar kedua hanya berisi hal yang mengganggumu, kamu sudah tahu harus mulai dari mana.') +
+        p('Kirim daftar pertama lebih dulu kepada orang yang menunggu perbaikannya, dan simpan daftar kedua untuk tiketmu sendiri.') },
     ],
   },
   {
@@ -233,7 +235,8 @@ export const points: Point[] = [
         ul(b('Keadaannya memang lebih cocok.') + ' Waktu sempit, tim kecil, atau masalahnya kecil. Ini pilihan yang matang, dan patut dicatat supaya bisa diulang.',
           b('Kamu lelah berdebat.') + ' Hasilnya mungkin sama, asalnya berbeda. Pertimbanganmu tidak pernah benar-benar sampai ke meja.',
           b('Kamu menebak keinginan atasan.') + ' Orang lain jadi mengira itu penilaianmu yang jujur, dan mereka memutuskan berdasarkan kesan yang keliru.') +
-        p('Dari luar, ketiganya terlihat identik: kamu berkata “pakai yang B saja”. Hanya kamu yang tahu mana yang terjadi. Kalau jawabannya yang kedua atau ketiga, sarannya boleh jadi tetap benar, tetapi kamu berutang penjelasan yang lebih lengkap.') },
+        p('Dari luar, ketiganya terlihat identik: kamu berkata “pakai yang B saja”. Hanya kamu yang tahu mana yang terjadi. Kalau jawabannya yang kedua atau ketiga, sarannya boleh jadi tetap benar, tetapi kamu berutang penjelasan yang lebih lengkap.') +
+        p('Penjelasan itu masih bisa diberikan sekarang, terutama kalau pilihannya masih dipakai setiap hari oleh orang yang mengira kamu benar-benar menyukainya.') },
       { id: 'hasil', title: 'Bagaimana hasilnya?', body:
         p('Nilai dua hal secara terpisah: mutu keputusan dan mutu hasil. Keputusan yang baik bisa berakhir buruk karena keadaan berubah, dan keputusan yang ceroboh bisa selamat karena beruntung.') +
         quad('Dua ukuran yang sering tercampur', 'Tentukan dulu letak keputusanmu, baru ambil pelajarannya.',

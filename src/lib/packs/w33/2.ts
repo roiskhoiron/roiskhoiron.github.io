@@ -126,7 +126,8 @@ export const points: Point[] = [
         p('Prinsip ini punya sisi gelap. Ringkasan bisa dipakai untuk menyembunyikan keraguan. “Aman” lebih pendek daripada “aman selama tidak ada dua cabang yang mengubah data pasien yang sama”, dan yang pendek itu keliru.',
           'Detail yang menyatakan batas dan ketidakpastian selalu lolos saringan, sebab ia bisa mengubah keputusan. Demikian pula ketika keputusannya memang teknis: rekan yang harus memilih antara dua rancangan membutuhkan rincian yang akan membuat manajer mengantuk.') },
       { id: 'coba', title: 'Percobaan kecil', body:
-        p('Ambil penjelasan terakhir yang menurutmu sudah lengkap. Coret setiap detail yang tidak akan mengubah keputusan pembacanya, lalu lihat apa yang tersisa. Kalau yang tersisa hampir kosong, masalahnya ketahuan: kamu punya banyak sebab dan belum menulis akibatnya. Tambahkan satu kalimat itu, dan penjelasanmu akan lebih jelas walaupun panjangnya tinggal seperempat.') },
+        p('Ambil penjelasan terakhir yang menurutmu sudah lengkap. Coret setiap detail yang tidak akan mengubah keputusan pembacanya, lalu lihat apa yang tersisa. Kalau yang tersisa hampir kosong, masalahnya ketahuan: kamu punya banyak sebab dan belum menulis akibatnya. Tambahkan satu kalimat itu, dan penjelasanmu akan lebih jelas walaupun panjangnya tinggal seperempat.') +
+        p('Kirim versi pendek itu kepada orang yang dulu menolak, dan lihat apakah pertanyaannya berubah.') },
     ],
   },
   {
@@ -169,7 +170,8 @@ export const points: Point[] = [
         p('Dengarkan jawabannya tanpa langsung membantah. Kalau kamu menyela dengan penjelasan teknis, ia akan mengira pertanyaanmu tadi hanya jalan memutar untuk berdebat lagi. Catat, ucapkan terima kasih, dan kembali beberapa hari kemudian dengan usul yang sudah memperhitungkan alasannya. Usul kedua yang memuat kata-katanya sendiri biasanya disambut dengan suasana yang lain sama sekali.') },
       { id: 'benar', title: 'Saat ketidakpahaman memang sebabnya', body:
         p('Kadang mitos ini tepat. Ada keputusan yang meleset karena pendengar keliru memahami istilah, misalnya mengira “migrasi” berarti membeli server baru yang mahal. Ada juga yang mengira aplikasi, sekali jadi, tidak pernah perlu dirawat.',
-          'Tandanya bisa diperiksa: minta ia mengulang dengan kata-katanya sendiri apa yang kamu minta. Kalau ulangannya meleset, ada salah paham yang bisa diluruskan dalam satu menit, sering cukup dengan perumpamaan mesin yang perlu diminyaki. Kalau ulangannya tepat dan ia tetap menolak, ia paham. Ia hanya menimbang dengan cara yang berbeda, dan di situlah percakapan yang sebenarnya baru dimulai.') },
+          'Tandanya bisa diperiksa: minta ia mengulang dengan kata-katanya sendiri apa yang kamu minta. Kalau ulangannya meleset, ada salah paham yang bisa diluruskan dalam satu menit, sering cukup dengan perumpamaan mesin yang perlu diminyaki. Kalau ulangannya tepat dan ia tetap menolak, ia paham. Ia hanya menimbang dengan cara yang berbeda, dan di situlah percakapan yang sebenarnya baru dimulai.') +
+        p('Bedakan keduanya sebelum memilih langkah, sebab meluruskan istilah kepada orang yang sudah paham hanya membuatnya merasa diremehkan.') },
     ],
   },
   {
@@ -181,7 +183,8 @@ export const points: Point[] = [
     sections: [
       { id: 'bahan', title: 'Contoh yang akan kita bongkar', body:
         p('Sebuah jasa pengiriman punya aplikasi pelacakan paket. Bagian yang menghitung perkiraan tiba sudah tua, dan kamu ingin waktu dua pekan untuk menatanya. Presentasimu berisi enam halaman: arsitektur saat ini, masalah ketergantungan, contoh kode, arsitektur usulan, rencana kerja, dan terima kasih.',
-          'Rapatnya besok. Kita punya satu jam.') },
+          'Rapatnya besok. Kita punya satu jam.') +
+        p('Angka dan nama halamannya boleh kamu ganti dengan milikmu.') },
       { id: 'satu', title: 'Langkah 1: tulis pertanyaannya di kertas', body:
         p('Tulis tangan, besar-besar: ' + b('“Kalau ditunda setahun, apa yang terjadi, dan pada siapa?”') + ' Letakkan di samping layar. Setahun dipilih karena cukup panjang untuk memaksa kejujuran. Kalau yang ditanyakan hanya sebulan, hampir semua hal tampak aman.',
           'Lalu telusuri keenam halaman dan cari yang menjawabnya. Hasilnya di contoh kita: tidak ada. Halaman kedua menyebut “berpotensi menimbulkan masalah”, dan itu belum bisa disebut jawaban.') +

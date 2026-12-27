@@ -69,7 +69,8 @@ export const points: Point[] = [
           'Kamu menyebut nama fungsinya dengan lancar dan mulai mengira-ngira ketika ditanya isinya.',
           'Kamu belum menemukan satu pun hal yang mengejutkan. Aturan sungguhan hampir selalu punya satu.',
           'Ketika membayangkan ada yang bertanya “kenapa hari Minggu tidak dihitung?”, kamu berharap tidak ada yang bertanya.') +
-        p('Tanda ketiga paling mudah terlewat. Denda perpustakaan pasti berhadapan dengan hari libur, buku hilang, dan peminjam anak sekolah. Kalau semuanya terasa mulus, kemungkinan besar kamu belum bertemu mereka. Kodenya juga belum.') },
+        p('Tanda ketiga paling mudah terlewat. Denda perpustakaan pasti berhadapan dengan hari libur, buku hilang, dan peminjam anak sekolah. Kalau semuanya terasa mulus, kemungkinan besar kamu belum bertemu mereka. Kodenya juga belum.') +
+        p('Satu tanda saja sudah cukup sebagai alasan untuk membuka kodenya lagi. Kamu tidak sedang mencari kesalahan. Kamu hanya ingin tahu apa yang sebenarnya sudah kamu kirim.') },
       { id: 'sepuluh', title: 'Sepuluh menit setelah kembali ke meja', body:
         p('Kamu tidak perlu menulis ulang semuanya supaya merasa pantas. Yang dibutuhkan hanya kunjungan singkat ke kode yang tadi lewat.') +
         story('Mengisi jawaban yang kosong', 'Menitnya hanya perkiraan. Berhentilah lebih lama di tempat yang membuatmu ragu.',
@@ -111,7 +112,8 @@ export const points: Point[] = [
       { id: 'domain', title: 'Contoh dari meja apoteker dan bengkel', body:
         p('Mesin penghitung pil di apotek bekerja lebih cepat dan sering lebih teliti daripada tangan. Apotekernya tetap mencocokkan nama obat, dosis, dan nama pasien sebelum menyerahkan kantong. Ia tidak menghitung ulang setiap butir. Ia memeriksa hal yang kalau salah akan melukai orang.',
           'Kepala bengkel juga begitu. Montir muda mengganti kampas rem, kepala bengkel menandatangani lembar servis. Sebelum tanda tangan itu turun, ia menginjak pedalnya sendiri. Ia tidak membongkar ulang semuanya, dan ia juga tidak meneken lembar dari balik meja.',
-          'Kedua orang itu memberi petunjuk tentang kadar yang pas. Tanda tangan tidak menuntut kamu mengerjakan semuanya dua kali. Ia menuntut kamu tahu ' + b('titik mana yang wajib kamu injak sendiri') + '.') },
+          'Kedua orang itu memberi petunjuk tentang kadar yang pas. Tanda tangan tidak menuntut kamu mengerjakan semuanya dua kali. Ia menuntut kamu tahu ' + b('titik mana yang wajib kamu injak sendiri') + '.') +
+        p('Pada kode, titik itu biasanya pembanding, perhitungan uang, dan tindakan yang menghapus sesuatu. Baris yang hanya menyusun tampilan cukup dilihat hasilnya, seperti kepala bengkel melirik lampu sein yang memang sudah menyala dengan baik sejak tadi.') },
       { id: 'kode', title: 'Membawanya ke kotak perubahan kode', body:
         p('Sebelum menerima potongan yang lebih panjang dari beberapa baris, bayangkan ada garis kosong di bawahnya bertuliskan “disetujui oleh”. Bayangan itu mengubah cara membaca.') +
         vs('Dua cara menerima', 'Seperti menerima brosur', 'Seperti menandatangani',
@@ -146,7 +148,8 @@ export const points: Point[] = [
       { id: 'biaya', title: 'Yang dibayar oleh mitos ini', body:
         p('Biaya pertama adalah waktu temu. Kode berantakan yang salah biasanya dicurigai sejak awal. Kode rapi yang salah justru dilewati saat orang mencari sumber masalah, sebab “bagian itu kelihatannya baik-baik saja”.',
           'Biaya kedua adalah tinjauan yang berpindah fokus. Karena bentuknya sudah bagus, peninjau membahas hal sisa: urutan parameter, istilah, letak berkas. Diskusinya ramai, dan tidak ada yang bertanya apakah tarifnya sesuai papan.',
-          'Biaya ketiga menumpuk di belakang. Komentar yang keliru tetapi meyakinkan akan dibaca orang lain sebagai dokumentasi, lalu dipakai untuk membuat laporan atau fitur berikutnya.') },
+          'Biaya ketiga menumpuk di belakang. Komentar yang keliru tetapi meyakinkan akan dibaca orang lain sebagai dokumentasi, lalu dipakai untuk membuat laporan atau fitur berikutnya.') +
+        p('Semua biaya itu tidak terlihat pada hari kodenya diterima. Yang terlihat hanya tinjauan yang cepat selesai dan pengelola parkir yang puas dengan demo. Selisihnya baru muncul ketika uang di laci dihitung dan tidak cocok dengan jumlah mobil yang keluar.') },
       { id: 'ganti', title: 'Pisahkan dua pertanyaan', body:
         p('Ganti mitos ini dengan dua penilaian yang berdiri sendiri: seberapa mudah dibaca, dan seberapa cocok dengan yang diminta.') +
         quad('Rapi dan benar berada di sumbu berbeda', 'Kotak yang disorot paling lama tersembunyi, karena tidak ada yang merasa perlu membukanya.',
@@ -189,7 +192,8 @@ export const points: Point[] = [
           { at: 'Baris 2', title: '“Belanja di atas dua ratus ribu, gratis”', text: 'Di atas? Aturannya bilang mulai dua ratus ribu. Yang belanja tepat segitu tetap ditagih.', tag: 'salah', mood: 'down' },
           { at: 'Baris 3', title: '“Berat dikurangi satu, dibulatkan ke atas”', text: 'Untuk 2,3 kilo hasilnya 2. Cocok. Untuk setengah kilo? Minus setengah, dibulatkan ke atas.', tag: 'periksa' },
           { at: 'Baris 4', title: '“Sepuluh ribu ditambah tambahan”', text: 'Kalau tambahannya nol, sepuluh ribu. Masuk akal.', mood: 'up' }) +
-        p('Baris ketiga layak dikejar. Untuk 0,5 kilogram, ' + c('Math.ceil(-0.5)') + ' menghasilkan nol negatif di JavaScript, dan ongkosnya tetap Rp10.000. Aman, tetapi secara kebetulan. Kalau berat kosong terisi 0, hasilnya minus satu dan ongkosnya menjadi Rp6.000. Itu data yang seharusnya ditolak sejak awal.') },
+        p('Baris ketiga layak dikejar. Untuk 0,5 kilogram, ' + c('Math.ceil(-0.5)') + ' menghasilkan nol negatif di JavaScript, dan ongkosnya tetap Rp10.000. Aman, tetapi secara kebetulan. Kalau berat kosong terisi 0, hasilnya minus satu dan ongkosnya menjadi Rp6.000. Itu data yang seharusnya ditolak sejak awal.') +
+        p('Lihat bahwa tiga dari empat baris menghasilkan pertanyaan, padahal fungsinya cuma empat baris. Itu jumlah yang wajar untuk kode yang membawa aturan toko. Kalau kamu mendapat angka nol pada bacaan pertama, ulangi sekali lagi dengan lebih pelan.') },
       { id: 'putuskan', title: 'Dari tersendat menjadi keputusan', body:
         table(['Tersendat di', 'Kamu cari tahu', 'Keputusan'],
           ['Total sebelum atau sesudah diskon', 'Tanya pemilik toko', 'Tulis di nama parameter'],
@@ -242,7 +246,8 @@ export const points: Point[] = [
         p('Kalau kamu lancar menceritakannya, reaksi pertamamu tidak merugikan, apa pun bentuknya. Kalau kamu hanya ingat bahwa itu jalan, ada jarak antara yang kamu kirim dan yang kamu mengerti. Jarak seperti itu normal pada kode yang jarang disentuh. Pada bagian yang memegang uang atau data orang, jarak itu perlu ditutup.') },
       { id: 'empat', title: 'Bagian mana yang ingin tetap kamu rasakan?', body:
         p('Pertanyaan terakhir lebih lembut. Kadang yang mengganggu dari kode yang muncul sendiri adalah hilangnya kesenangan: momen ketika potongan-potongannya mulai cocok di kepala. Kalau kamu merasakan kehilangan itu, jangan ditertawakan. Rasa senang adalah alasan banyak orang bertahan di pekerjaan ini.',
-          'Sebaliknya, kalau kamu merasa bebas karena tidak lagi mengurusi bagian yang membosankan, catat ke mana kebebasan itu pergi. Kebebasan yang langsung diisi dengan pekerjaan lebih banyak biasanya habis tanpa terasa.') },
+          'Sebaliknya, kalau kamu merasa bebas karena tidak lagi mengurusi bagian yang membosankan, catat ke mana kebebasan itu pergi. Kebebasan yang langsung diisi dengan pekerjaan lebih banyak biasanya habis tanpa terasa.') +
+        p('Tulis satu kegiatan yang ingin tetap kamu rasakan, sekecil apa pun, dan ingat jawaban itu ketika membagi pekerjaan esok hari.') },
       { id: 'langkah', title: 'Satu langkah dari jawabanmu', body:
         p('Lihat jawaban nomor tiga, lalu pilih sesuai keadaanmu.') +
         table(['Yang kamu temukan', 'Langkah berikutnya'],

@@ -29,7 +29,8 @@ export const points: Point[] = [
           ['Perhitungan komisi penjual', 'Uang orang kurang', 'Tiga pertanyaan, plus orang kedua'],
           ['Penghapusan akun', 'Tidak bisa dikembalikan', 'Tiga pertanyaan, salinan cadangan, uji bertahap']) +
         p('Empat hal selalu menggeser kode ke bagian bawah tabel: ' + b('uang, hak orang, data pribadi, dan sesuatu yang sulit dibatalkan') + '. Satu saja sudah cukup.',
-          'Waspadai perpindahan diam-diam. Skrip foto liburan yang kemudian dipakai untuk merapikan berkas pelanggan sudah berganti baris. Purwarupa yang “sementara dipakai dulu” juga.') },
+          'Waspadai perpindahan diam-diam. Skrip foto liburan yang kemudian dipakai untuk merapikan berkas pelanggan sudah berganti baris. Purwarupa yang “sementara dipakai dulu” juga.') +
+        p('Tanyakan sesekali siapa yang sekarang memakainya.') },
       { id: 'data', title: 'Yang keluar dari layarmu', body:
         p('Tanggung jawab berlaku ke dua arah. Selama ini kita membahas kode yang masuk. Ada pula yang keluar: potongan yang kamu tempelkan ke percakapan supaya alat bisa membantu.',
           'Sebelum menempelkan data nasabah, isi berkas rahasia, atau log yang memuat alamat orang, pastikan aturan kantormu membolehkan alat itu menerima data tersebut. Kalau tidak tahu, anggap belum boleh. Hampir selalu ada jalan lain: buat data contoh dengan bentuk yang sama, atau jelaskan strukturnya saja.') +
@@ -80,7 +81,8 @@ export const points: Point[] = [
         quote(b('Belum tahu:') + ' “Aku yang pegang perubahan itu. Penyebabnya belum kutahu. Sebelum jam dua kukabari apa yang kutemukan.”',
           b('Ternyata salah kami:') + ' “Itu salah kami, dan sedang kami betulkan. Ada [jumlah] rumah yang terkena. Tagihan yang benar keluar besok pagi.”',
           b('Ternyata sesuai aturan:') + ' “Hitungannya sesuai tarif baru yang berlaku tanggal [tanggal]. Boleh kubantu buatkan penjelasan untuk warga?”') +
-        p('Kalimat ketiga diakhiri tawaran. Walaupun kodenya benar, orang keuangan masih harus menghadapi seratus rumah yang bertanya.') },
+        p('Kalimat ketiga diakhiri tawaran. Walaupun kodenya benar, orang keuangan masih harus menghadapi seratus rumah yang bertanya.') +
+        p('Isi tanda kurungnya hanya dengan angka yang sudah kamu periksa. Angka tergesa akan dikutip sepanjang hari.') },
       { id: 'siap', title: 'Supaya telepon berikutnya lebih ringan', body:
         p('Percakapan ini mudah atau sulit sudah ditentukan beberapa hari sebelumnya. Kalau saat menerima kode kamu menulis catatan pendek, kamu punya bahan.') +
         table(['Tulis saat mengubah', 'Menolong saat ditanya'],
@@ -131,7 +133,8 @@ export const points: Point[] = [
           'Tulis alasannya di pesan perubahan, selagi masih segar.',
           'Sesekali minta rekan bertanya “bagaimana kalau…” tentang kode itu selama lima menit.',
           'Kalau tidak sanggup menjelaskan, perkecil potongannya. Meminta sepuluh baris yang kamu pahami lebih cepat daripada menelusuri tiga ratus baris yang asing.') +
-        p('Butir terakhir adalah pengungkit terbesar. Ukuran permintaanmu menentukan ukuran pengertian yang harus kamu kejar.') },
+        p('Butir terakhir adalah pengungkit terbesar. Ukuran permintaanmu menentukan ukuran pengertian yang harus kamu kejar.') +
+        p('Pilih satu kebiasaan dulu, lalu pertahankan selama beberapa perubahan sebelum menambah yang lain.') },
       { id: 'retak', title: 'Di mana kalimat ini tidak mutlak', body:
         p('Tidak ada satu orang pun yang mengerti seluruh sistem besar, bahkan sebelum ada asisten AI. Pengertian dibagi: kamu memegang tagihan, rekanmu memegang jadwal. Itu wajar selama tidak ada ruangan yang kosong, dan orang tahu siapa memegang apa.',
           'Untuk skrip yang hidup satu sore, mengerti hasilnya sudah cukup. Kamu melihat nama berkasnya berubah dengan benar, lalu menghapus skripnya.',
@@ -178,7 +181,8 @@ export const points: Point[] = [
           'Skrip pribadi dijalankan pada data pelanggan, sebab “kan sudah terbukti jalan”.',
           'Laporan internal mulai dikirim ke mitra dan dipakai untuk menagih.') +
         p('Pada setiap perpindahan itu, periksa ulang dengan tingkat yang baru. Kodenya sama. Orang yang terkena akibatnya sudah berbeda.',
-          'Ada satu hal yang tidak punya tingkat ringan: menjalankan perintah yang tidak kamu pahami pada komputer kerja. Skrip untuk foto pun bisa menghapus folder yang salah. Setidaknya ketahui folder mana yang disentuhnya dan apakah ada perintah hapus di dalamnya.') },
+          'Ada satu hal yang tidak punya tingkat ringan: menjalankan perintah yang tidak kamu pahami pada komputer kerja. Skrip untuk foto pun bisa menghapus folder yang salah. Setidaknya ketahui folder mana yang disentuhnya dan apakah ada perintah hapus di dalamnya.') +
+        p('Untuk skrip poster, lima menit membaca bagian yang membuka dan menulis berkas sudah memadai. Itu pun hanya perlu dilakukan sekali, selama skripnya tidak berubah.') },
       { id: 'benar', title: 'Kapan pemeriksaan seragam masuk akal', body:
         p('Di beberapa bidang, hampir semua kodenya memang berada di tingkat penuh: alat kesehatan, sistem kendali, inti perbankan. Di sana aturan seragam mencerminkan kenyataan, dan sering kali diwajibkan. Ikuti.',
           'Untuk tim yang baru mulai memakai asisten AI, masa pemeriksaan ketat selama beberapa pekan juga berguna. Kalian belajar di mana alat itu biasanya meleset pada proyek kalian. Setelah polanya kelihatan, longgarkan dengan sengaja.',
@@ -205,7 +209,8 @@ export const points: Point[] = [
       { id: 'satu', title: 'Pertanyaan pertama: baris', body:
         p('Kamu mulai menjelaskan. “Fungsinya menerima harga dan berapa jam lagi busnya berangkat. Kalau masih lebih dari sehari, kembali 90 persen. Sisanya 50 persen.”',
           'Berhenti di kata “sisanya”. Sisanya itu apa saja? Dua puluh jam sebelum berangkat, tentu. Tiga jam setelah berangkat juga termasuk sisa, karena angkanya minus tiga dan tidak lebih dari 24. Penumpang yang ketinggalan bus kemarin akan menerima setengah uangnya.',
-          'Satu cabang hilang, dan ia ketahuan hanya karena kamu menyelesaikan kalimat. Catat, lalu lanjut.') },
+          'Satu cabang hilang, dan ia ketahuan hanya karena kamu menyelesaikan kalimat. Catat, lalu lanjut.') +
+        p('Penjelasan yang selesai adalah alatnya di sini.') },
       { id: 'dua', title: 'Pertanyaan kedua: batas', body:
         p('Ada dua garis: 24 jam dan saat berangkat. Ditambah satu garis yang datang dari uang, yaitu pembulatan.') +
         table(['Dicoba', 'Menurut aturan', 'Menurut kode'],
@@ -263,7 +268,8 @@ export const points: Point[] = [
         ul(b('Lebih dari sebulan yang lalu.') + ' Kamu menyimpan sesuatu di kepala yang sudah lama tidak ada di harimu. Jadwalkan sekali sebelum menilai apakah kamu masih menyukainya.',
           b('Digeser oleh hal mendesak.') + ' Biasa terjadi. Bagian yang disukai jarang punya tenggat, jadi ia selalu kalah kalau tidak diberi tempat tetap.',
           b('Karena takut kehilangan kendali.') + ' Jawaban ini berharga. Mungkin yang perlu dibangun adalah cara memeriksa, supaya kamu bisa melepas pengerjaannya dengan tenang.',
-          b('Tidak ada yang kurindukan.') + ' Boleh jadi kamu memilih sesuatu yang terdengar terhormat. Coba pilih ulang tanpa memikirkan pendapat orang.') },
+          b('Tidak ada yang kurindukan.') + ' Boleh jadi kamu memilih sesuatu yang terdengar terhormat. Coba pilih ulang tanpa memikirkan pendapat orang.') +
+        p('Jawaban nomor dua paling mudah diubah mulai besok. Lihat kalendermu dan cari satu jam yang selama ini hilang tanpa pernah benar-benar kamu putuskan.') },
       { id: 'jujur', title: 'Suka dan perlu bisa berbeda', body:
         p('Ada bagian yang kamu sukai, dan ada bagian yang memang sebaiknya tetap dipegang manusia. Kadang keduanya bertemu, kadang tidak.') +
         dots('Contoh menimbang satu orang', 'Titik mewakili rasa suka. Keterangannya menunjukkan apakah bagian itu perlu dijaga. Buat versimu sendiri.',
