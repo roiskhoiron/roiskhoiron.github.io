@@ -37,6 +37,9 @@ export const points: Point[] = [
           b('Buka fungsinya.') + ' Coba satu pesanan yang tidak biasa, misalnya 25 kotak dengan 3 menu berbeda. Kegiatan ini memberi pikiranmu bahan yang nyata.',
           b('Tanyakan kepada penulisnya.') + ' Satu pertanyaan tentang kasusnya. Kamu tidak perlu menceritakan seluruh perjalanan di bus.') +
         p('Urutan ini tidak menuntutmu berhenti merasa tersinggung. Rasa itu boleh ikut duduk di sebelahmu sementara kamu membuka berkas. Biasanya ia mengecil sendiri begitu masalahnya punya bentuk.') },
+      { id: 'catat', title: 'Kalau kamu masih di dalam bus', body:
+        p('Kadang laptopnya di tas dan perjalanannya masih empat puluh menit. Kamu belum bisa membuka fungsinya, dan pikiran terus bekerja. Beri ia tugas lain: tulis di catatan HP semua kasus pesanan yang mungkin terlewat. Pesanan untuk besok pagi, pesanan yang diubah setelah dibayar, pelanggan dengan pantangan makanan.',
+          'Daftar itu memakai tenaga yang sama dengan mengarang cerita, dan hasilnya bisa dipakai begitu kamu duduk.') },
       { id: 'batas', title: 'Kalau dugaanmu ternyata benar', body:
         p('Kadang memang ada sesuatu di balik kalimat pendek. Rekanmu bisa saja kecewa, atau tim bisa saja sedang membicarakan kualitas pekerjaanmu. Memisahkan tulisan dari dugaan tidak menghapus kemungkinan itu. Ia hanya menaruhnya di antrean yang benar: dugaan perlu ditanyakan sebelum dijadikan dasar bertindak.',
           'Kalau kecurigaan yang sama muncul lagi dan lagi, bertanyalah langsung dengan ukuran yang wajar. “Belakangan komentarmu pendek-pendek. Ada yang mengganggu dari caraku mengerjakan ini?” Jawabannya mungkin tidak enak, tetapi setidaknya bisa ditindaklanjuti.',
@@ -81,6 +84,10 @@ export const points: Point[] = [
           b('Datangi selagi suasananya biasa.') + ' “Tadi kamu tanya aku kosong atau tidak. Sekarang bisa sebentar? Aku mau tanya soal komentar di laporan absensi.”',
           b('Tunjukkan layarnya.') + ' Duduk menghadap benda yang sama lebih mudah daripada saling berhadapan.') +
         p('Sapaan rekanmu tadi sebenarnya memudahkan langkah ketiga. Percakapan sudah terbuka, dan kamu tinggal melanjutkannya dengan topik yang lebih penting daripada galon.') },
+      { id: 'lanjut', title: 'Bagaimana percakapannya bisa berjalan', body:
+        p('Sering kali jawabannya jauh lebih biasa daripada yang kamu siapkan. Rekanmu melihat layar dan berkata, “Oh, ini. Siswa yang pindah kelas terhitung absen dua kali, di kelas lama dan kelas baru. Kemarin aku mau jelaskan, tapi keburu dijemput.”',
+          'Dalam satu kalimat kamu mendapat kasus yang gagal, alasan komentarnya pendek, dan sebab ia bertanya apakah kamu kosong. Tiga hal yang seharian tidak bisa dijawab oleh pikiranmu sendiri.',
+          'Bisa juga jawabannya kurang enak: “Aku agak capek, soalnya kasus ini pernah lolos juga.” Terima bagian yang bisa dikerjakan dulu. Tanyakan kejadian sebelumnya, perbaiki kasusnya, lalu tambahkan ke daftar pemeriksaan supaya tidak terulang. Kabar yang jujur seperti ini tetap lebih ringan daripada menebaknya di setiap pertemuan.') },
       { id: 'jujur', title: 'Haruskah kamu mengaku sempat kesal?', body:
         p('Tidak wajib. Pertanyaan tentang kode sudah cukup menyelesaikan urusan kodenya. Namun kalau hubungan kalian cukup dekat, satu kalimat ringan bisa membantu: “Komentarnya pendek banget, aku sempat mikir macam-macam.” Kebanyakan orang tidak sadar tulisannya terbaca sekeras itu, dan mereka hanya bisa menyesuaikan kalau diberi tahu.',
           'Hindari versi yang meminta pertanggungjawaban, seperti “kamu bikin pagiku rusak.” Komentar itu miliknya, sedangkan perjalanan dari komentar menuju pagi yang rusak sebagian besar terjadi di pihakmu.') },
@@ -117,6 +124,8 @@ export const points: Point[] = [
         quote('Yang kamu bawa seharian: “Kerjaanmu berantakan, sampai harus dicek ulang.”', 'Yang ada di layar: “Tolong dicek lagi ya, tanggalnya.”') +
         p('Sering kali versi aslinya jauh lebih kecil. Kadang malah ada kata yang selama ini tidak kamu lihat, seperti “tanggalnya” pada contoh di atas. Satu kata itu menjawab hal yang kamu pikirkan sejak pagi.',
           'Setelah menyalin, naiklah lagi dengan sadar. Dari kalimat itu, tafsir apa saja yang mungkin? Usahakan ada dua. Dengan dua tafsir, kamu tahu bahwa kamu sedang memilih, dan pilihan bisa diperiksa dengan bertanya.') },
+      { id: 'dua-tafsir', title: 'Bertanya dari lapisan yang tepat', body:
+        p('Pertanyaan yang baik menyebut kata aslinya, sehingga kalian berdua mulai dari dasar yang sama. “Kamu menulis ‘dicek lagi’. Ada tanggal tertentu yang salah, atau semuanya perlu diulang?” Bandingkan dengan “Kamu tidak percaya sama hasilku?” yang meminta rekanmu menjawab dari puncak tumpukan, tempat ia sendiri belum pernah berdiri.') },
       { id: 'lain', title: 'Contoh dari luar kode', body:
         p('Seorang pasien membaca hasil pemeriksaan: “Perlu kontrol ulang dua minggu lagi.” Yang terdengar olehnya: “ada yang gawat.” Bisa jadi itu jadwal biasa untuk semua pasien dengan obat yang sama. Bertanya kepada perawat butuh satu menit, sedangkan menunggu dengan dugaan butuh dua minggu.',
           'Di arah sebaliknya, kesenjangan ini bisa membuat orang terlalu tenang. “Sebaiknya jangan terlambat kontrol” terdengar seperti anjuran sopan, padahal dokternya bermaksud tegas. Jadi jarak antara tertulis dan terdengar bekerja dua arah: pesan bisa membesar dan bisa mengecil.') },
@@ -165,6 +174,10 @@ export const points: Point[] = [
           ['“Pasti ia kesal”', '“Ada yang mengganggu di bagian ini?”'],
           ['“Pasti soal tampilan”', '“Ini soal tampilan atau aturannya?”'],
           ['“Pasti ia lupa konteksnya”', '“Aku belum menulis alasannya. Mau kujelaskan?”']) },
+      { id: 'latih', title: 'Cara melatih tebakan supaya jujur', body:
+        p('Kalau kamu penasaran seberapa jitu tebakanmu, coba catat. Setiap kali yakin tahu maksud seseorang, tulis dugaanmu dalam satu kalimat sebelum bertanya. Setelah dijawab, beri tanda: tepat, sebagian, atau meleset. Sepuluh catatan sudah cukup untuk melihat gambarannya.',
+          'Perhatikan terutama dugaan yang berisi penilaian terhadap dirimu. Bisa jadi kamu jitu menebak urusan teknis dan sering meleset saat menebak perasaan orang. Dengan mengetahui itu, kamu bisa tetap cepat di wilayah pertama dan lebih banyak bertanya di wilayah kedua.',
+          'Catatan ini milikmu sendiri. Jangan dipakai untuk membuktikan bahwa kamu benar di tengah perdebatan.') },
       { id: 'benar', title: 'Kapan tebakanmu layak dipercaya', body:
         p('Ada tebakan yang memang kuat. Kalau kalian sudah lama bekerja berdampingan, dan tebakanmu berkali-kali dicocokkan dengan jawabannya, kamu mungkin betul-betul paham bahwa “kok begini?” darinya berarti “tolong tambahkan komentar di kode”. Kuncinya ada pada kata dicocokkan. Keahlian membaca orang tumbuh dari tebakan yang pernah diperiksa.',
           'Tebakan juga cukup untuk hal yang murah. Kalau kamu menduga ia ingin variabelnya diberi nama lebih jelas, ganti saja. Salah pun tidak ada yang rugi.',
@@ -200,6 +213,10 @@ export const points: Point[] = [
         chat('Balasan dari potongan yang tersisa', 'Setiap kalimat menjawab satu potongan yang benar-benar ada di layar.',
           { who: 'Kamu', text: 'Betul, dua orang bisa memilih kursi yang sama kalau menekan bersamaan. Kuperbaiki siang ini.', me: true },
           { who: 'Kamu', text: 'Pembahasan sebelumnya belum ketemu. Ada tautannya? Mau kucocokkan aturannya.', me: true }) },
+      { id: 'mengapa', title: 'Mengapa harus dicoret satu per satu', body:
+        p('Kamu mungkin tergoda membaca kedua baris itu lalu berkata “ya sudah, aku berlebihan”. Kesimpulan borongan seperti itu cepat hilang, dan sering ikut membuang masalah yang nyata. Kursi yang bisa dipilih dua kali akan ikut dianggap bagian dari rasa kesal.',
+          'Mencoret per potongan memaksamu mengambil keputusan kecil berulang kali. Potongan ini ada dasarnya, yang itu tidak. Setiap keputusan punya alasan yang bisa ditunjuk di layar, jadi hasilnya lebih sulit digoyahkan saat rasa kesalnya datang lagi satu jam kemudian.',
+          'Ada manfaat tambahan yang baru terlihat setelah beberapa kali. Potongan yang tercoret cenderung mirip dari satu kertas ke kertas berikutnya. Kalau “ia capek mengurusiku” selalu muncul, siapa pun penulis komentarnya, kamu tahu kalimat itu berasal darimu. Lain kali kamu bisa mencoretnya bahkan sebelum menuliskannya.') },
       { id: 'sulit', title: 'Bagian yang sering membuat ragu', body:
         ul(b('“Tapi nadanya jelas!”') + ' Tulis nada sebagai baris tersendiri, dan sebutkan kata yang membawanya. Kalau katanya ada, simpan. Kalau tidak ada, coret.',
           b('“Ia pernah bilang begitu, dulu.”') + ' Itu komentar yang lain. Buat kertas baru untuk komentar itu kalau memang masih mengganggu.',
@@ -251,6 +268,9 @@ export const points: Point[] = [
           ['Kebetulan tahu', 'Bertanya'], ['Cepat', 'Lama'],
           [['Beruntung', 'Jangan mengandalkannya.'], ['Kebiasaan baik', 'Satu pertanyaan, selesai hari itu.'], ['Paling mahal', 'Lama membawa cerita yang salah.'], ['Terlambat berani', 'Jalannya benar, waktunya bisa maju.']], 1) +
         p('Kalau tandamu ada di kiri bawah, kamu tidak sendirian. Banyak cerita semacam ini terbongkar karena obrolan santai berbulan-bulan kemudian. Yang bisa diubah hanyalah kejadian berikutnya.') },
+      { id: 'sisi-lain', title: 'Mungkin kamu pernah berada di cerita orang lain', body:
+        p('Balik kejadiannya sebentar. Pernahkah seseorang mengaku sempat mengira kamu marah, padahal kamu hanya sedang mengantuk? Apa yang kamu lakukan sampai terbaca begitu? Pesan tanpa salam, wajah serius di depan layar, atau lupa membalas selama dua hari?',
+          'Ingatan ini membantu dari dua sisi. Kamu punya bukti langsung bahwa sikap yang terlihat dingin bisa tidak berarti apa-apa. Kamu juga jadi tahu kebiasaan mana yang bisa kamu beri keterangan kecil, misalnya “maaf pendek, lagi di jalan”.') },
       { id: 'sebaliknya', title: 'Kalau dugaanmu waktu itu benar', body:
         p('Kembali ke kejadian yang ternyata betul: orangnya memang kesal. Tanyakan dua hal. Apa bukti yang kamu punya saat itu, dan apakah kejadiannya membaik setelah dibicarakan?',
           'Banyak orang menemukan bahwa bukti pada dugaan yang benar terlihat berbeda. Ada ucapan yang jelas, ada perubahan yang terjadi berulang, ada kejadian yang memang patut membuat kesal. Bandingkan dengan pemicu pada dugaan yang salah. Selisih antara keduanya adalah kepekaan yang ingin kamu latih.',

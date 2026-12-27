@@ -36,6 +36,10 @@ export const points: Point[] = [
           b('Periksa.') + ' Bisa jadi kamu menemukan bahwa stok berkurang sebelum servis benar-benar dikerjakan, dan pembatalan tidak mengembalikannya.',
           b('Baru sampaikan soal cara menulisnya.') + ' “Ketemu, soal pembatalan. Lain kali tolong sebut kasusnya, ya, supaya aku lebih cepat menangkap.”') +
         p('Urutan ini penting. Permintaan supaya komentar lebih jelas terdengar jauh lebih meyakinkan setelah kamu menunjukkan bahwa masukannya sudah dipakai.') },
+      { id: 'cegah', title: 'Melonggarkan lemnya sejak awal', body:
+        p('Sebagian jarak bisa dibangun sebelum kritiknya datang. Untuk keputusan besar, tanyakan pendapat satu orang saat masih berupa rencana. Keputusan itu menjadi milik berdua, dan koreksi terhadapnya terasa seperti melanjutkan obrolan.',
+          'Untuk bagian yang kamu ragukan, tulis keraguannya sendiri di deskripsi: “Aku belum yakin soal stok saat servis dibatalkan.” Komentar rekanmu kini menjawab undanganmu. Isinya mungkin sama persis, tetapi ia datang lewat pintu yang kamu buka sendiri.',
+          'Untuk pekerjaan yang panjang, tunjukkan potongannya lebih sering. Kritik atas pekerjaan sehari lebih mudah dilepas daripada kritik atas pekerjaan enam hari.') },
       { id: 'harga', title: 'Kedekatan itu juga ada gunanya', body:
         p('Jangan terburu-buru ingin menjadi orang yang tidak peduli. Kedekatan dengan hasil kerja membuatmu mengecek ulang sebelum mengirim, memikirkan nama yang jujur, dan merasa terganggu oleh kasus yang belum tertangani. Orang yang tidak merasakan apa pun terhadap kodenya jarang menghasilkan kode yang enak dirawat orang lain.',
           'Yang kamu cari adalah sambungan yang bisa dilepas saat diperlukan. Seperti sarung tangan mekanik: dipakai rapat saat bekerja, dilepas saat memeriksa apakah tangannya terluka.',
@@ -78,6 +82,9 @@ export const points: Point[] = [
           { who: 'Teman', text: 'Aku pernah begitu gara-gara judul laporan. Sampai mau ganti jurusan.' },
           { who: 'Kamu', text: 'Judul doang?', me: true },
           { who: 'Teman', text: 'Judul doang. Punyamu juga tombol doang, kan?' }) },
+      { id: 'pendengar', title: 'Kalau kamu yang mendengarkan', body:
+        p('Suatu hari temanmu yang datang dengan tombolnya. Hindari dua jawaban yang tampak menolong: “ah, cuma tombol” yang membuatnya merasa konyol, dan “tim itu memang jahat” yang membuat lukanya makin besar.',
+          'Lebih baik tanyakan kalimat aslinya: “Persisnya mereka bilang apa?” Pertanyaan itu membuatnya mencari kembali kata yang diucapkan, dan sering kali ia sendiri yang lebih dulu tertawa. Setelah itu tanyakan apa yang disukai orang dari rancangannya. Kemungkinan besar ia belum sempat mengingatnya.') },
       { id: 'besok', title: 'Besok paginya', body:
         p('Buka lagi tombolnya sebelum membuka yang lain. Ukur kontrasnya, coba dua warna yang lebih terang, lalu kirim keduanya: “Kemarin ada masukan tombolnya terlalu gelap. Mana yang lebih jelas menurutmu?” Dengan begitu kritik semalam sudah berubah menjadi pilihan antara dua gambar.',
           'Mungkin juga setelah diukur warnanya ternyata sudah baik, dan yang gelap adalah proyektor ruang rapat. Sampaikan temuan itu dengan data yang kamu punya. Kritik boleh ditolak, asalkan ia diperiksa sebagai kritik tentang tombol.',
@@ -112,6 +119,8 @@ export const points: Point[] = [
           ['“Terlalu rumit”', 'Aku menyiapkan tiga jenis layanan. Yang ada sekarang baru satu.']) +
         p('Kolom kanan membuka jalan. Setiap kalimatnya menyebut bahan yang kurang atau berubah, dan dari sana langkah berikutnya hampir selalu jelas. Kolom kiri hanya menyisakan rasa.',
           'Kebiasaan ini paling mudah kalau alasanmu tertulis sejak awal. Satu baris di deskripsi perubahan, “berat nol kuanggap tidak mungkin karena timbangannya otomatis”, membuat rekanmu mengkritik asumsi itu secara langsung.') },
+      { id: 'puji', title: 'Berlaku juga untuk pujian', body:
+        p('Pemisahan yang sama berguna saat hasilnya bagus. “Kamu jenius” menyenangkan, tetapi tidak memberi tahu apa yang perlu diulang. “Membulatkan berat di satu tempat saja membuat kodenya gampang dicek” menunjuk keputusan yang bisa dipakai lagi. Orang yang terbiasa mendengar pujian tentang keputusannya juga lebih siap mendengar kritik dengan bentuk serupa.') },
       { id: 'lain', title: 'Contoh di luar layar', body:
         p('Bayangkan panitia lomba tujuh belasan memindahkan lomba ke pukul satu siang karena pagi ada kerja bakti. Pesertanya sedikit, sebab terlalu panas. Evaluasi yang sehat berbunyi: “Jam satu ternyata terlalu panas. Tahun depan kerja baktinya yang digeser.” Tidak ada yang perlu membahas apakah ketuanya becus.',
           'Panitia yang membahas becus atau tidaknya sang ketua akan kesulitan mencari ketua tahun berikutnya, dan soal jam satu mungkin malah lupa dicatat.') },
@@ -159,6 +168,9 @@ export const points: Point[] = [
       { id: 'hadapi', title: 'Kalau kalimat itu ditujukan kepadamu', body:
         p('Berdebat tentang apakah kamu baper atau tidak hampir pasti buntu. Kembalikan ke pekerjaan: “Mungkin iya. Aku tetap butuh tahu kasus yang gagalnya supaya bisa kuperbaiki. Yang mana?” Kamu tidak membantah, dan percakapannya kembali ke meja restoran.',
           'Kalau kamu yang mendengar kalimat itu diarahkan ke orang lain, kamu bisa menolong dengan cara serupa. Tanyakan kasusnya. Pertanyaan teknis dari pihak ketiga sering mengubah arah obrolan tanpa mempermalukan siapa pun.') },
+      { id: 'latihan', title: 'Mengurus rasa tanpa menyembunyikannya', body:
+        p('Kalau pura-pura tidak merasa itu melelahkan, apa gantinya? Cobalah memberi rasa itu tempat dan batas waktu. “Aku kesal, dan aku akan membalas setelah makan siang.” Rasa itu diakui, sementara jarimu tidak bergerak dulu.',
+          'Kepada orang yang dekat, kamu bahkan bisa mengatakannya terus terang: “Komentar yang tadi agak menusuk, tapi isinya benar. Makasih.” Kalimat seperti itu menunjukkan bahwa tersengat dan bekerja dengan baik bisa terjadi pada orang yang sama, di hari yang sama. Anggota baru yang mendengarnya belajar lebih banyak daripada dari seratus nasihat agar bermental baja.') },
       { id: 'benar', title: 'Kapan ada benarnya', body:
         p('Kadang rasa tersinggung memang mengambil alih pekerjaan. Setiap koreksi berubah menjadi perdebatan, rekan mulai menghindari menyentuh kodemu, dan komentar yang jelas serta sopan pun dibaca sebagai serangan. Kalau beberapa orang yang kamu percaya mengatakan hal yang sama, dengarkan.',
           'Pesan yang mereka maksud bisa diucapkan dengan lebih berguna: “Kami jadi ragu memberi masukan karena balasanmu biasanya panjang dan membantah.” Itu menyebut perilaku yang bisa diubah. Kata “baper” hanya menyebut perasaan, dan menyuruh perasaan pergi jarang berhasil.') },
@@ -194,6 +206,8 @@ export const points: Point[] = [
           'Yang kulihat perlu dibaca hanya berkas penyimpanan giliran. Butuh sekitar sepuluh menit.') +
         p('Balasannya datang siang itu: “Yang bertugas malam 12 Mei pulang tanggal 13. Kalau ada kejadian pukul dua pagi, warga akan mencari di tanggal berapa? Simpan jam mulai dan selesainya saja.” Kamu mengganti dua berkas. Sedikit kecewa, lalu lanjut.',
           'Bayangkan balasan yang sama datang di hari keenam, setelah pengingat, penukaran, dan laporan bulanan bertumpu pada satu tanggal. Isinya tetap benar. Hatimu yang tidak siap.') },
+      { id: 'terima', title: 'Saat jawabannya mengubah rencana', body:
+        p('Masukan pada draf tetap bisa mengecewakan. Bedanya, kamu masih punya empat hari untuk menyesuaikan. Catat keputusan barunya di deskripsi: “Giliran disimpan sebagai jam mulai dan selesai, karena ronda melewati tengah malam.” Pemeriksa di hari keenam tidak akan menanyakan hal yang sama, dan kamu punya jejak alasannya beberapa bulan lagi.') },
       { id: 'tulis', title: 'Pertanyaan yang memancing jawaban berguna', body:
         table(['Terlalu lebar', 'Lebih terarah'],
           ['“Ada masukan?”', '“Aman tidak kalau giliran disimpan sebagai tanggal?”'],
@@ -247,6 +261,10 @@ export const points: Point[] = [
         iceberg('Di balik “santai saja”', 'Ketenangan pada satu bagian biasanya punya sejarah. Sejarah itu bisa ditiru untuk bagian lain.', 'Menerima koreksi tanpa berkedip',
           'Pernah salah dan selamat', 'Tahu cara memperbaikinya', 'Tidak menggantungkan harga diri di sana', 'Sudah biasa membicarakannya') +
         p('Bisa juga angka rendah berarti kamu tidak peduli. Kalau semua kritik soal tampilan lewat begitu saja, periksa apakah pengguna juga santai. Kebal dan abai terlihat mirip dari dalam. Cara membedakannya: apakah kamu tetap memperbaiki setelah dikritik?') },
+      { id: 'pembawa', title: 'Siapa yang mengatakannya juga berpengaruh', body:
+        p('Ambil lagi komentar dengan angka tertinggimu, lalu bayangkan diucapkan oleh tiga orang: teman dekat, atasan, dan rekan yang baru bergabung. Apakah angkanya sama?',
+          'Kalau melonjak pada atasan, yang kamu jaga mungkin penilaian terhadap masa depanmu di sana. Kalau melonjak pada rekan baru, yang tersentuh mungkin kedudukanmu sebagai orang yang lebih tahu. Kalau angkanya rata, bagian itu memang peka dengan sendirinya.',
+          'Temuan ini berguna saat memilih kepada siapa kamu meminta masukan lebih dulu. Mulailah dari orang yang membuat angkanya paling rendah. Begitu kekurangan yang sama sudah pernah kamu dengar dari teman, mendengarnya lagi dari atasan tidak akan terlalu mengejutkan.') },
       { id: 'hubungkan', title: 'Pindahkan ketenangan dari satu ke yang lain', body:
         p('Pilih satu unsur dari bagian yang kebal dan pinjamkan ke bagian yang peka. Misalnya, kamu tenang soal hitungan karena selalu ada contoh angka yang bisa dicek. Coba minta hal serupa untuk tulisanmu: “Kalimat mana yang membuatmu harus membaca dua kali?” Kritiknya menjadi sesuatu yang bisa ditunjuk.',
           'Atau kamu tenang karena sering dikoreksi. Maka cari koreksi kecil dan lebih sering untuk bagian yang peka. Satu paragraf hari ini lebih ringan daripada seluruh dokumen di akhir proyek.') },

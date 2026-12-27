@@ -12,7 +12,8 @@ export const points: Point[] = [
       { id: 'koperasi', title: 'Keputusan mudah, pelaksanaan samar', body:
         p('Bayangkan aplikasi koperasi simpan pinjam. Sejak versi baru naik siang tadi, anggota tidak bisa melihat saldo. Belum ada yang tahu kenapa. Versi kemarin sehat, dan seseorang mengusulkan untuk kembali ke sana.',
           'Keberatan pertama biasanya berbunyi, “tapi penyebabnya belum ketemu”. Justru keadaan itulah alasan terkuat untuk mundur. Kalau sebabnya sudah diketahui, kamu punya pilihan memperbaikinya. Selama belum diketahui, satu-satunya keadaan yang kamu tahu sehat adalah versi kemarin.',
-          'Mengembalikan versi, atau rollback, berarti menjalankan lagi paket yang sebelumnya sudah terbukti bekerja. Kamu tidak menulis kode baru. Karena itu kamu juga tidak perlu memahami apa yang salah pada kode yang baru.') },
+          'Mengembalikan versi, atau rollback, berarti menjalankan lagi paket yang sebelumnya sudah terbukti bekerja. Kamu tidak menulis kode baru. Karena itu kamu juga tidak perlu memahami apa yang salah pada kode yang baru.',
+          'Petugas koperasi yang berhadapan dengan anggota tentu lebih suka kabar ini daripada kabar tentang kemajuan pencarian. Ia bisa mulai berkata, “sebentar lagi seperti kemarin”, dan kalimat itu punya arti yang jelas.') },
       { id: 'data', title: 'Satu pertanyaan sebelum bergerak', body:
         p('Ada satu hal yang bisa mengubah rollback menjadi gangguan kedua: data. Kode bisa kembali ke kemarin dalam hitungan menit. Data tidak ikut kembali. Versi lama akan membaca data yang sudah disentuh versi baru, dan ia belum tentu mengerti.') +
         table(['Yang dilakukan versi baru', 'Nasib versi lama'],
@@ -29,6 +30,7 @@ export const points: Point[] = [
           'Pengaturan apa yang ikut berubah pada rilis itu dan harus ikut dikembalikan.',
           'Berapa lama prosesnya, supaya orang lapangan bisa diberi jam yang masuk akal.') +
         p('Kalau semua itu tersimpan di kepala satu orang, tombolmu sebenarnya adalah orang tersebut. Tombolnya bisa sakit, cuti, atau sedang di atas motor.',
+          'Satu hal lagi yang perlu diputuskan adalah siapa yang boleh berkata “ya, mundur”. Kalau jawabannya harus menunggu persetujuan dari orang yang sedang di pesawat, perintah tercepat pun tidak menolong. Sepakati wewenangnya sebelum ada gangguan.',
           'Sebelum menjalankan perintahnya, simpan dulu bukti dari versi yang rusak: catatan galat, nomor versi, dan beberapa contoh kejadian. Beberapa sistem membuang catatan lama ketika paketnya diganti, dan kamu akan memerlukannya nanti untuk mencari sebab.') },
       { id: 'bukti', title: 'Berjalan belum berarti pulih', body:
         p('Perintah selesai, layar menulis “sukses”. Yang terbukti baru satu hal: paket lama menyala. Anggota koperasi belum tentu sudah melihat saldonya. Mungkin simpanan sementara di server masih berisi data dari versi baru. Mungkin baru separuh server yang berganti.') +
@@ -57,17 +59,20 @@ export const points: Point[] = [
           { who: 'Satpam', text: 'Ada satu. Saya bukakan pakai kunci cadangan?' },
           { who: 'Kamu', text: 'Jangan dulu. Biarkan dia pakai kode seperti biasa.', me: true },
           { who: 'Satpam', text: 'Sebentar... Nah, kebuka, Mas.' })+
-        p('Baru sekarang kamu tahu sesuatu yang tidak diketahui layar hijau tadi: kode milik orang sungguhan, di loker sungguhan, membuka pintu sungguhan.') },
+        p('Baru sekarang kamu tahu sesuatu yang tidak diketahui layar hijau tadi: kode milik orang sungguhan, di loker sungguhan, membuka pintu sungguhan.',
+          'Perhatikan juga godaan di baris kedua. Satpam itu ingin menolong, dan kunci cadangan ada di tangannya. Kalau kamu tidak melarangnya, percakapan akan tetap berakhir dengan pintu terbuka, dan kamu tidak belajar apa-apa tentang sistemnya.') },
       { id: 'terjadi', title: 'Kenapa layar hijau tidak cukup', body:
         p('Pemeriksaan otomatis menjawab pertanyaan yang ditulis orang jauh sebelum hari ini. Biasanya: apakah layanan menyala dan membalas? Loker yang tadi siang menolak semua kode pun mungkin menyala dan membalas dengan cepat. Balasannya saja yang salah.',
           'Ada bagian lain yang tidak terlihat dari server. Perangkat di lobi mungkin menyimpan daftar kode sendiri dan baru memperbaruinya setiap beberapa menit. Kode yang dibuat selama gangguan mungkin tetap cacat meskipun kode baru sudah benar.',
-          'Satu orang yang mencoba dengan cara biasa melewati seluruh rantai itu sekaligus. Kamu tidak perlu menebak bagian mana yang belum ikut sembuh.') },
+          'Satu orang yang mencoba dengan cara biasa melewati seluruh rantai itu sekaligus. Kamu tidak perlu menebak bagian mana yang belum ikut sembuh.',
+          'Itu pula sebabnya uji ini tidak bisa digantikan oleh rekan di ruangan yang membuka aplikasi dari laptopnya. Ia hanya melewati separuh rantai, yaitu separuh yang memang sudah kamu lihat.') },
       { id: 'tanda', title: 'Tanda bahwa kamu terlalu cepat lega', body:
         ul('Pesan “sudah normal” ditulis sebelum ada satu pengguna pun yang berhasil.',
           'Yang mencoba adalah anggota tim sendiri, dengan akun uji yang tidak pernah kena masalah.',
           'Petugas lapangan masih membantu dengan cara darurat, sehingga tidak ada yang tahu apakah cara biasa bekerja.',
           'Hanya satu lokasi yang diperiksa, padahal yang kena beberapa.') +
-        p('Tanda ketiga mudah terlewat. Orang yang baik hati akan terus membukakan pintu. Selama ia melakukannya, gangguan yang belum sembuh pun akan terlihat sembuh.') },
+        p('Tanda ketiga mudah terlewat. Orang yang baik hati akan terus membukakan pintu. Selama ia melakukannya, gangguan yang belum sembuh pun akan terlihat sembuh.',
+          'Ada tanda kelima yang datang dari dalam dirimu. Kamu enggan menelepon karena takut mendengar jawabannya. Rasa enggan itu petunjuk yang bagus bahwa teleponnya perlu dilakukan sekarang.') },
       { id: 'sepuluh', title: 'Sepuluh menit setelah versi lama menyala', body:
         ol(b('Pilih satu orang yang tadi gagal.') + ' Kasusnya lebih meyakinkan daripada pengguna baru, karena datanya lahir saat gangguan.',
           b('Minta ia memakai cara biasa.') + ' Petugas berdiri di dekatnya, tetapi tangannya diam.',
@@ -80,6 +85,7 @@ export const points: Point[] = [
           { name: 'Pulih', state: 'ok', text: 'Penghuni membuka sendiri' }) },
       { id: 'gagal', title: 'Kalau percobaannya gagal', body:
         p('Kecewa boleh, panik tidak perlu. Kamu baru saja menemukan sisa masalah saat hanya satu orang yang mencoba, sebelum pengumuman menyuruh semua penghuni turun ke lobi.',
+          'Sampaikan terima kasih kepada penghuni yang mencoba, dan persilakan satpam membukakan lokernya dengan kunci cadangan. Ia sudah membantu timmu. Tidak perlu membuatnya berdiri di sana sampai percobaan ketiga.',
           'Tanyakan dulu apakah gagalnya sama seperti tadi siang. Kalau sama persis, mungkin versi lama belum sampai ke perangkat, atau masalahnya memang tidak datang dari rilis. Kalau berbeda, mungkin hanya data yang dibuat selama gangguan yang masih cacat. Coba satu kode yang baru dibuat untuk membedakannya.',
           'Untuk sistem yang tidak bisa dicoba orang sungguhan, misalnya penarikan dana atau pengiriman obat, pilih kasus yang paling kecil dan paling mudah dibatalkan, dengan izin orang yang bersangkutan. Jangan memakai pelanggan sebagai kelinci percobaan tanpa ia tahu.',
           'Setelah dua atau tiga lokasi berhasil, barulah pesan “sudah normal” dikirim. Sertakan jamnya dan minta orang melapor kalau masih gagal. Lalu, kalau mau, silakan bersorak pelan.') },
@@ -95,10 +101,12 @@ export const points: Point[] = [
       { id: 'setrika', title: 'Setrika yang dicabut dulu', body:
         p('Yang kamu lakukan di depan kotak sakelar itu terasa wajar. Kamu tidak tahu apakah kabelnya terkelupas, pemanasnya rusak, atau bebannya terlalu besar. Kamu tahu satu hal: sebelum setrika dicolokkan, semuanya baik. Maka kamu kembali ke sebelum itu.',
           'Besok, dengan cahaya matahari dan obeng, kamu bisa memeriksanya. Setrikanya tidak akan ke mana-mana. Orang rumah sementara itu sudah mandi, makan, dan tidur dengan lampu menyala.',
-          'Saat mengurus aplikasi, orang yang sama mendadak merasa harus menjelaskan setrikanya dulu.') },
+          'Saat mengurus aplikasi, orang yang sama mendadak merasa harus menjelaskan setrikanya dulu.',
+          'Sebagian karena bangga pada keahliannya. Sebagian lagi karena khawatir dikira menyapu masalah ke bawah karpet. Kedua alasan itu bisa dihormati tanpa membiarkan rumahnya gelap.') },
       { id: 'prinsip', title: 'Dua pertanyaan yang boleh dipisah', body:
         p('“Bagaimana supaya bekerja lagi?” dan “kenapa tadi berhenti?” sering diajukan dalam satu tarikan napas. Untuk masalah kecil keduanya memang terjawab bersamaan. Untuk gangguan yang sedang berlangsung, memisahkannya memberimu kebebasan.',
-          'Memulihkan memerlukan sebuah tujuan, yaitu keadaan yang diketahui sehat, dan sebuah jalan ke sana. Itu saja. Penjelasan tidak termasuk dalam daftar.') +
+          'Memulihkan memerlukan sebuah tujuan, yaitu keadaan yang diketahui sehat, dan sebuah jalan ke sana. Itu saja. Penjelasan tidak termasuk dalam daftar.',
+          'Contohnya layanan pinjam buku digital yang mendadak menolak semua peminjaman. Tujuannya: versi tadi pagi. Jalannya: menjalankan kembali paket versi itu. Orang yang ingin membaca malam ini sudah tertolong, sementara tim masih punya selusin teori yang belum diuji.') +
         vs('Bekal yang berbeda untuk dua pekerjaan', 'Untuk memahami', 'Untuk memulihkan',
           ['Alur kode dari awal sampai akhir', 'Versi terakhir yang sehat'],
           ['Sebab yang bisa dibuktikan', 'Waktu mulai yang cocok dengan rilis'],
@@ -107,15 +115,18 @@ export const points: Point[] = [
       { id: 'kenapa', title: 'Kenapa menunda jawaban itu aman', body:
         p('Kode yang bermasalah tersimpan di riwayat. Ia tidak berubah semalaman. Catatan galat tersimpan, asalkan kamu menyalinnya sebelum mundur. Rekaman jam dan contoh kasus bisa dibaca kapan saja. Hampir semua bahan untuk mencari sebab punya umur lebih panjang daripada kesabaran orang yang sedang tertahan.',
           'Mencari dalam keadaan tenang juga lebih cepat. Kamu bisa menjalankan versi yang rusak di server uji, mengubah satu hal, mengulang, dan membatalkan. Di server yang sedang dipakai orang, setiap percobaan ikut dirasakan oleh orang lain.',
+          'Ada juga manfaat bagi kepalamu. Dugaan yang ditulis sambil dikejar biasanya sempit, karena kamu hanya mencari yang bisa segera diperbaiki. Dugaan yang ditulis esok paginya lebih berani memeriksa sebab yang lebih dalam.',
           'Ada sebagian petunjuk yang memang hilang setelah mundur, misalnya isi memori atau antrean yang sedang macet. Kalau kamu bisa mengambil salinannya dalam satu atau dua menit, ambillah. Kalau perlu setengah jam, relakan. Kamu selalu bisa memunculkan masalah yang sama di tempat uji, atau menambah pencatatan supaya kejadian berikutnya lebih mudah dibaca.') },
       { id: 'syarat', title: 'Syarat supaya prinsip ini berlaku', body:
         ol(b('Ada keadaan sehat yang jelas.') + ' “Dulu kayaknya baik” belum cukup. Kamu perlu tahu versi mana, dan kapan terakhir kali terbukti bekerja.',
           b('Jalan kembalinya tidak merusak.') + ' Versi lama harus bisa membaca data yang ada sekarang.',
           b('Gangguannya datang bersama perubahan itu.') + ' Kalau jamnya tidak cocok, mundur hanya memindahkan masalah.') +
-        p('Kalau salah satu syarat tidak terpenuhi, kamu mungkin memang perlu memahami lebih banyak sebelum bergerak. Setidaknya sekarang kamu tahu apa yang harus dipahami, dan itu jauh lebih sempit daripada seluruh kode.') },
+        p('Kalau salah satu syarat tidak terpenuhi, kamu mungkin memang perlu memahami lebih banyak sebelum bergerak. Setidaknya sekarang kamu tahu apa yang harus dipahami, dan itu jauh lebih sempit daripada seluruh kode.',
+          'Syarat ketiga yang paling sering dilompati. Orang melihat ada rilis hari ini, lalu langsung menyalahkannya. Cocokkan jamnya dulu. Kalau keluhan pertama lebih tua daripada rilis itu, mundur akan memakan waktu dan tidak menyembuhkan apa-apa.') },
       { id: 'lain', title: 'Prinsip yang sama di ruang gawat darurat', body:
         p('Petugas medis yang menerima pasien dengan pendarahan berat akan menghentikan darahnya lebih dulu. Cerita lengkap tentang bagaimana lukanya terjadi menyusul. Mereka tetap bertanya beberapa hal, seperti alergi obat, karena jawabannya memengaruhi tindakan sekarang. Pertanyaan yang tidak mengubah tindakan boleh menunggu.',
-          'Kamu bisa meminjam saringan itu. Saat gangguan, untuk setiap hal yang ingin kamu ketahui, tanyakan: apakah jawabannya mengubah langkah berikutnya? “Apakah bentuk data berubah?” lolos. “Siapa yang menulis fungsi ini?” tidak.') },
+          'Kamu bisa meminjam saringan itu. Saat gangguan, untuk setiap hal yang ingin kamu ketahui, tanyakan: apakah jawabannya mengubah langkah berikutnya? “Apakah bentuk data berubah?” lolos. “Siapa yang menulis fungsi ini?” tidak.',
+          'Pertanyaan yang tidak lolos tidak perlu dibuang. Tulis di daftar terpisah. Orang lebih mudah melepaskan rasa penasaran kalau tahu ada tempat menyimpannya, dan daftar itu menjadi bahan awal pencarian esok hari.') },
       { id: 'utang', title: 'Jangan sampai jawabannya tidak pernah dicari', body:
         p('Pemisahan ini punya risiko yang nyata. Setelah semuanya kembali normal, tekanan hilang, dan pertanyaan kedua mudah terlupakan. Dua pekan kemudian versi yang sama dinaikkan lagi dengan masalah yang sama di dalamnya.',
           'Jadi sebelum ruangan bubar, tentukan siapa yang akan mencari sebabnya dan kapan. Tahan juga rilis berikutnya dari bagian itu sampai jawabannya ada. Setrika tadi sebaiknya diberi kertas bertuliskan “jangan dicolok dulu”, supaya tidak ada penghuni rumah yang mengulang malam yang sama.') },
@@ -139,11 +150,13 @@ export const points: Point[] = [
           { at: '17.20', title: 'Perbaikan pertama', text: 'Jadwal tampil, tetapi jam malamnya hilang.', mood: 'down' },
           { at: '17.45', title: 'Perbaikan kedua', text: 'Dipasang tergesa tanpa ada yang memeriksa.', mood: 'down' },
           { at: '18.10', title: 'Akhirnya mundur juga', text: 'Sekarang dengan lebih banyak pesanan ganda.', tag: 'satu jam kemudian' }) +
-        p('Kalau tujuannya menghindari malu, rencana itu gagal total. Gangguan yang selesai dalam lima belas menit akan terlupakan pekan depan. Gangguan satu jam dengan dua regu futsal yang berebut lapangan akan diceritakan bertahun-tahun.') },
+        p('Kalau tujuannya menghindari malu, rencana itu gagal total. Gangguan yang selesai dalam lima belas menit akan terlupakan pekan depan. Gangguan satu jam dengan dua regu futsal yang berebut lapangan akan diceritakan bertahun-tahun.',
+          'Ada juga harga yang dibayar penulisnya sendiri. Menulis perbaikan sambil ditunggu banyak orang termasuk pekerjaan paling melelahkan yang ada. Mundur di awal akan memberinya malam yang biasa, dan pagi berikutnya untuk mencari sebab dengan kepala jernih.') },
       { id: 'pengguna', title: 'Tidak ada yang melihat nomor versi', body:
         p('Pemilik lapangan tidak tahu aplikasinya berada di versi berapa. Ia melihat apakah jadwalnya benar. Bagi orang itu, kembali ke versi kemarin tidak terlihat sebagai kemunduran. Ia melihat sistem yang rusak, lalu tidak rusak lagi.',
           'Di ujung lain, rekan-rekanmu melihat hal yang berbeda tetapi sama baiknya. Mereka melihat tim yang tahu cara pulang. Kemampuan itu tidak muncul sendiri. Ada orang yang menyimpan paket lama, menulis perintahnya, dan memikirkan bentuk data sebelum rilis.',
-          'Ada keuntungan jangka panjang yang sering luput. Tim yang bisa mundur dalam beberapa menit berani merilis lebih sering dan lebih kecil. Tim yang takut mundur akan menumpuk perubahan, dan rilis yang besar justru lebih sulit diselamatkan.') },
+          'Ada keuntungan jangka panjang yang sering luput. Tim yang bisa mundur dalam beberapa menit berani merilis lebih sering dan lebih kecil. Tim yang takut mundur akan menumpuk perubahan, dan rilis yang besar justru lebih sulit diselamatkan.',
+          'Bandingkan dengan pendaki yang berbalik ketika cuaca memburuk. Orang yang paham gunung tidak menyebutnya kalah. Mereka justru bertanya-tanya tentang pendaki yang memaksa naik.') },
       { id: 'kata', title: 'Mengubah cara tim membicarakannya', body:
         table(['Yang biasa terdengar', 'Yang bisa dicoba'],
           ['“Rilismu ditarik”', '“Kita kembali ke versi kemarin dulu”'],
@@ -151,7 +164,9 @@ export const points: Point[] = [
           ['“Siapa yang bikin?”', '“Perubahan apa yang naik sore ini?”'],
           ['“Untung cepat ketahuan”', '“Terima kasih sudah cepat bilang”']) +
         p('Kalimat hanya separuh dari pekerjaan. Separuh lainnya adalah reaksi orang yang paling didengar di tim. Kalau ia pernah berkata, “aku pernah mundur tiga kali dalam sehari”, orang lain akan lebih ringan mengusulkannya.',
-          'Kamu juga bisa menghapus unsur keputusan pribadi. Sepakati pemicunya sebelum rilis, misalnya: kalau dalam lima belas menit pertama ada pesanan ganda, kita kembali. Saat itu terjadi, tidak ada orang yang kalah. Kesepakatannya yang berjalan.') },
+          'Perhatikan juga apa yang terjadi sehari sesudahnya. Kalau orang yang mengusulkan mundur mendapat ucapan terima kasih, usul berikutnya akan datang lebih cepat. Kalau ia mendapat sindiran, tim akan belajar untuk diam.',
+          'Kamu juga bisa menghapus unsur keputusan pribadi. Sepakati pemicunya sebelum rilis, misalnya: kalau dalam lima belas menit pertama ada pesanan ganda, kita kembali. Saat itu terjadi, tidak ada orang yang kalah. Kesepakatannya yang berjalan.',
+          'Pemicu yang baik menyebut angka dan jam, serta dirasakan pengguna. “Kalau ada masalah serius” terlalu lentur. Begitu ada yang harus menafsirkan kata serius, gengsi kembali ikut bicara.') },
       { id: 'benar', title: 'Kapan mundur memang patut disesali', body:
         p('Mitos ini punya sebutir kebenaran. Kalau tim mundur hampir setiap rilis, ada yang tidak beres sebelum rilis: pengujian yang tipis, perubahan yang terlalu besar, atau server uji yang jauh berbeda dari kenyataan. Rollback menyelamatkan pengguna. Ia tidak menyembuhkan kebiasaan yang membuatnya sering dibutuhkan.',
           'Mundur karena panik juga bisa keliru. Kalau satu keluhan tentang warna tombol membuat semua orang menarik rilis, orang kehilangan perbaikan lain yang berguna tanpa alasan yang sepadan. Lihat dulu dampaknya.',
@@ -167,7 +182,8 @@ export const points: Point[] = [
     sections: [
       { id: 'kasus', title: 'Kasusnya: semua ongkos kirim nol', body:
         p('Sebuah toko daring merilis versi 42 pukul 14.00. Setengah jam kemudian bagian gudang bertanya kenapa semua pesanan gratis ongkir. Sebabnya belum diketahui. Versi 41 menghitung dengan benar sampai pukul 13.59.',
-          'Tim sepakat mundur. Satu orang menjalankan perintah, satu orang membaca langkah dan mencatat jam. Pembagian ini membuat orang yang mengetik tidak perlu mengingat apa pun.') },
+          'Tim sepakat mundur. Satu orang menjalankan perintah, satu orang membaca langkah dan mencatat jam. Pembagian ini membuat orang yang mengetik tidak perlu mengingat apa pun.',
+          'Pembaca langkah juga bertugas mengulang keras-keras apa yang akan dijalankan sebelum tombol ditekan. “Versi 41, di server utama, benar?” Dua detik itu mencegah salah server, kesalahan yang terdengar konyol dan cukup sering terjadi.') },
       { id: 'data', title: 'Langkah 1: periksa bentuk data dan pengaturan', body:
         p('Buka daftar perubahan versi 42 dan cari dua hal: perubahan basis data, serta perubahan pengaturan.') +
         table(['Yang dicari', 'Temuan', 'Keputusan'],
@@ -176,11 +192,12 @@ export const points: Point[] = [
           ['Status atau format baru', 'Tidak ada', 'Aman'],
           ['Pengaturan', 'Satuan berat dari gram ke kilogram', 'Harus ikut kembali']) +
         p('Baris terakhir hampir terlewat. Kalau hanya kodenya yang mundur, versi 41 akan membaca angka kilogram sebagai gram. Ongkos kirimnya tetap salah, hanya dengan cara yang lain. Jadi pengaturan dan kode dikembalikan berpasangan.',
-          'Kolom baru tadi sengaja dibiarkan. Menghapusnya di tengah gangguan menambah risiko tanpa menolong siapa pun.') },
+          'Kolom baru tadi sengaja dibiarkan. Menghapusnya di tengah gangguan menambah risiko tanpa menolong siapa pun.',
+          'Kalau tidak ada yang yakin apakah versi lama bisa membaca data yang sekarang, coba dulu di server uji dengan salinan struktur basis data terbaru. Lima menit di sana lebih murah daripada dua gangguan yang bertumpuk.') },
       { id: 'kembali', title: 'Langkah 2: simpan bukti, lalu kembalikan', body:
         p('Salin catatan galat dan sepuluh contoh nomor pesanan yang ongkosnya nol. Setelah itu tentukan versinya dengan nama yang tepat. Katakan “versi 41”, jangan “yang sebelumnya”.',
           'Perintahnya berbeda di setiap sistem. Kalau timmu memakai Kubernetes, bentuknya kira-kira seperti ini:') +
-        pre('# lihat riwayat, pastikan nomornya\nkubectl rollout history deployment/toko\n\n# kembali ke revisi yang memuat versi 41\nkubectl rollout undo deployment/toko --to-revision=41\n\n# tunggu sampai semua salinan berganti\nkubectl rollout status deployment/toko') +
+        pre('# lihat riwayat, pastikan nomornya\nkubectl rollout history deployment/toko\n\n# kembali ke revisi yang memuat versi 41 (contoh: 17)\nkubectl rollout undo deployment/toko --to-revision=17\n\n# tunggu sampai semua salinan berganti\nkubectl rollout status deployment/toko') +
         p('Nomor revisi di sana adalah nomor milik Kubernetes dan belum tentu sama dengan nomor versi aplikasimu, jadi cocokkan dulu dari riwayatnya. Pengaturan yang disimpan terpisah juga tidak ikut kembali oleh perintah ini. Kalau rilismu lewat layanan lain, cari padanannya: menjalankan ulang rilis lama, atau memasang paket versi 41. Hindari membangun ulang paket dari kode lama kalau paket aslinya masih ada, karena hasil bangunannya bisa sedikit berbeda.') },
       { id: 'uji', title: 'Langkah 3 dan 4: uji satu, lalu lihat angkanya', body:
         p('Status server hijau pukul 14.52. Sekarang buat satu kejadian nyata. Seorang rekan memesan satu barang ke alamat yang ongkosnya sudah diketahui. Hasilnya cocok: Rp18.000, sama seperti pagi tadi. Pesanan itu lalu dibatalkan dan dicatat supaya tidak ikut dikirim.',
@@ -212,7 +229,8 @@ export const points: Point[] = [
     sections: [
       { id: 'kertas', title: 'Apa yang tertulis di kertasmu', body:
         p('Kebanyakan orang berhenti cukup awal. Ada yang tahu nama alatnya tetapi lupa pilihannya. Ada yang ingat harus menekan sesuatu di sebuah halaman, tetapi tidak ingat halaman mana. Ada yang menulis nama seorang rekan, dan itu pun jawaban yang jujur.',
-          'Lupa perintah tidak membuatmu kurang cakap. Tidak ada orang yang menghafal hal yang jarang dipakai. Yang ingin kamu ketahui adalah berapa lama jarak antara kertas itu dan versi lama yang benar-benar berjalan. Tuliskan tebakanmu dalam menit di pojok kertas.') },
+          'Lupa perintah tidak membuatmu kurang cakap. Tidak ada orang yang menghafal hal yang jarang dipakai. Yang ingin kamu ketahui adalah berapa lama jarak antara kertas itu dan versi lama yang benar-benar berjalan. Tuliskan tebakanmu dalam menit di pojok kertas.',
+          'Kalau kamu belum merawat aplikasi sungguhan, pakai proyek belajarmu. Situs pribadi pun punya versi kemarin, dan cara mengembalikannya memberi latihan yang sama.') },
       { id: 'pernah', title: 'Kalau kamu pernah melakukannya', body:
         p('Ingat kembali satu kejadian, sebaiknya yang pertama. Jawab dengan kejadian, jangan dengan pendapat.') +
         ol(b('Siapa yang memutuskan?') + ' Orang yang berwenang, orang yang paling lelah, atau tidak jelas?',
@@ -220,7 +238,8 @@ export const points: Point[] = [
           b('Apa yang tidak berjalan seperti bayanganmu?') + ' Paket yang sudah terhapus, izin yang kurang, pengaturan yang tertinggal.',
           b('Bagaimana kalian tahu bahwa sudah pulih?') + ' Dari layar, dari pengguna, atau dari berhentinya keluhan?',
           b('Apa yang berubah di timmu sesudahnya?') + ' Kalau tidak ada, apa yang membuatnya lewat begitu saja?') +
-        p('Bandingkan dua angka pada pertanyaan kedua. Kalau memutuskan jauh lebih lama daripada mengerjakan, hambatanmu ada pada wewenang atau rasa enggan. Kalau sebaliknya, hambatannya ada pada catatan dan alat. Keduanya perlu diobati dengan cara berbeda.') },
+        p('Bandingkan dua angka pada pertanyaan kedua. Kalau memutuskan jauh lebih lama daripada mengerjakan, hambatanmu ada pada wewenang atau rasa enggan. Kalau sebaliknya, hambatannya ada pada catatan dan alat. Keduanya perlu diobati dengan cara berbeda.',
+          'Pertanyaan keempat juga layak dibaca ulang. Tim yang mengetahui pulihnya dari berhentinya keluhan sebenarnya sedang menebak. Keluhan juga berhenti ketika orang sudah menyerah dan memakai cara lain.') },
       { id: 'belum', title: 'Kalau kamu belum pernah', body:
         p('Kamu tetap bisa memeriksanya lewat percakapan bayangan. Anggap aplikasi kasir yang kamu rawat mulai salah menghitung kembalian sepuluh menit setelah rilis, lalu coba jawab baris demi baris.') +
         chat('Percakapan yang belum terjadi', 'Setiap jawaban “nanti kucari” menambah menit pada tebakanmu tadi.',
@@ -229,17 +248,20 @@ export const points: Point[] = [
           { who: 'Pemilik toko', text: 'Penjualan sejak tadi hilang tidak?' },
           { who: 'Kamu', text: 'Tidak, karena ...', me: true },
           { who: 'Pemilik toko', text: 'Jam berapa kasirnya bisa dipakai?' }) +
-        p('Pertanyaan kedua dari pemilik toko itu sering membuat orang terdiam. Mengembalikan versi aplikasi berbeda dengan mengembalikan basis data dari cadangan. Yang pertama biasanya membiarkan data tetap di tempatnya. Yang kedua bisa membuang semua penjualan sejak cadangan terakhir. Kalau dua hal itu masih tercampur di kepalamu, hari ini saat yang bagus untuk memisahkannya.') },
+        p('Pertanyaan kedua dari pemilik toko itu sering membuat orang terdiam. Mengembalikan versi aplikasi berbeda dengan mengembalikan basis data dari cadangan. Yang pertama biasanya membiarkan data tetap di tempatnya. Yang kedua bisa membuang semua penjualan sejak cadangan terakhir. Kalau dua hal itu masih tercampur di kepalamu, hari ini saat yang bagus untuk memisahkannya.',
+          'Pertanyaan ketiga menuntut angka. Jawaban jujurnya mungkin “aku belum tahu, karena belum pernah mencoba”. Simpan kalimat itu. Ia akan membantumu meminta waktu latihan kepada orang yang mengatur jadwal tim.') },
       { id: 'baca', title: 'Membaca jawabanmu', body:
         table(['Kalau jawabanmu...', 'Jalan pulang timmu...', 'Yang bisa dilakukan'],
           ['Tertulis lengkap di kertas', 'Ada di kepalamu', 'Pindahkan ke catatan bersama'],
           ['“Ada di dokumen, rasanya”', 'Mungkin sudah basi', 'Buka sekarang, cek tanggalnya'],
           ['Nama seorang rekan', 'Bisa cuti', 'Minta ia bercerita, kamu yang menulis'],
           ['Kosong', 'Belum diketahui', 'Tanyakan di pertemuan tim berikutnya']) +
-        p('Jawaban “kosong” terdengar paling buruk, padahal bisa jadi paling mudah ditindaklanjuti. Tidak ada orang yang akan berpura-pura bahwa jalannya sudah ada. Baris kedua lebih licik, karena semua orang merasa sudah tenang.') },
+        p('Jawaban “kosong” terdengar paling buruk, padahal bisa jadi paling mudah ditindaklanjuti. Tidak ada orang yang akan berpura-pura bahwa jalannya sudah ada. Baris kedua lebih licik, karena semua orang merasa sudah tenang.',
+          'Coba tanyakan kepada dua rekan secara terpisah, lalu bandingkan jawabannya. Kalau keduanya menyebut langkah yang berbeda, kamu menemukan sesuatu yang jauh lebih baik diketahui sekarang daripada saat kasir tidak bisa dipakai.') },
       { id: 'langkah', title: 'Satu langkah untuk hari ini', body:
         p('Cari perintah atau langkah yang benar, lalu tempel di tempat timmu biasa membuka gangguan. Tidak perlu dokumen bagus. Tiga baris cukup: cara melihat versi yang sedang berjalan, cara kembali ke versi tertentu, dan cara memeriksa bahwa hasilnya benar.',
           'Setelah itu tanyakan kepada satu rekan, “kalau aku tidak ada, kamu bisa mengikuti ini?” Perhatikan baris yang membuatnya mengernyit. Di situlah kalimatmu masih mengandalkan sesuatu yang hanya ada di kepalamu.',
+          'Perbaiki baris itu saat itu juga, dengan kata-kata yang dipakai rekanmu ketika bertanya. Biasanya kata-katanya lebih jelas daripada versimu.',
           'Simpan juga kertas dengan tebakan menit tadi. Suatu saat kamu akan mencobanya sungguhan di server uji, dan akan menyenangkan melihat seberapa jauh tebakan itu meleset.') },
     ],
   },
