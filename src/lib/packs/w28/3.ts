@@ -18,7 +18,8 @@ export const points: Point[] = [
           ['Komponen 3', 'Rp1.000.000,40', 'Rp1.000.000'],
           ['Dijumlahkan', 'Rp3.000.001,20', 'Rp3.000.000'],
           ['Total yang dibulatkan', 'Rp3.000.001', '']) +
-        p('Rinciannya berjumlah Rp3.000.000. Totalnya Rp3.000.001. Setiap langkah pembulatan dikerjakan dengan benar, dan tetap ada satu rupiah yang hilang di antaranya. Coba periksa lagi kalau tidak percaya, memang begitu hasilnya.') },
+        p('Rinciannya berjumlah Rp3.000.000. Totalnya Rp3.000.001. Setiap langkah pembulatan dikerjakan dengan benar, dan tetap ada satu rupiah yang hilang di antaranya. Coba periksa lagi kalau tidak percaya, memang begitu hasilnya.',
+          'Menghitung tangan terasa kuno ketika ada komputer di depanmu. Kelebihannya, kamu dipaksa melewati setiap langkah dan melihat sen yang terbuang. Kalau hanya membandingkan hasil akhir dua program, kamu tahu ada beda, tetapi tidak tahu di langkah mana beda itu lahir.') },
       { id: 'sebab', title: 'Kenapa bisa terjadi', body:
         p('Setiap pembulatan membuang sedikit. Pada contoh tadi, tiap komponen kehilangan 40 sen. Dibuang tiga kali, jumlahnya Rp1,20. Sementara itu, total yang dihitung dari angka asli hanya dibulatkan sekali dan cuma kehilangan 20 sen.',
           'Arahnya bisa terbalik. Kalau setiap komponen berakhir dengan 60 sen, semuanya dibulatkan ke atas, dan rinciannya malah lebih besar daripada total. Itulah sebabnya selisih di slip kadang bertambah satu, kadang berkurang satu, dan pada banyak slip tidak ada sama sekali.',
@@ -28,7 +29,8 @@ export const points: Point[] = [
         vs('Dua versi, dua akibat', 'Versi rapi buatanmu', 'Versi lama yang kusut',
           ['Uang makan persis Rp440.000', 'Uang makan bisa Rp440.001'], ['Rincian kadang tidak cocok', 'Rincian selalu cocok'], ['Enak dibaca programmer', 'Enak dipakai bagian keuangan']) +
         p('Bagi karyawan, versi kiri adalah slip yang membuat orang bertanya-tanya. Bagi keuangan akibatnya lebih berat. Uang yang ditransfer dan rincian yang dicatat harus sama, dan selisih sekecil apa pun menahan pekerjaan menutup buku.',
-          'Jadi versi barumu tidak memperbaiki apa pun. Ia mengembalikan masalah lama yang sudah pernah diselesaikan orang.') },
+          'Jadi versi barumu tidak memperbaiki apa pun. Ia mengembalikan masalah lama yang sudah pernah diselesaikan orang.',
+          'Kenyataan itu tidak enak didengar setelah seharian merapikan kode. Tetapi kamu mengetahuinya dari selembar kertas, pada hari biasa, sebelum ada satu karyawan pun menerima slipnya. Tempat terbaik untuk keliru memang di sini.') },
       { id: 'ganjal', title: 'Satu pertanyaan yang belum terjawab', body:
         p('Alasan selisih itu ditampung sudah jelas. Yang belum: kenapa di uang makan? Kalau harus memilih satu komponen, gaji pokok terasa lebih wajar. Nilainya paling besar, jadi satu rupiah tidak akan terasa.',
           'Kamu mungkin tergoda langsung memindahkannya. Berhenti sebentar dan ingat, kemarin kamu juga yakin bahwa menghapus fungsi ini adalah perbaikan. Pola pikirnya sama persis: menemukan sesuatu yang tampak kurang masuk akal, lalu menggantinya dengan yang terasa lebih masuk akal bagimu.',
@@ -56,7 +58,8 @@ export const points: Point[] = [
           { who: 'Bendahara', text: 'Dulu pernah begitu. Tiap akhir bulan saya mencari selisihnya sampai malam.' },
           { who: 'Kamu', text: 'Cuma satu rupiah padahal?', me: true },
           { who: 'Bendahara', text: 'Justru itu. Yang satu rupiah paling susah dicari.' }) +
-        p('Di laptopmu, versi rapi itu masih terbuka dan siap dikirim. Kamu baru saja mendengar bahwa isinya akan mengembalikan malam-malam tersebut.') },
+        p('Di laptopmu, versi rapi itu masih terbuka dan siap dikirim. Kamu baru saja mendengar bahwa isinya akan mengembalikan malam-malam tersebut.',
+          'Kamu datang untuk memastikan, dan sebagian dirimu sebenarnya berharap jawabannya “ah, tidak apa-apa”. Harapan seperti itu wajar. Sadari saja, karena ia membuatmu ingin mendengar cerita ini sebagai pengecualian.') },
       { id: 'terjadi', title: 'Kenapa selisih kecil terasa besar', body:
         p('Dari sisi program, satu rupiah adalah kesalahan yang nilainya hampir nol. Dari sisi pembukuan, ukuran selisih tidak menentukan ukuran pekerjaannya. Catatan dan uang harus cocok. Kalau tidak cocok, seseorang harus menemukan sebabnya, dan mencari satu rupiah di antara ratusan baris sama lamanya dengan mencari satu juta.',
           'Ada kekhawatiran tambahan. Selisih satu rupiah bisa merupakan hasil dari dua kesalahan besar yang kebetulan hampir saling meniadakan: kelebihan catat Rp50.000 di satu tempat dan kurang catat Rp49.999 di tempat lain. Bendahara yang teliti tidak bisa membiarkannya dengan alasan nilainya kecil.',
@@ -66,7 +69,8 @@ export const points: Point[] = [
           'Kalimatnya dimulai dengan “dulu pernah”. Ada kejadian, jadi ada tanggal dan jejak yang bisa dicari.',
           'Ia menyebut jam, lembur, atau orang lain yang ikut repot.',
           'Ia bertanya balik dengan waspada: “Memangnya mau diubah?”') +
-        p('Tanda terakhir mudah disalahartikan sebagai penolakan terhadap perubahan. Biasanya itu pengalaman. Ia pernah menerima perubahan yang katanya kecil, lalu menanggung akibatnya sendirian di akhir bulan.') },
+        p('Tanda terakhir mudah disalahartikan sebagai penolakan terhadap perubahan. Biasanya itu pengalaman. Ia pernah menerima perubahan yang katanya kecil, lalu menanggung akibatnya sendirian di akhir bulan.',
+          'Jadi jawab pertanyaan itu dengan jelas. “Belum diubah, dan tidak akan saya kirim sebelum Ibu lihat hasilnya” membuat obrolan berikutnya jauh lebih terbuka.') },
       { id: 'sepuluh', title: 'Sepuluh menit pertama', body:
         p('Kamu sudah berdiri di depan sumber terbaik yang ada. Jangan buru-buru kembali ke meja untuk membetulkan kode.') +
         story('Dari obrolan menjadi bahan kerja', 'Waktunya contoh. Sebagian besar menit dipakai untuk mendengar.',
@@ -102,7 +106,8 @@ export const points: Point[] = [
         fig('Cerita yang menyusut di perjalanan', 'Semakin ke kanan semakin pasti bentuknya dan semakin sedikit sebabnya.',
           row(node('Kejadian', 'Petugas hampir terserempet', true), arr(), node('Tiket', 'Tutup rak C sore hari'), arr(), node('Kode', 'jam ≥ 15, tolak')),
           loop('Untuk memahami kode, kamu berjalan ke arah sebaliknya.')) +
-        p('Ketiga, penulis kode sendiri kadang tidak diberi tahu. Ia menerima “tutup rak C sore hari”, mengerjakannya, dan sama butanya dengan kamu sekarang. Dalam keadaan itu, riwayat Git selengkap apa pun tidak akan memuat jawabannya.') },
+        p('Ketiga, penulis kode sendiri kadang tidak diberi tahu. Ia menerima “tutup rak C sore hari”, mengerjakannya, dan sama butanya dengan kamu sekarang. Dalam keadaan itu, riwayat Git selengkap apa pun tidak akan memuat jawabannya.',
+          'Kalau kamu menemukan pesan perubahan yang hanya mengulang isi kode, besar kemungkinan penulisnya berada di posisi ini.') },
       { id: 'tempat', title: 'Tempat alasan biasanya tinggal', body:
         hub('Di sekitar sepotong kode aneh', 'Mulai dari yang paling dekat dengan akibatnya. Tidak semua perlu didatangi.', 'Baris yang aneh', 'tahu apa, tidak tahu kenapa',
           ['Pemakai hasilnya', 'Bendahara, penjaga gudang, perawat'],
@@ -161,7 +166,8 @@ export const points: Point[] = [
         p('Bilangan pecahan biasa di komputer disimpan dalam bentuk biner, sehingga banyak pecahan desimal hanya tersimpan sebagai pendekatan. Contoh yang terkenal di JavaScript:') +
         pre('0.1 + 0.2 === 0.3        // false\n(1.005).toFixed(2)       // "1.00", bukan "1.01"') +
         p('Hasil kedua mengejutkan banyak orang. Angka 1,005 sebenarnya tersimpan sedikit di bawah 1,005, jadi ia dibulatkan turun. Karena itu, uang lebih aman disimpan sebagai bilangan bulat dalam satuan terkecil, atau memakai tipe desimal yang disediakan basis data.',
-          'Cara menangani nilai tepat di tengah juga berbeda antarbahasa. ' + c('Math.round(2.5)') + ' di JavaScript memberi 3, sedangkan ' + c('round(2.5)') + ' di Python memberi 2 karena ia membulatkan ke bilangan genap terdekat. Kalau dua sistem harus menghasilkan angka yang sama, samakan aturannya sejak awal.') },
+          'Cara menangani nilai tepat di tengah juga berbeda antarbahasa. ' + c('Math.round(2.5)') + ' di JavaScript memberi 3, sedangkan ' + c('round(2.5)') + ' di Python memberi 2 karena ia membulatkan ke bilangan genap terdekat. Kalau dua sistem harus menghasilkan angka yang sama, samakan aturannya sejak awal.',
+          'Kamu tidak perlu menghafal semua perbedaan ini. Cukup curiga ketika dua angka uang yang mestinya kembar berbeda tipis, lalu periksa cara simpan dan cara bulatnya sebelum menyalahkan data.') },
       { id: 'benar', title: 'Kapan ia memang sepele', body:
         p('Pembulatan aman diabaikan kalau hasilnya hanya untuk dilihat. Jarak “2,3 km” di aplikasi peta, rating “4,7”, atau persentase kemajuan unduhan tidak perlu dicocokkan dengan apa pun. Paling jauh, tiga persentase yang dibulatkan berjumlah 99 atau 101, dan itu bisa diberi catatan kecil.',
           'Uji dengan satu pertanyaan: adakah orang atau sistem lain yang akan menjumlahkan angka ini lalu membandingkannya? Kalau tidak ada, bulatkan dan lanjutkan harimu. Kalau ada, ' + b('putuskan pemilik sisanya hari ini')
@@ -229,7 +235,8 @@ export const points: Point[] = [
     sections: [
       { id: 'kenangan', title: 'Ingat satu kejadian', body:
         p('Kejadiannya boleh kecil. Mungkin jeda dua detik sebelum mengirim ulang pesan yang kamu anggap membuat aplikasi lambat. Mungkin pemeriksaan ganda di formulir pendaftaran klinik yang terasa berlebihan. Mungkin bukan kode sama sekali: rapat pendek hari Senin yang kamu usulkan dihapus.',
-          'Kalau tidak pernah, pilih versi sebaliknya. Ingat sesuatu yang tampak salah, tetapi kamu tahan dulu, lalu seseorang menjelaskan alasannya. Dua jenis kejadian itu sama bergunanya. Yang pertama menunjukkan ongkos, yang kedua menunjukkan apa yang membuatmu berhenti.') },
+          'Kalau tidak pernah, pilih versi sebaliknya. Ingat sesuatu yang tampak salah, tetapi kamu tahan dulu, lalu seseorang menjelaskan alasannya. Dua jenis kejadian itu sama bergunanya. Yang pertama menunjukkan ongkos, yang kedua menunjukkan apa yang membuatmu berhenti.',
+          'Tulis kejadiannya dalam tiga baris saja: apa bendanya, apa yang kamu kira, dan apa yang ternyata benar. Tiga baris itu akan dipakai untuk semua pertanyaan di bawah.') },
       { id: 'yakin', title: 'Apa yang membuatmu begitu yakin?', body:
         p('Pilih jawaban yang paling mendekati, dan jujur saja karena tidak ada yang menilai.') +
         ul(b('Tampilannya jelek.') + ' Kamu membaca mutu dari bentuk. Lain kali, minta satu bukti dari hasilnya sebelum memutuskan.',

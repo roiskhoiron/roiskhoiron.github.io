@@ -85,6 +85,10 @@ export const points: Point[] = [
         p('Suatu hari peranmu terbalik. Teman datang dengan keluhan besar dan kamu ingin membantu. Pertanyaan “isinya apa?” manjur, tetapi waktunya perlu dijaga. Kalau dilontarkan terlalu cepat, ia terdengar seperti meremehkan.') +
         quote('“Kedengarannya melelahkan sekali. Kalau kamu mau, boleh bacakan satu yang paling mengganjal? Kita lihat bareng.”') +
         p('Kalimat pertama mengakui perasaannya. Kalimat kedua mengajak melihat bahan, dan meminta satu saja supaya ringan. Kata “kalau kamu mau” memberi ruang untuk menolak, karena ada malam ketika orang hanya ingin didengarkan.') },
+      { id: 'besok', title: 'Bahan untuk keesokan hari', body:
+        p('Sepuluh menit itu menghasilkan catatan yang kelihatannya sepele. Misalnya begini: “Nama dan spasi, sekitar setengahnya. Dua soal pesan gagal. Satu soal penyimpanan uang yang belum kupahami. Satu pertanyaan soal alur.”',
+          'Bandingkan dengan kalimat yang kamu bawa sejak siang: dua puluh komentar, dan aku tidak cocok. Kalimat lama tidak bisa dikerjakan. Catatan baru punya pekerjaan pertama, yaitu mencari tahu soal penyimpanan uang, dan punya orang yang bisa ditanyai.',
+          'Simpan catatan itu di dekat laptop. Besok pagi kamu memulai dari sana, tanpa harus membaca ulang dua puluh kotak dari awal untuk menemukan pegangan.') },
       { id: 'cukup', title: 'Kapan boleh berhenti di rasa', body:
         p('Kalau kamu sangat lelah, menyebutkan isi bisa menunggu. Tidur, lalu buka besok. Yang perlu kamu jaga malam ini hanya satu: jangan membuat keputusan dari bahan yang belum bisa kamu sebutkan.',
           'Dan kalau ternyata kamu bisa menyebut isinya dengan jelas, lalu tetap merasa ada yang tidak beres, percayai itu juga. Keheninganlah tandanya bahan masih kurang. Setelah bahannya lengkap, pendapatmu punya pijakan dan pantas didengar.') },
@@ -126,6 +130,9 @@ export const points: Point[] = [
           b('Bandingkan dengan tulisannya ke orang lain.') + ' Mungkin ia menulis pendek kepada semua orang.',
           b('Tanyakan kalau masih ragu.') + ' “Aku mau pastikan menangkapnya benar. Ini perlu diubah, atau kamu ingin tahu alasannya?”') +
         p('Langkah keempat paling manjur dan paling jarang dilakukan. Jawabannya datang dalam satu menit, sedangkan menebak bisa menghabiskan semalam.') },
+      { id: 'balasan', title: 'Nada balasanmu juga akan ditebak', body:
+        p('Ingat bahwa lubang yang sama ada di tulisanmu. “Sudah kucoba” bisa dibaca sebagai laporan, bisa juga dibaca sebagai bantahan. Pemeriksamu mungkin juga sedang lelah, dan ia akan mengisi suaramu dengan caranya sendiri.',
+          'Dua kebiasaan kecil membantu. Sebutkan apa yang kamu lakukan dengan catatannya, misalnya “kuubah jadi begini”. Lalu, kalau kamu bertanya, sebutkan alasannya: “Aku bertanya supaya bisa kupakai di halaman lain.” Dengan begitu maksudmu ikut terkirim bersama katanya, dan orang di seberang tidak perlu menebak apakah kamu tersinggung.') },
       { id: 'batas', title: 'Tidak semua ketus adalah salah dengar', body:
         p('Prinsip ini mudah disalahgunakan untuk menyuruh orang diam. “Ah, itu cuma perasaanmu” bisa menutupi perilaku yang memang buruk. Kalau kalimatnya menyebut dirimu, memakai ejekan, atau mengulang pola yang sama setelah kamu bicara baik-baik, nadanya ada di tulisan itu sendiri.',
           'Penulis juga tetap punya tanggung jawab. Kalau kamu yang memberi komentar, tambahkan dua atau tiga kata yang menunjukkan maksud: “Penasaran saja,” atau “Tidak wajib,”. Kamu tahu pembacamu akan mengisi lubangnya, jadi lebih baik kamu yang mengisinya duluan.') },
@@ -171,6 +178,10 @@ export const points: Point[] = [
           ['Berapa milik rekanku?', 'Apa yang bisa kutiru dari kirimannya?'],
           ['Kenapa aku sebanyak ini?', 'Mana yang baru kuketahui hari ini?']) +
         p('Pertanyaan tengah layak dicoba langsung. Buka kiriman rekanmu yang sepi komentar, dan lihat bagaimana ia menulis penjelasannya, seberapa kecil potongannya, dan kebiasaan tim apa yang sudah ia ikuti. Kamu mendapat pelajaran dari angka dua itu, sesuatu yang tidak bisa diberikan oleh rasa iri.') },
+      { id: 'tanya', title: 'Tanyakan ke orang yang kamu jadikan lawan', body:
+        p('Cara tercepat untuk membongkar papan skor adalah mengobrol dengan orang yang ada di papan itu. Tidak perlu membuka seluruh kegelisahanmu. Cukup satu pertanyaan sambil membuat kopi:') +
+        quote('“Waktu baru masuk, reviewmu ramai juga tidak? Sekarang kulihat kirimanmu cepat sekali lewat.”') +
+        p('Jawabannya biasanya berisi informasi yang tidak ada di angka. Mungkin ia selalu memotong pekerjaannya menjadi kecil. Mungkin ia bertanya soal rancangan sebelum menulis, sehingga pembahasannya sudah selesai di obrolan. Mungkin ia memang mengerjakan hal yang jauh lebih sederhana bulan ini. Apa pun jawabannya, kamu pulang membawa cara kerja yang bisa dicoba.') },
       { id: 'benar', title: 'Kapan membandingkan ada gunanya', body:
         p('Kalau dua orang mengerjakan hal yang setara selama berbulan-bulan, dan komentar kepadamu berulang kali menyangkut masalah yang sama beratnya, perbandingan itu memberi petunjuk. Bawa ke obrolan berdua dengan ketua tim: “Aku sering dapat catatan soal penanganan gagal. Ada saran cara belajarnya?”',
           'Bentuknya tetap pertanyaan tentang topik. Kemampuan seseorang terlalu luas untuk diringkas menjadi satu bilangan di samping gambar balon percakapan.') },
@@ -219,6 +230,10 @@ export const points: Point[] = [
           'Bisa dikerjakan atau ditanyakan besok.',
           'Tidak memakai “selalu”, “memang”, atau “tidak pernah”.',
           'Pemeriksanya akan setuju kalau membacanya.') },
+      { id: 'kenapa', title: 'Kenapa lima, dan kenapa ditulis', body:
+        p('Satu atau dua isi hampir selalu bisa kamu ingat, biasanya yang paling menyakitkan. Kalau latihannya berhenti di situ, ia hanya mengukuhkan perasaanmu. Permintaan kelima memaksamu melewati bagian yang tajam dan mencari yang biasa-biasa saja. Angkanya sendiri tidak sakral. Untuk review berisi tujuh komentar, tiga sudah cukup.',
+          'Menulis juga penting, karena ingatan di kepala bisa diam-diam menyesuaikan diri. Begitu layarnya dibuka lagi, kamu akan merasa “ya, itu tadi maksudku”. Tulisan di kertas tidak ikut berubah. Selisihnya terlihat jelas, dan selisih itulah yang ingin kamu pelajari.',
+          'Setelah beberapa kali, kamu mungkin mengenali corakmu sendiri. Ada orang yang selalu mengubah pertanyaan menjadi tuduhan. Ada yang selalu melewatkan pujian. Mengetahui corak itu membuat review berikutnya lebih mudah dibaca.') },
       { id: 'batas', title: 'Batas latihan ini', body:
         p('Ingatan yang buruk tidak membuktikan bahwa komentarnya keliru. Bisa saja kamu hanya mengingat dua, dan setelah dibuka, sisanya memang serius. Latihan ini memeriksa kesimpulanmu tentang dirimu. Pekerjaan di dalam komentarnya tetap menunggu.',
           'Untuk review berisi tiga komentar, lewati saja. Baca, kerjakan, selesai. Dan jangan memakainya untuk membantah pemeriksa dengan berkata bahwa ia tidak pernah menulis itu. Lembar ini milikmu, untuk percakapanmu dengan diri sendiri.') },
@@ -250,6 +265,9 @@ export const points: Point[] = [
       { id: 'siapa', title: '3. Siapa yang pertama kamu hubungi, dan apa katanya?', body:
         p('Orang yang kamu telepon ikut membentuk cerita yang kamu ingat. Teman yang langsung berkata “keluar saja” memberi rasa dibela. Teman yang bertanya “apa yang terjadi?” memberi bahan. Dua-duanya sayang kepadamu, dan kamu mungkin butuh keduanya pada waktu yang berbeda.',
           'Kalau tidak ada yang kamu hubungi, berhentilah sebentar di sini. Perasaan salah tempat tumbuh subur saat disimpan sendirian, karena tidak ada yang menguji kalimatnya. Tulis satu nama yang bisa kamu kirimi pesan lain kali.') },
+      { id: 'tetap', title: 'Jeda sebentar: apa yang membuatmu tetap datang?', body:
+        p('Sebelum lanjut, tulis satu hal yang waktu itu masih menarikmu kembali. Mungkin pekerjaannya sendiri, satu rekan yang enak diajak makan siang, atau sekadar gaji yang kamu perlukan. Semuanya sah.',
+          'Jawabannya berguna karena rasa salah tempat cenderung mewarnai seluruh ruangan. Kalau kamu bisa menyebut satu hal yang baik, gambarannya menjadi lebih jernih. Kalau kamu mencari lama dan tidak menemukan satu pun, itu juga informasi, dan sebaiknya jangan disimpan sendirian.') },
       { id: 'sesudah', title: '4. Apa yang terjadi sebulan kemudian?', body:
         p('Untuk kejadian yang sudah lewat, kamu punya keuntungan: akhirnya sudah diketahui.') +
         story('Tiga akhir yang mungkin', 'Cari yang paling dekat dengan kejadianmu.',

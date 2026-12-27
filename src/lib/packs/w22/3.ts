@@ -40,6 +40,10 @@ export const points: Point[] = [
           b('Perbaikan sampingan masuk daftar terpisah.') + ' Format ribuan ditulis di kertas, dikerjakan lain hari, dengan commit sendiri.',
           b('Batas dua.') + ' Begitu ada dua perubahan yang belum dibatalkan, berhenti sebelum menambah yang ketiga.') +
         p('Pagar ketiga sengaja dibuat kasar. Ia mudah diingat ketika kamu lelah, dan orang yang menumpuk percobaan hampir selalu sedang lelah.') },
+      { id: 'sudah', title: 'Kalau tumpukannya sudah telanjur ada', body:
+        p('Mungkin kamu membaca ini sambil duduk di depan tujuh perubahan. Jangan mencoba mengurainya satu per satu dari dalam. Membatalkan perubahan kelima sambil enam lainnya masih aktif hanya menambah gabungan baru yang sama kaburnya.',
+          'Lebih murah kalau semuanya disimpan ke samping, lalu kode dikembalikan ke keadaan pagi. Dari sana, daftar tujuh tadi berubah kegunaannya. Ia menjadi daftar dugaan yang siap diuji satu demi satu, dan sebagian besar mungkin gugur dalam beberapa menit karena kamu sudah tahu cara menjalankannya.',
+          'Yang perlu kamu relakan hanya angka 850. Ia tidak pernah menjadi kemajuan, jadi melepasnya tidak mengurangi apa-apa.') },
       { id: 'batas', title: 'Kalau perbaikannya memang butuh beberapa perubahan', body:
         p('Tidak semua gabungan itu buruk. Ada bug yang lahir dari dua kesalahan yang saling menutupi, sehingga memperbaiki salah satunya malah memperburuk angka. Ada juga perbaikan yang baru masuk akal kalau tiga berkas diubah bersama.',
           'Bedanya terletak pada penjelasan. Dalam perbaikan yang sehat, kamu bisa menyebut peran setiap berkas dan akibatnya kalau berkas itu dikembalikan. Tujuh perubahan di sore itu tidak punya penjelasan seperti itu, termasuk yang ketujuh, yang pembuatnya sendiri lupa kenapa ada di sana.') },
@@ -81,6 +85,9 @@ export const points: Point[] = [
         quote('“Tadi kubilang hampir, kuralat ya. Yang sudah pasti, masalahnya hanya di rute yang jamnya pernah diganti. Penyebabnya belum tahu. Tolong loket jangan dijanjikan sore ini. Jam empat kukabari lagi, walaupun belum ketemu.”') +
         p('Bandingkan nilainya bagi petugas loket. Dengan “hampir”, ia hanya bisa menunggu. Dengan kalimat ini, ia tahu rute mana yang perlu dicek manual, dan rute lain bisa dijual seperti biasa.',
           'Bagi timmu, kalimat itu juga membuka pintu bantuan. Orang bisa menanggapi “hanya rute yang jamnya pernah diganti”. Tidak ada yang bisa menanggapi “hampir”.') },
+      { id: 'buntu', title: 'Kalau tidak ada satu pun yang pasti', body:
+        p('Bisa jadi menit pertama sampai ketiga menghasilkan kertas kosong. Kamu tahu apa yang sudah dicoba, tetapi tidak bisa menyebut satu fakta tentang bugnya. Jangan panik, dan jangan mengarang.',
+          'Cari satu fakta yang murah. Untuk jadwal bus tadi, buka datanya dan hitung barisnya: apakah kota itu memang tercatat dua kali, atau hanya sekali? Pertanyaan itu selesai dalam dua menit dan jawabannya memotong setengah kemungkinan. Baru setelah itu susul rekanmu. “Datanya tercatat dua kali, jadi masalahnya sebelum tampilan” adalah kabar yang jauh lebih baik daripada keheningan sampai sore.') },
       { id: 'penanya', title: 'Kalau kamu yang bertanya', body:
         p('Kadang kamu berada di sisi yang membawa gelas. “Sudah ketemu?” hanya menyediakan jawaban ya, tidak, atau hampir. Coba pertanyaan yang memberi ruang: “Sejauh ini apa yang sudah pasti?” atau “Mau kutemani lihat sebentar?”',
           'Dan ketika seseorang menjawab “belum tahu”, terima dengan biasa saja. Raut kecewa selama satu detik cukup untuk mengajari orang itu berkata “hampir” pada kesempatan berikutnya.') },
@@ -122,6 +129,10 @@ export const points: Point[] = [
           'Pisahkan pembaruan pustaka dari perbaikan bug. Dua-duanya boleh dikerjakan, tetapi dalam giliran berbeda.',
           'Kalau sebuah perubahan ternyata menyentuh dua perilaku, pecah menjadi dua sebelum diuji.',
           'Sebut hasilnya bersama perubahannya: “dengan A saja, 4 detik”.') },
+      { id: 'contoh-dua', title: 'Contoh: Wi-Fi rumah yang lambat', body:
+        p('Panggilan video di rumah sering putus. Kamu memindahkan router ke ruang tengah, mengganti kabel, memperbarui perangkat lunaknya, dan meminta adikmu berhenti mengunduh film. Malam itu panggilannya lancar.',
+          'Seminggu kemudian putus lagi. Sekarang kamu tidak tahu harus mulai dari mana. Router masih di ruang tengah, kabelnya masih baru, jadi dua hal itu sepertinya tidak cukup. Sisanya tinggal dua, dan kamu baru sadar bahwa malam itu bisa saja lancar hanya karena tidak ada yang mengunduh.',
+          'Seandainya langkah yang paling murah dicoba sendirian lebih dulu, yaitu menghentikan unduhan, kamu mungkin tidak perlu membeli kabel. Memisahkan percobaan juga berarti memilih urutan: yang gratis dan mudah dibatalkan berada paling depan.') },
       { id: 'batas', title: 'Kapan menumpuk masih masuk akal', body:
         p('Ada saat ketika tujuanmu memulihkan, dan belajar bisa menyusul. Layanan mati, pemakai tidak bisa masuk, dan kamu punya empat tindakan aman yang sudah dikenal. Jalankan keempatnya. Catat bahwa penyebabnya belum diketahui, lalu cari tahu setelah semuanya tenang.',
           'Menumpuk juga berguna untuk menyaring kelompok. Kamu bisa mematikan lima fitur tambahan sekaligus untuk bertanya “apakah penyebabnya ada di antara lima ini?”. Pertanyaannya memang tentang kelompok, jadi jawabannya jelas. Setelah itu kamu mengecilkan kelompoknya.',
@@ -159,6 +170,9 @@ export const points: Point[] = [
       { id: 'sebaliknya', title: 'Selisih yang membesar bisa jadi kabar baik', body:
         p('Lihat kotak kiri atas. Misalkan ada dua bug lama: satu membuat kurang 1.000, satu membuat lebih 300. Kamu membetulkan yang kedua dengan benar, dan selisihnya naik dari 700 menjadi 1.000.',
           'Kalau yang kamu ikuti hanya besarnya angka, perbaikan yang benar itu akan dibatalkan. Kalau kamu merinci, kamu tahu bahwa 300 tadi memang tidak pernah layak ada, dan yang tersisa sekarang adalah satu bug yang tampil utuh.') },
+      { id: 'rinci', title: 'Merinci tanpa memeriksa semuanya', body:
+        p('Merinci 150 rupiah terdengar melelahkan kalau ada ratusan transaksi. Kamu bisa meminjam tenaga komputer. Simpan daftar nilai per baris sebelum perubahan, simpan lagi sesudahnya, lalu bandingkan kedua berkas itu. Yang muncul hanya baris yang bergeser.',
+          'Biasanya daftarnya pendek dan langsung bercerita. Kalau semua baris yang berubah memiliki diskon, perubahanmu bekerja di wilayah diskon. Kalau yang berubah malah transaksi tanpa diskon, ada pengaruh yang tidak kamu rencanakan, dan itu perlu dijelaskan sebelum melangkah lagi.') },
       { id: 'benar', title: 'Kapan mitosnya ternyata benar', body:
         p('Untuk ukuran yang dibentuk oleh banyak sebab kecil dan semuanya searah, angka yang membaik memang tanda kemajuan. Waktu muat halaman yang turun setelah gambar diperkecil, jumlah error yang berkurang setelah satu penyebab ditutup, atau ukuran aplikasi yang menyusut termasuk jenis ini. Itu pun perlu diukur beberapa kali karena angkanya bisa bergoyang sendiri.',
           'Hitungan uang, stok, dan kehadiran berbeda. Jawabannya tepat satu, dan setiap penyimpangan punya alasan. Di wilayah itu, 850 yang tidak bisa dijelaskan tidak lebih baik daripada 1.000 yang tidak bisa dijelaskan. Bahkan 1.000 yang kamu kenal sejak pagi mungkin lebih berguna, karena setidaknya ia belum dicampuri siapa pun.') },
@@ -198,6 +212,10 @@ export const points: Point[] = [
         p('Dalam contoh ini berlaku aturan kedua. Simpan dengan pesan yang jelas:') +
         pre('git stash push -u -m "jadwal jumat: 4 berkas, waktu.ts tidak jelas"') +
         p('Setelah itu tabel di atas menjadi rencana kerja. Dugaan soal istirahat punya hasil yang paling menarik, jadi ia yang pertama diuji lagi, kali ini sendirian.') },
+      { id: 'kenapa', title: 'Kenapa pertanyaannya hanya dua', body:
+        p('Kamu mungkin tergoda menambah kolom: siapa yang menyarankan, berapa lama, seberapa yakin. Tahan dulu. Audit ini dipakai saat kepala penuh, dan formulir panjang akan dilewati persis ketika dibutuhkan.',
+          'Dua pertanyaan itu dipilih karena saling mengunci. Berkas yang punya dugaan tetapi tidak punya hasil berarti percobaannya belum selesai. Berkas yang punya hasil tetapi tidak punya dugaan berarti kamu melihat sesuatu bergeser tanpa tahu apa yang ditanyakan. Hanya baris yang terisi keduanya yang menambah pengetahuan.',
+          'Kalau kamu bekerja berdua, bacakan tabelnya kepada rekanmu. Baris yang membuatmu bergumam “ini waktu itu kenapa ya” adalah baris yang harus keluar.') },
       { id: 'ulang', title: 'Apa yang muncul setelah dipisah', body:
         story('Dari empat berkas menjadi satu jawaban', 'Contoh hasil. Yang berubah adalah cara membaca, percobaannya hampir sama.',
           { at: 'Bersih', title: 'Jam keempat telat 15 menit', text: 'Tiga kali dibuka, tiga kali sama. Titik awalnya jelas.' },
@@ -255,6 +273,11 @@ export const points: Point[] = [
         p('Kalimat jujur lebih mudah keluar kalau sudah disusun ketika kamu tenang. Isi kerangka ini dengan gaya bicaramu:') +
         quote('“Belum ketemu. Yang sudah pasti [satu fakta]. Sekarang aku sedang memeriksa [satu hal]. Kabar berikutnya [jam].”') +
         p('Kalau kurung pertama tidak bisa diisi, kamu mendapat informasi yang sangat berguna: belum ada satu pun yang pasti. Berhentilah mengubah kode dan cari satu fakta dulu.') },
+      { id: 'dengar', title: 'Siapa yang ikut memakai kata itu?', body:
+        p('Kembali ke hari yang kamu pilih. Setelah kamu berkata “hampir”, apa yang dilakukan orang yang bertanya? Mungkin tidak ada. Mungkin ia menunda rencana cadangan, menenangkan orang lain, atau pulang dengan anggapan bahwa besok pagi sudah beres.') +
+        ul('Kalau kamu tahu akibatnya, tulis dalam satu kalimat. Itu alasan terkuat untuk mengganti jawabanmu lain kali.',
+          'Kalau kamu tidak tahu, pertimbangkan untuk menanyakannya. “Waktu itu jawabanku bikin repot tidak?” adalah pertanyaan pendek yang sering membuka obrolan jujur dua arah.') +
+        p('Bisa jadi orang itu juga mengingat hari ketika ia sendiri berkata hampir kepadamu.') },
       { id: 'langkah', title: 'Satu langkah berikutnya', body:
         p('Pilih satu orang yang paling sering bertanya kepadamu. Beri tahu bahwa mulai sekarang kamu akan menjawab dengan fakta dan jam kabar berikutnya, dan minta ia menagih kalau kamu kembali berkata “hampir”.',
           'Janji kecil kepada satu orang ini lebih kuat daripada tekad di dalam kepala. Dan ketika giliran dia yang tersesat, ia sudah tahu bahwa di dekatmu kalimat “aku belum tahu” boleh diucapkan dengan biasa saja.') },
