@@ -116,7 +116,7 @@ export const points: Point[] = [
         p('Tempelkan kalimat itu di atas daftar penopangnya. Bulan berikutnya, uji apakah masih benar.',
           'Sebagian besar kunjunganmu akan berakhir tanpa temuan, dan itu hasil yang baik. Aplikasi yang tenang memang menyenangkan. Bedanya, kini ketenangannya punya tanggal pemeriksaan terakhir, dan kamu tahu persis kapan harus menengoknya lagi.') +
         p('Kalau kamu bekerja dalam tim, bacakan kalimat itu dalam rapat berikutnya dan lihat apakah semua orang sepakat. Perbedaan jawaban tentang siapa yang akan tahu adalah temuan yang berharga, dan jauh lebih murah ditemukan di ruang rapat daripada pada Senin pagi. Setelah sepakat, tentukan siapa yang akan menengok lagi dan kapan.',
-          'Kemudian ulangi untuk aplikasi kedua, tanpa terburu-buru.') },
+          'Kemudian ulangi untuk aplikasi kedua, tanpa terburu-buru. Satu aplikasi yang sungguh diperiksa lebih berguna daripada sepuluh yang hanya masuk rencana.') },
     ],
   },
 ];

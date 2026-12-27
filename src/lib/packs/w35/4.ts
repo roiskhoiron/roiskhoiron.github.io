@@ -33,7 +33,7 @@ export const points: Point[] = [
       { id: 'geser', title: 'Yang berubah di kepalamu', body:
         p('Sebelum ada daftar, merawat aplikasi berarti merawat kode. Kamu membayangkan berkas, fungsi, dan bug. Sesudahnya terlihat bahwa kode hanya salah satu penghuni, dan sebagian besar penghuni lain bekerja menurut kalender milik orang.',
           'Perubahan itu juga menggeser pembagian tugas. Memperpanjang domain, membaca surel penyedia, atau memastikan kartu kantor aktif tidak membutuhkan programmer. Admin yang teliti bisa memegangnya dengan baik, asalkan barisnya tertulis.') +
-        p('Yang dibutuhkan hanya kejelasan tentang siapa dan kapan.') },
+        p('Yang dibutuhkan hanya kejelasan tentang siapa yang mengerjakan dan kapan batasnya.') },
       { id: 'jaga', title: 'Supaya tidak basi', body:
         p('Daftar seperti ini punya musuh yang sama dengan aplikasinya, yaitu didiamkan. Beberapa kebiasaan kecil menolong:') +
         ul('Simpan di tempat yang bisa dibuka saat servermu mati. Daftar yang tersimpan di server itu sendiri tidak akan menolong.',
@@ -125,7 +125,7 @@ export const points: Point[] = [
       { id: 'domain', title: 'Mobilmu sudah melakukannya', body:
         p('Panel mobil menyalakan semua lampu indikator sebentar ketika kontak diputar. Lampu rem, oli, dan mesin berpijar bersama lalu padam. Banyak orang menganggapnya hiasan. Padahal itu uji tanda: mobil sedang menunjukkan bahwa bohlam peringatannya masih hidup.',
           'Tanpa momen itu, lampu oli yang mati akan terlihat sama persis dengan oli yang sehat. Perancangnya paham bahwa tanda juga bisa rusak, dan tanda yang rusak lebih menyesatkan daripada tidak ada tanda, karena kamu telanjur mengandalkannya.') +
-        p('Karena itu tanda perlu diuji secara berkala, dengan cara semurah memutar kunci kontak. Beberapa detik setiap kali berangkat sudah cukup untuk menjaganya tetap jujur.') },
+        p('Karena itu tanda perlu diuji secara berkala, dengan cara semurah memutar kunci kontak. Beberapa detik setiap kali berangkat sudah cukup untuk menjaga tanda itu tetap jujur.') },
       { id: 'isi', title: 'Mengisi kolom yang kosong', body:
         p('Saat menemukan baris tanpa tanda, jangan langsung membeli alat pemantau. Cocokkan dulu dengan bentuk kegagalannya:') +
         table(['Kalau gagalnya berupa', 'Tanda yang cocok', 'Contoh'],

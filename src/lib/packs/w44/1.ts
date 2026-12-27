@@ -34,6 +34,10 @@ export const points: Point[] = [
       { id: 'pertama', title: 'Kenapa kiriman pertama terasa paling berat', body:
         p('Komentar yang sama akan terasa jauh lebih ringan setahun lagi. Di kiriman pertama, kamu belum punya pembanding. Kamu tidak tahu berapa komentar yang biasa di tim itu, siapa yang memang cerewet soal nama, dan seberapa sering anggota lama juga dikoreksi.',
           'Tanpa pembanding, kamu memakai ukuran yang tersedia: nilai ulangan. Di sekolah, coretan merah yang banyak berarti nilai rendah. Review bekerja dengan tujuan lain. Coretannya dibuat sebelum hasilnya dipakai orang, supaya yang sampai ke pengguna sudah lebih baik. Kodemu juga belum selesai dinilai, karena memang masih dalam proses dibentuk bersama.') },
+      { id: 'pemeriksa', title: 'Kalau kamu yang mengirim komentarnya', body:
+        p('Suatu saat kamu akan duduk di kursi seberang, dan banyak dari kepanikan ini bisa kamu cegah dengan dua kebiasaan. Pertama, kumpulkan komentar lalu kirim sekaligus. Kebanyakan alat review menyediakan mode draf untuk ini, sehingga penerimanya mendapat satu pemberitahuan.',
+          'Kedua, tulis ringkasan di atasnya: “Alurnya sudah enak. Yang wajib cuma soal penyimpanan nominal, sisanya kerapian.” Dua kalimat itu memberi pegangan sebelum angka sempat bicara.',
+          'Kamu juga boleh memintanya sebagai penerima. “Kalau tidak merepotkan, boleh tandai mana yang wajib?” adalah permintaan yang wajar, bahkan dari orang yang baru bergabung kemarin.') },
       { id: 'lakukan', title: 'Yang bisa kamu lakukan sebelum membaca', body:
         p('Kamu tidak perlu menekan rasa cemasnya. Cukup jangan memberinya pekerjaan mengambil keputusan. Tiga hal ini membantu:') +
         ol(b('Tunggu alirannya selesai.') + ' Selama komentar masih berdatangan, gambaranmu pasti belum utuh. Lihat apakah pemeriksanya sudah menandai reviewnya selesai.',
@@ -83,6 +87,9 @@ export const points: Point[] = [
           'Pilih satu komentar yang paling mengganggu, salin ke catatan, lalu tulis di bawahnya: “Kubaca lagi bersama kodenya.” Memindahkan satu kekhawatiran ke tulisan sering cukup untuk melonggarkan sisanya.') +
         quote('“Reviewnya sudah masuk, terima kasih. Aku lagi di luar, kubaca lengkap jam satu ya.”') +
         p('Pesan seperti itu boleh dikirim kalau kamu khawatir dianggap menghilang. Kirim sekali, jangan sambil menjawab isinya.') },
+      { id: 'kembali', title: 'Begitu kamu duduk lagi', body:
+        p('Buka halaman reviewnya di layar besar, dan mulai dari ringkasan pemeriksa kalau ada. Kalimat pembuka itu sering terlewat karena notifikasi hanya menampilkan komentar per baris, padahal di sanalah orang biasanya menulis pendapatnya tentang keseluruhan.',
+          'Lalu gulir sampai bawah tanpa menyentuh apa pun. Rasakan bedanya dengan potongan di layar kunci tadi. “Kenapa di sini…” mungkin berlanjut menjadi “…dipisah? Aku suka, cuma ingin tahu alasannya.” Kamu akan menemukan beberapa tebakanmu di antrean keliru. Ingat kekeliruan itu, karena ia berguna untuk antrean berikutnya: tebakan dari kalimat terpotong tidak layak dipercaya.') },
       { id: 'kecuali', title: 'Saat getar itu memang mendesak', body:
         p('Ada keadaan yang berbeda. Kalau perubahanmu adalah perbaikan untuk gangguan yang sedang merugikan pengguna, tetaplah dekat dengan laptop dan jawab secepat kamu bisa. Tim sedang menunggu, dan jeda satu jam punya harga.',
           'Cara mengenalinya mudah: orang yang benar-benar butuh jawaban segera biasanya akan memanggilmu langsung, lewat telepon atau dengan mendatangi mejamu. Kalau yang datang hanya getar beruntun dari alat review, habiskan dulu makananmu.') },
@@ -116,6 +123,9 @@ export const points: Point[] = [
         p('Kamu bisa menemukan hal serupa di hasil cek kesehatan. Seseorang menerima lembar dengan tujuh tanda bintang di samping angka-angkanya. Belum sempat duduk, ia sudah membayangkan yang terburuk. Setelah dijelaskan petugas, beberapa bintang ternyata hanya bergeser sedikit dari rentang acuan dan saling berkaitan, sedangkan satu perlu diperiksa ulang.',
           'Contoh lain ada di grup orang tua murid. Delapan puluh pesan belum terbaca terlihat seperti masalah besar di sekolah. Isinya bisa saja satu pengumuman seragam yang diikuti puluhan ucapan terima kasih.',
           'Dalam ketiga keadaan itu, jumlah menunjukkan bahwa ada kegiatan. Ia tidak menunjukkan jenis kegiatannya.') },
+      { id: 'dua-arah', title: 'Angka kecil juga bisa menipu', body:
+        p('Prinsip ini bekerja ke dua arah, dan arah sebaliknya lebih jarang disadari. Satu komentar saja terasa melegakan. Kamu membukanya sambil lalu, membalas “siap”, dan bersiap menggabungkan kode.',
+          'Padahal komentar tunggal itu bisa berbunyi, “Data penumpang ini terlihat oleh semua agen, memang sengaja?” Satu kalimat, dan mungkin seluruh rancangannya perlu dipikir ulang. Rasa lega tadi dibentuk oleh jumlah, sama seperti rasa panik pada angka dua puluh. Dua-duanya datang sebelum isinya dibaca, jadi dua-duanya perlu ditahan sebentar.') },
       { id: 'pakai', title: 'Cara memakai prinsip ini', body:
         p('Kamu tidak bisa melarang angka untuk datang lebih dulu. Yang bisa kamu atur adalah wewenangnya. Beri jumlah satu tugas saja, yaitu memperkirakan waktu membaca. Dua puluh komentar berarti sediakan setengah jam yang tenang. Tiga komentar berarti bisa dibaca sekarang.',
           'Semua keputusan lain menunggu isi: apakah kodenya perlu dirombak, apakah tanggalnya mundur, apakah kamu perlu bertanya. Kalau di kepalamu muncul kalimat yang mengandung angka, misalnya “masa sampai dua puluh”, tahan dan ganti dengan pertanyaan “apa saja topiknya?”') },
@@ -154,6 +164,13 @@ export const points: Point[] = [
         p('Kalau kamu percaya kode yang jalan pantas bebas komentar, setiap catatan akan terasa seperti tuduhan. Kamu membalas dengan “tapi ini sudah kucoba”, sementara yang ditanyakan adalah hal lain. Percakapannya berputar tanpa bertemu.',
           'Kerugian yang lebih sunyi terjadi sebelum mengirim. Kamu memeriksa hasil berkali-kali dan tidak pernah membaca ulang kodenya sebagai orang asing. Padahal beberapa menit membaca ulang bisa menangkap banyak hal yang nantinya muncul sebagai komentar.',
           'Keyakinan ini juga membuatmu keliru menilai rekan. Ketika seseorang memberi banyak catatan pada kode yang berjalan, kamu menyebutnya mencari-cari. Bisa jadi ia hanya menjawab pertanyaan yang belum sempat kamu ajukan.') },
+      { id: 'baca-ulang', title: 'Baca ulang sebagai orang asing', body:
+        p('Cara termurah untuk merasakan sudut pandang pemeriksa adalah meminjam kursinya. Sebelum mengirim, buka tampilan perubahannya di alat review, tempat yang sama dengan yang akan dilihat rekanmu. Jangan baca di editor, karena di sana matamu sudah hafal.') +
+        ul('Berhenti di setiap nama yang harus kamu ingat-ingat artinya.',
+          'Tunjuk setiap pemanggilan jaringan atau penyimpanan, lalu tanyakan apa yang terlihat kalau itu gagal.',
+          'Cari angka dan teks yang muncul tanpa penjelasan.',
+          'Hapus sisa percobaan, seperti log dan baris yang dimatikan.') +
+        p('Untuk fitur perpanjangan tadi, pembacaan seperti ini kemungkinan besar sudah menemukan angka 7 dan tombol yang bisa ditekan dua kali. Kamu masih akan menerima komentar tentang hal yang memang tidak bisa kamu ketahui sendiri, dan itu bagian yang paling berharga.') },
       { id: 'ganti', title: 'Keyakinan yang lebih berguna', body:
         p('Coba ganti dengan ini: ' + b('kode yang jalan adalah syarat untuk mulai direview.') + ' Mencoba kode adalah bagianmu, supaya pemeriksa tidak menghabiskan waktu pada hal yang langsung gagal. Setelah itu barulah percakapan yang lebih menarik dimulai.',
           'Kamu bisa membantu percakapan itu dengan menuliskan apa yang sudah dan belum dicoba saat mengirim:') +
@@ -206,6 +223,10 @@ export const points: Point[] = [
           'Aku tahu komentar mana yang belum kupahami.',
           'Aku tidak sedang lapar, terburu-buru, atau berdiri di antrean.') +
         p('Butir kelima terdengar remeh, tetapi keadaan badanmu ikut membentuk nada balasanmu.') },
+      { id: 'gagal', title: 'Tempat praktik ini biasanya gagal', body:
+        p('Kegagalan pertama adalah mengintip. Kamu sudah membisukan lonceng, tetapi tab reviewnya tetap terbuka di sebelah pekerjaan lain. Tutup tabnya. Tautannya tidak akan hilang.',
+          'Kegagalan kedua adalah jam yang bergeser. Pukul dua datang bersamaan dengan rapat, lalu kamu menundanya tanpa memberi kabar. Pindahkan ke jam yang jelas dan sampaikan perubahannya, supaya rekanmu tidak menebak-nebak.',
+          'Kegagalan ketiga lebih halus: membaca sekaligus, lalu langsung mengerjakan semuanya sekaligus juga. Jam khusus ini hanya untuk memahami. Kalau pekerjaannya ternyata besar, masukkan ke rencana besok dan sampaikan perkiraannya sore ini.') },
       { id: 'sesuaikan', title: 'Menyesuaikannya dengan timmu', body:
         p('Di tim yang tersebar di beberapa zona waktu, satu jam baca per hari mungkin terlalu lambat. Coba dua waktu tetap, misalnya setelah makan siang dan sebelum pulang. Prinsipnya sama: kamu yang memanggil komentar, bukan sebaliknya.',
           'Di tim yang duduk berdekatan, alat review kadang bisa diganti sebagian dengan duduk berdua selama lima belas menit. Tetap minta hal pentingnya ditulis, supaya ada jejaknya.',
@@ -246,6 +267,11 @@ export const points: Point[] = [
           ['Ubah', 'Kirim komentar sekaligus, dengan satu ringkasan di atas.'],
           ['Teruskan', 'Orang baru belajar bahwa ramai itu biasa.']) +
         p('Satu kalimat pembuka sudah berpengaruh besar. “Jangan kaget sama jumlahnya, kebanyakan soal nama. Yang penting cuma nomor empat” menghemat satu siang yang buruk bagi seseorang.') },
+      { id: 'sekarang', title: 'Bandingkan dengan review terakhirmu', body:
+        p('Sekarang letakkan dua kejadian berdampingan: review pertama dan review yang paling baru. Apa yang berubah pada satu jam sesudahnya?',
+          'Kalau kamu sekarang membaca lebih tenang, cari tahu penyebabnya. Mungkin kamu sudah mengenal pemeriksanya, mungkin kamu sudah tahu kebiasaan tim. Itu berarti ketenanganmu bergantung pada tempat, dan bisa hilang ketika kamu pindah. Ada baiknya kebiasaannya ditulis supaya ikut terbawa.',
+          'Kalau rasanya masih sama beratnya, perhatikan apakah ada topik yang selalu kembali. Rasa takut yang bertahan lama kadang menunjuk pada satu celah pengetahuan yang bisa dipelajari dalam beberapa sore. Bisa juga ia menunjuk pada cara tim memberi masukan yang memang kasar, dan itu layak dibicarakan dengan ketua tim.',
+          'Kalau tidak ada yang berubah karena kamu jarang direview, itu juga jawaban. Mintalah seseorang membaca satu perubahan kecilmu. Tanpa pembaca, kamu hanya punya pendapatmu sendiri tentang kode itu.') },
       { id: 'langkah', title: 'Satu langkah dari sini', body:
         p('Pilih satu saja, sesuai jawabanmu tadi:') +
         ul('Kalau kamu cenderung bereaksi terlalu cepat, tulis di kertas tempel: “baca sampai habis dulu.” Tempel di dekat layar.',

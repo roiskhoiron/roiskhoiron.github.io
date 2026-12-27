@@ -146,7 +146,8 @@ export const points: Point[] = [
           'Kekeliruannya terjadi satu langkah sesudahnya, saat pengetahuan tentang ' + b('sebagian') + ' dipakai untuk menaksir ' + b('keseluruhan') + '.') },
       { id: 'senyap', title: 'Bagian yang senyap paling mudah terlupa', body:
         p('Pengetahuanmu tentang aplikasi dibentuk oleh keluhan. Halaman pinjaman sering bermasalah, jadi kamu hafal isinya. Halaman pembagian sisa hasil usaha hanya dibuka setahun sekali dan selalu benar, jadi tidak seorang pun membicarakannya.',
-          'Bagian yang tidak pernah rewel sering kali tenang karena dulu ada yang mengerjakannya dengan teliti. Ia sudah memuat pembulatan yang disepakati pengurus, anggota yang keluar di tengah tahun, dan simpanan yang diwariskan. Saat kamu menyebut “tiga bulan”, bagian ini tidak ikut dihitung, karena ia bahkan tidak muncul di ingatan.') +
+          'Bagian yang tidak pernah rewel sering kali tenang karena dulu ada yang mengerjakannya dengan teliti. Ia sudah memuat pembulatan yang disepakati pengurus, anggota yang keluar di tengah tahun, dan simpanan yang diwariskan. Saat kamu menyebut “tiga bulan”, bagian ini tidak ikut dihitung, karena ia bahkan tidak muncul di ingatan.',
+          'Pemakainya juga jarang mengingatkan. Pengurus mengira kamu tahu bahwa halaman itu ada, karena bagi mereka ia sama nyatanya dengan halaman pinjaman.') +
         iceberg('Aplikasi koperasi di ingatanmu', 'Yang di atas sering kamu buka. Yang di bawah tetap harus ada di versi baru.', 'Pinjaman, angsuran, data anggota',
           'Pembagian hasil usaha tahunan', 'Anggota keluar di tengah tahun', 'Cetak kartu untuk anggota lansia', 'Berkas laporan untuk dinas', 'Pindah buku antarcabang') },
       { id: 'biaya', title: 'Apa yang dibayar karena mitos ini', body:
@@ -180,7 +181,8 @@ export const points: Point[] = [
     sections: [
       { id: 'siap', title: 'Yang kamu perlukan', body:
         p('Siapkan satu jam, riwayat tiket atau catatan commit, dan satu rekan kalau ada. Lipat kertas menjadi empat bagian. Setiap bagian menampung satu pertanyaan.',
-          'Contoh yang akan kita isi adalah aplikasi bengkel motor: menerima kendaraan, mencatat suku cadang, menghitung ongkos, dan mencetak nota. Kamu dan satu rekan merawatnya, dan kalian berdua ingin memulai dari awal.') },
+          'Contoh yang akan kita isi adalah aplikasi bengkel motor: menerima kendaraan, mencatat suku cadang, menghitung ongkos, dan mencetak nota. Kamu dan satu rekan merawatnya, dan kalian berdua ingin memulai dari awal.',
+          'Isi bersama kalau bisa. Kertas yang diisi berdua mengurangi kemungkinan bahwa isinya hanya kekesalan satu orang.') },
       { id: 'satu', title: 'Kotak 1: tiga pekerjaan terlama', body:
         p('Tulis tiga pekerjaan terakhir yang terasa jauh lebih lama dari seharusnya, lalu tempat macetnya. Ambil dari riwayat, jangan dari ingatan. Ingatan menyimpan yang paling menyebalkan, sedangkan riwayat menyimpan yang benar-benar memakan hari. Hitung dari hari pekerjaan mulai disentuh sampai benar-benar dipakai, termasuk perbaikan susulannya.') +
         table(['Pekerjaan', 'Lama', 'Macet di mana'],
@@ -234,7 +236,8 @@ export const points: Point[] = [
           ['“Ini maksudnya apa?”', 'Alasannya hilang. Obatnya bertanya dan mencatat.'],
           ['“Kok yang sana ikut rusak?”', 'Ada keterikatan tersembunyi. Obatnya tes dan pemisahan.'],
           ['“Siapa sih yang nulis begini?”', 'Kamu kesal. Istirahat dulu, lalu baca ulang.']) +
-        p('Keempatnya bisa berujung pada keinginan yang sama, tetapi hanya sedikit yang menuntut kode dibuang seluruhnya. Baris terakhir sering berakhir lucu, karena riwayatnya kadang menunjuk ke namamu sendiri.') },
+        p('Keempatnya bisa berujung pada keinginan yang sama, tetapi hanya sedikit yang menuntut kode dibuang seluruhnya. Baris terakhir sering berakhir lucu, karena riwayatnya kadang menunjuk ke namamu sendiri.',
+          'Kalau kamu ingat dua kalimat sekaligus, pilih yang terucap lebih dulu.') },
       { id: 'ujung', title: 'Lalu, jadi ditulis ulang?', body:
         ul(b('Tidak jadi, dan pekerjaannya tetap selesai.') + ' Artinya kode itu masih bisa diubah, hanya mahal. Cari tahu berapa mahalnya, karena angka itu bahan usul yang bagus. Tanpa angka, orang lain hanya melihat bahwa pekerjaannya toh selesai.',
           b('Tidak jadi, dan kamu menambalnya diam-diam.') + ' Tambalan itu akan menyambut orang berikutnya. Tinggalkan catatan tentang apa yang kamu tahu saat itu.',

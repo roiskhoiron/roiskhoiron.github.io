@@ -61,14 +61,16 @@ export const points: Point[] = [
       { id: 'terjadi', title: 'Yang sedang terjadi di balik layar', body:
         p('Mencari contoh surat memberi kelegaan singkat. Selama beberapa menit kamu membayangkan ada pintu, dan pintu itu bisa dibuka. Itu alasan pencarian semacam ini mudah berulang: ia menenangkan tanpa menuntut apa-apa.',
           'Masalahnya, setelah halaman ditutup, pekerjaan besok masih persis sama dan jam tidurmu berkurang. Bebannya belum disentuh, hanya ditinggal sebentar. Maka pekan berikutnya kamu kembali ke kolom yang sama.',
-          'Jadi pencarian itu sendiri tidak salah. Ia adalah gejala yang ramah, semacam ketukan pelan. Yang perlu diperiksa adalah berapa kali ketukan itu sudah terdengar dan belum pernah dijawab.') },
+          'Jadi pencarian itu sendiri tidak salah. Ia adalah gejala yang ramah, semacam ketukan pelan. Yang perlu diperiksa adalah berapa kali ketukan itu sudah terdengar dan belum pernah dijawab.',
+          'Ada satu hal lagi. Pencarian itu berlangsung sendirian dan tidak meninggalkan jejak bagi orang lain. Teman setimmu melihatmu hadir di rapat Senin. Orang rumah melihatmu berangkat tepat waktu. Dari luar kamu tampak baik, jadi tidak ada yang tahu bahwa kamu perlu ditanya.') },
       { id: 'tanda', title: 'Tanda awal yang bentuknya biasa saja', body:
         ul('Kamu menghitung sisa jam libur sejak Minggu siang.',
           'Kegiatan yang biasanya kamu suka terasa seperti pengisi waktu sebelum Senin.',
           'Pertanyaan ringan dari orang rumah terasa seperti gangguan.',
           'Kamu menunda tidur, karena tidur berarti pagi datang lebih cepat.',
           'Kamu mengecek grup kantor berkali-kali meski tidak ada yang memanggil.') +
-        p('Satu tanda pada satu malam tidak berarti banyak. Beberapa tanda yang datang bersama, pekan demi pekan, layak kamu ceritakan kepada seseorang. Daftar ini tidak untuk menyimpulkan kondisi kesehatanmu; ia sekadar membantu kamu sadar lebih cepat.') },
+        p('Satu tanda pada satu malam tidak berarti banyak. Beberapa tanda yang datang bersama, pekan demi pekan, layak kamu ceritakan kepada seseorang. Daftar ini tidak untuk menyimpulkan kondisi kesehatanmu; ia sekadar membantu kamu sadar lebih cepat.',
+          'Kadang orang di dekatmu lebih dulu melihatnya. “Kamu sekarang jarang keluar kamar kalau hari Minggu” bisa terdengar seperti protes. Coba dengarkan sekali lagi sebagai pengamatan. Mereka menyaksikan perubahan yang dari dalam terasa pelan sekali.') },
       { id: 'sepuluh', title: 'Sepuluh menit setelah kamu sadar', body:
         p('Begitu kamu menangkap dirimu sedang mengetik kalimat yang sama, kamu punya kesempatan kecil untuk memilih langkah lain.') +
         story('Dari layar kembali ke kamar', 'Menitnya hanya perkiraan. Berhenti di langkah mana pun sudah lumayan.',
@@ -82,6 +84,7 @@ export const points: Point[] = [
         p('Kalau pertanyaan itu datang lagi, kamu bisa menyiapkan jawaban yang jujur tetapi tetap pendek:') +
         quote('“Belum makan ternyata. Lagi kepikiran kerjaan, tapi belum bisa cerita sekarang.”') +
         p('Kalimat itu memberi tahu dua hal: ada sesuatu, dan kamu yang menentukan waktunya. Orang yang menyayangimu biasanya lebih tenang mendengar itu daripada menebak-nebak dari pintu.',
+          'Tentukan juga kelanjutannya kalau kamu sanggup: “besok habis makan malam ya”. Waktu yang disebut membuat cerita itu lebih mungkin benar-benar terjadi.',
           'Kalau kamu tinggal sendiri, kirim versi tulisnya kepada satu teman. Kirim saja sebelum sempat dirapikan.') },
       { id: 'batas', title: 'Kalau malamnya terlalu berat', body:
         p('Sepuluh menit tadi dirancang untuk rasa berat yang masih bisa kamu ajak duduk. Ada malam yang tidak seperti itu. Kalau kamu merasa tidak sanggup menanggungnya, atau merasa tidak aman dengan dirimu sendiri, lewati semua langkah dan hubungi seseorang sekarang juga: orang yang kamu percaya, tenaga profesional, atau layanan darurat di tempatmu.',
@@ -98,7 +101,8 @@ export const points: Point[] = [
       { id: 'prinsip', title: 'Perasaan sebagai kabar', body:
         p('Prinsipnya begini: ' + b('rasa berat yang berulang adalah informasi yang layak didengar, sedangkan keputusan butuh informasi yang lebih lengkap.'),
           'Kata “berulang” penting. Satu malam yang berat bisa datang dari apa saja: kurang tidur, cuaca, pertengkaran kecil, makan terlalu larut. Kamu tidak bisa menarik banyak kesimpulan darinya. Ketika malam yang mirip datang lima atau enam kali, kebetulan mulai menjadi penjelasan yang kurang meyakinkan. Ada sesuatu yang tetap ada di balik malam-malam yang berbeda itu.',
-          'Kata “didengar” juga penting. Mendengar berarti memberi tempat, bertanya, dan mencatat. Menuruti berarti langsung bertindak sesuai kalimat pertamanya.') },
+          'Kata “didengar” juga penting. Mendengar berarti memberi tempat, bertanya, dan mencatat. Menuruti berarti langsung bertindak sesuai kalimat pertamanya.',
+          'Di antara keduanya ada kesalahan ketiga yang paling umum, yaitu membungkam. Kamu menambah kopi, menaikkan volume musik, dan berkata kepada diri sendiri bahwa semua orang juga begini. Rasa itu diam sebentar, lalu kembali pekan berikutnya dengan suara lebih keras.') },
       { id: 'kenapa', title: 'Kenapa kalimat pertamanya sering kurang tepat', body:
         p('Perasaan pandai memberi tahu bahwa ada yang tidak beres. Ia kurang pandai menjelaskan letaknya. Kepala yang lelah lalu mengisi kekosongan itu dengan penjelasan yang paling siap, dan penjelasan paling siap untuk urusan kantor adalah “aku harus keluar”.') +
         table(['Yang terdengar', 'Yang mungkin sedang diminta'],
@@ -106,11 +110,13 @@ export const points: Point[] = [
           ['“Aku tidak sanggup.”', 'Beban yang dikurangi, atau bantuan untuk satu bagian'],
           ['“Semua orang menungguku.”', 'Satu janji yang perlu dibicarakan ulang'],
           ['“Percuma cerita.”', 'Seseorang yang mau mendengar tanpa menghakimi']) +
-        p('Kolom kanan memakai kata “mungkin” dengan sengaja. Hanya kamu yang bisa memeriksanya, dan pemeriksaan itu lebih mudah dilakukan bersama orang lain.') },
+        p('Kolom kanan memakai kata “mungkin” dengan sengaja. Hanya kamu yang bisa memeriksanya, dan pemeriksaan itu lebih mudah dilakukan bersama orang lain.',
+          'Cara memeriksanya bisa sederhana: bayangkan permintaan di kolom kanan sudah dipenuhi. Janji yang mencekik itu sudah dibicarakan dan tenggatnya mundur. Apakah kalimat di kolom kiri masih sama kuatnya? Kalau melunak, kamu menemukan salah satu sumbernya. Kalau tidak berubah, kamu belum salah apa-apa. Coba baris yang lain.') },
       { id: 'bidang', title: 'Pelajaran dari pelari', body:
         p('Pelari mengenal dua jenis rasa sakit. Ada pegal setelah latihan yang hilang dalam sehari dua hari. Ada nyeri di titik yang sama yang muncul setiap kali berlari, sedikit lebih awal dari kemarin.',
           'Nyeri jenis kedua tidak otomatis berarti ia harus berhenti berlari selamanya. Penyebabnya bisa sepatu yang sudah aus, jarak yang ditambah terlalu cepat, atau cedera yang perlu diperiksa ahlinya. Yang jelas, memaksakan diri sambil berkata “ah, biasa” jarang menjadi rencana yang baik.',
-          'Pelari yang berpengalaman mencatat: kilometer berapa mulai sakit, sepatu mana, tidur berapa jam. Catatan itu membuat obrolan dengan pelatih atau dokter jauh lebih jelas. Rasa beratmu terhadap Senin bisa diperlakukan dengan rasa hormat yang sama.') },
+          'Pelari yang berpengalaman mencatat: kilometer berapa mulai sakit, sepatu mana, tidur berapa jam. Catatan itu membuat obrolan dengan pelatih atau dokter jauh lebih jelas. Rasa beratmu terhadap Senin bisa diperlakukan dengan rasa hormat yang sama.',
+          'Perhatikan juga apa yang tidak dilakukan pelari itu. Ia tidak menghina kakinya karena sakit. Ia tidak membandingkannya dengan kaki orang lain. Ia menganggap nyeri itu nyata lebih dulu, lalu mencari penyebabnya.') },
       { id: 'mendengar', title: 'Mendengar dengan tiga keterangan', body:
         p('Tidak perlu jurnal yang indah. Setiap kali rasa itu datang, catat tiga hal singkat:') +
         ul(b('Kapan.') + ' Hari dan jamnya. Rasa yang selalu datang sebelum rapat tertentu bercerita lain dari rasa yang menetap sepanjang hari.',
@@ -142,13 +148,15 @@ export const points: Point[] = [
           'Garis lurus itulah yang keliru. Ia menganggap syukur dan lelah duduk di satu kursi, sehingga salah satunya harus berdiri.') },
       { id: 'dua', title: 'Dua hal yang bisa tinggal bersama', body:
         p('Seorang ibu bisa sangat mencintai bayinya dan tetap kelelahan bangun tiga kali semalam. Pemilik warung bisa berterima kasih warungnya ramai dan tetap pegal berdiri sejak subuh. Tidak ada yang menuduh mereka kurang cinta atau kurang syukur karena mengaku lelah.',
-          'Pekerjaan kantoran pun begitu. Kamu bisa menghargai gajinya, menyukai sebagian teman setimnya, dan tetap merasa berat menjalani hari-harinya. Rasa syukur menjawab pertanyaan “apa yang baik di sini?”. Rasa berat menjawab “apa yang sedang membebani?”. Dua pertanyaan, dua jawaban, satu kepala yang sama.') },
+          'Pekerjaan kantoran pun begitu. Kamu bisa menghargai gajinya, menyukai sebagian teman setimnya, dan tetap merasa berat menjalani hari-harinya. Rasa syukur menjawab pertanyaan “apa yang baik di sini?”. Rasa berat menjawab “apa yang sedang membebani?”. Dua pertanyaan, dua jawaban, satu kepala yang sama.',
+          'Coba tukar posisinya supaya lebih jelas. Kalau seseorang mengeluh sepatunya sempit, kita tidak menjawab bahwa banyak orang tidak punya sepatu. Kita bertanya bagian mana yang menekan. Sepatu itu tetap berharga, dan tetap sempit.') },
       { id: 'harga', title: 'Harga dari rasa bersalah', body:
         p('Ketika rasa bersalah ditambahkan, beban aslinya tidak pergi. Kamu sekarang memikul dua: lelahnya, dan malu karena lelah. Ada akibat lain yang lebih sunyi.') +
         ul(b('Kamu berhenti bercerita.') + ' Kalau keluhan dianggap tanda tidak bersyukur, diam menjadi pilihan paling aman.',
           b('Kamu berhenti memperbaiki.') + ' Meminta satu tugas dipindahkan terasa lancang, padahal mungkin itu yang dibutuhkan.',
           b('Kamu memaksa lebih keras.') + ' Lembur dijadikan bukti terima kasih, dan tidur yang jadi ongkosnya.') +
-        p('Orang yang mengucapkan kalimat tadi biasanya bermaksud menghibur. Ia ingin kamu melihat sisi terang. Hanya saja yang sampai ke telingamu adalah “perasaanmu tidak sah”.') },
+        p('Orang yang mengucapkan kalimat tadi biasanya bermaksud menghibur. Ia ingin kamu melihat sisi terang. Hanya saja yang sampai ke telingamu adalah “perasaanmu tidak sah”.',
+          'Lama-lama kamu belajar menyaring cerita sebelum diucapkan. Yang keluar hanya versi yang aman, lengkap dengan penutup “tapi ya disyukuri saja”. Orang di sekitarmu pun menyimpulkan bahwa kamu sedang baik, dan tidak ada yang menawarkan bantuan.') },
       { id: 'ganti', title: 'Kalimat yang lebih menolong', body:
         p('Lain kali kalau temanmu berkata ingin berhenti, tahan sebentar perbandingan dan nasihatnya. Coba ganti dengan pertanyaan yang membuka.') +
         vs('Menanggapi teman yang ingin berhenti', 'Yang sering keluar', 'Yang bisa dicoba',
@@ -157,7 +165,8 @@ export const points: Point[] = [
           ['“Bersyukur saja.”', '“Kedengarannya capek sekali.”'],
           ['“Ya sudah, keluar saja.”', '“Mau ditemani memikirkannya?”']) +
         p('Pertanyaan “sejak kapan” punya kelebihan. Ia mudah dijawab, tidak menilai, dan membantu temanmu melihat sendiri apakah ini pekan yang buruk atau sudah berlangsung lama.',
-          'Kalimat yang sama bisa kamu arahkan ke diri sendiri. Kalau suara di kepalamu berkata “kamu ini kurang bersyukur”, tanyakan balik, “Sejak kapan rasanya berat?” Suara kedua itu lebih ingin tahu, dan rasa ingin tahu lebih berguna daripada hukuman.') },
+          'Kalimat yang sama bisa kamu arahkan ke diri sendiri. Kalau suara di kepalamu berkata “kamu ini kurang bersyukur”, tanyakan balik, “Sejak kapan rasanya berat?” Suara kedua itu lebih ingin tahu, dan rasa ingin tahu lebih berguna daripada hukuman.',
+          'Kalau kamu sudah telanjur mengucapkan kalimat di kolom kiri kepada seseorang, itu masih bisa dibetulkan. Kirim pesan pendek: “Kemarin aku malah menasihati. Kalau kamu masih mau cerita, aku mau dengar.”') },
       { id: 'kebenaran', title: 'Bagian yang memang benar', body:
         p('Mitos ini menyimpan sebutir kebenaran. Kalau pekanmu sedang buruk, perhatianmu menyempit, dan hal-hal baik jadi tidak terlihat. Mengingat rekan yang selalu membantumu atau tugas yang kamu nikmati bisa membuat gambarnya lebih utuh sebelum kamu memutuskan apa pun.',
           'Bedanya terletak pada siapa yang memakainya dan untuk apa. Syukur yang kamu temukan sendiri, untuk melihat lebih jelas, terasa lapang. Syukur yang disodorkan orang lain untuk menutup pembicaraan terasa seperti pintu yang dibanting pelan.',
@@ -178,7 +187,8 @@ export const points: Point[] = [
     sections: [
       { id: 'butuh', title: 'Yang kamu perlukan', body:
         p('Selembar kertas bekas dan pulpen. Sengaja kertas, karena HP membawa serta grup kantor, notifikasi, dan godaan membuka tiket. Siapkan sepuluh menit, lebih baik sebelum kamu naik ke kasur supaya kasurnya tetap untuk tidur.',
-          'Tujuan latihan ini sempit: membuat malam ini lebih mungkin dipakai istirahat. Ia tidak dimaksudkan menyelesaikan masalah besar di kantormu.') },
+          'Tujuan latihan ini sempit: membuat malam ini lebih mungkin dipakai istirahat. Ia tidak dimaksudkan menyelesaikan masalah besar di kantormu.',
+          'Kenapa ditulis, tidak cukup dipikirkan? Selama masih di kepala, setiap urusan terasa sama besar dan sama dekat. Begitu berjajar di kertas, kamu bisa melihat bahwa satu baris adalah tugas, baris lain hanya dugaan, dan baris lain lagi bahkan tidak terkait kantor.') },
       { id: 'langkah', title: 'Empat langkahnya', body:
         ol(b('Tulis semua yang kamu cemaskan soal besok.') + ' Tanpa urutan, tanpa disaring. Hal konyol pun masuk.',
           b('Lingkari satu yang benar-benar harus terjadi besok pagi.') + ' Satu saja. Kalau ada dua, tanyakan mana yang akibatnya paling terasa bila baru dikerjakan siang.',
@@ -197,10 +207,12 @@ export const points: Point[] = [
         p('Yang dilingkari: tiket laporan. Alasannya sederhana. Orang sedang menunggu, dan ketakutan soal rapat menempel ke sana. Kalau tiket itu punya kabar, dua baris ikut mengecil.',
           'Langkah pertamanya bukan “selesaikan laporan”. Itu terlalu besar untuk ditulis malam-malam. Yang ditulis:') +
         quote('“Jam 08.30, kirim pesan ke bagian administrasi klinik: laporannya belum selesai, penyebabnya ini, kabar berikutnya Selasa sore.”') +
-        p('Sekarang Senin punya awal yang jelas. Sisa daftarnya masih ada, tetapi sudah pindah ke kertas dan tidak ikut naik ke kasur.') },
+        p('Sekarang Senin punya awal yang jelas. Sisa daftarnya masih ada, tetapi sudah pindah ke kertas dan tidak ikut naik ke kasur.',
+          'Esok paginya, buka lipatan itu sebelum membuka grup kantor. Kerjakan langkah pertamanya, baru lihat yang lain. Urutan ini kecil tetapi terasa: harimu dimulai dari sesuatu yang kamu pilih sendiri, sebelum permintaan orang lain berdatangan.') },
       { id: 'besar', title: 'Baris yang tidak bisa dilingkari', body:
         p('Baris terakhir pada contoh tadi layak mendapat perhatian khusus. “Aku tidak cocok di sini” terlihat seperti butir biasa di antara butir lain, padahal ia tidak bisa dikerjakan pada pukul setengah sembilan pagi.',
           'Beri tanda bintang, lalu tulis kapan dan bersama siapa kamu akan membahasnya. “Rabu, makan siang, dengan senior yang kupercaya” sudah cukup. Dengan begitu pertanyaannya tidak diabaikan dan tidak pula dipaksa selesai malam ini.',
+          'Kenapa tidak dijawab sekarang saja? Karena pertanyaan itu butuh bahan yang tidak tersedia pada malam hari: kepala yang segar, contoh yang seimbang, dan seseorang yang bisa menanggapi. Menundanya ke waktu yang jelas berbeda dari menghindarinya.',
           'Kalau baris yang sama muncul di kertas pekan demi pekan, simpan kertas-kertasnya. Tumpukan itu akan membantumu menjelaskan kepada orang lain bahwa ini sudah berlangsung lama.') },
       { id: 'macet', title: 'Kalau langkahnya macet', body:
         ul(b('Daftarnya tidak habis-habis.') + ' Pasang batas lima menit. Yang belum tertulis akan muncul lagi kalau memang penting.',
@@ -237,13 +249,15 @@ export const points: Point[] = [
           ['Menonton film sampai habis', 'Mengganti film tiga kali'],
           ['Tidur pukul sebelas', 'Tidur pukul satu'],
           ['Cerita soal kerja saat makan', 'Menjawab “biasa saja”']) +
-        p('Contoh itu menunjukkan pergeseran di beberapa tempat sekaligus. Punyamu mungkin berbeda, mungkin juga tidak bergeser sama sekali.') },
+        p('Contoh itu menunjukkan pergeseran di beberapa tempat sekaligus. Punyamu mungkin berbeda, mungkin juga tidak bergeser sama sekali.',
+          'Kalau ingatanmu tentang tahun lalu kabur, tidak perlu dipaksa. Tanyakan kepada orang yang tinggal bersamamu, “Dulu hari Minggu aku biasanya ngapain, ya?” Jawaban mereka sering memuat hal yang sudah kamu lupakan, misalnya kamu dulu rajin menyiram tanaman atau menelepon adikmu.') },
       { id: 'tanya', title: 'Empat pertanyaan, dan arti jawabannya', body:
         ol(b('Kapan rasa enggan itu mulai muncul?') + ' Kalau kamu bisa menunjuk bulannya, ingat apa yang berubah saat itu: atasan baru, proyek baru, pindah rumah, orang sakit. Kalau rasanya sudah selalu ada, itu juga jawaban yang patut diceritakan.',
           b('Apa yang pertama kali terbayang?') + ' Kalau tugas tertentu, bebannya mungkin punya alamat. Kalau wajah seseorang, urusannya ada pada hubungan kerja. Kalau hanya kabut, tidur dan istirahat bisa menjadi tempat pertama untuk diperiksa.',
           b('Apa yang terjadi pada Senin siang?') + ' Bila rasanya sudah mencair, mungkin yang berat adalah perpindahannya. Bila tetap sama sampai Kamis, ada sesuatu yang menemani sepanjang pekan.',
           b('Siapa yang tahu Minggu malammu seperti ini?') + ' Jawaban “tidak ada” sering kali lebih penting daripada tiga jawaban sebelumnya.') +
-        p('Jangan mencari kesimpulan yang terlalu rapi. Dua dari empat jawaban yang jujur sudah memberi bahan untuk mengobrol.') },
+        p('Jangan mencari kesimpulan yang terlalu rapi. Dua dari empat jawaban yang jujur sudah memberi bahan untuk mengobrol.',
+          'Perhatikan juga reaksimu saat membaca pertanyaannya. Ada yang ingin segera dijawab, ada yang membuatmu ingin menggulir ke bawah. Yang kedua tidak harus dijawab sekarang. Cukup tandai, karena mungkin itulah yang lebih enak dibahas berdua daripada sendirian.') },
       { id: 'baik', title: 'Kalau malammu ternyata baik-baik saja', body:
         p('Syukurlah, dan jangan merasa harus menemukan masalah. Coba perhatikan apa yang membuatnya baik. Mungkin kamu punya kebiasaan makan bersama, jarak yang tegas dari grup kantor, atau atasan yang tidak mengirim pesan pada hari libur.',
           'Hal-hal itu mudah dianggap wajar sampai hilang. Tulis satu atau dua, supaya kamu tahu apa yang perlu dijaga ketika pekerjaan bertambah padat.',
@@ -255,7 +269,8 @@ export const points: Point[] = [
           ['Berubah sejak bulan tertentu', 'Ceritakan perubahan itu kepada orang dekat'],
           ['Belum ada yang tahu', 'Kirim satu pesan hari ini'],
           ['Terasa berat dan tidak mereda', 'Cari waktu bertemu psikolog atau konselor']) +
-        p('Cukup satu baris. Orang yang sedang lelah tidak butuh lima program perbaikan diri. Kalau dua baris cocok untukmu, dahulukan yang melibatkan orang lain.') },
+        p('Cukup satu baris. Orang yang sedang lelah tidak butuh lima program perbaikan diri. Kalau dua baris cocok untukmu, dahulukan yang melibatkan orang lain.',
+          'Tentukan kapan langkah itu dilakukan, sampai ke harinya. “Kapan-kapan aku cerita” mudah hilang. “Selasa, pulang kerja, telepon kakak” punya peluang lebih besar untuk terjadi.') },
       { id: 'cerita', title: 'Boleh diceritakan, boleh disimpan', body:
         p('Pertanyaan ini enak dibawa ke obrolan. “Minggu malammu biasanya ngapain?” terdengar ringan, dan sering membuka cerita yang tidak keluar dari pertanyaan “kerjaan gimana?”. Kamu bisa mendahului dengan bagian milikmu, seperlunya saja.',
           'Kamu juga boleh menyimpan jawabannya untuk sekarang. Mendengar cerita orang lain dulu, tanpa menyumbang apa pun, sudah bisa mengurangi rasa sendirian. Yang perlu dihindari hanya satu: menyimpan rasa yang makin berat terlalu lama sampai kamu menganggapnya bagian dari dirimu.',

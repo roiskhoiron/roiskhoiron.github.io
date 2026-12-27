@@ -80,6 +80,10 @@ export const points: Point[] = [
           b('Baca semua yang tampil.') + ' Akan ada beberapa baris asing. Cari dulu bagian yang kamu kenal.',
           b('Kalau masih hilang, buka jendelanya lebih dulu.') + ' Jalankan Command Prompt dari menu Start, ketik ' + c('echo Halo') + ' di sana, lalu tekan Enter. Jendela yang kamu buka sendiri tidak akan pergi.') +
         p('Langkah kelima berguna karena memisahkan dua kemungkinan. Kalau perintahnya jalan di jendela yang kamu buka sendiri, perintahmu benar dan masalahnya ada pada berkas atau cara menyimpannya.') },
+      { id: 'panik', title: 'Kalau kamu melihat orang lain mengalaminya', body:
+        p('Suatu hari kamu akan berada di sisi yang lain: adik, murid, atau rekan baru menunjuk layar dan berkata programnya hilang. Kamu sudah tahu jawabannya dalam satu detik. Tahan dulu.',
+          'Tanyakan apa yang ia lihat, lalu tanyakan menurutnya kenapa jendela itu pergi. Biarkan ia menebak sekali atau dua kali. Kalau kamu langsung mengetikkan ' + c('pause') + ' dari belakang punggungnya, masalahnya selesai dan ia belajar bahwa jawaban ada di jarimu. Kalau ia mengetiknya sendiri setelah menebak, jendela yang diam itu menjadi miliknya.',
+          'Batasnya adalah raut mukanya. Begitu ia tampak ingin menyerah, beri baris yang kurang dan jelaskan sesudah jendelanya diam. Rasa berhasil lebih mendesak daripada pelajaran yang utuh.') },
       { id: 'kebiasaan', title: 'Kebiasaan yang layak dibawa pulang', body:
         p('Yang baru kamu lakukan punya bentuk umum: ketika sesuatu terjadi terlalu cepat atau diam-diam, buat ia terlihat dulu. Programmer yang sudah lama bekerja melakukan hal yang sama saat mencetak nilai variabel, membaca catatan server, atau menghentikan program di satu baris.') +
         quote('“Aku belum tahu apa yang salah” adalah titik awal yang baik. “Aku belum bisa melihat apa yang terjadi” malah lebih baik, karena langsung menunjuk pekerjaan pertamanya.') +
@@ -122,6 +126,10 @@ export const points: Point[] = [
           b('Banyak orang ikut menulis.') + ' Penamaan, catatan perubahan, dan kesepakatan menjadi pekerjaan tersendiri.',
           b('Ada data yang tidak boleh hilang.') + ' “Coba lagi” tidak lagi gratis kalau percobaannya menyentuh saldo atau rekam medis orang.') +
         p('Semua itu perlu dipelajari pada waktunya. Tetapi masing-masing dipelajari dengan putaran yang sama. Kamu mencoba memisahkan berkas, melihat apa yang rusak, lalu memperbaiki susunannya. Bagi pemula, mempelajarinya sebelum ada kebutuhan biasanya hanya menghasilkan hafalan.') },
+      { id: 'bagian-sulit', title: 'Langkah yang paling sering dilompati', body:
+        p('Dari lima langkah tadi, membandingkan adalah yang paling mudah terlewat. Untuk membandingkan, kamu harus punya dugaan sebelum programnya dijalankan. Tanpa dugaan, apa pun yang tampil terasa “ya sudah begitu”.',
+          'Cobalah menyebut dugaanmu dengan suara pelan: “Harusnya muncul Halo di baris kedua.” Kalau yang keluar berbeda, kamu langsung punya selisih untuk dikejar. Kalau yang keluar sama, kamu tahu bahwa pemahamanmu benar, dan itu lebih berharga daripada sekadar tahu programnya jalan.',
+          'Kebiasaan ini murah ketika programnya dua baris. Di program besar, ia berubah menjadi tes otomatis: dugaan yang ditulis supaya bisa dibandingkan berulang kali oleh mesin.') },
       { id: 'pakai', title: 'Memakainya untuk memilih latihan', body:
         p('Kalau putaran yang melatihmu, maka pertanyaan yang berguna ketika memilih latihan adalah: berapa putaran yang bisa kuselesaikan malam ini?') +
         vs('Memilih latihan', 'Diukur dari hasil', 'Diukur dari putaran',
@@ -167,6 +175,13 @@ export const points: Point[] = [
           ['Papan ketik mahal', 'Tombol spasi yang lama macet']) +
         p('Daftar sebelah kanan menyebut masalah. Kadang jawabannya pun lebih murah daripada yang dikira, misalnya menambah memori pada laptop lama yang memang bisa ditingkatkan, atau membersihkan papan ketik.',
           'Supaya catatannya adil, tulis juga kebuntuan yang tidak ada hubungannya dengan perangkat. Umumnya jumlahnya lebih banyak: lupa menyimpan, salah ketik, belum paham konsepnya. Laptop baru tidak menyelesaikan satu pun dari itu.') },
+      { id: 'jadwal', title: 'Sebulan dengan komputer seadanya', body:
+        p('Supaya tidak berhenti di niat, pakai contoh rencana ini. Semuanya bisa dikerjakan di komputer lama yang hanya sanggup membuka peramban.') +
+        ol(b('Pekan pertama:') + ' satu berkas teks, satu perintah, lalu lima variasinya.',
+          b('Pekan kedua:') + ' satu halaman web berisi judul, gambar, dan satu tautan. Buka langsung dari berkasnya, tanpa internet.',
+          b('Pekan ketiga:') + ' satu tombol yang mengubah tulisan di halaman itu.',
+          b('Pekan keempat:') + ' tunjukkan kepada satu orang, lalu perbaiki satu hal yang membuatnya bingung.') +
+        p('Setelah empat pekan kamu punya dua jawaban yang tidak bisa diberikan toko mana pun: apakah kamu menikmati kegiatannya, dan bagian mana dari komputermu yang benar-benar mengganggu. Kalau ternyata tidak suka, kamu mengetahuinya tanpa cicilan.') },
       { id: 'benar', title: 'Kapan alat memang jadi penghalang', body:
         p('Mitos ini punya bagian yang benar, dan orang yang menertawakannya sering lupa. Perangkat yang mati setiap dua puluh menit akan menghabiskan kesabaranmu. Layar yang rusak membuat mata sakit. Belajar hanya dengan HP mungkin untuk memulai, tetapi mengetik kode panjang di layar kecil memang melelahkan, dan mengatakannya bukan alasan malas.',
           'Kalau kamu ikut kursus atau pekerjaan yang mensyaratkan spesifikasi tertentu, ikuti syaratnya. Sebelum membeli, tanyakan apakah ada perangkat pinjaman, lab yang boleh dipakai, atau barang bekas yang layak.',
@@ -211,6 +226,12 @@ export const points: Point[] = [
           ['Tulis ecoh Halo', 'Bunyi pesan ketika perintah tidak dikenal'],
           ['Gandakan baris pertama', 'Mengulang berarti menulis lagi, untuk saat ini']) +
         p('Baris kedua paling menarik. Setelah ditukar, jendela meminta tombol lebih dulu, lalu mencetak “Halo” dan langsung tertutup. Katanya tetap ada, hanya saja kamu tidak sempat membacanya.') },
+      { id: 'contoh', title: 'Satu putaran penuh sebagai contoh', body:
+        p('Misalnya kamu ingin komputer mengucapkan dua kalimat. Tebakanmu: tulis keduanya di satu baris. Kamu mengubah isinya menjadi ' + c('echo Halo echo Apa kabar') + ', menyimpan, lalu menjalankan.',
+          'Yang tampil adalah “Halo echo Apa kabar” dalam satu baris. Bandingkan dengan tebakanmu. Kata ' + c('echo') + ' yang kedua ikut dicetak, artinya komputer menganggap semua yang ada setelah ' + c('echo') + ' pertama sebagai teks. Satu perintah menguasai satu baris sampai habis.',
+          'Dari temuan itu perbaikannya jelas: pindahkan kalimat kedua ke baris baru.') +
+        pre('@echo off\necho Halo\necho Apa kabar\npause') +
+        p('Perhatikan bahwa kamu baru saja menemukan sebuah aturan tanpa membacanya di buku. Kamu menebak, melihat selisihnya, lalu menarik kesimpulan. Catat aturan itu dengan bahasamu sendiri di buku atau berkas lain. Catatan seperti “echo memakan sebaris penuh” jauh lebih mudah diingat karena ada kejadian yang menempel padanya.') },
       { id: 'macet', title: 'Kalau macet di tengah', body:
         ul('Yang terbuka Notepad lagi: nama berkasnya kemungkinan ' + c('halo.bat.txt') + '. Simpan ulang dan pastikan jenisnya “All files”.',
           'Hurufnya aneh atau tanda kutipnya melengkung: teksnya disalin dari dokumen. Ketik sendiri di Notepad.',
@@ -255,6 +276,10 @@ export const points: Point[] = [
           { at: 'Sendirian', title: 'Tidak ada saksi', text: 'Kamu tersenyum sendiri, menutup jendelanya, lalu membukanya lagi.' }) +
         p('Kalau kamu punya saksi, pertimbangkan untuk mengabarinya. Orang yang dulu meminjamkan laptop mungkin tidak tahu bahwa sore itu ikut menentukan pekerjaanmu. Satu pesan pendek sudah cukup.',
           'Kalau tidak ada yang melihat, perhatikan apakah kamu masih bekerja begitu: menyelesaikan sesuatu, lalu diam. Kadang itu pilihan yang nyaman. Kadang itu kebiasaan dari ruangan yang waktu itu memang tidak punya orang untuk dipanggil.') },
+      { id: 'sesudah', title: 'Lalu apa yang kamu lakukan besoknya?', body:
+        p('Pertanyaan ini jarang diajukan, padahal isinya paling banyak. Sebagian orang kembali keesokan hari. Sebagian baru kembali tiga tahun kemudian, setelah pekerjaan memaksanya. Dua-duanya sama-sama sampai di sini.',
+          'Kalau kamu kembali, ingat apa yang menarikmu: ingin melihat hal lain muncul, ingin mengalahkan pesan kesalahan, atau ingin duduk di sebelah teman yang juga belajar. Dorongan itu biasanya masih bekerja dengan bentuk yang lebih dewasa. Orang yang dulu datang karena teman sering paling betah di tim yang suka mengobrol.',
+          'Kalau kamu berhenti lama, ingat apa yang menghentikan. Bisa jadi komputernya tidak ada lagi, atau ada orang yang bilang itu bukan untukmu. Menyebut sebabnya dengan tepat membantu memisahkan keadaan waktu itu dari kemampuanmu.') },
       { id: 'jawaban', title: 'Membaca jawabanmu sendiri', body:
         ul(b('Ingatannya jelas dan hangat.') + ' Tulis selagi ada. Catat kejadiannya saja, tanpa kesimpulan. Detail seperti ini akan berguna pada hari ketika pekerjaan terasa datar.',
           b('Ingatannya jelas, tetapi tidak enak.') + ' Mungkin kamu ditertawakan, atau program itu dinilai buruk di depan kelas. Akui bahwa itu bagian dari awalmu. Boleh juga memilih kejadian lain sebagai awal yang kamu simpan.',

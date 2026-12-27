@@ -34,7 +34,8 @@ export const points: Point[] = [
       { id: 'uji', title: 'Pertemukan dengan garasi secepatnya', body:
         p('Cara menguji gambar yang bersih adalah mengotorinya selagi masih murah. Undang orang yang paling lama bertugas di garasi. Berikan papan tulisnya, lalu minta ia menceritakan pengembalian mobil paling merepotkan bulan ini. Ikuti ceritanya dengan jari di atas kotak-kotak itu.',
           'Setiap kali jarimu tidak tahu harus ke mana, kamu menemukan sesuatu. Kadang cukup satu panah tambahan. Kadang ternyata ada kotak keenam bernama “kerusakan” yang selama ini tersembunyi di kolom catatan.',
-          'Rancangan yang masih berdiri setelah tiga cerita semacam itu layak kamu percaya lebih jauh. Rancangan yang roboh pada cerita pertama juga tidak merugikan. Kamu kehilangan satu sore, dan spidolnya masih bisa dihapus.') },
+          'Rancangan yang masih berdiri setelah tiga cerita semacam itu layak kamu percaya lebih jauh. Rancangan yang roboh pada cerita pertama juga tidak merugikan. Kamu kehilangan satu sore, dan spidolnya masih bisa dihapus.',
+          'Pilih orang yang berani berkata “tidak begitu”. Penguji yang sopan akan mengangguk pada setiap panah, dan kamu pulang dengan gambar yang tetap bersih tetapi belum teruji.') },
       { id: 'ingat', title: 'Dua hal untuk dibawa', body:
         p('Pertama, jangan membandingkan sesuatu yang sudah bekerja dengan sesuatu yang baru dibayangkan tanpa menyebut perbedaannya. Yang satu punya bekas luka karena pernah dipakai.',
           'Kedua, nikmati kejernihan minggu pertama dan catat apa yang membuatnya jernih. Daftar itu adalah hal yang ingin kamu selamatkan: satu tempat untuk tarif, nama yang konsisten, alur yang bisa dijelaskan. Semuanya bisa dibawa pulang ke aplikasi yang sudah ada, satu demi satu.') },
@@ -53,11 +54,13 @@ export const points: Point[] = [
           { who: 'Rekan', text: 'Ini sudah delapan puluh persen, lho.' },
           { who: 'Kamu', text: 'Iya ya. Tinggal rapikan sedikit.', me: true },
           { who: 'Koordinator', text: 'Wah, bagus. Bulan depan bisa kita pakai, dong?' }) +
-        p('Baris ketiga adalah alasan kenapa momen ini perlu dijaga. Ucapan gembira berubah menjadi rencana dalam satu tarikan napas. Koordinator tidak salah. Kalau delapan puluh persen selesai dalam empat hari, wajar ia menyangka sisanya butuh satu hari lagi.') },
+        p('Baris ketiga adalah alasan kenapa momen ini perlu dijaga. Ucapan gembira berubah menjadi rencana dalam satu tarikan napas. Koordinator tidak salah. Kalau delapan puluh persen selesai dalam empat hari, wajar ia menyangka sisanya butuh satu hari lagi.',
+          'Perhatikan juga siapa yang tidak ada di ruangan. Petugas yang setiap pagi menerima telepon wali murid belum melihat apa-apa, jadi belum ada orang yang bisa membantah angka itu.') },
       { id: 'terjadi', title: 'Delapan puluh persen dari apa?', body:
         p('Persentase butuh penyebut. Untuk mengatakan “delapan puluh persen”, seseorang harus tahu seratusnya berisi apa. Di hari keempat biasanya belum ada daftar itu, jadi penyebutnya diam-diam diambil dari hal yang tampak di layar: ada lima layar direncanakan, empat sudah jadi.',
           'Padahal pekerjaan tersembunyi di antara layar. Alergi anak dicatat di mana? Kalau sekolah libur mendadak, pesanan hari itu digeser atau uangnya dikembalikan? Bagaimana dengan tiga puluh porsi yang batal pukul enam pagi, saat dapur sudah mulai memasak?',
-          'Persentase itu mengukur ' + b('seberapa banyak yang terbayang') + '. Ia akan turun setiap kali bayanganmu bertambah lengkap, dan turunnya angka itu merupakan tanda kemajuan.') },
+          'Persentase itu mengukur ' + b('seberapa banyak yang terbayang') + '. Ia akan turun setiap kali bayanganmu bertambah lengkap, dan turunnya angka itu merupakan tanda kemajuan.',
+          'Karena itu jangan kaget kalau minggu berikutnya kamu merasa mundur dari delapan puluh ke tiga puluh. Tidak ada kode yang hilang. Yang bertambah adalah pengetahuanmu tentang dapur, dan pengetahuan itu lebih baik datang sekarang daripada pada pagi pertama aplikasi dipakai.') },
       { id: 'tanda', title: 'Tanda angkanya kosong', body:
         ul('Semua percobaan memakai data yang kamu ketik sendiri.',
           'Belum ada orang luar tim yang memegang tetikusnya.',
@@ -75,7 +78,8 @@ export const points: Point[] = [
         p('Menit ketiga sampai ketujuh biasanya mengejutkan. Begitu satu orang menyebut “pesanan batal”, yang lain ikut ingat “porsi guru”, “menu puasa”, dan “tagihan per kelas”. Kertas penuh dalam waktu singkat, dan seratusnya mulai terlihat.') },
       { id: 'pesan', title: 'Pesan untuk koordinator', body:
         quote('“Hari ini satu pesanan biasa sudah bisa dicatat sampai keluar bukti. Yang belum kami coba: pembatalan pagi hari, catatan alergi, dan tagihan per kelas. Besok [nama petugas] mencoba langsung. Setelah itu kami kabari ukuran pekerjaannya, dan sebelum itu tolong jangan dijadwalkan dulu.”') +
-        p('Pesan ini tidak meredupkan kabar baik. Ia menaruh kabar baik itu di ukuran yang benar, lalu memberi tanggal untuk ukuran berikutnya. Koordinator yang sudah telanjur bercerita ke kepala sekolah masih sempat memperbaiki ceritanya.') },
+        p('Pesan ini tidak meredupkan kabar baik. Ia menaruh kabar baik itu di ukuran yang benar, lalu memberi tanggal untuk ukuran berikutnya. Koordinator yang sudah telanjur bercerita ke kepala sekolah masih sempat memperbaiki ceritanya.',
+          'Kirim ke grup yang sama dengan tempat angkanya tadi disebut, supaya orang yang hanya membaca sekilas tidak membawa pulang versi pertama.') },
       { id: 'besok', title: 'Kalau pengujinya datang membawa kejutan', body:
         p('Besoknya petugas dapur datang dengan setumpuk formulir pesanan. Lembar paling atas ternyata pesanan yang diubah dua kali, dan namanya dicoret dengan pulpen merah. Biarkan ia mulai dari lembar itu. Tahan keinginan menyarankan lembar yang “lebih normal”.',
           'Kalau aplikasinya macet di lembar pertama, kamu baru saja mendapat informasi yang nilainya melebihi empat malam kerja. Catat, ucapkan terima kasih, lanjut ke lembar berikutnya.',
@@ -99,7 +103,8 @@ export const points: Point[] = [
           { at: 'Minggu 4', title: 'Dokter cuti mendadak', text: 'Janji yang sudah ada harus dipindahkan dan pasiennya dikabari.' },
           { at: 'Minggu 7', title: 'Dua pasien, satu jam', text: 'Dua orang menekan tombol hampir bersamaan.' },
           { at: 'Minggu 10', title: 'Data dari buku lama', text: 'Nama pasien ditulis dengan tiga ejaan.', tag: 'berat', mood: 'down' }) +
-        p('Tidak ada yang menulis kode dengan buruk di sepanjang garis itu. Fiturnya bertambah berat karena dunia mulai mengisinya. Dugaanmu tentang versi lama perlu diperiksa dengan cahaya yang sama: mungkin ia lambat karena sudah memuat semua ini.') },
+        p('Tidak ada yang menulis kode dengan buruk di sepanjang garis itu. Fiturnya bertambah berat karena dunia mulai mengisinya. Dugaanmu tentang versi lama perlu diperiksa dengan cahaya yang sama: mungkin ia lambat karena sudah memuat semua ini.',
+          'Coba buka riwayat versi lama di bulan pertamanya kalau masih tersimpan. Sering kali di sana juga ada masa ketika fitur baru lahir setiap hari dan semua orang merasa pekerjaan ini akan selalu semudah itu.') },
       { id: 'ikut', title: 'Yang membuat versi lama lambat akan ikut pindah', body:
         p('Sebagian kelambatan versi lama berasal dari cara menulisnya: hitungan yang disalin, nama yang membingungkan, tidak adanya tes. Bagian ini bisa kamu tinggalkan.',
           'Sebagian lagi berasal dari kebutuhan klinik. Dokter tetap akan cuti, pasien tetap bisa datang terlambat, dan rujukan tetap harus dicetak. Bagian ini akan mengetuk pintu versi baru satu permintaan setiap kali. Setiap ketukan terdengar kecil, sehingga tidak ada satu hari pun ketika kamu merasa proyek berubah menjadi berat.') +
@@ -107,10 +112,12 @@ export const points: Point[] = [
           { name: 'Ditaksir di minggu 1', from: 5, to: 8, note: 'dari kecepatan awal' },
           { name: 'Ditaksir di minggu 6', from: 12, to: 22, note: 'setelah bertemu pengecualian' }) },
       { id: 'pindahan', title: 'Prinsip yang sama saat pindah rumah', body:
-        p('Hari pertama pindahan selalu mengesankan. Lemari, kasur, dan meja berpindah sebelum makan siang, dan rumah lama tampak hampir kosong. Sisanya “tinggal barang kecil”.',
+        p('Di luar perangkat lunak, pola ini mudah dikenali oleh siapa pun yang pernah berkemas.',
+          'Hari pertama pindahan selalu mengesankan. Lemari, kasur, dan meja berpindah sebelum makan siang, dan rumah lama tampak hampir kosong. Sisanya “tinggal barang kecil”.',
           'Barang kecil itulah yang memakan tiga akhir pekan: kabel tanpa pemilik, obat setengah habis, surat tanah, gelas yang harus dibungkus satu per satu. Setiap benda menuntut keputusan sendiri. Truknya tidak lagi membantu, karena yang mahal sekarang adalah memutuskan, bukan mengangkut.',
           'Proyek perangkat lunak punya sifat yang mirip. Layar besar bisa diangkut cepat. Aturan kecil harus diputuskan satu demi satu, sering kali bersama orang lain yang sedang sibuk.') },
       { id: 'retak', title: 'Kapan kecepatan awal bisa dipercaya', body:
+        p('Ada proyek yang lajunya memang bertahan. Ciri-cirinya bisa diperiksa:') +
         ul(b('Pekerjaannya seragam.') + ' Kalau kamu memindahkan empat puluh halaman yang bentuknya sama, lima halaman pertama memberi petunjuk yang lumayan baik.',
           b('Bagian tersulit dikerjakan lebih dulu.') + ' Kecepatan setelah melewati jadwal bentrok dan data lama jauh lebih jujur.',
           b('Timnya baru pertama kali memakai alat itu.') + ' Kadang minggu pertama malah lebih lambat, karena separuh waktunya habis untuk belajar.') +
@@ -118,7 +125,8 @@ export const points: Point[] = [
       { id: 'pakai', title: 'Cara meramal yang lebih jujur', body:
         p('Pindahkan satu pekerjaan berat ke awal dengan sengaja. Untuk aplikasi klinik, pilih “dokter cuti mendadak” di hari ketiga, sebelum halaman profil yang mudah. Lama pengerjaannya memberimu satu titik ukur dari wilayah yang sulit.',
           'Lalu ambil sampel data lama, cukup lima puluh baris, dan coba masukkan. Jumlah baris yang gagal akan bercerita lebih banyak daripada demo yang mulus.',
-          'Dengan dua titik itu, taksiranmu mungkin terdengar kurang menarik. Ia punya kelebihan lain: kamu masih akan sanggup mempertahankannya di bulan ketiga.') },
+          'Dengan dua titik itu, taksiranmu mungkin terdengar kurang menarik. Ia punya kelebihan lain: kamu masih akan sanggup mempertahankannya di bulan ketiga.',
+          'Sampaikan pula asalnya: “angka ini dari dua pekerjaan sulit yang sudah kami coba.” Pendengarmu jadi tahu kapan angka itu perlu diperbarui, yaitu saat pekerjaan sulit ketiga ternyata lebih berat.') },
     ],
   },
   {
@@ -130,7 +138,8 @@ export const points: Point[] = [
     sections: [
       { id: 'terasa', title: 'Kenapa terasa sudah jadi', body:
         p('Demo loket bus antarkota berjalan mulus. Penumpang dipilih, kursi ditandai, tiket keluar. Mata melihat awal, tengah, dan akhir, jadi otak menyimpulkan bahwa ceritanya lengkap.',
-          'Benda fisik mengajari kita begitu. Meja yang sudah bisa ditaruhi piring memang tinggal diamplas. Perangkat lunak berbeda: ia bisa menampilkan seluruh bentuk luar tanpa memiliki isi. Layar yang sama persis bisa ditopang oleh satu aturan atau seratus aturan, dan penonton tidak punya cara untuk membedakannya.') },
+          'Benda fisik mengajari kita begitu. Meja yang sudah bisa ditaruhi piring memang tinggal diamplas. Perangkat lunak berbeda: ia bisa menampilkan seluruh bentuk luar tanpa memiliki isi. Layar yang sama persis bisa ditopang oleh satu aturan atau seratus aturan, dan penonton tidak punya cara untuk membedakannya.',
+          'Kamu yang membuatnya pun mudah terbawa. Setelah menonton demomu sendiri belasan kali, langkah-langkahnya terasa seperti satu-satunya cara orang membeli tiket.') },
       { id: 'belokan', title: 'Jalan lurus dan belokannya', body:
         p('Demo menempuh satu jalan: penumpang biasa, harga biasa, bayar pas. Hari kerja di terminal terdiri dari belokan.') +
         table(['Langkah di demo', 'Belokan di loket'],
@@ -139,7 +148,8 @@ export const points: Point[] = [
           ['Bayar', 'Uang sudah diterima, listrik padam sebelum tiket keluar'],
           ['Cetak tiket', 'Kertas habis di tengah cetakan'],
           ['Berangkat', 'Bus diganti armada lain dengan susunan kursi berbeda']) +
-        p('Lima langkah, dan masing-masing punya sedikitnya satu belokan. Setiap belokan menuntut keputusan: siapa yang boleh membetulkan nama, bagaimana membuktikan uang sudah diterima, kursi mana yang dikorbankan. Keputusan seperti ini tidak bisa dikerjakan dengan memoles.') },
+        p('Lima langkah, dan masing-masing punya sedikitnya satu belokan. Setiap belokan menuntut keputusan: siapa yang boleh membetulkan nama, bagaimana membuktikan uang sudah diterima, kursi mana yang dikorbankan. Keputusan seperti ini tidak bisa dikerjakan dengan memoles.',
+          'Sebagian keputusan itu bahkan tidak boleh kamu ambil sendiri. Soal uang yang sudah diterima tetapi tiketnya belum keluar, kepala loket dan bagian keuangan mungkin punya pendapat berbeda, dan keduanya perlu duduk bersama dulu.') },
       { id: 'biaya', title: 'Struk untuk kata “tinggal”', body:
         receipt('Sisa pekerjaan yang disebut “poles”', 'Rincian contoh. Pada demo, semua baris ini tidak terlihat.', 'lebih besar dari demonya',
           ['Kursi rebutan dua loket', 'rancangan ulang'],
@@ -152,7 +162,8 @@ export const points: Point[] = [
           'Akibatnya terasa pada hubungan kerja. Pengelola terminal yang mendengar “tinggal dipoles” akan bertanya setiap minggu kenapa belum selesai. Tim menjawab sambil merasa bersalah, lalu mulai melewati belokan yang sulit supaya terlihat maju. Belokan yang dilewati itu kemudian ditemukan oleh petugas loket pada musim mudik.') },
       { id: 'ukur', title: 'Ganti ukurannya: hitung belokan', body:
         p('Kemajuan yang jujur diukur dari berapa kejadian nyata yang sudah bisa dilewati. Kumpulkan daftarnya dari petugas, tulis satu kejadian per baris, lalu tandai. “Sembilan dari dua puluh enam kejadian sudah bisa” jauh lebih berguna daripada persentase dari perasaan.',
-          'Daftarnya akan memanjang, dan itu baik. Yang perlu diwaspadai adalah daftar yang tidak pernah bertambah, karena biasanya berarti tidak ada lagi yang bertanya ke loket.') +
+          'Daftarnya akan memanjang, dan itu baik. Yang perlu diwaspadai adalah daftar yang tidak pernah bertambah, karena biasanya berarti tidak ada lagi yang bertanya ke loket.',
+          'Beri bobot juga. Kursi yang terjual ganda terjadi di depan penumpang yang marah, sedangkan kertas habis cukup diganti. Kerjakan belokan yang paling merugikan lebih dulu, lalu laporkan kemajuan dalam bahasa yang sama.') +
         checks('Sebelum memakai kata “tinggal”',
           'Ada daftar kejadian nyata yang disusun bersama pemakainya.',
           'Sudah dicoba oleh orang yang tidak ikut membuatnya.',
@@ -177,9 +188,11 @@ export const points: Point[] = [
     sections: [
       { id: 'kapan', title: 'Waktu terbaiknya minggu pertama', body:
         p('Lakukan sesi ini begitu jalan utamanya hidup, walaupun tampilannya masih kasar. Semakin lama ditunda, semakin sayang kamu pada rancangannya, dan semakin pandai kamu mencari alasan kenapa sebuah kejadian “tidak perlu ditangani dulu”.',
-          'Contoh sepanjang artikel ini adalah usaha cuci pakaian. Aplikasi lamanya kusut, dan versi barunya sudah bisa menerima cucian, menimbang, serta mencetak nota.') },
+          'Contoh sepanjang artikel ini adalah usaha cuci pakaian. Aplikasi lamanya kusut, dan versi barunya sudah bisa menerima cucian, menimbang, serta mencetak nota.',
+          'Siapkan juga cara mencatat. Buku tulis sudah memadai. Merekam layar boleh kalau tamumu setuju, karena rekaman menangkap keraguan sebelum sebuah klik yang mudah luput dari catatan.') },
       { id: 'undang', title: 'Langkah 1: undang orang yang tepat', body:
         p('Cari orang yang paling lama memakai versi lama. Pemilik usaha sering menawarkan diri, dan kehadirannya baik, tetapi ia belum tentu yang menghadapi pelanggan setiap hari. Petugas depan yang sudah bertahun-tahun menerima cucian menyimpan kejadian yang tidak pernah sampai ke pemilik.',
+          'Kalau orang itu terkenal paling cerewet soal aplikasi lama, lebih baik lagi. Kecerewetannya berisi daftar kebutuhan yang belum pernah kamu baca.',
           'Sampaikan tujuannya dengan terang supaya ia tidak merasa sedang dinilai.') +
         quote('“Saya ingin mencari di mana aplikasi ini menyerah. Tolong bawa lima cucian paling merepotkan yang pernah masuk, lengkap dengan notanya kalau ada. Makin aneh makin bagus.”') },
       { id: 'lima', title: 'Langkah 2: lima kejadian, dibawa dalam bentuk benda', body:
@@ -192,7 +205,8 @@ export const points: Point[] = [
         p('Kalau ia hanya ingat tiga, itu cukup untuk mulai. Dua sisanya biasanya muncul sendiri di tengah sesi, saat layar memancing ingatannya.') },
       { id: 'tetikus', title: 'Langkah 3: serahkan tetikusnya', body:
         p('Biarkan ia yang mengeklik. Begitu kamu memegang tetikus, tanganmu akan otomatis menghindari lubang yang sudah kamu kenal. Duduklah di samping, letakkan tangan di atas buku catatan, dan jawab pertanyaan dengan pertanyaan: “Menurut Kakak, tombolnya mestinya di mana?”',
-          'Bagian tersulit adalah diam saat ia tersesat. Tunggu dulu. Di dalam jeda itulah kamu melihat ia mencari sesuatu yang ada di versi lama dan hilang di versi baru.') },
+          'Bagian tersulit adalah diam saat ia tersesat. Tunggu dulu. Di dalam jeda itulah kamu melihat ia mencari sesuatu yang ada di versi lama dan hilang di versi baru.',
+          'Kalau jedanya sudah terlalu lama, tanyakan apa yang sedang ia cari, lalu tulis jawabannya sebelum menunjukkan jalannya.') },
       { id: 'biasanya', title: 'Langkah 4: catat setiap “biasanya”', body:
         p('Kata “biasanya” menandai aturan yang belum pernah ditulis. “Biasanya kalau gaun saya tulis di belakang nota.” “Biasanya yang langganan tidak saya timbang ulang.” Tulis kalimatnya apa adanya, lalu beri tanda di mana prototipe berhenti.') +
         table(['Kejadian', 'Kalimat yang terdengar', 'Di prototipe'],
@@ -223,7 +237,8 @@ export const points: Point[] = [
     sections: [
       { id: 'pilih', title: 'Pilih satu yang masih kamu ingat', body:
         p('Pilih pekerjaan yang jejaknya masih ada: tiket, riwayat perubahan, atau percakapan. Lalu tentukan dua tanggal. Kapan kamu pertama kali berkata “hampir selesai”? Kapan orang benar-benar memakainya tanpa mendampingi kamu di telepon?',
-          'Jarak dua tanggal itulah yang akan kita bahas. Kalau jaraknya lebih panjang daripada semua pekerjaan sebelumnya, kamu punya teman yang banyak.') +
+          'Jarak dua tanggal itulah yang akan kita bahas. Kalau jaraknya lebih panjang daripada semua pekerjaan sebelumnya, kamu punya teman yang banyak.',
+          'Jangan mencari pembenaran dulu. Cukup tulis kedua tanggal itu bersebelahan dan biarkan jaraknya berbicara. Kalau tanggal pertama sulit ditemukan, cari pesan yang memuat kata “tinggal”, “besok”, atau “dikit lagi”.') +
         iceberg('Status “hampir selesai”', 'Coba cocokkan dengan pekerjaan yang kamu pilih.', 'Fitur utama sudah tampil',
           'Data lama yang bentuknya aneh', 'Kejadian yang belum pernah dicoba', 'Menunggu jawaban orang lain', 'Petunjuk pemakaian dan pelatihan', 'Perbaikan sesudah dipakai') },
       { id: 'isi', title: 'Apa yang mengisi sisanya?', body:
@@ -235,7 +250,8 @@ export const points: Point[] = [
           b('Kamu tidak ingat.') + ' Berarti sisanya tidak pernah dicatat, dan itu sendiri sudah sebuah temuan.') },
       { id: 'duga', title: 'Mana yang paling tidak kamu duga?', body:
         p('Dari semua isinya, pilih satu yang membuatmu berkata “lho”. Misalnya, aplikasi pendaftaran lomba lari yang sudah rapi, lalu tertahan sepekan karena ukuran kaus peserta bisa berubah sampai H-3 dan panitia punya kuota per ukuran.',
-          'Sekarang tanyakan: siapa yang sebenarnya sudah tahu soal itu sejak awal? Hampir selalu ada orangnya. Panitia perlengkapan sudah mengurus kaus bertahun-tahun. Ia tidak menyembunyikan apa pun. Ia hanya tidak pernah ditanya, karena di denahmu tidak ada kotak bernama kaus.') +
+          'Sekarang tanyakan: siapa yang sebenarnya sudah tahu soal itu sejak awal? Hampir selalu ada orangnya. Panitia perlengkapan sudah mengurus kaus bertahun-tahun. Ia tidak menyembunyikan apa pun. Ia hanya tidak pernah ditanya, karena di denahmu tidak ada kotak bernama kaus.',
+          'Tulis nama perannya di samping temuan itu. Peran, seperti panitia perlengkapan atau petugas arsip, akan muncul lagi di proyek lain dengan wajah berbeda, dan kamu jadi tahu siapa yang perlu diajak bicara di awal.') +
         chat('Percakapan yang datang terlambat', 'Contoh percakapan. Kalimat terakhir sering benar.',
           { who: 'Kamu', text: 'Kenapa baru bilang sekarang?', me: true },
           { who: 'Panitia', text: 'Saya kira sudah tahu. Tiap tahun kan begitu.' }) },
@@ -257,7 +273,7 @@ export const points: Point[] = [
           ['Contoh data lama', 4, 'Membuka bentuk yang tidak terduga.'],
           ['Siapa yang memutuskan', 3, 'Membuka waktu tunggu.'],
           ['Warna dan tata letak', 1, 'Jarang mengubah ukuran.']) +
-        p('Dan kalau pekerjaan yang kamu pilih ternyata selesai tepat seperti dugaan, periksa kenapa. Mungkin kamu mengerjakan bagian tersulitnya lebih dulu. Kebiasaan itu layak ditulis juga.') },
+        p('Dan kalau pekerjaan yang kamu pilih ternyata selesai tepat seperti dugaan, periksa kenapa. Mungkin bagian tersulitnya kebetulan kamu dahulukan. Kebiasaan itu layak ditulis juga.') },
     ],
   },
 ];

@@ -243,7 +243,7 @@ export const points: Point[] = [
       { id: 'ingat', title: 'Ambil satu kejadian', body:
         p('Pikirkan satu kerusakan yang pencariannya berbelok jauh. Tidak harus di kantor. Bisa juga printer di rumah orang tua, internet yang kamu kira mati, atau kipas angin yang kamu bongkar padahal stopkontaknya yang longgar.',
           'Tulis tiga baris saja: apa yang pertama kamu tuduh, apa penyebab sebenarnya, dan petunjuk apa yang akhirnya membelokkanmu. Baris ketiga biasanya paling sulit diingat, sekaligus paling berharga.') +
-        p('Kalau tidak ingat, tanyakan kepada orang yang waktu itu ikut mencari. Ia mungkin mengingat momen beloknya dengan lebih jernih, karena yang gugur waktu itu dugaanmu.') },
+        p('Kalau tidak ingat, tanyakan kepada orang yang waktu itu ikut mencari. Ia mungkin mengingat momen beloknya dengan jauh lebih jernih daripada kamu, karena yang gugur waktu itu dugaanmu.') },
       { id: 'kenapa', title: 'Kenapa benda itu yang kamu tuduh?', body:
         p('Tuduhan pertama jarang acak. Cocokkan dengan salah satu alasan berikut:') +
         table(['Alasan menuduh', 'Yang diungkapkannya tentang kamu'],

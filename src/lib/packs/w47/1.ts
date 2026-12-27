@@ -12,7 +12,8 @@ export const points: Point[] = [
       { id: 'mula', title: 'Bermula dari satu kalimat sopan', body:
         p('Bayangkan kamu membuat fitur memilih jam di aplikasi pemesanan salon. Begitu pelanggan menyentuh pukul dua siang, jam itu ditahan lima menit untuknya. Orang lain melihatnya penuh sampai ia selesai mengisi formulir atau waktunya habis.',
           'Seorang rekan membaca kodemu dan menulis: “Menurutku jamnya tidak perlu ditahan dulu.” Baginya, jam cukup diperiksa saat tombol Pesan ditekan. Siapa yang lebih dulu, dia yang dapat.',
-          'Komentar itu wajar dan pantas dibahas. Kamu menjawab dengan empat paragraf supaya jelas. Ia membalas dengan lima, supaya lebih jelas lagi. Tiga hari kemudian utasnya memuat empat puluh balasan, sementara cabang kodenya masih sama persis dengan hari pertama.') },
+          'Komentar itu wajar dan pantas dibahas. Kamu menjawab dengan empat paragraf supaya jelas. Ia membalas dengan lima, supaya lebih jelas lagi. Tiga hari kemudian utasnya memuat empat puluh balasan, sementara cabang kodenya masih sama persis dengan hari pertama.') +
+        p('Kalau ada yang bertanya kabar fiturnya, kamu akan menjawab, “Masih didiskusikan.” Jawaban itu jujur, dan sekaligus menutupi bahwa diskusinya sudah berhenti bergerak sejak kemarin.') },
       { id: 'tumbuh', title: 'Bagaimana utas tumbuh', body:
         p('Utas panjang jarang disebabkan oleh orang yang sulit. Penyebabnya lebih sering bentuk medianya. Setiap balasan membuka dua atau tiga hal baru untuk dibantah, dan tidak ada tombol yang memaksa siapa pun memutuskan.') +
         story('Perjalanan satu utas', 'Jumlah balasan dan harinya contoh. Polanya yang perlu kamu kenali.',
@@ -34,7 +35,8 @@ export const points: Point[] = [
       { id: 'macet', title: 'Kenapa kalian berhenti maju', body:
         p('Utas macet karena pertanyaannya sudah berganti tanpa ada yang mengumumkan. Awalnya kalian bertanya, “Bisakah jam diperiksa di akhir?” Itu soal teknis, dan jawabannya bisa ditulis.',
           'Belakangan pertanyaannya menjadi, “Mana yang lebih baik untuk salon?” Jawabannya bergantung pada kejadian di lapangan: seberapa sering dua orang berebut jam yang sama, dan seberapa sering orang batal di tengah jalan. Tidak seorang pun di utas itu mengetahuinya.',
-          'Dua orang yang sama-sama belum tahu bisa berdebat tanpa batas, karena tidak ada kenyataan yang menghentikan mereka. Maka tanda macet yang paling jujur adalah ini: ' + b('balasan terbarumu tidak memuat fakta yang belum ada di balasan sebelumnya') + '.') },
+          'Dua orang yang sama-sama belum tahu bisa berdebat tanpa batas, karena tidak ada kenyataan yang menghentikan mereka. Maka tanda macet yang paling jujur adalah ini: ' + b('balasan terbarumu tidak memuat fakta yang belum ada di balasan sebelumnya') + '.') +
+        p('Ada satu lapis lagi. Semakin banyak yang sudah kalian tulis, semakin sayang rasanya berhenti tanpa hasil. Maka balasan berikutnya ditulis untuk menyelamatkan balasan sebelumnya, dan utasnya menghidupi dirinya sendiri.') },
       { id: 'henti', title: 'Tiga tempat untuk berhenti', body:
         ol(b('Sebelum balasan kedua.') + ' Pastikan kalian membicarakan hal yang sama. Satu pertanyaan “maksudmu diperiksa di server saat Pesan ditekan?” bisa memangkas sepuluh balasan.',
           b('Saat sebuah alasan muncul dua kali.') + ' Pengulangan berarti ada yang merasa belum terbaca. Menulisnya lebih panjang jarang menolong. Gantilah tempatnya: obrolan, panggilan, atau sketsa bersama.',
@@ -43,7 +45,8 @@ export const points: Point[] = [
           'Tidak ada yang kalah dalam kalimat itu. Kamu mengubah perdebatan menjadi satu tugas yang bisa selesai.') },
       { id: 'panjang', title: 'Panjang tidak selalu buruk', body:
         p('Ada utas panjang yang sehat. Tim yang jam kerjanya berjauhan memang bertukar pikiran lewat tulisan, dan rancangan yang menyentuh uang atau data pribadi pantas dibahas teliti. Bedanya terlihat dari isinya: setiap balasan membawa temuan, contoh kasus, atau usul yang sudah diperbaiki.',
-          'Jadi jangan menghitung balasan dengan kaku. Pakai jumlahnya sebagai alasan untuk melihat ke atas sebentar dan bertanya apakah kalian masih bergerak. Kalau ya, lanjutkan dan rangkum setiap beberapa balasan. Kalau tidak, kamu boleh menjadi orang pertama yang berhenti mengetik.') },
+          'Jadi jangan menghitung balasan dengan kaku. Pakai jumlahnya sebagai alasan untuk melihat ke atas sebentar dan bertanya apakah kalian masih bergerak. Kalau ya, lanjutkan dan rangkum setiap beberapa balasan. Kalau tidak, kamu boleh menjadi orang pertama yang berhenti mengetik.') +
+        p('Menjadi orang pertama yang berhenti memang terasa seperti mundur. Dari kursi rekan yang menunggu fiturnya selesai, kelihatannya lain: akhirnya ada yang menggerakkan pekerjaan ini lagi.') },
     ],
   },
   {
@@ -65,14 +68,16 @@ export const points: Point[] = [
       { id: 'sebenarnya', title: 'Yang sebenarnya terjadi', body:
         p('Kolom komentar sekarang menjalankan tugas kedua: menjaga jarak. Mengetik terasa lebih aman daripada menoleh, karena di sana kamu bisa menyusun kalimat, menghapusnya, dan tidak perlu melihat wajah yang kecewa.',
           'Rasa aman itu ada harganya. Di layar, kalimat pendek seperti “itu asumsi” terbaca dengan nada paling dingin yang bisa kamu bayangkan. Rekanmu mungkin mengetiknya sambil buru-buru ke rapat. Kamu membacanya sebagai tantangan, lalu menjawab sesuai bacaanmu.',
-          'Pembahasan soal jam pengingat pun berhenti pelan-pelan. Yang berjalan adalah upaya masing-masing untuk tidak terlihat mundur, padahal belum ada yang meminta siapa pun mundur.') },
+          'Pembahasan soal jam pengingat pun berhenti pelan-pelan. Yang berjalan adalah upaya masing-masing untuk tidak terlihat mundur, padahal belum ada yang meminta siapa pun mundur.') +
+        p('Ada juga penonton yang tidak kelihatan. Kalian tahu utas itu dibaca orang lain, jadi setiap kalimat ditulis untuk dua pembaca: rekanmu dan ruangan. Menjawab “oh, iya juga” menjadi berat, sebab rasanya diucapkan dari atas panggung.') },
       { id: 'tanda', title: 'Tanda yang muncul lebih awal', body:
         ul('Kamu mengecek utas itu lebih sering daripada pekerjaan yang sedang terbuka.',
           'Kamu menyalin kalimat rekanmu ke dalam tanda kutip, kata demi kata.',
           'Kamu menghindari dapur ketika ia sedang di sana.',
           'Kamu berharap orang ketiga datang dan menyatakan kamu yang benar.',
           'Kamu memulai dengan “dengan segala hormat” atau “sekadar meluruskan”.') +
-        p('Tanda ketiga paling mudah dilewatkan dan paling penting. Begitu perselisihan teknis mengubah jalurmu menuju dapur, urusannya sudah melebar ke hubungan kerja. Semakin cepat dihentikan, semakin sedikit yang perlu diperbaiki.') },
+        p('Tanda ketiga paling mudah dilewatkan dan paling penting. Begitu perselisihan teknis mengubah jalurmu menuju dapur, urusannya sudah melebar ke hubungan kerja. Semakin cepat dihentikan, semakin sedikit yang perlu diperbaiki.') +
+        p('Cobalah menghitung berapa tanda yang cocok denganmu hari ini. Satu tanda masih biasa, semua orang pernah kesal pada sebuah komentar. Tiga tanda sekaligus sudah cukup alasan untuk berdiri dari kursi sebelum balasan berikutnya terkirim.') },
       { id: 'sepuluh', title: 'Sepuluh menit pertama', body:
         p('Kamu tidak perlu menyelesaikan soal pengingat dalam sepuluh menit. Cukup keluar dari pola yang sedang berjalan.') +
         table(['Menit', 'Lakukan', 'Alasannya'],
@@ -87,7 +92,8 @@ export const points: Point[] = [
       { id: 'reaksi', title: 'Kalau sambutannya dingin', body:
         p('Bisa saja ia menjawab, “Tulis saja di sana.” Jangan langsung menganggapnya penolakan. Mungkin ia sedang dikejar pekerjaan, atau lebih nyaman berpikir lewat tulisan. Tawarkan pilihan: “Boleh. Besok pagi sepuluh menit, atau aku tulis ringkasan pemahamanku dan kamu koreksi?”',
           'Pilihan kedua itu tetap keluar dari pola lama, sebab balasanmu berikutnya berisi maksudnya, dengan kata-katamu. Ia tidak perlu membantah apa pun, cukup membetulkan.',
-          'Setelahnya, tinggalkan satu baris di utas: “Kami bahas langsung, hasilnya ditulis di sini sebelum pulang.” Rekan lain yang diam-diam mengikuti akan ikut lega.') },
+          'Setelahnya, tinggalkan satu baris di utas: “Kami bahas langsung, hasilnya ditulis di sini sebelum pulang.” Rekan lain yang diam-diam mengikuti akan ikut lega.') +
+        p('Yang perlu dihindari hanya satu: kembali ke meja lalu menulis balasan yang lebih tajam karena ajakanmu ditolak. Biarkan tawarannya terbuka sampai besok.') },
       { id: 'jauh', title: 'Saat mejanya di kota lain', body:
         p('Jarak tiga langkah tidak dimiliki semua tim. Bila kalian bekerja dari kota berbeda, gantinya adalah panggilan suara singkat, dan ajakannya sama persis. Kalau jam kerja kalian nyaris tidak bertemu, rekaman suara dua menit sudah mengembalikan nada yang hilang dari teks.',
           'Dan kalau utasnya baru dua balasan dengan suasana yang tenang, biarkan saja. Tulisan itu tempat yang baik untuk bekerja. Kamu hanya perlu waspada saat ia mulai dipakai untuk menghindari orangnya.') },
@@ -127,11 +133,13 @@ export const points: Point[] = [
           ['Dua contoh kode saling dibalas', 'Keduanya bisa jalan', 'Bandingkan akibatnya bagi pengguna'],
           ['“Pasti jarang terjadi”', 'Tidak ada yang tahu angkanya', 'Cari satu orang atau satu data'],
           ['Nada mulai kaku', 'Ada yang merasa diserang', 'Bicara langsung berdua']) +
-        p('Kolom paling kanan berbeda-beda, dan itu disengaja. Panjang utas hanya memberi tahu bahwa ada yang perlu diganti. Obatnya bergantung pada bahan yang kurang.') },
+        p('Kolom paling kanan berbeda-beda, dan itu disengaja. Panjang utas hanya memberi tahu bahwa ada yang perlu diganti. Obatnya bergantung pada bahan yang kurang.') +
+        p('Ambil denda perpustakaan tadi. Istilah “bingung” masuk baris pertama, jadi obatnya satu pertanyaan pendek. Kalau yang diperdebatkan adalah seberapa sering peminjam terlambat saat libur panjang, obatnya petugas yang setiap hari duduk di meja pengembalian. Dua utas dengan panjang sama bisa membutuhkan langkah yang jauh berbeda.') },
       { id: 'patah', title: 'Di mana prinsip ini patah', body:
         p('Alat ukur ini bisa menyesatkan dalam dua arah. Utas pendek belum tentu sehat, sebab rekan yang lelah atau junior yang segan akan menulis “oke” pada balasan kedua. Diam seperti itu lebih berbahaya daripada dua puluh balasan yang jujur.',
           'Sebaliknya, utas panjang bisa jadi memang diperlukan. Tim lintas zona waktu, proyek sumber terbuka, atau pembahasan celah keamanan butuh jejak tertulis yang rinci. Yang kamu cari di sana adalah ringkasan berkala, supaya orang yang datang belakangan tidak harus membaca dari atas.',
-          'Pakai panjang utas seperti lampu di dasbor mobil. Lampunya menyala, kamu menepi dan memeriksa. Kadang ternyata tidak ada apa-apa, dan perjalanannya dilanjutkan.') },
+          'Pakai panjang utas seperti lampu di dasbor mobil. Lampunya menyala, kamu menepi dan memeriksa. Kadang ternyata tidak ada apa-apa, dan perjalanannya dilanjutkan.') +
+        p('Jumlah balasan juga mudah dipermainkan. Kalau timmu dinilai dari utas yang pendek, orang akan memindahkan keberatannya ke obrolan pribadi, dan angkanya tampak bagus tanpa ada yang membaik. Jadikan ia bahan pengamatan bersama, jangan jadikan target.') },
     ],
   },
   {
@@ -144,7 +152,8 @@ export const points: Point[] = [
       { id: 'enak', title: 'Kenapa keyakinan ini terasa benar', body:
         p('Kalau kamu pernah berada di tim yang saling menjatuhkan, tim yang tenang terasa seperti hadiah. Orang tersenyum, keputusan cepat, tidak ada pintu yang dibanting. Wajar kalau kamu menyimpulkan bahwa ketiadaan debat adalah tanda kekompakan.',
           'Kebiasaan sehari-hari ikut menguatkannya. Banyak dari kita diajari bahwa membantah itu tidak sopan, apalagi kepada orang yang lebih senior. Diam dibaca sebagai hormat, dan yang mengangkat tangan dianggap merusak suasana.',
-          'Ada juga bagian yang memang tepat: tim yang kompak jarang bertengkar. Kekeliruannya muncul ketika bertengkar dan berbeda pendapat dianggap satu hal yang sama.') },
+          'Ada juga bagian yang memang tepat: tim yang kompak jarang bertengkar. Kekeliruannya muncul ketika bertengkar dan berbeda pendapat dianggap satu hal yang sama.') +
+        p('Lalu ada hadiah langsung dari diam. Rapat yang mulus selesai lebih awal, dan semua orang kembali bekerja dengan perasaan ringan. Kerugiannya datang berminggu-minggu kemudian, sehingga jarang ada yang menghubungkan keduanya.') },
       { id: 'harga', title: 'Tagihan yang datang belakangan', body:
         p('Misalkan timmu membuat aplikasi rapor sekolah. Dalam rapat diputuskan bahwa nilai langsung terlihat oleh orang tua begitu guru menyimpannya. Seorang rekan teringat bahwa guru sering menyimpan nilai sementara. Ia melihat semua orang mengangguk, lalu ikut mengangguk.') +
         story('Keraguan yang tidak diucapkan', 'Urutan contoh. Biayanya naik di setiap tahap, isi keraguannya tetap sama.',
@@ -158,7 +167,8 @@ export const points: Point[] = [
         quad('Empat keadaan tim', 'Pojok yang disorot adalah tempat yang dicari. Dari luar, kotak kiri atas sering disangka paling kompak.',
           ['Perbedaan disimpan', 'Perbedaan diucapkan'], ['Ada keputusan', 'Tanpa keputusan'],
           [['Tenang semu', 'Cepat setuju, terkejut setelah rilis.'], ['Sehat', 'Dibahas, dipilih, lalu dikerjakan bersama.'], ['Beku', 'Tidak ada yang bicara, tidak ada yang jalan.'], ['Ribut', 'Debat panjang yang tidak pernah ditutup.']], 1) +
-        p('Tim yang takut pada kotak “Ribut” sering lari ke “Tenang semu”, padahal jarak ke “Sehat” dekat sekali. Yang kurang hanyalah kebiasaan menutup perdebatan dengan keputusan.') },
+        p('Tim yang takut pada kotak “Ribut” sering lari ke “Tenang semu”, padahal jarak ke “Sehat” dekat sekali. Yang kurang hanyalah kebiasaan menutup perdebatan dengan keputusan.') +
+        p('Perhatikan juga bahwa kotak “Ribut” dan kotak “Sehat” sama-sama berisi orang yang berani bicara. Tim yang ribut sudah punya bahan yang paling sulit didapat, yaitu kejujuran. Mereka tinggal belajar menutupnya.') },
       { id: 'ganti', title: 'Yang lebih layak dipercaya', body:
         p('Gantilah keyakinan itu dengan yang lebih berguna: ' + b('tim yang kompak bisa berbeda pendapat hari ini dan tetap enak bekerja bersama besok') + '. Ukurannya ada pada hari esok, setelah perbedaan itu diucapkan.',
           'Kekompakan jenis ini bisa dilatih lewat hal kecil:') +
@@ -170,7 +180,8 @@ export const points: Point[] = [
       { id: 'sudah', title: 'Kalau keraguan sudah telanjur disimpan', body:
         p('Barangkali kamu sendiri sedang menyimpan satu. Rapatnya kemarin, dan kamu mengangguk. Masih belum terlambat selama kodenya belum rilis. Kirim pesan singkat:') +
         quote('“Kemarin aku setuju, tapi ada yang mengganjal. Guru sering menyimpan nilai sementara. Kalau orang tua langsung melihatnya, apa yang terjadi? Boleh kita bahas lima menit sebelum lanjut?”') +
-        p('Pesan ini menyebut kejadian yang konkret, sehingga orang bisa memeriksanya. Kamu tidak perlu meminta maaf panjang karena baru bicara sekarang.') },
+        p('Pesan ini menyebut kejadian yang konkret, sehingga orang bisa memeriksanya. Kamu tidak perlu meminta maaf panjang karena baru bicara sekarang.') +
+        p('Kalau ternyata keraguanmu sudah pernah dipikirkan orang lain, kamu mendapat penjelasan dan bisa bekerja dengan tenang. Kalau belum, kamu baru saja menyelamatkan banyak guru dari telepon orang tua. Dua kemungkinan itu sama-sama lebih baik daripada menunggu rapat evaluasi.') },
       { id: 'benar', title: 'Kapan mitos ini ada benarnya', body:
         p('Ada tim yang memang jarang berdebat karena sudah bekerja lama bersama. Mereka punya kesepakatan tertulis, sehingga banyak hal tidak perlu dibahas ulang. Ketenangan seperti itu hasil dari perbedaan yang pernah diselesaikan.',
           'Ada pula saat ketika debat harus menunggu. Ketika layanan sedang mati, satu orang memimpin dan yang lain membantu. Pendapat tentang rancangan disimpan sampai keadaan pulih.',
@@ -190,7 +201,8 @@ export const points: Point[] = [
           'Waktunya ditentukan saat itu, dan jatuh di hari yang sama.',
           'Hasil obrolan ditulis kembali di utas tersebut.') +
         p('Angka lima tidak sakral. Tim yang komentarnya panjang mungkin nyaman dengan empat, tim yang tersebar di beberapa kota mungkin memilih delapan. Yang memberi aturan ini tenaga adalah waktunya: ia disepakati sebelum ada nama siapa pun di dalam perselisihan.',
-          'Tanpa kesepakatan, ajakan “kita obrolkan saja” bisa terdengar seperti “kamu tidak bisa diajak bicara lewat tulisan”. Dengan kesepakatan, ia hanya terdengar seperti seseorang membaca kartu.') },
+          'Tanpa kesepakatan, ajakan “kita obrolkan saja” bisa terdengar seperti “kamu tidak bisa diajak bicara lewat tulisan”. Dengan kesepakatan, ia hanya terdengar seperti seseorang membaca kartu.') +
+        p('Kata “siapa pun” di butir kedua juga disengaja. Orang yang ikut berdebat sering menjadi yang terakhir sadar, sedangkan pembaca ketiga sudah melihatnya sejak tadi. Beri ia izin untuk memanggil batas tanpa harus memihak.') },
       { id: 'pasang', title: 'Memasangnya dalam satu rapat pendek', body:
         p('Bawa usul ini ke pertemuan rutin, lalu mintalah tiga hal saja: angkanya, siapa yang boleh memanggil batas, dan di mana hasilnya ditulis. Hindari mengambil contoh dari perdebatan pekan lalu, karena orang-orangnya akan merasa sedang diadili.',
           'Sarankan masa coba dua minggu. Orang lebih mudah menerima percobaan daripada peraturan, dan kamu mendapat bahan nyata untuk menyesuaikan angkanya.') +
@@ -204,7 +216,8 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Kalau penumpang berubah pikiran sebelum uangnya kembali?', me: true },
           { who: 'Peninjau', text: 'Sudah lima nih. Kita obrolkan saja, ya? Jam dua di meja depan?' }) +
         p('Perhatikan bahwa tidak ada yang menunggu keadaan memanas. Balasan ketiga dan keempat masih sopan. Batasnya bekerja karena jumlah, sehingga tidak seorang pun harus mengakui bahwa ia mulai kesal.',
-          'Pukul dua mereka berbicara. Ternyata keduanya setuju kursi boleh dibuka lagi. Yang belum jelas adalah kapan pembatalan dianggap final. Mereka menambahkan satu layar konfirmasi: “Setelah ini kursimu dilepas dan tidak bisa diambil kembali.” Pengembalian uang yang gagal diulang sendiri oleh sistem tanpa menyentuh kursi.') },
+          'Pukul dua mereka berbicara. Ternyata keduanya setuju kursi boleh dibuka lagi. Yang belum jelas adalah kapan pembatalan dianggap final. Mereka menambahkan satu layar konfirmasi: “Setelah ini kursimu dilepas dan tidak bisa diambil kembali.” Pengembalian uang yang gagal diulang sendiri oleh sistem tanpa menyentuh kursi.') +
+        p('Kalau diteruskan lewat tulisan, kata “final” itu mungkin baru muncul di balasan kedua puluh. Dalam obrolan ia keluar pada menit ketiga, karena salah satu dari mereka langsung bertanya, “Tunggu, batalnya itu kapan dianggap jadi?”') },
       { id: 'tutup', title: 'Menutup utas dengan benar', body:
         p('Langkah keempat paling sering terlewat, karena setelah mengobrol semua orang merasa sudah selesai. Padahal rekan yang tidak ikut hanya melihat utas yang terputus di “jam dua di meja depan”.') +
         anatomy('Ringkasan penutup', 'Empat potongan, masing-masing satu kalimat. Lebih dari itu biasanya tidak dibaca.',
@@ -243,11 +256,13 @@ export const points: Point[] = [
         p('Beri tanda pada setiap balasan yang membawa sesuatu yang belum ada sebelumnya: fakta, contoh kasus, pertanyaan yang tulus, atau usul yang sudah diperbaiki. Lalu lihat tanda terakhirmu berada di mana.') +
         ul(b('Dekat ujung.') + ' Utasnya panjang karena masalahnya memang rumit. Yang mungkin kurang adalah ringkasan di tengah jalan.',
           b('Di sepertiga awal.') + ' Sisanya pengulangan. Tandai balasan tepat setelahnya, karena di situlah kamu bisa mengajak berhenti.',
-          b('Hampir tidak ada.') + ' Sejak awal kalian mungkin tidak membicarakan hal yang sama. Coba tulis pertanyaan yang dijawab tiap pihak, lalu bandingkan.') },
+          b('Hampir tidak ada.') + ' Sejak awal kalian mungkin tidak membicarakan hal yang sama. Coba tulis pertanyaan yang dijawab tiap pihak, lalu bandingkan.') +
+        p('Lakukan ini tanpa menilai siapa yang benar. Kamu sedang memetakan aliran informasi, jadi balasan yang menyebalkan pun tetap dapat tanda kalau isinya baru.') },
       { id: 'topik', title: 'Kedua: sebesar apa topiknya?', body:
         p('Tulis topiknya dalam satu kalimat, lalu tulis akibat terburuk kalau pilihan yang diambil ternyata keliru. Kadang hasilnya mengejutkan. Tiga puluh balasan tentang urutan menu di aplikasi kasir, sementara perubahan cara menghitung pajak lolos dengan dua jempol.',
           'Kejadian seperti ini umum. Topik kecil mudah dipahami semua orang, sehingga semua orang punya pendapat. Topik besar butuh tenaga untuk sekadar mengerti, jadi komentarnya sedikit.',
-          'Kalau utas terpanjangmu ternyata soal sepele, kamu tidak perlu malu. Tanyakan saja apa yang sebenarnya diperjuangkan di sana. Mungkin rasa dihargai, mungkin kekesalan lama dari kejadian lain yang kebetulan menemukan tempat keluar.') },
+          'Kalau utas terpanjangmu ternyata soal sepele, kamu tidak perlu malu. Tanyakan saja apa yang sebenarnya diperjuangkan di sana. Mungkin rasa dihargai, mungkin kekesalan lama dari kejadian lain yang kebetulan menemukan tempat keluar.') +
+        p('Lihat juga siapa yang akan menanggung akibatnya. Kalau yang menanggung adalah orang di luar utas, misalnya kasir yang memakai aplikasinya setiap hari, periksa apakah suaranya pernah dikutip. Perdebatan panjang tentang pengguna, tanpa satu kalimat pun dari pengguna, adalah temuan yang layak dicatat.') },
       { id: 'akhir', title: 'Ketiga: bagaimana ujungnya?', body:
         table(['Ujungnya', 'Yang mungkin terungkap', 'Coba kali berikutnya'],
           ['Ada yang mengalah', 'Karena yakin, atau karena capek?', 'Tanyakan: “Kamu setuju, atau lelah?”'],
@@ -263,7 +278,8 @@ export const points: Point[] = [
           ['Menjelaskan lebih panjang', 'Kamu menambah dua paragraf.'],
           ['Pihak sana mencari celah', 'Tulisan panjang punya banyak celah.'],
           ['Kamu membela celah itu', 'Topik asli makin jauh.']) +
-        p('Kalau kamu hanya menonton, pertanyaannya sedikit bergeser: apakah kamu punya informasi yang bisa mengakhiri perdebatan itu, dan apa yang membuatmu tidak mengatakannya?') },
+        p('Kalau kamu hanya menonton, pertanyaannya sedikit bergeser: apakah kamu punya informasi yang bisa mengakhiri perdebatan itu, dan apa yang membuatmu tidak mengatakannya?') +
+        p('Jawaban jujurnya mungkin “takut dikira memihak” atau “kupikir mereka sudah tahu”. Keduanya manusiawi, dan keduanya bisa diatasi dengan satu kalimat netral: “Aku punya satu data yang mungkin membantu.”') },
       { id: 'langkah', title: 'Kelima, sekaligus langkah berikutnya', body:
         p('Pertanyaan penutup: kalau utas yang sama dimulai lagi besok, di titik mana kamu akan berhenti mengetik, dan apa yang kamu lakukan sebagai gantinya? Tulis jawabannya dalam satu kalimat dengan pola ini: “Kalau aku melihat [tanda], aku akan [tindakan].”',
           'Contohnya, “Kalau aku mulai menyalin kalimat orang untuk dibantah, aku akan menelepon.” Pasang di tempat yang terlihat saat kamu membuka kolom review.',
