@@ -25,7 +25,8 @@ export const points: Point[] = [
           ['Tidak ada keputusan', 'Diputuskan lanjut tanpa batas'],
           ['Tidak ada biaya', 'Biaya pindah ke yang tidak dicatat'],
           ['Tidak ada yang repot', 'Satu orang repot diam-diam'],
-          ['Bisa dibahas nanti', 'Tidak ada tanggal untuk nanti']) },
+          ['Bisa dibahas nanti', 'Tidak ada tanggal untuk nanti']) +
+        p('Ada cara cepat untuk memeriksanya. Tanyakan, “Kalau besok halamannya tidak bisa dibuka, siapa yang ditelepon?” Nama yang disebut adalah pemilik yang sebenarnya, walaupun tidak pernah tertulis di mana pun. Kalau yang disebut namamu, dan kamu tidak pernah menyetujuinya, kamu baru saja menemukan pekerjaan yang selama ini tidak terlihat.') },
       { id: 'putar', title: 'Lingkaran bulan depan', body:
         cycle('Bagaimana penundaan berputar', 'Tidak ada langkah yang terasa salah. Karena itu putarannya bisa berlangsung bertahun-tahun.', 'Nanti',
           ['Tagihan datang.', 'Kamu teringat sebentar.'],
@@ -80,10 +81,12 @@ export const points: Point[] = [
           b('Sebutkan pekerjaan yang tidak terlihat.') + ' Satu contoh saja, misalnya hari Sabtu yang habis untuk pembaruan.',
           b('Bagi pertanyaannya.') + ' “Menurut Bapak, apa yang harus terjadi supaya aplikasi ini layak dirawat setahun lagi?”',
           b('Minta satu nama.') + ' “Siapa anggota yang paling sering memakainya? Saya mau ngobrol.”') +
-        quote('“Saya senang aplikasinya masih dihargai. Supaya saya tahu cara merawat yang tepat, boleh ceritakan terakhir kali pengurus benar-benar memakainya?”') },
+        quote('“Saya senang aplikasinya masih dihargai. Supaya saya tahu cara merawat yang tepat, boleh ceritakan terakhir kali pengurus benar-benar memakainya?”') +
+        p('Setelah bertanya, beri jeda. Orang butuh beberapa detik untuk berpindah dari menghibur ke berpikir. Kalau kamu buru-buru mengisi keheningan dengan solusi, percakapan akan kembali ke tempat semula dan kamu pulang membawa anggukan yang sama.', 'Kalau jawabannya ternyata menunjukkan kebutuhan nyata, misalnya bendahara masih mencocokkan angsuran lewat aplikasi setiap akhir bulan, catat nama kegiatannya. Satu kegiatan rutin yang bisa ditunjuk lebih kuat daripada sepuluh pendapat bahwa aplikasinya bagus.') },
       { id: 'cermin', title: 'Periksa HP-mu juga', body:
         p('Sebelum merasa menang, buka layarmu sendiri. Kapan terakhir kamu memakai aplikasi itu untuk keperluan pribadi, di luar mengujinya? Banyak pembuat menemukan bahwa mereka pun membayar iuran dengan transfer biasa dan mengirim buktinya lewat pesan.',
-          'Kejujuran ini berguna dalam percakapan. “Saya juga sudah jarang memakainya” membuat keadaan setara. Ketua tidak lagi merasa harus melindungi perasaanmu, dan kamu tidak perlu berpura-pura netral. Kalian menjadi dua orang yang melihat benda yang sama dari sisi yang sama.') },
+          'Kejujuran ini berguna dalam percakapan. “Saya juga sudah jarang memakainya” membuat keadaan setara. Ketua tidak lagi merasa harus melindungi perasaanmu, dan kamu tidak perlu berpura-pura netral. Kalian menjadi dua orang yang melihat benda yang sama dari sisi yang sama.') +
+        p('Kejujuran itu juga menghemat waktu. Banyak rapat tentang aplikasi sepi berputar lama karena setiap orang menunggu orang lain mengakui duluan bahwa ia sudah pindah. Begitu satu orang mengatakannya, yang lain biasanya ikut, dan obrolannya berubah menjadi praktis: data simpanannya bagaimana, siapa yang masih tersisa, dan kapan waktu yang tepat.') },
       { id: 'pulang', title: 'Yang kamu bawa pulang', body:
         p('Tidak perlu ada putusan sore itu. Cukup pastikan ada tiga hal sebelum berpisah: satu nama untuk diajak bicara, satu tanggal untuk membahasnya lagi, dan pengakuan bersama bahwa merawat membutuhkan tenaga.',
           'Kirim ringkasannya malam itu juga, dua kalimat saja. Obrolan ringan mudah menguap, sedangkan pesan tertulis bisa dibuka lagi ketika pengurus berganti.',
@@ -113,14 +116,16 @@ export const points: Point[] = [
           ['Siapa yang mengerjakan?', 'Biasanya ditanya', 'Hampir tidak pernah ditanya'],
           ['Berapa biayanya?', 'Dihitung', 'Dianggap nol'],
           ['Siapa yang dirugikan?', 'Dibahas panjang', 'Baru dibahas setelah kejadian'],
-          ['Kapan ditinjau lagi?', 'Ada tanggalnya', 'Tidak ada']) },
+          ['Kapan ditinjau lagi?', 'Ada tanggalnya', 'Tidak ada']) +
+        p('Coba perhatikan kolom kanan. Semua pertanyaannya sah, dan hampir tidak ada yang mengajukannya, karena dari luar tidak terlihat ada tindakan. Menuliskan keduanya berdampingan membuat perbandingannya adil. Kadang menutup tetap terasa lebih mahal, dan sekarang kamu bisa mengatakannya dengan dasar.') },
       { id: 'tiga', title: 'Tiga unsur yang melengkapi', body:
         p('Membiarkan menjadi keputusan sungguhan ketika memuat tiga unsur.') +
         ul(b('Batas waktu.') + ' Sampai kapan keadaan ini berlaku tanpa dibicarakan lagi.',
           b('Pemegang.') + ' Satu orang yang tahu bahwa ini tugasnya, dan punya waktu untuk itu.',
           b('Pemicu.') + ' Kejadian atau ukuran yang membuat semua sepakat menutup.') +
         p('Masing-masing menjaga hal berbeda. Batas waktu mencegah lupa. Pemegang mencegah pekerjaan jatuh diam-diam ke orang yang paling dekat. Pemicu mencegah perdebatan yang sama terulang, sebab syaratnya disepakati ketika kepala masih dingin.',
-          'Untuk rumah warisan tadi: “Kosong sampai Desember. Si bungsu yang menjaga, biayanya dibagi tiga. Kalau sampai Desember tidak ada yang mau menempati, kita sewakan.” Rumahnya tetap kosong seperti sebelumnya. Hubungan ketiganya sudah berbeda.') },
+          'Untuk rumah warisan tadi: “Kosong sampai Desember. Si bungsu yang menjaga, biayanya dibagi tiga. Kalau sampai Desember tidak ada yang mau menempati, kita sewakan.” Rumahnya tetap kosong seperti sebelumnya. Hubungan ketiganya sudah berbeda.') +
+        p('Perhatikan bahwa tidak satu pun dari ketiganya menuntut keyakinan. Kamu boleh ragu, boleh belum punya cukup data. Unsur itu justru dibuat untuk keadaan ragu. Mereka menyimpan keraguanmu di tempat yang aman, dengan alarm yang akan berbunyi pada waktunya, sehingga kamu bisa kembali bekerja tanpa memikulnya setiap hari.') },
       { id: 'perangkat', title: 'Bentuknya dalam pekerjaan perangkat lunak', body:
         p('Prinsip ini tidak hanya berlaku untuk seluruh aplikasi. Lihat di sekitar kodemu: fitur percobaan yang masih menyala untuk sebagian orang, cabang kode yang tidak pernah digabungkan, laporan malam yang dikirim ke alamat surel orang yang sudah keluar.',
           'Masing-masing dimulai dengan kata sementara. Sementara tanpa tanggal hampir selalu berarti selamanya, dengan pemilik yang makin kabur. Menambahkan tanggal kedaluwarsa pada fitur percobaan adalah versi kecil dari prinsip yang sama.') },
@@ -147,7 +152,8 @@ export const points: Point[] = [
           ['“Siapa tahu ramai”', '“Kita coba saat wisuda”'],
           ['Tidak ada yang bertugas', 'Dua orang, enam jam per pekan'],
           ['Tidak ada batas', 'Sampai akhir Agustus'],
-          ['Kabar baik ditunggu', 'Hasil diukur, lalu diputuskan']) },
+          ['Kabar baik ditunggu', 'Hasil diukur, lalu diputuskan']) +
+        p('Angkatan baru pun tidak menolong sebanyak yang dibayangkan. Mereka bertanya kepada kakak tingkat, dan kakak tingkat menyebut tempat yang sekarang ramai. Kabar tentang lapakmu berhenti menular sejak orang terakhir berhenti menyebutnya. Tanpa seseorang yang sengaja memperkenalkannya lagi, setiap angkatan membuatnya makin asing.') },
       { id: 'harga', title: 'Yang dibayar tiap bulan', body:
         p('Kalau tidak ada rencana, yang kamu bayar adalah kenangan. Tidak ada yang memalukan dari itu. Orang menyewa gudang untuk menyimpan sepeda masa kecil. Masalahnya, menyimpan kenangan dalam bentuk server aktif adalah cara yang mahal dan berisiko. Data penjual ikut tersimpan. Pengunjung baru masih bisa menghubungi penjual yang sudah lulus tiga tahun lalu.',
           'Ada juga ongkos yang lebih sulit dilihat. Selama lapak lama masih “mungkin ramai lagi”, kamu menunda gagasan berikutnya. Tim kecil yang ingin membuat sesuatu untuk mahasiswa baru merasa tidak enak, sebab secara resmi tempatnya masih ada.') },
@@ -165,7 +171,8 @@ export const points: Point[] = [
         ul(b('Pemakaiannya musiman.') + ' Kalau grafik tahun lalu juga jatuh di bulan yang sama lalu naik lagi, tunggulah musimnya.',
           b('Ada kejadian yang sudah dijadwalkan.') + ' Kampus akan mewajibkan pelaporan barang lewat lapak itu mulai September, misalnya.',
           b('Sebab perginya sudah diperbaiki.') + ' Unggah barang yang dulu butuh lima foto kini cukup satu, dan kamu ingin memberi waktu.') +
-        p('Kesamaannya, ada sesuatu yang bisa ditunjuk. Kamu menunggu kejadian tertentu dan akan tahu kalau ia tidak datang.') },
+        p('Kesamaannya, ada sesuatu yang bisa ditunjuk. Kamu menunggu kejadian tertentu dan akan tahu kalau ia tidak datang.') +
+        p('Pastikan juga ada orang yang siap menyambut ketika kejadian itu datang. Kampus yang mewajibkan pelaporan lewat lapak tanpa ada yang membalas pertanyaan hanya akan menghasilkan ratusan orang kecewa pada pekan pertama.') },
       { id: 'simpan', title: 'Menyimpan kenangan dengan lebih murah', body:
         p('Kalau ternyata yang kamu rawat adalah kenangan, rawatlah sebagai kenangan. Ambil gambar layar halaman ramainya. Simpan kode sumbernya di repositori pribadi. Tulis satu halaman tentang bagaimana lapak itu lahir dan berapa barang yang pernah berpindah tangan, tanpa menyertakan nama penjual.',
           'Simpanan seperti itu tidak punya celah keamanan dan tidak menagih setiap tanggal lima. Kalau suatu hari kebutuhannya muncul lagi, kode dan pelajarannya masih ada. Memulai lagi dengan sengaja biasanya lebih berhasil daripada menunggu yang lama terbangun sendiri.') },
@@ -205,7 +212,8 @@ export const points: Point[] = [
           ['Banyak yang pakai', '25 orang berbeda memesan kursi'],
           ['Responsnya positif', '3 rute berjalan tiap pekan'],
           ['Masih dibutuhkan', '5 orang tanpa pilihan lain']) +
-        p('Tentukan angkanya sekarang, sebelum hasilnya diketahui. Angka yang dipilih belakangan akan selalu kebetulan sudah tercapai. Kamu juga tidak perlu angka yang sempurna. Ambil angka yang membuat semua orang berkata, “Kalau segitu, ya memang layak dilanjutkan.”') },
+        p('Tentukan angkanya sekarang, sebelum hasilnya diketahui. Angka yang dipilih belakangan akan selalu kebetulan sudah tercapai. Kamu juga tidak perlu angka yang sempurna. Ambil angka yang membuat semua orang berkata, “Kalau segitu, ya memang layak dilanjutkan.”') +
+        p('Pastikan ukurannya juga tidak mudah dicapai dengan cara curang yang tidak disengaja. Kalau yang dihitung adalah tumpangan yang dibuat, satu orang bersemangat bisa membuat empat puluh rute kosong. Tumpangan yang terisi lebih sulit dipalsukan, karena membutuhkan dua orang yang benar-benar berangkat bersama.') },
       { id: 'pasang', title: 'Langkah 4: pasang di kalender hari ini', body:
         p('Hasil akhirnya terbaca begini:') +
         quote('“Kita biarkan aplikasi tebengan sampai 31 Mei 2027. Yang merawat [nama], paling banyak setengah hari per bulan. Kalau di bulan Mei tidak ada 40 tumpangan terisi, kita mulai menutupnya pada bulan Juni.”') +
@@ -218,7 +226,8 @@ export const points: Point[] = [
       { id: 'hari-h', title: 'Saat tanggalnya tiba', body:
         p('Buka catatannya, bandingkan angkanya, lalu jalankan kesepakatannya. Ukuran tercapai berarti kalian menulis kalimat baru dengan anggaran yang lebih layak. Tidak tercapai berarti mulai menutup.',
           'Perpanjangan boleh satu kali, dengan alasan baru yang belum diketahui waktu kalimat pertama ditulis. “Sayang” sudah diketahui sejak awal. Kantor yang pindahnya mundur dua bulan adalah alasan baru yang sah.',
-          'Cara ini terlalu berat untuk skrip pribadi yang tidak menyimpan data siapa pun. Pakailah untuk hal yang melibatkan waktu, uang, atau data orang lain.') },
+          'Cara ini terlalu berat untuk skrip pribadi yang tidak menyimpan data siapa pun. Pakailah untuk hal yang melibatkan waktu, uang, atau data orang lain.') +
+        p('Kalau angkanya nyaris tercapai, misalnya 37 dari 40, baca kembali alasan angka itu dipilih. Kesepakatan ini membantu kalian berpikir, jadi selisih kecil boleh dibicarakan. Yang perlu dihindari adalah menggeser ukuran diam-diam tanpa menuliskannya.') },
     ],
   },
   {
@@ -244,16 +253,19 @@ export const points: Point[] = [
           ['“Belum sempat”', 'Tidak tahu langkahnya', 'Tulis langkah pertama yang makan 15 menit'],
           ['“Tidak enak sama orangnya”', 'Percakapan yang dihindari', 'Kirim satu pesan jujur'],
           ['“Dulu bagus sekali”', 'Bangga dan rindu', 'Buat catatan kenangan, lalu lepaskan'],
-          ['“Itu bukti aku bisa”', 'Harga diri', 'Tulis di portofolio dengan tahun yang benar']) },
+          ['“Itu bukti aku bisa”', 'Harga diri', 'Tulis di portofolio dengan tahun yang benar']) +
+        p('Tidak ada jawaban yang memalukan di tabel itu. Yang berguna adalah menyadari bahwa tiap jenis beban punya penolong yang berbeda. Orang yang terhalang rasa tidak enak tidak akan tertolong oleh panduan teknis, dan orang yang tidak tahu langkahnya tidak butuh nasihat tentang melepaskan.') },
       { id: 'andai', title: 'Pertanyaan 3: Kalau belum ada, apakah kamu akan memulainya?', body:
         p('Bayangkan hari ini domain itu belum terdaftar. Seseorang menawarkannya kepadamu, lengkap dengan servernya, tagihannya, dan surel yang harus dijawab. Apakah kamu akan menerimanya?',
           'Pertanyaan ini membuang bobot masa lalu dan menyisakan nilai hari ini. Kalau jawabannya ya, kamu menemukan sesuatu yang memang ingin dirawat, dan mungkin selama ini ia kurang mendapat perhatian. Kalau jawabannya tidak dengan cepat, perhatikan kecepatannya.',
-          'Kalau jawabannya “tergantung”, lanjutkan kalimatnya. Tergantung apa? Sering kali di situlah syarat yang selama ini belum kamu ucapkan.') },
+          'Kalau jawabannya “tergantung”, lanjutkan kalimatnya. Tergantung apa? Sering kali di situlah syarat yang selama ini belum kamu ucapkan.') +
+        p('Coba ajukan pertanyaan yang sama untuk sesuatu yang kamu sukai. Kalau jawabannya langsung ya, kamu jadi punya pembanding. Rasa “ya” yang sungguhan biasanya jelas, dan barang yang hanya mendapat “mungkin, sih” akan terlihat bedanya.') },
       { id: 'siapa', title: 'Pertanyaan 4: Siapa lagi yang terlibat?', body:
         quad('Mana yang dibereskan lebih dulu', 'Letakkan tiap barang dari daftarmu. Kotak yang disorot menanggung risiko orang lain tanpa mendapat perhatian.',
           ['Jarang kamu tengok', 'Sering kamu tengok'], ['Ada data orang', 'Hanya milikmu'],
           [['Bereskan dulu', 'Risiko tanpa penjaga.'], ['Rawat dengan anggaran', 'Masih ada yang bergantung.'], ['Hapus kapan saja', 'Tidak ada yang rugi.'], ['Nikmati', 'Hobi yang sehat.']], 0) +
-        p('Proyek yang hanya memuat tulisanmu sendiri boleh menunggu bertahun-tahun. Ceritanya berubah ketika ada nama, nomor telepon, atau berkas orang lain di dalamnya. Mereka tidak ikut memilih untuk menunggu.') },
+        p('Proyek yang hanya memuat tulisanmu sendiri boleh menunggu bertahun-tahun. Ceritanya berubah ketika ada nama, nomor telepon, atau berkas orang lain di dalamnya. Mereka tidak ikut memilih untuk menunggu.') +
+        p('Kalau sebuah barang sulit diletakkan, biasanya karena kamu tidak ingat apa isinya. Itu sudah cukup untuk menaruhnya di kotak yang disorot sampai kamu sempat memeriksanya.') },
       { id: 'baca', title: 'Membaca jawabanmu', body:
         ul(b('Alasanmu kebanyakan soal waktu.') + ' Coba bandingkan: berapa menit yang dibutuhkan untuk mematikan satu server, dan berapa kali kamu sudah memikirkannya? Memikirkan berulang kali sering lebih mahal.',
           b('Alasanmu kebanyakan soal orang.') + ' Pekerjaanmu berikutnya adalah percakapan, dan tidak ada alat teknis yang bisa menggantikannya.',

@@ -11,7 +11,8 @@ export const points: Point[] = [
     sections: [
       { id: 'sabtu', title: 'Satu hari untuk kembali ke titik nol', body:
         p('Aplikasi itu mempertemukan guru les dengan orang tua murid. Fiturnya tidak bertambah hari ini, tidak ada galat yang diperbaiki. Seluruh Sabtu habis untuk mencari versi alat bangun yang cocok, mengganti pustaka yang sudah ditinggalkan pembuatnya, dan membuat ulang kunci yang kedaluwarsa. Malamnya aplikasi kembali persis seperti kemarin.',
-          'Inilah sifat biaya merawat. Dunia di sekitar aplikasimu terus bergerak: sistem operasi, aturan toko, sertifikat, pustaka. Diam di tempat pun membutuhkan langkah. Semakin lama tidak disentuh, semakin besar loncatan yang harus dikejar sekaligus, dan ingatanmu tentang cara kerjanya makin tipis.') },
+          'Inilah sifat biaya merawat. Dunia di sekitar aplikasimu terus bergerak: sistem operasi, aturan toko, sertifikat, pustaka. Diam di tempat pun membutuhkan langkah. Semakin lama tidak disentuh, semakin besar loncatan yang harus dikejar sekaligus, dan ingatanmu tentang cara kerjanya makin tipis.') +
+        p('Karena itu, tiga pembaruan kecil dalam setahun sering lebih murah daripada satu pembaruan besar setelah tiga tahun. Kalau kamu memilih mendiamkan, kamu sedang menabung pekerjaan yang bunganya terus berjalan.') },
       { id: 'lembar', title: 'Tuliskan semuanya, termasuk yang tak bertagihan', body:
         p('Ambil kertas dan daftar yang keluar selama setahun terakhir. Mulai dari yang mudah.') +
         receipt('Setahun merawat aplikasi les', 'Contoh. Baris terakhir sengaja dibiarkan tanpa harga.', 'Lebih dari yang tertagih',
@@ -24,7 +25,8 @@ export const points: Point[] = [
           'Pustaka lama dengan celah yang sudah diketahui umum', 'Cadangan di tempat yang terlupakan', 'Alamat dan jadwal anak-anak', 'Kunci akses milik orang yang sudah keluar', 'Kewajiban memberi kabar kalau bocor') },
       { id: 'penanggung', title: 'Siapa yang menanggung', body:
         p('Biaya uang dan waktu jatuh kepadamu. Kamu bisa menerimanya dengan sadar, seperti orang yang merawat mobil tua. Risiko data berbeda. Ia ditanggung oleh orang yang tidak mendapat manfaat apa pun lagi, dan tidak tahu bahwa mereka sedang menanggungnya.',
-          'Perbedaan ini mengubah pertanyaannya. “Apakah aku sanggup membayar?” hanya mencakup separuh cerita. Pertanyaan lengkapnya: apakah pantas ribuan keluarga menanggung risiko supaya belasan orang tetap bisa memakai aplikasi ini, dan supaya aku tidak perlu mengambil keputusan?') },
+          'Perbedaan ini mengubah pertanyaannya. “Apakah aku sanggup membayar?” hanya mencakup separuh cerita. Pertanyaan lengkapnya: apakah pantas ribuan keluarga menanggung risiko supaya belasan orang tetap bisa memakai aplikasi ini, dan supaya aku tidak perlu mengambil keputusan?') +
+        p('Ujian kecilnya begini: bayangkan salah satu orang tua itu duduk di sebelahmu ketika kamu berkata “biarkan saja menyala”. Apakah kamu masih nyaman mengucapkannya? Kalau ya, lanjutkan dengan tenang. Kalau tidak, kamu sudah tahu bagian mana yang harus dibereskan lebih dulu.') },
       { id: 'kurangi', title: 'Yang bisa dikurangi sebelum memutuskan apa pun', body:
         p('Kabar baiknya, sebagian besar risiko bisa diturunkan tanpa menutup aplikasinya.') +
         ol(b('Hapus kolom yang tidak dipakai.') + ' Kalau tanggal lahir anak tidak lagi dipakai fitur mana pun, ia hanya beban.',
@@ -34,7 +36,8 @@ export const points: Point[] = [
         p('Langkah ini tetap berguna apa pun pilihanmu nanti. Kalau aplikasi dirawat, ia lebih aman. Kalau ditutup, pekerjaanmu berkurang.') },
       { id: 'imbang', title: 'Biaya besar belum berarti harus ditutup', body:
         p('Halaman ini menyajikan satu sisi timbangan. Di sisi lain ada orang yang masih memakai, dan kamu belum tahu seberapa penting aplikasi itu bagi mereka. Seorang guru les tunanetra mungkin memilihnya karena satu-satunya yang terbaca baik oleh pembaca layar.',
-          'Jadi tahan dulu kesimpulannya. Yang sudah kamu dapatkan adalah harga yang jujur. Dengan harga itu di tangan, kamu bisa bertanya kepada pengguna yang tersisa tanpa berpura-pura bahwa merawatnya gratis. Dan kalau akhirnya dipertahankan, kamu tahu berapa hari Sabtu yang harus dianggarkan.') },
+          'Jadi tahan dulu kesimpulannya. Yang sudah kamu dapatkan adalah harga yang jujur. Dengan harga itu di tangan, kamu bisa bertanya kepada pengguna yang tersisa tanpa berpura-pura bahwa merawatnya gratis. Dan kalau akhirnya dipertahankan, kamu tahu berapa hari Sabtu yang harus dianggarkan.') +
+        p('Simpan lembarannya. Tahun depan kamu bisa mengisinya lagi dalam waktu yang jauh lebih singkat, dan perbandingan dua tahun akan menunjukkan apakah bebannya menyusut atau diam-diam bertambah.') },
     ],
   },
   {
@@ -70,7 +73,8 @@ export const points: Point[] = [
           { at: 'Menit 5', title: 'Cari salinannya', text: 'Cadangan, server uji, berkas di laptop.', tag: 'sering terlewat' },
           { at: 'Menit 7', title: 'Lihat siapa yang bisa masuk', text: 'Akun, kunci, dan orang yang sudah tidak terlibat.', mood: 'down' },
           { at: 'Menit 9', title: 'Tutup satu pintu', text: 'Cabut satu akses yang jelas tidak dipakai lagi.', mood: 'up' }) +
-        p('Pada akhir menit kesepuluh kamu masih belum punya angka rupiah. Kamu punya kalimat, dan kalimat itu lebih berguna: “Data 640 anak, berisi titik rumah dan jam, dijaga oleh kata sandi yang diketahui tiga orang.”') },
+        p('Pada akhir menit kesepuluh kamu masih belum punya angka rupiah. Kamu punya kalimat, dan kalimat itu lebih berguna: “Data 640 anak, berisi titik rumah dan jam, dijaga oleh kata sandi yang diketahui tiga orang.”') +
+        p('Angka seperti itu contoh, tetapi bentuk kalimatnya bisa langsung kamu pakai. Perhatikan bahwa ia tidak memuat penilaian. Orang yang membacanya akan menilai sendiri, dan biasanya lebih cepat bergerak daripada kalau kamu menulis “datanya kurang aman”.') },
       { id: 'tulis', title: 'Menulis baris itu dengan benar', body:
         p('Gunakan bentuk ini untuk mengisi kolom yang tadi kosong:') +
         quote('“Kami menyimpan [apa] milik [berapa] orang. [Berapa] di antaranya sudah tidak memakai aplikasi ini. Kalau bocor, akibat terburuknya adalah [akibat].”') +
@@ -79,7 +83,8 @@ export const points: Point[] = [
       { id: 'sesudah', title: 'Setelah bukunya boleh ditutup', body:
         p('Kalau aplikasi itu milik sekolah atau tempatmu bekerja, sampaikan temuannya kepada orang yang bertanggung jawab. Pakai kalimat tadi apa adanya, tanpa nada panik. Kamu tidak berhak memutuskan sendiri soal data yang bukan milikmu.',
           'Kalau aplikasi itu milikmu, jadwalkan satu waktu dalam beberapa hari ke depan untuk memilah: mana yang masih dibutuhkan keluarga aktif, mana yang tinggal menunggu dihapus.',
-          'Tidak semua baris terakhir seberat ini. Aplikasi yang hanya menyimpan skor permainan tanpa nama mungkin memang boleh diisi “hampir tidak ada”. Bedanya, sekarang kamu menuliskannya setelah memeriksa.') },
+          'Tidak semua baris terakhir seberat ini. Aplikasi yang hanya menyimpan skor permainan tanpa nama mungkin memang boleh diisi “hampir tidak ada”. Bedanya, sekarang kamu menuliskannya setelah memeriksa.') +
+        p('Ceritakan pula langkah yang sudah kamu ambil, misalnya akses yang baru dicabut. Laporan yang datang bersama satu perbaikan kecil terasa seperti ajakan bekerja sama, dan orang yang menerimanya lebih mudah menjawab.') },
     ],
   },
   {
@@ -101,7 +106,8 @@ export const points: Point[] = [
         p('Besarnya akibat sebuah kebocoran ditentukan oleh data yang ada di dalam, bukan oleh berapa orang yang masuk hari itu. Pencuri tidak peduli bahwa pemilik pelat nomor sudah lama tidak parkir di sana. Nomor teleponnya masih aktif dan namanya masih sama.',
           'Kemungkinan terjadinya malah naik. Celah pada pustaka lama diumumkan ke publik seiring waktu, dan alat pemindai otomatis mencarinya di semua server tanpa memandang ukuran. Aplikasi yang tidak diperbarui mengumpulkan celah yang sudah dikenal. Jadi kamu punya akibat yang tetap besar, peluang yang bertambah, dan perhatian yang berkurang, ketiganya bersamaan.') +
         fig('Mengapa sepi menjadi rawan', 'Tidak ada satu pun kotak yang berisi kejadian luar biasa.',
-          row(node('Pengguna pergi', 'Keluhan berhenti'), arr(), node('Perhatian pindah', 'Pembaruan tertunda'), arr(), node('Celah menumpuk', 'Data tetap utuh', true))) },
+          row(node('Pengguna pergi', 'Keluhan berhenti'), arr(), node('Perhatian pindah', 'Pembaruan tertunda'), arr(), node('Celah menumpuk', 'Data tetap utuh', true))) +
+        p('Hal yang sama berlaku untuk orang dalam. Mantan petugas pasar yang masih punya kata sandi tidak menjadi kurang berbahaya karena parkirannya sepi. Malah lebih sedikit orang yang akan memperhatikan kalau ia masuk pada tengah malam.') },
       { id: 'wajar', title: 'Mengapa hampir semua orang mengalaminya', body:
         p('Menyimpan adalah perilaku bawaan perangkat lunak. Perintah untuk membuat catatan ditulis pada hari pertama. Perintah untuk menghapusnya hampir tidak pernah diminta siapa pun, dan tidak ada pengguna yang mengeluh karena datanya disimpan terlalu lama.',
           'Tombol hapus akun pun sering hanya menyembunyikan. Barisnya ditandai tidak aktif, lalu tinggal di tabel yang sama. Cara ini berguna kalau orang berubah pikiran dalam beberapa hari. Tanpa pembersihan berkala, ia menjadi gudang.') },
@@ -113,7 +119,8 @@ export const points: Point[] = [
         ul(b('Catat umur data.') + ' Untuk tiap jenis data, tulis sampai kapan ia punya alasan untuk disimpan. Pelat nomor: selama berlangganan ditambah tiga bulan, misalnya.',
           b('Jalankan pembersihan.') + ' Pekerjaan terjadwal yang menghapus data lewat umur lebih andal daripada niat baik.',
           b('Laporkan dua angka bersama.') + ' Setiap kali menyebut pengguna aktif, sebut juga jumlah orang yang datanya masih tersimpan. Selisih keduanya adalah titipan yang belum dikembalikan.') +
-        p('Dua angka berdampingan itu mengubah percakapan. “Aktif dua puluh” terdengar remeh. “Aktif dua puluh, menyimpan data tiga ribu orang” terdengar seperti pekerjaan yang belum selesai.') },
+        p('Dua angka berdampingan itu mengubah percakapan. “Aktif dua puluh” terdengar remeh. “Aktif dua puluh, menyimpan data tiga ribu orang” terdengar seperti pekerjaan yang belum selesai.') +
+        p('Mulailah dari jenis data yang paling mudah ditentukan umurnya. Kode verifikasi yang dikirim lewat SMS tidak punya alasan hidup lebih dari sehari. Setelah satu pembersihan berjalan dan tidak ada yang rusak, jenis berikutnya terasa jauh lebih ringan untuk dibicarakan.') },
       { id: 'batas', title: 'Data yang memang harus tinggal', body:
         p('Ada data yang wajib disimpan walaupun orangnya sudah pergi. Catatan transaksi, pajak, dan rekam medis biasanya punya masa simpan yang diatur. Menghapusnya terlalu cepat menimbulkan masalah lain, jadi tanyakan kepada orang yang paham aturannya sebelum membersihkan.',
           'Untuk data semacam itu, pisahkan. Pindahkan ke penyimpanan yang tidak tersambung ke aplikasi, batasi siapa yang bisa membukanya, dan tulis tanggal akhirnya. Kunci lama boleh disimpan di brankas. Yang berbahaya adalah kunci lama yang masih tergantung di pintu depan.',
@@ -129,19 +136,22 @@ export const points: Point[] = [
     sections: [
       { id: 'terasa', title: 'Mengapa argumen ini begitu meyakinkan', body:
         p('Tagihan punya semua ciri bukti yang baik. Ia berupa angka, datang teratur, dan bisa ditunjukkan kepada siapa pun. Ketika seseorang mempertanyakan aplikasi pemesanan kue milik toko langgananmu yang sudah hampir tak dipakai, kamu cukup berkata, “Servernya cuma seharga dua loyang bolu.” Percakapan selesai.',
-          'Biaya lainnya tidak punya bukti serapi itu. Tidak ada surel yang berbunyi “bulan ini Anda menghabiskan empat jam karena sertifikat gagal diperbarui”. Yang tidak mengirim surat akhirnya dianggap tidak ada.') },
+          'Biaya lainnya tidak punya bukti serapi itu. Tidak ada surel yang berbunyi “bulan ini Anda menghabiskan empat jam karena sertifikat gagal diperbarui”. Yang tidak mengirim surat akhirnya dianggap tidak ada.') +
+        p('Ada alasan lain yang jarang diakui. Argumen ini menutup kemungkinan percakapan yang tidak enak. Selama masalahnya hanya uang, dan uangnya sedikit, tidak ada yang perlu membahas siapa yang masih mengurus atau kapan terakhir kali seseorang memeriksa. Angka kecil itu melindungi semua orang dari pertanyaan berikutnya.') },
       { id: 'mahal', title: 'Yang mahal tidak pernah menagih', body:
         range('Biaya setahun dalam satuan hari kerja', 'Angka contoh untuk aplikasi kecil yang didiamkan. Batang panjang berarti sulit ditebak.', 'hari', 12,
           { name: 'Membayar tagihan', from: 0, to: 1, note: 'pasti dan kecil' },
           { name: 'Pembaruan wajib', from: 1, to: 4, note: 'tergantung lama didiamkan' },
           { name: 'Menjawab pelanggan nyasar', from: 1, to: 3 },
           { name: 'Memulihkan setelah dibobol', from: 0, to: 12, note: 'mungkin tidak, mungkin semuanya' }) +
-        p('Baris pertama paling mudah diketahui dan paling sedikit pengaruhnya. Baris terakhir paling sulit diketahui dan bisa menelan sisanya. Menilai dari tagihan sama dengan mencari kunci di bawah lampu karena di sana terang.') },
+        p('Baris pertama paling mudah diketahui dan paling sedikit pengaruhnya. Baris terakhir paling sulit diketahui dan bisa menelan sisanya. Menilai dari tagihan sama dengan mencari kunci di bawah lampu karena di sana terang.') +
+        p('Perhatikan juga lebarnya. Tagihan hampir tidak punya rentang, sehingga terasa bisa dipercaya. Pemulihan setelah dibobol punya rentang selebar halaman, dan pikiran kita cenderung memilih ujung yang menyenangkan. Menggambar keduanya pada skala yang sama membuat ujung satunya ikut terlihat.') },
       { id: 'contoh', title: 'Kejadian di toko kue', body:
         p('Pesanan lewat aplikasi tinggal dua atau tiga sebulan. Pemilik toko sudah tidak membukanya, karena semua pelanggan memesan lewat pesan singkat. Lalu seseorang memesan kue ulang tahun lewat aplikasi, membayar, dan datang pada hari Sabtu untuk mengambilnya. Tidak ada kue.',
           'Servernya bekerja sempurna sepanjang kejadian itu. Halamannya cepat, pembayarannya masuk, notifikasinya terkirim ke HP yang sudah tidak dipakai. Server murah tersebut menerima janji atas nama toko, dan tidak ada orang di belakangnya untuk menepati.') +
         fig('Janji tanpa penjaga', 'Tiga kotak pertama otomatis. Kotak terakhir membutuhkan manusia.',
-          row(node('Halaman', 'Menyala'), arr(), node('Pembayaran', 'Diterima'), arr(), node('Notifikasi', 'Terkirim'), arr(), node('Kue', 'Tidak ada', true))) },
+          row(node('Halaman', 'Menyala'), arr(), node('Pembayaran', 'Diterima'), arr(), node('Notifikasi', 'Terkirim'), arr(), node('Kue', 'Tidak ada', true))) +
+        p('Kalau pemilik toko ditanya berapa biaya aplikasinya bulan itu, jawabannya tetap dua loyang bolu. Kue ulang tahun yang tidak jadi, uang yang dikembalikan, dan pelanggan yang tidak kembali tidak pernah masuk ke angka tersebut.') },
       { id: 'ukuran', title: 'Ukuran yang meluluskan semuanya', body:
         p('Uji sebuah ukuran dengan bertanya: adakah aplikasi yang akan dinyatakan tidak layak oleh ukuran ini? Dengan harga server sekarang, hampir setiap aplikasi kecil lolos selamanya. Sebuah saringan yang meloloskan semua hal tidak menyaring apa pun.',
           'Itu tanda bahwa argumennya bekerja sebagai izin untuk tidak berpikir. Kamu bisa mengenalinya dari waktunya. Kalimat “servernya murah” hampir selalu muncul sebagai penutup obrolan, jarang sebagai pembuka hitungan.') +
@@ -187,20 +197,23 @@ export const points: Point[] = [
           'Memperbaiki pemesanan ganda di bulan puasa: 6 jam.',
           'Menjawab pesan pengelola dan penyewa: 10 jam.',
           'Total: 30 jam, hampir empat hari kerja.') +
-        p('Kamu boleh mengalikannya dengan tarif per jam untuk mendapat rupiah. Kalau ini kerja sukarela, biarkan dalam satuan jam dan tuliskan dari mana jam itu diambil. “Empat hari libur” berbicara lebih jelas daripada angka tarif yang dikarang.') },
+        p('Kamu boleh mengalikannya dengan tarif per jam untuk mendapat rupiah. Kalau ini kerja sukarela, biarkan dalam satuan jam dan tuliskan dari mana jam itu diambil. “Empat hari libur” berbicara lebih jelas daripada angka tarif yang dikarang.') +
+        p('Jangan lupa jam milik orang lain. Pengelola lapangan yang harus mencocokkan pesanan aplikasi dengan buku tulisnya juga ikut merawat, walaupun tidak pernah membuka kodenya. Tanyakan langsung kepadanya, dan tulis jamnya di baris terpisah.') },
       { id: 'data', title: 'Langkah 3: data', body:
         p('Bagian ini tidak dijumlahkan. Tulis satu kalimat berisi jumlah orang, jenis datanya, dan berapa yang masih aktif:') +
         quote('“Nama dan nomor telepon 1.150 penyewa, beserta jadwal main. Yang memesan dalam 30 hari terakhir: 25 orang.”') +
-        p('Tambahkan di mana salinannya berada. Dalam contoh ini ada tiga: basis data utama, cadangan harian, dan berkas spreadsheet yang pernah diekspor untuk pengelola. Tempat ketiga biasanya baru teringat ketika kamu menuliskannya.') },
+        p('Tambahkan di mana salinannya berada. Dalam contoh ini ada tiga: basis data utama, cadangan harian, dan berkas spreadsheet yang pernah diekspor untuk pengelola. Tempat ketiga biasanya baru teringat ketika kamu menuliskannya.') +
+        p('Kalau jumlah orangnya sulit dihitung karena ada akun ganda, perkiraan sudah cukup. Tulis “sekitar seribu”. Tujuan bagian ini adalah memperlihatkan besarnya titipan, dan ketelitian sampai satuan tidak mengubah keputusan apa pun.') },
       { id: 'utang', title: 'Langkah 4: utang', body:
         p('Daftar pembaruan yang sudah kamu ketahui tetapi belum dikerjakan. Sistem operasi server yang dukungannya hampir habis. Versi bahasa pemrograman yang tertinggal. Pustaka pembayaran yang mengirim surel peringatan sejak lama. Beri perkiraan kasar untuk masing-masing.',
-          'Utang ini akan jatuh tempo pada tahun berikutnya kalau aplikasinya dilanjutkan. Karena itu ia tidak ditambahkan ke biaya tahun lalu, melainkan ditulis terpisah sebagai uang muka yang harus disiapkan. Untuk lapangan futsal: sekitar 20 jam.') },
+          'Utang ini akan jatuh tempo pada tahun berikutnya kalau aplikasinya dilanjutkan. Karena itu tulis terpisah dari biaya tahun lalu, sebagai uang muka yang harus disiapkan. Untuk lapangan futsal: sekitar 20 jam.') },
       { id: 'bagi', title: 'Langkah 5: bagi dengan pengguna aktif', body:
         fig('Dari total ke per orang', 'Pakai pengguna aktif, setelah akun uji dikeluarkan.',
           row(pair(node('Uang', 'Rp1.750.000'), node('Rp70.000', 'per orang per tahun', true)), pair(node('Waktu', '30 jam'), node('1,2 jam', 'per orang per tahun', true))),
           row(node('Dibagi 25 pengguna aktif', 'angka contoh'))) +
         p('Baca hasilnya sebagai pertanyaan. Apakah wajar mengeluarkan Rp70.000 dan lebih dari satu jam per orang supaya mereka bisa memesan lapangan? Mungkin iya, kalau alternatifnya datang ke kelurahan pagi-pagi. Mungkin tidak, kalau pengelola juga menerima pesanan lewat telepon.',
-          'Angka per orang mudah disalahgunakan. Aplikasi untuk lima petugas ambulans akan terlihat mahal sekali, dan tetap layak dibayar. Pembagian ini menerangi biayanya, sedangkan nilainya harus kamu tanyakan kepada pemakainya.') },
+          'Angka per orang mudah disalahgunakan. Aplikasi untuk lima petugas ambulans akan terlihat mahal sekali, dan tetap layak dibayar. Pembagian ini menerangi biayanya, sedangkan nilainya harus kamu tanyakan kepada pemakainya.') +
+        p('Karena itu tulis satu kalimat pendamping tentang nilainya, sekalipun masih dugaan. Misalnya: “Tanpa aplikasi, penyewa harus datang ke kelurahan pada jam kerja.” Dengan begitu pembaca melihat ongkos dan guna dalam satu pandangan.') },
       { id: 'cek', title: 'Sebelum dibagikan', body:
         checks('Halamanmu siap kalau',
           'Setiap angka uang punya bukti pembayaran.',
@@ -208,7 +221,7 @@ export const points: Point[] = [
           'Jumlah orang yang datanya tersimpan tertulis, begitu pula letak salinannya.',
           'Utang pembaruan ditulis terpisah dari biaya tahun lalu.',
           'Ada tanggal pembuatan, supaya tahun depan bisa dibandingkan.') +
-        p('Kirim halamannya tanpa kesimpulan. Biarkan orang membacanya dulu, lalu tanyakan bagian mana yang mengejutkan mereka. Dari pengalaman mengisi halaman seperti ini, yang mengejutkan sering kali terletak pada baris yang paling lama tidak ditulis siapa pun.') },
+        p('Kirim halamannya tanpa kesimpulan. Biarkan orang membacanya dulu, lalu tanyakan bagian mana yang mengejutkan mereka. Sering kali jawabannya ada pada baris yang belum pernah ditulis siapa pun sebelumnya.') },
     ],
   },
   {
@@ -224,10 +237,12 @@ export const points: Point[] = [
           { name: 'Cadangan', does: 'Salinan penuh, dibuat otomatis.', without: 'baru terasa saat musibah' },
           { name: 'Server uji', does: 'Sering diisi salinan data asli.', without: 'tidak ada yang sadar' },
           { name: 'Laptop, surel, obrolan', does: 'Ekspor untuk satu keperluan sekali pakai.', without: 'tidak ada yang ingat pernah ada' }) +
-        p('Tulis satu contoh nyata milikmu untuk setiap lapisan. Kalau sebuah lapisan kosong, tanyakan apakah memang tidak ada, atau kamu belum pernah mencarinya.') },
+        p('Tulis satu contoh nyata milikmu untuk setiap lapisan. Kalau sebuah lapisan kosong, tanyakan apakah memang tidak ada, atau kamu belum pernah mencarinya.') +
+        p('Server uji pantas mendapat perhatian lebih. Isinya sering disalin dari data asli supaya percobaannya realistis, lalu kata sandinya dibuat mudah karena “cuma uji”. Hasilnya, data yang sama tersimpan di dua tempat, dan salah satunya nyaris tidak dijaga.') },
       { id: 'alasan', title: 'Pertanyaan 2: Untuk apa dulu data itu diberikan?', body:
         p('Pilih satu berkas dan bayangkan orang yang namanya ada di baris pertama. Untuk apa ia memberikan nomornya? Mungkin supaya mendapat kabar tentang lomba tujuh belasan. Lombanya sudah lewat tiga tahun.',
-          'Kalau kamu bisa menyebut alasan yang masih berlaku, data itu punya tempat. Kalau alasannya sudah selesai, simpananmu berubah menjadi kebiasaan. Kalau kamu tidak tahu dari mana datanya berasal, perlakukan dengan hati-hati paling tinggi, sebab kamu juga tidak tahu janji apa yang pernah diucapkan kepada pemiliknya.') },
+          'Kalau kamu bisa menyebut alasan yang masih berlaku, data itu punya tempat. Kalau alasannya sudah selesai, simpananmu berubah menjadi kebiasaan. Kalau kamu tidak tahu dari mana datanya berasal, perlakukan dengan hati-hati paling tinggi, sebab kamu juga tidak tahu janji apa yang pernah diucapkan kepada pemiliknya.') +
+        p('Coba lakukan untuk tiga berkas berbeda. Biasanya polanya segera terlihat: hampir semuanya dibuat untuk satu acara, satu laporan, atau satu permintaan mendadak. Keperluannya selesai pada sore yang sama, dan berkasnya tinggal bertahun-tahun.') },
       { id: 'telepon', title: 'Pertanyaan 3: Beranikah kamu memberi tahu mereka?', body:
         p('Bayangkan mengirim pesan ini kepada orang di baris pertama tadi: “Halo, saya masih menyimpan nomor telepon dan alamat Anda dari acara tiga tahun lalu, di laptop pribadi saya.” Bagaimana rasanya?') +
         table(['Reaksimu', 'Yang ditunjukkannya'],
@@ -241,7 +256,8 @@ export const points: Point[] = [
         ul(b('Kamu menutupnya lagi dan lupa.') + ' Sangat umum. Biasanya karena tidak jelas itu tugas siapa. Kali ini, putuskan bahwa tugasnya milikmu sampai kamu berhasil menyerahkannya.',
           b('Kamu langsung menghapusnya.') + ' Niatnya baik. Periksa juga apakah ada salinan lain, dan apakah orang yang bertanggung jawab perlu tahu.',
           b('Kamu memberi tahu seseorang.') + ' Bagus. Ingat bagaimana reaksinya. Tempat yang memarahi pelapor akan menerima lebih sedikit laporan di kemudian hari.') +
-        p('Kalau suatu hari kamu menceritakan pengalaman ini kepada orang lain, ceritakan prosesnya saja. Isi datanya tetap milik mereka.') },
+        p('Kalau suatu hari kamu menceritakan pengalaman ini kepada orang lain, ceritakan prosesnya saja. Isi datanya tetap milik mereka.') +
+        p('Kalau kamu belum pernah mengalaminya, tanyakan kepada diri sendiri siapa yang akan kamu hubungi seandainya terjadi besok. Punya satu nama di kepala membuatmu jauh lebih mungkin bertindak daripada menutup foldernya lagi.') },
       { id: 'pilih', title: 'Pertanyaan 5: Apa nasib yang pantas untuk tiap berkas?', body:
         fig('Tiga nasib untuk satu berkas', 'Mulai dari alasan. Ukuran berkas dan rasa sayang tidak ikut menentukan.',
           row(ask('Masih ada alasan menyimpan?'), arr('ya'), node('Pindahkan', 'Satu tempat terjaga, ada tanggal akhir')),

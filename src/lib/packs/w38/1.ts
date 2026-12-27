@@ -28,13 +28,15 @@ export const points: Point[] = [
           { at: 'Bulan 8', title: 'Grup pesan pertama', text: 'Dibuat untuk satu acara saja, begitu rencananya.' },
           { at: 'Bulan 14', title: 'Jawaban makin lama', text: 'Pertanyaan di aplikasi baru dibalas setelah berhari-hari.', mood: 'down' },
           { at: 'Bulan 20', title: 'Pertanyaan tanpa jawaban', text: '“Pertemuannya jadi?” Tidak ada yang membalas.', tag: 'titik sepi', mood: 'down' }) +
-        p('Perhatikan bahwa setiap orang mengambil keputusan yang wajar. Mereka mengikuti tempat teman-temannya berada. Saat separuh percakapan sudah pindah, separuh sisanya makin tidak berguna, dan perpindahannya bertambah cepat dengan sendirinya.') },
+        p('Perhatikan bahwa setiap orang mengambil keputusan yang wajar. Mereka mengikuti tempat teman-temannya berada. Saat separuh percakapan sudah pindah, separuh sisanya makin tidak berguna, dan perpindahannya bertambah cepat dengan sendirinya.') +
+        p('Setiap langkah juga punya pasangan di sisi aplikasi yang tidak kamu lihat. Pengunggah foto yang rajin berhenti karena fotonya tidak lagi dikomentari. Pengurus berhenti menulis pengumuman karena harus menulisnya dua kali. Yang tertinggal adalah orang yang datang karena kebiasaan, dan kebiasaan pun perlahan pudar.') },
       { id: 'baca', title: 'Membaca angka kecil tanpa panik', body:
         p('Angka sebelas belum memerintahkan apa pun. Sebelum menyimpulkan, pastikan tiga hal.') +
         ol(b('Hitungannya benar.') + ' Pelacak pemakaian kadang rusak setelah pembaruan, atau tidak menghitung orang yang menolak dilacak. Cocokkan dengan catatan masuk di server.',
           b('Jendelanya cocok.') + ' Aplikasi pendaftaran siswa baru wajar kosong di bulan Oktober. Untuk kegiatan musiman, bandingkan dengan musim yang sama tahun lalu.',
           b('Orangnya sungguhan.') + ' Akunmu, akun rekan setim, dan HP uji sering ikut terhitung. Pada angka ribuan mereka tidak terasa, pada angka sebelas mereka mengubah cerita.') +
-        p('Setelah itu, buka aplikasinya sebagai pengunjung biasa. Lihat unggahan paling atas dan tanggalnya. Cari pertanyaan yang belum dijawab. Lima menit di sana biasanya lebih mengena daripada grafik mana pun, karena kamu melihat apa yang dilihat orang terakhir sebelum mereka memutuskan pergi.') },
+        p('Setelah itu, buka aplikasinya sebagai pengunjung biasa. Lihat unggahan paling atas dan tanggalnya. Cari pertanyaan yang belum dijawab. Lima menit di sana biasanya lebih mengena daripada grafik mana pun, karena kamu melihat apa yang dilihat orang terakhir sebelum mereka memutuskan pergi.') +
+        p('Hasilnya bisa mengejutkan ke dua arah. Kadang sebelas ternyata empat, setelah akun tim dikeluarkan. Kadang sebelas ternyata seratus, karena pelacaknya berhenti mengirim data sejak pembaruan terakhir. Keduanya mengubah langkahmu berikutnya, jadi pemeriksaan ini tidak boleh dilewati.') },
       { id: 'perasaan', title: 'Sedih dan lega boleh datang bersamaan', body:
         p('Kalau kamu yang membuatnya dari nol, angka itu terasa pribadi. Ada malam-malam yang kamu habiskan, ada acara ramai yang dulu diatur lewat layar buatanmu. Wajar kalau tanganmu ingin menutup halamannya dan kembali sarapan.',
           'Ada juga rasa lega kecil yang mungkin membuatmu bersalah: barangkali kamu boleh berhenti. Dua perasaan itu tidak perlu dibereskan hari ini. Yang penting, jangan biarkan keduanya memutuskan sendiri. Sedih mendorong orang menunda tanpa batas, lega mendorong orang mematikan server malam itu juga. Dua-duanya melewatkan sebelas orang yang masih datang.') },
@@ -58,7 +60,8 @@ export const points: Point[] = [
           { name: 'Tanya warga', state: 'empty', text: 'Satu pertanyaan, nol balasan', button: 'Balas' }) },
       { id: 'terjadi', title: 'Apa yang sedang kamu lihat', body:
         p('Halaman itu terasa seperti kegagalan mendadak. Kenyataannya, kamu baru saja melihat ujung dari proses panjang yang selama ini tidak punya alarm. Warga sudah lama mengatur ronda lewat grup pesan. Pos kampling menempel jadwal kertas. Tidak ada yang berniat meninggalkan aplikasimu, dan karena itu tidak ada yang merasa perlu memberi tahu.',
-          'Pertanyaan yang tidak dijawab punya arti khusus. Orang itu masih percaya aplikasinya hidup, cukup percaya untuk mengetik di sana. Setelah hening berhari-hari, ia belajar bahwa tempat itu kosong. Kemungkinan besar ia tidak akan mencoba lagi, dan ia bercerita kepada tetangganya dengan satu kalimat pendek: “Itu sudah tidak dipakai.”') },
+          'Pertanyaan yang tidak dijawab punya arti khusus. Orang itu masih percaya aplikasinya hidup, cukup percaya untuk mengetik di sana. Setelah hening berhari-hari, ia belajar bahwa tempat itu kosong. Kemungkinan besar ia tidak akan mencoba lagi, dan ia bercerita kepada tetangganya dengan satu kalimat pendek: “Itu sudah tidak dipakai.”') +
+        p('Bayangkan juga akibat praktisnya. Kalau jadwal di aplikasi menyebut hari Rabu dan jadwal di pos menyebut hari Jumat, ada kemungkinan seseorang berjaga sendirian pada malam yang salah. Informasi basi yang tampil rapi lebih berbahaya daripada halaman kosong, sebab orang mempercayainya. Itulah alasan temuan ini layak ditanggapi malam ini, walaupun aplikasinya sendiri sudah sepi berbulan-bulan.') },
       { id: 'tanda', title: 'Petunjuk yang sebenarnya sudah lama ada', body:
         p('Kalau kamu menengok ke belakang, biasanya ada beberapa isyarat yang lewat begitu saja.') +
         ul('Kamu tidak ingat kapan terakhir menerima keluhan. Aplikasi yang dipakai hampir selalu dikeluhkan.',
@@ -76,7 +79,8 @@ export const points: Point[] = [
         chat('Balasan yang terlambat', 'Pendek, jujur, dan langsung menolong orang yang bertanya.',
           { who: 'Warga', text: 'Jadwal rondanya masih yang ini?' },
           { who: 'Kamu', text: 'Maaf, pertanyaan ini baru saya baca. Jadwal terbaru sekarang ditempel di pos dan dibagikan di grup RT. Yang di sini sudah tidak berlaku.', me: true },
-          { who: 'Kamu', text: 'Boleh tahu, Bapak/Ibu masih memakai aplikasi ini untuk apa?', me: true }) },
+          { who: 'Kamu', text: 'Boleh tahu, Bapak/Ibu masih memakai aplikasi ini untuk apa?', me: true }) +
+        p('Pertanyaan di akhir balasan itu penting. Kamu sedang berbicara dengan satu dari sedikit orang yang masih datang, dan ia mungkin satu-satunya yang bisa menjelaskan apa yang masih dicari di sana.') },
       { id: 'jangan', title: 'Yang sebaiknya tidak dilakukan malam ini', body:
         p('Jangan mematikan apa pun. Kamu belum tahu siapa sembilan orang itu. Bisa jadi salah satunya bendahara yang masih menyimpan catatan iuran di sana.',
           'Jangan juga mengirim pemberitahuan massal berisi “Kami kangen kamu!” kepada semua orang yang pernah mendaftar. Sebagian besar sudah punya cara lain yang bekerja dengan baik. Pesan seperti itu membuat mereka menghapus aplikasinya, sekaligus mengingatkan bahwa nomor telepon mereka masih kamu simpan.',
@@ -115,10 +119,12 @@ export const points: Point[] = [
         p('Kata aktif kelihatannya jelas, padahal bisa berarti banyak hal. Apakah orang yang terbuka aplikasinya karena menyentuh notifikasi sudah aktif? Bagaimana dengan orang yang masuk otomatis di latar belakang?',
           'Definisi yang baik mengikuti alasan aplikasinya ada. Untuk aplikasi catatan belanja, aktif berarti menambah atau mencoret barang. Untuk aplikasi baca, aktif berarti membuka satu tulisan. Pilih tindakan yang membuktikan orang mendapat manfaat, lalu jangan mengubah definisinya setiap bulan. Angka yang definisinya berpindah-pindah tidak bisa dibandingkan dengan dirinya sendiri.') +
         fig('Dari pertanyaan ke definisi', 'Kotak yang disorot adalah bagian yang paling sering dilewati.',
-          row(node('Untuk apa aplikasinya', 'Mencatat belanja'), arr(), node('Tindakan bermanfaat', 'Mencoret barang', true), arr(), node('Aktif', 'Mencoret minimal sekali dalam 30 hari'))) },
+          row(node('Untuk apa aplikasinya', 'Mencatat belanja'), arr(), node('Tindakan bermanfaat', 'Mencoret barang', true), arr(), node('Aktif', 'Mencoret minimal sekali dalam 30 hari'))) +
+        p('Tuliskan definisinya di sebelah angkanya, satu kalimat saja. Enam bulan lagi, kamu atau penggantimu akan membaca angka itu tanpa mengingat apa yang dihitung. Banyak perdebatan soal ramai atau sepi sebenarnya perdebatan tentang dua definisi yang berbeda, dan keduanya bisa sama-sama benar.') },
       { id: 'irama', title: 'Irama mengecek yang masuk akal', body:
         p('Sebulan sekali cukup untuk kebanyakan aplikasi kecil. Setiap hari terlalu gaduh, karena hujan dan tanggal merah ikut menggerakkan grafik. Setahun sekali terlalu lambat, sebab kebiasaan orang bisa pindah seluruhnya dalam beberapa bulan.',
-          'Tempelkan kegiatan ini pada rutinitas yang sudah ada, misalnya hari pembayaran server. Satu baris berisi tanggal dan angka sudah memadai. Yang kamu cari adalah arah selama beberapa bulan berturut-turut, sementara naik turunnya satu bulan boleh diabaikan.') },
+          'Tempelkan kegiatan ini pada rutinitas yang sudah ada, misalnya hari pembayaran server. Satu baris berisi tanggal dan angka sudah memadai. Yang kamu cari adalah arah selama beberapa bulan berturut-turut, sementara naik turunnya satu bulan boleh diabaikan.') +
+        p('Kalau tiga bulan berturut-turut turun, jangan menunggu bulan keempat untuk memastikan. Hubungi dua atau tiga orang yang baru saja berhenti. Ingatan mereka masih segar, dan mereka masih bisa menyebutkan alat apa yang sekarang dipakai. Setahun kemudian, jawabannya tinggal “lupa, sudah lama”.') },
       { id: 'batas', title: 'Tempat prinsip ini berhenti berlaku', body:
         p('Ada aplikasi yang memang jarang dibuka dan tetap penting. Aplikasi klaim asuransi mungkin dipakai sekali dalam beberapa tahun. Panduan pertolongan pertama sebaiknya malah tidak pernah dibutuhkan. Menghitung pemakaian tiga puluh hari untuk alat semacam itu akan memberi kesan sekarat yang keliru.',
           'Untuk kasus seperti itu, ubah pertanyaannya: ketika kebutuhannya muncul, apakah orang datang ke sini dan berhasil menyelesaikannya?',
@@ -142,7 +148,8 @@ export const points: Point[] = [
           ['Orangnya berpindah tahap', 'Anak lulus, bayi tidak lagi butuh jadwal menyusu', 'Tidak'],
           ['Kebiasaan bergeser', 'Obrolan pindah ke grup pesan', 'Belum tentu'],
           ['Alatnya mengecewakan', 'Sering gagal menyimpan, lambat dibuka', 'Ya']) +
-        p('Hanya baris terakhir yang menilai mutu buatanmu. Tiga lainnya bercerita tentang hidup orang yang bergerak maju, dan aplikasi yang bagus sekalipun tidak bisa mencegahnya.') },
+        p('Hanya baris terakhir yang menilai mutu buatanmu. Tiga lainnya bercerita tentang hidup orang yang bergerak maju, dan aplikasi yang bagus sekalipun tidak bisa mencegahnya.') +
+        p('Kebiasaan yang bergeser paling sulit dinilai. Pengunjung festival tahun ini mungkin mencari jadwal di media sosial panitia karena sudah ada di sana untuk melihat foto. Aplikasimu tidak menjadi lebih buruk. Jalan yang lebih pendek muncul di sebelahnya, dan orang mengikuti jalan yang lebih pendek.') },
       { id: 'harga', title: 'Harga dari salah menyimpulkan', body:
         p('Keyakinan ini merugikan ke dua arah. Yang pertama, kamu memperbaiki hal yang tidak rusak. Tampilan festival dirombak, notifikasi ditambah, tenaga habis untuk mengundang orang ke acara yang sudah selesai.',
           'Yang kedua lebih halus. Karena menutup terasa seperti mengaku gagal, kamu menundanya. Aplikasinya dibiarkan terbuka dengan jadwal tahun lalu, dan pengunjung baru mengira acaranya masih berlangsung. Rasa malu itu akhirnya ditanggung orang lain.') +
@@ -156,11 +163,13 @@ export const points: Point[] = [
         ul(b('Lihat kapan orang pergi.') + ' Kalau kebanyakan berhenti pada kunjungan pertama atau kedua, mereka tidak menemukan yang dicari. Kalau berhenti setelah berbulan-bulan memakai, ceritanya lain.',
           b('Lihat tindakan terakhirnya.') + ' Berhenti tepat setelah pesan galat berbeda artinya dengan berhenti setelah menyelesaikan sesuatu.',
           b('Tanya ke mana mereka pindah.') + ' “Sekarang pakai apa untuk urusan itu?” Kalau jawabannya aplikasi sejenis yang lebih lancar, dengarkan alasannya. Kalau jawabannya “sudah tidak perlu”, kamu mendapat kabar baik.') +
-        p('Tiga atau empat percakapan biasanya sudah memberi arah. Jangan memancing pujian. Tanyakan kejadian terakhir ketika mereka memakainya, lalu diam dan dengarkan.') },
+        p('Tiga atau empat percakapan biasanya sudah memberi arah. Jangan memancing pujian. Tanyakan kejadian terakhir ketika mereka memakainya, lalu diam dan dengarkan.') +
+        p('Kalau aplikasinya sudah terlalu sepi untuk dianalisis, kamu masih punya ulasan lama, surel dukungan, dan ingatan orang yang dulu ikut mengurus. Kumpulkan sebentar, lalu cari keluhan yang muncul berulang. Satu keluhan yang disebut lima orang berbeda jauh lebih berarti daripada lima keluhan yang masing-masing disebut sekali.') },
       { id: 'benar', title: 'Kapan mitos ini benar', body:
         p('Kadang aplikasinya memang mengecewakan, dan menghibur diri dengan kalimat “tugasnya sudah selesai” hanya menutupi pelajaran yang berharga. Kebutuhannya masih ada, orangnya masih ada, dan mereka semua memakai alat lain. Itu tanda yang cukup jelas.',
           'Kalau ini yang kamu temukan, catat sebabnya secara konkret. “Butuh sebelas ketukan untuk memesan” bisa dipakai di proyek berikutnya. “Aplikasiku jelek” tidak bisa dipakai untuk apa pun.',
-          'Perlu diingat bahwa mengetahui sebabnya tidak mewajibkanmu memperbaiki. Bisa saja alat lain sudah melayani mereka dengan baik, dan akhir pekanmu lebih berguna di tempat lain.') },
+          'Perlu diingat bahwa mengetahui sebabnya tidak mewajibkanmu memperbaiki. Bisa saja alat lain sudah melayani mereka dengan baik, dan akhir pekanmu lebih berguna di tempat lain.') +
+        p('Bisa juga keduanya benar sekaligus. Panduan festival itu selesai tugasnya, dan petanya memang membuat orang tersesat. Akui dua-duanya, sebab pelajaran tentang peta akan berguna untuk festival berikutnya.') },
       { id: 'ganti', title: 'Kalimat pengganti', body:
         quote('“Alat ini pernah berguna untuk siapa, dan apakah mereka masih membutuhkannya?”') +
         p('Pertanyaan itu mengeluarkanmu dari ruang sidang. Ia mengakui masa ketika aplikasinya bekerja, lalu mengajak melihat keadaan sekarang. Tenda festival juga dinilai dari tiga hari ia melindungi orang dari hujan. Setelah acaranya usai, pekerjaan yang tersisa adalah membongkarnya tanpa meninggalkan pasak di rumput, supaya tidak ada yang tersandung.') },
@@ -183,7 +192,8 @@ export const points: Point[] = [
         p('Misalkan kamu merawat aplikasi peminjaman buku untuk sebuah SMP. Siswa mencari judul, memesan, lalu mengambilnya di perpustakaan. Tentukan dulu tindakan yang dianggap aktif. Di sini paling masuk akal: memesan atau mengembalikan buku. Sekadar membuka halaman depan tidak dihitung.',
           'Kalau aktivitasnya tersimpan di basis data, satu kueri pendek sudah cukup. Contoh dalam gaya PostgreSQL:') +
         pre("SELECT count(DISTINCT user_id)\nFROM peminjaman\nWHERE dibuat_pada >= now() - interval '30 days'\n  AND user_id NOT IN (\n    SELECT id FROM users\n    WHERE peran IN ('tim', 'uji')\n  );") +
-        p('Untuk angka enam bulan lalu, geser jendelanya: dari 210 sampai 180 hari yang lalu. Tanggal terakhir cukup dengan mengambil nilai terbesar dari kolom waktu. Jalankan pada salinan data atau akun yang hanya bisa membaca, supaya salah ketik tidak berubah menjadi musibah.') },
+        p('Untuk angka enam bulan lalu, geser jendelanya: dari 210 sampai 180 hari yang lalu. Tanggal terakhir cukup dengan mengambil nilai terbesar dari kolom waktu. Jalankan pada salinan data atau akun yang hanya bisa membaca, supaya salah ketik tidak berubah menjadi musibah.') +
+        p('Untuk aplikasi yang memakai penyimpanan berkas atau spreadsheet, caranya sama walaupun tanpa kueri. Urutkan kolom tanggal, sorot baris yang jatuh dalam tiga puluh hari terakhir, lalu hitung nama yang berbeda. Untuk seratusan baris, pekerjaan ini selesai dalam beberapa menit dan hasilnya sama sahnya.') },
       { id: 'bersih', title: 'Keluarkan yang bukan pengguna', body:
         p('Pada aplikasi besar, beberapa akun uji tidak terasa. Pada aplikasi yang hampir kosong, mereka bisa menjadi setengah dari hitungan. Periksa daftar ini sebelum mempercayai angkanya.') +
         checks('Sudah dikeluarkan dari hitungan?',
@@ -200,7 +210,8 @@ export const points: Point[] = [
           ['Aktif enam bulan lalu', '96 siswa', 'Turun tajam'],
           ['Pesanan terakhir', '9 hari lalu', 'Masih ada yang memakai'],
           ['Pertanyaan terakhir dijawab', '5 bulan lalu', 'Petugasnya sudah tidak membuka']) +
-        p('Baris terakhir paling menarik. Siswa masih memesan, tetapi tidak ada yang menanggapi. Sangat mungkin penurunan jumlah siswa adalah akibat, dan penyebabnya ada di meja petugas. Percakapan berikutnya jelas ditujukan kepada siapa.') },
+        p('Baris terakhir paling menarik. Siswa masih memesan, tetapi tidak ada yang menanggapi. Sangat mungkin penurunan jumlah siswa adalah akibat, dan penyebabnya ada di meja petugas. Percakapan berikutnya jelas ditujukan kepada siapa.') +
+        p('Biasakan menulis kolom bacaan dengan kalimat pendek, walaupun terasa berlebihan. Angka 14 tanpa keterangan akan membingungkan siapa pun yang membukanya semester depan. Dengan keterangan, orang tahu bahwa akun uji sudah dikeluarkan dan tidak perlu menghitung ulang dari awal.') },
       { id: 'arti', title: 'Dari angka ke langkah', body:
         fig('Membaca hasilnya', 'Hanya untuk menentukan percakapan berikutnya. Keputusan besar menunggu jawaban orang.',
           row(ask('Ada yang membuat sesuatu bulan ini?'), arr('ya'), node('Bandingkan arah', 'Stabil: lanjutkan. Turun: tanya sebabnya.')),
@@ -226,10 +237,12 @@ export const points: Point[] = [
           ['Tahu dari seseorang', 'Ada hubungan yang masih hidup. Rawat orang itu, ia sumber terbaikmu.'],
           ['Tahu karena rusak dan tidak ada yang protes', 'Selama ini kamu mengandalkan keluhan sebagai tanda kehidupan.'],
           ['Baru tahu sekarang', 'Tidak apa-apa. Hari ini hari pertama kamu punya data.']) +
-        p('Tuliskan jarak antara tanda pertama dan hari kamu sadar. Jarak itu yang ingin dipendekkan. Banyak orang kaget menemukan jaraknya hampir setahun.') },
+        p('Tuliskan jarak antara tanda pertama dan hari kamu sadar. Jarak itu yang ingin dipendekkan. Banyak orang kaget menemukan jaraknya hampir setahun.') +
+        p('Kalau tidak ingat tanda apa pun, buka percakapan lama tentang buatanmu dan gulir ke belakang. Perhatikan kapan jarak antarpesan mulai melebar. Titik itu biasanya lebih awal daripada yang kamu kira, dan melihatnya dengan mata sendiri lebih meyakinkan daripada mengingat-ingat.') },
       { id: 'duluan', title: 'Pertanyaan 2: Siapa yang tahu lebih dulu?', body:
         p('Hampir selalu ada yang tahu sebelum kamu. Admin grup, petugas di meja depan, teman yang diam-diam sudah pindah. Mereka tidak berniat menyembunyikan. Mereka mungkin mengira kamu sudah tahu, atau tidak tega menyampaikannya.',
-          'Kalau kamu bisa menyebut namanya, pikirkan mengapa kabarnya tidak sampai. Pernahkah kamu bertanya? Pernahkah kamu terlihat tersinggung ketika seseorang memberi masukan? Kalau kamu tidak bisa menyebut satu nama pun, itu juga jawaban. Artinya kamu membuat sesuatu untuk orang-orang yang tidak kamu ajak bicara.') },
+          'Kalau kamu bisa menyebut namanya, pikirkan mengapa kabarnya tidak sampai. Pernahkah kamu bertanya? Pernahkah kamu terlihat tersinggung ketika seseorang memberi masukan? Kalau kamu tidak bisa menyebut satu nama pun, itu juga jawaban. Artinya kamu membuat sesuatu untuk orang-orang yang tidak kamu ajak bicara.') +
+        p('Pikirkan juga apa yang kamu lakukan setelah mendengar kabar serupa di masa lalu. Orang memperhatikan reaksi itu. Kalau dulu kamu menjawab dengan penjelasan panjang tentang mengapa aplikasinya sebenarnya bagus, wajar kalau berikutnya mereka memilih diam.') },
       { id: 'rasa', title: 'Pertanyaan 3: Apa yang kamu rasakan?', body:
         p('Sebutkan perasaannya dengan kata yang tepat. Tiap perasaan mendorong ke arah tertentu, dan lebih mudah mengambil keputusan jernih setelah dorongannya dikenali.') +
         dots('Dorongan dari tiap perasaan', 'Panjang titik menggambarkan kuatnya godaan untuk bertindak terburu-buru, sebagai gambaran kasar.',
@@ -242,7 +255,8 @@ export const points: Point[] = [
       { id: 'berguna', title: 'Pertanyaan 4: Kapan ia paling berguna?', body:
         p('Ingat satu kejadian ketika buatanmu benar-benar menolong seseorang. Usahakan sespesifik mungkin: siapa, sedang apa, dan apa yang jadi lebih mudah.',
           'Pertanyaan ini punya dua kegunaan. Yang pertama, ia mengembalikan ukuran yang adil. Sesuatu yang pernah membantu dua angkatan mahasiswa menemukan tempat kos sudah mengerjakan tugasnya, berapa pun pengguna aktifnya sekarang.',
-          'Yang kedua, ia menunjukkan apakah kebutuhannya masih ada. Kalau orang masih mencari kos dengan cara yang sama merepotkannya, mungkin ada sesuatu yang layak dihidupkan lagi. Kalau kebutuhan itu sudah dilayani alat lain, kamu boleh memandangnya sebagai pekerjaan yang selesai.') },
+          'Yang kedua, ia menunjukkan apakah kebutuhannya masih ada. Kalau orang masih mencari kos dengan cara yang sama merepotkannya, mungkin ada sesuatu yang layak dihidupkan lagi. Kalau kebutuhan itu sudah dilayani alat lain, kamu boleh memandangnya sebagai pekerjaan yang selesai.') +
+        p('Tulis kejadian itu dalam dua atau tiga kalimat, dan simpan bersama angka hari ini. Keduanya saling melengkapi. Angka tanpa cerita mudah membuatmu murung, sedangkan cerita tanpa angka mudah membuatmu menunda.') },
       { id: 'hari-ini', title: 'Pertanyaan 5: Siapa yang masih di dalam?', body:
         p('Coba tulis nama, bukan jumlah. Kalau tidak bisa, tulis perkiraan perannya: “seorang petugas arsip yang mengunduh laporan tiap awal bulan”.') +
         ul(b('Kamu bisa menyebut namanya.') + ' Kirim pesan singkat dan tanyakan untuk apa mereka memakainya.',
