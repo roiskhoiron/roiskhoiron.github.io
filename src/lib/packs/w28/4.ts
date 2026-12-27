@@ -227,7 +227,7 @@ export const points: Point[] = [
           ['Tata bahasa rapi', 1, 'Enak dibaca, jarang menentukan.']) +
         p('Pesan yang ditulis larut malam, dengan salah ketik dan permintaan maaf, tetap bisa mendapat nilai tinggi di tiga baris teratas. Kerapian menyenangkan mata. Sebab yang tertulis menghemat waktu orang.') },
       { id: 'sepuluh', title: 'Sekarang lihat sepuluh milikmu', body:
-        p('Jalankan perintah ini di proyek yang paling sering kamu kerjakan. Ia menampilkan sepuluh perubahan terakhir yang tercatat atas namamu, lengkap dengan isinya.') +
+        p('Jalankan perintah ini di proyek yang paling sering kamu kerjakan. Ia menampilkan sepuluh perubahan terakhir yang tercatat atas namamu, lengkap dengan isi pesannya.') +
         pre('git log --author="namamu" -10') +
         p('Baca seolah-olah penulisnya orang lain, lalu kelompokkan:') +
         table(['Kelompok', 'Contoh', 'Jumlahmu'],
