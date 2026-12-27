@@ -1,4 +1,4 @@
-import { p, ul, ol, b, c, pre, quote, table, vs, checks, story, chat, iceberg, dots, fig, node, arr, row, loop, cycle, stack, screens, range } from '../../blog-html';
+import { p, ul, ol, b, c, pre, quote, table, vs, checks, story, iceberg, dots, fig, node, arr, row, loop, cycle, stack, screens } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -25,7 +25,8 @@ export const points: Point[] = [
       { id: 'lebih-lama', title: 'Menambah waktu tidak menambah cerita', body:
         p('Kalau satu jam belum cukup, naluri berikutnya adalah dua jam. Hasilnya cenderung sama, karena kamu berjalan bolak-balik di jalan yang itu juga. Yang menambah temuan adalah berbelok.',
           'Ada pertanyaan yang memaksa belokan. Ganti ' + b('siapa') + ': bagaimana kalau dua orang? Ganti ' + b('urutan') + ': bagaimana kalau bayar dulu baru kursinya diubah? Ganti ' + b('waktu') + ': bagaimana kalau ia kembali setengah jam kemudian? Ganti ' + b('keadaan') + ': bagaimana kalau jaringannya mati di tengah?',
-          'Empat pertanyaan itu bisa dijawab dalam belasan menit, dan jangkauannya lebih luas daripada satu jam pertama.') },
+          'Empat pertanyaan itu bisa dijawab dalam belasan menit, dan jangkauannya lebih luas daripada satu jam pertama.') +
+        p('Coba terapkan pada fitur yang sedang kamu buka sekarang. Pilih satu pertanyaan yang paling jarang kamu ajukan, sebab di situlah kemungkinan besar daftarmu kosong. Banyak orang rajin mengganti data masukan, dan hampir tidak pernah mengganti waktunya.') },
       { id: 'urutan', title: 'Lalu kenapa memakan waktu berhari-hari?', body:
         p('Ada masalah kedua yang lebih besar daripada daftar uji. QA baru melihat fiturnya setelah semuanya jadi. Setiap pertanyaan bagus yang ia punya datang ketika jawabannya sudah berupa bongkar pasang.') +
         fig('Satu putaran, kurang lebih satu hari', 'Contoh. Lima pertanyaan yang datang satu per satu berarti lima putaran.',
@@ -35,7 +36,8 @@ export const points: Point[] = [
       { id: 'dua-perbaikan', title: 'Dua perbaikan yang saling menguatkan', body:
         ol(b('Sebelum menyerahkan, belokkan ceritamu sendiri.') + ' Pilih dua dari empat pertanyaan tadi dan coba. Ini menangkap hal yang masih bisa kamu lihat sendiri.',
           b('Sebelum menulis kode, pinjam cerita orang lain.') + ' Ceritakan rencananya kepada QA dan catat pertanyaannya. Ini menangkap hal yang mustahil kamu lihat sendiri.') +
-        p('Untuk kursi bioskop, pertanyaan “dua orang memilih kursi yang sama” akan mengubah rancangan sejak awal. Kursi perlu ditahan sebentar atas nama satu orang saat dipilih, dan penahanan itu dijaga oleh basis data. Memasang aturan ini di awal adalah satu keputusan. Memasangnya di akhir berarti menyentuh layar, server, dan penjelasan kepada penonton.') },
+        p('Untuk kursi bioskop, pertanyaan “dua orang memilih kursi yang sama” akan mengubah rancangan sejak awal. Kursi perlu ditahan sebentar atas nama satu orang saat dipilih, dan penahanan itu dijaga oleh basis data. Memasang aturan ini di awal adalah satu keputusan. Memasangnya di akhir berarti menyentuh layar, server, dan penjelasan kepada penonton.') +
+        p('Yang pertama bisa kamu mulai sendiri hari ini, tanpa meminta izin siapa pun. Yang kedua butuh waktu orang lain, jadi pakai untuk fitur yang benar-benar layak. Kalau keduanya berjalan, QA menerima fitur yang jalan lurusnya sudah bersih dan pertanyaan besarnya sudah terjawab.') },
       { id: 'batas', title: 'Jangan buang jalan lurusnya', body:
         p('Menguji yang kamu harapkan tetap perlu. Kalau pembelian biasa saja gagal, tidak ada gunanya memikirkan dua orang yang berebut. Jalan lurus dulu, baru belokan.',
           'Juga tidak setiap belokan layak dikejar. Untuk halaman yang hanya menampilkan jadwal film, satu orang atau seribu orang tidak banyak bedanya. Simpan tenagamu untuk bagian yang mengubah uang, stok, atau data milik orang lain.',
@@ -57,7 +59,8 @@ export const points: Point[] = [
         p('Bagian yang tidak nyaman: tidak ada pesan galat. Masing-masing layar tampak benar. Kesalahannya hanya terlihat kalau keduanya dijejerkan, dan selama ini kamu selalu memegang satu HP.') },
       { id: 'kalah', title: 'Apakah ini berarti kamu menguji dengan buruk?', body:
         p('Rasanya begitu, apalagi kalau ada rekan yang melihat. Bandingkan dulu apa yang dibawa masing-masing ke meja. Kamu membawa pengetahuan tentang cara kodenya bekerja, sehingga percobaanmu mengikuti alurnya. QA membawa daftar kejadian yang pernah merusak aplikasi lain. Ia langsung melompat ke sana.',
-          'Jadi empat menit itu tidak dimulai dari nol. Di belakangnya ada bertahun-tahun ingatan tentang tempat aplikasi biasanya bocor. Kamu bisa meminjam ingatan itu, dan kebetulan pemiliknya sedang berdiri di sebelahmu.') },
+          'Jadi empat menit itu tidak dimulai dari nol. Di belakangnya ada bertahun-tahun ingatan tentang tempat aplikasi biasanya bocor. Kamu bisa meminjam ingatan itu, dan kebetulan pemiliknya sedang berdiri di sebelahmu.') +
+        p('Lagi pula, menemukan masalah memang lebih cepat daripada membuktikan ketiadaannya. Kamu butuh satu jam untuk berjalan di seluruh rumah dan berkata semuanya baik. Orang lain butuh empat menit untuk menunjuk satu jendela yang tidak terkunci. Dua angka itu mengukur pekerjaan yang berbeda, jadi jangan dipakai untuk membandingkan kemampuan.') },
       { id: 'tanda', title: 'Tanda awal yang tadi terlewat', body:
         p('Kalau diingat lagi, ada petunjuk sebelum kamu menyerahkan fiturnya.') +
         ul('Kamu memakai satu perangkat sepanjang waktu.',
@@ -72,7 +75,8 @@ export const points: Point[] = [
           { at: 'Menit 5–7', title: 'Periksa datanya', text: 'Berapa baris yang tersimpan? Dua pasien bernomor 16, atau satu tertimpa?', tag: 'paling penting' },
           { at: 'Menit 8–9', title: 'Tanya asal idenya', text: '“Apa yang membuatmu mencoba dua HP?”', mood: 'up' },
           { at: 'Menit 10', title: 'Minta satu lagi', text: '“Selain ini, apa yang biasanya kamu coba untuk fitur antrean?”', mood: 'up' }) +
-        p('Pertanyaan di menit kelima memisahkan masalah tampilan dari masalah data. Kalau dua pasien benar-benar tersimpan dengan nomor yang sama, petugas loket yang akan menanggungnya pagi-pagi.') },
+        p('Pertanyaan di menit kelima memisahkan masalah tampilan dari masalah data. Kalau dua pasien benar-benar tersimpan dengan nomor yang sama, petugas loket yang akan menanggungnya pagi-pagi.') +
+        p('Pertanyaan di menit terakhir sering memberi hasil paling banyak. Mungkin jawabannya: pasien yang membatalkan nomor, antrean yang berganti hari pada tengah malam, atau petugas yang memanggil nomor saat pasiennya baru mengambil. Catat semuanya. Sebagian bisa kamu coba sendiri sebelum menyerahkan perbaikannya, sehingga putaran berikutnya tidak dimulai dengan kejutan yang sama.') },
       { id: 'sebab', title: 'Apa yang sedang terjadi di balik layar', body:
         p('Aplikasi bertanya nomor terakhir berapa, mendapat 15, lalu menyimpan 16. Kalau dua permintaan bertanya sebelum salah satunya sempat menyimpan, keduanya mendapat jawaban 15. Di laptopmu jaraknya terlalu pendek untuk terlihat. Pada jam delapan pagi, saat puluhan orang membuka aplikasi sekaligus, jarak pendek itu sering terisi.',
           'Perbaikannya ada di tempat penyimpanan data: biarkan basis data yang membagikan nomor dalam satu langkah, dan pasang aturan unik supaya nomor yang sama untuk hari dan poli yang sama ditolak. Memperlambat tombol di layar tidak menolong, karena dua HP tidak saling tahu.') },
@@ -103,7 +107,8 @@ export const points: Point[] = [
         p('Tes itu hijau, dan benar. Ia hanya tidak pernah bertanya apa yang terjadi kalau isi ' + c('anak') + ' ada dua. Seratus tes yang memakai data serupa memberi seratus centang untuk satu pertanyaan.') },
       { id: 'lain', title: 'Dapur dan percetakan sudah tahu', body:
         p('Penulis resep yang mencicipi masakannya sendiri jarang menemukan masalah di resepnya. Tangannya mengoreksi tanpa disuruh: api dikecilkan sebelum gosong, garam ditambah karena terasa kurang. Koreksi itu tidak pernah tertulis. Baru ketika tetangga mencoba dengan patuh, ketahuan bahwa “masak sampai matang” tidak menjelaskan apa-apa.',
-          'Percetakan memisahkan penulis dari pembaca naskah akhir karena alasan yang sama. Penulis membaca apa yang ia maksud, sedangkan pembaca lain membaca apa yang tercetak. Pada kata yang hilang, perbedaannya langsung kelihatan.') },
+          'Percetakan memisahkan penulis dari pembaca naskah akhir karena alasan yang sama. Penulis membaca apa yang ia maksud, sedangkan pembaca lain membaca apa yang tercetak. Pada kata yang hilang, perbedaannya langsung kelihatan.') +
+        p('Keduanya tidak menganggap hal ini sebagai kelemahan pribadi. Mereka menganggapnya sifat pekerjaan, lalu menyediakan tempat untuk orang kedua dalam alurnya. Tidak ada yang bertanya mengapa penulisnya tidak menemukan sendiri.') },
       { id: 'mendapat', title: 'Cara mendapatkan cerita yang berbeda', body:
         p('Kalau masalahnya ada pada kepala yang sama, jalan keluarnya adalah mendatangkan sesuatu dari luar kepala itu. Dari yang paling kuat:') +
         dots('Seberapa jauh dari kepalamu sendiri', 'Perbandingan kasar untuk memilih, tanpa pengukuran.',
@@ -138,7 +143,8 @@ export const points: Point[] = [
           ['Berat nol, koma, dan satuan kuintal', '1 jam', '2 jam'],
           ['Dua pencatat di lumbung yang sama', 'tidak sempat', '2 jam'],
           ['Sinyal hilang di sawah', 'tidak sempat', '2 jam']) +
-        p('Dua baris terakhir adalah tempat data panen bisa hilang. Pada kolom tengah, tidak ada yang memeriksanya, dan tidak ada juga yang tahu bahwa itu tidak diperiksa. Laporannya tetap berbunyi “sudah diuji”.') },
+        p('Dua baris terakhir adalah tempat data panen bisa hilang. Pada kolom tengah, tidak ada yang memeriksanya, dan tidak ada juga yang tahu bahwa itu tidak diperiksa. Laporannya tetap berbunyi “sudah diuji”.') +
+        p('Lihat juga siapa yang menanggungnya. Pencatat di lumbung bekerja di depan petani yang menunggu hasil timbangan. Kalau angkanya hilang karena sinyal, ia harus menimbang ulang atau menebak, dan kepercayaan petani kepada catatan itu ikut berkurang.') },
       { id: 'lapis', title: 'Saringan kasar dan saringan halus', body:
         stack('Pasir disaring dua kali', 'Kalau saringan pertama dilewati, saringan halus tersumbat batu.',
           { name: 'Pengujian oleh QA', does: 'Mencari kejadian yang tidak terpikir, pada data dan urutan yang rumit.', without: 'kejutan ditemukan pengguna' },
@@ -152,7 +158,8 @@ export const points: Point[] = [
           b('Coba satu jalan bengkok.') + ' Kosongkan kolomnya, atau mundur di tengah.',
           b('Tulis apa yang belum kamu coba.') + ' Ini bagian yang paling dihargai.') +
         quote('“Sudah kucoba: catat berat, ubah, hapus. Kolom kosong ditolak. Belum kucoba: koneksi putus dan dua pencatat bersamaan. Aku agak ragu di pembulatan kuintal, tolong dilihat.”') +
-        p('Dengan catatan seperti itu, QA bisa mulai dari tempat yang tidak terjangkau olehmu. Bahkan keraguanmu menjadi petunjuk arah.') },
+        p('Dengan catatan seperti itu, QA bisa mulai dari tempat yang tidak terjangkau olehmu. Bahkan keraguanmu menjadi petunjuk arah.') +
+        p('Kalimat “aku agak ragu” sering terasa seperti pengakuan lemah, padahal nilainya tinggi. Tidak ada orang lain yang tahu bagian mana yang kamu tulis sambil mengernyit. Menyembunyikannya hanya menunda penemuan yang sama ke hari yang lebih sibuk.') },
       { id: 'benar', title: 'Kapan sebaiknya memang diserahkan', body:
         p('Ada pengujian yang wajar kamu lepaskan. Mencoba di puluhan jenis HP, menguji dengan pembaca layar oleh orang yang terlatih, atau memeriksa ketahanan saat ribuan orang masuk bersamaan butuh alat dan keahlian khusus. Mengerjakannya setengah-setengah hanya memberi rasa aman palsu.',
           'Kadang kamu juga sengaja menyerahkan pekerjaan yang belum jadi, misalnya untuk meminta pendapat tentang arahnya. Itu sah, asalkan disebut dengan jelas: “Ini belum siap diuji, aku cuma mau tahu alurnya masuk akal atau tidak.” Yang merepotkan adalah pekerjaan setengah jadi yang diberi label selesai.',
@@ -177,12 +184,14 @@ export const points: Point[] = [
         ul('Nominal yang tampil harus 50.000, dan yang ditagihkan juga 50.000.',
           'Setelah berhasil, tombol kembali tidak boleh membawa orang ke halaman bayar yang masih aktif.',
           'Tidak boleh ada transaksi gantung untuk 25.000 yang ditinggalkan.') +
-        p('Masalah yang sering muncul: halaman bayar menyimpan pilihan lama. Layarnya sudah menulis 50.000, tetapi permintaan yang dikirim masih 25.000.') },
+        p('Masalah yang sering muncul: halaman bayar menyimpan pilihan lama. Layarnya sudah menulis 50.000, tetapi permintaan yang dikirim masih 25.000.') +
+        p('Untuk memeriksanya, jangan berhenti di tulisan di layar. Selesaikan pembayarannya, lalu buka riwayat transaksi dan lihat angka yang benar-benar tercatat.') },
       { id: 'dobel', title: 'Jalan 2: tekan tombol utama dua kali', body:
         p('Ketuk Bayar secepat mungkin dua kali. Lalu periksa datanya: satu transaksi atau dua? Saldo tersisa 75.000 atau 50.000?',
           'Mematikan tombol setelah ketukan pertama membantu, tetapi belum cukup. Permintaan bisa terkirim ulang oleh jaringan atau oleh orang yang membuka ulang aplikasinya. Pengaman yang kuat ada di server. Setiap niat membayar diberi satu tanda pengenal, dan tanda yang sama hanya boleh diproses sekali:') +
         pre('// dibuat sekali saat halaman bayar dibuka\nconst kunci = buatKunciUnik();\n\n// setiap percobaan memakai kunci yang sama\nbayar({ nominal: 25000, kunci });') +
-        p('Kalau server menerima kunci yang sudah pernah selesai, ia mengembalikan hasil yang lama tanpa memotong saldo lagi.') },
+        p('Kalau server menerima kunci yang sudah pernah selesai, ia mengembalikan hasil yang lama tanpa memotong saldo lagi.') +
+        p('Kunci itu harus dibuat baru ketika orang memulai pembelian yang memang berbeda. Kalau tidak, orang yang sengaja membeli pulsa 25.000 untuk dua nomor akan ditolak pada pembelian kedua, dan kamu menukar satu bug dengan bug lain.') },
       { id: 'dua', title: 'Jalan 3: dua perangkat, satu akun', body:
         p('Buat saldonya hanya cukup untuk satu pembelian, misalnya 30.000. Buka halaman bayar di kedua perangkat, lalu tekan Bayar bersamaan. Satu harus berhasil dan satu harus ditolak dengan penjelasan. Saldo akhirnya 5.000, dan tidak pernah minus.',
           'Coba juga versi yang lebih santai: beli di HP pertama, lalu lihat HP kedua yang masih terbuka. Kalau ia terus menampilkan saldo lama tidak apa-apa, asalkan server menolak ketika saldonya ternyata tidak cukup.') },
@@ -192,7 +201,9 @@ export const points: Point[] = [
           { name: 'Berputar terus', state: 'loading', text: 'Memproses…' },
           { name: 'Salah kabar', state: 'error', text: 'Pembayaran gagal', button: 'Bayar lagi' },
           { name: 'Jujur', state: 'empty', text: 'Belum ada kabar. Kami cek statusnya.', button: 'Cek status' }) +
-        p('Layar tengah berbahaya. Kalau saldonya sebenarnya sudah terpotong, tombol “Bayar lagi” mengajak orang membayar dua kali. Nyalakan lagi jaringannya, lalu pastikan aplikasi menemukan hasil yang sebenarnya.') },
+        p('Layar tengah berbahaya. Kalau saldonya sebenarnya sudah terpotong, tombol “Bayar lagi” mengajak orang membayar dua kali. Nyalakan lagi jaringannya, lalu pastikan aplikasi menemukan hasil yang sebenarnya.') +
+        p('Ulangi sekali lagi dengan jeda yang berbeda. Mematikan jaringan sebelum permintaan terkirim dan sesudahnya menghasilkan dua keadaan yang tampak sama di layar, padahal di server yang satu tidak pernah terjadi. Aplikasi yang baik sampai pada jawaban yang benar untuk keduanya setelah jaringannya pulih.',
+          'Coba juga menutup aplikasinya saat status masih belum jelas. Ketika dibuka lagi, orang harus bisa menemukan transaksi itu di riwayat, lengkap dengan tulisan bahwa hasilnya sedang diperiksa.') },
       { id: 'catat', title: 'Catat, lalu cocokkan', body:
         table(['Jalan', 'Di layar', 'Di data', 'Cocok?'],
           ['Mundur', 'Nominal 50.000', 'Tagihan 50.000', 'Ya'],
@@ -219,7 +230,8 @@ export const points: Point[] = [
       { id: 'cari', title: 'Titik buta tidak bisa dicari dengan merenung', body:
         p('Duduk diam sambil bertanya “apa yang kulupakan?” jarang berhasil, karena yang terlupa memang tidak hadir di kepala. Kamu butuh jejak yang ditinggalkannya. Untungnya jejak itu tercatat rapi: di temuan orang lain atas pekerjaanmu.',
           'Kumpulkan sepuluh sampai lima belas temuan terakhir, dari QA, dari rekan yang meninjau kode, atau dari pengguna. Di samping masing-masing, tulis dua atau tiga kata tentang ' + b('keadaan') + ' yang memicunya: “data kosong”, “nama panjang”, “dua orang”, “kembali setelah lama”.',
-          'Lalu hitung kata yang paling sering muncul.') },
+          'Lalu hitung kata yang paling sering muncul.') +
+        p('Jangan menilai temuannya dulu, dan jangan memisahkan yang besar dari yang kecil. Temuan kecil pun lahir dari keadaan tertentu, dan justru yang kecil sering dianggap terlalu sepele untuk dihitung sampai kamu melihatnya muncul enam kali.') },
       { id: 'jenis', title: 'Kenali jenisnya', body:
         table(['Yang berulang', 'Mungkin karena', 'Percobaan penawarnya'],
           ['Data kosong', 'Akun ujimu sudah lama dan penuh isi', 'Mulai dari akun yang baru dibuat'],
@@ -228,7 +240,7 @@ export const points: Point[] = [
           ['Waktu', 'Kamu menguji semuanya dalam satu duduk', 'Tinggalkan aplikasi terbuka, kembali setelah makan'],
           ['Layar lain', 'HP-mu bagus dan besar', 'Coba di HP termurah yang ada di kantor'],
           ['Hak akses', 'Akunmu selalu admin', 'Masuk sebagai peran yang paling terbatas']) +
-        p('Kolom tengah menarik untuk diperhatikan. Sebagian besar titik buta tidak lahir dari sifat, melainkan dari peralatan dan kebiasaan kerja. Orang yang selalu memakai akun admin tidak ceroboh. Ia hanya tidak pernah diberi kesempatan melihat halaman yang ditolak.') },
+        p('Kolom tengah menarik untuk diperhatikan. Sebagian besar titik buta lahir dari peralatan dan kebiasaan kerja, dan hanya sedikit yang berasal dari sifat. Orang yang selalu memakai akun admin tidak ceroboh. Ia hanya tidak pernah diberi kesempatan melihat halaman yang ditolak.') },
       { id: 'siapa', title: 'Siapa yang selama ini menunjukkannya?', body:
         p('Jawab dengan nama. Kalau selalu orang yang sama, ada dua hal yang bisa kamu lihat.',
           'Yang baik: orang itu mengenal pola kerjamu, dan ia sudah lama menjagamu. Mungkin ia belum pernah mendengar bahwa kamu menyadarinya.',
@@ -237,7 +249,8 @@ export const points: Point[] = [
           ['Ditemukan orang lain.', 'Temuannya kamu perbaiki.'],
           ['Kamu mencatat jenisnya.', 'Dua atau tiga kata cukup.'],
           ['Jenisnya berulang.', 'Sekarang ia punya nama.'],
-          ['Dipasang di alat.', 'Akun uji, daftar periksa, atau tes otomatis.']) },
+          ['Dipasang di alat.', 'Akun uji, daftar periksa, atau tes otomatis.']) +
+        p('Pikirkan juga apakah kamu melakukan hal serupa untuk orang lain. Besar kemungkinan ada titik buta rekanmu yang selalu kamu tangkap tanpa pernah memberitahunya. Menyebutnya dengan ramah, lengkap dengan dua contoh, adalah hadiah yang murah.') },
       { id: 'tingkat', title: 'Seberapa kuat penjagaanmu sekarang?', body:
         p('Untuk satu titik buta yang sudah kamu temukan, pilih kalimat yang paling cocok:') +
         ul(b('“Aku akan lebih hati-hati.”') + ' Ini niat. Ia bertahan sampai hari yang sibuk, dan justru di hari sibuk titik buta bekerja.',

@@ -1,4 +1,4 @@
-import { p, ul, ol, b, pre, c, quote, table, vs, checks, story, chat, quad, dots, fig, node, arr, row, cycle, receipt, stack } from '../../blog-html';
+import { p, ul, ol, b, pre, c, quote, table, vs, checks, chat, quad, fig, node, arr, row, cycle, receipt } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -22,7 +22,8 @@ export const points: Point[] = [
           ['Nama tim kosong tetap diterima', 'Bug kecil'],
           ['HP mati saat membayar, slot terkunci selamanya', 'Bug. Baterai habis bukan kejadian langka']) +
         p('Lima dari lima. Catatan yang paling kamu tertawakan ternyata membuat lapangan kosong terlihat penuh, dan tidak ada seorang pun yang bisa membukanya kembali.',
-          'Hasil hitunganmu bisa berbeda. Mungkin tujuh dari sepuluh, mungkin empat. Intinya tetap sama: sekarang ada angka yang bisa dibicarakan, dan kata “selalu” kehilangan tempatnya.') },
+          'Hasil hitunganmu bisa berbeda. Mungkin tujuh dari sepuluh, mungkin empat. Intinya tetap sama: sekarang ada angka yang bisa dibicarakan, dan kata “selalu” kehilangan tempatnya.') +
+        p('Perhatikan apa yang terjadi saat kamu mengisi kolom kanan. Untuk menilai sebuah catatan, kamu harus membayangkan akibatnya, dan begitu akibatnya terbayang, sulit untuk tetap menyebutnya mengada-ada. Penilaian yang cepat bertahan justru karena akibatnya tidak pernah dibayangkan.') },
       { id: 'kalimat', title: 'Kalimat yang ternyata benar secara harfiah', body:
         p('Baca lagi keluhannya: “Dia cari-cari kesalahan.” Secara harfiah, itu uraian pekerjaan. Seseorang dibayar untuk mencari kesalahan sebelum pengguna menemukannya. Kalau ia berhenti mencari-cari, justru ada yang tidak beres.',
           'Yang membuat kalimat itu terdengar buruk adalah tambahan yang tidak diucapkan: ' + b('untuk menjatuhkanku') + '. Tambahan itulah yang tidak pernah kamu periksa. Catatannya ditujukan kepada fitur, tetapi kamu menerimanya sebagai penilaian terhadap dirimu, karena fitur itu kamu yang membuat.',
@@ -37,7 +38,8 @@ export const points: Point[] = [
         p('Memutusnya bisa dari titik mana saja, dan titik paling mudah bagimu adalah yang kedua. Satu balasan yang mengakui bahwa catatannya benar cukup untuk mengubah nada percakapan berikutnya.') },
       { id: 'lelah', title: 'Kesalnya tidak perlu dibantah', body:
         p('Setelah hitungannya selesai, rasa kesal mungkin masih ada. Itu normal. Dikoreksi berkali-kali tetap menguras tenaga walau setiap koreksinya tepat. Kamu tidak perlu berpura-pura senang.',
-          'Yang bisa kamu ubah adalah sasarannya. Mungkin kamu kesal pada jadwal yang rapat, pada permintaan yang tidak menyebut jam tengah malam, atau pada kenyataan bahwa setiap perbaikan harus antre seharian. Itu semua keluhan yang sah dan bisa dibawa ke rapat tim. “Dia menyebalkan” tidak bisa dibawa ke mana-mana.') },
+          'Yang bisa kamu ubah adalah sasarannya. Mungkin kamu kesal pada jadwal yang rapat, pada permintaan yang tidak menyebut jam tengah malam, atau pada kenyataan bahwa setiap perbaikan harus antre seharian. Itu semua keluhan yang sah dan bisa dibawa ke rapat tim. “Dia menyebalkan” tidak bisa dibawa ke mana-mana.') +
+        p('Bawa keluhan itu dalam bentuk yang bisa dijawab. “Boleh catatan yang tidak mendesak dikumpulkan sampai sore?” mengundang jawaban ya atau tidak. “Kenapa sih selalu ada saja?” hanya mengundang diam.') },
       { id: 'batas', title: 'Kalau hitungannya memihak kepadamu', body:
         p('Bisa jadi sebagian besar catatannya memang soal selera: warna yang sudah disetujui, urutan yang sudah disepakati, saran fitur baru yang ditulis sebagai bug. Hitungan yang jujur harus bisa menghasilkan jawaban ini juga.',
           'Kalau itu yang terjadi, kamu punya bahan yang baik untuk bicara langsung: “Dari sepuluh catatan terakhir, enam ternyata usul perubahan. Boleh kita pisahkan supaya bug-nya tidak tertimbun?” Permintaan semacam ini mudah diterima, karena kamu datang membawa contoh.',
@@ -57,7 +59,8 @@ export const points: Point[] = [
           { who: 'Teman', text: 'Semuanya?' },
           { who: 'Kamu', text: 'Ya.', me: true },
           { who: 'Kamu', text: '…sebagian.', me: true }) +
-        p('Jarak antara “ya” dan “sebagian” hanya beberapa detik, dan di situlah kamu mulai berpikir lagi. Temanmu tidak membela siapa pun. Ia hanya memintamu menunjukkan ukurannya.') },
+        p('Jarak antara “ya” dan “sebagian” hanya beberapa detik, dan di situlah kamu mulai berpikir lagi. Temanmu tidak membela siapa pun. Ia hanya memintamu menunjukkan ukurannya.') +
+        p('Kalau temanmu ikut tertawa saja, keluhan itu akan pulang ke meja dalam keadaan utuh, bahkan sedikit lebih besar. Karena ditanya, ia pulang dengan retakan kecil, dan retakan itu cukup untuk membuatmu penasaran.') },
       { id: 'fungsi', title: 'Mengeluh ada gunanya, menuduh tidak', body:
         p('Melepas kesal kepada teman itu sehat. Pekerjaan yang dikembalikan berkali-kali memang melelahkan, dan ditertawakan bersama membuatnya lebih ringan. Masalahnya ada pada kalimat yang kamu pilih.') +
         vs('Isi hati yang sama, akibat yang berbeda', 'Menuduh', 'Mengeluh',
@@ -78,10 +81,12 @@ export const points: Point[] = [
           'Pilih ' + b('satu') + ' dari yang bertanda, yaitu yang paling aneh. Buka kodenya dan cari baris yang mengurusnya.',
           'Tanyakan pada kode itu: apa yang terjadi kalau keadaannya benar-benar muncul?') +
         p('Catatan anehnya mungkin begini: “Alamat jemput bisa diganti setelah kurir berangkat.” Kedengarannya sepele. Kodenya memperlihatkan bahwa kurir mengambil alamat sekali di awal, sedangkan layar pelanggan menampilkan yang baru. Pelanggan menunggu di rumah ibunya dengan sekarung cucian, sementara kurir mengetuk pintu rumah kosong.',
-          'Satu catatan yang diperiksa sampai ke kodenya lebih berpengaruh daripada sepuluh catatan yang dinilai dari jauh. Setelah itu, tanda di catatan lain sering kamu hapus sendiri.') },
+          'Satu catatan yang diperiksa sampai ke kodenya lebih berpengaruh daripada sepuluh catatan yang dinilai dari jauh. Setelah itu, tanda di catatan lain sering kamu hapus sendiri.') +
+        p('Kalau kodenya ternyata sudah menangani keadaan itu dengan baik, kamu juga mendapat sesuatu: alasan yang jelas untuk menutup catatannya. Tulis alasan itu di tiket dengan satu kalimat, lengkap dengan bagian yang mengurusnya. Orang yang menemukan hal serupa nanti tidak perlu bertanya lagi.') },
       { id: 'teman', title: 'Kalau kamu berada di kursi seberangnya', body:
         p('Suatu saat kamu akan menjadi teman yang mendengarkan. Ada dua godaan: ikut mengipasi supaya terasa kompak, atau membela QA dan membuat temanmu merasa sendirian.',
-          'Jalan tengahnya adalah mengakui lelahnya, lalu bertanya. “Empat kali memang nyebelin. Yang mana yang paling mengada-ada?” Pertanyaan itu memberi ruang untuk bercerita dan sekaligus mengajak memeriksa. Kamu tidak perlu menunggu jawabannya saat itu juga. Kadang pertanyaannya baru bekerja setelah ia duduk di depan layar.') },
+          'Jalan tengahnya adalah mengakui lelahnya, lalu bertanya. “Empat kali memang nyebelin. Yang mana yang paling mengada-ada?” Pertanyaan itu memberi ruang untuk bercerita dan sekaligus mengajak memeriksa. Kamu tidak perlu menunggu jawabannya saat itu juga. Kadang pertanyaannya baru bekerja setelah ia duduk di depan layar.') +
+        p('Hindari juga menjadi hakim. Begitu kamu berkata “QA-nya benar, tahu,” temanmu akan mengumpulkan bukti untuk membantahmu, dan percakapannya berpindah dari tiket ke gengsi. Biarkan ia yang menemukan jawabannya di riwayat tiketnya sendiri. Penemuan sendiri lebih mudah diterima daripada koreksi keenam pada hari yang sama.') },
       { id: 'perbaikan', title: 'Apa yang perlu diluruskan sesudahnya', body:
         p('Kalau ternyata catatannya benar, kamu tidak perlu membuat pengakuan resmi. Cukup luruskan di tempat yang sama. Pada makan siang berikutnya, sebut saja: “Yang kemarin aku ketawain, ternyata bug beneran. Kurirnya bisa salah rumah.” Kalimat santai seperti itu mencabut label yang sempat kamu tempelkan.',
           'Kalau ternyata catatannya memang berlebihan, bawa ke orangnya langsung dengan contoh, dan jangan lagi ke warung.',
@@ -104,7 +109,8 @@ export const points: Point[] = [
       { id: 'kenapa', title: 'Kenapa keduanya mudah tertukar', body:
         p('Rasa datang lebih cepat daripada pemeriksaan. Ketika pemberitahuan muncul, kesalnya sudah tiba sebelum kalimat pertama selesai dibaca. Pikiran lalu mencari penjelasan untuk rasa yang sudah telanjur ada, dan penjelasan terdekat adalah orang yang mengirimnya.',
           'Dari situ lahir penilaian: “dia mencari-cari.” Penilaian itu melegakan, karena kalau orangnya bermasalah, kodemu tidak perlu dibuka lagi. Kelegaan inilah yang membuatnya berbahaya.',
-          'Ada faktor jumlah juga. Koreksi pertama kamu terima dengan segelas kopi. Koreksi kelima datang saat tenagamu sudah dipakai untuk empat perbaikan sebelumnya. Mutu catatannya sama. Yang berubah adalah sisa tenaga penerimanya.') },
+          'Ada faktor jumlah juga. Koreksi pertama kamu terima dengan segelas kopi. Koreksi kelima datang saat tenagamu sudah dipakai untuk empat perbaikan sebelumnya. Mutu catatannya sama. Yang berubah adalah sisa tenaga penerimanya.') +
+        p('Lingkungan ikut berperan. Di ruang yang ramai, atau di grup yang dibaca banyak orang, koreksi yang sama terasa dua kali lebih berat. Lagi-lagi, isinya tidak berubah. Kalau kamu sering kesal pada catatan yang dikirim di grup tetapi tenang saat dibicarakan berdua, itu petunjuk tentang tempatnya.') },
       { id: 'naskah', title: 'Penulis dan penyunting mengenal hal ini', body:
         p('Seorang penulis menyerahkan naskah dan menerimanya kembali penuh coretan. Naskah kedua kembali dengan coretan lebih sedikit, dan anehnya terasa lebih menyakitkan. Ia sudah merasa selesai.',
           'Penulis yang terlatih biasanya memberi jarak. Ia membaca semua coretan sekali tanpa mengubah apa pun, menutup naskahnya, lalu kembali keesokan hari. Pada bacaan kedua, coretan yang kemarin terasa kejam sering terlihat biasa saja. Beberapa memang keliru dan ia tolak dengan alasan. Jarak itu yang membuatnya sanggup memilah.',
@@ -122,7 +128,8 @@ export const points: Point[] = [
           ['Hal dasar yang sama terus ditemukan', 'Kamu menyerahkan sebelum mencobanya sendiri'],
           ['Koreksi selalu tiba menjelang rilis', 'Pengujian ditaruh di ujung'],
           ['Semua catatan terasa sama mendesaknya', 'Tingkat keparahan tidak ditulis']) +
-        p('Keluhan semacam ini bisa diselesaikan bersama. Kamu bisa meminta catatan dikirim dua kali sehari, atau mengusulkan label tingkat keparahan, tanpa pernah menuduh isinya salah.') },
+        p('Keluhan semacam ini bisa diselesaikan bersama. Kamu bisa meminta catatan dikirim dua kali sehari, atau mengusulkan label tingkat keparahan, tanpa pernah menuduh isinya salah.') +
+        p('Dengan kata lain, lelah menjawab pertanyaan tentang cara kerja, sedangkan isi catatan menjawab pertanyaan tentang kode. Dua-duanya layak ditindaklanjuti, asalkan ditaruh di jalur masing-masing.') },
       { id: 'retak', title: 'Kapan lelah memang pertanda koreksinya bermasalah', body:
         p('Kadang rasa berat itu benar. Koreksi yang berubah-ubah setiap hari, yang tidak pernah menyebut contoh, atau yang mempersoalkan hal yang sudah disepakati memang menguras tanpa memberi manfaat. Bedanya akan terlihat di hitungan tadi: kebanyakan catatannya jatuh di kolom keliru.',
           'Kalau begitu, kamu punya alasan yang bisa ditunjukkan untuk meminta perubahan. Kalau tidak, kamu punya alasan yang sama kuatnya untuk beristirahat sebentar, lalu kembali membaca catatan nomor lima.') },
@@ -142,13 +149,15 @@ export const points: Point[] = [
         ul(b('Jamnya.') + ' Bisa salah setel, bisa berada di zona waktu lain, bisa diubah pemiliknya kapan saja.',
           b('Versinya.') + ' Aturan baru yang kamu tambahkan hari ini tidak ada di HP orang yang belum memperbarui aplikasinya.',
           b('Isinya.') + ' Aplikasi yang sudah terpasang berada di tangan orang lain. Permintaannya bisa dilihat, ditiru, dan diubah.') +
-        p('Dua yang pertama tidak butuh niat jahat sama sekali. Seseorang yang HP-nya terlambat dua jam bisa memakai promo yang sudah habis tanpa menyadarinya. Kebalikannya juga terjadi, dan lebih menyebalkan: jamnya terlalu cepat, sehingga promo yang masih sah ditolak.') },
+        p('Dua yang pertama tidak butuh niat jahat sama sekali. Seseorang yang HP-nya terlambat dua jam bisa memakai promo yang sudah habis tanpa menyadarinya. Kebalikannya juga terjadi, dan lebih menyebalkan: jamnya terlalu cepat, sehingga promo yang masih sah ditolak.') +
+        p('Coba hitung siapa saja yang terkena. Orang yang mengubah jam dengan sengaja mungkin hanya segelintir. Orang yang jamnya meleset, yang belum memperbarui aplikasi, atau yang baru turun dari pesawat jauh lebih banyak, dan mereka tidak merasa berbuat salah.') },
       { id: 'kode', title: 'Bagaimana lubangnya terlihat di kode', body:
         p('Pola yang bermasalah biasanya berbentuk begini. Aplikasi memutuskan, lalu server hanya mencatat hasilnya:') +
         pre('// di aplikasi\nif (promo.berakhir > Date.now()) {\n  kirim({ tiket: 2, potongan: 50000 });\n}\n\n// di server\nsimpan(pesanan.tiket, pesanan.potongan);') +
         p('Server percaya pada dua hal sekaligus: bahwa promonya masih berlaku, dan bahwa potongannya memang 50.000. Siapa pun yang mengirim angka lain akan dilayani dengan ramah. Bentuk yang lebih aman mengirim ' + b('pilihan') + ', dan membiarkan server menghitung ' + b('akibatnya') + ':') +
         pre('// di aplikasi\nkirim({ tiket: 2, kodePromo: "MUSIK" });\n\n// di server\nconst promo = cariPromo("MUSIK");\nif (!promo || promo.berakhir <= jamServer()) tolak("Promo sudah berakhir");\nconst potongan = hitungPotongan(promo, 2);') +
-        p('Sekarang jam dan angka datang dari tempat yang kamu kuasai. Aplikasi tetap boleh memeriksa lebih dulu di layar, dan orang tetap mendapat kabar dengan cepat.') },
+        p('Sekarang jam dan angka datang dari tempat yang kamu kuasai. Aplikasi tetap boleh memeriksa lebih dulu di layar, dan orang tetap mendapat kabar dengan cepat.') +
+        p('Ada satu manfaat tambahan. Karena alasan penolakannya datang dari server, semua versi aplikasi bisa menampilkan penjelasan yang sama. Pembeli yang promonya baru saja habis akan membaca “Promo sudah berakhir”, dan tidak perlu menebak mengapa tombolnya tidak berfungsi.') },
       { id: 'biaya', title: 'Biaya kalau mitosnya dipertahankan', body:
         receipt('Struk: satu pemeriksaan yang hanya ada di HP', 'Contoh akibat untuk promo tiket konser.', 'jauh lebih mahal daripada satu baris di server',
           ['Promo lewat masih dipakai', 'uang keluar'],
@@ -163,7 +172,8 @@ export const points: Point[] = [
           ['Harga dan potongan', 'Hanya ditampilkan', 'Dihitung ulang'],
           ['Siapa boleh apa', 'Sembunyikan tombolnya', 'Tolak permintaannya'],
           ['Stok atau kursi', 'Tampilkan perkiraan', 'Kunci saat memesan']) +
-        p('Rumusnya mudah diingat: ' + b('aplikasi memberi tahu lebih cepat, server yang memutuskan') + '. Menulis pemeriksaan dua kali terasa boros, tetapi keduanya melayani tujuan berbeda. Yang satu melayani kenyamanan, yang lain menjaga kebenaran.') },
+        p('Rumusnya mudah diingat: ' + b('aplikasi memberi tahu lebih cepat, server yang memutuskan') + '. Menulis pemeriksaan dua kali terasa boros, tetapi keduanya melayani tujuan berbeda. Yang satu melayani kenyamanan, yang lain menjaga kebenaran.') +
+        p('Kalau kamu khawatir dua aturan itu lama-lama berbeda, minta server mengirimkan nilainya, misalnya tanggal akhir promo atau jumlah tiket terbanyak per orang. Aplikasi memakai nilai itu untuk memberi petunjuk, dan kalian cukup mengubahnya di satu tempat.') },
       { id: 'benar', title: 'Kapan pemeriksaan di aplikasi memang cukup', body:
         p('Kalau akibatnya hanya dirasakan oleh orang itu sendiri di perangkatnya, server tidak perlu ikut campur. Pengaturan ukuran huruf, pengingat pribadi, atau catatan yang tidak pernah dikirim ke mana-mana aman diperiksa di tempat.',
           'Aplikasi yang harus bekerja tanpa jaringan juga perlu memutuskan sesuatu di HP. Di sana, anggap keputusan itu sementara, lalu periksa ulang ketika datanya sampai di server.',
@@ -197,7 +207,8 @@ export const points: Point[] = [
           ['Nama penjamin boleh sama dengan peminjam', 'Beda pemahaman'],
           ['Warna tombol kurang cerah', 'Berlebihan'],
           ['Sebaiknya ada grafik cicilan', 'Berlebihan']) +
-        p('Hitungannya: tiga bug, lima beda pemahaman, dua berlebihan. Kalimat “dia rewel” hanya cocok untuk dua dari sepuluh. Kolom yang paling penuh justru tidak menuding siapa pun.') },
+        p('Hitungannya: tiga bug, lima beda pemahaman, dua berlebihan. Kalimat “dia rewel” hanya cocok untuk dua dari sepuluh. Kolom yang paling penuh justru tidak menuding siapa pun.') +
+        p('Tiga bug di atas juga jangan dilewati begitu saja. Pengajuan ganda dan anggota nonaktif bisa ditemukan dengan percobaan beberapa menit di mejamu sendiri. Itu catatan untukmu, terpisah dari urusan aturan pinjaman.') },
       { id: 'baca', title: 'Baca kolom yang paling penuh', body:
         fig('Kolom terpenuh menentukan langkah', 'Tidak satu pun jalurnya berujung pada “cari QA yang lain”.',
           row(node('Bug', 'paling penuh'), arr(), node('Uji sendiri lebih lama', 'sebelum menyerahkan')),
@@ -208,7 +219,8 @@ export const points: Point[] = [
       { id: 'bicara', title: 'Bawa hasilnya ke percakapan', body:
         p('Tabel ini jangan dikirim sebagai vonis. Pakai sebagai pembuka, dengan bagianmu disebut lebih dulu:') +
         quote('“Aku memilah sepuluh catatan terakhir. Tiga memang bug, dan dua di antaranya harusnya ketemu olehku. Lima ternyata karena aturannya belum tertulis, jadi kita menebak beda-beda. Bagaimana kalau sebelum fitur berikutnya kita minta aturannya bareng ke pengurus?”') +
-        p('Untuk kolom berlebihan, cukup minta pemisahan: “Usul seperti grafik cicilan bagus, boleh dicatat sebagai usulan supaya bug-nya tidak tenggelam?” Usul itu dihargai, dan daftar bug kembali bersih.') },
+        p('Untuk kolom berlebihan, cukup minta pemisahan: “Usul seperti grafik cicilan bagus, boleh dicatat sebagai usulan supaya bug-nya tidak tenggelam?” Usul itu dihargai, dan daftar bug kembali bersih.') +
+        p('Pilih waktu yang tenang untuk menyampaikannya, jangan tepat setelah tiketmu dikembalikan. Tunjukkan tabelnya di layar yang sama dan biarkan ia memindahkan baris kalau tidak setuju. Mungkin ia akan menjelaskan bahwa tombol yang “kurang cerah” itu tidak terbaca oleh anggota yang sudah sepuh. Satu baris berpindah kolom, dan kamu belajar sesuatu tentang orang yang memakai aplikasinya.') },
       { id: 'jujur', title: 'Tiga cara tabel ini bisa curang', body:
         ul(b('Kamu mengisinya sendirian saat masih kesal.') + ' Isi besok pagi, atau minta rekan menilai dua baris yang kamu ragukan.',
           b('Kolom “beda pemahaman” dipakai sebagai tempat sampah.') + ' Kalau aturannya tertulis dan kamu melewatkannya, itu bug.',
@@ -242,11 +254,13 @@ export const points: Point[] = [
           ['Mendengar akibatnya', 'Kamu percaya pada dampak', 'Satu kalimat “kalau ini lolos…”'],
           ['Orang lain ikut berkata sama', 'Kamu percaya pada jumlah', 'Berhati-hatilah, suara pertama mungkin sudah benar'],
           ['Pengguna mengalaminya', 'Kamu percaya setelah terlambat', 'Pertanyaan tentang keadaan biasa yang serupa']) +
-        p('Tidak ada baris yang memalukan. Baris keempat dan kelima memang lebih mahal, jadi kalau jawabanmu di sana, carilah cara supaya bukti dari baris pertama sampai ketiga tiba lebih dulu.') },
+        p('Tidak ada baris yang memalukan. Baris keempat dan kelima memang lebih mahal, jadi kalau jawabanmu di sana, carilah cara supaya bukti dari baris pertama sampai ketiga tiba lebih dulu.') +
+        p('Kalau dua baris terasa sama kuat, pilih yang terjadi lebih dulu. Dorongan pertama itulah yang membuatmu mau membuka pintu, sedangkan dorongan kedua hanya menyelesaikannya.') },
       { id: 'siapa', title: 'Apakah pengirimnya ikut kamu nilai?', body:
         p('Pertanyaan ini agak tidak enak: kalau catatan yang sama ditulis oleh programmer paling senior di timmu, apakah reaksimu sama?',
           'Kalau jawabannya tidak, kamu menilai pengirimnya bersama isinya. Hampir semua orang melakukannya sesekali. QA baru, anak magang, atau petugas layanan pelanggan sering membawa temuan yang benar dengan kemasan yang kurang meyakinkan. Mereka belum tahu istilah yang kamu pakai, sehingga kabarnya terdengar seperti keluhan.',
-          'Latihannya sederhana. Untuk catatan yang ingin kamu tolak, tutup nama pengirimnya, lalu baca ulang.') },
+          'Latihannya sederhana. Untuk catatan yang ingin kamu tolak, tutup nama pengirimnya, lalu baca ulang.') +
+        p('Kalau kamu bisa membaca ulang tanpa nama dan masih yakin menolaknya, tolaklah dengan tenang. Alasanmu sekarang berdiri di atas isi catatannya, sehingga siapa pun yang bertanya akan mendapat jawaban yang sama.') },
       { id: 'sisi-qa', title: 'Kalau kamu yang menemukan hal aneh', body:
         p('Sekarang dari kursi sebaliknya. Kamu menguji, menemukan sesuatu yang janggal, dan tahu bahwa catatannya akan terdengar mengada-ada. Yang bisa kamu lakukan adalah memberi jembatan dari langkah aneh ke kejadian biasa.') +
         vs('Catatan yang sama, lebih mudah dipercaya', 'Hanya langkahnya', 'Dengan jembatan',
@@ -257,7 +271,8 @@ export const points: Point[] = [
       { id: 'pola', title: 'Tiga jawaban, tiga arah', body:
         ul(b('Kamu punya banyak contoh temuan yang ternyata benar.') + ' Berarti firasatmu tentang “mengada-ada” sering meleset di bidang tertentu. Cari bidangnya. Bisa jadi selalu soal jaringan, atau selalu soal dua orang yang bekerja bersamaan.',
           b('Kamu tidak ingat satu pun.') + ' Bisa berarti kamu memang adil. Bisa juga catatan yang kamu tolak tidak pernah ditinjau lagi. Buka daftar tiket yang ditutup tanpa perbaikan dan baca lima di antaranya.',
-          b('Kamu ingat satu yang memang mengada-ada sampai sekarang.') + ' Baik juga. Apa yang membuatmu yakin? Kalau alasannya bisa kamu jelaskan dalam satu kalimat, simpan sebagai contoh cara menolak dengan sehat.') },
+          b('Kamu ingat satu yang memang mengada-ada sampai sekarang.') + ' Baik juga. Apa yang membuatmu yakin? Kalau alasannya bisa kamu jelaskan dalam satu kalimat, simpan sebagai contoh cara menolak dengan sehat.') +
+        p('Apa pun arahnya, tulis hasilnya dalam satu kalimat dengan tanggal. Beberapa bulan lagi, jawab pertanyaan yang sama tanpa melihat catatan lama, lalu bandingkan. Perubahan kecil dalam caramu menerima kabar sulit dirasakan dari hari ke hari, tetapi mudah terlihat ketika dua kalimat itu diletakkan bersebelahan.') },
       { id: 'langkah', title: 'Satu langkah kecil', body:
         p('Buat aturan pribadi untuk temuan berikutnya yang membuatmu mendengus: jangan ubah statusnya sebelum kamu melihat kejadiannya sekali dengan mata sendiri, atau membaca baris kode yang mengurusnya. Salah satu saja cukup.') +
         quote('“Kedengarannya aneh buatku, jadi mau kulihat dulu. Boleh tunjukkan sekali?”') +

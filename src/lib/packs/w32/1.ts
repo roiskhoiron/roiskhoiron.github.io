@@ -41,6 +41,10 @@ export const points: Point[] = [
           ['Peminta berubah pikiran', 'Mungkin', 'Perjelas permintaan di awal'],
           ['Tulisan yang sama di empat berkas', 'Pasti', 'Catat berkasnya, bandingkan dengan tiket lain'],
           ['Skrip luar bergantung pada judul kolom', 'Pasti', 'Pisahkan nama untuk mesin dari tulisan untuk orang']) },
+      { id: 'kecil', title: 'Kenapa justru permintaan kecil yang membuka aibnya', body:
+        p('Fitur besar jarang memperlihatkan masalah ini. Ketika kamu membangun halaman pembayaran baru selama tiga pekan, setengah hari untuk mencari kembaran tulisan akan tenggelam di antara pekerjaan lain. Tidak ada yang menanyakannya, dan kamu sendiri mungkin tidak mengingatnya.',
+          'Permintaan kecil tidak punya tempat bersembunyi. Pekerjaan intinya sepuluh menit, jadi semua yang lebih dari itu langsung kelihatan sebagai selisih. Ia bekerja seperti air yang dituang ke lantai: genangannya menunjukkan bagian mana yang miring.',
+          'Karena itu, jangan buang tiket kecil dari ingatanmu setelah selesai. Kalau kamu ingin tahu bagian aplikasi mana yang paling mahal untuk diubah, tiket yang judulnya cuma lima kata akan menjawab lebih jujur daripada proyek yang judulnya setengah halaman. Selisih antara ukuran permintaan dan ukuran pekerjaan adalah angka yang layak kamu simpan.') },
       { id: 'tutup', title: 'Yang belum perlu dilakukan', body:
         p('Setelah tiga hari yang menyebalkan, ada dorongan untuk langsung merombak semuanya. Tahan dulu. Satu tiket yang macet tidak menunjukkan apakah tempat itu sering dilewati, atau hanya sekali ini.',
           'Yang masuk akal hari ini lebih kecil: tulis empat berkas yang terpaksa kamu buka, simpan bersama tiketnya, lalu lanjut bekerja. Saat tiket kecil berikutnya terasa ganjil, buka catatan itu. Kalau nama berkasnya sama, tiga harimu tidak terbuang. Ia sudah menjadi data pertama.') },
@@ -82,6 +86,10 @@ export const points: Point[] = [
         p('Pesan yang baik di saat seperti ini pendek dan tidak membela diri:') +
         quote('“Penyebabnya perubahanku kemarin. Judul kolom di berkas ekspor ikut berganti, jadi skrip laporan tidak mengenalinya. Judulnya sudah kukembalikan. Tolong jalankan ulang laporan hari ini, lalu kabari kalau totalnya masih ganjil. Siang ini kucari apakah ada skrip lain yang membaca berkas yang sama.”') +
         p('Kalimat terakhir mencegah telepon kedua. Kalau satu skrip bergantung pada judul itu, mungkin ada yang lain, misalnya lembar kerja milik cabang atau impor bulanan yang baru akan rusak akhir bulan.') },
+      { id: 'jangan', title: 'Yang sebaiknya ditahan', body:
+        p('Ada tiga dorongan yang wajar di menit-menit itu, dan ketiganya memperpanjang masalah. Yang pertama adalah langsung mengubah skrip keuangan supaya mengenali judul baru. Skrip itu mungkin milik orang lain, dijalankan dari komputer yang tidak kamu kenal, dan punya salinan di tempat lain. Mengembalikan judul menyembuhkan semua pembaca sekaligus, termasuk yang belum kamu tahu.',
+          'Yang kedua adalah membatalkan seluruh perubahan kemarin. Kalau layar dan email sudah dilihat pelanggan, tulisan yang bolak-balik malah membingungkan. Kembalikan bagian yang rusak saja, asalkan perubahanmu memang bisa dipisah. Kalau tidak bisa dipisah dalam beberapa menit, batalkan semuanya dan rapikan siang nanti.',
+          'Yang ketiga adalah menjelaskan panjang lebar bahwa skrip mereka rapuh. Kamu mungkin benar. Simpan untuk obrolan sore, setelah laporannya terisi lagi.') },
       { id: 'sesudah', title: 'Sebelum menutup hari', body:
         p('Ada dua hal kecil yang layak dikerjakan selagi ingatannya segar. Pertama, tulis daftar pembaca berkas ekspor itu di tempat yang akan dilihat orang berikutnya, misalnya sebagai komentar di atas kode yang menyusunnya. Kedua, minta skripnya berteriak kalau kolom yang dicari tidak ada. Gagal dengan pesan jelas jauh lebih ramah daripada laporan kosong yang terlihat sukses.',
           'Perbaikan besarnya, yaitu memberi kolom nama tetap yang terpisah dari tulisan layar, boleh dijadwalkan. Sampaikan saja bahwa itu ada di daftar.',
@@ -126,6 +134,12 @@ export const points: Point[] = [
           'Beri tahu semua pemakai, lengkap dengan tanggal kolom lama dihapus.',
           'Setelah semua pindah, hapus kolom lama dan amati beberapa hari.') +
         p('Kalau kamu tidak tahu siapa pemakainya, itu temuan tersendiri. Mulailah dari catatan unduhan, jadwal kerja otomatis di server, dan pertanyaan sederhana ke bagian keuangan.') },
+      { id: 'jaga', title: 'Cara menjaganya tetap terpisah', body:
+        p('Pemisahan yang hanya diingat satu orang akan hilang begitu orang itu cuti. Ada tiga penjaga murah yang bisa dipasang:') +
+        ul(b('Satu daftar nama.') + ' Kumpulkan nama kolom ekspor di satu tempat dalam kode, dengan komentar singkat tentang siapa yang membacanya.',
+          b('Satu tes kecil.') + ' Tes ini membandingkan baris judul ekspor dengan daftar yang disepakati. Begitu ada yang berubah, tes gagal sebelum laporan siapa pun kosong.',
+          b('Pembaca yang cerewet.') + ' Program yang menerima berkas sebaiknya berhenti dengan pesan jelas ketika kolom wajib tidak ada, dan tidak meneruskan dengan nilai kosong.') +
+        p('Tes di baris kedua sengaja dibuat mengganggu. Orang yang mengubah judul dengan alasan bagus akan terpaksa berhenti sebentar dan membaca komentarnya. Berhenti setengah menit itulah yang dulu tidak ada.') },
       { id: 'batas', title: 'Kapan pemisahan ini berlebihan', body:
         p('Tidak semua tabel perlu diperlakukan seresmi ini. Berkas yang diunduh sekali untuk bahan rapat, lalu dibuang, cukup memakai judul yang nyaman dibaca. Memberinya nama seperti ' + c('patient_visit_date') + ' malah menyusahkan orang yang membukanya di Excel.',
           'Kalau satu berkas benar-benar dibaca keduanya, pertimbangkan dua unduhan: satu untuk orang dengan judul ramah, satu untuk sistem dengan nama tetap. Isinya berasal dari sumber yang sama, hanya kepalanya yang berbeda.',
@@ -163,6 +177,10 @@ export const points: Point[] = [
         p('Kalau semua teks aplikasi disimpan di satu tempat, misalnya berkas terjemahan dengan kunci yang tetap, mengganti kata memang kembali menjadi pekerjaan ringan. Kunci tidak berubah, isinya berubah, dan semua layar mengikuti. Tim yang sudah sampai ke sana boleh menjawab cepat dengan tenang.',
           'Teks yang hanya hidup di satu halaman juga aman, seperti kalimat sambutan atau judul promo pekan ini. Memeriksanya tetap berguna, tetapi hasilnya hampir pasti satu berkas.',
           'Ada satu jebakan terakhir: kata yang tampak seperti hiasan bisa mengubah arti. “Biaya Keterlambatan” terdengar lebih halus daripada “Denda”, dan sebagian pelanggan bisa menyangka itu boleh ditawar. Pertanyaan tentang makna sebaiknya diajukan sebelum pencarian dimulai, karena bisa saja seluruh pergantiannya dibatalkan.') },
+      { id: 'dua-arah', title: 'Kalau kamu yang menerima bantahan', body:
+        p('Kadang kamu sudah mencari, sudah menghitung, dan jawabannya tetap disambut dengan “masa sih, cuma tulisan?”. Jangan membalas dengan istilah teknis. Tunjukkan benda yang bisa dilihat: buka kuitansi, email, dan laporan berdampingan, lalu lingkari kata yang sama di ketiganya.',
+          'Setelah itu tawarkan pilihan yang ukurannya berbeda. Pilihan pertama, ganti hanya di layar yang dilihat pelanggan, selesai hari ini, dengan risiko istilah di kuitansi masih yang lama selama beberapa hari. Pilihan kedua, ganti serentak, selesai lusa. Peminta sering punya alasan yang tidak kamu ketahui, misalnya ada pelatihan petugas besok pagi, dan dengan dua pilihan di meja ia bisa memutuskan sendiri mana yang lebih penting.',
+          'Tulis pilihan yang diambil di tiketnya. Kalau pekan depan ada yang bertanya kenapa istilahnya belum seragam, jawabannya sudah tersedia.') },
       { id: 'pakai', title: 'Kalimat pengganti untuk hari ini', body:
         p('Lain kali jarimu sudah siap mengetik “bisa, siang ini”, tukar dengan: “Kucari dulu ada di berapa tempat, sepuluh menit lagi kukabari.” Orang jarang keberatan menunggu sepuluh menit. Mereka keberatan menunggu tiga hari yang tadinya disebut setengah hari.',
           'Lalu benar-benar kabari di menit kesepuluh, walaupun hasilnya hanya “ternyata satu tempat, kukerjakan sekarang”.') },
@@ -207,6 +225,11 @@ export const points: Point[] = [
         p('Banyak tim menyimpan situs, server, dan skrip di repositori terpisah. ' + c('git grep') + ' hanya bekerja di repositori tempat kamu berdiri, jadi ulangi di masing-masing. Kalau semuanya ada dalam satu folder induk, ini cukup:') +
         pre('for d in */; do\n  echo "== $d"\n  git -C "$d" grep -n -i "kartu anggota"\ndone') +
         p('Repositori yang paling mudah terlupa biasanya yang paling kecil: skrip laporan, pekerjaan terjadwal, dan alat bantu yang dibuat seseorang beberapa tahun lalu.') },
+      { id: 'saring', title: 'Kalau hasilnya terlalu banyak', body:
+        p('Pencarian kata umum seperti “status” bisa memunculkan ratusan baris. Jangan dibaca satu per satu. Persempit dengan dua cara. Pertama, sertakan tanda kutip atau huruf besar persis seperti yang tampil di layar, karena teks tampilan biasanya ditulis lengkap. Kedua, batasi foldernya, misalnya hanya templat email:') +
+        pre('git grep -n "Kartu Anggota" -- email/ cetak/ ekspor/') +
+        p('Mulailah dari folder yang hasilnya keluar dari aplikasi. Di sanalah kejutan yang mahal tinggal, jadi perhatianmu yang masih segar sebaiknya dipakai di situ. Folder tampilan bisa diperiksa belakangan, karena salahnya langsung kelihatan begitu halaman dibuka.',
+          'Kalau setelah disaring hasilnya masih puluhan berkas, itu juga jawaban. Katakan apa adanya: istilah ini tersebar luas, dan kamu butuh setengah hari hanya untuk memetakan. Peminta mungkin memilih mengganti di halaman utama saja dulu.') },
       { id: 'daftar', title: 'Daftar yang bisa ditempel', body:
         checks('Sebelum menyebut jam',
           'Sudah mencari dengan mengabaikan besar kecil huruf',
@@ -251,6 +274,10 @@ export const points: Point[] = [
         p('Ini pertanyaan yang paling berguna. Bayangkan ada permintaan serupa besok pagi, di bagian aplikasi yang sama. Berapa lama kali ini?',
           'Kalau jawabanmu “lebih cepat, karena sudah kubereskan”, hebat. Catat apa yang kamu bereskan, sebab itu bukti bahwa merapikan sedikit ada hasilnya. Kalau jawabanmu “sama lamanya”, berarti pekerjaan tambahannya masih menunggu di sana. Kamu sudah membayarnya sekali dan akan membayarnya lagi.',
           'Kalau kamu sudah pernah membayarnya berkali-kali, tulis berapa kali seingatmu. Tidak perlu tepat.') },
+      { id: 'untung', title: 'Apa yang kamu dapat dari pekan itu?', body:
+        p('Pertanyaan ini jarang diajukan karena pekannya terasa hilang. Padahal hampir selalu ada yang tertinggal. Mungkin kamu sekarang orang yang paling paham bagian warna di aplikasi itu. Mungkin kamu berkenalan dengan orang laporan yang selama ini hanya nama di grup. Mungkin kamu belajar bahwa satu kalimat di awal lebih berharga daripada permintaan maaf di akhir.',
+          'Tulis satu saja. Lalu tanyakan apakah pengetahuan itu masih tersimpan hanya di kepalamu. Kalau rekanmu mendapat tiket serupa besok, apakah ia harus mengulang pekan yang sama dari nol?',
+          'Kalau jawabannya ya, dua baris di dekat kodenya sudah cukup menolong: apa yang terikat, dan kenapa. Tidak ada yang akan berterima kasih, karena tidak ada yang tahu apa yang berhasil dihindari. Itu tidak mengurangi nilainya.') },
       { id: 'bawa', title: 'Satu hal untuk dibawa', body:
         p('Pilih satu saja yang paling cocok:') +
         ul('Penyebabnya salinan: tulis nama berkas-berkasnya di satu catatan bersama.',

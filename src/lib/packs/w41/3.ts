@@ -25,7 +25,8 @@ export const points: Point[] = [
           ['“Gambarnya sudah disetujui, berarti lengkap.”', '“Kalau perlu tampilan lain, pasti digambar.”'],
           ['“Kalau ada yang kurang, pasti ditanya.”', '“Tidak perlu ditanya, ini detail kecil.”'],
           ['Tidak tahu ada lingkaran abu-abu', 'Tidak merasa sedang mendesain']) +
-        p('Setiap orang mengira yang lain sedang berjaga. Karena itu pelajarannya lebih luas daripada soal nama panjang. Selama wilayahnya tidak punya pemilik, memperbaiki nama panjang hari ini tidak mencegah foto kosong bulan depan.') },
+        p('Setiap orang mengira yang lain sedang berjaga. Karena itu pelajarannya lebih luas daripada soal nama panjang. Selama wilayahnya tidak punya pemilik, memperbaiki nama panjang hari ini tidak mencegah foto kosong bulan depan.') +
+        p('Cara mengujinya mudah. Tanyakan kepada keduanya secara terpisah: “Apa yang tampil kalau kurirnya belum ada?” Kalau masing-masing menyebut nama rekannya, kamu sudah menemukan pagar yang tidak dijaga.') },
       { id: 'bagi', title: 'Membagi wilayahnya', body:
         p('Kamu tidak perlu menyerahkan semua keadaan kepada desainer. Itu akan membuatnya menggambar sepuluh layar untuk setiap satu layar, dan banyak di antaranya tidak perlu digambar. Yang dibutuhkan adalah pembagian yang disebut dengan jelas.') +
         ol(b('Daftar bersama.') + ' Siapa pun yang pertama melihat gambar menulis keadaan yang belum terjawab. Biasanya programmer, karena ia dekat dengan data.',
@@ -55,7 +56,8 @@ export const points: Point[] = [
           'Beberapa pekan setelahnya, seseorang menunjuk layar dan bertanya, “Ini siapa yang bikin begini?” Desainer menggeleng. Kamu butuh waktu untuk menyadari bahwa jawabannya kamu.') },
       { id: 'terjadi', title: 'Yang sebenarnya terjadi dalam dua puluh detik itu', body:
         p('Kamu baru saja mendesain. Tanpa judul, tanpa gambar, tanpa ada yang meninjau. Tidak ada yang keliru dengan itu, sebab seseorang memang harus memutuskan. Masalahnya, keputusan itu tidak meninggalkan tanda. Di mata desainer, wilayahnya masih kosong. Di matamu, sudah beres.',
-          'Bagi orang tua murid yang membuka daftar pengajar, lingkaran abu-abu punya arti sendiri. Ia bisa mengira pengajarnya sudah keluar, akunnya bermasalah, atau aplikasinya belum selesai memuat. Pilihan yang bagimu netral ternyata mengatakan sesuatu.') },
+          'Bagi orang tua murid yang membuka daftar pengajar, lingkaran abu-abu punya arti sendiri. Ia bisa mengira pengajarnya sudah keluar, akunnya bermasalah, atau aplikasinya belum selesai memuat. Pilihan yang bagimu netral ternyata mengatakan sesuatu.') +
+        p('Pilihan itu juga cepat menyebar. Rekan yang membangun halaman jadwal akan melihat lingkaran abu-abu di kodemu, mengira itu aturan resmi, dan memakainya lagi. Dalam beberapa bulan, tampilan yang kamu pasang sambil lalu sudah ada di lima layar.') },
       { id: 'sinyal', title: 'Sinyal yang bisa kamu dengar', body:
         ul('Kamu menulis cabang ' + c('else') + ' dan tidak menemukan gambarnya.',
           'Kamu mengetik teks yang akan dibaca orang, padahal tidak ada yang memberimu teks itu.',
@@ -67,12 +69,14 @@ export const points: Point[] = [
           row(ask('Apakah orang bisa salah paham?'), arr('ya'), ask('Sudah ada polanya di layar lain?'), arr('belum'), node('Tanya desainer', 'Pasang yang paling aman dulu', true)),
           row(node('Jawabannya tidak', 'Putuskan sendiri, catat satu baris'), node('Polanya sudah ada', 'Pakai pola itu, beri tahu'))) +
         p('Untuk foto pengajar, orang bisa salah paham. Kamu mencari di layar lain dan menemukan bahwa halaman murid memakai huruf depan nama. Polanya ada, jadi pakai itu dan beri tahu desainernya. Selesai dalam empat menit.',
-          'Untuk pengajar yang jadwalnya belum diisi, polanya belum ada. Pasang teks yang paling jujur, misalnya “Jadwal belum tersedia”, lalu kirim pertanyaannya. Teks yang jujur lebih aman daripada kolom kosong, walau nanti kalimatnya diperhalus.') },
+          'Untuk pengajar yang jadwalnya belum diisi, polanya belum ada. Pasang teks yang paling jujur, misalnya “Jadwal belum tersedia”, lalu kirim pertanyaannya. Teks yang jujur lebih aman daripada kolom kosong, walau nanti kalimatnya diperhalus.') +
+        p('Batas sepuluh menit sengaja dipasang supaya kamu tidak terjebak menyempurnakan keadaan yang jarang muncul. Kalau waktunya habis dan kamu masih ragu, itu sendiri sudah menjadi jawaban: pertanyaannya terlalu besar untuk diputuskan sendirian, jadi kirimkan.') },
       { id: 'kabar', title: 'Memberi tahu tanpa meminta izin untuk semuanya', body:
         p('Ada jarak yang lebar antara diam dan menunggu persetujuan. Di tengahnya ada kabar pendek:') +
         quote('“Ada tiga keadaan di daftar pengajar yang belum ada gambarnya. Foto kosong kupakai huruf depan seperti halaman murid. Nama lebih dari dua baris kupotong. Yang ketiga aku ragu: jadwal belum diisi sebaiknya tampil sebagai apa?”') +
         p('Dua keputusan dilaporkan, satu ditanyakan. Desainer bisa membaca sekilas dan hanya berhenti di tempat yang perlu. Kalau ia tidak setuju dengan yang pertama, kamu masih di layar yang sama dan perubahannya murah.',
-          'Tulis juga satu baris di dekat kodenya atau di tiketnya. Orang yang nanti bertanya “siapa yang bikin begini?” akan menemukan alasan, dan tidak perlu mencari orang.') },
+          'Tulis juga satu baris di dekat kodenya atau di tiketnya. Orang yang nanti bertanya “siapa yang bikin begini?” akan menemukan alasan, dan tidak perlu mencari orang.') +
+        p('Pilih waktu yang ringan bagi penerimanya. Satu pesan berisi tiga hal di sore hari lebih mudah dibaca daripada tiga pesan yang datang terpisah setiap setengah jam. Sertakan potret layarnya, karena “huruf depan nama” bisa terbayang berbeda di dua kepala: satu huruf atau dua, warnanya tetap atau berganti, besar atau kecil.') },
       { id: 'terlambat', title: 'Kalau lingkarannya sudah lama tayang', body:
         p('Mungkin kamu membaca ini sambil teringat satu tampilan yang kamu pasang tahun lalu. Tidak perlu diumumkan sebagai kesalahan. Potret layarnya, kirim ke desainer, dan katakan apa adanya: “Ini dulu kupasang karena belum ada gambarnya. Masih cocok, atau mau kita rapikan?”',
           'Kadang jawabannya mengejutkan: ia menyukainya dan ingin memakainya di tempat lain. Kadang ia mengernyit. Dalam kedua hasil itu, tampilan tersebut akhirnya punya pemilik, dan pengajar yang belum sempat mengunggah foto tidak lagi terlihat seperti akun yang ditinggalkan.') },
@@ -91,14 +95,15 @@ export const points: Point[] = [
         table(['Keadaan', 'Yang terjadi tanpa pilihan'],
           ['Gambar tidak ditemukan', 'Ikon gambar rusak atau teks pengganti seadanya'],
           ['Kata panjang tanpa spasi', 'Meluap keluar kotaknya'],
-          ['Nilai kosong', 'Label tanpa isi, atau tulisan “undefined”'],
+          ['Nilai kosong', 'Label tanpa isi, atau tulisan “null”'],
           ['Permintaan data gagal', 'Layar kosong, atau putaran yang tidak berhenti'],
           ['Angka desimal panjang', 'Seluruh ekornya ikut tampil']) +
         p('Pembuat bawaan itu tidak mengenal pengguna aplikasimu. Mereka memilih yang paling masuk akal untuk semua orang, sehingga jarang tepat untuk seseorang.') },
       { id: 'programmer', title: 'Programmer ikut mendesain', body:
         p('Kalau mendesain berarti menentukan apa yang dilihat dan dimengerti orang, kamu melakukannya setiap hari. Kamu memilih berapa lama pemberitahuan tampil. Kamu memilih apakah tanggal ditulis “3 hari lalu” atau “12 Oktober”. Kamu memilih apa yang terjadi saat tombol ditekan dua kali.',
           'Mengakui ini punya dua akibat. Yang pertama menyenangkan: kamu punya andil nyata pada pengalaman orang. Yang kedua menuntut: pilihanmu layak diberi alasan, sama seperti pilihan desainer.',
-          'Sebaliknya, kalau kamu berkata “aku cuma mengikuti gambar”, pilihan-pilihan itu tetap ada. Mereka hanya kehilangan orang yang mau mempertanggungjawabkannya.') },
+          'Sebaliknya, kalau kamu berkata “aku cuma mengikuti gambar”, pilihan-pilihan itu tetap ada. Mereka hanya kehilangan orang yang mau mempertanggungjawabkannya.') +
+        p('Ini juga tidak berarti kamu harus menguasai semua yang dikuasai desainer. Kamu cukup mengenali saat sedang memilih, lalu tahu kapan memanggil orang yang lebih terlatih. Tukang kayu yang baik pun tahu kapan perlu bertanya kepada arsitek.') },
       { id: 'rumah', title: 'Tukang listrik dan letak sakelar', body:
         p('Denah rumah biasanya menunjukkan letak lampu. Tinggi sakelar sering tidak disebut. Tukang listrik yang memasangnya akan memilih suatu tinggi, karena sakelar tidak bisa melayang menunggu keputusan.',
           'Tukang yang berpengalaman punya kebiasaan yang cocok untuk sebagian besar rumah. Tetapi kalau penghuninya memakai kursi roda, kebiasaan itu membuat lampu tidak terjangkau. Ia tidak perlu bertanya tentang setiap sekrup. Ia perlu tahu bahwa ketinggian sakelar adalah keputusan tentang hidup orang lain, lalu bertanya satu kali sebelum dinding dilubangi.') },
@@ -115,7 +120,8 @@ export const points: Point[] = [
           'Orang bisa salah paham tentang uang, kesehatan, janji temu, atau dirinya sendiri.',
           'Teksnya menyapa orang di saat yang tidak enak, misalnya ketika pembayaran ditolak.',
           'Kamu menemukan dua layar yang menjawab keadaan sama dengan cara berbeda.') +
-        p('Selebihnya, putuskan, lalu tuliskan. Catatan sepanjang satu baris sudah mengubah kebetulan menjadi keputusan yang bisa ditinjau.') },
+        p('Selebihnya, putuskan, lalu tuliskan. Catatan sepanjang satu baris sudah mengubah kebetulan menjadi keputusan yang bisa ditinjau.') +
+        p('Yang terakhir di daftar itu sering muncul tanpa ada yang berniat. Halaman saldo menulis “Belum tersedia”, halaman mutasi menampilkan strip, dan halaman kartu dibiarkan kosong. Masing-masing masuk akal ketika dibuat. Nasabah yang membuka ketiganya mengira ketiganya berarti hal berbeda. Membawa temuan semacam ini kepada desainer biasanya disambut baik, karena ia pun sulit melihatnya dari gambar yang terpisah-pisah.') },
       { id: 'batas', title: 'Saat bawaan justru pilihan terbaik', body:
         p('Bawaan tidak selalu buruk. Pemilih tanggal milik HP sudah dikenal penggunanya, bisa dibaca pembaca layar, dan mengikuti bahasa perangkat. Menggantinya dengan buatan sendiri kerap memperburuk keadaan. Begitu pula garis penanda fokus dari peramban, yang membantu orang bernavigasi dengan papan ketik.',
           'Bedanya, kamu memakai bawaan itu setelah melihatnya dan menganggapnya cocok. Itu juga pilihan sadar.',
@@ -136,7 +142,8 @@ export const points: Point[] = [
       { id: 'terasa', title: 'Kenapa mitosnya bertahan', body:
         p('Kata “disetujui” punya bobot. Di dalamnya ada nama atasan, tanggal, dan tenaga yang sudah keluar. Membuka kembali sesuatu yang disetujui terasa seperti tidak menghormati semua itu.',
           'Mitos ini juga nyaman bagi semua pihak. Desainer boleh beralih ke layar berikutnya. Programmer boleh mulai tanpa bertanya. Manajer boleh memberi tanda centang. Kalau nanti ada yang bolong, semua orang bisa menunjuk rapat yang sama.',
-          'Kenyamanan itulah yang perlu diwaspadai. Kalau semua orang merasa aman karena satu kata, tidak ada lagi yang memeriksa apa yang tercakup di dalamnya.') },
+          'Kenyamanan itulah yang perlu diwaspadai. Kalau semua orang merasa aman karena satu kata, tidak ada lagi yang memeriksa apa yang tercakup di dalamnya.') +
+        p('Ada alasan yang lebih halus lagi. Orang yang bertanya setelah persetujuan bisa dikira tidak menyimak rapatnya. Daripada terlihat tertinggal, banyak yang memilih diam dan mengira jawabannya sudah dibahas saat ia sedang mencatat hal lain.') },
       { id: 'struk', title: 'Biaya bagian yang tidak terlihat', body:
         receipt('Struk: satu keadaan yang terlewat di rapat', 'Contoh rincian untuk halaman kamar penuh yang baru disadari setelah rilis.', 'jauh di atas satu pertanyaan',
           ['Tamu mengira aplikasinya rusak', 'beberapa hari'],
@@ -158,7 +165,8 @@ export const points: Point[] = [
         p('Kalau rapatnya sudah lewat, sampaikan keadaan yang hilang sebagai tambahan. Jangan mengesankan bahwa keputusan lama batal.') +
         quote('“Rancangan kamarnya kupakai persis seperti yang disetujui. Ada tiga keadaan yang belum ada gambarnya: kamar penuh, tanpa foto, dan hasil saringan kosong. Yang paling sering kemungkinan kamar penuh. Boleh kita putuskan yang itu dulu hari ini?”') +
         p('Bagian awalnya memberi rasa aman. Bagian akhirnya memilih satu yang terpenting, sehingga orang tidak merasa disodori pekerjaan baru setumpuk.',
-          'Untuk rapat berikutnya, satu kebiasaan kecil bisa menghemat banyak percakapan: sebelum menutup, ada yang bertanya, “Keadaan apa yang belum kita lihat di gambar ini?” Cukup lima menit dan satu catatan.') },
+          'Untuk rapat berikutnya, satu kebiasaan kecil bisa menghemat banyak percakapan: sebelum menutup, ada yang bertanya, “Keadaan apa yang belum kita lihat di gambar ini?” Cukup lima menit dan satu catatan.') +
+        p('Orang yang bertanya tidak harus jabatannya paling tinggi. Justru lebih mudah kalau pertanyaan itu menjadi bagian tetap dari agenda, sehingga siapa pun yang membacakannya tidak sedang mengkritik siapa-siapa. Tulis jawabannya tepat di bawah gambar yang disetujui. Dengan begitu, orang yang membuka berkasnya sebulan kemudian melihat keputusan dan batasnya sekaligus, tanpa perlu mencari notulen.') },
       { id: 'benar', title: 'Kapan “disetujui” boleh kamu percayai', body:
         p('Ada tim yang sudah memasukkan keadaan kosong, gagal, dan sedang dimuat ke dalam rancangan sebelum rapat. Di sana, kata disetujui memang mencakup banyak hal, dan memeriksanya ulang dari nol hanya membuang tenaga. Lihat saja isi berkasnya. Kalau keadaannya sudah tergambar atau tertulis, percayai.',
           'Ada juga perubahan yang memang tidak punya keadaan lain, seperti mengganti gambar latar atau teks sambutan. Persetujuan satu gambar sudah cukup.',
@@ -192,14 +200,16 @@ export const points: Point[] = [
           'Grafik satu bulan: satu batang sendirian terlihat aneh. ' + b('Lingkari.'),
           'Status menunggu bank: tombol Bayar harus mati atau hilang? ' + b('Lingkari, ini paling penting.'),
           'Gagal dimuat: sudah ada pola umum dengan tombol Coba lagi. Coret.') +
-        p('Dari belasan catatan tersisa tiga lingkaran. Yang ketiga berhubungan dengan uang. Kalau tombolnya tetap menyala, orang bisa membayar dua kali untuk tagihan yang sama.') },
+        p('Dari belasan catatan tersisa tiga lingkaran. Yang ketiga berhubungan dengan uang. Kalau tombolnya tetap menyala, orang bisa membayar dua kali untuk tagihan yang sama.') +
+        p('Kalau kamu ragu apakah sebuah catatan perlu dilingkari, bayangkan dua jawaban yang berbeda. Apakah orang akan melihat atau melakukan hal yang berbeda? Kalau ya, lingkari. Kalau hasilnya hampir sama saja, pilih satu dan lanjutkan.') },
       { id: 'bawa', title: 'Menit 13 sampai 15: siapkan untuk dibawa', body:
         p('Urutkan lingkaran dari yang akibatnya paling berat, lalu tulis usulan singkat di sampingnya. Usulan membuat percakapan lebih cepat, walau akhirnya ditolak.') +
         quote('“Tiga hal di halaman tagihan yang belum ada gambarnya:',
           '1. Pembayaran sedang diperiksa bank. Usulku tombol Bayar diganti teks status, supaya orang tidak membayar dua kali.',
           '2. Tagihan belum terbit. Usulku ‘Tagihan Oktober terbit tanggal 5’, tanpa angka Rp0.',
           '3. Pelanggan baru, grafiknya hanya satu bulan. Aku belum punya usul.”') +
-        p('Bawa kertasnya juga. Coretan di atas gambar lebih cepat dipahami daripada daftar yang terpisah, karena desainer langsung melihat letaknya.') },
+        p('Bawa kertasnya juga. Coretan di atas gambar lebih cepat dipahami daripada daftar yang terpisah, karena desainer langsung melihat letaknya.') +
+        p('Untuk nomor tiga, mengaku belum punya usul tidak apa-apa. Itu tanda bahwa di sanalah keahlian desainer paling dibutuhkan. Mungkin ia akan mengganti grafiknya dengan satu kalimat, “Grafik muncul setelah dua bulan pemakaian”, sesuatu yang sulit terpikir ketika kamu sibuk membayangkan cara menggambar satu batang. Tulis jawaban ketiganya di kertas yang sama selagi kalian masih duduk.') },
       { id: 'periksa', title: 'Lembar kerja yang bisa dipakai ulang', body:
         checks('Sebelum menulis baris kode pertama',
           'Semua bagian yang berasal dari data sudah dikotakkan, termasuk warna dan ikon.',
@@ -225,7 +235,8 @@ export const points: Point[] = [
         ul('Sebuah teks yang tidak pernah diberikan siapa pun kepadamu, seperti “Terjadi kesalahan” atau “Belum ada data”.',
           'Sebuah angka yang kamu pilih: batas huruf, jumlah baris per halaman, lama pemberitahuan tampil.',
           'Sebuah gambar pengganti, warna, atau ikon untuk keadaan yang tidak ada di rancangan.') +
-        p('Tulis ketiganya. Di sebelahnya, tulis alasanmu waktu itu sejujur mungkin. “Karena contoh di dokumentasi begitu” adalah alasan yang sah untuk ditulis. “Lupa” juga.') },
+        p('Tulis ketiganya. Di sebelahnya, tulis alasanmu waktu itu sejujur mungkin. “Karena contoh di dokumentasi begitu” adalah alasan yang sah untuk ditulis. “Lupa” juga.') +
+        p('Kalau sulit menemukan, pancing dengan mengganggu layarnya. Matikan jaringan, kosongkan datanya, atau masukkan teks yang terlalu panjang. Semua yang muncul saat itu jarang berasal dari gambar rancangan.') },
       { id: 'sadar', title: 'Apakah ada yang menyadarinya?', body:
         p('Untuk setiap temuan, ingat reaksi orang. Jawabanmu biasanya jatuh ke salah satu dari ini:') +
         table(['Yang terjadi', 'Yang bisa kamu baca'],
@@ -238,7 +249,8 @@ export const points: Point[] = [
         quad('Menimbang keputusan yang kamu ambil sendiri', 'Yang disorot paling layak dibicarakan ulang dengan orang lain.',
           ['Mudah diubah', 'Sulit diubah'], ['Memengaruhi pemahaman', 'Hanya soal rupa'],
           [['Perbaiki segera', '“Terjadi kesalahan” tanpa penjelasan'], ['Bicarakan', 'Batas huruf yang memotong data tersimpan'], ['Biarkan', 'Warna ikon kosong'], ['Catat', 'Bentuk pengganti di puluhan layar']], 1) +
-        p('Perhatikan contoh di kotak yang disorot. Memotong teks saat ditampilkan bisa dibatalkan kapan saja. Memotongnya sebelum disimpan membuat bagian yang hilang tidak bisa dikembalikan. Dua keputusan itu tampak serupa di layar dan sangat berbeda akibatnya.') },
+        p('Perhatikan contoh di kotak yang disorot. Memotong teks saat ditampilkan bisa dibatalkan kapan saja. Memotongnya sebelum disimpan membuat bagian yang hilang tidak bisa dikembalikan. Dua keputusan itu tampak serupa di layar dan sangat berbeda akibatnya.') +
+        p('Kalau kamu ragu menaruhnya di mana, tanyakan apa yang harus dilakukan orang lain seandainya kamu berubah pikiran. Mengganti satu kalimat hanya merepotkanmu. Mengubah batas yang sudah dipakai laporan bulanan merepotkan banyak meja.') },
       { id: 'ulang', title: 'Kalau diputuskan lagi hari ini', body:
         p('Ambil satu keputusan dari kotak atas. Bayangkan orang yang melihatnya: seorang ibu yang mendaftarkan anaknya imunisasi dan membaca “Terjadi kesalahan”. Apa yang akan ia lakukan setelah itu?',
           'Sekarang tulis versi yang akan kamu pilih hari ini. Mungkin “Pendaftaran belum tersimpan. Periksa sambungan internet, lalu tekan Daftar lagi.” Bandingkan dengan versi lamanya. Selisih di antara keduanya menunjukkan pengetahuan yang kamu kumpulkan sejak itu, dan tidak perlu membuatmu malu pada versi pertama.') +
@@ -246,7 +258,8 @@ export const points: Point[] = [
           { at: 'Hari 1', title: '“Error”', text: 'Dipasang supaya programnya tidak diam.' },
           { at: 'Bulan 3', title: '“Terjadi kesalahan”', text: 'Diperhalus karena terdengar kasar.' },
           { at: 'Tahun 1', title: 'Ada yang mendaftar tiga kali', text: 'Orang tidak tahu apakah yang pertama masuk.', mood: 'down' },
-          { at: 'Sekarang', title: 'Teks yang memberi tahu keadaannya', text: 'Menyebut apa yang tersimpan dan langkah berikutnya.', mood: 'up' }) },
+          { at: 'Sekarang', title: 'Teks yang memberi tahu keadaannya', text: 'Menyebut apa yang tersimpan dan langkah berikutnya.', mood: 'up' }) +
+        p('Kalau versi lama dan versi barumu ternyata sama, itu juga temuan yang baik. Pilihanmu waktu itu bertahan, dan sekarang kamu tahu alasannya. Tuliskan alasan itu supaya orang berikutnya tidak menggantinya hanya karena mengira tidak ada yang memikirkannya.') },
       { id: 'arti', title: 'Membaca pola jawabanmu', body:
         ul('Kalau semua keputusanmu berupa teks, mungkin tim belum punya orang yang biasa menulis kalimat untuk layar. Usulkan satu tempat bersama untuk menyimpannya.',
           'Kalau semuanya tentang keadaan kosong, kemungkinan rancangan yang kamu terima selalu berisi data penuh. Itu bahan percakapan dengan desainer.',

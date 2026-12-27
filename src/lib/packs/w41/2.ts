@@ -1,4 +1,4 @@
-import { p, ul, ol, b, c, quote, table, vs, checks, story, chat, anatomy, quad, cycle, range } from '../../blog-html';
+import { p, ul, ol, b, c, quote, table, vs, checks, story, chat, anatomy, quad, cycle } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -29,7 +29,8 @@ export const points: Point[] = [
       { id: 'pernah', title: 'Pertanyaan yang pernah lewat', body:
         p('Sebelum menambah pesan ketiga, buka kembali ingatanmu tentang hari pertama mengerjakan layar itu. Ada kemungkinan besar kamu sempat berpikir, “Kalau tulisannya panjang bagaimana, ya?” Lalu kamu melanjutkan mengukur jarak.',
           'Menemukan ingatan ini tidak enak, dan sangat berguna. Ia mengubah posisimu dari orang yang dirugikan menjadi orang yang ikut memegang sebagian sebabnya. Dari posisi itu, pesan berikutnya bisa ditulis dengan nada yang berbeda.',
-          'Hal yang sama berlaku untuk desainer. Mungkin ia pernah bertanya-tanya apakah contoh datanya mewakili, lalu sungkan meminta lebih. Dua orang menyimpan keraguan yang sama dan masing-masing mengira hanya dirinya yang kurang paham.') },
+          'Hal yang sama berlaku untuk desainer. Mungkin ia pernah bertanya-tanya apakah contoh datanya mewakili, lalu sungkan meminta lebih. Dua orang menyimpan keraguan yang sama dan masing-masing mengira hanya dirinya yang kurang paham.') +
+        p('Tidak perlu mencari siapa yang lebih dulu ragu. Yang berguna adalah mengetahui apa yang membuat keraguan itu tertahan. Mungkin tidak ada waktu khusus untuk bertanya, mungkin pertanyaan terakhir dijawab dengan nada kesal. Sebab seperti itu bisa diperbaiki.') },
       { id: 'buka', title: 'Membuka lagi percakapan yang berhenti', body:
         p('Kamu tidak harus menunggu suasananya reda sendiri. Datangi desainernya langsung, atau kirim pesan pribadi, dengan tiga unsur:') +
         ol(b('Akui bagianmu') + ' dalam satu kalimat, tanpa drama. Permintaan maaf yang panjang membuat lawan bicara harus menenangkanmu.',
@@ -39,7 +40,8 @@ export const points: Point[] = [
         p('Kalau penilaianmu tadi dibaca banyak orang, kabar penyelesaiannya juga perlu sampai ke mereka. Cukup satu baris di grup: “Soal kolom mata pelajaran sudah kami sepakati, teksnya turun baris, selesai besok.”') },
       { id: 'jujur', title: 'Tetap boleh tidak setuju', body:
         p('Semua ini tidak meminta kamu menyimpan keberatan. Ada rancangan yang memang mustahil dibangun dalam waktu yang tersedia, dan itu harus dikatakan dengan terang. Bedanya terletak pada isi kalimatnya. “Bagian peta langsung ini butuh data lokasi yang belum kita punya” bisa ditindaklanjuti. “Tidak realistis” hanya bisa dibantah.',
-          'Ada juga rekan yang menjawab ketus walau pesanmu sudah rapi. Kamu tidak mengendalikan bagian itu. Yang bisa kamu pastikan adalah, setelah pesanmu dibaca, selalu tersedia satu hal jelas untuk dikerjakan berdua.') },
+          'Ada juga rekan yang menjawab ketus walau pesanmu sudah rapi. Kamu tidak mengendalikan bagian itu. Yang bisa kamu pastikan adalah, setelah pesanmu dibaca, selalu tersedia satu hal jelas untuk dikerjakan berdua.') +
+        p('Kalau keberatannya besar, sampaikan lebih awal dan sertakan yang masih mungkin dibuat. “Untuk rilis ini kita bisa menampilkan posisi terakhir, peta langsungnya menyusul” memberi desainer bahan untuk menggambar ulang.') },
     ],
   },
   {
@@ -52,7 +54,8 @@ export const points: Point[] = [
       { id: 'arti', title: 'Membaca sepinya', body:
         p('Grup yang sepi setelah sebuah kritik jarang berarti semua orang setuju. Lebih sering, setiap pembaca sedang memutuskan hal yang sama: ini urusan mereka berdua, sebaiknya aku diam dulu.',
           'Desainer yang kamu sebut hasil kerjanya punya pilihan yang lebih sulit. Menjawab dengan rinci akan terlihat seperti berdebat. Menjawab singkat akan terlihat seperti kalah. Tidak menjawab memberinya waktu. Jadi sepinya itu berisi, dan isinya kebanyakan rasa canggung.',
-          'Kamu sendiri mungkin sedang merasa cemas sekaligus benar. Kombinasi itulah yang berbahaya, karena ia mendorongmu menulis pesan kedua yang lebih panjang daripada yang pertama.') },
+          'Kamu sendiri mungkin sedang merasa cemas sekaligus benar. Kombinasi itulah yang berbahaya, karena ia mendorongmu menulis pesan kedua yang lebih panjang daripada yang pertama.') +
+        p('Orang lain di grup juga sedang belajar sesuatu dari kejadian ini: apakah menyampaikan masalah di sini aman, dan apa yang terjadi kepada orang yang hasil kerjanya kurang. Cara kalian menyelesaikannya akan mereka ingat lebih lama daripada masalah tampilannya.') },
       { id: 'tanda', title: 'Tanda kamu sedang menyusun pembelaan', body:
         p('Perhatikan apa yang sedang kamu buka di layar. Kalau kamu mencari tanggal persetujuan, menggulir percakapan lama, atau memotret kode untuk membuktikan ukurannya sama, kamu sedang mengumpulkan bukti untuk sidang yang belum ada.') +
         ul('Kamu menulis “kan dari awal…” dan merasa perlu mencari pesan pendukungnya.',
@@ -75,11 +78,13 @@ export const points: Point[] = [
           { who: 'Programmer', text: '[potret alamat tiga baris menutup tombol Bayar]', me: true },
           { who: 'Desainer', text: 'Oh, sampai menutup tombol. Alamatnya bisa sepanjang itu?' },
           { who: 'Programmer', text: 'Bisa, terutama yang pakai patokan. Enaknya tombolnya ikut turun atau alamatnya diringkas?', me: true }) +
-        p('Baris ketiga adalah titik baliknya. Desainer berhenti membahas dirinya dan mulai membahas layarnya. Kamu akan mengenalinya dari pertanyaan yang ia ajukan.') },
+        p('Baris ketiga adalah titik baliknya. Desainer berhenti membahas dirinya dan mulai membahas layarnya. Kamu akan mengenalinya dari pertanyaan yang ia ajukan.') +
+        p('Kalau ia tidak langsung membalas, beri waktu. Orang yang baru dikritik di depan umum mungkin butuh jeda sebelum bisa melihat gambar dengan tenang. Jangan mengirim tiga pesan susulan. Lanjutkan pekerjaan lain, lalu tanyakan sekali lagi setelah beberapa jam, tetap tentang layarnya.') },
       { id: 'terima', title: 'Kalau kamu yang menerima keluhannya', body:
         p('Suatu hari posisinya bisa terbalik. Seseorang menulis di grup bahwa kodemu “tidak masuk akal”. Dorongan untuk membela diri akan sama besarnya. Balasan yang paling menolong biasanya meminta contoh:') +
         quote('“Boleh kirim layar yang bermasalah? Aku mau lihat datanya.”') +
-        p('Pertanyaan itu mengubah cap menjadi kejadian. Ia juga memberi jalan keluar yang terhormat bagi si pengirim, yang mungkin sudah menyesal sejak menekan tombol kirim.') },
+        p('Pertanyaan itu mengubah cap menjadi kejadian. Ia juga memberi jalan keluar yang terhormat bagi si pengirim, yang mungkin sudah menyesal sejak menekan tombol kirim.') +
+        p('Setelah contohnya datang, sebut dulu bagian yang memang benar. “Betul, tombolnya tertutup” hanya satu kalimat, dan langsung menurunkan suhu percakapan. Penjelasan tentang kenapa itu terjadi bisa menyusul, kalau masih ada yang membutuhkannya. Sering kali tidak ada.') },
       { id: 'kapan', title: 'Kapan grup memang tempatnya', body:
         p('Tidak semua hal harus pindah ke percakapan pribadi. Kalau layar pembayaran rusak dan pesanan sedang gagal, umumkan di grup secepatnya. Orang lain perlu tahu supaya bisa bertindak. Sampaikan gejalanya dan akibatnya, simpan sebab dan orangnya untuk nanti.',
           'Keputusan yang mengenai banyak bagian juga sebaiknya terbuka, supaya alasannya bisa dibaca kemudian. Pembahasan mentahnya boleh berdua, sedangkan hasilnya kembali ke grup.',
@@ -110,7 +115,8 @@ export const points: Point[] = [
           '“Nanti dikira rewel.” Kamu membayangkan reaksi terhadap sepuluh pertanyaan, padahal baru punya satu.',
           '“Aku belum yakin.” Justru karena belum yakin, bentuknya cocok sebagai pertanyaan.',
           '“Tanggung, selesaikan dulu bagian ini.” Lalu bagian ini selesai, dan keraguannya sudah hilang.') +
-        p('Alasan keempat paling sering menang, karena tidak pernah terasa sebagai keputusan. Ingatanmu memang tidak dirancang untuk menyimpan pikiran sepintas sambil mengerjakan hal lain.') },
+        p('Alasan keempat paling sering menang, karena tidak pernah terasa sebagai keputusan. Ingatanmu memang tidak dirancang untuk menyimpan pikiran sepintas sambil mengerjakan hal lain.') +
+        p('Perhatikan bahwa tidak satu pun alasan itu berkaitan dengan isi pertanyaannya. Semuanya tentang perasaanmu saat mengajukannya. Karena itu, cara paling ampuh untuk mengatasinya adalah mengecilkan rasa berat saat menyampaikan. Pesan dua baris yang dikirim pada jam yang sama setiap sore tidak terasa seperti peristiwa besar, baik bagimu maupun bagi penerimanya.') },
       { id: 'cara', title: 'Tangkap dulu, sampaikan sebelum pulang', body:
         p('Kamu tidak perlu menghentikan pekerjaan setiap kali ragu. Pisahkan menangkap dari menyampaikan.') +
         cycle('Perjalanan satu keraguan', 'Menangkapnya butuh beberapa detik. Menyampaikannya bisa dikumpulkan sekali sehari.', 'Hari ini',
@@ -119,7 +125,8 @@ export const points: Point[] = [
           ['Saring.', 'Sore hari, buang yang ternyata sudah terjawab.'],
           ['Kirim.', 'Satu pesan pendek dengan contoh datanya.']) +
         p('Saringan sore hari penting. Dari lima catatan, biasanya beberapa sudah terjawab setelah kamu melihat layar lain, dan sisanya cukup sedikit untuk dibaca desainer sambil minum kopi.',
-          'Kalimatnya boleh ringan: “Tadi terlintas, kalau nama menunya sepanjang ini, sebaiknya turun baris atau dipotong? Kalau belum sempat, kupasang turun baris dulu.” Tambahan terakhir membuat pekerjaanmu tidak berhenti menunggu.') },
+          'Kalimatnya boleh ringan: “Tadi terlintas, kalau nama menunya sepanjang ini, sebaiknya turun baris atau dipotong? Kalau belum sempat, kupasang turun baris dulu.” Tambahan terakhir membuat pekerjaanmu tidak berhenti menunggu.') +
+        p('Kalau kamu bekerja berjauhan, sepakati satu tempat tetap untuk catatan sore ini, misalnya satu utas untuk setiap layar. Desainer tahu di mana mencarinya, dan jawabannya tidak tercecer di antara obrolan makan siang. Setelah beberapa pekan, utas itu juga memperlihatkan pola: jenis data apa yang paling sering membuatmu ragu, dan keadaan mana yang sebaiknya digambar sejak awal.') },
       { id: 'dapur', title: 'Tukang masak dan garam pertama', body:
         p('Di dapur katering, tukang masak yang mencium bau agak aneh pada santan tidak menunggu sampai seratus kotak terisi. Ia bilang saat itu juga: “Ini masih segar, kan? Coba cium.” Mungkin ternyata tidak apa-apa. Biaya bertanya hanya beberapa detik.',
           'Kalau ia diam dan ternyata santannya memang basi, kalimat yang sama setelah kotak dibagikan berubah maknanya: “Sebenarnya tadi aku sudah curiga.” Orang di sekitarnya akan mendengar pengakuan, dan bertanya kenapa ia diam. Pengetahuannya sama, tetapi kesempatan untuk memakainya sudah lewat.') },
@@ -152,7 +159,8 @@ export const points: Point[] = [
         p('Telusuri perjalanan data contoh. Seseorang meminta satu contoh nasabah untuk keperluan rancangan. Orang yang dimintai memilih yang lengkap, karena yang setengah kosong terasa tidak pantas dikirim. Namanya diganti agar sopan, alamatnya diringkas agar muat di pesan.',
           'Setiap langkah punya niat baik, dan setiap langkah membuang sedikit kerumitan. Yang tiba di meja desainer adalah versi terbaik dari kenyataan, tanpa keterangan bahwa itu versi terbaik.') +
         quote('“Ini contohnya ya. Yang ini paling lengkap, jadi enak buat digambar.”') +
-        p('Kalimat itu terdengar membantu. Bagi rancangan, separuh keduanya adalah peringatan.') },
+        p('Kalimat itu terdengar membantu. Bagi rancangan, separuh keduanya adalah peringatan.') +
+        p('Kamu bisa memutus rantai ini di titik mana pun. Saat ada yang meminta contoh, kirim tiga: yang lengkap, yang setengah kosong, dan yang paling panjang. Beri keterangan pendek mana yang paling sering ditemui. Tambahan kerjanya beberapa menit, dan orang di ujung rantai akhirnya tahu bahwa kenyataan punya lebih dari satu rupa.') },
       { id: 'biaya', title: 'Yang dibayar kalau mitos ini dibiarkan', body:
         ul('Rancangan terus digambar untuk data terbaik, dan kerusakan yang sama muncul di setiap layar baru.',
           'Programmer mulai menganggap desainer ceroboh, lalu berhenti memberi masukan.',
@@ -160,14 +168,15 @@ export const points: Point[] = [
           'Nasabah mendapat layar yang diperbaiki sepotong demi sepotong, setelah mereka sendiri mengalaminya.') +
         p('Yang paling mahal adalah dua baris tengah. Layar bisa dibetulkan dalam beberapa hari. Anggapan tentang rekan kerja bertahan jauh lebih lama.') },
       { id: 'ganti', title: 'Keyakinan pengganti: yang melihat, memperlihatkan', body:
-        p('Anggap saja begini: ' + b('orang yang paling dekat dengan data bertugas membawanya ke meja yang jauh dari data.') + ' Ini soal posisi, dan sama sekali bukan soal siapa yang lebih rajin.',
+        p('Anggap saja begini: ' + b('orang yang paling dekat dengan data bertugas membawanya ke meja yang jauh dari data.') + ' Pembagian ini mengikuti posisi, dan kerajinan tidak ada hubungannya.',
           'Bentuk praktisnya sederhana. Siapkan ringkasan bentuk data untuk satu layar, tanpa membawa data nasabah siapa pun:') +
         checks('Kartu bentuk data untuk satu layar',
           'Teks terpendek dan terpanjang yang pernah ada, dalam jumlah huruf.',
           'Kolom yang sering kosong, dengan perkiraan seberapa sering.',
           'Dua atau tiga bentuk ganjil, ditulis ulang dengan isi karangan.',
           'Kolom yang isinya dipercaya, dan yang isinya sering asal.') +
-        p('Empat baris itu bisa kamu tulis dalam seperempat jam. Kirim sebelum rancangan dimulai dan sebutkan bahwa kamu senang ditanya lagi. Banyak desainer akan mulai memintanya sendiri setelah menerima satu.') },
+        p('Empat baris itu bisa kamu tulis dalam seperempat jam. Kirim sebelum rancangan dimulai dan sebutkan bahwa kamu senang ditanya lagi. Banyak desainer akan mulai memintanya sendiri setelah menerima satu.') +
+        p('Satu kartu cukup untuk satu layar. Jangan menyerahkan salinan seluruh struktur basis data dengan harapan desainer menemukan sendiri yang penting. Nama kolom dan tipe data menjawab pertanyaan programmer. Desainer membutuhkan terjemahannya: seberapa banyak, seberapa sering kosong, dan mana yang benar-benar dibaca nasabah.') },
       { id: 'benar', title: 'Kapan desainernya memang sudah tahu', body:
         p('Di beberapa tim, desainer punya akses ke data tiruan yang lengkap, rutin duduk bersama petugas lapangan, atau sudah bertahun-tahun menangani produk yang sama. Ia mungkin tahu bentuk datanya lebih baik daripada kamu yang baru bergabung. Mengiriminya kuliah tentang nama panjang akan terasa merendahkan.',
           'Ada cara mudah mengetahuinya: tanyakan. “Untuk layar ini, perlu kukirimi contoh data yang aneh-aneh, atau kamu sudah punya?” Kalau sudah punya, kamu malah bisa meminjam daftarnya. Kalau belum, kamu baru saja menawarkan sesuatu yang selama ini tidak ia tahu bisa diminta.') },
@@ -196,10 +205,12 @@ export const points: Point[] = [
           b('Hitung sebarannya.') + ' Lihat daftar film yang ada, atau hitung lewat basis data. Untuk judul, misalnya: ' + c('WHERE CHAR_LENGTH(judul) > 30') + '.',
           b('Coba dua pilihan.') + ' Cukup kasar, supaya kamu tahu keduanya bisa dibangun.',
           b('Tulis dan kirim') + ' langsung ke desainernya.') +
-        p('Langkah kelima mencegah hal yang memalukan: menawarkan pilihan yang ternyata tidak bisa kamu kerjakan. Kalau satu pilihan jauh lebih mahal, sebutkan. “Yang kedua butuh tambahan sehari” adalah informasi yang layak ia ketahui sebelum memilih.') },
+        p('Langkah kelima mencegah hal yang memalukan: menawarkan pilihan yang ternyata tidak bisa kamu kerjakan. Kalau satu pilihan jauh lebih mahal, sebutkan. “Yang kedua butuh tambahan sehari” adalah informasi yang layak ia ketahui sebelum memilih.') +
+        p('Kalau kamu tidak sempat menghitung sebarannya, tulis dengan jujur: “Belum kuhitung, tapi di halaman pertama sudah ada dua.” Perkiraan yang diakui sebagai perkiraan jauh lebih berguna daripada kata “sering” atau “banyak”, karena desainer tahu seberapa kuat ia boleh bersandar kepadanya.') },
       { id: 'jadi', title: 'Pesan jadinya', body:
         quote('“Halo, soal jadwal film. Judul lebih dari 30 huruf mendorong jam tayang keluar layar, potretnya kulampirkan (yang baik di kiri, yang rusak di kanan). Pekan ini kena 5 dari 14 film. Menurutmu lebih baik judulnya turun jadi dua baris, atau jam tayang selalu ditaruh di bawah judul? Dua-duanya bisa, yang kedua tambah kira-kira setengah hari. Aku lanjut halaman kursi dulu, jadi belum mendesak sampai besok siang.”') +
-        p('Kalimat terakhir sering menolong. Desainer tahu ia tidak sedang ditunggu, dan juga tahu kapan jawabannya mulai menahan pekerjaanmu.') },
+        p('Kalimat terakhir sering menolong. Desainer tahu ia tidak sedang ditunggu, dan juga tahu kapan jawabannya mulai menahan pekerjaanmu.') +
+        p('Bandingkan dengan keluhan mentah di awal. Masalahnya sama, kekesalannya sudah tidak ikut terkirim. Desainer bisa membalas “yang kedua saja, jamnya memang lebih penting” sambil berdiri mengantre kopi. Jawaban sependek itu mungkin karena semua pekerjaan memahami sudah kamu selesaikan lebih dulu di pihakmu. Setelah dijawab, salin keputusannya ke tiket, supaya alasan jam tayang ada di bawah tidak hilang bersama percakapannya.') },
       { id: 'templat', title: 'Templat dan pemeriksaan sebelum kirim', body:
         quote('“[Bagian layar] [yang terjadi] kalau [bentuk data]. Potretnya kulampirkan. Kena [seberapa banyak]. Enaknya [pilihan A] atau [pilihan B]? Aku butuh jawabannya sebelum [waktu].”') +
         checks('Sebelum menekan kirim',
@@ -243,14 +254,16 @@ export const points: Point[] = [
         quad('Setelah kamu berhenti menjawab', 'Kotak yang disorot paling layak dibuka lagi: masalahnya masih ada dan tidak ada yang tahu.',
           ['Kamu sampaikan ke orang lain', 'Kamu simpan sendiri'], ['Masalahnya masih ada', 'Masalahnya sudah lewat'],
           [['Berputar', 'Dibahas di belakang, belum selesai'], ['Terkubur', 'Hanya kamu yang tahu'], ['Pelajaran', 'Bisa diceritakan dengan tenang'], ['Lepaskan', 'Tidak perlu diungkit']], 1) +
-        p('Kalau jawabanmu ada di kotak kanan atas, kamu masih memegang informasi yang berguna bagi tim. Diammu waktu itu bisa dimengerti. Kabar baiknya, masalah yang sama bisa disampaikan ulang di hari yang lebih tenang.') },
+        p('Kalau jawabanmu ada di kotak kanan atas, kamu masih memegang informasi yang berguna bagi tim. Diammu waktu itu bisa dimengerti. Kabar baiknya, masalah yang sama bisa disampaikan ulang di hari yang lebih tenang.') +
+        p('Perhatikan juga berapa lama diam itu berlangsung. Diam selama satu sore biasanya hanya butuh jeda. Diam yang sudah berbulan-bulan sering berubah menjadi kebiasaan: kamu tidak lagi memberi masukan kepada orang itu, walau topiknya sama sekali berbeda.') },
       { id: 'versi', title: 'Pertanyaan keempat: bagaimana versi keduanya?', body:
         p('Sekarang tulis ulang. Pertahankan masalah yang ingin disampaikan, ganti bentuknya. Contoh dari percakapan tentang formulir pendaftaran posyandu:') +
         vs('Dua versi dari hari yang sama', 'Versi pertama', 'Versi kedua',
           ['“Kan sudah disetujui.”', '“Gambarnya sudah disetujui, tapi kolom ini belum terpikir. Kita tambah sekarang atau setelah uji coba?”'],
           ['“Itu bukan bagianku.”', '“Aku tidak memegang bagian itu. Coba ke tim data, sekalian kukirim potretnya.”'],
           ['“Tidak realistis.”', '“Nama ibu lima kata tidak muat di sini. Enaknya bagaimana?”']) +
-        p('Versi keduanya selalu lebih panjang, dan itu wajar. Kalimat penutup pendek karena ia membuang semua hal yang dibutuhkan orang untuk membalas.') },
+        p('Versi keduanya selalu lebih panjang, dan itu wajar. Kalimat penutup pendek karena ia membuang semua hal yang dibutuhkan orang untuk membalas.') +
+        p('Baca versi keduamu dengan suara keras. Kalau terdengar seperti surat resmi, sederhanakan sampai mirip caramu berbicara sehari-hari. Rekanmu akan langsung merasakan kalimat yang dihafal. Yang ingin dijaga hanya satu unsur: di ujung kalimat, masih ada sesuatu yang bisa ia jawab, pilih, atau kerjakan.') },
       { id: 'ukur', title: 'Yang terungkap dari jawabanmu', body:
         ul('Kalau kamu mudah mengingat kalimat orang lain dan sulit mengingat kalimatmu sendiri, tanyakan kepada satu rekan yang kamu percaya. Siapkan diri untuk mendengarnya tanpa menjelaskan.',
           'Kalau kalimat yang sama muncul di beberapa orang, mungkin itu kebiasaan tim. Cara mengubahnya adalah menyepakati penggantinya bersama.',

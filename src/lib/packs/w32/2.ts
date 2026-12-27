@@ -34,6 +34,10 @@ export const points: Point[] = [
         p('Membantah “kami tidak lambat” akan sia-sia, karena perasaan itu benar. Mengiyakan sambil berjanji bekerja lebih keras juga berbahaya, sebab kamu mengakui penyebab yang belum diperiksa. Ada jalan tengah:') +
         quote('“Aku juga merasakannya. Aku belum tahu sebabnya, dan aku tidak mau menebak. Beri aku waktu sampai Jumat depan. Aku ambil beberapa tiket kecil dan kulihat waktunya habis di mana.”') +
         p('Kalimat itu mengakui masalahnya, menahan tuduhan, dan menjanjikan sesuatu yang bisa ditepati. Orang yang bertanya pun biasanya lega, karena akhirnya ada yang mau melihat.') },
+      { id: 'jumat', title: 'Yang kamu lakukan sampai Jumat', body:
+        p('Janji untuk melihat harus diisi dengan pekerjaan yang ringan, sebab tiketmu yang lain tetap berjalan. Pilih tiga tiket kecil yang baru selesai. Untuk masing-masing, tulis perkiraan awal, lama sebenarnya, dan berkas apa saja yang berubah. Lalu tanyakan satu hal kepada pengerjanya: di mana kamu paling lama berhenti?',
+          'Tiga tiket tidak membuktikan apa pun, dan kamu tidak perlu berpura-pura sebaliknya. Yang kamu cari adalah arah. Kalau ketiganya macet karena menunggu persetujuan, pembicaraan Jumat depan akan membahas persetujuan. Kalau ketiganya menyebut berkas yang sama, kamu punya alasan untuk mengumpulkan contoh lebih banyak.',
+          'Bawa hasilnya apa adanya, termasuk kalau ternyata tidak ada pola. “Aku sudah melihat tiga tiket dan sebabnya berbeda-beda” tetap lebih berguna daripada kembali menebak bersama-sama.') },
       { id: 'adil', title: 'Kalau ternyata memang orangnya', body:
         p('Kemungkinan itu tetap ada. Seseorang bisa sedang sakit, kelelahan, salah ditempatkan, atau belum mendapat bimbingan. Memeriksa jalannya lebih dulu tidak menghapus kemungkinan ini. Ia membuat pembicaraan berikutnya lebih adil, karena kamu tidak menegur seseorang atas kemacetan yang dialami semua orang.',
           'Petunjuk kasarnya: kalau satu orang lambat di semua tempat sementara yang lain lancar, bicaralah dengan orang itu secara pribadi. Kalau semua orang lambat di tempat yang sama, periksa tempatnya.') },
@@ -75,6 +79,10 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Dari tiga tiket yang kulihat, dua macet di bagian yang sama. Senin aku mau telusuri bagian itu.', me: true },
           { who: 'Rekan', text: 'Bagian perhitungan jadwal ya? Pasti itu.' }) +
         p('Balasan semacam itu sering datang. Orang yang bekerja di sana setiap hari biasanya sudah tahu tempatnya. Mereka hanya belum pernah ditanya dengan cara yang tidak menuduh.') },
+      { id: 'senin', title: 'Senin pagi, dengan tenaga yang kembali', body:
+        p('Menghentikan lembur saja akan terasa seperti menyerah kalau tidak ada penggantinya. Siapkan satu langkah kecil untuk hari Senin: dua orang duduk bersama dan menelusuri satu tiket macet dari awal, sambil menulis setiap tempat yang harus dibuka. Batasi satu jam.',
+          'Hasilnya berupa daftar pendek. Misalnya, untuk mengubah jam buka cabang ternyata perlu menyentuh jadwal, pengingat, tampilan peta, dan satu berkas pengaturan yang tidak ada hubungannya. Bacakan daftar itu di laporan pagi, tanpa usulan apa pun dulu.',
+          'Reaksi yang muncul biasanya berupa tawa getir dari orang-orang yang sudah hafal. Itu pertanda baik. Untuk pertama kalinya dalam dua minggu, tim membicarakan benda yang sama dan tidak ada seorang pun yang sedang dituduh.') },
       { id: 'simpan', title: 'Yang tetap dipertahankan', body:
         p('Tidak semua dari dua minggu itu sia-sia. Rapat yang ternyata tidak dirindukan siapa pun boleh hilang selamanya. Daftar tugas yang lebih rinci mungkin membantu orang baru. Simpan yang membuat hari kerja lebih enak, lepaskan yang hanya menambah lelah.',
           'Ada pula keadaan ketika waktu dua minggu terlalu singkat untuk menilai, misalnya karena separuh tim baru kembali dari cuti panjang atau ada rilis besar di tengahnya. Kalau begitu, jangan buru-buru menyimpulkan apa pun. Pemeriksaan tiga tiket tadi tetap boleh dilakukan, karena harganya hanya sepuluh menit.') },
@@ -120,6 +128,10 @@ export const points: Point[] = [
           ['Orang yang ditanya', 'Apakah jawabannya tertulis di suatu tempat?'],
           ['Perbaikan susulan', 'Apa yang rusak di luar bagian yang diubah?']) +
         p('Lakukan bersama pengerjanya, dan katakan terus terang bahwa yang sedang diperiksa adalah kodenya. Orang yang merasa diawasi akan menyembunyikan kesulitannya, dan kamu kehilangan data terbaik.') },
+      { id: 'ubah-jalan', title: 'Memperbaiki jalan tanpa proyek besar', body:
+        p('Kata “memperbaiki jalan” terdengar seperti menutup jalan raya selama tiga bulan. Biasanya tidak perlu sejauh itu. Setiap jenis berhenti punya perbaikan kecil yang bisa diselipkan di tengah pekerjaan biasa.',
+          'Kalau orang banyak mencari, satu halaman peta sudah menolong: urusan ini diatur di berkas itu. Kalau orang banyak memeriksa dengan tangan, satu tes untuk kasus yang paling sering dipakai akan menghemat waktu di setiap tiket berikutnya. Kalau orang banyak bertanya kepada satu orang, tulis tiga pertanyaan yang paling sering ia terima beserta jawabannya.',
+          'Di gang tanpa nomor rumah tadi, kurir tidak menunggu pelebaran jalan. Cukup ada yang menempelkan nomor di setiap pagar. Besoknya semua kurir lebih cepat, termasuk yang baru pertama kali datang.') },
       { id: 'batas', title: 'Di mana perumpamaan ini berhenti', body:
         p('Jalan yang buruk tidak menjelaskan segalanya. Keterampilan memang berbeda antar orang. Pendatang baru butuh waktu mengenal tempatnya, bahkan di proyek yang rapi. Seseorang juga bisa sedang memikul masalah pribadi yang tidak ada hubungannya dengan kode.',
           'Karena itu urutannya yang penting. Periksa jalan dulu, sebab pemeriksaannya murah dan perbaikannya menolong semua orang. Kalau jalannya ternyata mulus dan satu orang masih kesulitan, barulah bicara tentang kebutuhan orang itu, dengan nada menolong.',
@@ -164,6 +176,10 @@ export const points: Point[] = [
           'Satu orang memegang terlalu banyak pengetahuan. Orang kedua di sana mengurangi risiko, walaupun belum menambah kecepatan.',
           'Kamu menambah jauh sebelum tenggat, dengan waktu cukup untuk belajar.') +
         p('Pada alasan ketiga, sebutkan tujuannya dengan jujur sejak awal. Kalau atasan mengira orang baru akan mempercepat rilis bulan depan, ia akan kecewa pada hal yang sebenarnya berjalan baik.') },
+      { id: 'atasan', title: 'Kalau orang tambahannya sudah diputuskan', body:
+        p('Sering kali keputusan itu turun dari atas dan kamu tinggal menerimanya. Kamu masih bisa mengatur apa yang mereka kerjakan lebih dulu. Hindari melempar orang baru ke antrean yang paling ramai, meskipun di sanalah tiket paling banyak menunggu.',
+          'Beri mereka bagian yang bisa dikerjakan tanpa berebut, seperti halaman bantuan, laporan yang berdiri sendiri, atau tes untuk aturan yang selama ini diperiksa dengan tangan. Pekerjaan terakhir itu punya manfaat ganda. Orang baru mempelajari aturan sambil menuliskannya, dan anggota lama mendapat pagar pengaman yang belum pernah mereka punya.',
+          'Sampaikan juga harapan yang wajar kepada atasan: sebulan pertama kecepatannya mungkin turun sedikit. Mendengarnya di awal jauh lebih enak daripada menemukannya sendiri di laporan bulanan.') },
       { id: 'dua', title: 'Lakukan berurutan', body:
         p('Kalau kamu memang butuh orang dan jalannya sempit, kerjakan berurutan. Pecah berkas harga tadi menjadi beberapa bagian yang bisa diubah terpisah. Tulis aturan yang selama ini hanya ada di kepala. Baru kemudian undang orang baru.',
           'Persiapan itu tidak terbuang meski lowongannya batal. Empat orang yang ada pun akan berhenti saling menunggu, dan mungkin kamu menemukan bahwa empat ternyata cukup.') },
@@ -213,6 +229,10 @@ export const points: Point[] = [
         p('Begitu catatan waktu dikumpulkan untuk menilai orang, isinya akan berubah menjadi angka yang aman. Baris mencari menyusut, baris menulis membesar, dan kamu kehilangan satu-satunya gambaran yang jujur.',
           'Jadi simpan untuk dirimu, atau bagikan dengan sukarela dalam bentuk yang sudah diringkas:') +
         quote('“Di tiket sisa cicilan, tiga jam habis untuk mencari tiga rumus yang berbeda. Kalau rumusnya kita satukan, tiket pinjaman berikutnya mestinya lebih ringan.”') },
+      { id: 'tiga', title: 'Setelah tiket ketiga', body:
+        p('Letakkan tiga lembar catatan berdampingan dan abaikan totalnya. Lihat baris mana yang selalu besar. Andaikan di koperasi tadi hasilnya begini: tiket sisa cicilan habis di mencari, tiket kuitansi habis di memperbaiki, tiket formulir anggota lancar tanpa hambatan. Dua yang pertama sama-sama melewati rumus pinjaman, yang ketiga tidak.',
+          'Itu jauh lebih berguna daripada kesimpulan “kode kita berantakan”. Kamu bisa menyebut satu tempat, dua contoh, dan satu pembanding yang sehat. Ajukan perbaikan kecil yang sesuai, misalnya menyatukan rumus sisa cicilan, lalu catat tiket pinjaman berikutnya dengan lembar yang sama.',
+          'Kalau baris mencari tidak menyusut setelah perbaikan itu, dugaanmu meleset dan kamu tahu lebih cepat. Lembar lima baris ini berguna dua kali: untuk menemukan tempatnya, dan untuk memeriksa apakah obatnya bekerja.') },
       { id: 'cek', title: 'Sebelum menyimpan kertasnya', body:
         checks('Tiket ini sudah tercatat dengan benar kalau',
           'Garisnya ditulis saat berganti kegiatan, tidak dikarang malam hari',
@@ -258,6 +278,10 @@ export const points: Point[] = [
       { id: 'balik', title: 'Kalau kamu yang mengucapkannya', body:
         p('Kebanyakan dari kita pernah berada di kedua sisi. Ingat satu orang yang pernah kamu anggap lambat. Apa yang kamu tahu tentang jalan yang ia lewati? Berapa kali kamu bertanya, dan berapa kali kamu menyimpulkan?',
           'Tidak perlu meminta maaf atas sebuah pikiran. Tetapi kalau kamu sempat mengatakannya, dan sekarang ragu, ada kalimat pendek yang bisa memperbaikinya: “Waktu itu aku bilang kamu lama. Sebenarnya bagian mana yang susah?” Orang akan mengingat pertanyaan itu sama lamanya dengan komentar yang dulu.') },
+      { id: 'dulu', title: 'Apakah “dulu” memang secepat itu?', body:
+        p('Satu hal lagi yang pantas diperiksa adalah kenangannya. Kata “dulu” sering merujuk ke masa ketika aplikasinya baru, penggunanya sedikit, dan tidak ada yang marah kalau sesuatu rusak sehari. Permintaan memang selesai besoknya, sebagian karena tidak ada yang perlu dijaga.',
+          'Coba tulis dua kolom. Di kiri, apa yang dulu membuat semuanya cepat. Di kanan, apa yang hilang kalau kalian kembali bekerja seperti itu. Barangkali tidak ada pemeriksaan rekan, tidak ada cadangan data, dan hanya kamu yang tahu cara merilis. Sebagian kelambatan sekarang adalah harga dari hal-hal yang memang kalian inginkan.',
+          'Sebagian lainnya tidak membeli apa pun. Memisahkan keduanya membuatmu bisa berkata jujur: yang ini kita pertahankan, yang itu boleh kita buang.') },
       { id: 'tutup', title: 'Satu kalimat pegangan', body:
         p('Tutup catatanmu dengan melengkapi kalimat ini: “Lain kali ada yang bilang kita lambat, aku akan melihat ' + b('[tempat]') + ' dulu sebelum mencurigai ' + b('[orang]') + '.” Isi kurungnya dengan nama yang nyata, dan simpan untuk dirimu sendiri.',
           'Kalimat seperti itu terasa sepele saat ditulis. Gunanya terasa di rapat berikutnya, ketika semua orang mendadak diam dan menunggu seseorang menunjuk sesuatu.',

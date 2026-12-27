@@ -25,7 +25,8 @@ export const points: Point[] = [
         table(['Pilihan', 'Yang diperoleh', 'Yang ditanggung', 'Kapan terasa'],
           ['Bercerita', 'Celah terlihat', 'Ikut disorot', 'Sorotannya sekarang, hasilnya nanti'],
           ['Diam', 'Aman', 'Celah tetap ada', 'Amannya sekarang, akibatnya nanti']) +
-        p('Selama susunannya seperti ini, diam akan menang di hampir setiap ruangan. Meminta orang untuk lebih berani hanya menggeser beban kepada mereka. Yang perlu diubah adalah isi kolom ketiga.') },
+        p('Selama susunannya seperti ini, diam akan menang di hampir setiap ruangan. Meminta orang untuk lebih berani hanya menggeser beban kepada mereka. Yang perlu diubah adalah isi kolom ketiga.') +
+        p('Hitungan itu juga dipengaruhi oleh ukuran potongannya. Orang yang menyimpan hal kecil merasa tidak perlu merepotkan rapat. Orang yang menyimpan hal besar merasa terlalu berisiko. Akibatnya yang sampai ke meja hanya potongan berukuran sedang, yang aman diucapkan dan sering kali sudah diketahui semua orang.') },
       { id: 'ubah', title: 'Membuat bercerita lebih murah', body:
         ol(b('Perluas pertanyaannya.') + ' “Apa saja yang ikut membuat hasil ini sampai ke pasien?” Pertanyaan ini punya tempat untuk persetujuan, rilis, dan loket sekaligus.',
           b('Bagi sorotannya.') + ' Kalau pemimpin rapat lebih dulu menceritakan bagiannya, cerita berikutnya tidak lagi menonjol.',
@@ -38,7 +39,8 @@ export const points: Point[] = [
           'Dua keterangan sama-sama benar tetapi tidak menyambung.',
           'Kata pasif bertebaran: “sudah dirilis”, “sempat ditanyakan”, tanpa ada yang menyebut oleh siapa atau kepada siapa.',
           'Penjelasannya terlalu mulus untuk kejadian yang melibatkan empat bagian.') +
-        p('Kalau kamu menemukan lubang, tunjuk lubangnya. “Antara pukul sebelas dan pukul satu, apa yang terjadi di loket?” terdengar seperti orang yang sedang melengkapi peta.') },
+        p('Kalau kamu menemukan lubang, tunjuk lubangnya. “Antara pukul sebelas dan pukul satu, apa yang terjadi di loket?” terdengar seperti orang yang sedang melengkapi peta.') +
+        p('Setelah menunjuk lubangnya, beri waktu. Orang mungkin perlu membuka catatan, atau perlu mengumpulkan keberanian. “Boleh dicek dulu, nanti kita isi” memberi ruang untuk keduanya, tanpa memaksa siapa pun memilih di depan orang banyak.') },
       { id: 'batas', title: 'Tidak semua yang disimpan perlu dibuka di forum', body:
         p('Ada potongan yang menyangkut urusan pribadi. Seseorang mungkin melewatkan pemeriksaan karena anaknya sakit. Rapat cukup tahu bahwa hari itu tidak ada pengganti untuk tugas pemeriksaan. Alasan pribadinya boleh tetap menjadi miliknya.',
           'Di klinik, ada pula data pasien yang tidak boleh ikut tersebar di layar rapat. Samarkan sebelum ditampilkan.',
@@ -62,20 +64,23 @@ export const points: Point[] = [
           { who: 'Pikiran 2', text: 'Dia sudah mengaku. Menambah satu nama tidak mengubah apa-apa.', me: true },
           { who: 'Pikiran 1', text: 'Tapi catatannya ada. Dia sudah memperingatkan.' },
           { who: 'Pikiran 2', text: 'Nanti saja kubilang berdua.', me: true }) +
-        p('Pikiran kedua tidak jahat. Ia sedang melindungimu dari rasa malu yang nyata. Hanya saja ada satu kekeliruan di kalimatnya: faktamu mengubah banyak hal. Tanpa itu, tim akan memperbaiki rumus. Dengan itu, tim akan melihat bahwa instruksi penting bisa terkubur di baris terakhir sebuah catatan panjang, dan bulan depan orang lain bisa melewatkannya.') },
+        p('Pikiran kedua tidak jahat. Ia sedang melindungimu dari rasa malu yang nyata. Hanya saja ada satu kekeliruan di kalimatnya: faktamu mengubah banyak hal. Tanpa itu, tim akan memperbaiki rumus. Dengan itu, tim akan melihat bahwa instruksi penting bisa terkubur di baris terakhir sebuah catatan panjang, dan bulan depan orang lain bisa melewatkannya.') +
+        p('Ada satu cara cepat untuk menguji kedua suara itu. Bayangkan rekanmu menemukan catatannya sendiri pekan depan, lalu sadar bahwa kamu membacanya sejak kemarin. Percakapan yang akan terjadi saat itu jauh lebih sulit daripada satu kalimat di ruangan ini. Menunda tidak menghapus rasa malunya. Ia hanya memindahkannya ke tempat yang lebih mahal.') },
       { id: 'tanda', title: 'Tanda kamu sedang menunda', body:
         ul('Kamu menyusun kalimat yang sama untuk keempat kalinya.',
           'Kamu berharap seseorang bertanya langsung, supaya tidak perlu memulai.',
           'Kamu mulai meneliti apakah ada orang lain yang juga membaca catatan itu.',
           'Kamu berkata pada diri sendiri bahwa ini tidak penting, padahal tadi malam kamu susah tidur karenanya.') +
-        p('Tanda terakhir adalah ukuran yang bagus. Hal yang benar-benar tidak penting tidak ikut naik ke tempat tidur.') },
+        p('Tanda terakhir adalah ukuran yang bagus. Hal yang benar-benar tidak penting tidak ikut naik ke tempat tidur.') +
+        p('Kalau kamu mengenali dua tanda atau lebih, anggap keputusannya sudah dibuat. Kamu tahu fakta ini perlu keluar. Yang tersisa hanyalah memilih kapan, dan setiap menit yang lewat membuat rapat makin dekat ke kesimpulan yang keliru.') },
       { id: 'ucap', title: 'Kalimat yang cukup pendek untuk diucapkan', body:
         p('Kamu tidak perlu pidato. Cukup fakta, lalu artinya bagi tim. Bentuknya bisa seperti ini:') +
         anatomy('Satu tambahan di tengah rapat', 'Tanpa permintaan maaf panjang, supaya ruangan tidak sibuk menghiburmu.',
           ['Aku mau menambahkan satu hal.', 'Membuka ruang tanpa meminta izin panjang lebar.'],
           ['Di catatannya sudah ada instruksi untuk menjalankan ulang data lembur. Aku tidak membacanya sampai bawah.', 'Fakta dan bagianmu, dengan ukuran yang pas.'],
           ['Jadi kurasa celahnya juga ada di cara kita menyerahkan instruksi.', 'Mengarahkan perhatian ke sesuatu yang bisa diubah.']) +
-        p('Bagian ketiga yang membuat kalimat ini berbeda dari sekadar pengakuan. Kamu menyerahkan petunjuk, dan ruangan tahu harus melihat ke mana.') },
+        p('Bagian ketiga yang membuat kalimat ini berbeda dari sekadar pengakuan. Kamu menyerahkan petunjuk, dan ruangan tahu harus melihat ke mana.') +
+        p('Kalau suaramu bergetar, tidak apa-apa. Orang akan mengingat isinya.') },
       { id: 'sepuluh', title: 'Bila kamu punya sepuluh menit', body:
         story('Dari ragu sampai terucap', 'Kalau rapatnya hampir selesai, langsung ke langkah keempat.',
           { at: 'Menit 0', title: 'Tulis faktanya', text: 'Satu baris di kertas, tanpa kata sifat.' },
@@ -108,7 +113,8 @@ export const points: Point[] = [
           ['Gangguan membesar', 'karena ditemukan terlambat.'],
           ['Reaksi makin keras', 'sebab kerusakannya lebih besar.']) +
         p('Dari kursi pemimpin, lingkaran ini terlihat terbalik. Ia melihat gangguan yang makin besar dan menyimpulkan bahwa orang-orangnya makin ceroboh, sehingga perlu lebih tegas. Ketegasan itu memutar lingkarannya sekali lagi.',
-          'Lebih rumit lagi, awalnya cara ini tampak berhasil. Laporan kesalahan menurun. Grafiknya bagus. Yang turun adalah laporannya, sementara kesalahannya tetap terjadi di tempat yang tidak terlihat.') },
+          'Lebih rumit lagi, awalnya cara ini tampak berhasil. Laporan kesalahan menurun. Grafiknya bagus. Yang turun adalah laporannya, sementara kesalahannya tetap terjadi di tempat yang tidak terlihat.') +
+        p('Lingkaran ini bisa diputus dari titik mana pun, tetapi yang termurah ada di awal, ketika satu orang mulai disorot. Satu kalimat dari pemimpin pada saat itu, misalnya “kita lihat dulu labelnya”, menghentikan putaran sebelum penonton sempat menghitung apa pun.') },
       { id: 'halus', title: 'Hukuman jarang berbentuk bentakan', body:
         p('Kamu mungkin berpikir timmu aman karena tidak ada yang berteriak. Perhatikan bentuk yang lebih halus, karena pengaruhnya serupa.') +
         dots('Bentuk hukuman yang sering tidak disadari', 'Titik menggambarkan seberapa mudah bentuk ini luput dari perhatian.',
@@ -120,7 +126,8 @@ export const points: Point[] = [
         p('Lelucon paling sulit ditangani, karena yang mengucapkannya merasa akrab. Kalau kamu memimpin, cukup jangan ikut tertawa, lalu bicara berdua setelahnya.') },
       { id: 'rumah', title: 'Kamu mengenalnya dari rumah', body:
         p('Seorang anak memecahkan gelas. Kalau sebelumnya ia pernah dimarahi habis-habisan karena menumpahkan susu, kamu mungkin baru tahu soal gelas itu ketika telapak kakimu menginjak pecahannya. Ia menyapunya ke bawah lemari.',
-          'Orang tua yang biasa menjawab “mana, hati-hati kakimu, ambil sapu” akan dipanggil dalam hitungan detik. Gelasnya tetap pecah. Kakimu selamat. Perbedaan itulah yang kamu beli dengan menahan amarah: kamu mendapat kabar selagi pecahannya masih berada di satu tempat.') },
+          'Orang tua yang biasa menjawab “mana, hati-hati kakimu, ambil sapu” akan dipanggil dalam hitungan detik. Gelasnya tetap pecah. Kakimu selamat. Perbedaan itulah yang kamu beli dengan menahan amarah: kamu mendapat kabar selagi pecahannya masih berada di satu tempat.') +
+        p('Di tempat kerja, pecahannya sering berupa data. Label yang tertukar pada pukul delapan hanya menyangkut dua paket. Pada pukul empat sore, setelah truk berangkat, ia sudah menjadi dua puluh paket di lima kota. Kabar yang datang cepat hampir selalu berarti pekerjaan yang lebih kecil.') },
       { id: 'harga', title: 'Yang perlu dijaga ketika menahan diri', body:
         p('Menghindari hukuman atas kejujuran tidak sama dengan membiarkan semuanya. Paket tetap harus dicari, pelanggan tetap harus dikabari, dan orang yang mencetak label tetap ikut memperbaiki. Yang ditahan hanyalah rasa malu di depan umum, karena ia tidak menambah apa pun pada ketiga pekerjaan itu.',
           'Prinsip ini juga berhenti berlaku pada tindakan yang sengaja merugikan. Orang yang mencuri paket lalu mengaku setelah ketahuan tidak sedang memberi informasi sukarela. Tangani dengan prosedur yang jelas dan tertutup, supaya penontonnya tidak menarik pelajaran yang salah.',
@@ -141,7 +148,8 @@ export const points: Point[] = [
     sections: [
       { id: 'enak', title: 'Kenapa hening terasa seperti persetujuan', body:
         p('Pemandu rapat bertanya kepada seluruh ruangan, menunggu sebentar, lalu menutup. Semua orang sudah diberi kesempatan. Kalau nanti ada yang terlewat, itu salah mereka sendiri karena tidak bicara. Secara prosedur, semuanya beres.',
-          'Pertanyaan terbuka juga terasa demokratis. Kamu tidak menunjuk siapa pun, tidak memaksa. Justru di situ masalahnya: karena ditujukan kepada semua orang, tidak seorang pun merasa sedang ditanya.') },
+          'Pertanyaan terbuka juga terasa demokratis. Kamu tidak menunjuk siapa pun, tidak memaksa. Justru di situ masalahnya: karena ditujukan kepada semua orang, tidak seorang pun merasa sedang ditanya.') +
+        p('Ada dorongan ketiga yang lebih manusiawi. Setelah satu jam membahas hal yang tidak menyenangkan, pemandu pun ingin selesai. Hening memberinya izin. Peserta merasakan keinginan itu dari caranya merapikan kertas sambil bertanya, sehingga siapa pun yang masih punya tambahan harus siap menjadi orang yang menahan semua orang pulang.') },
       { id: 'isi', title: 'Isi keheningan', body:
         p('Bayangkan rapat setelah ujian online di sebuah sekolah kacau. Jawaban siswa hilang ketika halaman dimuat ulang. Pemandu bertanya apakah ada tambahan. Hening. Mari kita buka isi kepala lima orang yang diam itu.') +
         table(['Peserta', 'Yang dipikirkan', 'Kenapa tidak diucapkan'],
@@ -165,7 +173,8 @@ export const points: Point[] = [
           'Pertanyaan ketiga di tabel layak dihafal. Ia mengandaikan bahwa perbedaan itu ada, sehingga orang tidak perlu memulai konflik untuk menyebutkannya.') },
       { id: 'jeda', title: 'Berani menunggu', body:
         p('Setelah bertanya, tahan dirimu. Bagi pemandu, tujuh detik terasa sangat panjang. Bagi orang yang sedang memutuskan apakah akan bercerita, tujuh detik adalah waktu yang ia butuhkan untuk menyusun kalimat.',
-          'Kalau rapat berlangsung lewat panggilan video, beri jalan lain. Sediakan catatan bersama dan minta semua orang menulis satu hal selama dua menit, dengan mikrofon mati. Orang yang tidak pernah menyela pembicaraan sering menulis paling banyak.') },
+          'Kalau rapat berlangsung lewat panggilan video, beri jalan lain. Sediakan catatan bersama dan minta semua orang menulis satu hal selama dua menit, dengan mikrofon mati. Orang yang tidak pernah menyela pembicaraan sering menulis paling banyak.') +
+        p('Dua menit menulis itu juga menolong pemandu. Kamu bisa membaca semua jawaban sekaligus dan melihat mana yang saling bertentangan. Pertentangan itulah pintu masuk terbaik untuk pertanyaan berikutnya: “Di sini tertulis jam delapan, di sana jam setengah sembilan. Yang mana yang kalian lihat di layar?”') },
       { id: 'benar', title: 'Kapan hening memang berarti cukup', body:
         p('Ada tim yang sudah terbiasa saling memotong, menambahkan, dan membantah dengan santai. Kalau orang-orang seperti itu diam di akhir, kamu boleh percaya. Kamu bisa mengenalinya dari separuh pertama rapat: berapa orang yang sudah bicara, dan apakah ada yang sempat berkata “tidak begitu, waktu itu aku lihat lain”.',
           'Untuk kejadian kecil dengan dua orang yang terlibat, berkeliling juga tidak perlu. Tanyakan langsung dan lanjutkan hari kalian.',
@@ -186,10 +195,12 @@ export const points: Point[] = [
         ol(b('Daftar keputusanmu.') + ' Tulis semua yang kamu putuskan di sekitar kejadian: tenggat, prioritas, persetujuan, siapa yang ditugaskan. Untuk situs futsal: kamu meminta fitur ganti jadwal selesai sebelum libur panjang.',
           b('Cari pertanyaan yang tidak kamu ajukan.') + ' Ini sumber yang paling jujur. “Aku tidak bertanya apa yang terjadi kalau dua orang menekan tombol pada saat bersamaan.”',
           b('Pilih satu yang nyata.') + ' Harus benar, harus berkaitan, dan harus terasa sedikit tidak enak ketika diucapkan. Kalau sama sekali tidak terasa, mungkin kamu memilih yang terlalu aman.') +
-        p('Hindari pengakuan hiasan seperti “sebagai pemimpin, ini semua tanggung jawab saya”. Kalimat itu terdengar mulia tetapi tidak berisi informasi. Peserta langsung tahu, lalu ikut memberi pengakuan hiasan.') },
+        p('Hindari pengakuan hiasan seperti “sebagai pemimpin, ini semua tanggung jawab saya”. Kalimat itu terdengar mulia tetapi tidak berisi informasi. Peserta langsung tahu, lalu ikut memberi pengakuan hiasan.') +
+        p('Kalau daftar keputusanmu terasa kosong, periksa hal yang kamu biarkan. Kamu tahu pengujian selalu dikerjakan terburu-buru dan tidak pernah membahasnya. Kamu melihat satu orang memegang seluruh bagian pemesanan dan menganggapnya wajar. Membiarkan juga sebuah keputusan, dan bagi tim, mendengar pemimpin menyebutnya sering lebih melegakan daripada pengakuan soal kode.') },
       { id: 'naskah', title: 'Langkah 4: susun naskahnya', body:
         quote('“Sebelum mulai, aku ceritakan bagianku. Aku yang meminta fitur ganti jadwal selesai sebelum libur panjang, dan aku yang menyetujui rilisnya. Waktu itu aku mencoba sendiri dengan satu akun, dan jalan. Aku tidak bertanya apa yang terjadi kalau dua orang memilih jam yang sama. Aku juga tidak bilang bahwa tenggatnya bisa mundur. Itu yang kutahu dari sisiku. Bagian lain, kalian yang pegang.”') +
-        p('Perhatikan panjangnya, kurang dari satu menit. Lebih panjang dari itu, rapat berubah menjadi tentang kamu. Perhatikan juga kalimat soal tenggat. Mungkin ada anggota tim yang sejak kemarin ingin mengatakannya dan tidak berani. Sekarang ia tidak perlu lagi.') },
+        p('Perhatikan panjangnya, kurang dari satu menit. Lebih panjang dari itu, rapat berubah menjadi tentang kamu. Perhatikan juga kalimat soal tenggat. Mungkin ada anggota tim yang sejak kemarin ingin mengatakannya dan tidak berani. Sekarang ia tidak perlu lagi.') +
+        p('Latih sekali dengan suara keras, sendirian. Kalimat yang tampak wajar di layar kadang terdengar seperti sindiran ketika diucapkan. Kalau ada bagian yang membuatmu ingin menambahkan “tapi”, hapus bagian itu, karena semua yang datang sebelum “tapi” akan dilupakan pendengarmu.') },
       { id: 'diam', title: 'Langkah 5 dan 6: diam, lalu sambut', body:
         ol(b('Diam sebentar.') + ' Jangan langsung menunjuk orang berikutnya. Lihat catatanmu, minum, tarik napas. Jeda itu adalah undangan.',
           b('Sambut cerita pertama dengan satu kalimat pendek.') + ' “Terima kasih, itu menjelaskan kenapa jamnya bentrok.” Setelah itu tulis isinya di layar, tanpa nama, supaya terlihat bahwa cerita berubah menjadi bahan kerja.') +
@@ -224,7 +235,8 @@ export const points: Point[] = [
     sections: [
       { id: 'temukan', title: 'Mulai dari satu fakta', body:
         p('Tulis satu kalimat: “Waktu itu aku tahu bahwa ...” Isinya boleh sangat kecil. Kamu tahu mesin kasir sudah lambat sejak pagi. Kamu tahu pelanggan itu sebenarnya sudah menelepon dua kali. Kamu tahu orang yang disalahkan sedang mengerjakan tugas milik tiga orang.',
-          'Kalau tidak ada yang teringat, coba dari arah lain. Pernahkah kamu membaca laporan sebuah kejadian dan bergumam, “tidak persis begitu”? Selisih antara laporan dan gumamanmu itulah faktanya.') },
+          'Kalau tidak ada yang teringat, coba dari arah lain. Pernahkah kamu membaca laporan sebuah kejadian dan bergumam, “tidak persis begitu”? Selisih antara laporan dan gumamanmu itulah faktanya.') +
+        p('Pilih fakta yang berukuran wajar untuk latihan pertama. Kamu sedang belajar mengenali pola, dan pola yang sama muncul pada hal kecil maupun besar. Kalau yang teringat menyangkut keselamatan orang atau pelanggaran serius yang masih berlangsung, jangan berhenti di refleksi. Cari orang atau jalur pelaporan yang bisa menindaklanjutinya.') },
       { id: 'penahan', title: 'Kenali yang menahanmu', body:
         p('Orang diam karena alasan yang berbeda, dan setiap alasan butuh obat yang lain. Pilih yang paling dekat.') +
         table(['Yang menahan', 'Bunyinya di kepala', 'Yang bisa menolong'],
@@ -245,7 +257,8 @@ export const points: Point[] = [
           { who: 'Pemandu', text: 'Dari meja kasir, pagi itu kelihatannya seperti apa?' },
           { who: 'Kamu', text: 'Lambat. Dari jam sembilan sudah kuulang-ulang.', me: true },
           { who: 'Pemandu', text: 'Berarti dua jam sebelum alarm. Kutulis ya.' }) +
-        p('Bagikan jawabanmu kepada orang yang sering memimpin rapat, sebagai permintaan. “Lain kali, tolong tanya aku langsung. Aku susah menyela.” Kebanyakan pemandu akan senang, karena mereka sering tidak tahu siapa yang sedang menahan sesuatu.') },
+        p('Bagikan jawabanmu kepada orang yang sering memimpin rapat, sebagai permintaan. “Lain kali, tolong tanya aku langsung. Aku susah menyela.” Kebanyakan pemandu akan senang, karena mereka sering tidak tahu siapa yang sedang menahan sesuatu.') +
+        p('Kamu juga bisa membalik latihannya. Pikirkan satu rekan yang jarang bersuara, lalu tebak pertanyaan apa yang akan memudahkannya. Mungkin ia lebih suka ditanya sebelum rapat. Mungkin ia butuh melihat pertanyaannya tertulis. Satu tebakan yang kamu coba dengan sungguh-sungguh lebih berguna daripada sepuluh ajakan umum untuk lebih terbuka.') },
       { id: 'maaf', title: 'Bersikap adil pada dirimu yang dulu', body:
         p('Kamu mungkin merasa bersalah, terutama kalau ada orang yang menanggung akibat dari diammu. Akui itu, lalu lihat keadaannya dengan lengkap. Kamu mengambil keputusan dengan informasi yang tersedia: siapa yang hadir, apa yang terjadi pada orang sebelumnya, seberapa aman posisimu bulan itu.',
           'Kalau orangnya masih bisa dihubungi, kalimat pendek seperti “waktu itu aku sebenarnya tahu, dan aku menyesal tidak bicara” sering berarti besar baginya. Lakukan karena kamu ingin melakukannya. Jangan menuntut ia merasa lega untukmu.') },

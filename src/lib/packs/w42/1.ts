@@ -1,4 +1,4 @@
-import { p, ul, ol, b, quote, table, vs, checks, story, chat, iceberg, anatomy, quad, dots, fig, node, arr, row } from '../../blog-html';
+import { p, ul, ol, b, quote, table, vs, checks, story, chat, anatomy, quad, dots, fig, node, arr, row } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -21,7 +21,8 @@ export const points: Point[] = [
       { id: 'angka-bisu', title: 'Jumlah kembalinya hampir tidak bercerita', body:
         p('Angka lima hanya memberi tahu bahwa pekerjaannya belum selesai. Ia tidak menjelaskan apakah kodenya rapuh, permintaannya kabur, atau fiturnya memang lebih besar daripada judulnya. Tiga penyebab itu butuh obat yang berbeda.',
           'Kalau kamu berhenti di angka, reaksi yang tersedia juga cuma dua: bekerja lebih cepat supaya tiketnya segera tertutup, atau bekerja lebih hati-hati tanpa tahu harus berhati-hati di sebelah mana. Keduanya cenderung menghasilkan kembalinya yang keenam.',
-          'Isi catatannya jauh lebih cerewet daripada jumlahnya. Untuk mendengarnya, susun semuanya berdampingan, lalu tanyakan satu hal pada tiap baris: ' + b('bagian mana dari fitur ini yang sedang ditunjuk?')) },
+          'Isi catatannya jauh lebih cerewet daripada jumlahnya. Untuk mendengarnya, susun semuanya berdampingan, lalu tanyakan satu hal pada tiap baris: ' + b('bagian mana dari fitur ini yang sedang ditunjuk?')) +
+        p('Ada kerugian lain. Angka mudah dibandingkan antarorang, jadi tiketmu yang kembali lima kali terlihat lebih buruk daripada tiket rekan yang kembali sekali. Padahal rekanmu mungkin mengganti teks di satu layar, sedangkan kamu mengurus potongan harga yang menyentuh saldo. Membandingkan keduanya seperti membandingkan jumlah belokan di gang dan di jalan pegunungan.') },
       { id: 'peta', title: 'Membaca lima catatan sebagai peta', body:
         table(['Catatan', 'Yang disentuh', 'Pertanyaan di baliknya'],
           ['Keranjang kosong', 'Umur voucher', 'Kapan voucher harus lepas sendiri?'],
@@ -33,7 +34,9 @@ export const points: Point[] = [
           'Kalau siklus itu digambar dulu di kertas, catatan pertama, ketiga, dan keempat bisa dijawab oleh satu keputusan: voucher ditandai “dipesan” saat dipilih, dan baru “terpakai” ketika pembayaran berhasil. Tanpa gambar, kamu menambal setiap catatan di tempat ia muncul, dan tambalannya bisa saling bertabrakan.') },
       { id: 'aneh', title: 'Catatan yang paling aneh sering paling berharga', body:
         p('Catatan kelima mengundang bantahan. Siapa yang memundurkan jam HP demi voucher? Tahan sebentar dan buka kodenya. Kalau masa berlaku diperiksa di aplikasi memakai jam HP, dan server menerima begitu saja, maka seluruh aturan masa berlaku bergantung pada jam milik orang lain.',
-          'Langkah yang janggal tadi membuka anggapan yang tidak pernah kamu tulis: bahwa jam di semua HP benar. Catatan yang biasa menunjukkan lubang di jalan. Catatan yang aneh kadang menunjukkan bahwa jalannya dibangun di tanah yang salah.') },
+          'Langkah yang janggal tadi membuka anggapan yang tidak pernah kamu tulis: bahwa jam di semua HP benar. Catatan yang biasa menunjukkan lubang di jalan. Catatan yang aneh kadang menunjukkan bahwa jalannya dibangun di tanah yang salah.') +
+        p('Perbaikannya pun berbeda kelas. Menambal catatan biasa berarti menambah satu pengecekan. Menjawab catatan kelima berarti memindahkan keputusan ke server, yang memakai jamnya sendiri. Begitu dipindahkan, sederet masalah yang belum pernah dilaporkan ikut selesai: HP yang jamnya terlambat, HP yang baru kembali dari luar negeri, dan aplikasi versi lama yang belum mengenal aturan baru.',
+          'Jadi ketika sebuah catatan membuatmu berkata “mana ada”, tandai catatan itu. Bisa saja ia memang tidak penting. Namun kalau penting, letaknya biasanya di fondasi.') },
       { id: 'lakukan', title: 'Yang bisa kamu lakukan pada kembalinya berikutnya', body:
         ol(b('Baca semua catatan lama lebih dulu,') + ' termasuk yang sudah diperbaiki. Catatan terbaru jarang berdiri sendiri.',
           b('Tulis satu kalimat tentang benang merahnya.') + ' Misalnya: “Semua ini tentang kapan voucher dianggap terpakai.”',
@@ -63,7 +66,8 @@ export const points: Point[] = [
       { id: 'terjadi', title: 'Apa yang sedang terjadi di kepalamu', body:
         p('Menutup tiket memberi rasa selesai. Kamu sudah melepas bebannya dan memindahkan perhatian ke pekerjaan lain. Ketika tiket itu dibuka lagi, kamu harus mengambil kembali beban yang sudah diletakkan, dan itu terasa seperti kehilangan.',
           'Di atasnya ada lapisan kedua: pandangan orang lain. Tiket punya riwayat yang bisa dibaca satu tim, jadi pengembalian keempat terasa seperti pengumuman. Dorongan membela diri muncul dari sana, jauh sebelum kamu menilai apakah catatannya benar.',
-          'Mengetahui hal ini tidak menghapus rasanya. Gunanya supaya kamu tidak salah mengira rasa itu sebagai pendapat teknis.') },
+          'Mengetahui hal ini tidak menghapus rasanya. Gunanya supaya kamu tidak salah mengira rasa itu sebagai pendapat teknis.') +
+        p('Ada hitungan waktu juga di sana. Sore ini kamu sudah merencanakan pekerjaan lain, dan tiket yang pulang menggeser semuanya. Kesalmu mungkin tertuju pada jadwal, tetapi yang kebetulan berdiri di depan pintu adalah nama penulis catatannya.') },
       { id: 'tanda', title: 'Tanda bahwa kamu belum siap membalas', body:
         ul('Kamu membalas dengan pertanyaan yang tidak butuh jawaban, seperti “masa sih?”.',
           'Kamu menyebut tenggat lebih dulu daripada masalahnya.',
@@ -80,7 +84,9 @@ export const points: Point[] = [
         p('Dua keadaan ini paling sering muncul setelah sepuluh menit itu.') +
         quote(b('Kalau terulang:') + ' “Terulang di HP-ku. Penyebabnya isian tidak disimpan saat halaman dibuat ulang, jadi kolom lain juga kena. Kuperbaiki sekalian, besok siang kukabari.”') +
         quote(b('Kalau tidak terulang:') + ' “Sudah kuikuti langkahnya di versi [nomor versi], isiannya masih ada. Boleh tahu jenis HP-nya, atau kita coba bareng lima menit?”') +
-        p('Balasan kedua penting. “Tidak terulang di tempatku” boleh menjadi awal penyelidikan, asalkan disertai apa yang sudah kamu coba dan ajakan untuk mencocokkan.') },
+        p('Balasan kedua penting. “Tidak terulang di tempatku” boleh menjadi awal penyelidikan, asalkan disertai apa yang sudah kamu coba dan ajakan untuk mencocokkan.') +
+        p('Perhatikan bahwa keduanya menyebut apa yang sudah kamu lakukan sebelum menyebut pendapatmu. Urutan itu membuat orang yang membaca tahu bahwa catatannya ditanggapi, bahkan ketika kesimpulanmu berbeda dengan kesimpulannya.',
+          'Kalau setelah dicoba bersama ternyata perilakunya memang disengaja, tulis juga alasannya di tiket. Enam bulan lagi, orang lain akan memutar HP di halaman yang sama dan bertanya hal yang serupa. Jawabanmu hari ini akan menghemat satu putaran untuknya.') },
       { id: 'pengecualian', title: 'Kapan boleh langsung bereaksi', body:
         p('Kalau catatannya berkata uang pengguna terpotong dua kali dan fiturnya sudah terbit, jangan duduk sepuluh menit merapikan perasaan. Hentikan dulu kerusakannya, kabari orang yang perlu tahu, dan selidiki sambil jalan.',
           'Sebaliknya, untuk catatan yang isinya satu huruf salah, semua langkah tadi berlebihan. Perbaiki, sebut versinya, selesai.',
@@ -103,7 +109,8 @@ export const points: Point[] = [
       { id: 'contoh', title: 'Dua tiket di aplikasi absensi sekolah', body:
         p('Tiket pertama tentang rekap kehadiran. Catatannya: jumlah hadir salah di akhir bulan, salah untuk siswa pindahan, salah kalau dibuka dari HP guru lain. Layarnya berbeda-beda, tetapi keluhannya sama: ' + b('jumlah hadir salah') + '. Kemungkinan besar angka itu dihitung di beberapa tempat dengan aturan yang tidak persis sama. Memperbaiki tiap layar akan memberi tiga jawaban yang kebetulan cocok, sampai layar keempat dibuat.',
           'Tiket kedua tentang izin tidak masuk. Catatannya: foto surat terlalu besar, orang tua tidak menerima kabar, wali kelas pengganti tidak bisa menyetujui, dan tanggal izin bisa mundur ke tahun lalu. Tidak ada kemiripan di antara empat catatan itu. Tiket yang judulnya “form izin” ternyata memuat unggah berkas, pemberitahuan, hak akses, dan aturan tanggal.',
-          'Untuk tiket pertama, berhentilah menambal dan cari satu tempat yang seharusnya menghitung kehadiran. Untuk tiket kedua, pecah menjadi empat pekerjaan yang masing-masing bisa diselesaikan dan diuji sendiri.') },
+          'Untuk tiket pertama, berhentilah menambal dan cari satu tempat yang seharusnya menghitung kehadiran. Untuk tiket kedua, pecah menjadi empat pekerjaan yang masing-masing bisa diselesaikan dan diuji sendiri.') +
+        p('Bedanya terasa di taksiran juga. Tiket pertama bisa selesai dengan satu perubahan di tempat yang tepat, asal kamu menemukan tempat itu. Tiket kedua tidak punya jalan pintas. Empat pekerjaan tetap empat pekerjaan, dan jadwalnya harus mengakui itu.') },
       { id: 'kenapa', title: 'Kenapa cara baca ini bekerja', body:
         p('Kesalahan dalam kode jarang tersebar acak. Satu anggapan yang keliru dipakai di banyak tempat, lalu muncul sebagai banyak gejala. Gejalanya terlihat mirip karena induknya sama.',
           'Sementara itu, fitur yang menyentuh banyak bagian membawa banyak anggapan berbeda, dan masing-masing bisa keliru dengan caranya sendiri. Hasilnya adalah catatan yang tidak saling mengenal.',
@@ -111,13 +118,15 @@ export const points: Point[] = [
       { id: 'bengkel', title: 'Montir sudah lama memakainya', body:
         p('Seorang pemilik motor datang ke bengkel tiga kali. Lampu redup, klakson lemah, mesin susah dinyalakan. Montir yang teliti tidak mengganti lampu, klakson, dan busi satu per satu. Ketiganya bergantung pada kelistrikan, jadi ia memeriksa aki lebih dulu.',
           'Pemilik motor lain datang dengan rem berdecit, spion longgar, dan jok sobek. Mencari satu akar di sana hanya membuang waktu. Motor itu memang sudah lama tidak dirawat, dan daftarnya harus dikerjakan butir demi butir.',
-          'Montir melihat susunan keluhannya sebelum mengambil kunci pas. Kamu bisa melakukan hal serupa sebelum membuka editor.') },
+          'Montir melihat susunan keluhannya sebelum mengambil kunci pas. Kamu bisa melakukan hal serupa sebelum membuka editor.') +
+        p('Yang menarik, ia juga bertanya sejak kapan. Tiga keluhan yang muncul di pekan yang sama menguatkan dugaan satu akar. Tiga keluhan yang menumpuk selama setahun menguatkan dugaan sebaliknya. Kamu punya alat yang sama di riwayat perubahan kode: lihat apakah gejala-gejala itu mulai muncul setelah satu perubahan tertentu.') },
       { id: 'retak', title: 'Di mana cara ini bisa menipu', body:
         table(['Jebakan', 'Yang sebenarnya terjadi', 'Penawarnya'],
           ['Catatan mirip karena penguji mengulang jalur yang sama', 'Yang menumpuk adalah perhatiannya', 'Tanyakan bagian mana yang belum dicoba'],
           ['Catatan tampak menyebar', 'Akarnya ada di lapisan bersama, misalnya penyimpanan data', 'Periksa kapan masing-masing mulai terjadi'],
           ['Baru ada dua catatan', 'Terlalu sedikit untuk disebut pola', 'Perbaiki dulu, simpan dugaannya']) +
-        p('Baris kedua paling licik. Kalau empat hal yang tampak tidak berhubungan rusak setelah perubahan yang sama, waktu kejadiannya menjadi petunjuk yang lebih kuat daripada tempatnya.') },
+        p('Baris kedua paling licik. Kalau empat hal yang tampak tidak berhubungan rusak setelah perubahan yang sama, waktu kejadiannya menjadi petunjuk yang lebih kuat daripada tempatnya.') +
+        p('Karena itu, perlakukan bentuk catatan sebagai dugaan yang harus dibuktikan. Kalau kamu yakin ada satu akar, sebutkan akarnya, lalu tunjukkan bagaimana ia menghasilkan setiap gejala. Kalau ada satu gejala yang tidak bisa dijelaskan, mungkin kamu sedang melihat dua masalah yang kebetulan bertetangga.') },
       { id: 'pakai', title: 'Pertanyaan yang memisahkan keduanya', body:
         p('Pada pengembalian ketiga, sebelum menulis perbaikan, jawab satu pertanyaan ini: “Kalau aku hanya boleh mengubah satu tempat di kode, apakah semua catatan ini ikut hilang?”',
           'Jawaban “ya” berarti kamu sudah menemukan akarnya, dan perbaikan di sana lebih murah daripada tiga tambalan. Jawaban “mustahil” berarti tiketnya terlalu gemuk. Ajak timmu memecahnya, dan sampaikan bahwa taksiran awal dibuat untuk judulnya saja.',
@@ -133,7 +142,8 @@ export const points: Point[] = [
     sections: [
       { id: 'benar-rasanya', title: 'Kenapa kalimat itu terasa masuk akal', body:
         p('Kamu punya gambaran tentang pemakai aplikasimu, dan orang di gambaran itu tenang. Ia duduk, sinyalnya penuh, baterainya cukup, dan ia menekan tombol satu kali lalu menunggu. Langkah QA tidak cocok dengan orang itu, sehingga terlihat seperti kasus buatan.',
-          'Sebagian dari penilaianmu benar. Hampir tidak ada orang yang sengaja menyalakan mode pesawat tepat setelah memesan tiket kereta. Yang keliru adalah kesimpulannya, karena kamu menilai ' + b('langkahnya') + ', padahal yang dilaporkan adalah ' + b('akibatnya') + '.') },
+          'Sebagian dari penilaianmu benar. Hampir tidak ada orang yang sengaja menyalakan mode pesawat tepat setelah memesan tiket kereta. Yang keliru adalah kesimpulannya, karena kamu menilai ' + b('langkahnya') + ', padahal yang dilaporkan adalah ' + b('akibatnya') + '.') +
+        p('Ada juga bias dari meja kerjamu. HP yang kamu pakai cenderung baru, jaringannya cepat, dan kamu mencoba aplikasi itu sambil duduk. Setelah ratusan kali begitu, pemakaian yang tenang terasa seperti satu-satunya pemakaian yang ada.') },
       { id: 'jalan-pintas', title: 'Langkah aneh adalah jalan pintas', body:
         p('Penguji tidak mungkin menunggu di dalam kereta sampai sinyalnya hilang di terowongan. Ia menyalakan mode pesawat karena itu meniru terowongan dalam satu detik. Begitu juga dengan mengubah jam, memutar layar, atau menutup paksa aplikasi. Semuanya cara cepat untuk menciptakan keadaan yang di dunia nyata datang sendiri.') +
         vs('Terjemahan langkah janggal', 'Yang ditulis QA', 'Yang terjadi di luar sana',
@@ -142,7 +152,8 @@ export const points: Point[] = [
           ['Aplikasi ditutup paksa', 'Baterai habis, atau ada telepon'],
           ['Jam HP diubah', 'Jam salah setel, atau pindah zona waktu'],
           ['Nama 200 huruf', 'Alamat lengkap ditempel di kolom nama']) +
-        p('Setelah diterjemahkan, kolom kanan berisi hari yang biasa saja.') },
+        p('Setelah diterjemahkan, kolom kanan berisi hari yang biasa saja.') +
+        p('Satu langkah buatan malah sering mewakili beberapa kejadian sekaligus. Menutup paksa aplikasi, misalnya, mewakili baterai habis, sistem yang membersihkan memori, dan anak kecil yang merebut HP. Penguji cukup menulis satu langkah yang paling mudah diulang, karena langkah yang mudah diulang akan memudahkanmu memperbaikinya.') },
       { id: 'biaya', title: 'Yang dibayar kalau catatannya ditutup', body:
         p('Kembali ke tiket kereta. Catatan QA berbunyi: “Bayar, nyalakan mode pesawat, buka lagi. Pesanan hilang, saldo berkurang.” Kamu menutupnya dengan alasan tidak wajar. Beberapa hari setelah terbit, orang yang membayar menjelang terowongan mengalami hal yang sama. Mereka tidak menyebut mode pesawat. Laporannya berbunyi, “Uang saya hilang, tiketnya tidak ada.”',
           'Laporan itu jauh lebih sulit ditelusuri. Tidak ada urutan langkah, tidak ada versi, dan pengirimnya sedang panik di peron. Bug-nya persis sama dengan yang tertulis rapi di tiket yang kamu tutup.',
@@ -152,7 +163,8 @@ export const points: Point[] = [
           'Kalau kamu buntu, tanyakan kepada penulis catatannya dengan nada ingin tahu: “Keadaan apa yang kamu bayangkan waktu mencoba ini?” Penguji yang berpengalaman hampir selalu punya jawabannya, hanya saja jarang ditulis karena dianggap sudah jelas.') +
         quad('Seberapa serius catatan aneh ini?', 'Kejadiannya boleh jarang. Kalau akibatnya berat, ia tetap di urutan depan.',
           ['Jarang terjadi', 'Sering terjadi'], ['Akibat berat', 'Akibat ringan'],
-          [['Tetap perbaiki', 'Uang terpotong tanpa tiket'], ['Perbaiki sekarang', 'Pesanan dobel saat layar lambat'], ['Catat, boleh menunggu', 'Ikon bergeser di layar terbelah'], ['Rapikan bersama', 'Teks terpotong di HP kecil']], 0) },
+          [['Tetap perbaiki', 'Uang terpotong tanpa tiket'], ['Perbaiki sekarang', 'Pesanan dobel saat layar lambat'], ['Catat, boleh menunggu', 'Ikon bergeser di layar terbelah'], ['Rapikan bersama', 'Teks terpotong di HP kecil']], 0) +
+        p('Perhatikan juga kotak kiri atas pada peta itu. Di sanalah banyak catatan aneh berada: jarang, tetapi sekali terjadi, seseorang kehilangan uang atau data. Untuk kotak ini, pertanyaan “seberapa sering?” kurang membantu. Pertanyaan yang lebih baik adalah “kalau terjadi sekali, apakah orang itu masih bisa pulih sendiri?” Kalau jawabannya tidak, sediakan jalan pulihnya, atau perbaiki penyebabnya sebelum terbit.') },
       { id: 'saat-benar', title: 'Kapan kalimat itu memang benar', body:
         p('Ada temuan yang tidak punya padanan sehari-hari. Kalau sebuah masalah hanya muncul ketika orang membongkar aplikasi di HP-nya sendiri, dan yang rusak hanya tampilan di HP itu, menundanya adalah keputusan yang sehat. Begitu juga dengan perangkat yang memang sudah tidak kalian dukung.',
           'Hati-hati dengan satu perkecualian. Kalau bongkaran itu membuat orang bisa mengubah harga atau melihat data milik orang lain, jarangnya pelaku tidak lagi menenangkan. Satu orang yang berniat sudah cukup.',
@@ -176,7 +188,9 @@ export const points: Point[] = [
       { id: 'ulangi', title: 'Langkah 1: ulangi persis seperti tertulis', body:
         p('Kamu mencoba jam 14.00 dan denda tidak muncul. Hampir saja kamu menulis “tidak terulang”. Lalu kamu membaca lagi: jam 06.30. Kamu menyiapkan data uji dengan jam itu, dan dendanya muncul.',
           'Perbedaan jamnya ternyata seluruh ceritanya. Server menyimpan waktu dalam UTC, tujuh jam di belakang Jakarta. Di suatu tempat, tanggal dihitung dari campuran keduanya: jatuh tempo dibaca menurut satu patokan, waktu pengembalian menurut patokan lain. Pada jam-jam pagi, tanggalnya berselisih satu hari.',
-          'Kalau kamu langsung mengurangi satu hari, pengembalian siang akan lolos meski terlambat. Kamu menukar satu bug dengan bug lain yang lebih sulit dilihat.') },
+          'Kalau kamu langsung mengurangi satu hari, pengembalian siang akan lolos meski terlambat. Kamu menukar satu bug dengan bug lain yang lebih sulit dilihat.') +
+        p('Ini alasan langkah pertama harus dikerjakan persis seperti tertulis, termasuk bagian yang tampak tidak penting. Penguji sering tidak tahu detail mana yang menentukan, jadi ia menulis semuanya. Kamu pun belum tahu. Selama masalahnya belum terulang, jangan membuang satu detail pun.',
+          'Kalau tetap tidak muncul setelah semua detail diikuti, mintalah penguji mengulangnya di depanmu. Perbedaan kecil, seperti akun yang dipakai atau data yang sudah ada sebelumnya, lebih cepat terlihat berdua.') },
       { id: 'akibat', title: 'Langkah 2: satu kalimat tentang akibatnya', body:
         p('Tulis siapa yang terkena dan apa yang ia alami: “Orang yang mengembalikan buku tepat waktu pada pagi hari ditagih denda yang tidak seharusnya.”',
           'Kalimat ini memaksa dua keputusan. Pertama, seberapa mendesak: ini menyangkut uang dan rasa adil, jadi ia naik ke atas daftar. Kedua, apa yang harus dibereskan selain kode. Kalau fiturnya sudah dipakai, mungkin ada denda keliru yang perlu dihapus.') },
@@ -197,7 +211,8 @@ export const points: Point[] = [
           'Aku menulis satu kalimat akibatnya bagi pengguna.',
           'Aku sudah mencari cara yang sama di tempat lain.',
           'Balasanku menyebut apa yang berubah dan apa yang perlu dicoba ulang.',
-          'Balasanku menyebut apa yang belum tersentuh.') },
+          'Balasanku menyebut apa yang belum tersentuh.') +
+        p('Kalau memungkinkan, tambahkan juga satu tes otomatis yang memakai jam 06.30. Tes itu menyimpan pelajaran hari ini di tempat yang tidak bisa lupa. Orang yang suatu hari merapikan fungsi tanggal akan langsung diberi tahu ketika kesalahan lama muncul kembali.') },
       { id: 'takaran', title: 'Takaran yang wajar', body:
         p('Untuk salah ketik, langkah pertama dan keempat cukup. Langkah ketiga juga punya batas. Kalau pencarianmu menemukan belasan tempat, perbaiki yang diminta tiket ini dan buat tiket lain untuk sisanya. Perbaikan yang terlalu lebar menjelang rilis membawa risikonya sendiri.',
           'Mulailah dari pengembalian berikutnya, dan kalau hanya sanggup menambah satu kebiasaan, pilih langkah ketiga. Di sanalah pengembalian yang belum terjadi bisa dicegah.') },
@@ -213,7 +228,8 @@ export const points: Point[] = [
       { id: 'pilih', title: 'Pilih satu, lalu buka riwayatnya', body:
         p('Jangan mengandalkan ingatan. Ingatan menyimpan rasa kesalnya dengan baik dan menghilangkan detailnya. Cari tiket yang paling sering kembali, buka riwayatnya, lalu baca dari bawah ke atas dengan segelas minuman di samping.',
           'Kalau timmu tidak memakai tiket, carilah percakapan. Mungkin ada satu grup yang berisi “sudah ya” dan “masih ada nih” bergantian selama berhari-hari.',
-          'Setelah ketemu, jawab pertanyaan berikut secara tertulis. Kalimat pendek saja, asal jujur.') },
+          'Setelah ketemu, jawab pertanyaan berikut secara tertulis. Kalimat pendek saja, asal jujur.') +
+        p('Pilih tiket yang ceritanya sudah selesai. Tiket yang masih berjalan sulit dilihat dengan tenang, karena kamu masih berada di dalamnya dan setiap jawaban terasa seperti pembelaan.') },
       { id: 'satu', title: 'Pertanyaan 1 dan 2: apa yang kembali, dan kapan mulai mirip', body:
         p(b('Pada pengembalian ke berapa catatannya mulai terdengar sama?') + ' Kalau jawabannya kedua atau ketiga, berarti petunjuk tentang akarnya sudah ada sejak awal dan kamu butuh waktu untuk mendengarnya. Kalau catatannya tidak pernah mirip, mungkin tiketnya memuat terlalu banyak pekerjaan dalam satu judul.',
           b('Berapa pengembalian yang berasal dari perbaikanmu sendiri?') + ' Ini pertanyaan yang agak perih. Perbaikan yang merusak bagian lain biasanya lahir dari tergesa-gesa, atau dari kode yang sulit dipahami bahkan oleh penulisnya. Dua penyebab itu meminta obat berbeda: waktu yang cukup, atau kode yang dirapikan dulu.') },
@@ -225,7 +241,8 @@ export const points: Point[] = [
           ['Kalian duduk bersama', 'Tulisan tidak cukup membawa maksud', 'Ajak bertemu sepuluh menit di pengembalian kedua'],
           ['Orang lain ikut melihat', 'Kamu terlalu dekat dengan kodenya', 'Pinjam mata rekan lebih cepat'],
           ['Tidak pernah ditutup, hanya dilupakan', 'Masalahnya mungkin tidak sepenting itu', 'Tanyakan nilainya sebelum mulai']) +
-        p('Kolom ketiga adalah hadiahnya. Apa pun yang akhirnya berhasil kemungkinan besar sudah bisa dilakukan beberapa putaran sebelumnya.') },
+        p('Kolom ketiga adalah hadiahnya. Apa pun yang akhirnya berhasil kemungkinan besar sudah bisa dilakukan beberapa putaran sebelumnya.') +
+        p('Kalau yang menutupnya adalah gabungan dua hal, tulis keduanya beserta urutannya. Sering kali percakapan datang lebih dulu, lalu penulisan ulang menyusul, karena baru setelah berbicara kalian tahu apa yang seharusnya ditulis.') },
       { id: 'perasaan', title: 'Pertanyaan 4 dan 5: apa yang terjadi di antara kalian', body:
         p(b('Bagaimana nada balasanmu berubah dari awal sampai akhir?') + ' Coba bandingkan balasan pertama dan terakhir. Kalau makin lama makin pendek, mungkin percakapannya sudah berhenti sebelum masalahnya selesai. Kalau makin panjang dan makin rinci, kalian justru mulai saling mengerti.',
           b('Apa yang diketahui penemu bug itu sejak awal, tetapi baru kamu dengar belakangan?') + ' Sering ada satu informasi yang terselip, misalnya jenis perangkat, contoh pengguna, atau kekhawatiran yang ia anggap terlalu sepele untuk ditulis. Kalau kamu tidak tahu jawabannya, kamu bisa menanyakannya sekarang. Pertanyaannya masih menarik meski tiketnya sudah lama tertutup.') +
@@ -233,7 +250,8 @@ export const points: Point[] = [
           ['Akar belum ketemu', 4, 'Ditambal di tempat gejalanya muncul.'],
           ['Permintaan kabur', 3, 'Kata “sesuai” diartikan berbeda.'],
           ['Terburu-buru menutup', 4, 'Jalur lain tidak sempat dicoba.'],
-          ['Komunikasi macet', 2, 'Balasan makin pendek.']) },
+          ['Komunikasi macet', 2, 'Balasan makin pendek.']) +
+        p('Lihat baris yang titiknya paling banyak di versimu sendiri. Kalau “terburu-buru menutup” menang, obatnya ada pada cara kamu menyatakan selesai. Kalau “permintaan kabur” yang menang, obatnya berada di awal pekerjaan, jauh sebelum QA menyentuhnya. Satu baris saja cukup untuk dikerjakan, karena empat baris biasanya saling memengaruhi.') },
       { id: 'jangan', title: 'Kalau jawabannya terasa seperti dakwaan', body:
         p('Refleksi ini mudah tergelincir menjadi daftar kesalahan. Kalau kamu mulai menulis “aku memang ceroboh”, hapus dan ganti dengan kejadian: “Aku menutup tiket tanpa mencoba akun kedua.” Kalimat pertama tidak bisa dikerjakan. Kalimat kedua bisa.',
           'Berlaku juga untuk orang lain di dalam riwayat itu. “Permintaannya tidak jelas” lebih berguna kalau ditulis sebagai “kami tidak pernah menyepakati apa yang terjadi saat pesanan dibatalkan”. Sekarang ada satu hal yang bisa disepakati.',

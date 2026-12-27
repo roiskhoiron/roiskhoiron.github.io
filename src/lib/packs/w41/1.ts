@@ -63,7 +63,8 @@ export const points: Point[] = [
           ['Tombol terdorong keluar layar', 'Bagian sebelahnya menolak menyempit'],
           ['Lingkaran atau kotak kosong', 'Datanya tidak ada dan tidak punya pengganti'],
           ['Semua teks tampak kebesaran', 'Pengguna memperbesar huruf di HP-nya']) +
-        p('Ini dugaan, dan masih perlu dicocokkan. Tetapi dengan satu kali melihat, kamu sudah tahu bahwa datanya sah dan tampilannya yang belum siap. Kamu tidak perlu menelusuri server lebih dulu.') },
+        p('Ini dugaan, dan masih perlu dicocokkan. Tetapi dengan satu kali melihat, kamu sudah tahu bahwa datanya sah dan tampilannya yang belum siap. Kamu tidak perlu menelusuri server lebih dulu.') +
+        p('Satu pemeriksaan lagi menghemat banyak waktu: tanyakan apakah anggota lain juga mengalaminya. Kalau hanya satu nama, kemungkinan besar bentuk datanya yang istimewa. Kalau semua kartu rusak sejak pagi, lihat dulu apa yang berubah pada rilis terakhir.') },
       { id: 'sepuluh', title: 'Sepuluh menit pertama', body:
         story('Dari tangkapan layar ke kabar yang berguna', 'Pembagian menitnya contoh. Urutannya menolong orang di meja depan lebih dulu.',
           { at: 'Menit 0–1', title: 'Akui yang terlihat', text: '“Betul, nomornya tidak terbaca. Kucek sekarang.”', mood: 'up' },
@@ -85,7 +86,8 @@ export const points: Point[] = [
         p('Tambalan boleh dipakai kalau layanannya macet. Catat saja bahwa itu sementara, beri tanggal untuk membukanya lagi, dan pilih tambalan yang tidak mengubah data.') },
       { id: 'sesudah', title: 'Kapan ini benar-benar error', body:
         p('Jangan juga menganggap setiap layar berantakan sebagai urusan panjang teks. Kalau namanya tampil sebagai deretan simbol aneh, mungkin ada masalah penyandian huruf. Kalau nama yang muncul milik orang lain, tinggalkan tata letaknya dan perlakukan sebagai gangguan serius, karena data anggota bisa terlihat oleh yang tidak berhak.',
-          'Untuk kasus nama panjang, sisakan satu hal setelah semuanya pulih. Simpan nama karangan yang kamu pakai untuk meniru kerusakan itu. Lain kali, kamu bisa menjalankannya sebelum petugas membuka layar, dan pertanyaan “ini error, ya?” kamu ajukan sendiri lebih dulu.') },
+          'Untuk kasus nama panjang, sisakan satu hal setelah semuanya pulih. Simpan nama karangan yang kamu pakai untuk meniru kerusakan itu. Lain kali, kamu bisa menjalankannya sebelum petugas membuka layar, dan pertanyaan “ini error, ya?” kamu ajukan sendiri lebih dulu.') +
+        p('Kabari juga petugas yang pertama melapor ketika perbaikannya sudah terpasang. Ia meluangkan waktu untuk memotret layar di tengah antrean, dan laporannya lebih jelas daripada kebanyakan tiket. Satu kalimat “sudah beres, terima kasih potretnya” membuat laporan berikutnya datang secepat yang ini. Kalau ia merasa laporannya hilang di grup, lain kali ia akan mengakalinya sendiri dengan catatan kertas, dan kamu tidak akan pernah tahu.') },
     ],
   },
   {
@@ -107,7 +109,8 @@ export const points: Point[] = [
       { id: 'kenapa', title: 'Mengapa kecocokan terasa seperti kebenaran', body:
         p('Mencocokkan layar dengan gambar punya ujung yang jelas. Kamu bisa menaruh keduanya berdampingan dan menunjuk bagian yang meleset. Setiap perbaikan membuatnya semakin mirip, lalu ada saat ketika tidak ada lagi yang bisa dikerjakan. Rasanya tuntas.',
           'Mencocokkan layar dengan kenyataan tidak punya ujung seperti itu. Tidak ada gambar pembanding untuk pengemudi tanpa penilaian. Yang ada hanya pertanyaan: apakah penumpang masih mengerti apa yang ia lihat?',
-          'Wajar kalau perhatianmu lari ke pekerjaan yang ukurannya jelas. Karena itu pertanyaan kedua perlu dijadwalkan dengan sengaja. Ia tidak akan datang dari rasa belum selesai.') },
+          'Wajar kalau perhatianmu lari ke pekerjaan yang ukurannya jelas. Karena itu pertanyaan kedua perlu dijadwalkan dengan sengaja. Ia tidak akan datang dari rasa belum selesai.') +
+        p('Ada cara sederhana untuk menandai batasnya. Saat layarmu sudah cocok dengan gambar, sebut keadaannya dengan lengkap: “sudah sesuai rancangan, untuk pengemudi dengan foto dan penilaian”. Keterangan di belakang koma itu membuatmu mendengar sendiri apa yang belum diperiksa.') },
       { id: 'lain', title: 'Penjahit dan satu ukuran badan', body:
         p('Penjahit yang menerima foto baju di majalah menghadapi hal serupa. Foto itu memperlihatkan baju pada satu tubuh, dengan satu pose dan satu pencahayaan. Penjahit tidak menyalin lebar bajunya. Ia mencari aturannya: bagian mana yang harus pas, bagian mana yang jatuh longgar, di mana kancing mengikuti dada.',
           'Dari aturan itu ia bisa membuat baju yang sama untuk badan yang berbeda. Kalau ia menyalin angka dari foto, bajunya hanya cocok untuk orang di majalah.',
@@ -119,7 +122,8 @@ export const points: Point[] = [
           ['Bintang 4,9', 'Kalau belum ada penilaian, tulis “Baru”?'],
           ['Foto bulat', 'Bagian mana yang dipotong kalau fotonya memanjang?'],
           ['Nomor polisi di kanan', 'Selalu utuh, walau nama kendaraannya panjang?']) +
-        p('Baris yang bisa kamu isi sendiri dengan yakin, isi saja. Baris yang jawabannya mengubah pengalaman orang, tanyakan. Biasanya hanya tersisa dua atau tiga, dan sekali terjawab bisa dipakai lagi di layar lain.') },
+        p('Baris yang bisa kamu isi sendiri dengan yakin, isi saja. Baris yang jawabannya mengubah pengalaman orang, tanyakan. Biasanya hanya tersisa dua atau tiga, dan sekali terjawab bisa dipakai lagi di layar lain.') +
+        p('Aturan yang sudah terjawab layak ditulis sebagai kalimat, di tiket atau di samping gambarnya. Kalimat itu juga berguna untuk penguji, yang tidak bisa menebak apakah nama terpotong itu kerusakan atau memang keinginan kalian.') },
       { id: 'retak', title: 'Ketika satu contoh sudah cukup', body:
         p('Prinsip ini kehilangan tenaganya pada layar yang isinya tidak berganti. Poster acara, halaman sambutan, atau spanduk dengan teks tetap memang untuk ditiru persis. Contohnya adalah seluruh kenyataannya, setidaknya sampai teksnya diterjemahkan ke bahasa lain.',
           'Ada juga rancangan yang disertai catatan lengkap tentang perilaku setiap bagian. Di situ aturannya sudah ditulis dan tugasmu mengikutinya.',
@@ -155,11 +159,13 @@ export const points: Point[] = [
         ul('Akibatnya kecil, misalnya jarak yang kurang enak dilihat: catat dan biarkan.',
           'Akibatnya sedang, misalnya nama tidak terbaca utuh: beri jalan untuk melihat versi lengkapnya.',
           'Akibatnya berat, misalnya nama salah tercetak di ijazah atau tertukar dengan siswa lain: perbaiki, walau hanya satu orang.') +
-        p('Biaya pencegahannya juga sering lebih murah daripada yang dibayangkan. Mengizinkan teks turun baris sejak awal kerap hanya soal tidak mengunci tinggi kotaknya. Yang mahal adalah membongkarnya setelah sepuluh layar lain meniru kotak yang sama.') },
+        p('Biaya pencegahannya juga sering lebih murah daripada yang dibayangkan. Mengizinkan teks turun baris sejak awal kerap hanya soal tidak mengunci tinggi kotaknya. Yang mahal adalah membongkarnya setelah sepuluh layar lain meniru kotak yang sama.') +
+        p('Tiga pertanyaan ini juga mengubah cara tim berbicara. “Jarang kok” menutup pembahasan dengan satu kata. “Akibatnya apa, biayanya berapa?” membuka jalan untuk memutuskan bersama, termasuk memutuskan untuk tidak melakukan apa-apa.') },
       { id: 'cek', title: 'Periksa datanya, berhenti menebak', body:
         p('Kalau kamu punya akses yang sah ke datanya, pertanyaan tentang jarang bisa dijawab dalam beberapa menit. Kamu cukup meminta hitungannya, tanpa menampilkan nama siapa pun: berapa yang lebih dari 25 huruf, berapa yang tanpa spasi, berapa huruf yang terpanjang.') +
         quote('“Dari 1.200 siswa, 87 namanya lebih dari 25 huruf dan 41 hanya satu kata. Yang terpanjang 46 huruf.”') +
-        p('Angka dalam kutipan itu contoh. Kalimat berbentuk seperti itu mengakhiri perdebatan yang tadinya hanya berisi dugaan. Kalau kamu tidak punya aksesnya, minta orang yang berwenang menjalankan hitungan tersebut.') },
+        p('Angka dalam kutipan itu contoh. Kalimat berbentuk seperti itu mengakhiri perdebatan yang tadinya hanya berisi dugaan. Kalau kamu tidak punya aksesnya, minta orang yang berwenang menjalankan hitungan tersebut.') +
+        p('Perhatikan juga dari mana datanya berasal. Kalau aplikasinya baru dipakai satu sekolah, hitungan itu menggambarkan sekolah tersebut saja. Daerah lain bisa punya kebiasaan memberi nama yang berbeda. Hitung ulang ketika penggunanya bertambah.') },
       { id: 'benar', title: 'Saat “jarang” memang boleh jadi alasan', body:
         p('Mitos ini berisi sedikit kebenaran. Tidak ada tampilan yang indah untuk semua kemungkinan, dan mengejarnya bisa menghabiskan waktu yang lebih berguna di tempat lain. Nama 90 huruf boleh tampil canggung.',
           'Syaratnya dua. Pertama, kelangkaannya sudah diperiksa atau setidaknya diakui sebagai dugaan. Kedua, yang terjadi pada kasus langka itu hanya janggal, dan orangnya masih bisa membaca, menekan, serta menyelesaikan urusannya. Kalau dua syarat itu terpenuhi, tulis keputusannya di satu baris dan lanjutkan. Kamu membiarkannya dengan mata terbuka.') },
@@ -186,7 +192,8 @@ export const points: Point[] = [
           'Ulangi dengan isi sangat sedikit, lalu dengan huruf diperbesar.',
           'Letakkan ketiga potret berdampingan dengan gambar rancangan.',
           'Lingkari tiga hal saja: teks bertabrakan, teks terpotong, dan tombol yang tidak bisa ditekan.') +
-        p('Memperbesar huruf bisa dilakukan lewat pengaturan tampilan di HP. Di peramban, coba perbesar sampai 200 persen. Pedoman aksesibilitas web memakai angka itu sebagai patokan: teks harus tetap bisa dipakai saat dibesarkan dua kali lipat.') },
+        p('Memperbesar huruf bisa dilakukan lewat pengaturan tampilan di HP. Di peramban, coba perbesar sampai 200 persen. Pedoman aksesibilitas web memakai angka itu sebagai patokan: teks harus tetap bisa dipakai saat dibesarkan dua kali lipat.') +
+        p('Beri nama yang jelas pada setiap potret, misalnya tiket-panjang-sebelum dan tiket-panjang-sesudah. Kedengarannya sepele, tetapi dua hari kemudian kamu akan menatap tiga gambar yang mirip dan lupa mana yang sudah dibetulkan. Kalau ketiga isi bisa disimpan sebagai data contoh di proyekmu, lakukan sekarang, supaya layar berikutnya tidak perlu mengetiknya dari awal.') },
       { id: 'hasil', title: 'Membaca hasilnya', body:
         p('Pada layar tiket tadi, misalkan inilah yang kamu temukan:') +
         vs('Tiket kereta setelah tiga percobaan', 'Yang terpotret', 'Artinya',
@@ -214,7 +221,8 @@ export const points: Point[] = [
           'Pertanyaan untuk desainer sudah terkirim, dua atau tiga saja.') },
       { id: 'batas', title: 'Yang tidak tertangkap', body:
         p('Tiga isi ini tidak memeriksa semuanya. Keadaan sedang dimuat, gagal dimuat, tulisan dari kanan ke kiri, dan daftar berisi ribuan baris butuh percobaan sendiri. Anggap ini saringan pertama: murah, bisa diulang, dan cukup kasar untuk menangkap kerusakan yang paling sering dikeluhkan.',
-          'Untuk layar dengan teks yang tidak pernah berubah, cukup percobaan ketiga. Orang tetap bisa memperbesar huruf di sana.') },
+          'Untuk layar dengan teks yang tidak pernah berubah, cukup percobaan ketiga. Orang tetap bisa memperbesar huruf di sana.') +
+        p('Berapa lama semuanya? Untuk layar pertama mungkin setengah jam, karena kamu masih menyiapkan isinya. Layar berikutnya jauh lebih cepat. Kalau kamu hanya sempat menjalankan satu, pilih isi yang sangat panjang di layar 360 titik. Itu satu percobaan dengan peluang terbesar menemukan sesuatu.') },
     ],
   },
   {
@@ -240,7 +248,8 @@ export const points: Point[] = [
         ul(b('“Dari formulir lain yang kutiru.”') + ' Ini jawaban yang sangat umum. Banyak pola formulir berasal dari tempat yang orangnya hampir selalu punya nama keluarga.',
           b('“Supaya datanya rapi.”') + ' Tanyakan rapi untuk siapa. Data yang seragam bentuknya bisa penuh dengan isian karangan.',
           b('“Sistem tujuan yang mewajibkan.”') + ' Alasan ini kuat, misalnya untuk tiket penerbangan. Pemesannya tetap perlu diberi tahu cara mengisi kalau namanya satu kata.',
-          b('“Tidak tahu, sudah begitu sejak dulu.”') + ' Aturannya layak dibuka lagi. Mungkin tidak ada lagi yang membutuhkannya.') },
+          b('“Tidak tahu, sudah begitu sejak dulu.”') + ' Aturannya layak dibuka lagi. Mungkin tidak ada lagi yang membutuhkannya.') +
+        p('Coba juga pertanyaan lanjutannya: apa yang akan rusak kalau aturan itu dicabut besok? Kalau kamu bisa menyebut satu proses nyata, aturannya punya alasan. Kalau jawabannya hanya “rasanya aneh kalau tidak ada”, kamu mungkin sedang menjaga kebiasaan yang pemiliknya sudah lama pergi.') },
       { id: 'peta', title: 'Letakkan pengalamanmu di peta', body:
         quad('Akibat formulir yang kaku', 'Mulai dari kotak yang disorot: orangnya terhalang dan tidak ada yang tahu.',
           ['Ada yang melapor', 'Tidak ada yang melapor'], ['Orangnya terhalang', 'Hanya terlihat janggal'],
@@ -248,7 +257,8 @@ export const points: Point[] = [
         p('Contohmu sebagai pengguna masuk kotak mana? Contohmu sebagai pembuat? Kebanyakan orang mengingat kotak kiri atas dan lupa bahwa kotak kanan atas juga terisi, sebab memang tidak ada yang melaporkannya.') },
       { id: 'dibetulkan', title: 'Pertanyaan keempat: apakah pernah dibetulkan?', body:
         p('Kalau pernah, cari tahu pemicunya. Sering kali perubahan terjadi setelah satu orang yang tepat ikut mengalaminya, misalnya atasan yang namanya satu kata. Itu pengingat bahwa masalah ini baru terasa nyata ketika punya wajah.',
-          'Kalau belum pernah, tanyakan apakah pembuatnya tahu. Laporan singkat dengan potret layar bisa berguna: apa yang kamu isi, apa yang ditolak, dan bagaimana kamu melewatinya. Sebagai orang yang juga membuat aplikasi, kamu tahu betapa berharganya laporan yang sejelas itu.') },
+          'Kalau belum pernah, tanyakan apakah pembuatnya tahu. Laporan singkat dengan potret layar bisa berguna: apa yang kamu isi, apa yang ditolak, dan bagaimana kamu melewatinya. Sebagai orang yang juga membuat aplikasi, kamu tahu betapa berharganya laporan yang sejelas itu.') +
+        p('Jangan lupa kemungkinan ketiga: sudah dibetulkan di satu tempat, lalu muncul lagi di tempat lain. Formulir pendaftaran menerima satu nama, tetapi formulir perubahan data masih menuntut dua. Orang yang sama akhirnya terhalang di pintu kedua. Kalau ini yang kamu temukan, catat semua layar yang meminta nama, sebab perbaikannya baru selesai ketika semuanya sepakat.') },
       { id: 'langkah', title: 'Satu langkah untuk hari ini', body:
         p('Buka satu formulir yang pernah kamu buat, atau yang kamu pakai setiap hari di tempat kerja. Coba daftarkan orang rekaan bernama “Sri”, di lingkungan percobaan, tanpa mengakali apa pun.',
           'Kalau ia diterima, lihat bagaimana namanya tampil di halaman berikutnya. Kalau ia ditolak, baca pesan penolakannya dengan suara keras, seolah kamu mengatakannya langsung kepada orangnya di depan meja. Kalimat yang terasa tidak pantas diucapkan biasanya menunjukkan aturan yang perlu diubah.',
