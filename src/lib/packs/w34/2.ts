@@ -23,7 +23,8 @@ export const points: Point[] = [
         p('Saat memutuskan menunggu, orang biasanya membandingkan dua hal: merapikan sekarang atau merapikan nanti, dengan anggapan pekerjaannya sama. Anggapan itu keliru. Pekerjaan yang ditunda tumbuh selama ditunda.') +
         range('Taksiran membereskan harga paket', 'Angka contoh untuk menunjukkan arah, tanpa pengukuran.', 'hari', 15,
           { name: 'Awal tahun', from: 2, to: 3 }, { name: 'Pertengahan', from: 4, to: 7, note: 'aturan bertambah' }, { name: 'Akhir tahun', from: 7, to: 14, note: 'asal aturan mulai lupa' }) +
-        p('Rentangnya melebar karena yang bertambah juga ketidaktahuan. Orang yang menulis pengecualian vegetarian masih ingat alasannya pada bulan itu. Sepuluh bulan kemudian, tidak ada yang berani menghapusnya, karena tidak ada yang tahu apakah masih dipakai.') },
+        p('Rentangnya melebar karena yang bertambah juga ketidaktahuan. Orang yang menulis pengecualian vegetarian masih ingat alasannya pada bulan itu. Sepuluh bulan kemudian, tidak ada yang berani menghapusnya, karena tidak ada yang tahu apakah masih dipakai.') +
+        p('Bagian yang mahal di akhir tahun nanti adalah bertanya. Menghapus satu pengecualian bisa selesai dalam semenit, sedangkan memastikan bahwa ia boleh dihapus mungkin butuh dua hari menunggu jawaban dapur.') },
       { id: 'pisahkan', title: 'Pisahkan yang butuh tenang dari yang tidak', body:
         p('Daftar perapian akhir tahun biasanya mencampur dua jenis pekerjaan. Mengubah cara menu disimpan di basis data memang butuh rencana dan jam sepi. Memberi nama pada angka jumlah minimal tidak butuh jam sepi sama sekali.',
           'Karena tercampur dalam satu daftar dengan satu tanggal, yang kecil ikut menunggu yang besar. Itu seperti menunda mengganti lampu dapur sampai seluruh rumah direnovasi. Keluarkan yang kecil dari daftar, dan sebagian beban langsung bisa dikerjakan di sela tiket biasa.') +
@@ -192,7 +193,8 @@ export const points: Point[] = [
         p('Huruf diberikan berdasarkan bentuk pekerjaan, terlepas dari penting atau tidaknya. Memilih mana yang layak dikerjakan adalah tahap lain. Sekarang kamu hanya mencari tahu apa saja yang ada di tanganmu.') +
         fig('Cara memberi huruf', 'Dua pertanyaan, dijawab dari kiri ke kanan. Ragu antara K dan P, pilih P.',
           row(ask('Selesai dalam sejam?'), arr('ya'), node('K', 'tempel ke tiket')),
-          row(ask('Bisa dibagi dengan aman?'), arr('ya'), node('P', 'potong satu bagian', true), arr('tidak'), node('B', 'siapkan proposal'))) },
+          row(ask('Bisa dibagi dengan aman?'), arr('ya'), node('P', 'potong satu bagian', true), arr('tidak'), node('B', 'siapkan proposal'))) +
+        p('Kalau ragu antara P dan B, tanyakan apakah aplikasinya tetap aman dipakai seandainya pekerjaan berhenti setelah bagian pertama. Jawaban ya berarti P.') },
       { id: 'contoh', title: 'Daftar aplikasi parkir', body:
         p('Berikut daftar sebuah aplikasi parkir gedung setelah diberi huruf. Pemberian huruf untuk delapan baris ini sebaiknya tidak lebih dari lima belas menit. Kalau satu baris diperdebatkan lebih dari dua menit, beri tanda tanya dan lanjut.') +
         table(['Yang ingin dirapikan', 'Huruf', 'Alasan'],

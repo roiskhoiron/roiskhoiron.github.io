@@ -40,7 +40,8 @@ export const points: Point[] = [
         p('Sampaikan kekurangan itu kepada tim sejak awal. Kalau orang membayangkan modul yang bersih dalam sebulan, mereka akan kecewa pada minggu kedua. Kalau mereka tahu yang akan terlihat hanyalah satu bagian kecil di setiap tiket, kemajuannya terasa sesuai janji.') },
       { id: 'mulai', title: 'Mulai dari minggu yang sekarang', body:
         p('Buka daftar tiketmu untuk beberapa hari mendatang. Pasti ada minimal satu yang melewati kode yang ingin kamu benahi. Tulis satu perapian kecil di samping tiket itu, lengkap dengan alasan kenapa ia membantu.',
-          'Kalau ternyata bulan sepi benar-benar datang, anggap sebagai bonus. Kamu akan memasukinya dengan daftar yang sudah lebih pendek, dan dengan pengalaman bahwa perapian tidak bergantung padanya.') },
+          'Kalau ternyata bulan sepi benar-benar datang, anggap sebagai bonus. Kamu akan memasukinya dengan daftar yang sudah lebih pendek, dan dengan pengalaman bahwa perapian tidak bergantung padanya.') +
+        p('Setelah tiketnya selesai, lihat kembali catatanmu. Kalau perapian itu benar-benar membantu, kamu punya contoh untuk ditunjukkan kepada rekan setim. Kalau tidak membantu, pilih yang lebih dekat dengan jalur tiket pada kesempatan berikutnya.') },
     ],
   },
   {
@@ -175,7 +176,8 @@ export const points: Point[] = [
           'Pekerjaan yang terikat musim juga berbeda. Mengubah cara stok dihitung memang sebaiknya jauh dari awal tahun ajaran. Di sana tanggal dipilih karena risikonya, dan alasan itu tetap berlaku tahun berikutnya. Pastikan saja rencana itu punya pemilik dan orang yang menyetujui harganya.') },
       { id: 'uji', title: 'Uji satu kalimat', body:
         p('Sebelum menulis tanggal, lengkapi kalimat ini: “Kali ini akan berhasil karena ____ sudah berbeda.” Kalau yang terisi hanya nama bulan, letakkan spidolnya.',
-          'Kalau kamu bisa mengisinya dengan ukuran, isi, atau orang yang menunggu, silakan tulis. Rencana itu mungkin tetap menghadapi gangguan, tetapi setidaknya kamu tidak sedang mengulang percobaan yang sama sambil berharap hasil lain.') },
+          'Kalau kamu bisa mengisinya dengan ukuran, isi, atau orang yang menunggu, silakan tulis. Rencana itu mungkin tetap menghadapi gangguan, tetapi setidaknya kamu tidak sedang mengulang percobaan yang sama sambil berharap hasil lain.') +
+        p('Ajak orang yang dulu membatalkan ikut mengisi titik-titiknya. Ia tahu apa yang akan datang pada bulan itu, dan jawabannya mungkin menghemat satu putaran kekecewaan.') },
     ],
   },
   {
@@ -208,7 +210,8 @@ export const points: Point[] = [
           ['Setahun terakhir kita punya tiga minggu longgar,', 'Fakta dari catatan, bisa diperiksa siapa saja.'],
           ['dan setengah minggu terpakai untuk perapian,', 'Kebiasaan nyata tim saat ada celah.'],
           ['sedangkan daftar kita butuh delapan minggu.', 'Kebutuhan yang selama ini kita bayangkan akan muat.']) +
-        p('Dengan laju itu, daftar yang sama butuh belasan tahun, dan selama itu isinya terus bertambah. Tidak perlu memperhalus kesimpulannya. Menunggu waktu luang sudah terbukti tidak cukup untuk tim ini.') },
+        p('Dengan laju itu, daftar yang sama butuh belasan tahun, dan selama itu isinya terus bertambah. Tidak perlu memperhalus kesimpulannya. Menunggu waktu luang sudah terbukti tidak cukup untuk tim ini.') +
+        p('Kalau angkamu ternyata lebih ramah, misalnya sepuluh minggu longgar dan daftar yang hanya butuh dua, kesimpulannya pun berubah. Kamu bisa menjadwalkan perapian dengan tenang, karena rencananya bertumpu pada catatan. Hitungan yang jujur boleh mendukung jawaban mana pun.') },
       { id: 'obrolan', title: 'Bawa ke tim, geser pertanyaannya', body:
         p('Tunjukkan dua angka itu, lalu diam sebentar. Biasanya seseorang akan berkata, “Berarti tidak akan pernah selesai dong.” Itulah saatnya mengganti pertanyaan “kapan” dengan “bagaimana”.') +
         ol('Mana dari daftar delapan minggu ini yang bisa dicoret tanpa ada yang rugi?',

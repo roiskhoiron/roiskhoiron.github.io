@@ -12,7 +12,8 @@ export const points: Point[] = [
       { id: 'salah', title: 'Pertanyaan yang selalu dijawab ya', body:
         p('Selama ini kesepakatan biasanya ditutup dengan “sudah sepakat, ya?” Pertanyaan itu sopan dan cepat. Sayangnya, setiap orang bisa menjawab “ya” dengan jujur, sebab ia memang setuju dengan gambar di kepalanya.',
           'Definisi mengalami nasib serupa. Katakan kamu menulis di papan: “Selesai artinya pekerjaan telah memenuhi semua kebutuhan.” Tidak ada yang akan membantah. Kalimat itu hanya memindahkan kabutnya dari kata “selesai” ke kata “memenuhi” dan “kebutuhan”.',
-          'Yang kamu perlukan adalah pertanyaan yang tidak bisa dijawab tanpa mengeluarkan gambarnya.') },
+          'Yang kamu perlukan adalah pertanyaan yang tidak bisa dijawab tanpa mengeluarkan gambarnya.') +
+        p('Begitu juga dengan “ada yang belum jelas?” Orang yang gambarnya keliru tidak merasa ada yang belum jelas. Ia akan diam, dan diamnya kamu baca sebagai tanda beres.') },
       { id: 'tanya', title: 'Satu permintaan yang membuka semuanya', body:
         p('Bayangkan tim kecil yang membuat aplikasi untuk peminjaman alat pertanian di sebuah desa. Kartu yang dibahas: tombol perpanjang sewa traktor. Alih-alih menjelaskan, kamu meminta sesuatu.') +
         quote('“Anggap kartu ini sudah selesai. Coba masing-masing ceritakan satu hal yang bisa kita lihat saat itu juga.”') +
@@ -24,7 +25,8 @@ export const points: Point[] = [
       { id: 'jalan', title: 'Mengapa permintaan ini bekerja', body:
         p('Kata “lihat” memaksa orang meninggalkan penilaian. Kamu tidak bisa melihat “memenuhi kebutuhan”. Kamu bisa melihat petani, layar ponsel, dan daftar yang tercentang. Begitu orang harus menyebut benda, perbedaan yang tadinya halus menjadi kasar dan mudah ditunjuk.',
           'Kata “saat itu juga” menambahkan waktu. Tanpa itu, orang produk bisa bercerita tentang petani yang senang dan semua orang akan setuju bahwa memang itu tujuannya. Dengan tambahan waktu, muncul pertanyaan yang lebih tajam: apakah petani itu sudah ada di sawah ketika kodemu baru digabungkan?',
-          'Kata “satu hal” menjaga jawabannya tetap pendek. Orang tidak merasa sedang diuji, dan putarannya selesai sebelum kopi dingin.') },
+          'Kata “satu hal” menjaga jawabannya tetap pendek. Orang tidak merasa sedang diuji, dan putarannya selesai sebelum kopi dingin.') +
+        p('Kamu bisa menguji kekuatan ketiganya dengan menghilangkannya satu per satu. Tanpa “lihat”, kamu akan menerima harapan. Tanpa “saat itu juga”, kamu menerima tujuan jangka panjang. Tanpa “satu hal”, kamu menerima ceramah, dan orang ketiga sudah lupa apa kata orang pertama.') },
       { id: 'temuan', title: 'Yang ikut terungkap', body:
         p('Sering kali permintaan contoh membawa bonus. Dalam cerita traktor tadi, penguji mungkin berkata, “Jadi waktu kamu bilang selesai, itu tanda aku boleh mulai? Kukira itu tanda aku sudah terlambat.” Selama ini ia bekerja terburu-buru setiap kali mendengar kata itu, dan kamu tidak pernah tahu.',
           'Temuan seperti ini tidak akan keluar dari definisi, sebab ia menyangkut apa yang dirasakan dan dilakukan orang sesudah mendengar sebuah kata. Beri tempat untuknya. Kalau ada yang berkata “oh, pantas”, berhentilah dan tanyakan lanjutannya.') +
@@ -35,7 +37,8 @@ export const points: Point[] = [
       { id: 'pilih', title: 'Dari tiga gambar ke satu pilihan', body:
         p('Setelah tiga gambar tergeletak, jangan buru-buru memutuskan mana yang benar. Urutkan menurut waktu: kode masuk, daftar tercentang, petani memakainya. Lalu tanyakan untuk kartu ini saja, “Kalau besok ada yang bertanya sudah selesai atau belum, titik mana yang kita pakai?”',
           'Pilihannya boleh berbeda untuk kartu lain. Perubahan yang hanya dilihat pengurus koperasi mungkin cukup sampai daftar uji. Perubahan yang akan diumumkan di balai desa harus menunggu petani bisa memakainya.',
-          'Kalau tidak tercapai satu pilihan, sebutkan saja ketiga titiknya dengan nama yang berbeda. Ketidaksepakatan yang terlihat jauh lebih mudah dikelola daripada kesepakatan yang semu.') },
+          'Kalau tidak tercapai satu pilihan, sebutkan saja ketiga titiknya dengan nama yang berbeda. Ketidaksepakatan yang terlihat jauh lebih mudah dikelola daripada kesepakatan yang semu.') +
+        p('Tulis pilihannya di kartu itu juga, dengan kata-kata orang yang mengucapkannya. “Selesai kalau petani bisa memperpanjang dari ponselnya” lebih mudah diingat daripada nomor tahap. Orang yang tidak hadir pun bisa langsung membayangkannya tanpa bertanya apa yang tadi dibahas.') },
       { id: 'batas', title: 'Jangan dipakai untuk semua hal', body:
         p('Meminta contoh pada setiap kartu akan membuat rapatmu panjang dan orang mulai menjawab asal. Pakai untuk pekerjaan yang melibatkan lebih dari satu peran, menyentuh orang luar, atau pernah menimbulkan “lho, kukira”.',
           'Perhatikan juga nadanya. Pertanyaan ini mudah berubah menjadi kuis kalau kamu sudah menyimpan jawaban yang kamu anggap benar. Ikutlah menjawab, dan akui kalau jawabanmu ternyata yang paling jauh dari pelanggan. Sesudah itu orang lain akan lebih berani menyebut gambar mereka apa adanya.') },
@@ -52,7 +55,8 @@ export const points: Point[] = [
         p('Misalkan kalian sedang membahas fitur tukar jadwal untuk aplikasi perawat. Orang yang mengurus kebutuhan rumah sakit membayangkan dua perawat bertukar jaga lewat ponsel, lalu kepala ruangan melihat namanya sudah berganti. Penguji membayangkan daftar uji yang penuh centang, termasuk kasus dua orang menukar jadwal yang sama.',
           'Giliranmu. Di kepalamu ada kalimat “kodenya sudah digabungkan”, dan baru sekarang kalimat itu terdengar aneh. Tidak ada perawat di dalamnya. Tidak ada jadwal. Hanya ada kamu dan layarmu, beberapa hari sebelum adegan yang mereka ceritakan.') +
         fig('Tiga jawaban di garis waktu', 'Jawabanmu berdiri paling kiri. Selama ini tidak ada yang melihatnya.',
-          row(node('Jawabanmu', 'Kode digabungkan', true), arr('beberapa hari'), node('Penguji', 'Daftar tercentang'), arr('beberapa hari'), node('Pendamping', 'Perawat bertukar jaga'))) },
+          row(node('Jawabanmu', 'Kode digabungkan', true), arr('beberapa hari'), node('Penguji', 'Daftar tercentang'), arr('beberapa hari'), node('Pendamping', 'Perawat bertukar jaga'))) +
+        p('Selama ini kamu mungkin mengucapkan kalimat itu puluhan kali dalam laporan harian. Baru setelah dua cerita lain diletakkan di sebelahnya, kamu bisa mendengar apa yang tidak ada di dalamnya.') },
       { id: 'terjadi', title: 'Apa yang sedang terjadi', body:
         p('Kamu baru melihat jarak antara kalimatmu dan telinga orang lain. Jarak itu sudah ada sejak lama, tetapi baru kali ini ketiga ujungnya diucapkan dalam satu menit.',
           'Rasa malu yang muncul wajar saja. Ia datang karena kamu mengira posisimu adalah penanya, orang yang sudah tahu. Ternyata pertanyaanmu cukup baik untuk mengenai dirimu juga. Itu tanda pertanyaannya bekerja.',
@@ -62,7 +66,8 @@ export const points: Point[] = [
           'Kamu menyebut hal yang seharusnya terjadi, padahal yang ditanya adalah hal yang biasa kamu sebut selesai.',
           'Kamu menambahkan “tentu saja setelah diuji” yang tidak pernah kamu ucapkan pada laporan-laporan sebelumnya.',
           'Kamu tergoda melempar giliran kepada orang lain lagi.') +
-        p('Dorongan itu manusiawi. Hampir tidak ada orang yang suka menjadi yang paling berbeda di dalam ruangan, terlebih saat ia yang memulai pembicaraannya.') },
+        p('Dorongan itu manusiawi. Hampir tidak ada orang yang suka menjadi yang paling berbeda di dalam ruangan, terlebih saat ia yang memulai pembicaraannya.') +
+        p('Kalau kamu menangkap salah satunya, tarik napas dan ingat pertanyaan yang kamu ajukan sendiri. Yang diminta adalah hal yang terlihat ketika kamu biasa menyebut pekerjaanmu selesai. Jawabannya tidak perlu bagus. Ia perlu benar, supaya orang lain bisa menempatkan diri terhadapnya.') },
       { id: 'jawab', title: 'Jawab apa adanya', body:
         p('Ucapkan jawaban yang sebenarnya, lalu sebutkan jaraknya. Dua kalimat sudah cukup, dan sedikit tawa boleh ikut.') +
         chat('Jawaban yang membuka jalan', 'Mengakui jarak dulu, membahas solusinya belakangan.',
@@ -79,7 +84,8 @@ export const points: Point[] = [
         p('Sesudah itu lanjutkan rapatnya. Kamu tidak perlu menyelesaikan seluruh persoalan bahasa tim hari itu. Satu fitur dengan satu titik yang jelas sudah merupakan kemajuan yang bisa dirasakan semua orang.') },
       { id: 'lain', title: 'Kalau suasananya berbeda', body:
         p('Kadang jawaban pertama datang dari atasan, lalu semua orang mengulang jawaban itu dengan kata yang sedikit lain. Kalau itu terjadi, jangan mengejar di tempat. Besoknya tanyakan satu per satu, atau pada kesempatan berikutnya minta semua orang menulis lebih dulu.',
-          'Kadang juga ada yang menanggapi dengan bercanda, “Masa gitu aja dibahas.” Terima candaannya dan tunjuk garis waktu di papan. Jarak beberapa hari antara kotak paling kiri dan paling kanan biasanya menjawab sendiri, tanpa kamu perlu membela pertanyaanmu.') },
+          'Kadang juga ada yang menanggapi dengan bercanda, “Masa gitu aja dibahas.” Terima candaannya dan tunjuk garis waktu di papan. Jarak beberapa hari antara kotak paling kiri dan paling kanan biasanya menjawab sendiri, tanpa kamu perlu membela pertanyaanmu.') +
+        p('Dan kalau ternyata jawabanmu sama persis dengan mereka, nikmati saja. Kalian baru menghabiskan dua menit untuk memastikan sesuatu yang sebelumnya hanya kalian harapkan. Pakai pertanyaan yang sama untuk fitur berikutnya yang melibatkan orang baru, karena kesamaan hari ini belum tentu berlaku bagi orang yang belum pernah ikut menjawab.') },
     ],
   },
   {
@@ -103,7 +109,8 @@ export const points: Point[] = [
       { id: 'lain', title: 'Bidang lain sudah lama memakainya', body:
         p('Penjahit tidak meminta pelanggan mendefinisikan “longgar”. Ia menyodorkan pita ukur, atau menyuruh pelanggan mencoba baju yang sudah ada lalu bertanya, “Mau selonggar ini?” Tukang cat memberi kartu warna, sebab “krem yang hangat” bisa berarti sepuluh kaleng yang berbeda.',
           'Guru yang memberi tugas karangan sering menemukan hal yang sama. Kriteria “gunakan bahasa yang menarik” dibaca murid sebagai banyak kata sifat. Setelah guru menunjukkan dua paragraf dan bertanya mana yang lebih menarik dan mengapa, pekerjaan mereka berubah.',
-          'Dalam pembuatan perangkat lunak, tulisan kebutuhan yang disertai contoh masukan dan hasilnya juga cenderung lebih mudah diuji. “Diskon dihitung dengan benar” sulit diperiksa. “Belanja seratus ribu dengan diskon sepuluh persen menjadi sembilan puluh ribu” bisa diperiksa siapa saja.') },
+          'Dalam pembuatan perangkat lunak, tulisan kebutuhan yang disertai contoh masukan dan hasilnya juga cenderung lebih mudah diuji. “Diskon dihitung dengan benar” sulit diperiksa. “Belanja seratus ribu dengan diskon sepuluh persen menjadi sembilan puluh ribu” bisa diperiksa siapa saja.') +
+        p('Yang menarik, contoh hitungan tadi langsung mengundang pertanyaan lanjutan. Bagaimana kalau ongkos kirimnya ikut dihitung? Definisi “dengan benar” tidak pernah memancing pertanyaan itu.') },
       { id: 'baik', title: 'Contoh yang baik punya pinggiran', body:
         p('Satu contoh yang mulus belum cukup. Kalau kamu hanya bertanya tentang keadaan biasa, dua orang bisa menyebut contoh yang sama dan tetap berbeda pendapat di pinggirannya.') +
         hub('Menggali dari satu contoh', 'Ajukan dua atau tiga saja. Pilih yang paling mungkin menimbulkan beda pendapat.', 'Contoh biasa', 'Kamar dibersihkan setelah tamu pulang',
@@ -133,7 +140,8 @@ export const points: Point[] = [
     sections: [
       { id: 'rasa', title: 'Mengapa jawabannya terasa seperti bukti', body:
         p('Bertanya terasa seperti memeriksa. Setelah melakukannya, kamu merasa sudah memenuhi kewajiban, dan tanggung jawab seolah berpindah ke orang yang menjawab. Di banyak tempat kerja, “kan sudah kutanya” memang diterima sebagai pembelaan yang sah.',
-          'Jawaban “paham” juga enak didengar oleh kedua pihak. Yang bertanya boleh lanjut, yang menjawab boleh pergi. Karena enak, jarang ada yang memeriksa seberapa banyak isi di dalamnya.') },
+          'Jawaban “paham” juga enak didengar oleh kedua pihak. Yang bertanya boleh lanjut, yang menjawab boleh pergi. Karena enak, jarang ada yang memeriksa seberapa banyak isi di dalamnya.') +
+        p('Mitos ini juga dipelihara oleh pengalaman yang tampak mendukungnya. Sebagian besar orang yang berkata paham memang akhirnya mengerjakan dengan benar, karena tugasnya mudah atau mereka bertanya kepada orang lain belakangan. Kamu mencatatnya sebagai bukti bahwa pertanyaanmu bekerja, padahal hasilnya mungkin akan sama tanpa pertanyaan itu.') },
       { id: 'tiga', title: 'Tiga orang di balik satu jawaban', body:
         p('Seorang pengurus koperasi menjelaskan cara mengisi formulir pinjaman kepada tiga anggota baru, lalu bertanya, “Paham, ya?” Ketiganya menjawab “paham”.') +
         table(['Yang terjadi di kepalanya', 'Yang terdengar'],
@@ -144,7 +152,8 @@ export const points: Point[] = [
         p('Empat keadaan menghasilkan satu bunyi. Kalau kamu hanya memegang bunyinya, kamu tidak punya cara untuk tahu sedang berhadapan dengan yang mana. Baris kedua paling sulit, sebab orangnya sendiri tidak tahu bahwa ada yang keliru. Ia tidak menyembunyikan apa pun darimu.') },
       { id: 'harga', title: 'Akibat memegang jawaban kosong', body:
         p('Formulir yang salah isi baru ketahuan seminggu kemudian. Anggota harus datang lagi, pengurus mengulang penjelasan yang sama, dan pencairan pinjamannya mundur. Yang terasa ganjil, pengurus dan anggota sama-sama merasa sudah melakukan bagiannya.',
-          'Ada akibat lain bagi orang yang sungkan tadi. Setelah telanjur berkata paham, ia makin sulit bertanya. Pertanyaan yang wajar pada menit pertama akan terdengar memalukan pada hari ketiga, karena ia harus lebih dulu mengakui bahwa jawabannya kemarin tidak benar.') },
+          'Ada akibat lain bagi orang yang sungkan tadi. Setelah telanjur berkata paham, ia makin sulit bertanya. Pertanyaan yang wajar pada menit pertama akan terdengar memalukan pada hari ketiga, karena ia harus lebih dulu mengakui bahwa jawabannya kemarin tidak benar.') +
+        p('Kamu sendiri juga kehilangan sesuatu, yaitu kabar tentang penjelasanmu. Kalau tiga dari sepuluh anggota salah mengisi bagian yang sama, besar kemungkinan penjelasan atau formulirnya yang membingungkan. Selama jawabannya selalu “paham”, pola itu tidak akan pernah sampai ke mejamu.') },
       { id: 'isi', title: 'Tanyakan sesuatu yang harus diisi', body:
         p('Jalan keluarnya adalah mengganti bentuk pertanyaannya. Pertanyaan ya atau tidak meminta persetujuan. Pertanyaan isian meminta orang menunjukkan gambarnya.') +
         vs('Mengubah bentuk pertanyaan', 'Ya atau tidak', 'Harus diisi',
@@ -152,7 +161,8 @@ export const points: Point[] = [
           ['“Sudah jelas?”', '“Dokumen apa yang akan Bapak bawa besok?”'],
           ['“Bisa, kan?”', '“Kira-kira bagian mana yang paling lama?”'],
           ['“Ada pertanyaan?”', '“Apa yang paling mungkin membuat orang salah isi?”']) +
-        p('Pertanyaan terakhir punya kelebihan bagi orang yang sungkan. Ia boleh membicarakan “orang” yang salah isi, tanpa harus mengaku bahwa orang itu dirinya.') },
+        p('Pertanyaan terakhir punya kelebihan bagi orang yang sungkan. Ia boleh membicarakan “orang” yang salah isi, tanpa harus mengaku bahwa orang itu dirinya.') +
+        p('Pilih satu saja, yang jawabannya paling menentukan hasil. Mengajukan keempatnya sekaligus akan terasa seperti pemeriksaan. Untuk formulir pinjaman, bagian yang paling sering salah diisi adalah tempat terbaik untuk menaruh pertanyaanmu, sebab di sanalah jawaban yang keliru paling merugikan orangnya.') },
       { id: 'kuis', title: 'Supaya tidak terdengar seperti ujian', body:
         p('Pertanyaan isian bisa membuat orang tegang kalau disampaikan dengan nada guru yang sedang mengetes. Taruh bebannya di pihakmu: “Aku mau memastikan penjelasanku tidak ada yang terlewat. Boleh ceritakan nanti mulainya dari mana?” Kalimat ini jujur, sebab yang sedang diperiksa memang penjelasanmu.',
           'Kalau jawabannya keliru, betulkan bagian penjelasannya. “Oh, itu tadi memang belum kusebut” hampir selalu ada benarnya. Sesudah itu minta sekali lagi untuk bagian yang keliru saja, tanpa mengulang semuanya dari awal.',
@@ -172,7 +182,8 @@ export const points: Point[] = [
     sections: [
       { id: 'mengapa', title: 'Mengapa menulis lebih dulu', body:
         p('Kalau kamu bertanya lisan, orang pertama yang menjawab akan mewarnai semua jawaban sesudahnya. Orang kedua menyesuaikan sedikit, orang ketiga berkata “sama”. Pengaruhnya makin besar kalau orang pertama adalah atasan atau yang paling senior.',
-          'Menulis secara bersamaan memutus rantai itu. Setiap jawaban sudah jadi sebelum siapa pun mendengar jawaban orang lain. Orang yang pendiam pun mendapat ruang yang sama besarnya dengan orang yang cepat bicara.') },
+          'Menulis secara bersamaan memutus rantai itu. Setiap jawaban sudah jadi sebelum siapa pun mendengar jawaban orang lain. Orang yang pendiam pun mendapat ruang yang sama besarnya dengan orang yang cepat bicara.') +
+        p('Ada manfaat kedua yang baru terasa setelah mencobanya. Menulis memaksa orang memilih kata. Bayangan yang samar terasa utuh selama ia tinggal di kepala, dan mendadak berlubang ketika harus menjadi satu kalimat. Sebagian peserta akan menemukan keraguannya sendiri sebelum mendengar tulisan siapa pun.') },
       { id: 'contoh', title: 'Contoh pekerjaan: papan jadwal imunisasi', body:
         p('Kita pakai satu pekerjaan dari awal sampai akhir. Sebuah puskesmas ingin menampilkan jadwal imunisasi di aplikasinya. Yang hadir empat orang: pengembang, penguji, bidan koordinator, dan pengurus produk. Pekerjaannya tampak sederhana dan semua sudah siap berkata sepakat.') +
         p('Kamu membagikan kertas kecil dan membacakan kalimat pembukanya:') +
@@ -184,7 +195,8 @@ export const points: Point[] = [
           ['Bacakan.', 'Satu per satu, apa adanya, tanpa komentar.'],
           ['Urutkan.', 'Dari yang paling awal terjadi ke yang paling akhir.'],
           ['Sepakati.', 'Pilih jawaban mana yang dipakai untuk pekerjaan ini.']) +
-        p('Pada langkah kedua, mulailah dari orang yang paling jarang berbicara dan akhiri dengan yang paling senior. Larangan berkomentar berlaku untuk semua. “Oh, menarik” pun sebaiknya ditahan, karena orang berikutnya akan ingin terdengar sama menariknya.') },
+        p('Pada langkah kedua, mulailah dari orang yang paling jarang berbicara dan akhiri dengan yang paling senior. Larangan berkomentar berlaku untuk semua. “Oh, menarik” pun sebaiknya ditahan, karena orang berikutnya akan ingin terdengar sama menariknya.') +
+        p('Pada langkah ketiga, letakkan kertasnya di meja atau di papan dan biarkan semua orang menggesernya. Kalau dua kertas terjadi pada saat yang sama, tumpuk saja. Kegiatan menggeser ini membuat perbedaan terasa sebagai urutan, sehingga tidak ada orang yang merasa jawabannya kalah.') },
       { id: 'hasil', title: 'Hasil dan cara membacanya', body:
         p('Inilah yang mungkin tertulis di keempat kertas, setelah diurutkan.') +
         table(['Urutan', 'Tulisan di kertas', 'Dari'],
@@ -199,7 +211,8 @@ export const points: Point[] = [
           `${b('Semua kertas sama persis.')} Bagus, kalian memang sepaham. Ucapkan terima kasih dan lanjutkan rapatnya.`,
           `${b('Ada yang tidak mau menulis.')} Biarkan ia menjawab lisan, tetapi pada giliran pertama supaya tidak terbawa jawaban lain.`,
           `${b('Muncul perdebatan saat dibacakan.')} Hentikan dengan ramah: “Kita urutkan dulu, debatnya setelah semua terbaca.”`) +
-        p('Untuk rapat jarak jauh, minta semua orang mengetik jawabannya di kolom obrolan tanpa menekan kirim. Setelah satu menit, beri aba-aba supaya semuanya mengirim bersamaan.') },
+        p('Untuk rapat jarak jauh, minta semua orang mengetik jawabannya di kolom obrolan tanpa menekan kirim. Setelah satu menit, beri aba-aba supaya semuanya mengirim bersamaan.') +
+        p('Jebakan yang paling halus datang dari kamu sendiri, yaitu memilihkan jawaban di langkah terakhir. Kalau kamu sudah tahu titik mana yang ingin dipakai, katakan sebagai usul dan tanyakan siapa yang akan kesulitan dengan titik itu. Orang yang mengangkat tangan di sini sedang menghemat waktu kalian semua.') },
       { id: 'cek', title: 'Lembar siap pakai', body:
         checks('Sebelum dan sesudah tiga menit itu',
           'Aku memilih satu pekerjaan saja.',
@@ -220,14 +233,16 @@ export const points: Point[] = [
     sections: [
       { id: 'ingat', title: 'Cari saat hening itu', body:
         p('Ingatlah satu rapat, obrolan, atau bahkan musyawarah keluarga ketika satu pertanyaan mengubah arah pembicaraan. Catat bunyi pertanyaannya sedekat mungkin dengan aslinya, siapa yang mengajukannya, dan apa yang terjadi dalam satu menit sesudahnya.',
-          'Besar kemungkinan pertanyaannya pendek dan terdengar biasa. Mungkin yang mengajukannya anak magang, tamu, atau orang dari bagian lain. Perhatikan hal itu. Orang yang paling jauh dari pembahasan sering paling mudah melihat bagian yang belum terisi, karena ia tidak punya tebakan otomatis untuk menutupinya.') },
+          'Besar kemungkinan pertanyaannya pendek dan terdengar biasa. Mungkin yang mengajukannya anak magang, tamu, atau orang dari bagian lain. Perhatikan hal itu. Orang yang paling jauh dari pembahasan sering paling mudah melihat bagian yang belum terisi, karena ia tidak punya tebakan otomatis untuk menutupinya.') +
+        p('Kalau tidak ada yang teringat, pakai kebalikannya. Ingat satu pembahasan panjang yang ternyata berujung pada hasil yang salah, lalu bayangkan pertanyaan apa yang seandainya diajukan akan menghentikannya di menit kelima.') },
       { id: 'macam', title: 'Apa yang sebenarnya dibuka', body:
         p('Tiga pertanyaan di bawah sering muncul dalam cerita semacam ini. Masing-masing membuka bagian yang berbeda. Cocokkan dengan pertanyaan yang kamu ingat.') +
         table(['Pertanyaan', 'Yang dipaksa keluar', 'Cocok saat'],
           ['“Contohnya seperti apa?”', 'Kejadian nyata', 'Semua bicara dengan istilah'],
           ['“Siapa yang memakainya pertama kali?”', 'Orang dan urutan', 'Penggunanya “semua orang”'],
           ['“Kalau gagal, yang terlihat apa?”', 'Batas dan akibat', 'Semua hanya membahas keadaan lancar']) +
-        p('Pertanyaan ketiga paling jarang diajukan, sebab terdengar pesimis. Untuk panitia wisata sekolah, misalnya, ia berbunyi: “Kalau busnya terlambat, orang tua tahunya dari mana?” Dalam satu kalimat, seluruh urusan kabar yang belum dipikirkan muncul ke permukaan.') },
+        p('Pertanyaan ketiga paling jarang diajukan, sebab terdengar pesimis. Untuk panitia wisata sekolah, misalnya, ia berbunyi: “Kalau busnya terlambat, orang tua tahunya dari mana?” Dalam satu kalimat, seluruh urusan kabar yang belum dipikirkan muncul ke permukaan.') +
+        p('Mungkin pertanyaan yang kamu ingat tidak cocok dengan satu baris pun. Tambahkan saja baris baru untuk dirimu sendiri: apa bunyinya, dan apa yang dipaksa keluar olehnya. Lama-lama kamu akan punya kumpulan kecil yang sesuai dengan cara bicara di tempatmu.') },
       { id: 'tahan', title: 'Pertanyaan yang pernah kamu tahan', body:
         p('Sekarang bagian yang lebih jujur. Ingat satu pertanyaan yang tidak jadi kamu ajukan, lalu belakangan ternyata penting. Apa yang menahanmu?') +
         ul(`${b('Takut terdengar bodoh.')} Kamu mengira semua orang sudah tahu. Kemungkinan ada dua atau tiga orang lain yang memikirkan hal yang sama dan menunggu seseorang memulai.`,
@@ -244,7 +259,8 @@ export const points: Point[] = [
           'Kalau kamu tidak ingat satu pun pertanyaan yang ditahan, tanyakan kepada rekan yang pendiam. Bisa jadi kebebasan yang kamu rasakan belum merata.') },
       { id: 'jawab', title: 'Apa yang dilakukan ruangan sesudahnya', body:
         p('Pertanyaan yang bagus bisa sia-sia kalau disambut dengan buruk. Ingat lagi kejadian yang kamu tulis di awal. Setelah hening, apakah seseorang mencoba menjawab dengan contoh? Atau ada yang berkata “nanti saja kita bahas”, lalu tidak pernah dibahas?',
-          'Tanggapan itulah yang menentukan apakah pertanyaan serupa akan muncul lagi. “Wah, belum terpikir, coba kita lihat” mengajari ruangan bahwa bertanya itu berguna. “Itu detail” mengajari sebaliknya dalam waktu dua detik.') },
+          'Tanggapan itulah yang menentukan apakah pertanyaan serupa akan muncul lagi. “Wah, belum terpikir, coba kita lihat” mengajari ruangan bahwa bertanya itu berguna. “Itu detail” mengajari sebaliknya dalam waktu dua detik.') +
+        p('Ingat juga siapa yang memberi tanggapan pertama. Biasanya bukan isi jawabannya yang diingat orang, tetapi wajah orang yang paling dihormati di ruangan itu. Kalau orang itu kamu, tanggapan dua detikmu punya pengaruh yang lebih panjang daripada seluruh penjelasan sesudahnya.') },
       { id: 'langkah', title: 'Siapkan satu untuk dibawa', body:
         p('Pilih satu pertanyaan dari tabel di atas dan ubah menjadi kalimat yang terasa wajar di mulutmu. Kalau “siapa yang memakainya pertama kali?” terdengar kaku, coba “orang pertama yang bakal buka ini siapa, ya?”',
           'Bawa ke satu pembicaraan dalam beberapa hari ini dan ajukan sebelum pertengahan waktu, supaya masih ada ruang untuk membahas jawabannya. Setelah itu diam, dan biarkan heningnya bekerja. Orang yang menjawab lebih dulu biasanya butuh beberapa detik untuk menyadari bahwa ia sedang menebak.',

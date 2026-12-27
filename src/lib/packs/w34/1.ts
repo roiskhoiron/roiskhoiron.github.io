@@ -146,7 +146,7 @@ export const points: Point[] = [
           ['Kalau ditunda', 'Rapat ricuh', '“Kodenya makin susah”'],
           ['Bukti selesai', 'Laporannya bisa dibuka', 'Percaya saja']) +
         p('Memilih kolom tengah adalah keputusan yang wajar bagi orang yang sangat peduli sekalipun. Ia peduli pada anggota koperasi, dan dengan informasi di tabel itu, pilihannya sudah tepat. Yang kurang ada di kolom ketiga, dan kamulah orang yang bisa mengisinya.') +
-        p('Coba perhatikan pula kapan kolom ketiga itu dibaca. Ketua koperasi mungkin punya beberapa menit di antara dua rapat. Kalau dalam waktu sesingkat itu akibat penundaan tidak terlihat, ia akan memakai apa yang tersedia, yaitu jumlah orang yang menunggu. Kamu dan aku pun memilih dengan cara serupa saat membayar tagihan: yang jatuh tempo besok didahulukan.') },
+        p('Coba perhatikan pula kapan kolom ketiga itu dibaca. Ketua koperasi mungkin punya beberapa menit di antara dua rapat. Kalau dalam waktu sesingkat itu akibat penundaan tidak terlihat, ia akan memakai apa yang tersedia, yaitu jumlah orang yang menunggu. Hampir semua orang memilih dengan cara serupa saat membayar tagihan: yang jatuh tempo besok didahulukan.') },
       { id: 'harga', title: 'Harga dari mempercayai mitos ini', body:
         ul('Kamu berhenti menjelaskan, karena “percuma”. Risikonya lalu hanya diketahui tim teknis.',
           'Kamu mulai merapikan diam-diam. Ketika ada yang rusak, kepercayaan ikut rusak.',
