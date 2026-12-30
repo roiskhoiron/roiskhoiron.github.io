@@ -28,7 +28,8 @@ export const points: Point[] = [
           row(node('“Bus kedua datang”', 'kabar dari sekolah'), arr('dicari'), node('“Rusak kalau rute lebih dari satu”', 'catatan di kode', true), arr(), node('Jawaban jujur', 'di hari yang sama'))) },
       { id: 'jujur', title: 'Jujur kepada siapa?', body:
         p('Kepada orang berikutnya, tentu. Juga kepada orang yang meminta. Mengatakan “ini bisa dipakai besok, dengan syarat busnya tetap satu” memberi mereka kesempatan untuk berkata, “Oh, bulan depan sudah dua.” Percakapan sepuluh detik itu bisa mengubah pilihanmu saat itu juga.',
-          'Dan jujur kepada dirimu sendiri. Kalau kamu kesulitan menjawab kapan sesuatu akan rusak, artinya kamu mengambil jalan yang ujungnya belum kamu lihat. Kadang itu tetap pilihan yang harus diambil. Setidaknya kamu mengambilnya sambil tahu, dan bisa menulis “belum tahu batasnya” supaya orang lain ikut waspada.') },
+          'Dan jujur kepada dirimu sendiri. Kalau kamu kesulitan menjawab kapan sesuatu akan rusak, artinya kamu mengambil jalan yang ujungnya belum kamu lihat. Kadang itu tetap pilihan yang harus diambil. Setidaknya kamu mengambilnya sambil tahu, dan bisa menulis “belum tahu batasnya” supaya orang lain ikut waspada.',
+          'Kejujuran seperti ini tidak membuatmu terlihat kurang mampu. Orang yang mempekerjakanmu jauh lebih terganggu oleh kejutan daripada oleh batasan yang disebut di depan. Batasan yang sudah diketahui bisa dimasukkan ke rencana, sedangkan kejutan hanya bisa diterima.') },
       { id: 'tidak-perlu', title: 'Tempat aturan ini boleh ditinggal', body:
         p('Papan penunjuk hanya berguna di jalan yang akan dilewati lagi. Skrip yang dijalankan sekali untuk memindahkan data lalu dihapus tidak membutuhkannya. Purwarupa untuk satu kali demo juga tidak, asalkan kodenya benar-benar dibuang sesudahnya.',
           'Syarat terakhir itu perlu diperhatikan. Purwarupa punya kebiasaan disukai, lalu dipakai, lalu menjadi aplikasi sungguhan. Begitu ada yang berkata “ini saja dilanjutkan”, saat itulah empat jawaban tadi harus ditulis, sebelum orang lain mulai membangun di atasnya.',
@@ -78,6 +79,10 @@ export const points: Point[] = [
         p('Apa pun bentuk akhirnya, tinggalkan kalimat yang bisa ditemukan orang yang mencari kata “harga khusus”:') +
         pre('// Harga khusus diisi langsung di data pelanggan, belum ada halamannya\n// dan belum ada masa berlaku. Rusak kalau harga perlu berakhir\n// otomatis. Pemegang: dimas. Dilihat lagi: 2028-02-01.') +
         p('Lalu balas pemiliknya dengan satu kalimat: sudah siap untuk besok, dan yang untuk lima warung dijadwalkan kapan. Dengan begitu janji yang kamu buat kepada kode juga diketahui oleh manusia yang akan menagihnya.') },
+      { id: 'telanjur', title: 'Kalau kamu telanjur mengetiknya', body:
+        p('Mungkin kamu membaca ini setelah barisnya terpasang. Tidak perlu panik dan tidak perlu mencabutnya malam ini. Harga warung itu benar, janjinya terpenuhi, dan kerusakannya belum ada. Yang kurang hanya keterangannya.',
+          'Besok pagi, sebelum membuka tugas baru, lakukan dua hal. Tambahkan catatan dengan syaratnya di atas baris tersebut. Lalu tanyakan kepada pemilik apakah akan ada warung kedua. Selama baru satu baris dan belum ada kode lain yang meniru caranya, menggantinya nanti tetap murah.',
+          'Waspadai peniru pertama. Begitu ada orang kedua yang menulis nomor pelanggan langsung di kode karena melihat contohmu, itu tanda bahwa langkah tengahnya sudah waktunya dikerjakan.') },
       { id: 'tidak', title: 'Kalau jawabannya sebaiknya tidak', body:
         p('Ada kalanya jalan pintasnya menyentuh hal yang tidak boleh ditebak: hitungan pajak, hak akses, data orang lain. Di sana, menawar waktu lebih jujur daripada menyelesaikan malam ini. Tawarkan jalan luar: warung itu ditagih dengan harga biasa besok, lalu selisihnya dikembalikan kasir setelah fiturnya siap.',
           'Orang sering menerima tawaran semacam itu. Yang mereka butuhkan adalah janji kepada pelanggannya terpenuhi, dan kode hanyalah salah satu cara untuk memenuhinya.') },
@@ -115,6 +120,9 @@ export const points: Point[] = [
         p('Sebagian syarat bisa diperiksa oleh programnya sendiri. Dengan satu baris, papan penunjuk itu berbunyi ketika keadaannya terlampaui:') +
         pre('// Benar selama peserta per hari di bawah 300: dikirim satu per satu.\nif (peserta.length > 300) catatPeringatan("Pengingat bisa terlambat", peserta.length);') +
         p('Angka tiga ratus di sini contoh, dan sebaiknya datang dari pengukuranmu sendiri. Pilih peringatan yang sampai ke orang, jangan yang tenggelam di antara ribuan catatan lain. Untuk keadaan yang akan menghasilkan data salah, menghentikan proses dengan pesan jelas lebih baik daripada melanjutkan diam-diam.') },
+      { id: 'letak', title: 'Letakkan papan di mulut jalan', body:
+        p('Syarat yang bagus pun percuma kalau orang baru membacanya setelah melewati jembatan. Letakkan di tempat keputusan diambil. Untuk anggapan yang menyangkut satu fungsi, komentar di atas fungsinya sudah tepat. Untuk anggapan yang menyangkut seluruh aplikasi, seperti jumlah cabang, tulis juga di halaman depan dokumentasi proyek.',
+          'Beberapa syarat perlu sampai ke luar tim. Admin yang bisa menambah kelas ke-300 lewat layarnya harus melihat batas itu di layar yang sama. Ia tidak membuka kodemu, dan ia yang pertama kali membawa truknya.') },
       { id: 'batas', title: 'Yang tidak bisa dijaga oleh syarat', body:
         p('Kamu hanya bisa menulis syarat yang terpikir. Anggapan yang paling dalam justru sering tidak terasa sebagai anggapan. Jadi jangan menganggap daftar syarat sebagai gambaran lengkap. Saat keadaan besar berubah, tetap lakukan pemeriksaan menyeluruh.',
           'Syarat juga tidak menggantikan pemilik dan tanggal untuk hal yang sudah pasti akan terjadi. Kalau bulan depan aturan pajaknya berganti, tulis tanggalnya. Kalimat “rusak kalau” paling cocok untuk hal yang mungkin terjadi, entah kapan.',
@@ -136,7 +144,8 @@ export const points: Point[] = [
         receipt('Nota untuk cabang yang belum ada', 'Contoh. Semua barisnya dibayar sebelum satu pelanggan pun memesan.', 'dua bulan tanpa pemesanan',
           ['Tabel dan halaman cabang', 'dua pekan'], ['Pilihan mata uang', 'satu pekan'], ['Peran yang bisa diatur sendiri', 'dua pekan'], ['Pelanggan yang tetap menelepon', 'setiap hari']) +
         p('Ada biaya yang datang belakangan. Kode untuk hal yang belum ada tetap harus dirawat, diuji, dan dipahami. Kalau cabang kedua akhirnya dibuka, bentuknya sering berbeda dari bayanganmu: mungkin berupa waralaba dengan kas terpisah. Modul cabang yang dulu dibangun dengan susah payah terpaksa dibongkar juga.',
-          'Jadi menolak jalan pintas pun bisa menghasilkan utang. Bentuknya kerumitan yang belum terpakai, dan utang jenis ini jarang dicurigai karena tampilannya rapi.') },
+          'Jadi menolak jalan pintas pun bisa menghasilkan utang. Bentuknya kerumitan yang belum terpakai, dan utang jenis ini jarang dicurigai karena tampilannya rapi.',
+          'Belum lagi pelajaran yang tertunda. Selama dua bulan itu tidak ada satu pun pelanggan yang mencoba memesan, sehingga tidak ada yang memberi tahu bahwa mereka sebenarnya ingin memilih tukang cukurnya, dan sama sekali tidak peduli pada alamat cabang.') },
       { id: 'beda', title: 'Yang sebenarnya membedakan', body:
         p('Ambil dua orang yang sama-sama menulis satu cabang langsung di kode. Yang pertama menyimpannya tanpa sepatah kata. Yang kedua memberi tahu pemiliknya, menulis “benar selama cabangnya satu”, dan mengumpulkan semua yang bergantung pada anggapan itu di satu berkas. Kodenya hampir sama. Akibatnya bagi orang berikutnya sangat berbeda.') +
         dots('Empat cara membangun hal yang sama', 'Makin banyak titik, makin siap ketika keadaannya berubah. Ini penilaian kasar, sekadar untuk membandingkan.',
@@ -193,6 +202,7 @@ export const points: Point[] = [
       { id: 'jadi', title: 'Hasil akhirnya', body:
         pre("// DILEWATI: tanggal libur ditulis di sini, belum dari kalender admin.\n// RUSAK KALAU: masuk tahun 2028, atau ada perubahan cuti bersama.\n// TODO(sinta, 2027-12-01): isi libur 2028 atau buat kalendernya.\nconst LIBUR = ['2027-08-17', '2027-11-10', '2027-12-25'];\n\nif (LIBUR.every((t) => t < hariIni())) {\n  catatPeringatan('Daftar libur habis, periksa LIBUR di jadwal.js');\n}") +
         p('Baris ketiga menggabungkan nama dan tanggal dalam format yang bisa dicari skrip. Empat jawaban muat dalam tiga baris komentar. Pakai bentuk yang sudah disepakati timmu, karena isinya lebih penting daripada labelnya.',
+          'Bandingkan dengan kata “sementara” di versi awal. Kodenya tidak bertambah pintar, tanggalnya tetap tiga. Yang bertambah adalah pengetahuan orang berikutnya: ia tahu apa yang kurang, kapan akan terasa, dan kepada siapa harus bertanya.',
           'Potongan terakhir adalah bonus. Karena keadaan rusaknya bisa diperiksa program, kamu menyuruh program memeriksanya. Peringatan muncul begitu semua tanggal di daftar sudah lewat. Tidak semua syarat bisa dijaga begini, tetapi kalau bisa, beberapa baris ini lebih tekun daripada ingatan siapa pun.') },
       { id: 'luar', title: 'Satu kalimat keluar dari kode', body:
         p('Admin kolam tidak akan pernah membaca komentarmu. Padahal ia yang pertama tahu kalau ada cuti bersama tambahan. Kirimkan versi pendeknya:') +
@@ -246,7 +256,8 @@ export const points: Point[] = [
         p('Kalau kodenya sudah tidak ada, itu juga kabar baik. Kamu tidak menghabiskan waktu untuk membuat sempurna sesuatu yang akhirnya dibuang.') },
       { id: 'banding', title: 'Sandingkan dengan yang kamu sesali', body:
         p('Sekarang ingat satu yang berakhir buruk dan letakkan di sebelahnya. Apa bedanya? Banyak orang menduga bedanya ada pada kerapian kode. Coba periksa kemungkinan lain: apakah ada yang diberi tahu, apakah batasnya tertulis, dan apakah orang lain sempat membangun di atasnya.',
-          'Perbedaan yang kamu temukan adalah aturan pribadimu, dan nilainya lebih tinggi daripada nasihat umum karena berasal dari pekerjaanmu sendiri. Mungkin bunyinya, “Aku baik-baik saja kalau memotong tampilan, dan selalu celaka kalau memotong data.” Tulis dalam satu kalimat.') },
+          'Perbedaan yang kamu temukan adalah aturan pribadimu, dan nilainya lebih tinggi daripada nasihat umum karena berasal dari pekerjaanmu sendiri. Mungkin bunyinya, “Aku baik-baik saja kalau memotong tampilan, dan selalu celaka kalau memotong data.” Tulis dalam satu kalimat.',
+          'Kalau kamu belum bisa menemukan bedanya, tambahkan contoh ketiga dan keempat. Pola jarang terlihat dari dua titik, dan lebih mudah muncul kalau kamu membandingkannya bersama rekan yang ikut mengalami.') },
       { id: 'langkah', title: 'Satu langkah', body:
         p('Ambil jalan pintas yang tadi kamu banggakan. Kalau masih dipakai, tambahkan satu kalimat “benar selama ...” di dekatnya hari ini. Ia sudah bekerja dengan baik tanpa itu, dan justru karena baik, tidak akan ada yang mencurigainya ketika keadaannya berubah.',
           'Lalu ceritakan kepada satu rekan, lengkap dengan alasannya. Tim yang hanya mendengar cerita buruk akan takut menyederhanakan apa pun. Mendengar satu keputusan sederhana yang berakhir baik memberi mereka contoh cara memilih, dan mungkin menghemat satu fitur yang tidak pernah dibutuhkan siapa pun.') },
