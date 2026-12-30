@@ -28,7 +28,8 @@ export const points: Point[] = [
           ['Dipikirkan orang yang akan merawatnya', 'Tidak akan dirawat siapa pun'],
           ['Salah berarti ada yang rugi', 'Salah berarti komentarnya makin aneh']) +
         p('Semua yang ada di kolom kiri masuk akal. Orang menitipkan uang, data, dan waktunya pada pekerjaanmu, jadi tenggat serta ukuran berhasil memang harus ada. Akibat sampingannya, seluruh perhatianmu dipakai untuk menjaga supaya tidak keliru.',
-          'Bermain membutuhkan keadaan sebaliknya: keliru itu murah. Kalau tidak pernah ada tempat seperti itu dalam sepekan, wajar kalau kode terasa seperti daftar tagihan.') },
+          'Bermain membutuhkan keadaan sebaliknya: keliru itu murah. Kalau tidak pernah ada tempat seperti itu dalam sepekan, wajar kalau kode terasa seperti daftar tagihan.') +
+        p('Tidak ada yang perlu disalahkan untuk itu. Kantor memang tidak dibangun sebagai tempat bermain, dan pengguna aplikasimu akan keberatan kalau kamu bereksperimen dengan pesanan mereka. Tempat bermainnya perlu kamu sediakan sendiri, dengan ukuran yang kecil saja.') },
       { id: 'guna', title: 'Tidak berguna adalah syaratnya', body:
         p('Godaan pertama adalah membuatnya sedikit berguna. Bagaimana kalau sekalian mencatat jadwal makan kucing? Bagaimana kalau tetangga bisa ikut melihat? Setiap “sekalian” membawa pengguna, dan setiap pengguna membawa harapan.',
           'Kegunaan mengundang penilaian. Begitu program itu punya guna, kamu bisa bertanya apakah ia cukup berguna, dan jawabannya hampir selalu belum. Program yang jelas-jelas tidak berguna lolos dari pertanyaan itu. Tidak ada orang waras yang akan menuntut pencatat kucing untuk lebih efisien.') +
@@ -39,7 +40,8 @@ export const points: Point[] = [
           'Buat dengan alat yang sudah terpasang. Jangan belajar kerangka kerja baru untuk ini.',
           'Begitu jalan, tekan sebanyak yang kamu mau.',
           'Tutup laptopnya. Tidak ada langkah keenam.') +
-        p('Perhatikan perasaanmu saat menutup laptop. Kalau ada sedikit rasa sayang, itu keterangan yang berharga tentang apa yang selama ini kurang.') },
+        p('Perhatikan perasaanmu saat menutup laptop. Kalau ada sedikit rasa sayang, itu keterangan yang berharga tentang apa yang selama ini kurang.') +
+        p('Kalau butuh contoh untuk memulai: satu tombol, satu daftar berisi lima kalimat, satu kalimat dipilih secara acak. Bentuk sesederhana itu sudah cukup untuk kucing, tukang bakso, maupun lift yang sombong.') },
       { id: 'batas', title: 'Yang tidak bisa dilakukan sebuah tombol', body:
         p('Program iseng tidak memperbaiki rapat yang terlalu banyak, atasan yang kasar, atau gaji yang tidak cukup. Kalau kamu pulang dengan tenaga yang sudah habis, layar tambahan di malam hari mungkin hal terakhir yang kamu butuhkan. Tidurlah dulu.',
           'Dan kalau setelah mencoba kamu tidak merasakan apa-apa, itu juga boleh. Barangkali kesenanganmu tinggal di dapur, di kebun, atau di lapangan. ' + b('Yang dicari hanyalah satu tempat di mana kamu boleh membuat sesuatu tanpa ditagih.') + ' Untuk sebagian orang tempat itu kebetulan berisi kode, dan seekor kucing yang tidak pernah tahu bahwa kunjungannya diarsipkan.') },
@@ -64,14 +66,16 @@ export const points: Point[] = [
           'Kamu sendiri yang menentukan kapan cukup',
           'Tidak ada yang menunggu kabar',
           'Idenya milikmu dari awal sampai akhir') +
-        p('Empat hal itu bisa kamu cari juga di tempat lain, termasuk di pekerjaan. Tetapi malam ini jangan dianalisis dulu. Tekan sekali lagi.') },
+        p('Empat hal itu bisa kamu cari juga di tempat lain, termasuk di pekerjaan. Tetapi malam ini jangan dianalisis dulu. Tekan sekali lagi.') +
+        p('Yang menarik, kamu juga menghadapi kesulitan malam ini. Rekaman pertamanya pecah, percobaan kedua tidak berbunyi sama sekali. Di kantor, dua kegagalan berturut-turut membuatmu melirik kalender. Di sini kamu hanya mengernyit, mencoba lagi, dan tidak menghitungnya sebagai kegagalan.') },
       { id: 'tanda', title: 'Tanda malam itu mulai berbelok', body:
         p('Kesenangan seperti ini mudah tergelincir menjadi pekerjaan, tanpa ada yang menyuruh. Waspadai saat pikiran-pikiran ini lewat:') +
         ul('“Harusnya ini pakai struktur yang lebih rapi.”',
           '“Kalau dirilis, kira-kira ada yang mau pakai?”',
           '“Sekalian belajar alat baru, biar nggak sia-sia.”',
           '“Sedikit lagi, nanggung.” Ini yang keempat kalinya.') +
-        p('Tiga yang pertama mengubah mainan menjadi proyek. Yang keempat mengubah malam menjadi pagi. Kalimat “biar nggak sia-sia” patut dicurigai secara khusus, karena ia menganggap dua jam tertawa sendirian sebagai sesuatu yang harus ditebus.') },
+        p('Tiga yang pertama mengubah mainan menjadi proyek. Yang keempat mengubah malam menjadi pagi. Kalimat “biar nggak sia-sia” patut dicurigai secara khusus, karena ia menganggap dua jam tertawa sendirian sebagai sesuatu yang harus ditebus.') +
+        p('Cara menghadapinya ringan saja. Tulis pikiran itu di selembar kertas, misalnya “rapikan struktur”, lalu letakkan kertasnya di bawah cangkir. Besok kamu boleh membacanya. Kebanyakan akan terlihat lucu di siang hari.') },
       { id: 'sepuluh', title: 'Sepuluh menit terakhir sebelum tidur', body:
         story('Menutup malam tanpa merusaknya', 'Contoh urutan. Boleh dipotong sesukamu.',
           { at: 'Menit 0', title: 'Berhenti saat masih enak', text: 'Tinggalkan satu ide yang belum dikerjakan. Ia akan menunggu.' },
@@ -91,7 +95,8 @@ export const points: Point[] = [
       { id: 'besok', title: 'Pagi harinya', body:
         p('Mungkin kamu bangun agak mengantuk dan merasa sedikit bersalah. Bandingkan dengan dua jam yang biasanya habis untuk menggulir layar sampai lupa apa yang dilihat. Yang ini setidaknya kamu ingat.',
           'Hanya saja, jangan jadikan kejutan semalam sebagai alasan begadang lagi nanti malam. Rasa itu datang karena kamu longgar, dan kurang tidur membuat semuanya kembali sempit. Kalau ingin mengulangnya, pilih malam lain yang memang kosong.',
-          'Kalau pagi ini kamu membuka pekerjaan dan suasananya biasa saja, itu wajar. Satu malam tidak mengubah kantor. Tetapi kamu membawa satu keterangan baru: rasa senangnya masih ada, dan kamu tahu di mana terakhir kali melihatnya.') },
+          'Kalau pagi ini kamu membuka pekerjaan dan suasananya biasa saja, itu wajar. Satu malam tidak mengubah kantor. Tetapi kamu membawa satu keterangan baru: rasa senangnya masih ada, dan kamu tahu di mana terakhir kali melihatnya.') +
+        p('Kalau penasaran, dengarkan bunyi wajannya nanti malam dari jendela. Kamu akan tersenyum lebih dulu daripada orang lain di gang itu, dan hanya kamu yang tahu alasannya.') },
     ],
   },
   {
@@ -114,17 +119,19 @@ export const points: Point[] = [
           ['Bingung mau membuat apa', 'Sudah lama arahnya selalu dipilihkan orang'],
           ['Biasa saja, pikiran ke tempat lain', 'Mungkin kesenanganmu memang di luar kode'],
           ['Terlalu lelah untuk mulai', 'Yang dibutuhkan istirahat, dan percobaannya bisa menunggu']) +
-        p('Baca tabel ini sebagai petunjuk awal. Satu jam terlalu pendek untuk menyimpulkan nasib kariermu, cukup untuk mengajukan pertanyaan yang lebih tepat.') },
+        p('Baca tabel ini sebagai petunjuk awal. Satu jam terlalu pendek untuk menyimpulkan nasib kariermu, cukup untuk mengajukan pertanyaan yang lebih tepat.') +
+        p('Perhatikan baris kedua. Banyak orang berhenti bermain di sana, karena cemasnya datang lebih cepat daripada senangnya. Kalau itu kamu, mulailah dari lima belas menit. Durasi sependek itu sulit dituduh sebagai waktu yang terbuang.') },
       { id: 'contoh', title: 'Contoh: melepas satu per satu', body:
         p('Kamu tidak harus melepas ketiganya sekaligus. Misalkan kamu bekerja di aplikasi rekam medis yang serius. Pada satu malam kamu membuat pembuat nama grup keluarga secara acak: “Geng Rendang”, “Panitia Arisan Abadi”.') +
         story('Tiga percobaan kecil', 'Contoh. Lihat apa yang berubah setiap kali satu penumpang turun.',
           { at: 'Malam 1', title: 'Tanpa pemesan', text: 'Kamu memilih sendiri idenya, tetapi memasang target selesai pukul sembilan. Rasanya seperti kerja yang lucu.' },
           { at: 'Malam 2', title: 'Tanpa tenggat', text: 'Kamu melantur ke daftar lauk selama empat puluh menit. Mulai enak.', mood: 'up' },
-          { at: 'Malam 3', title: 'Tanpa ukuran berhasil', text: 'Kamu membiarkan nama yang gagal: “Keluarga Undefined”. Kamu tertawa paling keras.', tag: 'paling sulit dilepas', mood: 'up' }) +
+          { at: 'Malam 3', title: 'Tanpa ukuran berhasil', text: 'Kamu membiarkan nama yang gagal: “Keluarga Null”. Kamu tertawa paling keras.', tag: 'paling sulit dilepas', mood: 'up' }) +
         p('Bagi banyak programmer, penumpang ketiga paling lengket. Kamu bisa membuat hal konyol di hari libur, dan tetap merasa perlu menulisnya dengan benar. Kalau tanganmu otomatis merapikan nama variabel, tidak perlu dilawan keras-keras. Cukup sadari bahwa malam ini tidak ada yang menilai.') },
       { id: 'lain', title: 'Bidang lain sudah lama tahu', body:
         p('Penulis mengisi buku harian yang tidak akan diterbitkan. Pemusik bermain asal di sela latihan. Atlet bermain bola dengan anaknya di halaman tanpa menghitung skor. Mereka mengenal beda antara pekerjaan dan bermain, meskipun gerakannya mirip.',
-          'Di dunia kode, bedanya sering kabur karena alatnya persis sama. Laptop, editor, bahkan folder yang sama. Beberapa orang tertolong dengan memisahkannya: akun komputer lain, warna editor lain, atau kursi lain di rumah.') },
+          'Di dunia kode, bedanya sering kabur karena alatnya persis sama. Laptop, editor, bahkan folder yang sama. Beberapa orang tertolong dengan memisahkannya: akun komputer lain, warna editor lain, atau kursi lain di rumah.') +
+        p('Pemisahan itu tidak perlu mahal. Memindahkan laptop dari meja kerja ke lantai ruang tengah pun sudah memberi tanda kepada kepalamu bahwa aturan siang hari sedang tidak berlaku.') },
       { id: 'batas', title: 'Di mana gagasan ini berhenti', body:
         ul('Kode iseng yang menyimpan data orang lain perlu dijaga sungguhan. Begitu ada nomor telepon teman di dalamnya, kewajibannya ikut datang.',
           'Kontrak kerja kadang mengatur siapa pemilik kode yang kamu buat, terutama dengan perangkat kantor. Periksa dulu, dan pakai laptop pribadi.',
@@ -132,7 +139,8 @@ export const points: Point[] = [
         p('Dan sebagian orang menemukan kebebasan ini di dalam pekerjaannya, misalnya saat membuat alat kecil untuk timnya sendiri. Kalau kamu salah satunya, kamu mungkin tidak butuh malam khusus.') },
       { id: 'pakai', title: 'Memakainya pekan ini', body:
         p('Sebelum mulai, tulis di kertas tiga baris: pemesan, tenggat, ukuran berhasil. Coret ketiganya dengan pulpen. Terdengar konyol, dan memang begitu niatnya.',
-          'Setelah satu jam, tulis satu kata tentang rasanya. Lakukan beberapa kali di pekan yang berbeda, lalu bandingkan kata-katanya. Kalau kata yang sama muncul berulang, kamu punya bahan yang bagus untuk percakapan berikutnya: dengan dirimu sendiri, atau dengan orang yang membagi pekerjaanmu.') },
+          'Setelah satu jam, tulis satu kata tentang rasanya. Lakukan beberapa kali di pekan yang berbeda, lalu bandingkan kata-katanya. Kalau kata yang sama muncul berulang, kamu punya bahan yang bagus untuk percakapan berikutnya: dengan dirimu sendiri, atau dengan orang yang membagi pekerjaanmu.') +
+        p('Kertas dengan tiga coretan itu boleh kamu simpan. Pada hari kerja, tuliskan kembali ketiganya untuk tugas yang sedang kamu pegang: siapa pemesannya, kapan tenggatnya, apa ukuran berhasilnya. Kadang ternyata salah satunya kosong, dan kekosongan itulah yang membuat pekerjaanmu terasa berat.') },
     ],
   },
   {
@@ -145,7 +153,8 @@ export const points: Point[] = [
       { id: 'terasa', title: 'Dari mana tagihan itu datang', body:
         p('Kode punya sifat yang jarang dimiliki hobi lain: hasilnya bisa langsung dipakai ribuan orang tanpa biaya cetak. Karena itu setiap program kecil terlihat seperti usaha yang belum dibuka. Teman yang bertanya soal peluncuran sebenarnya sedang memuji.',
           'Ada pula cerita yang terus beredar tentang proyek akhir pekan yang tumbuh menjadi perusahaan. Ceritanya nyata untuk beberapa orang. Yang tidak ikut diceritakan adalah jumlah proyek akhir pekan yang tetap menjadi proyek akhir pekan, dan pemiliknya baik-baik saja.',
-          'Ditambah lagi, lowongan kerja kadang menanyakan portofolio. Lama-lama setiap malam di depan laptop terasa harus meninggalkan bukti.') },
+          'Ditambah lagi, lowongan kerja kadang menanyakan portofolio. Lama-lama setiap malam di depan laptop terasa harus meninggalkan bukti.') +
+        p('Perhatikan bahwa ketiga sumbernya datang dari luar. Tidak satu pun menanyakan apa yang kamu inginkan dari malam itu. Tagihannya terasa milikmu sendiri hanya karena sudah terlalu sering kamu dengar.') },
       { id: 'harga', title: 'Yang hilang ketika semuanya ditagih', body:
         receipt('Struk untuk sebuah mainan yang ditagih', 'Gambaran dari pencatat tanaman yang dibuat karena iseng.', 'Berhenti disentuh',
           ['Ide', '“lucu juga kalau kaktusnya bisa mengeluh”'],
@@ -162,16 +171,19 @@ export const points: Point[] = [
           ['Tidak perlu tes', 'Perlu tes, cadangan, dan dukungan'],
           ['Ditunjukkan kepada teman', 'Diuji kepada calon pembeli yang jujur'],
           ['Satu jam sudah cukup', 'Butuh waktu yang teratur']) +
-        p('Keduanya sah. Usaha kecil dari kode bisa mengubah hidup orang, dan tidak ada yang salah dengan menginginkannya. Masalah muncul saat kamu menjalankan yang satu dan menilainya memakai kolom yang lain. Gitar di teras akan selalu kalah kalau diukur dari penjualan tiket. Usaha akan runtuh kalau dirawat hanya saat sedang ingin.') },
+        p('Keduanya sah. Usaha kecil dari kode bisa mengubah hidup orang, dan tidak ada yang salah dengan menginginkannya. Masalah muncul saat kamu menjalankan yang satu dan menilainya memakai kolom yang lain. Gitar di teras akan selalu kalah kalau diukur dari penjualan tiket. Usaha akan runtuh kalau dirawat hanya saat sedang ingin.') +
+        p('Ada cara cepat untuk mengenali kolommu. Bayangkan proyek itu hilang malam ini karena laptopmu rusak. Kalau kamu berkata “yah, lucu juga waktu itu”, ia gitar. Kalau kamu langsung mencari cadangannya, ia sudah menjadi sesuatu yang lain.') },
       { id: 'tulis', title: 'Satu baris yang mencegah tagihan', body:
         p('Pada hari pertama, tulis jenisnya di bagian paling atas berkasmu. Contohnya:') +
         pre('// Ini gitar di teras. Tidak akan diluncurkan.\n// Kalau berubah pikiran: tulis alasannya di sini dulu.') +
         p('Baris kedua sengaja membiarkan pintu terbuka. Mainan boleh naik kelas menjadi usaha. Kenaikannya sebaiknya terjadi lewat keputusan, dan tidak lewat serangkaian “sekalian saja” yang baru disadari setelah kamu kehilangan minat.') +
-        p('Pertanyaan yang membantu saat ingin menaikkannya: apakah ada orang selain teman dekat yang sudah meminta? Apakah kamu rela mengerjakan bagian yang membosankan, seperti menjawab keluhan? Kalau dua-duanya ya, silakan buka lembar baru dan perlakukan ia sebagai usaha sungguhan.') },
+        p('Pertanyaan yang membantu saat ingin menaikkannya: apakah ada orang selain teman dekat yang sudah meminta? Apakah kamu rela mengerjakan bagian yang membosankan, seperti menjawab keluhan? Kalau dua-duanya ya, silakan buka lembar baru dan perlakukan ia sebagai usaha sungguhan.') +
+        p('Tanda itu juga berguna untuk orang yang menemukan kodenya, termasuk dirimu dua tahun lagi. Ia langsung tahu bahwa kekacauan di bawahnya disengaja, dan tidak perlu merasa terpanggil untuk membereskannya.') },
       { id: 'jawab', title: 'Menjawab “kapan diluncurkan?”', body:
         quote('“Nggak diluncurkan. Ini mainanku.”') +
         p('Ucapkan dengan ringan, lalu tunjukkan bagian yang paling lucu. Kebanyakan orang langsung paham, karena mereka juga punya memancing, merajut, atau burung perkutut.',
-          'Kadang orang yang paling sulit diyakinkan adalah kamu sendiri. Kalau suara itu muncul saat sedang bermain, jawab dengan kalimat yang sama. Setelah beberapa kali, suaranya mengecil.') },
+          'Kadang orang yang paling sulit diyakinkan adalah kamu sendiri. Kalau suara itu muncul saat sedang bermain, jawab dengan kalimat yang sama. Setelah beberapa kali, suaranya mengecil.') +
+        p('Hati-hati juga dengan tawaran yang ramah: “Aku bantu pasarkan, ya.” Niatnya baik, dan menerimanya berarti ada orang yang menunggu. Kalau belum ingin punya orang yang menunggu, ucapkan terima kasih dan tawarkan ia menekan tombolnya sekali lagi.') },
       { id: 'benar', title: 'Kapan proyekmu memang perlu menghasilkan', body:
         p('Kalau kamu sedang mencari kerja pertama, sebuah proyek yang bisa ditunjukkan memang menolong. Kalau kamu butuh penghasilan tambahan, wajar menghitung waktu dengan ketat. Dalam keadaan seperti itu, akui bahwa malammu sedang dipakai bekerja, dan rencanakan istirahatnya seperti orang yang bekerja.',
           'Yang tidak perlu dipercaya hanyalah kata “harus” yang berlaku untuk semua orang, setiap malam. Buka satu proyek sampinganmu yang mandek dan membuatmu merasa bersalah. Tulis satu baris di atasnya: gitar di teras, atau usaha. Kalau jawabannya yang pertama, rasa bersalahnya boleh kamu hapus malam ini. Kaktusnya bisa mulai mengeluh.') },
@@ -200,7 +212,8 @@ export const points: Point[] = [
         p('Buka penyunting teks apa pun, ketik ini, simpan sebagai ' + c('mandi.html') + ', lalu buka dengan peramban:') +
         pre('<!doctype html>\n<meta charset="utf-8">\n<button id="tombol">Haruskah aku mandi?</button>\n<p id="jawaban"></p>\n<script>\nconst alasan = [\n  "Airnya masih capek.",\n  "Handuknya lagi rapat.",\n  "Sabunnya belum siap mental.",\n];\ndocument.getElementById("tombol").onclick = () => {\n  const i = Math.floor(Math.random() * alasan.length);\n  document.getElementById("jawaban").textContent = alasan[i];\n};\n</script>') +
         p('Baris dengan ' + c('Math.random()') + ' menghasilkan angka acak dari 0 sampai kurang dari 1, dikalikan jumlah alasan, lalu dibulatkan ke bawah. Hasilnya nomor urut yang selalu ada di daftar. Kalau tidak ada yang muncul saat ditekan, buka konsol peramban dan baca pesannya. Tersangka utamanya biasanya tanda kutip atau koma yang tertinggal.') +
-        p('Kadang alasan yang sama muncul dua kali berturut-turut. Itu acak yang wajar. Boleh dibiarkan: tombolnya hanya sedang yakin.') },
+        p('Kadang alasan yang sama muncul dua kali berturut-turut. Itu acak yang wajar. Boleh dibiarkan: tombolnya hanya sedang yakin.') +
+        p('Muat ulang setiap kali menambah satu baris. Kebiasaan ini membuat kesalahannya mudah ditemukan, sebab tersangkanya selalu baris yang baru saja kamu ketik. Kalau tombolnya sudah menjawab satu alasan, kamu resmi sudah melewati bagian tersulit, dan jam baru menunjukkan menit kedua puluh.') },
       { id: 'isi', title: 'Bagian yang menyenangkan', body:
         p('Sekarang tulis alasannya. Jangan disaring. Kalau macet, pakai pancingan ini:') +
         table(['Pancingan', 'Contoh hasilnya'],
@@ -208,7 +221,9 @@ export const points: Point[] = [
           ['Alasan yang terlalu resmi', '“Menunggu tanda tangan ketua RT.”'],
           ['Ilmu palsu', '“Debu ini berfungsi sebagai lapisan pelindung.”'],
           ['Terlalu jujur', '“Kamu cuma malas. Tapi oke.”']) +
-        p('Bacakan keras-keras sambil menulis. Alasan yang membuatmu mendengus tetap dipakai. Sepuluh alasan bagus lebih lucu daripada lima puluh yang biasa saja.') },
+        p('Bacakan keras-keras sambil menulis. Alasan yang membuatmu mendengus tetap dipakai. Sepuluh alasan bagus lebih lucu daripada lima puluh yang biasa saja.') +
+        p('Tulis dulu di kertas kalau memindahkannya ke kode memutus aliran idenya. Kamu juga boleh meminta sumbangan dari orang serumah. Orang yang tidak mengerti kode biasanya punya alasan menunda mandi yang jauh lebih matang daripada kita.',
+          'Setelah terkumpul, pindahkan ke daftar ditemani musik. Bagian ini membosankan selama tiga menit dan langsung terbayar ketika kamu menekan tombolnya lagi.') },
       { id: 'tambah', title: 'Satu tambahan, lalu berhenti', body:
         p('Pilih satu saja: tombol yang menghitung berapa kali kamu menunda, warna latar yang berubah setiap ditekan, atau jawaban “Ya sudah, mandi.” yang hanya muncul setelah tekanan kesepuluh.') +
         dots('Mana yang layak ditambahkan?', 'Ukurannya satu: seberapa besar kemungkinan kamu tertawa.',
@@ -219,7 +234,8 @@ export const points: Point[] = [
         p('Kalau kamu mendapati diri sedang mencari cara membagi kode ke beberapa berkas, angkat tangan dari papan ketik. Itu kebiasaan siang hari yang menyelinap masuk.') },
       { id: 'cadangan', title: 'Dua ide cadangan', body:
         p(b('Jam yang malas.') + ' Halaman yang hanya bisa menjawab “masih pagi” atau “sudah sore”. Ambil jamnya dengan ' + c('new Date().getHours()') + ', lalu putuskan sendiri kapan sore dimulai. Tidak ada jawaban yang salah, dan itu bagian terbaiknya.',
-          b('Sensus tukang bakso.') + ' Satu tombol setiap kali ia lewat, dengan komentar yang makin dramatis. Kalau ingin catatannya bertahan setelah halaman ditutup, simpan di ' + c('localStorage') + '. Kalau tidak bertahan, anggap saja arsipnya terbakar.') },
+          b('Sensus tukang bakso.') + ' Satu tombol setiap kali ia lewat, dengan komentar yang makin dramatis. Kalau ingin catatannya bertahan setelah halaman ditutup, simpan di ' + c('localStorage') + '. Kalau tidak bertahan, anggap saja arsipnya terbakar.') +
+        p('Keduanya memakai kerangka yang sama dengan tombol mandi: satu pemicu, satu daftar, satu kalimat di layar. Kalau kamu sudah punya ide sendiri yang lebih aneh, buang kedua cadangan ini dan pakai kerangkanya saja.') },
       { id: 'tutup', title: 'Lima menit terakhir', body:
         checks('Selesai kalau',
           'Tombolnya bisa ditekan.',
@@ -227,7 +243,8 @@ export const points: Point[] = [
           'Satu orang sudah kamu paksa mencobanya.',
           'Laptopnya sudah ditutup sebelum menit ke-61.') +
         p('Perhatikan apa yang tidak ada di daftar itu: rapi, selesai, dan bermanfaat. Kalau pengatur waktunya berbunyi saat kamu masih di alasan keenam, berhentilah di alasan keenam.',
-          'Lewati latihan ini kalau hari ini matamu sudah perih menatap layar. Tombolnya akan tetap tidak berguna besok, sama seperti sekarang. Dan setelah semua ini, tolong tetap mandi.') },
+          'Lewati latihan ini kalau hari ini matamu sudah perih menatap layar. Tombolnya akan tetap tidak berguna besok, sama seperti sekarang. Dan setelah semua ini, tolong tetap mandi.') +
+        p('Berkasnya tidak perlu diapa-apakan lagi. Biarkan di folder unduhan, di antara nota dan foto kucing. Suatu hari kamu akan menemukannya tanpa sengaja, menekannya sekali, dan ingat bahwa pernah ada satu jam yang kamu habiskan sepenuhnya sesuka hati.') },
     ],
   },
   {
@@ -244,7 +261,8 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Kamu pernah bikin yang nggak ada gunanya, nggak?', me: true },
           { who: 'Dirimu dulu', text: 'Pengacak menu makan siang. Isinya cuma tiga warung.' },
           { who: 'Kamu', text: 'Terus dipakai?', me: true },
-          { who: 'Dirimu dulu', text: 'Sekali. Hasilnya nggak enak, jadi kuacak lagi sampai keluar yang kumau.' }) },
+          { who: 'Dirimu dulu', text: 'Sekali. Hasilnya nggak enak, jadi kuacak lagi sampai keluar yang kumau.' }) +
+        p('Kalau masih punya berkasnya, jalankan. Kalau sudah tidak bisa jalan, baca kodenya. Perhatikan komentar dan nama variabelnya, sebab di sana suara dirimu yang lama masih terdengar cukup jelas.') },
       { id: 'kenapa', title: 'Pertanyaan pertama: apa yang membuatmu mulai?', body:
         p('Tidak ada yang meminta, jadi pasti ada pendorong dari dalam. Coba letakkan ciptaanmu di peta ini.') +
         quad('Apa yang menyalakannya?', 'Tidak ada kotak yang lebih baik. Kotak kanan atas biasanya paling mudah diulang.',
@@ -253,7 +271,8 @@ export const points: Point[] = [
             ['Memancing tawa teman', 'Kamu menunggu wajahnya berubah.'],
             ['“Bisa nggak, ya?”', 'Penasaran pada cara kerjanya.'],
             ['Pamer kecil', 'Ingin dilihat bahwa kamu bisa.']], 1) +
-        p('Kalau jatuhnya di “bisa nggak, ya?”, rasa ingin tahumu yang memegang kemudi, dan pekerjaan yang semuanya sudah ditentukan akan cepat terasa kering. Kalau di “memancing tawa teman”, kamu membutuhkan penonton, dan bekerja sendirian berbulan-bulan mungkin lebih berat untukmu daripada untuk orang lain.') },
+        p('Kalau jatuhnya di “bisa nggak, ya?”, rasa ingin tahumu yang memegang kemudi, dan pekerjaan yang semuanya sudah ditentukan akan cepat terasa kering. Kalau di “memancing tawa teman”, kamu membutuhkan penonton, dan bekerja sendirian berbulan-bulan mungkin lebih berat untukmu daripada untuk orang lain.') +
+        p('Boleh menandai lebih dari satu kotak. Banyak keisengan mulai dari penasaran lalu berakhir sebagai lelucon untuk teman. Catat saja urutannya, karena pendorong pertama biasanya yang paling jujur.') },
       { id: 'lama', title: 'Pertanyaan kedua: kenapa kamu bertahan?', body:
         p('Membuat hal konyol tetap ada bagian menyebalkannya. Suara yang tidak keluar, gambar yang terbalik, huruf yang hilang. Tetapi kamu meneruskannya tanpa dibayar.',
           'Ingat satu hambatan yang kamu lewati saat itu, lalu bandingkan dengan hambatan serupa di pekerjaan yang membuatmu ingin menutup laptop. Kesulitannya mungkin mirip. Apa yang berbeda di sekelilingnya?') +
@@ -267,7 +286,8 @@ export const points: Point[] = [
           ['Masih kamu buka sesekali', 'Ada rasa yang ingin kamu kunjungi lagi'],
           ['Berubah menjadi proyek serius', 'Apakah kamu masih tertawa saat mengerjakannya?'],
           ['Disembunyikan karena malu', 'Malu kepada siapa? Apakah orang itu masih ada di hidupmu?']) +
-        p('Baris terakhir bisa membawa ingatan yang kurang enak. Mungkin seseorang pernah bertanya, “Kamu nggak ada kerjaan lain?”, dan sejak itu kamu hanya membuat hal yang bisa dibela. Kalau begitu, kamu boleh meninjau ulang komentar itu sebagai orang dewasa. Ia berumur satu kalimat, dan sudah menahanmu cukup lama.') },
+        p('Baris terakhir bisa membawa ingatan yang kurang enak. Mungkin seseorang pernah bertanya, “Kamu nggak ada kerjaan lain?”, dan sejak itu kamu hanya membuat hal yang bisa dibela. Kalau begitu, kamu boleh meninjau ulang komentar itu sebagai orang dewasa. Ia berumur satu kalimat, dan sudah menahanmu cukup lama.') +
+        p('Kalau nasibnya di baris pertama, nikmati saja. Tidak semua ciptaan harus bertahan supaya sah pernah ada. Kue ulang tahun juga habis dalam semalam, dan tidak ada yang menyebutnya gagal.') },
       { id: 'kosong', title: 'Kalau ternyata tidak ada', body:
         p('Ada orang yang belajar kode langsung untuk bekerja dan tidak pernah sempat iseng. Itu jalan yang terhormat, dan tidak ada yang kurang darimu. Keisenganmu mungkin muncul di tempat lain: resep yang asal campur, nama wifi yang aneh, cerita sebelum tidur untuk keponakan.',
           'Pertanyaannya tetap bisa dipakai di sana. Apa yang menyalakannya, kenapa kamu bertahan, dan kapan terakhir kali kamu melakukannya?') },
