@@ -33,6 +33,9 @@ export const points: Point[] = [
           ['Tidak tahu kapan selesai', 'Jam kabar berikutnya, tanpa jam selesai'],
           ['Belum pasti sejak kapan', '“Sejak sekitar”, atau jam laporan pertama']) +
         p('Baris kedua terasa berat untuk dikirim. Kirim saja. Orang yang tahu tidak ada jalan lain bisa pergi mencari sarapan. Orang yang tidak diberi tahu akan berdiri di samping rak dan mencoba mengunci sepedanya berulang-ulang.') },
+      { id: 'ulang', title: 'Pola yang sama untuk kabar kedua dan penutup', body:
+        p('Tiga kata ini tetap berlaku sampai gangguannya selesai, hanya isinya yang bergeser. Di kabar kedua, dampak berubah menjadi keadaan terbaru: “sepeda yang dikembalikan sejak 08.45 sudah tercatat, yang sebelumnya masih kami bereskan”. Di kabar penutup, tindakan berubah menjadi hal yang boleh diabaikan: “tidak perlu mengajukan pengembalian, biayanya sudah kami koreksi”.',
+          'Bagian waktu pun tetap ada di kabar terakhir kalau masih ada urusan yang tersisa, misalnya jam saldo penyewa kembali. Kalau tidak ada lagi yang tersisa, katakan bahwa itu kabar terakhir. Orang jadi tahu bahwa mereka boleh berhenti menunggu.') },
       { id: 'batas', title: 'Kapan pola ini tidak cukup', body:
         p('Gangguan semenit yang tidak dirasakan siapa pun tidak perlu diumumkan. Kalau yang kena hanya satu penyewa, balas orangnya langsung dengan namanya.',
           'Di ujung yang lain, ada kejadian yang terlalu berat untuk tiga kalimat. Kalau data pribadi bocor atau ada orang yang bisa terluka, misalnya rem sepeda yang terbukti rusak, hentikan layanannya dan libatkan orang yang berwenang sebelum menyusun pengumuman. Ada kewajiban hukum yang mungkin berlaku, dan pola ini tidak mengetahuinya.') },
@@ -74,6 +77,9 @@ export const points: Point[] = [
           'Ada kata “sepertinya”, “kemungkinan”, atau “diduga”.',
           'Kalimat pertama menjelaskan sistem, dan orangnya baru disebut di kalimat ketiga.') +
         p('Penyebabnya sering dimasukkan dengan niat baik: supaya terlihat terbuka. Keterbukaan yang berguna bagi orang di kursi tunggu adalah kejujuran tentang keadaannya. “Kami belum tahu penyebabnya” juga terbuka, dan kalimat itu tidak perlu ditarik kembali.') },
+      { id: 'hak', title: 'Rekanmu tetap punya alasan yang bagus', body:
+        p('Jangan memenangkan percakapan ini terlalu telak. Di balik pertanyaannya ada kepedulian yang benar: orang berhak tahu apa yang terjadi, dan perusahaan yang selalu berkata “ada kendala teknis” memang pantas dicurigai.',
+          'Jadi tawarkan tempat untuk kepeduliannya. Sepakati bahwa setelah penyebabnya terbukti, akan ada satu penjelasan pendek bagi yang ingin tahu, misalnya di halaman bantuan: apa yang terjadi, siapa yang kena, dan apa yang kalian ubah. Rekanmu bisa menjadi penulisnya. Dengan begitu, kabar pertama tetap ringan dan rasa ingin tahu orang tetap dilayani, pada saat kalian sudah punya jawaban yang tidak akan berubah.') },
       { id: 'sepuluh', title: 'Kalau pertanyaan ini muncul saat gangguan', body:
         p('Hari ini kalian punya waktu untuk mengobrol. Saat gangguan berjalan, kamu hanya punya beberapa menit. Pakai urutan ini supaya kabarnya tidak tertahan oleh debat kalimat.') +
         story('Dari usul sampai terkirim', 'Usul rekanmu tetap dihargai, di tempat yang tepat.',
@@ -114,6 +120,10 @@ export const points: Point[] = [
           ['Dugaan yang ditarik kembali', 2, 'kabar benar pun ikut diragukan'],
           ['Dua kali menarik ucapan', 1, 'orang mencari sumber lain']) +
         p('Baris ketiga adalah jebakannya. Dugaan yang kebetulan tepat memberi pujian yang sama dengan fakta yang sudah diperiksa, sehingga kamu terdorong mengulanginya. Bedakan keduanya dengan bertanya, “bagaimana aku tahu ini?” Kalau jawabannya “rasanya begitu”, simpan untuk catatan tim.') },
+      { id: 'satu', title: 'Kalau hanya sempat memenuhi satu', body:
+        p('Kadang kamu cuma punya setengah menit. Kebutuhan mana yang didahulukan? Tergantung akibat terburuk yang mungkin dilakukan orang sambil menunggu.',
+          'Kalau mereka bisa merugikan diri sendiri, misalnya membayar biaya paspor dua kali, dahulukan tindakan: “jangan membayar ulang, pembayaranmu tercatat”. Kalau mereka sedang menyalahkan diri sendiri, dahulukan pengakuan. Kalau mereka sudah tahu masalahnya dan sudah punya jalan sementara, yang tersisa hanya waktu.',
+          'Pertanyaan “apa hal terburuk yang bisa mereka lakukan dalam sepuluh menit ke depan?” sering menghasilkan kalimat paling berguna di seluruh pesan.') },
       { id: 'lain', title: 'Di luar aplikasi', body:
         p('Prinsipnya berlaku di mana pun ada orang yang menunggu tanpa bisa ikut memperbaiki. Montir yang baik berkata: motor ini belum aman dipakai, tinggalkan di sini dan pulanglah dengan angkutan lain, saya telepon jam tiga. Ia tidak menyebut “kayaknya pompa bensin” sebelum membukanya, sebab pelanggan akan langsung mencari harga pompa bensin.',
           'Dokter jaga melakukan hal serupa kepada keluarga pasien. Keadaan sekarang, yang sedang dikerjakan, dan kapan ia akan keluar lagi menemui mereka. Diagnosis yang belum terbukti disebut sebagai belum terbukti.',
@@ -152,6 +162,9 @@ export const points: Point[] = [
           row(ask('Satu kelompok?'), arr('ya'), node('Kabari kelompok itu', 'Misalnya satu cabang', true)),
           row(ask('Hampir semua?'), arr('ya'), node('Umumkan', 'Di tempat yang mereka lihat'))) +
         p('Kalau di perpustakaan itu ada sebelas anggota yang gagal memperpanjang pinjaman dan terkena denda, kabari kesebelas orang itu. Tulis bahwa perpanjangannya gagal di pihak kalian dan dendanya sudah dihapus. Kabar seperti ini jauh lebih berarti daripada permintaan maaf massal, dan puluhan ribu orang lain bisa menikmati paginya.') },
+      { id: 'cakupan', title: 'Lebar yang salah ke arah sebaliknya', body:
+        p('Mempersempit penerima juga bisa kebablasan. Kamu mengabari sebelas anggota yang gagal memperpanjang pinjaman, dan lupa kepada petugas di meja depan. Siang harinya seorang anggota datang membawa pesanmu, dan petugas itu tidak tahu apa yang dibicarakan.',
+          'Jadi setelah menemukan siapa yang tertahan, tanyakan sekali lagi: siapa yang akan ditemui atau dihubungi oleh orang-orang ini? Petugas depan, pustakawan cabang, atau rekan yang menjawab telepon perlu mendapat kabar yang sama, lebih dulu kalau bisa. Dengan dua pertanyaan itu, kabarmu menjangkau orang yang tepat tanpa membangunkan seluruh kota.') },
       { id: 'catat', title: 'Tidak diumumkan berbeda dengan disembunyikan', body:
         p('Memilih untuk tidak mengumumkan harus meninggalkan jejak. Tulis di catatan tim: jam, gejala, siapa yang kena, dan alasan kabarnya tidak dikirim. Kalau tiga gangguan tiga menit terjadi dalam sepekan, catatan itulah yang menunjukkan bahwa ada masalah yang sedang tumbuh.',
           'Banyak layanan juga memiliki halaman status. Halaman itu dibaca oleh orang yang memang mencarinya, sehingga gangguan kecil boleh tercatat di sana tanpa mengusik siapa pun. Ini jalan tengah yang bagus: informasinya tersedia, perhatiannya tidak dipaksa.') },
@@ -190,6 +203,10 @@ export const points: Point[] = [
           ['“Hubungi CS kami”', '“Balas pesan ini dengan nomor pesanan”'],
           ['“Harap menunggu”', '“Kalau lewat 30 menit, ...”']) +
         p('Kalau jawabannya “aku akan menelepon”, sedangkan kamu ingin orang membalas pesan, kalimat tindakannya belum bekerja. Ganti dan coba lagi kepada orang yang lain.') },
+      { id: 'sulit', title: 'Draf ketiga: ketika tidak ada yang bisa dilakukan', body:
+        p('Jadwal yang tampil kosong lebih sulit ditulis, karena pelanggan tidak bisa berbuat apa-apa dan teknisi pun tidak tahu harus ke mana. Tahan keinginan untuk mengisi kekosongan itu dengan kalimat yang manis. Tulis keadaannya:') +
+        quote('“Sejak sekitar pukul [jam], jadwal servis tidak tampil di aplikasi. Pesananmu tetap tersimpan, tetapi untuk sementara belum ada cara melihatnya. Kamu tidak perlu memesan ulang. Kabar berikutnya pukul [jam], selesai atau belum.”') +
+        p('Kalimat “pesananmu tetap tersimpan” hanya boleh ada kalau seseorang memeriksanya saat gangguan terjadi. Tandai kalimat semacam itu di drafmu dengan catatan kecil, misalnya “periksa dulu di basis data”. Draf yang jujur menunjukkan bagian mana yang harus dibuktikan sebelum dikirim.') },
       { id: 'izin', title: 'Lima belas menit terakhir: tempat dan izin', body:
         p('Draf terbaik pun tidak berguna kalau pengirimnya harus menunggu persetujuan. Karena drafnya sudah dibaca dan disetujui hari ini, izinnya bisa diberikan sekaligus: siapa pun yang bertugas boleh mengisi jam dan mengirimkannya. Perubahan di luar itu baru perlu ditanyakan.') +
         checks('Selesai dalam satu jam',
@@ -246,6 +263,9 @@ export const points: Point[] = [
           { name: 'Menunggu persetujuan', from: 10, to: 35, note: 'tergantung siapa yang bangun' },
           { name: 'Dengan izin di muka', from: 0, to: 2, note: 'cukup membaca ulang' }) +
         p('Bandingkan bagian menunggu dengan jam kabar yang biasa kamu janjikan. Kalau persetujuannya bisa makan waktu 35 menit, janji “kabar lagi dalam setengah jam” tidak pernah sepenuhnya berada di tanganmu.') },
+      { id: 'malam', title: 'Uji dengan jam yang buruk', body:
+        p('Jalur yang lancar pada pukul sepuluh pagi bisa buntu pada pukul lima subuh, dan lelang hasil laut memang terjadi pada pukul lima subuh. Jadi ulangi pertanyaannya untuk tiga keadaan: hari libur, tengah malam, dan ketika orang yang biasa menyetujui sedang di pesawat. Siapa yang menekan kirim?',
+          'Kalau jawabannya “ya ditunggu saja”, kamu tahu bahwa aturanmu hanya berlaku pada jam kantor, sedangkan aplikasimu berjalan sepanjang hari.') },
       { id: 'langkah', title: 'Satu kalimat izin', body:
         p('Langkahmu berikutnya hanya satu kalimat, dan sebaiknya disetujui pada hari yang tenang:') +
         quote('“Saat ada gangguan, [nama] atau [nama cadangan] boleh langsung mengirim kabar yang berisi dampak, tindakan, dan jam kabar berikutnya. Yang menyebut uang, data pribadi, atau jam selesai harus disetujui [nama] dulu.”') +
