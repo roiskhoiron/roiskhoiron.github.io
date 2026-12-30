@@ -21,7 +21,8 @@ export const points: Point[] = [
           ['Alasan: pembatalan lebih sering daripada rebutan.', 'Fakta yang paling menentukan. Cukup satu.'],
           ['Yang kita korbankan: sebagian pelanggan hari Sabtu bisa kehilangan jam di langkah terakhir.', 'Kekurangan yang diterima dengan sadar.'],
           ['Ditinjau lagi kalau itu terjadi lebih dari sepuluh kali seminggu.', 'Kapan pembahasan boleh dibuka kembali.']) +
-        p('Menulisnya butuh beberapa menit. Panjangnya kalah dari hampir semua balasan di atasnya, dan hanya bagian inilah yang akan dibaca orang.') },
+        p('Menulisnya butuh beberapa menit. Panjangnya kalah dari hampir semua balasan di atasnya, dan hanya bagian inilah yang akan dibaca orang.') +
+        p('Mintalah rekan yang tadi berhenti membaca untuk mencobanya. Kalau dari lima baris itu ia bisa menceritakan ulang keputusannya, catatannya sudah selesai.') },
       { id: 'kerja', title: 'Kenapa keempat bagian itu perlu', body:
         p('Keputusan tanpa alasan terdengar seperti perintah. Orang akan mengikutinya sampai merasa punya ide yang lebih baik, lalu mengubahnya tanpa tahu apa yang dulu dicegah.',
           'Alasan tanpa pengorbanan terdengar seperti iklan. Begitu kekurangannya muncul, pembacanya mengira kalian tidak memikirkannya. Pengorbanan yang ditulis mengubah “kalian lupa” menjadi “kalian tahu”.',
@@ -150,7 +151,8 @@ export const points: Point[] = [
     sections: [
       { id: 'lelah', title: 'Lahir dari kelelahan yang nyata', body:
         p('Siapa pun yang pernah berada di tim yang tidak bisa menutup pembahasan akan mengerti daya tarik mitos ini. Senin kalian memilih, Rabu ada yang berkata “aku kepikiran lagi”, Jumat semuanya kembali ke papan tulis. Kode ditulis dua kali, dibuang dua kali.',
-          'Lalu seseorang membuat aturan: yang sudah diputuskan tidak dibuka lagi. Rasanya seperti jendela yang ditutup saat hujan. Tim kembali bekerja, dan aturan itu dikenang sebagai penyelamat.') },
+          'Lalu seseorang membuat aturan: yang sudah diputuskan tidak dibuka lagi. Rasanya seperti jendela yang ditutup saat hujan. Tim kembali bekerja, dan aturan itu dikenang sebagai penyelamat.') +
+        p('Jadi mitos ini menyembuhkan penyakit sungguhan. Masalahnya, obat yang sama terus diminum setelah penyakitnya pergi.') },
       { id: 'beku', title: 'Ketika keputusan ikut membeku', body:
         p('Sekarang ambil contoh aplikasi koperasi simpan pinjam. Dua tahun lalu kalian memutuskan bahwa pengurus menyetujui setiap pinjaman satu per satu. Anggotanya masih enam puluh orang, pengurusnya mengenal semuanya, dan keputusan itu tepat.',
           'Anggotanya kini ratusan. Pengajuan menumpuk, pengurus menyetujui sambil menonton televisi, dan pemeriksaan yang dulu teliti berubah menjadi ketukan jempol. Seorang rekan baru bertanya apakah caranya perlu dipikir ulang. Jawaban yang ia terima: “Itu sudah diputuskan.”',
@@ -279,7 +281,8 @@ export const points: Point[] = [
           ['Grup obrolan', 'Tenggelam, dan sulit dicari tanpa kata yang tepat'],
           ['Tiket yang ditutup', 'Bertahan selama alat tiketnya tidak diganti'],
           ['Di samping kodenya', 'Ikut dibaca oleh orang yang hendak mengubahnya']) +
-        p('Kalau jawabanmu baris pertama, tanyakan siapa orangnya dan kapan terakhir kali seseorang mengajaknya bercerita. Satu jam bersamanya bisa menyelamatkan banyak keputusan yang belum tertulis.') },
+        p('Kalau jawabanmu baris pertama, tanyakan siapa orangnya dan kapan terakhir kali seseorang mengajaknya bercerita. Satu jam bersamanya bisa menyelamatkan banyak keputusan yang belum tertulis.') +
+        p('Jangan memakai jawabannya untuk menyalahkan siapa pun. Orang yang dulu membuat keputusan itu mungkin bekerja sendirian, dikejar tanggal, dan mengira aplikasinya hanya akan dipakai setahun. Kamu mencari tempat penyimpanan yang lebih baik, dan itu bisa dimulai tanpa mengadili masa lalu.') },
       { id: 'kelima', title: 'Pertanyaan kelima: keputusanmu yang mana?', body:
         p('Sekarang arahkan ke dirimu. Pilihan apa yang kamu buat tahun ini dan akan disebut “memang begitu” oleh orang lain? Batas waktu yang kamu tentukan sambil lalu, cabang khusus untuk satu klien, urutan yang harus persis begitu.',
           'Kamu bisa menjelaskannya hari ini tanpa berpikir. Itu ukuran yang bagus: semakin mudah kamu menjawab sekarang, semakin murah menuliskannya, dan semakin mudah pula kamu menganggapnya tidak perlu ditulis.') },
