@@ -60,6 +60,12 @@ bash .claude/skills/artikel-writer/scripts/publish.sh --master   # also release 
 Run it in the background while the writers work. Use `--master` only when the owner has said in the current conversation to
 publish. It never releases while `bun run points --check` reports a problem, and it updates the note count in `AGENTS.md`.
 
+The script releases when a new week is complete. Edits made to a week after its release stay on the working branch, so finish
+with one last push of the branch to `master` when all writers are done.
+
+Phone numbers, prices, rules and addresses in an article need a source: look them up before the release, above all emergency
+numbers (mental health crisis in Indonesia: 119 extension 8, healing119.id).
+
 ## 6. After a release
 
 The Blog list, its page count and the Home week cards come from the generated files, so nothing is edited by hand. Open
