@@ -72,8 +72,8 @@ export const points: Point[] = [
           ['Malu melihat hasil kerjamu yang dulu', '4. Penulis dari setahun lalu'],
           ['Memegang balasan yang belum terkirim', '5. Draf yang tidak terkirim'],
           ['Akan mengomentari kode orang lain', '6. Satu kata yang diganti']) +
-        ul('Fiturnya akhirnya rilis. Api kecil menyala di ponselmu, angkanya satu.', 'Setahun lagi kamu mungkin membuka kodenya dan mengernyit.') +
-        p('Kalau itu terjadi, tersenyumlah kepada penulisnya. Ia sudah berusaha dengan apa yang ia tahu, dan ia meninggalkan pekerjaan yang cukup jelas untuk kamu perbaiki.') },
+        p('Fiturnya akhirnya rilis. Api kecil menyala di ponselmu, angkanya satu. Setahun lagi kamu mungkin membuka kodenya dan mengernyit.',
+          'Kalau itu terjadi, tersenyumlah kepada penulisnya. Ia sudah berusaha dengan apa yang ia tahu, dan ia meninggalkan pekerjaan yang cukup jelas untuk kamu perbaiki.') },
     ],
   },
   {
@@ -86,7 +86,8 @@ export const points: Point[] = [
       { id: 'sekarang', title: 'Kalau komentarnya baru saja datang', body:
         p('Tahan satu hal saja: tombol Kirim. Yang lain boleh berjalan. Kamu boleh kesal, boleh menulis balasan yang tajam di catatan, dan boleh berdiri mengambil minum.') +
         ol('Salin kalimat komentarnya persis seperti yang tertulis.', 'Tulis di bawahnya apa yang kamu dengar, lalu coret tambahan yang kamu buat sendiri.', 'Buka baris yang dimaksud dan cari satu keadaan yang membuat komentar itu benar.', 'Dalam setengah jam, kirim jawaban atau satu pertanyaan.') +
-        p('Langkah ketiga yang paling sering mengubah segalanya. Selama barisnya belum dibuka, yang sedang kamu hadapi adalah bayanganmu tentang komentarnya.') },
+        p('Langkah ketiga yang paling sering mengubah segalanya. Selama barisnya belum dibuka, yang sedang kamu hadapi adalah bayanganmu tentang komentarnya.',
+          'Kalau komentarnya datang malam hari, kamu boleh membiarkannya sampai pagi. Kabari saja dengan satu baris bahwa kamu sudah membacanya, supaya orang di seberang tidak ikut menebak-nebak.') },
       { id: 'enam', title: 'Enam gagasan, enam pegangan', body:
         table(['Gagasan', 'Yang diingat', 'Kalimat siap pakai'],
           ['Komentar pendek', 'Panjangnya tidak memberi tahu maksudnya.', '“Boleh sebutkan contoh kasus yang gagal?”'],
@@ -115,7 +116,8 @@ export const points: Point[] = [
           ['Membela setiap baris', 'Tidak peduli baris mana yang salah'],
           ['“Aku memang tidak mampu”', '“Kodenya yang salah, urusan siapa ya”'],
           ['Takut mengirim', 'Mengirim tanpa mencoba']) +
-        p('Tengahnya bisa dikenali dari satu tanda: ketika ada yang menunjuk kesalahan, badanmu bergerak mendekati layar. Kamu ingin melihatnya. Rasa tersengatnya mungkin masih ada, tetapi rasa ingin tahumu datang tidak lama sesudahnya.') },
+        p('Tengahnya bisa dikenali dari satu tanda: ketika ada yang menunjuk kesalahan, badanmu bergerak mendekati layar. Kamu ingin melihatnya. Rasa tersengatnya mungkin masih ada, tetapi rasa ingin tahumu datang tidak lama sesudahnya.',
+          'Kalau kamu condong ke kolom kiri, latih dirimu mengirim hasil lebih awal, sebelum terlalu sayang. Kalau kamu condong ke kolom kanan, biasakan menutup setiap pengakuan dengan nama dan waktu: siapa yang memperbaiki, dan kapan.') },
       { id: 'ukur', title: 'Periksa dirimu sebulan lagi', body:
         p('Jawab sekarang, simpan, lalu jawab lagi bulan depan tanpa melihat jawaban lama.') +
         ul('Komentar terakhir yang membuatku kesal: berapa lama sampai aku membuka barisnya?',

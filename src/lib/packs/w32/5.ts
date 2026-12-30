@@ -34,6 +34,10 @@ export const points: Point[] = [
           ['Fitur pesan jadwal lewat web', 'mundur sepekan'],
           ['Satu nota keliru saat peralihan', 'satu jam dan satu permintaan maaf']) +
         p('Sampaikan baris kedua sendiri kepada pemilik bengkel, sebelum mulai. Kalimatnya bisa pendek: “Pesan jadwal mundur sepekan. Sebagai gantinya, permintaan seperti nomor rangka di nota kemarin tidak akan makan tiga hari lagi.” Orang lebih mudah menerima biaya yang datang bersama hasilnya.') },
+      { id: 'lingkup', title: 'Jangan melebar di tengah pekerjaan', body:
+        p('Begitu masuk ke penyusun data servis, kamu akan melihat hal lain yang ingin dibetulkan. Nama tabel yang aneh, fungsi tanggal yang ganda, tes yang lambat. Semuanya nyata. Kalau diikuti, enam hari menjadi tiga pekan, dan tidak satu pun pemakai selesai dipindahkan.',
+          'Siapkan satu daftar di samping. Setiap temuan ditulis di sana, lalu kembali ke tujuan semula. Ukurannya satu kalimat: pekerjaan selesai ketika keempat pemakai mengambil data dari tempat yang sama dan salinan lamanya terhapus.',
+          'Di akhir pekan, baca daftar itu sekali lagi. Biasanya sebagian besar temuan tidak lagi terasa mendesak. Yang tersisa bisa dihitung dengan cara yang sama: seberapa sering tempat itu dilewati?') },
       { id: 'bukti', title: 'Menguji apakah hasilnya nyata', body:
         p('Dua pekan kemudian datang permintaan baru: tampilkan nama mekanik di semua tempat. Catat lamanya dan jumlah berkasnya. Sebelum dirapikan, permintaan serupa menyentuh delapan berkas selama tiga hari. Sekarang dua berkas, setengah hari. Angkanya contoh, tetapi cara mengukurnya bisa kamu pakai apa adanya.',
           'Simpan catatan itu. Izin merapikan berikutnya akan lebih mudah didapat dengan satu perbandingan nyata daripada dengan sepuluh kalimat tentang kode yang bersih.',
@@ -82,6 +86,9 @@ export const points: Point[] = [
           'Baca ulang salinan yang belum dipindahkan, khusus mencari baris yang tidak dimiliki salinan lain.',
           'Bandingkan hasil cetak lama dan baru untuk beberapa ratus peserta lama, jangan hanya contoh buatan.') +
         p('Langkah kedua adalah kebiasaan yang paling murah. Bandingkan dua salinan berdampingan, dan perlakukan setiap perbedaan sebagai pertanyaan: ini kebetulan, atau ada orang yang pernah menelepon?') },
+      { id: 'ongkos', title: 'Apakah pekerjaan merapikannya gagal?', body:
+        p('Coba hitung dengan kepala dingin. Enam kartu dicetak ulang, satu jam gangguan, dan satu permintaan maaf. Di sisi lain, kamu menemukan aturan yang selama ini hanya diketahui oleh sebaris kode. Kalau kartu itu kelak dipindahkan orang lain menjelang musim ujian besar, jumlahnya mungkin ratusan.',
+          'Yang patut diperbaiki adalah caranya. Pemindahan dilakukan sehari sebelum ujian, saat kartu sedang banyak dicetak. Kali berikutnya, tanyakan dulu kepada petugas kapan hari yang sepi. Satu pertanyaan itu tidak akan mencegah aturan yang tersembunyi, tetapi memberi waktu untuk menemukannya sebelum ada antrean di loket.') },
       { id: 'catat', title: 'Satu kalimat untuk timmu', body:
         p('Tulis di tiketnya: “Kartu punya aturan nama panjang yang tidak ada di tempat lain. Sekarang tercatat dan ada tesnya.” Kalimat itu mengubah kejadian tidak enak menjadi pengetahuan. Orang berikutnya yang menemukan angka dua puluh lima tidak akan tergoda menghapusnya.') },
     ],
@@ -112,6 +119,9 @@ export const points: Point[] = [
       { id: 'kenapa', title: 'Kenapa jalur ramai memberi balasan cepat', body:
         p('Memperbaiki jalur ramai punya keuntungan tambahan yang tidak muncul di tabel. Karena kodenya sering dibuka, kekeliruan yang kamu buat akan cepat ketahuan, selagi ingatanmu masih segar. Karena banyak orang memakainya, cara kerja yang rapi di sana ditiru ke tempat lain.',
           'Sebaliknya, memperbaiki jalur sepi menyimpan risiko yang menunggu lama. Modul denda yang kamu rapikan bulan Maret mungkin baru dijalankan lagi pada bulan Agustus. Kalau ada yang keliru, tidak ada yang ingat apa yang berubah.') },
+      { id: 'kasar', title: 'Dari mana angkanya, kalau tidak pernah dicatat?', body:
+        p('Kamu tidak perlu mencatat berbulan-bulan. Jumlah lewatnya bisa diambil dari riwayat Git. Tambahan waktunya cukup ditaksir dengan bertanya kepada dua orang yang terakhir mengerjakan: “Kalau berkas ini rapi, berapa lama tiketmu kemarin?” Selisih jawabannya itulah angkamu.',
+          'Kedua jawaban mungkin berbeda jauh. Ambil yang lebih kecil. Kalau dengan taksiran yang pelit pun berkas itu tetap di urutan teratas, kesimpulanmu cukup kokoh untuk dipakai memilih.') },
       { id: 'lain', title: 'Dapur yang sama, pisau yang berbeda', body:
         p('Di dapur warung makan ada blender tua yang tutupnya harus ditahan dengan siku, dipakai sekali sebulan untuk bumbu pesanan besar. Ada juga pisau yang agak tumpul, dipakai dari subuh sampai malam. Orang akan menunjuk blender kalau ditanya alat mana yang paling payah.',
           'Padahal mengasah pisau butuh lima menit dan dirasakan pada setiap potong sayur sepanjang hari. Blendernya boleh menunggu sampai ada uang lebih. Sementara itu, tempelkan saja kertas: “tahan tutupnya”.') },
@@ -155,6 +165,9 @@ export const points: Point[] = [
           ['Paling memalukan', 'Paling sering menahan tiket'],
           ['Dipilih karena sepakat jelek', 'Dipilih karena ada tiket yang menunggu'],
           ['Hasilnya tepuk tangan', 'Hasilnya pekerjaan yang lebih singkat']) },
+      { id: 'usul', title: 'Kalau tim sudah telanjur sepakat', body:
+        p('Kadang kamu datang terlambat. Semua orang sudah bersemangat membereskan berkas terkenal itu. Menentangnya mentah-mentah hanya akan membuatmu terlihat membela kode jelek. Coba tawarkan perbandingan kecil: masing-masing orang menyebut dua tiket terakhir yang membuatnya lembur, lalu berkas mana yang menahannya.',
+          'Kalau berkas terkenal itu tidak disebut sekali pun, kesepakatan biasanya bergeser sendiri. Kalau ternyata disebut berkali-kali, kamulah yang keliru, dan kamu mengetahuinya dalam sepuluh menit.') },
       { id: 'biar', title: 'Cara membiarkan dengan tenang', body:
         p('Membiarkan kode jelek butuh sedikit pekerjaan supaya tidak menjadi rasa bersalah yang terus kembali. Tulis komentar pendek di puncak berkasnya:') +
         quote('Modul ini dipakai sekali untuk impor koleksi [tahun]. Sengaja tidak dirapikan karena tidak ada impor baru. Kalau suatu saat dipakai lagi, mulai dari [bagian] dan siapkan tes dulu.') +
@@ -206,6 +219,9 @@ export const points: Point[] = [
         p('Satu perintah lagi membantu menentukan bentuk perbaikannya. Lihat lima perubahan terakhir pada berkas itu, lengkap dengan berkas lain di commit yang sama:') +
         pre(`git log -5 --stat --full-diff -- src/produk/susun-produk.ts`) +
         p(`Tanpa ${c('--full-diff')}, Git hanya menampilkan berkas yang kamu sebut. Kalau nama yang sama terus muncul berdampingan, misalnya label rak dan pencarian, keduanya menyimpan pengetahuan yang serupa. Menyatukan pengetahuan itu adalah sasaran perbaikanmu.`) },
+      { id: 'beda', title: 'Sesuaikan jendela waktunya', body:
+        p('Enam bulan adalah titik awal yang masuk akal, dan kamu boleh mengubahnya. Proyek yang baru saja berganti arah lebih cocok dengan dua bulan, karena riwayat yang lebih lama menceritakan aplikasi yang sudah tidak ada. Proyek yang jarang disentuh mungkin butuh setahun supaya polanya terlihat.',
+          `Jalankan dua kali dengan jendela berbeda dan bandingkan. Berkas yang ada di kedua daftar adalah jalur ramai yang menetap. Berkas yang hanya muncul di jendela pendek mungkin sekadar bagian dari satu fitur besar yang baru selesai, dan akan sepi dengan sendirinya. Kalau proyekmu memuat banyak aplikasi, batasi pencariannya dengan menambahkan ${c('-- src/produk')} setelah ${c('--pretty=format:')}.`) },
       { id: 'batas', title: 'Yang tidak diketahui perintah ini', body:
         ul('Berkas yang pernah berganti nama dihitung sebagai dua berkas berbeda.',
           'Tim yang membuat commit kecil terlihat lebih ramai daripada tim yang menggabungkannya. Jangan membandingkan antar proyek.',
@@ -252,6 +268,12 @@ export const points: Point[] = [
           ['Tidak pernah ditinjau', 'Punya tanda kapan dilihat lagi'],
           ['Permintaan di sana ditolak halus', 'Permintaan di sana dihitung seperti biasa']) +
         p('Hitung berapa baris yang cocok di setiap sisi. Kebanyakan orang menemukan campuran, dan itu wajar. Baris yang jatuh di sisi kiri adalah pekerjaan kecil yang bisa kamu selesaikan tanpa menyentuh kodenya sama sekali.') },
+      { id: 'hitung', title: 'Berapa biaya diamnya?', body:
+        p('Ambil tiga bulan terakhir dan ingat setiap kali modul itu ikut campur dalam pekerjaanmu. Jangan hanya menghitung saat kamu mengubahnya. Hitung juga saat kamu memutar jalan, menjelaskannya kepada seseorang, atau mengerjakan sesuatu dengan tangan karena kodenya tidak bisa diandalkan.') +
+        ul(`${b('Hampir tidak pernah.')} Keputusan membiarkan itu terbukti baik. Tinggal ditulis supaya tidak diperdebatkan lagi.`,
+          `${b('Beberapa kali, selalu dengan cara yang sama.')} Mungkin hanya satu bagian kecil yang mengganggu. Kamu bisa memperbaiki bagian itu dan membiarkan sisanya.`,
+          `${b('Hampir setiap pekan.')} Kata “dibiarkan” sudah tidak cocok. Kamu membayarnya terus, hanya saja tidak pernah melihat totalnya.`) +
+        p('Jawaban kedua paling sering mengejutkan. Untuk sanggar tari, yang menyusahkan ternyata cuma penulisan tanggal di sertifikat. Dua jam pekerjaan, dan modul yang selebihnya jelek itu bisa kembali tidur dengan tenang.') },
       { id: 'lega', title: 'Berapa banyak perhatian yang ia ambil?', body:
         p('Kode yang dibiarkan tanpa keputusan terus mengetuk. Ia muncul di hasil pencarian, di obrolan makan siang, dan di kepalamu saat mencoba tidur. Ingat bulan terakhir: berapa kali kamu mengeluhkannya? Berapa kali kamu berniat memperbaikinya di akhir pekan?',
           'Kalau sering, coba pilih salah satu dari dua hal. Jadwalkan perbaikannya dengan ukuran yang jelas, atau tuliskan bahwa ia dibiarkan. Yang melelahkan adalah berdiri di antara keduanya.',

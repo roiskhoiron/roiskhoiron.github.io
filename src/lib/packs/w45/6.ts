@@ -226,7 +226,8 @@ export const points: Point[] = [
       { id: 'batas', title: 'Yang tidak bisa diperbaiki oleh latihan ini', body:
         p('Kata ganti yang tepat tidak menolong komentar yang isinya keliru. Kalau temuanmu cuma selera, “kode ini jelek” sama tidak bergunanya dengan “kodemu jelek”. Kalau kamu belum mencoba kasusnya, rapikan dulu pengetahuanmu sebelum merapikan kalimatnya.',
           'Ulangi latihan ini sebulan lagi dengan tiga komentar baru. Letakkan di samping yang sekarang. Perubahan pada kata ganti biasanya terlihat lebih dulu, dan sesudah itu, pelan-pelan, komentarmu akan mulai menyebut kasusnya tanpa diingatkan.',
-          'Kalau yang berubah hanya katanya dan kasusnya masih kosong, ulangi langkah kelima dengan lebih sabar.') },
+          'Kalau yang berubah hanya katanya dan kasusnya masih kosong, ulangi langkah kelima dengan lebih sabar.',
+          'Ajak satu rekan melakukannya bersamamu kalau suasananya memungkinkan. Bertukar tiga komentar lebih jujur daripada menilai milik sendiri.') },
     ],
   },
   {
@@ -273,7 +274,8 @@ export const points: Point[] = [
         p('Kirim komentar baik yang kamu temukan tadi kepada penulisnya, dengan pesan singkat seperti ini:') +
         quote('“Komentarmu soal [bagian] ini enak dibaca. Aku langsung tahu apa yang harus dicoba. Mau kutiru caranya.”') +
         p('Kamu tidak perlu mengusulkan aturan kata ganti dalam rapat. Aturan semacam itu cepat berubah menjadi bahan saling menegur. Memuji satu contoh yang berhasil lebih ringan, dan perhatikan sendiri apakah kalimat berikutnya dari orang itu, dan darimu, mulai saling mirip.',
-          'Kalau tidak ada satu pun kalimat yang layak disalin, kamu bebas menulis yang pertama. Mulai dari komentar yang kamu kirim besok.') },
+          'Kalau tidak ada satu pun kalimat yang layak disalin, kamu bebas menulis yang pertama. Mulai dari komentar yang kamu kirim besok.',
+          'Orang lain akan membacanya.') },
     ],
   },
 ];

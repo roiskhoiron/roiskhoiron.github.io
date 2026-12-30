@@ -21,7 +21,8 @@ export const points: Point[] = [
             ['Bertahan penuh', 'Nomor telepon pasien ikut tertulis di log.'],
             ['Lepaskan', 'Nama fungsi, urutan berkas.'],
             ['Bicarakan sekali, serius', 'Memilih pustaka yang dipakai di semua layar.']], 1) +
-        p('Kotak kanan bawah sering luput. Memilih pustaka tidak merugikan pasien, tetapi kalian akan tinggal bersamanya bertahun-tahun. Sampaikan keberatanmu dengan lengkap satu kali, pastikan tercatat, lalu terima hasilnya.') },
+        p('Kotak kanan bawah sering luput. Memilih pustaka tidak merugikan pasien, tetapi kalian akan tinggal bersamanya bertahun-tahun. Sampaikan keberatanmu dengan lengkap satu kali, pastikan tercatat, lalu terima hasilnya.') +
+        p('Peta ini bekerja paling baik kalau diisi berdua. Sering terjadi, kamu menaruh sebuah masalah di kanan atas sementara rekanmu menaruhnya di kiri bawah. Selisih letak itu lebih berguna untuk dibahas daripada usulnya sendiri, sebab dari situ kelihatan siapa yang punya keterangan lebih banyak.') },
       { id: 'log', title: 'Contoh yang layak dipertahankan', body:
         p('Di aplikasi klinik tadi, rekanmu ingin nomor telepon pasien dicatat di log supaya mudah mencari masalah. Alasannya tulus: kemarin ia butuh dua jam menemukan satu pesan pengingat yang gagal terkirim.',
           'Kamu bertahan. Log biasanya disalin ke layanan lain, dibaca lebih banyak orang daripada basis data, dan disimpan lebih lama daripada yang diingat siapa pun. Begitu nomor itu tersebar di sana, kamu tidak bisa memastikan semua salinannya terhapus. Yang menanggung akibatnya pasien, yang tidak pernah ditanya.',
@@ -39,7 +40,8 @@ export const points: Point[] = [
           ['Tawarkan jalan untuk kebutuhannya', 'Catat nomor janji temu sebagai gantinya'],
           ['Katakan apa yang akan mengubah pikiranmu', '“Kalau log-nya tidak pernah keluar dari server ini, aku mau dengar.”'],
           ['Bawa ke penanggung jawab bila buntu', 'Berdua, dengan kedua alasan tertulis']) +
-        p('Keras pada masalahnya, longgar pada caranya. Selama nomor pasien aman, kamu tidak perlu peduli apakah solusinya persis seperti yang kamu bayangkan.') },
+        p('Keras pada masalahnya, longgar pada caranya. Selama nomor pasien aman, kamu tidak perlu peduli apakah solusinya persis seperti yang kamu bayangkan.') +
+        p('Kalau setelah semua itu keputusan akhirnya tetap berbeda dari keinginanmu, mintalah alasannya ditulis bersama namamu sebagai pihak yang keberatan. Setelah itu bantu menjalankannya sebaik mungkin, kecuali kamu diminta melakukan sesuatu yang melanggar aturan atau merugikan orang.') },
       { id: 'batas', title: 'Kedua pertanyaan pun bisa keliru', body:
         p('Kadang kamu salah menebak. Hal yang tampak mudah dibalik ternyata sudah dipakai aplikasi lain, atau keluhan yang tampak kecil menyentuh pengguna yang tidak pernah kamu temui. Kalau ragu, usulkan percobaan kecil dan tentukan hari untuk melihat hasilnya.',
           'Ada pula kerugian yang datang sedikit demi sedikit. Satu nama yang kurang jelas bukan masalah. Lima puluh nama yang masing-masing mengikuti selera penulisnya membuat kode sulit dibaca. Bawa hal itu sebagai kesepakatan tim, satu kali, daripada mempersoalkannya di setiap review.',
@@ -56,20 +58,23 @@ export const points: Point[] = [
       { id: 'heran', title: 'Dua hari yang kelihatan tidak cocok', body:
         p('Kamis lalu ia mengusulkan agar aplikasi toko kue menyimpan foto KTP pemesan untuk pesanan besar. Kamu menolak, dan tidak bergeser sampai sore. Akhirnya kalian memakai uang muka sebagai jaminan.',
           'Jumat ini ia ingin tombol “Pesan” diganti menjadi “Pesan Sekarang”. Kamu pribadi lebih suka yang pendek. Kamu menjawab “oke” dan kembali bekerja.',
-          '“Kemarin kamu keras sekali,” katanya. “Hari ini kok gampang?”') },
+          '“Kemarin kamu keras sekali,” katanya. “Hari ini kok gampang?”') +
+        p('Nadanya bercanda. Matanya sedikit tidak. Bisa jadi ia masih lelah dari kemarin, dan sekarang bertanya-tanya apakah semua itu sebenarnya tidak perlu.') },
       { id: 'artinya', title: 'Yang sebenarnya ia tanyakan', body:
         p('Di balik candanya ada kebutuhan yang wajar: ia ingin bisa menebakmu. Kalau penolakanmu tampak acak, ia tidak tahu kapan harus menyiapkan bukti dan kapan cukup bertanya. Sebagian orang lalu menyimpulkan bahwa semuanya bergantung pada suasana hatimu, dan mulai memilih waktu saat kamu kelihatan senang.') +
         vs('Dua tebakan tentang dirimu', 'Kalau alasannya tidak terlihat', 'Kalau alasannya terlihat',
           ['“Lagi baik mood-nya hari ini.”', '“Yang ini bisa diganti kapan saja.”'],
           ['“Dia memang susah.”', '“Dia keras kalau menyangkut data orang.”'],
           ['“Mending nggak usah bilang.”', '“Kalau soal data, aku bawa bukti dulu.”']) +
-        p('Kolom kanan tidak muncul dengan sendirinya. Kamu perlu mengucapkan caramu memilih, setidaknya sekali.') },
+        p('Kolom kanan tidak muncul dengan sendirinya. Kamu perlu mengucapkan caramu memilih, setidaknya sekali.') +
+        p('Menjelaskannya juga melindungimu. Orang yang tahu ukuranmu bisa menegurmu saat kamu melanggarnya sendiri: “Ini kan cuma nama tombol, kok kamu ngotot?” Teguran seperti itu tidak enak didengar dan sangat berharga.') },
       { id: 'tanda', title: 'Tanda orang belum bisa menebakmu', body:
         ul('Usul kecil datang dengan pembelaan yang sangat panjang.',
           'Orang bertanya kepada rekan lain dulu, “Kira-kira dia setuju nggak?”',
           'Perubahan yang berisiko muncul diam-diam di tengah pull request besar.',
           'Kamu sering mendengar, “Kukira kamu bakal nolak.”') +
-        p('Tanda ketiga paling berbahaya. Orang menyembunyikan sesuatu dari peninjau yang mereka anggap menolak segalanya, dan yang tersembunyi biasanya justru yang paling perlu dilihat.') },
+        p('Tanda ketiga paling berbahaya. Orang menyembunyikan sesuatu dari peninjau yang mereka anggap menolak segalanya, dan yang tersembunyi biasanya justru yang paling perlu dilihat.') +
+        p('Kalau kamu mengenali dua tanda atau lebih, jangan menunggu ditanya. Ceritakan dua pertanyaanmu di awal review berikutnya, sebelum ada yang perlu dipertahankan. Penjelasan yang datang saat suasana tenang tidak terdengar seperti pembelaan.') },
       { id: 'sepuluh', title: 'Menjawabnya dalam beberapa menit', body:
         p('Jangan membalas dengan “ya beda lah”. Angkat dua jari dan jelaskan.') +
         chat('Membuka cara berpikirmu', 'Percakapan contoh.',
@@ -79,7 +84,7 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Dan bisa diganti sore ini. Foto KTP yang bocor nggak bisa ditarik lagi.', me: true },
           { who: 'Rekan', text: 'Berarti kalau aku mau simpan alamat pengantaran?' },
           { who: 'Kamu', text: 'Nah, itu di tengah. Kita butuh alamatnya. Yuk tentukan kapan dihapus.', me: true }) +
-        p('Lihat pertanyaan kelimanya. Ia sudah memakai saringanmu untuk usulnya sendiri. Dalam satu percakapan, perselisihan yang akan datang menjadi lebih pendek, dan sebagian tidak akan terjadi karena ia sudah memperbaiki usulnya sebelum sampai ke mejamu.') },
+        p('Lihat baris kelimanya. Ia sudah memakai saringanmu untuk usulnya sendiri. Dalam satu percakapan, perselisihan yang akan datang menjadi lebih pendek, dan sebagian tidak akan terjadi karena ia sudah memperbaiki usulnya sebelum sampai ke mejamu.') },
       { id: 'periksa', title: 'Gunakan momen ini untuk memeriksa dirimu', body:
         p('Pertanyaan rekanmu juga cermin. Bisa jadi kemarin kamu memang keras karena alasan yang benar, dan bisa jadi kamu keras karena sedang lapar.') +
         story('Memutar ulang dua hari itu', 'Jawab dengan jujur untuk dirimu sendiri.',
@@ -120,10 +125,12 @@ export const points: Point[] = [
           ['Warna kartu', 'dua puluh menit'],
           ['Urutan kolom', 'lima belas menit'],
           ['Isi nomor pasien', '“samain aja sama yang lama”']) +
-        p('Orang yang memahami prinsip ini akan berkata lebih awal: “Warna terserah kamu. Boleh kita pakai sisa waktunya untuk nomor pasien?” Kalimat itu sekaligus mengalah dan bertahan, masing-masing di tempat yang tepat.') },
+        p('Orang yang memahami prinsip ini akan berkata lebih awal: “Warna terserah kamu. Boleh kita pakai sisa waktunya untuk nomor pasien?” Kalimat itu sekaligus mengalah dan bertahan, masing-masing di tempat yang tepat.') +
+        p('Kenapa rapat cenderung terbalik begini? Warna bisa dilihat, dan semua orang punya mata. Akibat dari nomor pasien baru terlihat kalau seseorang membayangkan map yang tertinggal di angkot. Tugasmu adalah membuat akibat itu kelihatan, dengan satu cerita pendek.') },
       { id: 'telinga', title: 'Kepercayaan yang bisa habis', body:
         p('Ada alasan lain untuk berhemat. Setiap kali kamu mempertahankan sesuatu, orang mengeluarkan perhatian untukmu. Kalau yang kamu pertahankan ternyata sepele, mereka memberi sedikit lebih sedikit pada kesempatan berikutnya. Tidak ada yang mengumumkannya, dan kamu baru sadar ketika peringatan pentingmu disambut dengan “iya, iya”.',
-          'Alarm mobil yang berbunyi setiap kali kucing lewat akan diabaikan pada malam mobilnya benar-benar dicuri.') },
+          'Alarm mobil yang berbunyi setiap kali kucing lewat akan diabaikan pada malam mobilnya benar-benar dicuri.') +
+        p('Bagi yang baru bergabung, hal ini terasa lebih tajam. Rekan-rekanmu belum punya banyak pengalaman bersamamu, jadi beberapa perselisihan pertama ikut membentuk cara mereka mendengarmu. Memilih satu keberatan yang benar-benar penting, lalu menyampaikannya dengan bukti, memberi kesan yang jauh lebih berguna daripada delapan komentar tentang gaya penulisan.') },
       { id: 'geser', title: 'Kadang pintunya bisa digeser', body:
         p('Pilihan ketiga selain bertahan dan mengalah adalah menurunkan ongkos kembali. Dengan begitu perselisihannya mengecil.') +
         table(['Yang membuat sulit dibalik', 'Cara melonggarkannya'],
@@ -147,7 +154,8 @@ export const points: Point[] = [
     sections: [
       { id: 'enak', title: 'Kenapa jalan tengah terasa benar', body:
         p('Sejak kecil kita diajari berbagi. Kue dipotong dua, giliran main dibagi rata. Orang yang mengusulkan jalan tengah terlihat bijak, dan perselisihannya selesai tanpa ada yang pulang sebagai pihak yang kalah.',
-          'Untuk hal yang bisa dibelah, cara ini memang bagus. Waktu rapat, pembagian tugas, dan anggaran bisa diambil titik tengahnya. Rancangan aplikasi lebih sering mirip jembatan: setengah jembatan tidak mengantar siapa pun ke seberang.') },
+          'Untuk hal yang bisa dibelah, cara ini memang bagus. Waktu rapat, pembagian tugas, dan anggaran bisa diambil titik tengahnya. Rancangan aplikasi lebih sering mirip jembatan: setengah jembatan tidak mengantar siapa pun ke seberang.') +
+        p('Ada pula alasan yang lebih sunyi. Mengusulkan jalan tengah membebaskan semua orang dari keharusan memilih, dan memilih berarti bisa keliru. Kalau hasilnya buruk, tidak ada satu nama pun yang menempel padanya.') },
       { id: 'dua', title: 'Contoh: aplikasi kos dengan dua cara', body:
         p('Kalian membuat aplikasi pengelola kos. Kamu ingin data disimpan otomatis setiap kali kolom berubah. Rekanmu ingin ada tombol Simpan. Keduanya punya alasan bagus, jadi kalian membagi: halaman penyewa menyimpan otomatis, halaman tagihan memakai tombol.') +
         story('Satu bulan bersama jalan tengah', 'Contoh. Tidak ada yang berniat buruk di sepanjang ceritanya.',
@@ -171,7 +179,8 @@ export const points: Point[] = [
           ['Kekhawatiran “lupa simpan” tetap ada', 'Peringatan muncul kalau halaman ditutup sebelum disimpan'],
           ['Tidak ada yang benar-benar menang', 'Satu usul dipakai, kedua kekhawatiran dijawab'],
           ['Aturannya sulit dijelaskan', 'Aturannya satu kalimat']) +
-        p('Kelihatannya mirip kompromi, karena keinginan kedua pihak ikut hadir. Bedanya terletak pada apa yang disatukan. ' + b('Gabungkan kekhawatirannya, jangan potongan caranya.')) },
+        p('Kelihatannya mirip kompromi, karena keinginan kedua pihak ikut hadir. Bedanya terletak pada apa yang disatukan. ' + b('Gabungkan kekhawatirannya, jangan potongan caranya.')) +
+        p('Di contoh kos, kamu kehilangan simpan otomatis. Tetapi alasan yang membuatmu mengusulkannya, yaitu pengelola yang lupa menyimpan, sekarang dijaga oleh sebuah peringatan. Kalau rekanmu yang mengalah, jalannya serupa: semua halaman menyimpan otomatis, dengan tombol Urungkan untuk orang yang takut salah ketik langsung tersimpan.') },
       { id: 'ucap', title: 'Mengatakannya di rapat', body:
         quote('“Kalau kita bagi dua, pengelola harus ingat dua aturan. Aku lebih rela caramu dipakai di semua halaman, asal ada peringatan saat orang lupa menyimpan.”') +
         p('Kalimat ini mahal karena kamu melepaskan usulmu sendiri. Efeknya juga besar. Orang yang rela usulnya tidak dipakai demi rancangan yang utuh akan dipercaya saat ia berkata, di lain hari, bahwa sebuah usul berbahaya.',
@@ -207,14 +216,17 @@ export const points: Point[] = [
           ['Tombol Bayar langsung aktif lagi kalau jaringan lambat, supaya pelanggan bisa mengulang', 'Pelanggan bisa membayar dua kali', 'Bertahan'],
           ['Nama berkas memakai bahasa Inggris', 'Diganti lewat editor', 'Mengalah'],
           ['Riwayat tagihan ditampilkan sebagai grafik', 'Tidak tahu mana yang lebih dimengerti pelanggan', 'Coba dulu']) +
-        p('Ketiganya datang dari orang yang sama, dan ketiganya membuatmu mengernyit. Tanpa cek ini kamu mungkin memakai nada yang sama untuk semuanya, dan urusan pembayaran ganda tenggelam bersama urusan nama berkas.') },
+        p('Ketiganya datang dari orang yang sama, dan ketiganya membuatmu mengernyit. Tanpa cek ini kamu mungkin memakai nada yang sama untuk semuanya, dan urusan pembayaran ganda tenggelam bersama urusan nama berkas.') +
+        p('Coba tukar jawabannya untuk melihat bedanya. Mengalah pada urusan pertama berarti pelanggan menelepon karena saldonya terpotong dua kali. Bertahan pada urusan kedua berarti setengah hari hilang untuk nama yang akan diketik ulang oleh editor. Usul yang salah diperlakukan membuat kerugian yang tidak ada pada usulnya sendiri.') },
       { id: 'bertahan', title: 'Menulis jawaban “bertahan”', body:
         quote('“Aku keberatan di sini. Kalau permintaan pertama sebenarnya sudah sampai dan pelanggan menekan lagi, tagihannya bisa terbayar dua kali. Bisa kita beri nomor unik per percobaan bayar, supaya server mengenali yang berulang? Aku bisa bantu menulis tesnya sore ini.”') +
-        p('Isinya empat: posisimu, kejadian buruk yang konkret, jalan keluar, dan tawaran bantuan. Tidak ada kata “selalu” atau “jelas”. Kalau rekanmu punya bukti bahwa server sudah mengenali permintaan berulang, keberatanmu gugur, dan itu kabar baik.') },
+        p('Isinya empat: posisimu, kejadian buruk yang konkret, jalan keluar, dan tawaran bantuan. Tidak ada kata “selalu” atau “jelas”. Kalau rekanmu punya bukti bahwa server sudah mengenali permintaan berulang, keberatanmu gugur, dan itu kabar baik.') +
+        p('Perhatikan juga bahwa kalimatnya memuat keinginan rekanmu. Ia ingin pelanggan bisa mengulang saat jaringan buruk, dan jalan keluar yang kamu usulkan tetap mengizinkan itu. Penolakan yang menjaga tujuan orangnya lebih mudah disambut daripada penolakan yang hanya menjaga tujuanmu.') },
       { id: 'mengalah', title: 'Menulis jawaban “mengalah”', body:
         quote('“Oke, ikut caramu.”') +
         p('Selesai di situ. Tambahan seperti “walaupun menurutku kurang pas, tapi ya sudah” membuatnya kembali menjadi perselisihan. Mengalah sepenuhnya berarti kamu ikut merawat pilihan itu, memakai aturan yang sama di berkas berikutnya, dan tidak mengungkitnya bulan depan ketika ada masalah kecil.',
-          'Untuk bagian yang dirawat orang lain, satu saran dengan alasannya sudah cukup. Ia yang akan terbangun saat bagian itu rusak, jadi wajar kalau suaranya lebih berat.') },
+          'Untuk bagian yang dirawat orang lain, satu saran dengan alasannya sudah cukup. Ia yang akan terbangun saat bagian itu rusak, jadi wajar kalau suaranya lebih berat.') +
+        p('Kalau lidahmu masih gatal, tunggu semenit lagi lalu baca ulang usulnya. Biasanya yang tersisa hanya selera, dan selera boleh berbeda tanpa perlu ada yang menang.') },
       { id: 'coba', title: 'Merancang “coba dulu”', body:
         p('Percobaan tanpa ukuran dan tanggal hanya menunda perselisihan. Isi empat hal ini sebelum mulai:') +
         table(['Yang ditentukan', 'Contoh untuk riwayat tagihan'],
@@ -248,7 +260,8 @@ export const points: Point[] = [
         vs('Contoh dua sisi', 'Menyesal mengalah', 'Menyesal bertahan',
           ['Setuju cadangan data dicoba “nanti saja”', 'Berdebat dua hari soal spasi dan tab'],
           ['Tahu risikonya, tidak menyebutkannya', 'Tahu tidak penting, tetap melanjutkan'],
-          ['Akibatnya terasa saat data dibutuhkan', 'Akibatnya terasa di hubungan kalian']) },
+          ['Akibatnya terasa saat data dibutuhkan', 'Akibatnya terasa di hubungan kalian']) +
+        p('Hindari memilih kejadian yang masih panas. Yang sudah lewat beberapa bulan lebih mudah dilihat dari jauh, dan kamu tidak sedang mencari bahan untuk melanjutkannya. Kalau yang teringat hanya yang baru kemarin, tulis dulu, simpan, dan kerjakan sisanya pekan depan.') },
       { id: 'tubuh', title: 'Apa yang kamu rasakan saat itu?', body:
         p('Putar kembali detik ketika kamu memutuskan. Tubuh sering memberi keterangan yang tidak masuk ke dalam argumen.') +
         table(['Yang terasa', 'Kemungkinan artinya'],
