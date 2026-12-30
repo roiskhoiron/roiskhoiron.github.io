@@ -91,7 +91,7 @@ export const points: Point[] = [
       { id: 'bawa', title: 'Jangan tafsirkan sendirian', body:
         p('Catatan pribadi punya satu kelemahan: penulis dan pembacanya orang yang sama. Tunjukkan ringkasannya kepada satu orang yang kamu percaya. Tidak perlu seluruh bukunya, cukup kalimat dari menit kesembilan dan tanda terbanyak. Tanyakan, “Menurutmu ini masuk akal?”',
           'Kalau ketika membaca ulang kamu menemukan banyak baris O tentang orang yang sama, atau baris yang membuat dadamu sesak, jangan paksakan sampai menit kesepuluh. Bawa bagian itu ke orang tepercaya atau ke tenaga profesional.',
-          'Dan kalau sampai akhir kolom kananmu tetap hanya berisi AC, tulis itu dengan jujur juga. Kamu sudah tahu lebih banyak daripada tiga pekan lalu, dan tidak ada keputusan yang harus diambil malam ini. Simpan bukunya di laci yang mudah dibuka.') },
+          'Dan kalau sampai akhir kolom kananmu tetap hanya berisi AC, tulis itu dengan jujur juga. Kamu sudah tahu lebih banyak daripada tiga pekan lalu, dan tidak ada keputusan yang harus diambil malam ini. Simpan bukunya di laci yang mudah dibuka. Besok atau pekan depan, kamu bisa membacanya sekali lagi.') },
     ],
   },
   {
@@ -111,7 +111,7 @@ export const points: Point[] = [
           ['Saat mengobrol soal pekerjaan', 'Masih bersemangat, lalu ingat tumpukannya', 'Ingin ganti topik'],
           ['Yang kamu bayangkan saat pergi', 'Tidur sepekan', 'Mengerjakan hal yang lain sama sekali'],
           ['Hal yang masih asyik', 'Ada, hanya jarang sempat', 'Sulit diingat, juga dari bulan-bulan longgar']) +
-        p('Tidak ada baris yang menentukan sendirian. Baca sebagai arah angin. Kalau empat dari lima condong ke sisi yang sama, dugaanmu cukup kuat untuk dicoba. Kalau terbagi rata, perhatikan dulu beberapa pekan lagi sebelum menamainya.') },
+        p('Tidak ada baris yang menentukan sendirian. Baca semuanya sebagai arah angin saja, ya. Kalau empat dari lima condong ke sisi yang sama, dugaanmu cukup kuat untuk dicoba. Kalau terbagi rata, perhatikan dulu beberapa pekan lagi sebelum menamainya.') },
       { id: 'kenapa', title: 'Kenapa penting tidak tertukar', body:
         p('Kalau kelelahan dianggap ketidakcocokan, kamu bisa pindah ke tempat baru membawa pola yang sama: mudah berjanji, sulit menolak, bekerja sampai larut. Tiga bulan pertama terasa segar. Setelah itu tubuhmu mengenali jadwalnya.',
           'Kalau ketidakcocokan dianggap kelelahan, kamu akan beristirahat berkali-kali dan heran kenapa tidak pernah pulih. Setiap cuti menjadi bukti bahwa kamu kurang bersyukur, padahal yang kamu butuhkan adalah arah lain.') +
@@ -177,7 +177,7 @@ export const points: Point[] = [
           'Yang perlu diwaspadai adalah arah sebaliknya. Kalau kamu sudah beristirahat beberapa kali dan rasa beratnya tidak kunjung reda, atau istirahat pun terasa melelahkan, temui dokter, psikolog, atau konselor. Kamu tidak perlu mengumpulkan sepuluh kali cuti yang gagal dulu.') },
       { id: 'hari', title: 'Sebelum mengisi formulir cuti', body:
         p('Tambahkan satu baris di catatanmu, di bawah tanggalnya: “Ketika aku kembali, yang sudah berbeda adalah … .” Kalau baris itu masih kosong, cutinya tetap boleh diambil. Hanya, kamu tahu percakapan mana yang menunggu.',
-          'Lalu matikan pemberitahuannya. Pantai kurang bisa bekerja kalau harus bersaing dengan 146 pesan. Kalau ada urusan yang sungguh darurat, titipkan satu nomor kepada satu orang, dan percayakan sisanya kepada mereka. Kantormu sudah berdiri sebelum kamu datang.') },
+          'Lalu matikan pemberitahuannya. Pantai kurang bisa bekerja kalau harus bersaing dengan 146 pesan. Kalau ada urusan yang sungguh darurat, titipkan satu nomor kepada satu orang, dan percayakan sisanya kepada mereka. Kantormu sudah berdiri sebelum kamu datang, kok.') },
     ],
   },
   {
@@ -264,7 +264,7 @@ export const points: Point[] = [
       { id: 'kosong', title: 'Kalau kolomnya tetap kosong', body:
         p('Tulis “kosong” beserta tanggalnya. Mengakuinya sudah berarti, terutama kalau selama ini kamu mengisinya dengan hal yang seharusnya kamu sukai.',
           'Lalu cari tahu seberapa luas kosongnya. Kalau pekerjaan terasa hambar, sementara memancing dan bermain dengan keponakan masih menyenangkan, petunjuknya mengarah ke pekerjaan. Kalau memancing pun terasa datar, dan ini sudah berlangsung cukup lama, jangan menyimpulkan soal karier dulu. Ceritakan kepada orang terdekat dan temui psikolog atau dokter. Itu keadaan yang bisa dibantu.',
-          'Satu pekan kosong setelah masa yang berat belum tentu berarti banyak. Beri waktu untuk pulih, lalu lihat lagi.') },
+          'Satu pekan kosong setelah masa yang berat belum tentu berarti banyak. Tubuh dan kepala sering baru merasa capek sesudah semuanya lewat. Beri waktu untuk pulih, lalu lihat lagi.') },
       { id: 'dulu', title: 'Bandingkan dengan kolom kanan yang lama', body:
         p('Kalau kamu sudah beberapa tahun bekerja, coba bayangkan kolom kanan dari tahun pertamamu. Mungkin isinya “akhirnya jalan!” atau “dipuji di rapat”. Lalu lihat yang sekarang.',
           'Bisa jadi isinya bergeser dan kamu belum menyadarinya. Dulu kamu senang menulis kode sendirian sampai malam. Kini yang membuatmu pulang dengan ringan adalah melihat rekan muda berhasil tanpa bantuanmu. Pergeseran seperti ini sering disangka kehilangan minat, padahal minatnya pindah alamat. Kamu mungkin perlu peran yang sedikit berbeda di tempat yang sama.',

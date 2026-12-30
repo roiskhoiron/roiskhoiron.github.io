@@ -29,6 +29,10 @@ export const points: Point[] = [
           '“Terakhir asyik: dua pekan lalu, waktu memperbaiki kuitansi bersama bendahara sekolah.”',
           '“Yang tahu: baru satu orang.”') +
         p('Halaman ini belum memutuskan apa-apa. Ia menunjuk ke satu percakapan, yaitu meminta satu dari tiga proyek dilepas, dan ke satu tanggal untuk melihat hasilnya. Kalau sebulan kemudian proyeknya tetap tiga dan alasannya selalu berganti, kamu akan menjawab pertanyaan kedua dengan bahan yang berbeda.') },
+      { id: 'separuh', title: 'Kenapa memakai kata “separuh”', body:
+        p('Pertanyaan kedua paling sering mengubah arah, dan angkanya dipilih dengan alasan. Kalau yang ditanyakan “bagaimana kalau semua beban hilang?”, jawabannya hampir pasti menyenangkan dan tidak berguna, karena pekerjaan tanpa beban memang tidak ada. Kalau yang ditanyakan “kalau berkurang sedikit?”, kamu akan mengangkat bahu.',
+          'Separuh cukup besar untuk terasa dan cukup masuk akal untuk dibayangkan. Tiga proyek menjadi satu setengah. Rapat setiap hari menjadi dua atau tiga kali sepekan. Coba bayangkan satu Selasa biasa dalam keadaan itu, dari bangun sampai tidur. Di mana kamu makan siang? Jam berapa laptopnya ditutup? Apakah kamu ingin berada di sana?',
+          'Kalau bayangan Selasa itu membuat bahumu turun, kamu punya sesuatu untuk diminta. Kalau bayangannya tetap membuatmu ingin keluar dari ruangan, bebannya mungkin memang menutupi alasan yang lain. Kedua jawaban itu sama baiknya. Yang berbahaya hanya jawaban yang kamu tulis karena merasa seharusnya begitu.') },
       { id: 'pintu', title: 'Kedua pintu punya pekerjaan rumah', body:
         p('Sering kali bertahan dianggap keputusan kosong, seakan tidak memilih apa-apa. Bertahan yang sehat juga perlu rencana.') +
         vs('Setelah keputusan mulai condong', 'Condong bertahan', 'Condong pergi',
@@ -41,6 +45,8 @@ export const points: Point[] = [
         ul(b('Setelah satu hari yang buruk.') + ' Makan, tidur, lihat lagi besok. Banyak hari buruk selesai di situ.',
           b('Ketika kamu diperlakukan buruk atau merasa tidak aman.') + ' Kamu tidak perlu lulus empat pertanyaan untuk pantas mencari bantuan atau meninggalkan tempat itu.',
           b('Ketika bebannya sudah merembet ke mana-mana.') + ' Bicaralah dengan orang tepercaya atau tenaga profesional, misalnya psikolog atau konselor. Tidak perlu menunggu sampai parah.') },
+      { id: 'ubah', title: 'Jawabannya boleh berubah', body:
+        p('Kalau pekan ini kamu condong tinggal dan bulan depan condong pergi, kamu tidak plin-plan. Keadaannya bergerak, dan kamu memperhatikannya. Simpan halaman lama beserta tanggalnya, lalu bandingkan. Perubahan yang searah selama beberapa kali pengisian lebih bisa dipercaya daripada satu halaman yang ditulis dengan sangat yakin.') },
       { id: 'sendirian', title: 'Dua syarat yang murah', body:
         p('Kalau semua isi tulisan ini terlupa, ingat dua hal saja. Jangan memutuskannya sendirian, dan jangan memutuskannya pada malam yang berat.',
           'Pilih satu pagi. Letakkan HP di ruangan lain, tulis empat pertanyaan itu, dan jawab seadanya. Bila jawaban nomor empat masih kosong, tutup bukunya dan hubungi satu orang. Kalimatnya boleh sesederhana “aku sedang berat, boleh cerita?”.',
@@ -83,6 +89,15 @@ export const points: Point[] = [
       { id: 'bukan', title: 'Kalau rumahmu bukan tempatnya', body:
         p('Ada rumah tempat setiap cerita dijawab dengan perbandingan, atau disampaikan ke seluruh keluarga sebelum sore. Kalau rumahmu begitu, kamu tidak wajib memulai di sana. Tulis nama lain: teman lama, saudara jauh, guru yang masih menyimpan nomormu.',
           'Kalau kamu tinggal sendirian di kota orang, telepon pun bisa membawa suara dapur. Dan kalau tidak ada nama yang terasa aman, psikolog atau konselor boleh menjadi nama kedua di halaman itu. Mereka juga menghitung sebagai orang yang tahu.') },
+      { id: 'tanggapan', title: 'Kalau tanggapannya meleset', body:
+        p('Orang yang menyayangimu bisa menanggapi dengan canggung. Mungkin ia langsung bertanya soal cicilan. Mungkin ia berkata, “Ya semua kerja juga capek.” Mungkin ia diam terlalu lama lalu menambah nasimu dua sendok.') +
+        table(['Yang ia lakukan', 'Yang bisa kamu katakan'],
+          ['Langsung cemas soal uang', '“Belum ada keputusan apa-apa. Aku cuma cerita.”'],
+          ['Membandingkan dengan zamannya', '“Iya, waktu itu pasti berat. Yang ini juga lagi berat buatku.”'],
+          ['Memberi lima saran', '“Nanti aku pikirkan. Sekarang temani dulu.”'],
+          ['Diam', 'Tidak perlu diisi. Lanjutkan memotong cabai']) +
+        p('Beri waktu. Kamu sudah memikirkan ini berpekan-pekan, sedangkan ia baru mendengarnya empat menit lalu. Tanggapan yang sebenarnya kerap datang besok pagi, dalam bentuk pertanyaan pendek di depan pintu: “Semalam bisa tidur?”',
+          'Kalau tanggapannya menyakitkan dan tetap begitu setelah kamu jelaskan, kamu boleh berhenti di sana. Satu percobaan sudah memberi keterangan. Kembalilah ke orang pertama yang namanya sudah tertulis, dan ceritakan juga bagian yang ini.') },
       { id: 'sesudah', title: 'Halaman yang berubah sedikit', body:
         p('Kembali ke teras, kamu mungkin menulis satu nama lagi di bawah yang pertama. Tiga jawaban di atasnya tidak berubah. Kamu masih belum tahu akan bertahan sampai kapan.',
           'Hanya saja, Minggu malam nanti, ketika pertanyaan “sudah makan?” terdengar dari ruang depan, kamu bisa menjawab “belum”. Lalu ada seseorang yang mengambilkan piring.') },
@@ -112,6 +127,15 @@ export const points: Point[] = [
       { id: 'lain', title: 'Aturan yang sudah lama dipakai orang lain', body:
         p('Pembeli rumah yang hati-hati datang dua kali, sekali siang dan sekali saat hujan. Penulis menyimpan naskahnya beberapa hari sebelum membaca ulang. Pedagang kain di pasar kadang berkata kepada pembeli yang ragu, “Bawa contohnya pulang, lihat di bawah matahari.”',
           'Semua itu cara untuk memindahkan keputusan ke cahaya yang berbeda. Kalau warnanya masih kamu sukai pada dua cahaya, kemungkinan besar ia memang warna yang kamu mau.') },
+      { id: 'jamku', title: 'Menemukan jam baikmu sendiri', body:
+        p('Sabtu pagi hanya contoh. Untuk orang tua dengan anak kecil, Sabtu pagi justru jam paling ribut sepekan. Untuk orang yang bekerja malam, pagi adalah ujung hari. Yang dicari adalah cirinya.') +
+        table(['Cirinya', 'Cara mengenalinya'],
+          ['Tubuh cukup terisi', 'Kamu tidak sedang memikirkan makan atau kasur'],
+          ['Tidak ada yang mengejar', 'Setengah jam berikutnya tidak punya janji'],
+          ['Tidak baru saja terguncang', 'Teguran atau pujian terakhir sudah lewat sehari'],
+          ['Ada orang yang bisa ditanya', 'Setidaknya satu orang bisa dihubungi hari itu']) +
+        p('Coba ingat kapan terakhir kali kamu mengambil keputusan yang tidak kamu sesali, sekecil membeli tas. Jam berapa itu? Sedang bersama siapa? Kemungkinan besar kamu akan menemukan jam yang sama di beberapa keputusan baik lainnya. Tandai jam itu di kalender sebagai waktu untuk pertanyaan yang besar, dan tolak halus kalau ada yang memintamu menjawab hal penting di luar jam tersebut: “Boleh kujawab besok siang?”',
+          'Permintaan semacam itu hampir selalu dikabulkan. Tawaran yang tidak bisa menunggu sampai besok siang juga patut ditanyakan alasannya.') },
       { id: 'cara', title: 'Cara memindahkan keputusannya', body:
         cycle('Dari malam ke pagi', 'Ulangi sampai jawabannya tidak banyak berubah.', 'Dua cahaya',
           ['Tulis', 'pertanyaannya malam ini, tanpa dijawab.'],
@@ -155,6 +179,15 @@ export const points: Point[] = [
           'Ada hal yang tidak bisa kuceritakan kepada siapa pun yang kukenal.',
           'Aku ingin dibantu memahami keadaanku, walaupun belum tahu namanya.') +
         p('Daftar ini tidak bisa menyebut apa yang sedang kamu alami, dan tidak bermaksud begitu. Itu bagian dari pekerjaan mereka. Bagianmu hanya datang.') },
+      { id: 'beda', title: 'Bedanya dengan bercerita kepada teman', body:
+        p('Teman dan tenaga profesional tidak saling menggantikan. Masing-masing memberi hal yang tidak dimiliki yang lain.') +
+        vs('Dua macam pertolongan', 'Teman', 'Tenaga profesional',
+          ['Mengenalmu bertahun-tahun', 'Melihatmu tanpa riwayat bersama'],
+          ['Bisa datang membawa martabak', 'Punya latihan dan cara kerja yang terarah'],
+          ['Ikut sedih, kadang ikut lelah', 'Menjaga jarak supaya bisa membantu'],
+          ['Kamu ikut menjaga perasaannya', 'Waktunya memang disediakan untukmu']) +
+        p('Baris terakhir sering tidak disadari. Ketika bercerita kepada teman, sebagian pikiranmu sibuk memeriksa apakah ia terbebani. Di ruang konsultasi, kamu boleh mengulang hal yang sama tiga kali tanpa perlu meminta maaf.',
+          'Kalau kamu bingung harus menemui siapa, gambaran umumnya begini. Psikolog dan konselor mendampingi lewat percakapan dan latihan. Psikiater adalah dokter, dan bisa meresepkan obat bila diperlukan. Dokter umum di puskesmas atau klinik juga bisa menjadi pintu pertama, lalu merujuk ke tempat yang sesuai.') },
       { id: 'pertama', title: 'Seperti apa datang untuk pertama kali', body:
         p('Kamu boleh datang dengan cerita yang belum jelas ujungnya. Kalimat pembukanya bisa seperti ini:') +
         chat('Awal yang biasa saja', 'Contoh percakapan. Setiap tenaga profesional punya cara masing-masing.',
@@ -199,6 +232,13 @@ export const points: Point[] = [
       { id: 'empat', title: 'Pertanyaan 4: siapa yang sudah tahu?', body:
         p('Tulis nama. “Teman-teman” tidak dihitung. Dalam contoh ini, isinya kosong. Aturannya jelas: kalau nomor empat kosong, kerjakan itu lebih dulu, dan hubungi satu orang hari ini. Tiga jawaban lain boleh menunggu di kertasnya.') +
         quote('“Kak, siang ini ada waktu? Aku lagi mikirin kerjaan dan pengin didengar.”') },
+      { id: 'jebakan', title: 'Tempat orang biasanya tersangkut', body:
+        ul(b('Mengisi sambil membela diri.') + ' Kalau jawabanmu terdengar seperti surat kepada atasan, berhenti dan tulis versi yang tidak akan dibaca siapa pun.',
+          b('Memilih dua jawaban di nomor satu.') + ' Boleh dicatat keduanya, lalu lingkari yang hilangnya paling melegakan. Lembar ini bekerja lebih baik dengan satu lingkaran.',
+          b('Menjawab nomor dua dengan “tidak mungkin berkurang”.') + ' Pertanyaannya hanya meminta bayangan. Mungkin atau tidaknya diurus belakangan, dan sering kali belum pernah benar-benar ditanyakan kepada siapa pun.',
+          b('Berhenti lama di nomor tiga.') + ' Beri waktu dua menit, tulis yang terdekat, lanjutkan. Ingatannya biasanya muncul sendiri ketika kamu sudah di nomor empat.') +
+        p('Setelah keempatnya terisi, baca dengan suara pelan. Telinga lebih peka daripada mata terhadap kalimat yang kamu sendiri tidak percaya. Beri tanda tanya di samping kalimat seperti itu dan biarkan. Kamu bisa membahasnya dengan orang yang namanya akan kamu tulis di nomor empat.',
+          'Seluruhnya memakan waktu sekitar setengah jam. Kalau sampai satu jam belum selesai, kemungkinan kamu sudah mulai memutuskan. Letakkan pulpennya dan habiskan minumanmu.') },
       { id: 'langkah', title: 'Dari jawaban ke satu langkah', body:
         table(['Kalau hasilnya …', 'Satu langkahnya'],
           ['Berat di beban, dan ingin tinggal kalau berkurang', 'Minta satu perubahan, pasang tanggal memeriksanya'],
@@ -237,6 +277,10 @@ export const points: Point[] = [
           ['Waktu yang berlalu', 'Pasang tanggal, lalu beri dirimu izin untuk belum tahu'],
           ['Terpaksa oleh keadaan', 'Jangan menunggu dipaksa lagi. Pilih satu cara di atas']) +
         p('Kamu tidak mulai dari nol. Ada cara yang pernah bekerja untukmu, dan kemungkinan besar masih bisa dipakai, meskipun pertanyaannya berbeda.') },
+      { id: 'contoh', title: 'Contoh: keputusan pindah kos', body:
+        p('Seseorang menelusuri keputusannya pindah dari kos lama. Ia menimbang dua bulan, membuat tabel harga, bertanya kepada empat teman. Tidak ada yang membuatnya yakin. Kejelasannya datang ketika ia menginap dua malam di kamar sepupunya dan bangun tanpa mendengar suara mesin cuci tetangga.',
+          'Dari sana ia belajar bahwa tabel tidak pernah menggerakkannya. Yang menolong adalah merasakan versi kecil dari pilihannya. Maka ketika bertahun-tahun kemudian ia ragu soal pekerjaan, ia tidak membuat tabel baru. Ia mengajak makan siang dua orang yang bekerja di tempat lain dan meminta mereka menceritakan hari Selasa mereka yang biasa. Ia juga menukar satu tugas dengan rekan selama dua pekan.',
+          'Ia belum memutuskan setelah itu. Namun pertanyaannya menyempit dari “apakah aku harus berhenti?” menjadi “apakah aku mau peran yang lebih banyak bertemu pengguna, di sini atau di tempat lain?”. Pertanyaan kedua bisa dibawa ke atasannya pada hari Senin.') },
       { id: 'tiga', title: 'Tiga orang di persimpangan yang sama', body:
         p('Pada keinginan untuk berhenti, orang bisa berakhir di tempat yang berlainan.') +
         stack('Tidak ada urutan yang lebih baik', 'Ketiganya bertumpu pada hal yang sama di lapisan paling bawah.',
