@@ -29,7 +29,7 @@ export const points: Point[] = [
         p('Batasi jumlah barisnya dengan bertanya siapa yang menunggu. Kalau tidak ada orang yang mulai bekerja karena sebuah keadaan, keadaan itu tidak perlu punya nama di kertas ini. Tahap “kode sedang ditinjau” mungkin penting bagi para pengembang, tetapi orang produk tidak melakukan apa pun karenanya.') },
       { id: 'harga', title: 'Harganya di awal', body:
         p('Perubahan ini tidak gratis, dan lebih baik kamu mengatakannya sejak awal.') +
-        receipt('Biaya memecah satu kata', 'Sebagian besar dibayar sekali, di beberapa hari pertama.', 'Sepadan kalau kabarmu sering keluar tim',
+        receipt('Biaya memecah satu kata', 'Sebagian besar dibayar di awal. Rasa canggungnya paling lama hilang.', 'Sepadan kalau kabarmu sering keluar tim',
           ['Memilah kartu lama', 'satu sore'], ['Laporan tampak menurun', 'satu penjelasan ke atasan'], ['“Selesai yang mana?”', 'canggung beberapa pekan'], ['Kolom papan bertambah', 'layar lebih sempit']) +
         p('Rasa canggung itu biasanya datang dari kebiasaan. Kamu sendiri mungkin masih berkata “selesai” saja, lalu ditanya balik. Terima dengan ringan. Pertanyaan balik itu menunjukkan bahwa kamusnya mulai bekerja di telinga orang lain.') +
         p('Satu biaya lagi yang sering luput: rasa bangga. Kolom “selesai” yang penuh terasa menyenangkan di akhir pekan. Setelah dipecah, sebagian kartu yang tadinya memberi rasa lega berubah menjadi pengingat bahwa masih ada langkah berikutnya. Beberapa orang butuh waktu untuk menikmati ukuran yang baru.') },
@@ -39,7 +39,7 @@ export const points: Point[] = [
           'Untuk tim yang bekerja terpisah, sematkan ketiga barisnya di atas ruang percakapan yang dipakai melapor.') },
       { id: 'ukur', title: 'Tahu bahwa ini berhasil', body:
         p('Ukurannya ada di percakapan. Setelah beberapa pekan, periksa apakah pertanyaan “sudah boleh dikabarkan belum?” berkurang. Periksa juga apakah pelanggan masih menerima kabar yang harus ditarik kembali.',
-          'Kalau pertanyaannya tetap banyak, tanyakan baris mana yang membingungkan. Mungkin ada keadaan yang belum punya nama, misalnya “sudah dikirim ke toko aplikasi dan menunggu persetujuan”.',
+          'Kalau pertanyaannya tetap banyak, tanyakan baris mana yang membingungkan. Mungkin ada keadaan yang belum punya nama, misalnya “sudah dikirim ke toko aplikasi dan menunggu persetujuan”. Keadaan itu layak diberi baris kalau ada yang bergerak karenanya, misalnya produk mulai menjadwalkan tanggal pengumuman.',
           'Tim yang pekerjaannya langsung tayang dalam hitungan menit mungkin hanya butuh dua baris, atau tidak butuh sama sekali. Kamus kecil ini alat untuk jarak. Kalau jaraknya tidak ada, papan tugasmu sudah cukup berbicara.') },
     ],
   },

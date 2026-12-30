@@ -240,12 +240,12 @@ export const points: Point[] = [
           'Tulis kalimatnya seingatmu. Tidak perlu persis. Kalau ada kata tertentu yang masih bisa kamu dengar nadanya, lingkari. Simpan untuk dirimu sendiri dan jangan sebut nama orangnya, supaya pikiranmu tetap di kalimat, bukan di dendam lama.',
           'Kalau ingatan itu masih sangat berat, pilih yang lebih ringan. Latihan ini berguna justru ketika kamu bisa memandangnya dengan agak santai.') },
       { id: 'bongkar', title: 'Pisahkan isinya dari lukanya', body:
-        p('Bagi kalimat itu menjadi tiga kolom. Contoh berikut memakai kritik rekaan tentang laporan stok apotek, supaya terlihat cara mengisinya.') +
+        p('Bagi kalimat itu menjadi tiga bagian. Contoh berikut memakai kritik rekaan tentang laporan stok apotek, supaya terlihat cara mengisinya.') +
         table(['Pertanyaan', 'Contoh isian'],
           ['Fakta apa yang ada di dalamnya?', 'Obat yang kedaluwarsa masih dihitung sebagai stok'],
           ['Penilaian apa yang ikut menempel?', '“Kerja kok tidak dicek”'],
           ['Apa yang tidak kamu ketahui setelah membacanya?', 'Obat mana, dilihat di laporan mana, dan harus dibuang atau ditandai']) +
-        p('Pada banyak kasus, kolom ketiga lebih panjang daripada dugaanmu. Kita mengingat rasa sakitnya dan lupa bahwa kalimat itu juga miskin informasi. Setelah menerimanya, kamu masih harus menebak-nebak sendirian, dan rasa sendirian itulah yang sering lebih lama tinggal.') },
+        p('Pada banyak kasus, bagian ketiga lebih panjang daripada dugaanmu. Kita mengingat rasa sakitnya dan lupa bahwa kalimat itu juga miskin informasi. Setelah menerimanya, kamu masih harus menebak-nebak sendirian, dan rasa sendirian itulah yang sering lebih lama tinggal.') },
       { id: 'baca', title: 'Apa kata hasilnya tentang dirimu', body:
         p('Lihat bagian mana yang paling mengganggumu. Jawabannya berbeda untuk setiap orang, dan menunjukkan apa yang perlu kamu jaga ketika giliranmu menulis.') +
         ul(b('Penilaian tentang dirimu.') + ' Kamu peka terhadap kata yang menyerang orang. Kemungkinan besar kamu sudah menghindarinya, tetapi periksa apakah kamu jadi terlalu berbelit.',
@@ -257,9 +257,9 @@ export const points: Point[] = [
       { id: 'ulang', title: 'Tulis versi yang kamu butuhkan', body:
         p('Sekarang tulis ulang kritik itu. Faktanya harus tetap utuh, jangan dilunakkan. Bayangkan kamu membacanya pada hari itu, lalu bisa langsung bekerja.') +
         chat('Contoh dari kasus apotek', 'Versi kedua tidak lebih lembut soal masalahnya.',
-          { who: 'Yang diterima', text: 'Laporannya ngawur. Kerja kok tidak dicek?' },
+          { who: 'Yang diterima', text: 'Obat kedaluwarsa masih dihitung stok. Kerja kok tidak dicek?' },
           { who: 'Yang dibutuhkan', text: 'Di laporan stok Mei, 40 obat kedaluwarsa masih ikut terhitung. Bisa dipisahkan sebelum rapat jam 3?', me: true }) +
-        p('Bandingkan kedua kalimatmu. Hitung berapa kata yang berubah dan berapa fakta yang bertambah. Biasanya versi baru hanya sedikit lebih panjang. Penulis aslinya mungkin sedang terburu-buru, dan kalimat yang menolong ternyata tidak meminta waktu sebanyak yang kita kira.') },
+        p('Bandingkan kedua kalimatmu. Hitung berapa kata yang berubah dan berapa fakta yang bertambah. Versi baru biasanya memang lebih panjang, tetapi tambahannya hampir semuanya fakta. Penulis aslinya mungkin sedang terburu-buru, dan kalimat yang menolong ternyata tidak meminta waktu sebanyak yang kita kira.') },
       { id: 'balik', title: 'Balikkan arahnya', body:
         p('Bagian ini kurang enak, dan paling berguna. Mungkinkah ada orang yang menyimpan kalimatmu dengan cara yang sama? Ingat rekan yang dulu sering bertanya kepadamu, lalu pelan-pelan berhenti. Buka utas terakhir di antara kalian.',
           'Kalau kamu menemukan kalimat yang sekarang membuatmu mengernyit, kamu punya pilihan. Untuk kejadian yang masih baru, satu pesan pendek sering cukup: “Komentarku tempo hari tidak membantu. Yang kumaksud ini.” Untuk kejadian yang sudah lama, tidak perlu menggali kembali demi melegakan dirimu sendiri. Perbaiki pada orang berikutnya.') },

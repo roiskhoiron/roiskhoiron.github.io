@@ -181,25 +181,25 @@ export const points: Point[] = [
         p('Seluruhnya makan waktu beberapa menit saja kalau persiapannya beres. Kalau memakan setengah jam, kamu baru saja mengetahui bahwa persiapannya belum beres, dan itu informasi yang murah.') },
       { id: 'contoh', title: 'Contoh lengkap: aplikasi parkir', body:
         p('Versi baru aplikasi parkir mengubah cara menghitung tarif per jam. Rilisnya Rabu pukul sepuluh pagi, saat gedung tidak terlalu ramai.') +
-        chat('Rabu, 09.50', 'Empat baris lancar. Satu baris membuat rilisnya mundur dua puluh menit.',
+        chat('Rabu, 09.50', 'Dua baris lancar. Baris ketiga membuat rilisnya mundur satu hari.',
           { who: 'Pembaca', text: 'Perubahan baru sejak pukul tiga kemarin?' },
           { who: 'Kamu', text: 'Tidak ada. Perubahan terakhir Selasa 13.20.', me: true },
           { who: 'Pembaca', text: 'Cara mundur?' },
-          { who: 'Kamu', text: 'Dicoba Senin di server uji, enam menit. Perintahnya di halaman rilis.', me: true },
+          { who: 'Kamu', text: 'Dicoba kemarin sore di server uji, setelah perubahan terakhir, enam menit. Perintahnya di halaman rilis.', me: true },
           { who: 'Pembaca', text: 'Versi lama bisa membaca data baru?' },
           { who: 'Kamu', text: 'Kayaknya bisa. Kan cuma tambah kolom.', me: true },
           { who: 'Pembaca', text: 'Kayaknya. Berhenti dulu ya.' }) +
         p('Mereka memeriksanya di server uji: masukkan satu kendaraan dengan versi baru, kembalikan ke versi lama, lalu coba keluarkan kendaraan itu. Ternyata versi lama gagal menghitung tarif, karena versi baru menyimpan jam masuk dalam format berbeda. Menambah kolomnya memang aman. Perubahan formatnya yang tidak pernah disebut.',
-          'Rilis ditahan sampai format lama ikut disimpan. Pada pukul 10.10 kode diperbaiki, tetapi sesuai baris pertama ia baru dirilis keesokan harinya. Kendaraan tetap bisa keluar sepanjang hari itu.') },
+          'Rilis ditahan sampai format lama ikut disimpan. Kodenya diperbaiki mulai pukul 10.10, lalu cara mundurnya dicoba ulang dengan versi yang baru. Sesuai baris pertama, rilisnya menunggu keesokan harinya. Kendaraan tetap bisa keluar sepanjang hari itu.') },
       { id: 'kata', title: 'Kamus kata yang berarti “berhenti”', body:
         table(['Yang terdengar', 'Yang mungkin dimaksud', 'Tanya balik'],
           ['Kayaknya', 'Belum dicoba', '“Apa yang membuatmu ragu?”'],
           ['Harusnya', 'Menurut rancangan, begitu', '“Sudah dilihat hasilnya?”'],
-          ['Biasanya', 'Rilis lalu berhasil', '“Kali ini apa yang berbeda?”'],
+          ['Biasanya', 'Rilis sebelumnya berhasil', '“Kali ini apa yang berbeda?”'],
           ['Aman', 'Tidak ingin membahasnya', '“Bukti terakhirnya apa?”']) +
         p('Tanyakan dengan nada ringan. Tujuannya mencari bukti, dan orang yang merasa diadili akan menjawab “ya” lebih cepat pada rilis berikutnya.') },
       { id: 'jejak', title: 'Simpan jejak singkatnya', body:
-        pre('Rilis    : tarif parkir per jam\nPembaca  : [nama]\nPenjawab : [nama]\n1 Beku   : ya, terakhir Selasa 13.20\n2 Mundur : ya, Senin, 6 menit\n3 Data   : BELUM, format jam masuk berbeda\n4 Orang  : [nama] dan [nama], sampai 12.00\n5 Angka  : kendaraan keluar per 10 menit\nKeputusan: ditahan, dibaca lagi Kamis 09.50') +
+        pre('Rilis    : tarif parkir per jam\nPembaca  : [nama]\nPenjawab : [nama]\n1 Beku   : ya, terakhir Selasa 13.20\n2 Mundur : ya, Selasa sore, 6 menit\n3 Data   : BELUM, format jam masuk berbeda\n4 Orang  : belum dibaca\n5 Angka  : belum dibaca\nKeputusan: ditahan, dibaca lagi Kamis 09.50') +
         p('Catatan ini berguna dua kali. Pertama, untuk orang yang bertanya kenapa rilisnya bergeser. Kedua, untuk kalian sendiri: kalau baris ketiga tersandung lagi pada rilis lain, sudah waktunya pemeriksaan itu dibuat otomatis.') },
       { id: 'takar', title: 'Kapan daftar ini dilewati', body:
         p('Untuk membetulkan teks petunjuk di layar parkir, lima baris ini berlebihan. Untuk keadaan darurat, misalnya palang tidak mau terbuka, pakai dua saja: ada orang lain yang membaca perubahannya, dan cara mundurnya jelas. Setelah palangnya terbuka, sisanya bisa dibaca dengan tenang.') },

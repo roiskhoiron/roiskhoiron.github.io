@@ -260,7 +260,7 @@ export const points: Point[] = [
       { id: 'halang', title: 'Pertanyaan ketiga: apa yang menutup ceritamu?', body:
         p('Sisi sebaliknya sama berharganya. Pernahkah seorang ahli membuatmu berhenti bercerita? Mungkin ia memotong di kalimat kedua, memakai istilah tanpa menjelaskan, atau terus menatap layar komputernya.',
           'Tuliskan satu perilaku itu, lalu tanyakan dengan jujur: ' + b('pernahkah aku melakukan hal yang sama kepada pelapor?') + ' Istilah “cache”, “endpoint”, dan “deploy” di telingamu mungkin sama asingnya dengan istilah medis di telinga mereka.',
-          'Kalau jawabannya pernah, kamu berada di antara banyak orang. Keahlian memang membuat kita lupa rasanya belum tahu. Pengalaman di kursi pelapor adalah cara termurah untuk mengingatnya.') },
+          'Kalau jawabannya pernah, kamu tidak sendirian. Keahlian memang membuat kita lupa rasanya belum tahu. Pengalaman di kursi pelapor adalah cara termurah untuk mengingatnya.') },
       { id: 'tahu', title: 'Pertanyaan keempat: apa yang kamu simpan sendiri?', body:
         p('Adakah hal yang tidak jadi kamu sebutkan? Mungkin kamu berpikir itu tidak penting, atau takut dianggap ceroboh. Kepada dokter, orang sering menunda cerita tentang obat yang tidak dihabiskan. Kepada penjahit, soal baju yang disetrika terlalu panas.',
           'Kalau kamu menyimpannya karena mengira tidak berhubungan, berarti yang kamu butuhkan adalah pertanyaan terbuka di akhir. Kalau karena takut dinilai, kamu butuh jaminan bahwa jawabannya tidak akan dipakai untuk menyalahkan.',

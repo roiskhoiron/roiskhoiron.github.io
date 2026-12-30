@@ -240,25 +240,25 @@ export const points: Point[] = [
         p('Jawab cepat, satu atau dua kalimat per nomor. Jawaban yang dirapikan biasanya kehilangan bagian yang paling menarik.') },
       { id: 'baca', title: 'Apa yang bisa dibaca dari jawabanmu', body:
         table(['Kalau jawabanmu...', 'Kemungkinan artinya', 'Coba lain kali'],
-          ['Nomor 2: “tidak tahu”', 'Usahamu tidak terlihat oleh pembaca', 'Tulis singkat apa yang sudah dicoba'],
+          ['Nomor 2: “ia tidak tahu”', 'Usahamu tidak terlihat oleh pembaca', 'Tulis singkat apa yang sudah dicoba'],
           ['Nomor 3 membahas dirimu', 'Penilaian hasil bergeser menjadi penilaian orang', 'Salin ulang komentar aslinya'],
           ['Nomor 4: “diam”', 'Masukannya berhenti di tengah jalan', 'Balas dengan satu pertanyaan'],
           ['Nomor 5: “tidak tahu”', 'Kamu menyimpan tebakan selama ini', 'Tanyakan, kalau orangnya masih ada'],
           ['Nomor 6: “tidak ada”', 'Komentarnya memang gagal membantu', 'Ingat rasanya saat kamu berkomentar']) +
-        p('Kombinasi yang paling umum adalah nomor 3 yang panjang dan nomor 5 yang kosong. Kesimpulannya lengkap, sedangkan maksud aslinya tidak pernah diperiksa. Kalau itu yang kamu temukan, tidak perlu menyalahkan diri. Waktu itu kamu bekerja dengan bahan yang sangat sedikit.',
+        p('Perhatikan kalau nomor 3 panjang sedangkan nomor 5 berisi “tidak tahu”. Kesimpulannya lengkap, sedangkan maksud aslinya tidak pernah diperiksa. Kalau itu yang kamu temukan, tidak perlu menyalahkan diri. Waktu itu kamu bekerja dengan bahan yang sangat sedikit.',
           'Ada juga yang mendapati jawaban sebaliknya: maksudnya ternyata memang keras, dan tetap keras setelah ditanyakan. Itu temuan yang sah. Kamu membaca dengan benar, dan yang tersisa adalah memutuskan seberapa besar suara orang itu dalam pekerjaanmu sekarang.') },
       { id: 'contoh', title: 'Contoh isian yang jujur', body:
-        p('Supaya terbayang, begini isian seseorang yang memilih komentar “perbaiki” pada draf skripsinya. Pengerjaannya tiga minggu. Dosennya tidak tahu, karena berkasnya dikirim tanpa pengantar apa pun. Kesimpulan pertama: “aku memang tidak cocok kuliah di sini.” Tindakan setelahnya: tidak membuka berkas itu selama sepuluh hari. Maksud sebenarnya: tidak tahu. Bagian yang berguna: belum ada.',
-          'Perhatikan jarak antara satu kata dan sepuluh hari. Pertanyaan “bagian mana yang sebaiknya kuperbaiki lebih dulu?” mungkin bisa memangkasnya. Contoh ini hanya rekaan untuk menunjukkan cara mengisi, jadi jangan ukur jawabanmu dengannya. Milikmu mungkin lebih ringan, lebih rumit, atau lebih lucu.') },
+        p('Supaya terbayang, ini contoh rekaan: seseorang memilih komentar “perbaiki” pada draf skripsinya. Pengerjaannya tiga minggu. Dosennya tidak tahu, karena berkasnya dikirim tanpa pengantar apa pun. Kesimpulan pertama: “aku memang tidak cocok kuliah di sini.” Tindakan setelahnya: tidak membuka berkas itu selama sepuluh hari. Maksud sebenarnya: tidak tahu. Bagian yang berguna: belum ada.',
+          'Perhatikan jarak antara satu kata dan sepuluh hari. Pertanyaan “bagian mana yang sebaiknya kuperbaiki lebih dulu?” mungkin bisa memangkasnya. Contoh ini hanya menunjukkan cara mengisi, jadi jangan ukur jawabanmu dengannya. Milikmu mungkin lebih ringan, lebih rumit, atau lebih lucu.') },
       { id: 'balik', title: 'Sekarang pindah kursi', body:
         p('Ingat komentar terpendek yang pernah ' + b('kamu') + ' berikan. Mungkin “oke”, “hmm”, atau “ulang ya”. Apa yang sedang kamu lakukan waktu itu? Apa kabar penerimanya setelah itu?') +
         quad('Di mana komentarmu berada', 'Letakkan komentar yang kamu terima dan yang kamu berikan di peta ini.',
           ['Tanpa alasan', 'Dengan alasan'], ['Pendek', 'Panjang'],
           [['Membuat orang menebak', '“Kurang tepat.”'], ['Hemat dan jelas', '“Gagal kalau datanya kosong.”'], ['Melelahkan', 'Keluhan tanpa contoh.'], ['Mendalam', 'Cocok untuk hal yang rumit.']], 1) +
-        p('Peta itu menunjukkan bahwa panjang bukan ukuran yang paling penting. Komentar lima kata bisa sangat membantu asalkan menyebut kasusnya. Sudut kanan atas adalah tempat yang patut dituju, baik saat menulis maupun saat meminta orang lain menulis untukmu.') },
+        p('Peta itu menunjukkan bahwa panjang bukan ukuran yang paling penting. Komentar empat kata bisa sangat membantu asalkan menyebut kasusnya. Sudut kanan atas adalah tempat yang patut dituju, baik saat menulis maupun saat meminta orang lain menulis untukmu.') },
       { id: 'langkah', title: 'Satu langkah sesudah menulis', body:
         p('Pilih satu saja, sesuai yang paling cocok dengan keadaanmu:') +
-        ul('Kalau nomor 5 masih kosong dan orangnya mudah dihubungi, kirim pesan ringan: “Dulu kamu pernah menulis ini di laporanku. Aku penasaran, waktu itu maksudnya bagian yang mana?”',
+        ul('Kalau nomor 5 masih “tidak tahu” dan orangnya mudah dihubungi, kirim pesan ringan: “Dulu kamu pernah menulis ini di laporanku. Aku penasaran, waktu itu maksudnya bagian yang mana?”',
           'Kalau orangnya sudah tidak terjangkau, tulis dua penjelasan lain yang sama masuk akalnya. Biarkan keduanya berdiri di samping versi yang kamu simpan.',
           'Kalau kamu teringat komentar yang kamu berikan, susulkan alasannya kepada penerimanya selama masih relevan.') +
         p('Tidak semua kenangan perlu dibereskan. Beberapa cukup dilihat sekali dengan mata yang lebih dewasa, lalu disimpan lagi. Yang layak dibawa ke komentar berikutnya hanyalah kebiasaan mengisi kolom “maksud sebenarnya” dengan jawaban dari orangnya.') },

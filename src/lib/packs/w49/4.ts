@@ -267,7 +267,7 @@ export const points: Point[] = [
       { id: 'arti', title: 'Jawabanmu menunjukkan kebutuhanmu', body:
         p('Yang paling kamu ingat dari seseorang sering kali adalah hal yang waktu itu sedang kurang.') +
         table(['Yang kamu ingat', 'Yang mungkin kamu cari', 'Cara memintanya sekarang'],
-          ['“Ia diam dan menunggu”', 'Ruang untuk berpikir', '“Boleh temani aku ngomong sendiri sebentar?”'],
+          ['“Ia diam dan menunggu”', 'Ruang untuk berpikir', '“Aku mau cerita, dengerin aja dulu, ya.”'],
           ['“Ia bilang itu masuk akal”', 'Pengakuan', '“Menurutmu aku berlebihan nggak?”'],
           ['“Ia membawakan makan”', 'Perhatian lewat tindakan', '“Makan bareng, yuk. Aku lagi berat.”'],
           ['“Ia bertanya hal yang tepat”', 'Bantuan merapikan pikiran', '“Tanyain aku, dong. Aku bingung sendiri.”'],
@@ -280,7 +280,7 @@ export const points: Point[] = [
         p('Kalau kotak yang ditandai kosong, jangan buru-buru menyimpulkan bahwa kamu tidak punya siapa-siapa. Bisa jadi ada orang di kotak kiri atas yang hanya perlu dikabari. Bisa juga ini saatnya memasukkan orang yang memang pekerjaannya mendengarkan, seperti konselor atau psikolog.') },
       { id: 'cermin', title: 'Kamu pernah menjadi orang itu bagi siapa?', body:
         p('Mungkin ada orang yang juga mengingatmu. Kamu barangkali tidak sadar, sebab bagi pendengar kejadian seperti itu tampak biasa: duduk, bertanya sedikit, pulang.',
-          'Kalau yang terlintas justru kejadian ketika kamu memotong cerita seseorang dengan nasihat, tidak usah dihukum. Kirim pesan: “Waktu itu aku kebanyakan ngomong. Kalau masih mau cerita, sekarang aku dengar.” Kalimat itu jarang diterima orang, dan jarang dilupakan.') },
+          'Kalau yang terlintas justru kejadian ketika kamu memotong cerita seseorang dengan nasihat, tidak usah menghukum diri sendiri. Kirim pesan: “Waktu itu aku kebanyakan ngomong. Kalau masih mau cerita, sekarang aku dengar.” Kalimat itu jarang diterima orang, dan jarang dilupakan.') },
       { id: 'tidakada', title: 'Kalau tidak ada nama yang muncul', body:
         p('Ada yang sampai di sini dengan halaman kosong. Kamu mencoba mengingat, dan yang muncul hanya orang-orang yang buru-buru memberi nasihat atau membandingkan. Itu menyedihkan, dan masuk akal kalau kamu jadi enggan bercerita kepada siapa pun.',
           'Cobalah membalik pertanyaannya: pendengar seperti apa yang kamu harapkan ada waktu itu? Tulis tiga cirinya. Daftar itu berguna untuk mengenali orang semacam itu ketika ia lewat, dan untuk memberi tahu orang yang sudah ada di dekatmu. Sebagian dari mereka tidak pernah tahu bahwa caranya menanggapi terasa menutup pintu.',

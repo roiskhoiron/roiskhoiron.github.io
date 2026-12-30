@@ -10,16 +10,16 @@ export const points: Point[] = [
     lead: 'Kamu tidak bisa memilih apakah diammu akan ditafsirkan. Kamu hanya bisa memilih apakah ada kalimat darimu yang ikut membentuk tafsir itu.',
     sections: [
       { id: 'dua-sisi', title: 'Satu jam dari dua sisi', body:
-        p('Aplikasi penjual pulsa langganan warung-warung sedang bermasalah. Pulsa yang dibeli tidak terkirim, sedangkan uang di laci sudah diterima dari pembeli. Kamu dan dua rekan memeriksanya sejak pukul dua. Tidak ada yang makan siang, tidak ada yang berdiri dari kursi.',
+        p('Aplikasi penjual pulsa langganan warung-warung sedang bermasalah. Pulsa yang dibeli tidak terkirim, sedangkan uang di laci sudah diterima dari pembeli. Kamu dan dua rekan memeriksanya sejak laporan pertama masuk, pukul dua lewat lima. Tidak ada yang makan siang, tidak ada yang berdiri dari kursi.',
           'Pemilik warung melihat jam yang sama dari tempat lain. Ia mengirim laporan pukul dua lewat lima. Pukul setengah tiga pembelinya kembali dan menagih. Pukul tiga ia masih belum mendengar apa pun.') +
         table(['Pukul', 'Di mejamu', 'Di warung'],
           ['14.05', 'Laporan masuk, langsung diperiksa', 'Laporan terkirim'],
           ['14.30', 'Dua dugaan gugur, satu tersisa', 'Pembeli menagih, tidak ada balasan'],
           ['15.00', 'Hampir ketemu', 'Pembeli minta uang kembali']) +
-        p('Kolom tengah penuh usaha. Kolom kanan kosong. Tidak ada satu pun isi kolom tengah yang merembes ke sebelahnya.') },
+        p('Kolom tengah penuh usaha. Kolom kanan penuh tagihan, tanpa satu pun kabar darimu. Tidak ada isi kolom tengah yang merembes ke sebelahnya.') },
       { id: 'isi', title: 'Ruang kosong selalu terisi', body:
         p('Orang yang menunggu tidak menyimpan pertanyaannya dalam keadaan kosong. Ia harus mengambil keputusan, maka ia memerlukan penjelasan, dan kalau tidak diberi ia akan membuat sendiri. Bahannya adalah apa yang terlihat dari tempatnya berdiri.',
-          'Dari balik etalase, yang terlihat adalah laporan tanpa balasan, uang yang sudah berpindah, dan pembeli yang mulai mengangkat suara. Penjelasan yang paling cocok dengan tiga hal itu ialah “mereka sudah dapat uangnya, jadi santai”. Tidak ada petunjuk apa pun yang mengarah ke “mereka sedang melewatkan makan siang”.',
+          'Dari balik etalase, yang terlihat adalah laporan tanpa balasan, uang yang sudah berpindah, dan pembeli yang mulai meninggikan suara. Penjelasan yang paling cocok dengan tiga hal itu ialah “mereka sudah dapat uangnya, jadi santai”. Tidak ada petunjuk apa pun yang mengarah ke “mereka sedang melewatkan makan siang”.',
           'Tafsir itu keliru, tetapi tidak bodoh. Kamu juga akan sampai ke sana kalau bahanmu sama.') },
       { id: 'berubah', title: 'Nada pesan berubah sebelum pesannya berhenti', body:
         p('Kalau kamu membaca kotak masuk secara berurutan, ada pergeseran yang bisa dikenali. Awalnya orang bertanya. Lalu mereka menyimpulkan. Terakhir mereka bertindak sendiri.') +

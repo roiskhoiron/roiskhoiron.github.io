@@ -10,7 +10,7 @@ export const points: Point[] = [
     lead: 'Rancangan baru masuk ke mejamu. Kamu punya waktu sepuluh menit sebelum mulai mengetik, dan cara memakainya menentukan seberapa sering kamu kembali ke gambar itu.',
     sections: [
       { id: 'kartu', title: 'Sebuah kartu kamar kos', body:
-        p('Gambarnya menampilkan kartu di aplikasi pencari kos. Ada foto kamar yang terang, nama “Kos Melati”, harga per bulan, dan tiga fasilitas. Semuanya jelas dan enak dilihat. Kalau kamu langsung membangunnya, sore ini selesai.',
+        p('Gambarnya menampilkan kartu di aplikasi pencari kos. Ada foto kamar yang terang, nama “Kos Melati”, label putra atau putri, harga per bulan, dan tiga fasilitas. Semuanya jelas dan enak dilihat. Kalau kamu langsung membangunnya, sore ini selesai.',
           'Lalu kamu teringat isi basis datanya. Ada pemilik yang menamai kosnya “Kos Putri Muslimah Bu Haji Aminah Belakang Kampus Dekat Masjid”. Ada yang tidak pernah mengunggah foto. Ada yang mengisi delapan belas fasilitas, termasuk “boleh bawa kucing”.',
           'Kamu bisa menebak semuanya sendiri. Kamu juga bisa bertanya, asalkan pertanyaannya mudah dijawab oleh orang yang menggambar.') },
       { id: 'lima', title: 'Lima yang layak dihafal', body:
@@ -20,13 +20,13 @@ export const points: Point[] = [
           ['Kalau menunggu', 'Saat dimuat, apa yang dilihat orang?'],
           ['Kalau gagal', 'Tidak bisa dimuat, apa yang bisa mereka lakukan?'],
           ['Yang dijaga', 'Bagian mana yang tidak boleh terpotong?']) +
-        p('Kelimanya punya kesamaan. Setiap pertanyaan menyebut satu keadaan nyata, lalu meminta desainer memakai keahliannya: menentukan urutan penting, menenangkan orang yang menunggu, memberi jalan keluar ketika sesuatu gagal. Tidak satu pun menanyakan apakah gambarnya bagus.') },
+        p('Kelimanya punya arah yang sama. Empat yang pertama menyebut satu keadaan nyata, yang kelima menyebut prioritas, dan semuanya meminta desainer memakai keahliannya: menentukan urutan penting, menenangkan orang yang menunggu, memberi jalan keluar ketika sesuatu gagal. Tidak satu pun menanyakan apakah gambarnya bagus.') },
       { id: 'kelima', title: 'Mengapa yang kelima begitu berharga', body:
         p('Tanyakan pada kartu kos tadi: apa yang tidak boleh terpotong? Misalkan desainernya menjawab, “Harga dan jenis kosnya, putra atau putri. Orang menyaring dari situ. Nama boleh terpotong, toh mereka akan membukanya.”',
-          'Jawaban sepanjang dua kalimat itu menyelesaikan banyak hal sekaligus. Nama boleh berhenti di dua baris. Fasilitas boleh diringkas menjadi tiga ditambah angka sisanya. Pada layar sempit, harga tetap utuh dan fotonya yang mengecil. Besok, ketika muncul keadaan yang belum pernah dibahas, kamu bisa menebak arahnya karena tahu apa yang ia anggap penting.',
+          'Jawaban sepanjang tiga kalimat itu menyelesaikan banyak hal sekaligus. Nama boleh berhenti di dua baris. Fasilitas boleh diringkas menjadi tiga ditambah angka sisanya. Pada layar sempit, harga dan jenis kosnya tetap utuh dan fotonya yang mengecil. Besok, ketika muncul keadaan yang belum pernah dibahas, kamu bisa menebak arahnya karena tahu apa yang ia anggap penting.',
           b('Empat pertanyaan pertama menghasilkan jawaban. Yang kelima menghasilkan pegangan.') + ' Itu sebabnya, kalau waktumu hanya cukup untuk satu, ambil yang ini.') },
       { id: 'bukti', title: 'Datang membawa contohnya', body:
-        p('Pertanyaan tanpa contoh memaksa desainer membayangkan. Ia akan membayangkan nama yang agak panjang, mungkin empat kata, lalu menjawab bahwa itu muat. Tempelkan nama Bu Haji Aminah ke gambarnya, dan percakapannya langsung berpindah ke hal yang sama.') +
+        p('Pertanyaan tanpa contoh memaksa desainer membayangkan. Ia akan membayangkan nama yang agak panjang, mungkin empat kata, lalu menjawab bahwa itu muat. Tempelkan nama Bu Haji Aminah ke gambarnya, dan kalian langsung membicarakan hal yang sama.') +
         chat('Satu gambar, satu pertanyaan', 'Contoh percakapan. Yang mengirim gambar tidak perlu menulis penjelasan panjang.',
           { who: 'Kamu', text: '[gambar kartu dengan nama terpanjang] Yang begini enaknya bagaimana?', me: true },
           { who: 'Desainer', text: 'Wah, sampai mendorong harga ke bawah. Nama mentok dua baris saja, sisanya titik-titik.' },

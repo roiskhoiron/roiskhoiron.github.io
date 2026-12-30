@@ -257,6 +257,7 @@ export const points: Point[] = [
           b('Siapa yang pernah berterima kasih atas catatanmu?') + ' Termasuk dirimu sendiri.') },
       { id: 'arti', title: 'Membaca jawabanmu', body:
         p('Kalau pertanyaan pertama langsung mengingatkanmu pada satu kejadian, kamu tidak sendirian. Itu gejala yang wajar dari menyimpan daftar di kepala, dan obatnya paling ringan: mulai menulis pada percobaan kedua.',
+          'Kalau di pertanyaan kedua yang tertulis jauh lebih sedikit daripada yang kamu tahu, selisih itulah yang akan hilang setelah akhir pekan. Tulis dulu yang paling lama kamu dapatkan.',
           'Kalau tersandung di pertanyaan ketiga, catatanmu mungkin panjang tetapi tidak membantu. Tambahkan tiga kata di belakang setiap baris, yaitu apa hasilnya.',
           'Kalau tersandung di pertanyaan keempat, tiketmu menampilkan jalan yang lurus: ada bug, ini sebabnya, selesai. Pembaca berikutnya tidak tahu bahwa empat jalan lain sudah buntu, dan ia akan memasuki semuanya lagi. Satu baris “sudah dicek, bukan ini” menyelamatkannya dari sore yang panjang.',
           'Kalau pertanyaan kelima tidak punya jawaban, bisa jadi catatanmu bagus tetapi tersimpan di tempat yang tidak pernah dibuka orang.') },

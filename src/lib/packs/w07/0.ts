@@ -79,7 +79,7 @@ export const points: Point[] = [
     lead: 'Halaman ini untuk hari ketika kamu membuka papan tugas, melihat satu kartu yang sudah terlalu lama di sana, dan tidak tahu harus mulai dari mana.',
     sections: [
       { id: 'jejak', title: 'Apa yang berubah pada tiket koperasi', body:
-        p('Pekerjaannya tetap sistem pinjaman yang sama, dengan orang yang sama. Yang berganti hanya bentuk kartunya, dan sejak itu ada orang yang bisa ikut bicara.') +
+        p('Contoh di rangkaian ini adalah tiket “Modul Pinjaman” milik sebuah koperasi, yang tiga pekan tidak bergerak. Pekerjaannya tetap sama, dengan orang yang sama. Yang berganti hanya bentuk kartunya, dan sejak itu ada orang yang bisa ikut bicara.') +
         fig('Dari satu kartu ke hasil yang berurutan', 'Kotak yang disorot muncul lebih dulu karena paling sering dicari di loket.',
           row(node('Modul Pinjaman', 'Tiga pekan diam'), arr('dipotong'), node('Lihat sisa pinjaman', 'Setengah hari', true), arr(), node('Catat pembayaran', 'Boleh dua kali sebulan'), arr(), node('Laporan bulanan', 'Ditunda pemintanya'))) +
         p('Dua kabar terpenting datang dari luar kepala pembuatnya: anggota boleh membayar dua kali sebulan, dan laporan belum diperlukan. Keduanya keluar setelah ada sesuatu yang bisa disentuh.',
@@ -93,12 +93,12 @@ export const points: Point[] = [
           ['Menurut hasil', 'Setiap potongan punya pemakai', '“Setelah ini, siapa bisa apa?”'],
           ['Satu hari', 'Terlalu kecil juga merepotkan', '“Setengah hari mencari tahu, lalu kita putuskan.”']) },
       { id: 'darurat', title: 'Pertolongan pertama untuk tiket macet', body:
-        p('Kalau kamu hanya punya setengah jam, lakukan ini berurutan:') +
+        p('Sisihkan setengah jam untuk memilah, lalu lakukan ini berurutan:') +
         ol('Tulis semua yang dijanjikan tiket itu, satu baris satu hal.',
           'Tandai yang sudah tersambung dari layar sampai data. Kalau kosong, jangan panik, itu titik mulaimu.',
           'Tanyakan ke orang yang menunggu: “Kalau besok cuma satu bagian yang jadi, kamu mau yang mana?”',
           'Tulis jawabannya dengan pola “[siapa] bisa [melakukan apa]”.',
-          'Pindahkan sisanya ke kartu lain, dan kerjakan yang satu itu sampai bisa dicoba.') +
+          'Pindahkan sisanya ke kartu lain. Setelah setengah jam itu, kerjakan yang satu ini sampai bisa dicoba.') +
         p('Sertakan kabar pendek supaya perubahan bentuknya tidak mengejutkan siapa pun:') +
         quote('“Tiket [nama] kupecah menjadi [jumlah] bagian. Besok yang bisa dicoba: [hasil pertama]. Bagian lain ada di papan, urutannya boleh diubah.”') },
       { id: 'periksa', title: 'Daftar periksa', body:

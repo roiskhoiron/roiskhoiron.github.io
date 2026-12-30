@@ -153,12 +153,12 @@ export const points: Point[] = [
           ['Selesai hari ini', 'Mudahkah diubah tahun depan?']) +
         p('Tidak satu pun pertanyaan di kolom kanan menuduhmu lupa mencoba. Mereka bertanya tentang keadaan yang memang tidak terlihat dari percobaanmu.') },
       { id: 'contoh', title: 'Contoh: pinjam buku di perpustakaan', body:
-        p('Ambil fitur perpanjangan pinjaman. Anggota menekan tombol, tanggal kembali mundur tujuh hari. Kamu mencobanya, tanggalnya berubah, selesai. Kodenya jalan.') +
+        p('Ambil fitur perpanjangan pinjaman. Anggota menekan tombol, tanggal kembali bertambah tujuh hari. Kamu mencobanya, tanggalnya berubah, selesai. Kodenya jalan.') +
         table(['Komentar yang masuk', 'Apakah kodenya rusak?', 'Kenapa tetap berguna'],
           ['Kenapa angka 7 ditulis langsung di sini?', 'Tidak', 'Aturan masa pinjam bisa berubah dan perlu mudah ditemukan'],
           ['Kalau bukunya sudah dipesan orang lain?', 'Tergantung aturannya', 'Membuka keadaan yang belum dibicarakan'],
           ['Tim biasa menaruh hitungan tanggal di satu berkas', 'Tidak', 'Orang berikutnya akan mencari di sana'],
-          ['Kalau tombolnya ditekan dua kali?', 'Bisa jadi', 'Tanggalnya mungkin mundur empat belas hari']) +
+          ['Kalau tombolnya ditekan dua kali?', 'Bisa jadi', 'Tanggalnya mungkin bertambah empat belas hari']) +
         p('Empat komentar, dan percobaanmu tadi tetap sah. Bahkan dua di antaranya sama sekali tidak meminta perubahan perilaku. Yang mereka jaga adalah orang yang akan membuka berkas ini setelah kamu lupa isinya.') },
       { id: 'harga', title: 'Harga dari keyakinan ini', body:
         p('Kalau kamu percaya kode yang jalan pantas bebas komentar, setiap catatan akan terasa seperti tuduhan. Kamu membalas dengan “tapi ini sudah kucoba”, sementara yang ditanyakan adalah hal lain. Percakapannya berputar tanpa bertemu.',

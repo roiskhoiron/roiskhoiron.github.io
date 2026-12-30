@@ -241,7 +241,7 @@ export const points: Point[] = [
     sections: [
       { id: 'temukan', title: 'Temukan dulu yang terlupakan', body:
         p('Aplikasi yang didiamkan jarang masuk obrolan tim, jadi ia sulit muncul kalau kamu hanya mengandalkan ingatan. Pancing dengan pertanyaan yang lebih konkret:') +
-        ul('Apa yang akan ditanyakan orang kepadamu kalau mendadak mati, padahal namanya tidak ada di papan tugas?',
+        ul('Aplikasi apa yang kalau mendadak mati pasti ditanyakan orang kepadamu, padahal namanya tidak ada di papan tugas?',
           'Tagihan bulanan apa yang masih berjalan untuk sesuatu yang sudah tidak dikerjakan siapa pun?',
           'Ikon apa di HP-mu yang kamu lewati setiap hari dan tidak pernah kamu ketuk?',
           'Proyek mana yang selalu kamu perkenalkan dengan kalimat “itu sudah lama jalan, aman”?') +

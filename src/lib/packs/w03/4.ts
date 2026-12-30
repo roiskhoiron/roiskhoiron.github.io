@@ -10,7 +10,7 @@ export const points: Point[] = [
     lead: 'Ada satu bagian aplikasi yang hampir tidak pernah dilihat pembuatnya, padahal dilewati setiap pengguna. Letaknya tepat setelah tombol Daftar.',
     sections: [
       { id: 'kapan', title: 'Kapan terakhir kali kamu mendaftar?', body:
-        p('Anggap kamu membuat aplikasi catatan servis untuk bengkel motor. Akun yang kamu pakai untuk bekerja sudah berumur berbulan-bulan. Isinya ratusan motor, puluhan nota, dan beberapa pelanggan bernama “tes”. Setiap pagi kamu membukanya, dan setiap layar menyambutmu dalam keadaan ramai.',
+        p('Anggap kamu membuat aplikasi catatan servis untuk bengkel motor. Akun yang kamu pakai untuk bekerja sudah berumur berbulan-bulan. Isinya puluhan motor, ratusan nota, dan beberapa pelanggan bernama “tes”. Setiap pagi kamu membukanya, dan setiap layar menyambutmu dalam keadaan ramai.',
           'Sekarang ingat-ingat: kapan terakhir kali kamu menekan Daftar, mengisi nama bengkel, lalu masuk ke aplikasi yang belum berisi apa-apa? Banyak pembuat aplikasi melakukannya sekali di awal proyek, ketika sebagian besar menu bahkan belum ada.',
           'Artinya, menu yang dibuat setelah itu belum pernah kamu lihat dalam keadaan kosong. Kamu tahu bahwa keadaan itu ada. Kamu hanya belum pernah berdiri di dalamnya.') },
       { id: 'jalan', title: 'Jalan-jalan dengan akun baru', body:
@@ -20,8 +20,8 @@ export const points: Point[] = [
           { name: 'Nota', state: 'empty', text: '(putih)' },
           { name: 'Laporan', state: 'empty', text: 'Rp0 Rp0 Rp0' },
           { name: 'Pelanggan', state: 'empty', text: '(putih, tanpa tombol)' }) +
-        p('Menu Laporan menarik diperhatikan. Ia tidak putih, malah penuh angka. Namun enam buah “Rp0” berjejer membuat orang bertanya apakah hitungannya macet. Layar yang terisi angka nol bisa sama bisunya dengan layar putih.',
-          'Menu Pelanggan lebih parah: tombol tambahnya tidak ada. Mungkin pelanggan memang tercipta otomatis dari nota pertama. Aturannya masuk akal, tetapi hanya kamu yang mengetahuinya.') },
+        p('Menu Laporan menarik diperhatikan. Ia tidak putih, malah penuh angka. Namun tiga buah “Rp0” berjejer membuat orang bertanya apakah hitungannya macet. Layar yang terisi angka nol bisa sama bisunya dengan layar putih.',
+          'Menu Pelanggan lebih parah: tombol tambahnya tidak ada. Mungkin pelanggan memang tercipta otomatis saat motor pertama didaftarkan. Aturannya masuk akal, tetapi hanya kamu yang mengetahuinya.') },
       { id: 'tertutup', title: 'Datamu sendiri yang menutupinya', body:
         p('Hal yang mengganggu dari percobaan ini adalah lamanya masalah itu bertahan. Kamu melewati layar yang sama hampir setiap hari. Rekanmu juga. Tidak ada yang melapor, karena bagi kalian semua layarnya baik-baik saja.',
           'Penyebabnya sederhana. Lubang di lantai tidak kelihatan selama ada karpet di atasnya, dan data uji adalah karpet yang sangat tebal. Begitu satu baris saja muncul di daftar, pertanyaan “dari mana aku mulai?” langsung hilang, sebab bentuk layarnya sudah menjelaskan diri.') +

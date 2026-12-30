@@ -47,3 +47,12 @@ Half A = 1.ts, 2.ts, 3.ts. Half B = 4.ts, 5.ts, 6.ts, then 0.ts. Another writer 
 chapters in the source and touch those ideas only in passing (except in the prologue and closing). One file per Write, fast. Do not
 start servers, install, commit, run `bun run points`, edit other files or spawn agents. Skim `w01/0.ts` and `w01/1.ts` for tone and
 shape without copying their openings or examples. Finish by importing your files with bun to check them; report in ≤ 4 lines.
+
+## Before you call an article done: cross-check it with itself
+A sampling of 48 articles found one recurring fault: the illustration says one thing and the sentence beside it another. Re-read once for:
+- every number, count, day, time and duration in a table, timeline, dialogue, receipt or log against the prose, lead and excerpt;
+- "tiga baris", "dua kalimat", "kolom kosong": count what is really there;
+- the example against the article's own rule: does it pass the test the article teaches?
+- the cause you name: would it really produce the symptom? Give the real fix, file name or command, not only the idea;
+- a technical term translated into Indonesian: add the usual English term once in brackets, so it can be searched;
+- the first paragraph of a closing or recap: it must make sense to someone who read nothing else.

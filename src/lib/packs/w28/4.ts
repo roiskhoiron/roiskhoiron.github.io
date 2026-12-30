@@ -129,12 +129,12 @@ export const points: Point[] = [
       { id: 'isi', title: 'Apa yang sebenarnya dicetak', body:
         p('Ini satu baris hasil yang disederhanakan, dari aplikasi pemesanan lapangan futsal:') +
         anatomy('Satu baris dari git blame', 'Bagian yang paling banyak membuka jalan ada di depan, dan sering dilewati mata.',
-          ['a41c9e02', 'Kode perubahan. Dengan ini kamu bisa membuka semuanya.'],
+          ['a41c9e02', 'Kode perubahan (hash commit). Dengan ini kamu bisa membuka semuanya.'],
           ['(R. Penulis', 'Orang yang menyimpan perubahan terakhir pada baris ini.'],
           ['2024-03-08 22:41', 'Waktunya. Berguna untuk mencari kejadian di sekitar tanggal itu.'],
           ['212)', 'Nomor baris.'],
           ['if (jam &lt; 6) return;', 'Isi barisnya sekarang.']) +
-        p('Kata kuncinya “terakhir”. Orang yang tercatat adalah yang paling belakang menyentuh baris itu. Ia bisa saja hanya merapikan spasi, memindahkan berkas, atau mengganti nama variabel di seratus tempat sekaligus. Penulis aturannya mungkin orang lain, bertahun-tahun sebelumnya.') },
+        p('Kata kuncinya “terakhir”. Orang yang tercatat adalah yang paling belakang menyentuh baris itu. Ia bisa saja hanya merapikan spasi, memindahkan potongan kode ke berkas lain, atau mengganti nama variabel di seratus tempat sekaligus. Penulis aturannya mungkin orang lain, bertahun-tahun sebelumnya.') },
       { id: 'biaya', title: 'Yang hilang saat kamu mencari nama', body:
         ul(b('Pencarian berhenti terlalu dini.') + ' Begitu nama muncul, pertanyaan “siapa” terjawab dan jendela ditutup.',
           b('Orang yang keliru ditanyai.') + ' Rekan yang bulan lalu menjalankan perapi kode otomatis mendadak dianggap penanggung jawab aturan jam futsal.',
@@ -146,9 +146,9 @@ export const points: Point[] = [
           ['Alasan perubahan', 'Pesan lengkapnya, lewat ' + c('git show')],
           ['Apa lagi yang berubah hari itu', 'Berkas lain dalam perubahan yang sama'],
           ['Bentuk sebelum diubah', 'Baris yang dihapus di perubahan itu'],
-          ['Diskusinya', 'Nomor tiket atau permintaan gabung di pesan']) +
+          ['Diskusinya', 'Nomor tiket atau permintaan gabung (pull request) di pesan']) +
         p('Kalau ternyata perubahan itu hanya merapikan spasi, mundurlah satu langkah lagi dengan menjalankan blame pada keadaan sebelum perubahan tersebut: ' + c('git blame a41c9e02^ -- berkas') + '. Tanda ' + c('^') + ' berarti “tepat sebelum ini”.',
-          'Untuk perubahan perapian besar, Git bisa mengabaikannya lewat ' + c('--ignore-rev') + '. Tim biasanya mengumpulkan kode perubahan semacam itu di satu berkas supaya hasil blame semua orang langsung menunjuk ke perubahan yang bermakna.') },
+          'Untuk perubahan perapian besar, Git bisa mengabaikannya lewat ' + c('--ignore-rev') + '. Tim biasanya mengumpulkan hash semacam itu di berkas ' + c('.git-blame-ignore-revs') + '. GitHub membacanya otomatis, sedangkan di komputer masing-masing perlu dijalankan sekali: ' + c('git config blame.ignoreRevsFile .git-blame-ignore-revs') + '. Sesudah itu hasil blame langsung menunjuk ke perubahan yang bermakna.') },
       { id: 'benar', title: 'Kapan nama memang penting', body:
         p('Ada saatnya kamu benar-benar membutuhkan orangnya. Kalau pesannya kosong dan penulisnya masih di tim, bertanya langsung adalah jalan tercepat. Kamu mencari narasumber, dan cara bertanyanya akan memperlihatkan itu.') +
         chat('Bertanya kepada nama di riwayat', 'Sebutkan bahwa kamu ingin mengubah dan butuh ingatannya.',

@@ -103,13 +103,13 @@ export const points: Point[] = [
         p('Bayangkan tim yang melihat grafik keluhan. Garisnya jatuh tajam, lalu mendatar sedikit di atas nol. Mata kita membaca bagian yang jatuh. Bagian yang mendatar itulah yang masih menyimpan pertanyaan, dan ia tidak akan turun lagi dengan sendirinya.') },
       { id: 'kode', title: 'Contoh: kode masuk yang tidak sampai', body:
         p('Aplikasi dompet digital mengirim kode enam angka lewat SMS. Suatu hari banyak orang mengeluh kodenya datang setelah kedaluwarsa. Tim memperpanjang masa berlaku dari dua menit menjadi lima menit. Keluhan turun drastis, dan pekerjaan dianggap rampung.',
-          'Penyebab aslinya: kode dikirim lewat antrean yang sama dengan pesan promosi. Saat promosi dikirim ke banyak orang, kode ikut mengantre. Lima menit cukup untuk promosi kecil. Pada malam gajian, promosinya besar, dan antreannya tujuh menit.') +
+          'Penyebab aslinya: kode dikirim lewat antrean yang sama dengan pesan promosi. Saat promosi dikirim ke banyak orang, kode ikut mengantre. Lima menit cukup untuk promosi kecil. Pada malam gajian, promosinya besar, dan antreannya tujuh menit. Perbaikan yang menyentuh sebabnya adalah memberi kode masuk antrean sendiri, terpisah dari promosi. Tidak ada yang mencarinya, karena keluhannya sudah sepi.') +
         dots('Apa yang berubah setelah ditambal', 'Perbandingan dalam titik, tanpa pengukuran.',
           ['Jumlah orang yang mengeluh', 1, 'Turun jauh. Inilah yang dilihat semua orang.'],
           ['Peluang laporannya dipercaya', 1, 'Ikut turun, sebab kejadiannya jarang.'],
           ['Tingkat kesulitan mengulanginya', 5, 'Perlu malam gajian dan promosi besar.'],
           ['Kerugian bagi yang terkena', 4, 'Tetap sama. Orang tidak bisa memakai uangnya.']) +
-        p('Pelapor pada malam gajian mendapat jawaban standar: periksa sinyal, coba lagi. Masuk akal, sebab ribuan orang lain bisa masuk. Kasusnya terlihat berdiri sendiri, padahal ia anggota terakhir dari keluarga besar yang kemarin baru saja dibereskan.') },
+        p('Pelapor pada malam gajian mendapat jawaban standar: periksa sinyal, coba lagi. Sekilas masuk akal, sebab yang terkena hanya orang yang meminta kode tepat saat antrean memuncak. Pengguna lain sudah masuk sebelumnya dan tidak butuh kode. Kasusnya terlihat berdiri sendiri, padahal ia anggota terakhir dari keluarga besar yang kemarin baru saja dibereskan.') },
       { id: 'keluarga', title: 'Mengumpulkan keluarga yang tercerai', body:
         p('Kasus sisa jarang memakai nama yang sama. Satu orang menulis “kode tidak masuk”, yang lain “tidak bisa bayar”, yang ketiga “akun terkunci” karena mencoba terlalu sering. Tiga tiket, tiga orang yang mengerjakan, tiga kesimpulan berbeda.',
           'Karena itu, sebelum membuat tiket baru, ajukan satu pertanyaan tambahan: ' + b('apakah gejala ini mirip dengan sesuatu yang pernah kita kurangi?') + ' Kata “kurangi” sengaja dipakai. Orang jarang menghubungkan masalah baru dengan sesuatu yang dianggap selesai, tetapi mudah mengingat hal yang pernah dibuat lebih longgar: batas waktu diperpanjang, percobaan ulang ditambah, ukuran dibatasi.') +
@@ -128,7 +128,7 @@ export const points: Point[] = [
           b('Tulis syarat kemunculan berikutnya.') + ' “Akan terlihat lagi kalau antrean lebih dari lima menit.” Saat laporan malam gajian datang, kalimat itu yang mempertemukan keduanya.') },
       { id: 'retak', title: 'Ketika sisa memang tidak berhubungan', body:
         p('Hati-hati jangan sampai semua keluhan dijadikan satu keluarga. Dari tiga orang yang tersisa, mungkin satu memang salah mengetik nomornya, dan satu lagi memblokir pengirim SMS. Kelompokkan karena ada mekanisme yang sama dan bisa diuji, jangan hanya karena kata-katanya serupa.',
-          'Ada juga saatnya sisa itu diterima dengan sadar. Tidak semua sistem bisa mengantar pesan kepada setiap orang setiap saat, karena sebagian jalurnya milik pihak lain. Sediakan jalan kedua, misalnya kode lewat aplikasi, lalu berhenti mengejar. Yang membedakannya dari mengabaikan adalah kamu tahu berapa jumlahnya, kenapa terjadi, dan ke mana mereka bisa pergi.') },
+          'Ada juga saatnya sisa itu diterima dengan sadar. Tidak semua sistem bisa mengantar pesan kepada setiap orang setiap saat, karena sebagian jalurnya milik pihak lain. Sediakan jalan kedua, misalnya kode dari aplikasi autentikator, lalu berhenti mengejar. Yang membedakannya dari mengabaikan adalah kamu tahu berapa jumlahnya, kenapa terjadi, dan ke mana mereka bisa pergi.') },
     ],
   },
   {

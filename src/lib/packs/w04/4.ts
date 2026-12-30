@@ -78,10 +78,10 @@ export const points: Point[] = [
         p('Tahan dulu keinginan untuk menjelaskan bahwa sistemnya aman. Penjelasanmu hanya menenangkan satu orang. Pakai waktunya untuk mencari celahnya.') +
         story('Dari foto ke perbaikan', 'Waktunya contoh. Mulai dari orangnya, baru ke kodenya.',
           { at: 'Menit 0–2', title: 'Tanya siapa yang ditakutkan', text: '“Kalau nanti dipermasalahkan, biasanya oleh siapa?”' },
-          { at: 'Menit 2–4', title: 'Lihat isi fotonya', text: 'Bagian yang ia potret adalah informasi yang ia anggap penting.', tag: 'petunjuk utama' },
+          { at: 'Menit 2–4', title: 'Lihat isi fotonya', text: 'Bagian yang ia potret adalah informasi yang ia anggap penting. Kalau fotonya kosong, tanyakan apa yang ia harapkan ada di sana.', tag: 'petunjuk utama' },
           { at: 'Menit 4–7', title: 'Ulangi alurnya', text: 'Baca layar terakhir seolah kamu tidak tahu isi basis data.' },
           { at: 'Menit 7–10', title: 'Tulis satu kalimat pengganti', text: 'Sebutkan benda, waktu, dan keadaannya.', mood: 'up' }) +
-        p('Untuk travel tadi, yang dipotret adalah nomor kursi dan jam berangkat. Maka kalimatnya memuat keduanya, dan tombol di bawahnya membuka tiket yang sama kapan pun dibutuhkan.') },
+        p('Untuk travel tadi, fotonya hanya berisi halaman utama, jadi tidak membuktikan apa pun. Yang ingin ia tunjukkan kepada sopir adalah nomor kursi, jam berangkat, dan tanda lunas. Maka kalimatnya memuat ketiganya, dan tombol di bawahnya membuka tiket yang sama kapan pun dibutuhkan.') },
       { id: 'periksa', title: 'Memastikan kalimatmu cukup', body:
         p('Baca kalimat itu keras-keras kepada orang yang tidak memegang HP-nya. Lalu tanyakan tiga hal: apa yang baru saja terjadi, kapan berlakunya, dan ke mana mencarinya lagi. Kalau ia bisa menjawab ketiganya, kepastian itu sudah sampai.',
           'Periksa juga keadaan yang belum pasti. Pembayaran yang masih diproses jangan diberi kata “berhasil” supaya terlihat ramah. “Pembayaran sedang diperiksa bank. Kursimu ditahan sampai 15.30” jauh lebih menenangkan, karena jujur dan punya batas waktu.') },

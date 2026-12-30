@@ -272,10 +272,10 @@ export const points: Point[] = [
         p('Baca ulang aturanmu dengan suara. Kalau kamu bisa membayangkan persis kapan ia berlaku, bentuknya sudah cukup baik untuk diuji mulai besok pagi.') },
       { id: 'uji', title: 'Uji selama dua minggu', body:
         p('Tempel satu aturan di tempat yang terlihat. Satu saja. Setiap kali kamu melanggarnya, beri titik di kertas, tanpa penjelasan. Setelah dua minggu, lihat jumlah titiknya.') +
-        range('Membaca jumlah pelanggaran', 'Contoh patokan kasar untuk dua minggu kerja. Ubah sesuai seberapa sering pemicunya muncul.', 'titik', 12,
+        range('Membaca jumlah pelanggaran', 'Contoh patokan kasar untuk dua minggu kerja. Lebih dari 12 titik dibaca sama dengan kelompok terakhir. Ubah sesuai seberapa sering pemicunya muncul.', 'titik', 12,
           { name: 'Aturannya cocok', from: 0, to: 2, note: 'pertahankan' },
           { name: 'Terlalu lebar', from: 3, to: 6, note: 'persempit pemicunya' },
-          { name: 'Bukan aturanmu', from: 7, to: 12, note: 'ganti dengan kejadian lain' }) +
+          { name: 'Bukan aturanmu', from: 7, to: 12, note: 'ganti aturannya' }) +
         p('Banyak titik berarti aturannya tidak pas dengan harimu, dan itu informasi tentang aturannya. Tidak ada yang perlu dimarahi.') +
         p('Kalau dalam dua minggu pemicunya tidak pernah muncul, aturannya terlalu jarang terpakai untuk ditempel. Simpan di catatan dan pilih yang lebih dekat dengan pekerjaan harianmu. Ruang di samping layar terbatas, begitu juga perhatianmu.') },
       { id: 'tim', title: 'Ketika aturanmu bertemu aturan orang lain', body:

@@ -198,7 +198,9 @@ export const points: Point[] = [
           'Setelah itu simpan di tempat yang bisa dicari. Pesan di grup akan tenggelam dalam beberapa hari. Salin tiga baris itu ke catatan rilis atau halaman bantuan internal, lengkap dengan tanggalnya, karena “belum bisa” punya masa berlaku.',
           'Untuk pengguna akhir, isinya sama tetapi tempatnya berbeda. Batas paling berguna ketika muncul di layar pada saat dibutuhkan, seperti “Jadwal hanya bisa dipindah sampai H-1”. Sedikit orang membaca pengumuman, semua orang membaca tombol yang tidak bisa ditekan.') },
       { id: 'templat', title: 'Templat dan pemeriksaan akhir', body:
-        pre('Bisa: [siapa] bisa [melakukan apa] selama [syarat].\nBelum bisa: [harapan yang paling mungkin meleset].\nKalau butuh itu: [orang atau menu], [apa yang mereka lakukan].\n\nBerlaku mulai [tanggal]. Dicek ulang [tanggal].') +
+        pre('Bisa: [siapa] bisa [melakukan apa] selama [syarat].\nBelum bisa: [harapan yang paling mungkin meleset].\nKalau butuh itu: [orang atau menu], [apa yang mereka lakukan].') +
+        p('Saat menyimpannya di catatan rilis, tambahkan satu baris keterangan:') +
+        pre('Berlaku mulai [tanggal]. Dicek ulang [tanggal].') +
         checks('Sebelum menekan kirim',
           'Tidak ada istilah yang hanya dipahami tim teknis.',
           'Syaratnya sama persis dengan yang dijaga sistem.',

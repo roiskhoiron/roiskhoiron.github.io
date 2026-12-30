@@ -178,7 +178,7 @@ export const points: Point[] = [
     sections: [
       { id: 'satu', title: 'Langkah 1: tanya timmu', body:
         p('Ajukan satu pertanyaan di obrolan tim: berkas mana yang paling kita hindari? Minta setiap orang menjawab sendiri sebelum membaca jawaban orang lain, supaya tidak saling mengikuti.') +
-        quote('“Tanpa mikir lama: kalau ada tugas yang menyentuh berkas [apa], kamu berharap orang lain yang kebagian. Kirim satu nama berkas ke aku langsung ya, nanti kukumpulkan.”') +
+        quote('“Tanpa mikir lama: berkas mana yang kalau muncul di tugasmu, kamu berharap orang lain yang kebagian? Kirim satu nama berkas ke aku langsung ya, nanti kukumpulkan.”') +
         p('Kalau dua orang atau lebih menyebut berkas yang sama, itulah tempat latihannya. Kalau semua jawaban berbeda, pilih yang paling mungkin berubah dalam waktu dekat. Kerja sendirian? Pilih berkas yang membuatmu menghela napas saat membukanya.',
           'Sebagai contoh, tim aplikasi sewa kebaya dan jas menjawab hampir serempak: berkas penghitung denda keterlambatan.') },
       { id: 'dua', title: 'Langkah 2: pilih satu kelakuan dari luar', body:
@@ -190,7 +190,7 @@ export const points: Point[] = [
           ['Yang seharusnya terjadi', 'Yang terjadi sekarang']) +
         p('Pilih yang biasa. Kasus langka memang menarik, tetapi hari ini kamu sedang membuka jalan. Satu keadaan sehari-hari sudah cukup untuk membuktikan bahwa berkas itu bisa dites.') },
       { id: 'tiga', title: 'Langkah 3: tulis tesnya', body:
-        p('Panggil kodenya, lihat hasilnya, jadikan hasil itu harapan. Untuk sewa kebaya:') +
+        p('Panggil kodenya, lihat hasilnya, jadikan hasil itu harapan. Kalau hasilnya tampak keliru, tetap catat apa adanya, beri komentar di tesnya, lalu tanyakan kepada pemilik aturannya. Tes ini merekam kelakuan sekarang, belum menyatakan bahwa kelakuan itu benar. Untuk sewa kebaya:') +
         pre('test("telat 2 hari, kelakuan saat ini", () => {\n  const nota = hitungNota({\n    harga: 150000,\n    kembali: "2025-04-12",\n    batas: "2025-04-10",\n  });\n  expect(nota.denda).toBe(50000);\n});') +
         p('Mungkin sebagian besar waktumu habis untuk membuat kodenya bisa dipanggil. Itu wajar, dan justru itulah hasil latihannya. Orang yang menulis tes kedua tidak perlu mengulang perjuangan itu.',
           'Beri batas satu jam. Kalau belum berhasil, tulis apa yang menghalangi, misalnya “fungsi ini langsung membaca basis data”, lalu jadikan itu pekerjaan berikutnya. Kamu pulang dengan peta, dan peta juga hasil.') },

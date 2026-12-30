@@ -17,7 +17,7 @@ export const points: Point[] = [
           ['Sepeda selalu dikembalikan di hari yang sama', b('Salah.') + ' Ada 14 sewa yang melewati tengah malam'],
           ['Jam di semua pos sewa sama', '(kosong)'],
           ['Satu orang hanya menyewa satu sepeda', '(kosong)']) +
-        p('Angka 14 hanya contoh. Yang menarik adalah perbedaan ketiganya. Baris pertama memang pengetahuan. Baris kedua ternyata keliru begitu diperiksa. Dua baris terakhir belum diketahui siapa pun, dan sebelum ditulis, keempatnya terasa sama kuatnya.') },
+        p('Angka 14 hanya contoh. Yang menarik adalah perbedaan status keempat baris itu. Baris pertama punya bukti, tetapi hanya untuk jam bulat. Sewa 1 jam 5 menit atau yang melewati tengah malam belum pernah dicoba. Baris kedua ternyata keliru begitu diperiksa. Dua baris terakhir belum diketahui siapa pun, dan sebelum ditulis, keempatnya terasa sama kuatnya.') },
       { id: 'kapan', title: 'Saat daftar ini paling berharga', body:
         p('Daftar keyakinan adalah alat untuk keadaan buntu. Kalau semua bagian sudah diperiksa dan bugnya masih ada, maka salah satu centangmu tidak benar. Kamu tidak kekurangan tempat untuk mencari. Kamu kekurangan keraguan pada tempat yang tepat.') +
         fig('Kapan mengeluarkan kertasnya', 'Daftar dibuat setelah pencarian biasa berputar di tempat.',
@@ -33,7 +33,7 @@ export const points: Point[] = [
         p('Pertanyaan ketiga sangat produktif. Data uji dibuat oleh orang yang memegang keyakinan yang sama, sehingga ia jarang membantah. Semua sepeda di data ujimu dikembalikan sore hari, karena kamu tidak pernah membayangkan yang lain.') },
       { id: 'kosong', title: 'Kolom kosong bukan aib', body:
         p('Setelah selesai, beberapa baris akan tetap kosong. Tidak apa-apa. Kamu tidak harus membuktikan semuanya malam ini. Yang berubah adalah statusnya. Tadi ia pengetahuan umum yang tidak terlihat. Sekarang ia utang yang tercatat.',
-          'Beri tanda pada yang akibatnya besar kalau ternyata keliru, dan tulis kapan akan diperiksa. Pada contoh sewa sepeda, “jam di semua pos sama” layak diutamakan, karena ia bisa menjelaskan tagihan yang meleset satu jam. “Satu orang satu sepeda” boleh menunggu.') },
+          'Beri tanda pada yang akibatnya besar kalau ternyata keliru, dan tulis kapan akan diperiksa. Pada contoh sewa sepeda, “jam di semua pos sama” layak diutamakan setelah kamu memeriksa 14 sewa yang melewati tengah malam tadi, karena ia juga bisa menjelaskan tagihan yang meleset satu jam. “Satu orang satu sepeda” boleh menunggu.') },
       { id: 'batas', title: 'Jangan dijadikan ritual harian', body:
         p('Meragukan setiap baris setiap hari akan membuatmu berhenti bekerja. Bug yang penyebabnya sudah terlihat juga tidak butuh kertas ini. Perbaiki saja. Simpan daftarnya untuk saat kamu sudah dua kali melewati tempat yang sama.',
           'Ada satu pemakaian lain yang murah: sebelum memindahkan sesuatu yang sudah lama berjalan, tulis lima keyakinan tentangnya. Pindahan adalah saat ketika anggapan lama bertemu keadaan baru.') },

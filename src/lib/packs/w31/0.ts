@@ -103,7 +103,7 @@ export const points: Point[] = [
       { id: 'salin', title: 'Bentuk siap salin', body:
         p('Ganti isinya, lalu tempel tepat di atas kode yang kamu potong:') +
         anatomy('Satu catatan lengkap', 'Contoh untuk aplikasi pesan antar galon.',
-          ['TODO(yusuf, 2027-09-30):', 'Siapa yang ditanya dan kapan dilihat lagi.'],
+          ['TODO(rekan-a, 2027-09-30):', 'Siapa yang ditanya dan kapan dilihat lagi.'],
           ['jarak masih garis lurus,', 'Apa yang dilewati.'],
           ['rusak kalau depot ketiga dibuka', 'Keadaan yang membuatnya berhenti benar.']) +
         p('Untuk orang di luar tim, kirim versi manusianya: “Fitur ini bisa dipakai besok, dengan syarat [keadaan]. Kalau itu akan berubah, kabari aku sebelum [tanggal], ya.” Mereka tidak membaca kodemu, tetapi merekalah yang tahu lebih dulu kalau keadaannya bergeser.',

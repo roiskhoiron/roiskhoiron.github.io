@@ -71,7 +71,7 @@ export const points: Point[] = [
     lead: 'Buka halaman ini ketika jadwal perapianmu digeser lagi, atau tepat sebelum kamu mengambil tiket di bagian kode yang selalu membuatmu menghela napas.',
     sections: [
       { id: 'inti', title: 'Yang berubah sepanjang jalan', body:
-        p('Awalnya ada dua minggu khusus yang empat kali dicoret. Akhirnya ada satu jam yang ikut di dalam tiket dan tidak pernah perlu dicoret siapa pun. Jumlah kode yang ingin dibenahi tetap banyak, bahkan sebagian besar sengaja dibiarkan. Yang berubah adalah tempat perapian itu tinggal.') +
+        p('Rangkaian ini berawal dari tim kecil perawat aplikasi sekolah. Mereka menjadwalkan dua minggu khusus untuk merapikan kode, dan jadwal itu empat kali dicoret. Akhirnya mereka memakai satu jam di dalam tiket, yang tidak pernah perlu dicoret siapa pun. Jumlah kode yang ingin dibenahi tetap banyak, bahkan sebagian besar sengaja dibiarkan. Yang berubah adalah tempat perapian itu tinggal.') +
         vs('Dari menunggu ke mencicil', 'Sebelumnya', 'Sesudahnya',
           ['Menunggu bulan yang sepi', 'Menumpang tiket yang pasti datang'],
           ['Merapikan semuanya', 'Memilih tiga bagian'],
@@ -102,7 +102,7 @@ export const points: Point[] = [
       { id: 'sampai', title: 'Tanda kebiasaannya mulai jalan', body:
         ul('Rekanmu memakai contoh yang kamu buat tanpa diminta.',
           'Kiriman perapian ditinjau dalam hitungan menit, karena isinya satu maksud.',
-          'Daftar utang memendek karena dicoret, tidak hanya karena dikerjakan.',
+          'Daftar utang memendek, sebagian karena dikerjakan dan sebagian karena kalian sepakat tidak perlu dikerjakan.',
           'Orang yang menunggu fitur tahu soal satu jam itu dan tidak keberatan.',
           'Kamu pernah berhenti di menit keenam puluh walaupun tinggal sedikit lagi.') +
         p('Kalau baru satu yang cocok, itu sudah permulaan yang baik. Kalau tidak ada yang cocok setelah beberapa minggu, biasanya penyebabnya ada pada ukuran. Kecilkan lagi sampai terasa hampir terlalu mudah.') },

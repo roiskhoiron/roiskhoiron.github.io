@@ -121,7 +121,7 @@ export const points: Point[] = [
           'Kejadian serupa ada di gedung tua. Pegawai lama rumah sakit tidak membaca papan petunjuk, karena kakinya sudah hafal jalan ke laboratorium. Ia akan berkata petunjuknya cukup. Untuk tahu apakah papannya bekerja, perhatikan orang yang baru pertama kali datang sambil membawa surat rujukan.',
           'Karena itu perangkat bersih saja belum lengkap. Pasangan terbaiknya adalah orang yang belum tahu jawabannya.') },
       { id: 'resep', title: 'Contoh kecil: satu laporan, empat pemeriksaan', body:
-        p('Kembali ke dompet digital tadi. Seorang pengguna baru melapor, “Tombol kirim uang tidak bisa ditekan.” Di ponselmu tombolnya baik-baik saja. Turunkan lapisnya satu per satu, dan berhenti di lapis yang mengubah hasil.') +
+        p('Kembali ke dompet digital tadi. Seorang pengguna baru melapor, “Tombol kirim uang tidak bisa ditekan.” Di ponselmu tombolnya baik-baik saja. Turunkan lapisnya satu per satu sampai hasilnya berubah, lalu lakukan satu pemeriksaan lagi untuk memastikan.') +
         ol('Keluar lalu masuk lagi dengan akunmu. Masih bisa ditekan, berarti sebabnya bukan sisa sesi.',
           'Hapus dan pasang ulang aplikasinya. Masih bisa.',
           'Masuk dengan akun yang baru dibuat. Tombolnya mati.',

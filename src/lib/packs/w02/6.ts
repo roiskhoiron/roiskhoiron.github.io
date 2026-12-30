@@ -97,7 +97,7 @@ export const points: Point[] = [
           'Kalau kesadaran yang sama datang setelah kodenya jadi, kamu mengubah dua layar, satu alamat API, dan beberapa pengujian. Kalau datangnya setelah petugas memakainya sebulan, kamu juga harus mengubah kebiasaan orang dan data yang telanjur tersimpan.',
           'Prinsipnya: ' + b('kesalahan menjadi mahal karena ada hal lain yang bertumpu di atasnya.') + ' Di kertas belum ada yang bertumpu.') },
       { id: 'kenapa', title: 'Apa saja yang ikut bertumpu', body:
-        receipt('Struk memindahkan satu langkah setelah rilis', 'Contoh rincian. Di atas kertas, semua baris ini belum ada.', 'jauh melebihi dua detik',
+        receipt('Struk memindahkan satu langkah setelah rilis', 'Contoh rincian. Di atas kertas, semua baris ini belum ada.', 'jauh melebihi satu coretan',
           ['Mengubah kode di layar dan server', 'yang terlihat'],
           ['Memperbaiki pengujian', 'ikut berubah'],
           ['Menyesuaikan data lama', 'perlu hati-hati'],

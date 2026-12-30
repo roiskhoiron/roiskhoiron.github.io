@@ -114,7 +114,7 @@ export const points: Point[] = [
           'Bugnya pernah kumunculkan dan kuhilangkan dengan satu perubahan.',
           'Teks untuk layar terpisah dari data untuk server.',
           'Pengguna yang belum memperbarui aplikasi tetap terlayani.',
-          'Data yang terlanjur salah atau hilang sudah dipulihkan.',
+          'Data yang telanjur salah atau hilang sudah dipulihkan.',
           'Pelapor tahu hasilnya.') },
       { id: 'cermin', title: 'Di titik mana kamu biasanya berhenti?', body:
         ul(b('Setelah mencoba di HP sendiri.') + ' Latih langkah kedua. Dua kolom dan lima baris sudah cukup untuk hari pertama.',
@@ -124,7 +124,7 @@ export const points: Point[] = [
         p('Tidak ada titik yang memalukan. Mengetahui kebiasaanmu berhenti di mana membuatmu bisa menambah tepat satu langkah.') },
       { id: 'langkah', title: 'Satu hal untuk dikerjakan hari ini', body:
         p('Ganti format jam di HP uji menjadi 12 jam, ubah bahasanya ke Inggris, dan besarkan hurufnya. Lalu jalankan satu alur penting di aplikasimu dari awal sampai akhir. Catat apa pun yang terpotong, ditolak, atau tampak ganjil.',
-          'Kalau semuanya lancar, kamu punya keterangan yang lebih kuat daripada “di HP-ku normal”. Kamu bisa menyebut keadaan yang sudah kamu coba. Kalau ada yang rusak, kamu menemukannya sebelum seseorang harus melaporkannya dari sif malam.') +
+          'Kalau semuanya lancar, kamu punya keterangan yang lebih kuat daripada “di HP-ku normal”. Kamu bisa menyebut keadaan yang sudah kamu coba. Kalau ada yang rusak, kamu menemukannya sebelum seseorang harus melaporkannya dari sif malam. Kembalikan setelannya satu per satu sampai kamu tahu mana penyebabnya.') +
         quote('“Sudah kucoba dengan format 12 jam, bahasa Inggris, dan huruf besar. Aman di ketiganya. Yang belum kucoba: [keadaan berikutnya].”') },
     ],
   },

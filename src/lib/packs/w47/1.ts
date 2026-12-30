@@ -92,7 +92,7 @@ export const points: Point[] = [
       { id: 'reaksi', title: 'Kalau sambutannya dingin', body:
         p('Bisa saja ia menjawab, “Tulis saja di sana.” Jangan langsung menganggapnya penolakan. Mungkin ia sedang dikejar pekerjaan, atau lebih nyaman berpikir lewat tulisan. Tawarkan pilihan: “Boleh. Besok pagi sepuluh menit, atau aku tulis ringkasan pemahamanku dan kamu koreksi?”',
           'Pilihan kedua itu tetap keluar dari pola lama, sebab balasanmu berikutnya berisi maksudnya, dengan kata-katamu. Ia tidak perlu membantah apa pun, cukup membetulkan.',
-          'Setelahnya, tinggalkan satu baris di utas: “Kami bahas langsung, hasilnya ditulis di sini sebelum pulang.” Rekan lain yang diam-diam mengikuti akan ikut lega.') +
+          'Setelahnya, tinggalkan satu baris di utas: “Kami lanjutkan berdua dulu, hasilnya ditulis di sini paling lambat besok siang.” Rekan lain yang diam-diam mengikuti akan ikut lega.') +
         p('Yang perlu dihindari hanya satu: kembali ke meja lalu menulis balasan yang lebih tajam karena ajakanmu ditolak. Biarkan tawarannya terbuka sampai besok.') },
       { id: 'jauh', title: 'Saat mejanya di kota lain', body:
         p('Jarak tiga langkah tidak dimiliki semua tim. Bila kalian bekerja dari kota berbeda, gantinya adalah panggilan suara singkat, dan ajakannya sama persis. Kalau jam kerja kalian nyaris tidak bertemu, rekaman suara dua menit sudah mengembalikan nada yang hilang dari teks.',

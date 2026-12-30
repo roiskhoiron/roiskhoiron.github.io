@@ -96,12 +96,12 @@ export const points: Point[] = [
           ['“Bagianku selesai”', '“Aku mulai dari sini”', 'Pekerjaan yang tidak dimiliki siapa pun']) +
         p('Ketiga, tidak ada yang merasa memiliki perbatasan. Kalau atap rumahmu bocor, kamu tahu harus memperbaikinya. Kalau talang di antara dua rumah yang bocor, masing-masing pemilik mengira itu urusan sebelah.') },
       { id: 'pindah', title: 'Coba lihat pindahan rumah', body:
-        p('Bayangkan kamu pindah rumah. Kamu mengemas dengan rapi dan menandai satu kardus dengan spidol: “pecah belah”. Tandanya ada di sisi atas. Petugas angkut menumpuk kardus lain di atasnya, seperti yang biasa ia lakukan dengan cepat dan benar. Petugas bongkar menurunkan dari bawah. Sampai di rumah baru, gelasnya pecah.') +
+        p('Bayangkan kamu pindah rumah. Kamu mengemas dengan rapi dan menandai satu kardus dengan spidol: “pecah belah”. Tandanya hanya ada di satu sisi. Saat petugas angkut datang, sisi itu menghadap ke dinding, jadi ia menumpuk kardus lain di atasnya seperti biasa. Petugas bongkar menurunkannya tanpa tahu isinya. Ketika kardusnya dibuka di rumah baru, gelasnya sudah pecah.') +
         fig('Tiga orang bekerja benar', 'Yang disorot adalah perpindahan, tempat tandanya berhenti terlihat.',
-          row(node('Pengemas', 'memberi tanda di atas'), arr('ditumpuk'), node('Tanda tertutup', 'tidak ada yang melihat', true), arr('dibongkar'), node('Penerima', 'mengangkat seperti biasa'))) +
+          row(node('Pengemas', 'memberi tanda di satu sisi'), arr('ditumpuk'), node('Tanda tertutup', 'tidak ada yang melihat', true), arr('dibongkar'), node('Petugas bongkar', 'menurunkan seperti biasa'))) +
         p('Menegur salah satu dari mereka tidak menolong pindahan berikutnya. Menempel tanda di keempat sisi kardus menolong. Perbaikannya murah, dan letaknya persis di titik perpindahan.') },
       { id: 'lihat', title: 'Cara membuat celahnya terlihat', body:
-        p('Celah di perbatasan tidak akan muncul kalau kamu mewawancarai orang satu per satu, sebab setiap wawancara menghasilkan cerita yang utuh menurut pemiliknya. Ia muncul ketika cerita-cerita itu disandingkan. Karena itulah menulis urutan sebaiknya dilakukan bersama, di permukaan yang sama.',
+        p('Celah di perbatasan tidak akan muncul kalau kamu mewawancarai orang satu per satu, sebab setiap wawancara menghasilkan cerita yang utuh menurut pemiliknya. Ia muncul ketika cerita-cerita itu disandingkan. Karena itulah menulis urutan kejadian, dari awal sampai gangguan muncul, sebaiknya dilakukan bersama, di permukaan yang sama.',
           'Setelah urutannya ada, tandai setiap baris yang pelakunya berganti. Di setiap tanda, ajukan tiga hal:') +
         ul(b('Apa yang diserahkan?') + ' Barang, kode, atau informasi.',
           b('Apa yang diketahui pengirim tetapi tidak ikut terkirim?') + ' Tanyakan kepada pengirim, sekarang.',

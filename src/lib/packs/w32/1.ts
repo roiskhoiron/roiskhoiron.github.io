@@ -12,7 +12,7 @@ export const points: Point[] = [
       { id: 'urutan', title: 'Bagaimana sepuluh menit menjadi tiga hari', body:
         p('Andaikan kamu merawat aplikasi milik agen perjalanan. Tulisan di layar pesanan kamu ganti, dan memang hanya butuh sepuluh menit. Lalu kamu ingat email konfirmasi memuat tulisan yang sama. E-tiket PDF juga. Keduanya menyimpan tulisan itu sendiri-sendiri, diketik langsung di berkas masing-masing.',
           'Sampai di situ masih wajar. Yang tidak terduga datang keesokan harinya, ketika laporan harian bagian keuangan kosong.') +
-        story('Tiga hari untuk dua kata', 'Jamnya contoh. Perhatikan bahwa pekerjaan mengetiknya sudah habis di hari pertama.',
+        story('Tiga hari untuk dua kata', 'Jamnya contoh. Perhatikan bahwa tulisan yang diminta sudah selesai diganti di hari pertama.',
           { at: 'Senin 09.00', title: 'Layar pesanan', text: 'Dua kata diganti, tampilannya benar.', mood: 'up' },
           { at: 'Senin sore', title: 'Email dan e-tiket', text: 'Tulisan yang sama ditemukan di dua berkas lain, lalu di berkas ekspor.' },
           { at: 'Selasa pagi', title: 'Laporan kosong', text: 'Skrip keuangan mencari kolom bernama persis “Kode Booking”. Kolom itu sudah tidak ada.', mood: 'down', tag: 'kejutan' },
@@ -35,7 +35,7 @@ export const points: Point[] = [
         quote('“Tulisannya tersimpan di empat tempat terpisah. Salah satunya juga dibaca skrip laporan keuangan, dan itu yang rusak hari Selasa. Selama susunannya begini, permintaan serupa akan makan waktu serupa. Aku mau hitung dulu seberapa sering ini terjadi.”') +
         p('Kalimat terakhirnya penting. Satu kejadian belum cukup untuk meminta waktu merapikan. Ia cukup untuk mulai mencatat.') },
       { id: 'baca', title: 'Perlakukan sebagai petunjuk', body:
-        p('Jarak antara “kelihatannya” dan “kenyataannya” akan selalu ada. Yang patut diperhatikan adalah bentuk jarak itu. Kalau penyebabnya kebetulan, misalnya server uji sedang mati, lupakan saja. Kalau penyebabnya melekat pada kode, ia akan datang lagi dengan wajah berbeda.') +
+        p('Jarak antara “kelihatannya” dan “kenyataannya” akan selalu ada. Yang patut diperhatikan adalah bentuk jarak itu. Kalau penyebabnya kebetulan, misalnya server uji sedang mati, bereskan lalu lanjutkan. Kalau penyebabnya melekat pada kode, ia akan datang lagi dengan wajah berbeda.') +
         table(['Yang membuat lama', 'Akan terulang?', 'Tindakanmu'],
           ['Server uji mati seharian', 'Kebetulan', 'Perbaiki servernya, selesai'],
           ['Peminta berubah pikiran', 'Mungkin', 'Perjelas permintaan di awal'],

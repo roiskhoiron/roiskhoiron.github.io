@@ -48,7 +48,7 @@ export const points: Point[] = [
     sections: [
       { id: 'adegan', title: 'Di depan catatan yang terus memanjang', body:
         p('Sebuah klinik mengeluh: dua pasien memegang nomor antrean yang sama, A-17. Tidak ada pesan error. Petugas pendaftaran bilang kejadiannya kemarin sekitar pukul sembilan.',
-          'Kamu membuka catatan kosong dan mulai menulis. Tombol tertekan dua kali. Dua loket mendaftar bersamaan. Printer mencetak ulang. Nomor direset di tengah hari. Koneksi putus lalu dikirim ulang. Data pasien lama terpakai. Setiap baris memancing baris berikutnya.') +
+          'Kamu membuka catatan kosong dan mulai menulis. Printer mencetak ulang. Tombol tertekan dua kali. Dua loket mendaftar bersamaan. Nomor direset di tengah hari. Koneksi putus lalu dikirim ulang. Data pasien lama terpakai. Setiap baris memancing baris berikutnya.') +
         chat('Percakapan di dekat mejamu', 'Pertanyaan pendek dari orang yang belum ikut tenggelam sering paling berguna.',
           { who: 'Rekan', text: 'Wah, banyak. Kamu mau periksa semuanya?' },
           { who: 'Kamu', text: 'Iya, satu-satu. Mulai dari printer mungkin.', me: true },
@@ -72,13 +72,13 @@ export const points: Point[] = [
           { at: 'Menit 0–3', title: 'Tulis faktanya di atas daftar', text: 'Dua kertas bertuliskan A-17, tercetak kemarin sekitar pukul sembilan. Hanya itu yang benar-benar kamu tahu.' },
           { at: 'Menit 3–5', title: 'Tandai letaknya', text: 'Beri huruf di tiap baris: L untuk loket, S untuk server, C untuk cetak.' },
           { at: 'Menit 5–7', title: 'Cari titik pemisah', text: 'Data pendaftaran di server ada di antara loket dan printer.', tag: 'titik tengah' },
-          { at: 'Menit 7–10', title: 'Lihat nilainya', text: 'Berapa pendaftaran bernomor A-17 yang tersimpan kemarin pagi?', mood: 'up' }) +
-        p('Jawaban menit kesepuluh langsung bermakna. Kalau tersimpan satu pendaftaran, server tidak menggandakan apa pun dan kertas kedua datang dari sisi cetak. Kalau tersimpan dua, printer boleh dilupakan, dan perhatianmu pindah ke cara nomor dibagikan saat dua loket menekan tombol berdekatan.',
-          'Kamu belum tahu penyebabnya pada menit kesepuluh. Kamu tahu sesuatu yang lebih berguna untuk saat ini: sisi mana yang tidak perlu disentuh.') +
-        p('Kalau ternyata data pendaftaran tidak bisa kamu buka dalam sepuluh menit, catat itu sebagai temuan. Cari orang yang punya akses, dan sebutkan persis apa yang kamu perlukan: semua pendaftaran bernomor A-17 pada tanggal kemarin, lengkap dengan jam dan loketnya. Permintaan sespesifik ini jauh lebih cepat dijawab daripada “boleh minta akses basis data?”') },
+          { at: 'Menit 7–10', title: 'Lihat nilainya', text: 'Berapa pendaftaran bernomor A-17 yang tersimpan kemarin pagi, dan apakah kedua pasien itu tercatat?', mood: 'up' }) +
+        p('Jawaban menit kesepuluh langsung bermakna. Kalau tersimpan satu pendaftaran, lihat nama pasiennya. Kalau pasien kedua tercatat dengan nomor lain, curigai sisi cetak. Kalau ia tidak tercatat sama sekali, pendaftarannya gagal tersimpan atau tertimpa, dan itu lebih mendesak daripada urusan kertas. Kalau tersimpan dua, printer boleh dilupakan, dan perhatianmu pindah ke cara nomor dibagikan saat dua loket menekan tombol berdekatan.',
+          'Kamu belum tahu penyebabnya pada menit kesepuluh. Kamu tahu sesuatu yang lebih berguna untuk saat ini: sisi mana yang bisa ditunda.') +
+        p('Kalau ternyata data pendaftaran tidak bisa kamu buka dalam sepuluh menit, catat itu sebagai temuan. Cari orang yang punya akses, dan sebutkan persis apa yang kamu perlukan: semua pendaftaran bernomor A-17 pada tanggal kemarin, lengkap dengan jam dan loketnya, serta pendaftaran atas nama kedua pasien itu. Permintaan sespesifik ini jauh lebih cepat dijawab daripada “boleh minta akses basis data?”') },
       { id: 'jawab', title: 'Jawaban baru untuk rekanmu', body:
         p('Sekarang pertanyaan tadi bisa dijawab dengan tenang.') +
-        quote('“Tidak semuanya. Aku mau lihat dulu di data tersimpan ada satu A-17 atau dua. Dari situ separuh daftar ini hilang.”') +
+        quote('“Tidak semuanya. Aku mau lihat dulu di data tersimpan ada satu A-17 atau dua. Dari situ separuh daftar ini bisa ditunda.”') +
         p('Kalimat ini juga cocok untuk dikirim ke klinik dengan bahasa yang lebih ramah: kamu sedang memastikan apakah nomornya ganda di sistem atau hanya ganda di kertas. Orang yang menunggu biasanya lebih tenang mendengar satu pemeriksaan yang jelas daripada janji “sedang dicek semuanya”.') },
       { id: 'kecuali', title: 'Kalau pasien sedang menunggu', body:
         p('Ada keadaan yang mengubah urutan. Bila nomor ganda masih terus keluar pagi ini, tolong dulu orangnya: minta petugas menambahkan huruf loket di kertas dengan pulpen, misalnya. Antrean berjalan, dan kamu punya ruang untuk mencari.',

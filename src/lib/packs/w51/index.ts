@@ -188,7 +188,7 @@ export const entries: PointEntry[] = [
   "slug": "w51-12-yang-dikejar-dan-yang-disepelekan",
   "title": "Yang Kamu Kejar Mati-matian dan yang Kamu Sepelekan",
   "date": "2026-12-26",
-  "mins": 3,
+  "mins": 4,
   "tags": [
    "di-luar-kode",
    "Refleksi",

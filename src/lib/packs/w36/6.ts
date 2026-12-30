@@ -18,14 +18,14 @@ export const points: Point[] = [
         p('Untuk contoh, sebuah aplikasi arisan warga ingin menampilkan grafik iuran bulanan, dan kamu menemukan pustaka grafik yang cantik.') +
         ol(`${b('Bagian mana yang benar-benar kita pakai, dan bisakah ditulis sendiri dalam sehari?')} Kamu butuh satu grafik batang dengan dua belas batang. Pustakanya menyediakan empat puluh jenis. Mungkin beberapa kotak dengan tinggi berbeda sudah cukup.`,
           `${b('Siapa yang merawatnya, dan apakah lebih dari satu orang?')} Kamu mencari tahu apa yang terjadi kalau satu orang berhenti.`,
-          `${b('Kapan laporan terakhir dijawab manusia?')} Ini tanda perawatan yang paling sulit dipalsukan.`,
+          `${b('Kapan laporan terakhir dijawab manusia?')} Ini tanda perawatan yang lebih berarti daripada jumlah bintang, walaupun tetap bukan jaminan.`,
           `${b('Apakah ia menyentuh berkas atau data dari pengguna?')} Grafik iuran hanya membaca angka dari basis datamu. Pustaka pembuka foto bukti transfer berada di kelas risiko yang lain sama sekali.`,
           `${b('Kalau harus dicabut, berapa berkas yang berubah?')} Jawabannya kamu tentukan sendiri, lewat cara memasangnya.`) },
       { id: 'dua-kelompok', title: 'Membaca jawabannya bersama-sama', body:
         p('Tidak ada nilai lulus. Pustaka yang dirawat satu orang boleh dipakai untuk hal yang mudah dicabut. Pustaka yang menyentuh data sensitif perlu perawat yang kuat, walaupun kamu hanya memakai sebagian kecilnya.') +
         quad('Risiko dan jalan keluar', 'Kotak yang disorot layak ditahan dulu dan dibicarakan.', ['Mudah dicabut', 'Sulit dicabut'], ['Menyentuh data pengguna', 'Tidak menyentuh'],
-          [['Periksa perawatnya', 'Pakai kalau mereka aktif'], ['Tahan dulu', 'Bicarakan sebelum memasang'], ['Silakan', 'Catat, lalu lanjut bekerja'], ['Bungkus', 'Buat satu pintu sejak awal']]) +
-        p('Grafik iuran berada di kiri bawah kalau hanya dipanggil dari satu layar. Kamu bisa memasangnya sore ini tanpa rasa bersalah.') +
+          [['Periksa perawatnya', 'Pakai kalau mereka aktif'], ['Tahan dulu', 'Bicarakan sebelum memasang'], ['Silakan', 'Cek nama paketnya, catat, lalu pasang'], ['Bungkus', 'Buat satu pintu sejak awal']]) +
+        p('Grafik iuran berada di kiri bawah kalau hanya dipanggil dari satu layar. Risikonya lebih kecil, tetapi tidak nol: pustaka apa pun berjalan dengan hak yang sama seperti kodemu sendiri, walaupun kamu hanya memberinya angka. Sebelum memasang, cocokkan nama paketnya dan lihat paket lain yang ikut terbawa. Sesudahnya, jalankan pemeriksaan celah keamanan seperti npm audit. Kalau tidak ada yang mencurigakan, kamu tetap bisa memakainya sore ini.') +
         p('Bandingkan dengan pustaka pembuka foto bukti transfer di aplikasi yang sama. Ia menerima berkas dari warga, memuat nomor rekening, dan hasilnya dipakai bendahara untuk mencocokkan iuran. Ia berada di baris atas. Kalau dipanggil dari satu tempat dan perawatnya aktif, silakan dipasang. Kalau perawatnya hanya satu dan laporannya sepi jawaban, cari yang lain dulu, walaupun contohnya kurang menarik.') },
       { id: 'tulis', title: 'Tulis jawabannya, jangan hanya dipikirkan', body:
         p('Jawaban di kepala hilang bersama ingatanmu tentang hari itu. Jawaban di tiket bertahan, dan nilainya baru terasa dua tahun kemudian saat seseorang bertanya kenapa pustaka ini ada.') +
@@ -42,11 +42,12 @@ export const points: Point[] = [
           'Alat kecil yang hanya berjalan di laptopmu.',
           'Latihan untuk mempelajari pustakanya.',
           'Pustaka yang sudah menjadi pilihan resmi tim dan pernah dinilai.') +
-        p('Hati-hati dengan purwarupa yang ternyata tidak dibuang. Kalau seseorang berkata “ini bagus, kita rilis saja”, itulah saatnya pertanyaan tadi dijawab.',
-          'Jangan pula menjadikan daftar ini alasan untuk menulis semuanya sendiri. Enkripsi, tanggal, dan format berkas yang rumit jauh lebih aman diserahkan kepada pustaka yang dirawat baik. Pertanyaannya membantumu memilih, dan menolak selalu hanyalah cara lain untuk tidak memilih.') },
+        p('Satu hal tetap berlaku untuk keempatnya: cocokkan nama paketnya sebelum memasang. Skrip pemasangan bisa membaca berkas dan kunci di laptopmu, sekecil apa pun proyeknya.',
+          'Hati-hati dengan purwarupa yang ternyata tidak dibuang. Kalau seseorang berkata “ini bagus, kita rilis saja”, itulah saatnya pertanyaan tadi dijawab.',
+          'Jangan pula menjadikan daftar ini alasan untuk menulis semuanya sendiri. Enkripsi, tanggal, dan format berkas yang rumit jauh lebih aman diserahkan kepada pustaka yang dirawat baik. Pertanyaannya membantumu memilih, dan selalu menolak hanyalah cara lain untuk tidak memilih.') },
       { id: 'mulai', title: 'Mulai dari yang sudah terpasang', body:
         p('Kamu tidak harus menunggu pustaka baru untuk berlatih. Buka daftar pustaka satu proyek, pilih tiga yang paling dekat dengan data pengguna, lalu jawab pertanyaan kedua dan ketiga. Sepuluh menit cukup.',
-          'Satu baris di daftar itu berisi anggapan bahwa seseorang akan terus merawatnya. Pastikan kamu tahu siapa orangnya. Kadang jawabannya adalah kamu sendiri, dan itu tidak apa-apa selama kamu mengetahuinya hari ini.') },
+          'Setiap baris di daftar itu berisi anggapan bahwa seseorang akan terus merawatnya. Pastikan kamu tahu siapa orangnya. Kadang jawabannya adalah kamu sendiri, dan itu tidak apa-apa selama kamu mengetahuinya hari ini.') },
     ],
   },
   {

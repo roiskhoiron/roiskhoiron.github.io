@@ -178,7 +178,7 @@ export const points: Point[] = [
     lead: 'Aplikasi jadwal kursus renang harus tahu tanggal libur. Kalender liburnya belum ada, jadi kamu akan menulis tiga tanggal langsung di kode. Sebelum disimpan, isi empat baris.',
     sections: [
       { id: 'awal', title: 'Kode yang akan diberi keterangan', body:
-        pre("const LIBUR = ['2027-08-17', '2027-11-10', '2027-12-25']; // sementara") +
+        pre("const LIBUR = ['2027-06-01', '2027-08-17', '2027-12-25']; // sementara") +
         p('Tanggal di sini contoh saja. Kodenya berjalan, dan kelasnya tidak lagi terjadwal pada hari kolam tutup. Kata “sementara” di ujungnya akan kita ganti dengan sesuatu yang bisa dipakai orang. Buka editormu dan ikuti dengan jalan pintasmu sendiri. Seluruhnya butuh lima sampai sepuluh menit.') },
       { id: 'satu', title: 'Baris 1: apa yang dilewati?', body:
         p('Sebutkan cara utuhnya dalam satu kalimat, supaya pembaca tahu selisih antara yang ada dan yang seharusnya.') +
@@ -200,7 +200,7 @@ export const points: Point[] = [
           ['2028-01-15', 'Dua pekan jadwal sudah telanjur keliru'],
           ['2027-12-01', 'Ada waktu sebulan untuk mengisi atau membuat kalendernya']) },
       { id: 'jadi', title: 'Hasil akhirnya', body:
-        pre("// DILEWATI: tanggal libur ditulis di sini, belum dari kalender admin.\n// RUSAK KALAU: masuk tahun 2028, atau ada perubahan cuti bersama.\n// TODO(sinta, 2027-12-01): isi libur 2028 atau buat kalendernya.\nconst LIBUR = ['2027-08-17', '2027-11-10', '2027-12-25'];\n\nif (LIBUR.every((t) => t < hariIni())) {\n  catatPeringatan('Daftar libur habis, periksa LIBUR di jadwal.js');\n}") +
+        pre("// DILEWATI: tanggal libur ditulis di sini, belum dari kalender admin.\n// RUSAK KALAU: masuk tahun 2028, atau ada perubahan cuti bersama.\n// TODO(rekan-a, 2027-12-01): isi libur 2028 atau buat kalendernya.\nconst LIBUR = ['2027-06-01', '2027-08-17', '2027-12-25'];\n\nif (LIBUR.every((t) => t < hariIni())) {\n  catatPeringatan('Daftar libur habis, periksa LIBUR di jadwal.js');\n}") +
         p('Baris ketiga menggabungkan nama dan tanggal dalam format yang bisa dicari skrip. Empat jawaban muat dalam tiga baris komentar. Pakai bentuk yang sudah disepakati timmu, karena isinya lebih penting daripada labelnya.',
           'Bandingkan dengan kata “sementara” di versi awal. Kodenya tidak bertambah pintar, tanggalnya tetap tiga. Yang bertambah adalah pengetahuan orang berikutnya: ia tahu apa yang kurang, kapan akan terasa, dan kepada siapa harus bertanya.',
           'Potongan terakhir adalah bonus. Karena keadaan rusaknya bisa diperiksa program, kamu menyuruh program memeriksanya. Peringatan muncul begitu semua tanggal di daftar sudah lewat. Tidak semua syarat bisa dijaga begini, tetapi kalau bisa, beberapa baris ini lebih tekun daripada ingatan siapa pun.') },

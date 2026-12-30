@@ -17,12 +17,12 @@ export const points: Point[] = [
         story('Lima menit di loker paket', 'Jam dan angka di sini contoh.',
           { at: 'Menit 1', title: 'Catat', text: 'Jam kejadian dan kata-kata asli penghuni.' },
           { at: 'Menit 2', title: 'Coba di sana', text: 'Minta satpam mengetik kode uji di loker yang sama.', tag: 'ditolak juga' },
-          { at: 'Menit 3', title: 'Cari yang kedua', text: 'Catatan loker: 11 penolakan sejak 19.00.', tag: 'ternyata banyak', mood: 'down' },
+          { at: 'Menit 3', title: 'Cari yang kedua', text: 'Catatan loker: 11 penolakan dari 6 unit sejak 19.00.', tag: 'ternyata banyak', mood: 'down' },
           { at: 'Menit 4', title: 'Sebut satu nama', text: 'Kamu yang mengatur, rekanmu yang mencari.', mood: 'up' },
           { at: 'Menit 5', title: 'Ukur', text: 'Hanya paket malam ini. Kunci fisik satpam masih bekerja.', tag: 'jalan keluar', mood: 'up' }) +
-        p('Pada akhir menit kelima, obat itu bisa diambil. Satpam mencocokkan nama penghuni dengan label paket, membuka pintu dengan kunci fisik, dan mencatat nomornya. Penyebab kodenya ditolak masih misteri, dan malam itu misterinya boleh menunggu sebentar.') },
+        p('Pada akhir menit kelima, obat itu bisa diambil. Satpam memeriksa identitas penghuni, membuka pintu dengan kunci fisik, mencocokkan nama di label paket, dan mencatat nomor lokernya. Penyebab kodenya ditolak masih misteri, dan malam itu misterinya boleh menunggu sebentar.') },
       { id: 'ketiga', title: 'Langkah ketiga yang mengubah segalanya', body:
-        p('Kalau kamu hanya sempat menjalankan satu langkah, pilih yang ketiga. Membuka catatan kegagalan memindahkanmu dari cerita satu orang ke keadaan sistem. Sebelas penolakan sudah ada di sana sebelum pesan pertama ditulis. Sepuluh penghuni lain mungkin mengira mereka salah ketik, lalu naik lagi ke kamar.',
+        p('Kalau kamu hanya sempat menjalankan satu langkah, pilih yang ketiga. Membuka catatan kegagalan memindahkanmu dari cerita satu orang ke keadaan sistem. Sebagian besar penolakan itu sudah ada di sana sebelum pesan pertama ditulis, dan datang dari beberapa unit. Penghuni lain mungkin mengira mereka salah ketik, lalu naik lagi ke kamar. Hitung unitnya juga, karena satu orang bisa mencoba berkali-kali.',
           'Langkah ini juga paling sering dilewati karena alasan yang sepele: orang tidak ingat di mana catatannya. Alamat halaman, nama akun, dan cara menyaringnya harus dicari dulu, sementara pesan terus berdatangan. Maka simpan tautannya di tempat yang sama dengan daftar langkahmu.') },
       { id: 'mengapa', title: 'Kenapa penyebab tidak masuk daftar', body:
         p('Kelihatannya aneh, daftar penanganan gangguan yang tidak menyebut mencari penyebab. Ketiadaannya disengaja. Pencarian penyebab tidak punya batas waktu yang bisa dijanjikan. Bisa dua menit, bisa sampai besok siang. Kalau ia ditaruh di menit kedua, langkah-langkah sesudahnya mungkin tidak pernah terjadi.',
@@ -40,7 +40,7 @@ export const points: Point[] = [
           ['Usul mengganti warna tombol', 'Tidak']) +
         p('Bekerja sendirian? Lewati langkah keempat, karena namanya sudah jelas. Tim besar dengan sistem jaga yang matang mungkin sudah punya prosedur lebih lengkap. Pakai milik mereka, dan periksa apakah kelima hal ini tercakup di dalamnya.') },
       { id: 'milikmu', title: 'Jadikan milikmu', body:
-        p('Daftar buatan orang lain mudah dibaca dan mudah dilupakan. Ubah kata-katanya sampai terdengar seperti timmu berbicara. Ganti “catatan kegagalan” dengan nama halaman yang sungguh kalian pakai. Ganti “tempat yang sama” dengan perangkat atau lokasi yang nyata.',
+        p('Daftar buatan orang lain mudah dibaca dan mudah dilupakan. Ubah kata-katanya sampai terdengar seperti timmu berbicara. Ganti “catatan kegagalan” dengan nama halaman yang sungguh kalian pakai. Ganti “coba di sana” dengan perangkat atau lokasi yang nyata.',
           'Isi dua hal lebih dulu: di mana catatan kegagalan bisa dilihat, dan siapa yang memegang kendali kalau kamu sedang tidak ada. Dua kekosongan itulah yang paling mahal ketika baru ditemukan pada malam hari, dengan seseorang menunggu di depan loker.') }
     ]
   },

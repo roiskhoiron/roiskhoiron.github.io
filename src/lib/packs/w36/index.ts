@@ -473,7 +473,7 @@ export const entries: PointEntry[] = [
   "slug": "w36-31-lima-tanya-sebelum-pasang",
   "title": "Memasang Pustaka Butuh Satu Menit, Merawatnya Bertahun",
   "date": "2026-12-26",
-  "mins": 3,
+  "mins": 4,
   "tags": [
    "di-luar-kode",
    "Dependensi",

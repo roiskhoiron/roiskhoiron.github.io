@@ -161,7 +161,7 @@ export const points: Point[] = [
       { id: 'benar', title: 'Kapan mitos ini memang benar', body:
         p('Ada kalanya satu orang memang satu orang. Tandanya bisa dicari.') +
         ul('Masalahnya bergantung pada hal yang sangat khusus, seperti aplikasi pihak lain yang ia pasang sendiri.',
-          'Kamu punya catatan setiap langkah, dan hampir semua orang yang mengunggah berkas benar-benar sampai ke halaman akhir.',
+          'Kamu punya catatan setiap langkah, dan hampir semua orang yang mulai mengisi formulir sampai ke halaman akhir tanpa mengulang dari awal.',
           'Keluhannya tentang selera, dan orang lain secara terbuka menyukai hal yang sama.') +
         p('Perhatikan bahwa semua tanda itu berasal dari pemeriksaan. Kamu boleh sampai pada kesimpulan “cuma satu orang”, asalkan itu hasil akhirnya.',
           'Pertimbangkan pula akibatnya. Untuk keluhan yang menyangkut uang, keselamatan, atau data pribadi, satu kejadian sudah cukup untuk ditangani sampai tuntas. Satu orang yang menerima data anak orang lain tidak perlu menunggu teman.',

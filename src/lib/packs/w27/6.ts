@@ -57,7 +57,7 @@ export const points: Point[] = [
     lead: 'Tiga jawaban pertama lancar. Lalu kamu membaca pertanyaan tentang akun atas nama pribadi, dan pulpenmu berhenti di udara.',
     sections: [
       { id: 'situasi', title: 'Situasinya', body:
-        p('Kamu baru sebulan memegang situs pendaftaran lomba lari. Untuk iseng, kamu mengisi lembar serah terima seolah hari Jumat kamu pindah. Keanehan sistemnya kamu hafal. Kerusakan yang pernah terjadi juga. Pekerjaan tangan ada dua, dan keduanya sudah tercatat.',
+        p('Kamu baru sebulan memegang situs pendaftaran lomba lari. Iseng-iseng, kamu mengisi lembar serah terima seolah hari Jumat kamu pindah. Keanehan sistemnya kamu hafal. Kerusakan yang pernah terjadi juga. Pekerjaan tangan ada dua, dan keduanya sudah tercatat.',
           'Nomor empat: akun, kunci, atau tagihan apa yang masih atas nama pribadi? Kamu hampir menulis “tidak ada”. Lalu teringat minggu lalu. Layanan pengirim surel minta verifikasi, panitia sedang terburu-buru, dan kamu mendaftar dengan surelmu sendiri supaya cepat. Nanti dipindahkan, pikirmu waktu itu.') +
         chat('Percakapan minggu lalu', 'Tidak ada yang berbuat salah. Semua orang hanya ingin pendaftaran segera dibuka.',
           { who: 'Panitia', text: 'Surel konfirmasinya sudah bisa? Peserta mulai tanya.' },
@@ -78,7 +78,7 @@ export const points: Point[] = [
       { id: 'sepuluh', title: 'Sepuluh menit pertama', body:
         story('Setelah pulpenmu berhenti', 'Belum perlu memindahkan apa pun. Mulai dengan membuatnya terlihat.',
           { at: 'Menit 0-2', title: 'Tulis satu yang ketemu', text: 'Nama layanan, atas nama siapa, dan dipakai untuk apa.' },
-          { at: 'Menit 2-5', title: 'Cari saudaranya', text: 'Ketik “kuitansi”, “verifikasi”, dan nama proyek di surel pribadimu.', tag: 'sering ada lagi', mood: 'down' },
+          { at: 'Menit 2-5', title: 'Cari saudaranya', text: 'Ketik “kuitansi”, “invoice”, “receipt”, “verifikasi”, “verify”, dan nama proyek di surel pribadimu.', tag: 'sering ada lagi', mood: 'down' },
           { at: 'Menit 5-7', title: 'Tulis akibatnya', text: 'Kalau akun ini mati besok, apa yang berhenti, dan siapa yang tahu duluan?' },
           { at: 'Menit 7-10', title: 'Kabari pemiliknya', text: 'Minta akun atas nama organisasi, dengan tanggal.', mood: 'up' }) +
         p('Kalau yang ketemu lebih dari satu, urutkan menurut akibatnya. Pengirim surel konfirmasi berada di atas alat menggambar yang hanya kamu pakai sendiri.',

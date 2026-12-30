@@ -563,7 +563,7 @@ export const entries: PointEntry[] = [
   "slug": "w34-38-satu-halaman-untuk-mulai-mencicil",
   "title": "Satu Halaman untuk Mulai Mencicil Perapian Kode",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Ringkasan",

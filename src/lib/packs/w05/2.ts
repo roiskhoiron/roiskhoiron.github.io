@@ -97,7 +97,7 @@ export const points: Point[] = [
     sections: [
       { id: 'laju', title: 'Kecepatan puncak dan laju perjalanan', body:
         p('Pengemudi berpengalaman tahu bedanya. Kecepatan puncak adalah yang sanggup dicapai ketika jalan kosong. Laju perjalanan adalah jarak dibagi seluruh waktu, termasuk lampu merah, putar balik, dan mencari nomor rumah. Penumpang hanya merasakan yang kedua.',
-          'Pekerjaanmu punya dua angka yang sama. Ada kecepatanmu ketika benar-benar mengetik, dan ada laju pekerjaan sampai tuntas dalam satu minggu nyata. Prinsipnya: ' + b('perkirakan dengan laju mingguan, sebab orang lain menunggu dalam hari kalender') + '.',
+          'Pekerjaanmu juga punya dua angka seperti itu. Ada kecepatanmu ketika benar-benar mengetik, dan ada laju pekerjaan sampai tuntas dalam satu minggu nyata. Prinsipnya: ' + b('perkirakan dengan laju mingguan, sebab orang lain menunggu dalam hari kalender') + '.',
           'Kesalahan umum terjadi ketika kamu mengukur usaha dengan kecepatan puncak, lalu menyebut hasilnya sebagai tanggal.') },
       { id: 'jenis', title: 'Tiga ukuran waktu yang sering tertukar', body:
         table(['Ukuran', 'Artinya', 'Contoh pada satu tugas'],
@@ -124,7 +124,7 @@ export const points: Point[] = [
           b('Situasi yang berubah.') + ' Minggu pertama di tim baru, atau minggu setelah peluncuran, tidak cocok dijadikan contoh. Pilih minggu yang mirip dengan minggu yang akan kamu jalani.') +
         p('Laju biasa juga tidak memberi izin untuk pasrah. Kalau rata-ratanya hanya dua jam sehari, itu kabar penting tentang cara tim bekerja, dan layak dibicarakan terpisah dari estimasi satu fitur.') },
       { id: 'pakai', title: 'Cara memakainya dalam satu kalimat', body:
-        p('Sebelum menyebut hari, ucapkan urutan ini di kepala: berapa jam kerjanya, berapa jam utuh yang biasanya kupunya, dan siapa yang harus kutunggu. Jawabannya bisa kasar. Tiga angka kasar dari minggu yang nyata mengalahkan satu angka mantap dari hari yang diimpikan.',
+        p('Sebelum menyebut hari, ucapkan urutan ini di kepala: berapa jam kerjanya, berapa jam utuh yang biasanya kupunya, dan siapa yang harus kutunggu. Jawabannya bisa kasar. Tiga jawaban kasar dari minggu yang nyata mengalahkan satu angka mantap dari hari yang diimpikan.',
           'Contoh hasilnya: “Kerjanya sekitar sepuluh jam. Minggu ini aku punya sekitar tiga jam utuh sehari, jadi empat hari kerja. Peninjauannya menunggu tim keamanan, jadi aman kalau kita hitung sampai Selasa.” Pendengar bisa mengikuti alurnya, dan kalau ia ingin lebih cepat, ia tahu bagian mana yang bisa dibantu: kurangi rapatnya atau dahulukan peninjauannya.') },
     ],
   },

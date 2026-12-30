@@ -23,7 +23,7 @@ export const points: Point[] = [
           'Tulis angkanya bersama jamnya di tempat yang terbaca semua orang. Kalau hanya kamu yang tahu, percakapan di ruangan akan tetap berjalan seolah waktu tidak berbiaya, dan kamu akan terdengar cerewet setiap kali menyebut jam.') },
       { id: 'lapangan', title: 'Yang tidak tercatat di server', body:
         p('Angka dari server menunjukkan jumlah yang gagal. Ia tidak menunjukkan seberapa kuat orang menahannya. Untuk itu kamu harus bertanya kepada orang yang berada di sana.',
-          'Satu telepon ke apotek terdekat bisa mengubah gambaran. Mungkin apotekernya malam ini sendirian. Mungkin klinik tutup pukul tiga, sehingga setelah itu tidak ada lagi yang bisa membacakan resep lewat telepon. Tiba-tiba kamu punya tenggat yang tidak pernah ditulis di mana pun.') +
+          'Satu telepon ke apotek terdekat bisa mengubah gambaran. Mungkin apotekernya siang ini bertugas sendirian. Mungkin klinik tutup pukul tiga, sehingga setelah itu tidak ada lagi yang bisa membacakan resep lewat telepon. Tiba-tiba kamu punya tenggat yang tidak pernah ditulis di mana pun.') +
         iceberg('Gangguan dilihat dari catatan server', 'Bagian bawah hanya bisa diisi dengan bertanya.', '58 resep gagal tampil',
           'Apoteker yang bekerja sendirian', 'Klinik yang sebentar lagi tutup', 'Pasien yang sudah pulang', 'Resep yang dibacakan dan bisa salah dengar') +
         p('Baris terakhir penting. Jalan darurat sering membawa risiko baru. Membacakan nama obat lewat telepon memang menolong, tetapi membuka peluang salah tulis. Makin lama jalan itu dipakai, makin besar peluangnya.',

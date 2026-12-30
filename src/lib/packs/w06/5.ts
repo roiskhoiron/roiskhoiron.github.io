@@ -176,11 +176,11 @@ export const points: Point[] = [
         quote('Minggu ini pertanyaan soal aplikasi dijawab oleh [nama], pukul 08.00–16.00. Tulis langsung di sini, sebut dia. Sertakan nama cabang, nomor nota, dan tangkapan layar kalau ada. Kalau kasir tidak bisa mencetak sama sekali, telepon [nomor]. Giliran berikutnya: [nama].') +
         p('Orang akan tetap menghubungi langsung rekan yang mereka kenal. Jangan dimarahi. Yang dihubungi cukup membalas, “Minggu ini lewat [nama] ya, sudah kuteruskan.” Setelah beberapa kali, kebiasaannya bergeser.') },
       { id: 'jalan', title: 'Dua minggu percobaan', body:
-        story('Yang mungkin terjadi di tim bengkel', 'Contoh perjalanan. Minggu pertama biasanya terasa canggung.',
+        story('Yang mungkin terjadi di tim bengkel', 'Contoh perjalanan, dihitung dalam hari kerja. Minggu pertama biasanya terasa canggung.',
           { at: 'Hari 1', title: 'Pesan disematkan', text: 'Separuh pertanyaan masih masuk ke orang lama.', mood: 'down' },
           { at: 'Hari 3', title: 'Pertanyaan kembar', text: '“Stok nol padahal barangnya ada” muncul ketiga kalinya.', tag: 'ditandai' },
           { at: 'Hari 5', title: 'Jawaban pertama ditulis', text: 'Langkah menyamakan stok masuk halaman bersama.', mood: 'up' },
-          { at: 'Hari 8', title: 'Ganti giliran', text: 'Serah terima lima belas menit: apa yang masih terbuka.' },
+          { at: 'Hari 6', title: 'Ganti giliran', text: 'Serah terima lima belas menit: apa yang masih terbuka.' },
           { at: 'Hari 10', title: 'Ditinjau', text: 'Tiga orang lain membandingkan pagi mereka dengan sebelumnya.', tag: 'putuskan', mood: 'up' }) +
         p('Halaman bersama tidak perlu indah. Untuk setiap pertanyaan yang muncul lebih dari sekali, tulis tiga hal:') +
         table(['Pertanyaan', 'Jawaban singkat', 'Kalau belum beres'],

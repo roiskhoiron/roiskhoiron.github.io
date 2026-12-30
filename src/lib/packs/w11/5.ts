@@ -73,8 +73,8 @@ export const points: Point[] = [
         story('Setelah baris itu terbaca', 'Urutannya sengaja membuat kamu bicara paling akhir.',
           { at: 'Menit 0–1', title: 'Biarkan ia memutuskan', text: 'Ditekan, diabaikan, atau dihapus. Semua hasil sama berharganya.' },
           { at: 'Menit 1–4', title: 'Minta ia lanjut bekerja', text: 'Tunggu saran kedua dan ketiga. Yang pertama selalu tertolong rasa penasaran.' },
-          { at: 'Menit 4–6', title: 'Buat tebakannya meleset', text: 'Minta ia menulis pelanggan dengan nama kembar. Lihat apakah salahnya ketahuan.', tag: 'jangan dilewat' },
-          { at: 'Menit 6–8', title: 'Suruh ia membatalkan', text: 'Dari saran yang sudah diterima, bisakah ia kembali tanpa bantuan?' },
+          { at: 'Menit 4–6', title: 'Buat tebakannya meleset', text: 'Minta ia menulis utang untuk dua nama contoh yang kembar, supaya utang asli tidak tercampur. Lihat apakah salahnya ketahuan.', tag: 'jangan dilewat' },
+          { at: 'Menit 6–8', title: 'Suruh ia membatalkan', text: 'Dari saran yang sudah diterima, bisakah ia kembali tanpa bantuan? Pastikan semua catatan contoh terhapus.' },
           { at: 'Menit 8–10', title: 'Baru bertanya', text: '“Tadi waktu berhenti pertama kali, apa yang terlintas?”', mood: 'up' }) +
         p('Bagian ketiga dan keempat sering terlewat karena suasananya sedang gembira. Justru di sanalah kepercayaan diuji. Orang memaafkan tebakan yang salah kalau ia melihatnya sebelum tersimpan dan bisa membetulkannya sendiri.') +
         p('Catat juga apa yang terjadi di sekelilingnya. Kalau saran itu muncul saat tiga pembeli menunggu dan ia melewatinya begitu saja, coba lihat lagi ketika warung sepi. Orang yang sama bisa menerima tawaran yang sama pada jam dua siang.') },

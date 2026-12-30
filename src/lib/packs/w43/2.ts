@@ -169,10 +169,10 @@ export const points: Point[] = [
         p('Kesan itu lalu menyebar. Ia akan bercerita kepada kurir bahwa pengirimannya “lagi ruwet”, dan besok kamu menerima pertanyaan dari orang yang bahkan tidak hadir.') },
       { id: 'kurangi', title: 'Kurangi sampai ada yang berkata “oh, yang itu”', body:
         p('Begitu melihat kening berkerut, lakukan tiga hal ini secara berurutan:') +
-        ol(b('Berhenti.') + ' Selesaikan kalimatmu, lalu diam sebentar. Beri ruangan waktu untuk menyusul.',
+        ol(b('Berhenti.') + ' Selesaikan kalimatmu, lalu diam sebentar. Beri pendengarmu waktu untuk menyusul.',
           b('Sebut satu kejadian yang pernah mereka alami.') + ' “Ingat paket Jumat sore yang baru dijemput Senin?” Ini memberi pijakan dari ingatan mereka sendiri.',
           b('Tambahkan satu hal saja.') + ' “Itu terjadi karena pesanan setelah pukul tiga otomatis masuk jadwal besok, dan Sabtu tidak ada kurir.”') +
-        chat('Penjelasan yang dikurangi', 'Tiga kalimat, dan admin gudang mulai menyumbang bahan.',
+        chat('Penjelasan yang dikurangi', 'Dua kalimat darimu, dan admin gudang mulai menyumbang bahan.',
           { who: 'Kamu', text: 'Ingat paket Jumat sore yang baru dijemput Senin?', me: true },
           { who: 'Admin gudang', text: 'Oh, yang itu! Pembelinya telepon terus.' },
           { who: 'Kamu', text: 'Nah, lewat jam tiga, pesanan masuk jadwal hari kerja berikutnya.', me: true },

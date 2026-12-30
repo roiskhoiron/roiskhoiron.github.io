@@ -169,13 +169,13 @@ export const points: Point[] = [
       { id: 'benar', title: 'Kapan harapannya berdasar', body:
         p('Ada keadaan ketika menunggu memang masuk akal.') +
         ul(b('Pemakaiannya musiman.') + ' Kalau grafik tahun lalu juga jatuh di bulan yang sama lalu naik lagi, tunggulah musimnya.',
-          b('Ada kejadian yang sudah dijadwalkan.') + ' Kampus akan mewajibkan pelaporan barang lewat lapak itu mulai September, misalnya.',
+          b('Ada kejadian yang sudah dijadwalkan.') + ' Kampus akan memakai lapak itu untuk bazar barang bekas mulai September, misalnya.',
           b('Sebab perginya sudah diperbaiki.') + ' Unggah barang yang dulu butuh lima foto kini cukup satu, dan kamu ingin memberi waktu.') +
         p('Kesamaannya, ada sesuatu yang bisa ditunjuk. Kamu menunggu kejadian tertentu dan akan tahu kalau ia tidak datang.') +
-        p('Pastikan juga ada orang yang siap menyambut ketika kejadian itu datang. Kampus yang mewajibkan pelaporan lewat lapak tanpa ada yang membalas pertanyaan hanya akan menghasilkan ratusan orang kecewa pada pekan pertama.') },
+        p('Pastikan juga ada orang yang siap menyambut ketika kejadian itu datang. Bazar kampus lewat lapak tanpa ada yang membalas pertanyaan hanya akan menghasilkan ratusan orang kecewa pada pekan pertama.') },
       { id: 'simpan', title: 'Menyimpan kenangan dengan lebih murah', body:
         p('Kalau ternyata yang kamu rawat adalah kenangan, rawatlah sebagai kenangan. Ambil gambar layar halaman ramainya. Simpan kode sumbernya di repositori pribadi. Tulis satu halaman tentang bagaimana lapak itu lahir dan berapa barang yang pernah berpindah tangan, tanpa menyertakan nama penjual.',
-          'Simpanan seperti itu tidak punya celah keamanan dan tidak menagih setiap tanggal lima. Kalau suatu hari kebutuhannya muncul lagi, kode dan pelajarannya masih ada. Memulai lagi dengan sengaja biasanya lebih berhasil daripada menunggu yang lama terbangun sendiri.') },
+          'Sebelum menyimpan, tutupi nama dan nomor penjual di gambar, cabut kata sandi dan kunci yang tertinggal di kode, lalu hapus data penjual yang sudah tidak diperlukan. Simpanan seperti itu jauh lebih kecil risikonya daripada server yang menyala, dan tidak menagih setiap tanggal lima. Kalau suatu hari kebutuhannya muncul lagi, kode dan pelajarannya masih ada. Memulai lagi dengan sengaja biasanya lebih berhasil daripada menunggu yang lama terbangun sendiri.') },
     ],
   },
   {

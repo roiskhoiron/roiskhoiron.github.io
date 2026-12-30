@@ -197,16 +197,16 @@ export const points: Point[] = [
         ul('Pesanan batal seluruhnya, voucher kembali selama belum lewat masa berlakunya.',
           'Pesanan batal sebagian, voucher tetap dianggap terpakai.',
           'Voucher hangus begitu dipakai, dan orang diberi tahu sebelum membayar.') +
-        p('Kesalahan yang mahal terjadi ketika uang dikembalikan sebesar harga penuh ' + b('dan') + ' vouchernya ikut pulang. Coba pakai lagi voucher yang kembali itu, lalu batalkan sekali lagi. Kalau saldo naik di atas 150.000, kamu menemukan mesin pencetak uang.',
+        p('Kesalahan yang mahal terjadi ketika uang dikembalikan sebesar harga penuh ' + b('dan') + ' vouchernya ikut pulang. Dengan angka tadi, pembatalan pertama saja sudah membuat saldo 170.000. Pakai lagi voucher yang kembali itu, batalkan sekali lagi, dan saldonya menjadi 190.000. Kalau saldo naik 20.000 di setiap putaran, kamu menemukan mesin pencetak uang.',
           'Kalau aturannya belum ada, jangan memilihnya sendirian. Tanyakan kepada orang keuangan atau pemilik produk, lalu tulis jawabannya di tiket.') },
       { id: 'ganjil', title: 'Sekarang pakai angka yang tidak ramah', body:
         p('Angka bulat menyembunyikan pembulatan. Bagi potongan 10.000 ke tiga buku berharga sama. Setiap buku mendapat 3.333, dan jumlahnya 9.999. Satu rupiah tidak punya rumah.',
           'Biasanya sisa itu dititipkan ke barang terakhir, sehingga pembagiannya 3.333, 3.333, dan 3.334. Yang penting, pembagian dihitung sekali saat membeli lalu disimpan. Kalau dihitung ulang saat membatalkan, selisih satu rupiah bisa muncul dan membuat laporan tidak pernah cocok.',
-          'Tambahkan juga ongkos kirim dan biaya layanan kalau ada. Dua hal itu sering punya aturan pengembalian sendiri.') },
+          'Tambahkan juga ongkos kirim dan biaya layanan kalau ada. Dua hal itu sering punya aturan pengembalian sendiri. Kalau biaya layanan memang tidak dikembalikan, angka akhir yang benar adalah saldo awal dikurangi biaya itu. Tulis angkanya di kertas sebelum menguji.') },
       { id: 'daftar', title: 'Daftar untuk dibawa', body:
         checks('Menguji jalan pulang uang',
           'Saldo awal tertulis di kertas sebelum apa pun ditekan.',
-          'Batal penuh mengembalikan saldo ke angka pertama.',
+          'Batal penuh mengembalikan saldo ke angka pertama, dikurangi biaya yang menurut aturan memang tidak kembali.',
           'Batal sebagian mengembalikan yang dibayar, tidak sebesar harga label.',
           'Urutan pembatalan tidak mengubah hasil akhir.',
           'Nasib potongannya sesuai aturan yang tertulis.',

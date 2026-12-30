@@ -133,7 +133,7 @@ export const points: Point[] = [
           'Dan “satu pintu” pun bisa berlebihan. Membungkus setiap angka dalam fungsi membuat kode sulit dibaca. Simpan untuk anggapan yang menyangkut jumlah, uang, identitas, atau tempat.') },
       { id: 'tanya', title: 'Pertanyaan yang layak diulang', body:
         p('Setiap kali melewati sebuah jalan pintas, tanyakan: “Sejak terakhir kulihat, apakah penumpangnya bertambah?” Kalau tidak, biarkan. Kalau ya, kamu sedang melihat harganya naik secara langsung, dan hari ini masih lebih murah daripada bulan berikutnya.',
-          'Pertanyaan itu juga berlaku untuk rol di belakang lemari. Kalau kamu melihat lubangnya tinggal satu, itu saat yang tepat untuk memanggil tukang listrik.') +
+          'Pertanyaan itu juga berlaku untuk rol di belakang lemari. Kalau kulkas sudah menancap di sana, itu saat yang tepat untuk memanggil tukang listrik, tanpa menunggu lubangnya habis.') +
         p('Di tim yang sibuk, cukup lakukan ini untuk segelintir jalan pintas yang paling dekat dengan uang, identitas, dan data yang keluar dari sistem. Sisanya boleh menunggu sampai ada yang kebetulan lewat.') },
     ],
   },

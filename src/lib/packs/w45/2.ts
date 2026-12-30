@@ -162,7 +162,7 @@ export const points: Point[] = [
         receipt('Tagihan satu dugaan', 'Dibandingkan dengan biaya mengetik satu pertanyaan.', 'Hampir seharian',
           ['Mengulang kalimatnya di kepala', 'sepanjang pagi'],
           ['Menghindari orangnya', 'satu makan siang'],
-          ['Menceritakannya ke orang ketiga', 'setengah jam'],
+          ['Cerita ke orang ketiga', 'setengah jam'],
           ['Pekerjaan yang tertunda', 'satu fungsi'],
           ['Perbaikan yang salah sasaran', 'belum ketahuan']) +
         p('Baris terakhir paling mahal. Karena yakin rekanmu tidak suka tampilannya, kamu merombak tampilan. Ternyata yang membuatnya bertanya adalah kurir motor yang masih ditawarkan untuk paket 80 kilogram. Dua jam kerja habis untuk menjawab pertanyaan yang tidak pernah diajukan.',

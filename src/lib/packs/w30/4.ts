@@ -97,7 +97,7 @@ export const points: Point[] = [
     sections: [
       { id: 'prinsip', title: 'Usul adalah dugaan yang diberi suara', body:
         p('Saat kamu mengusulkan sesuatu di rapat, pengetahuanmu baru sebatas hari itu. Setelah usul diterima, kamu mendapat waktu untuk memeriksa. Kalau hasil pemeriksaan tidak pernah bisa mengubah usul, pemeriksaannya hanya upacara.',
-          'Maka prinsipnya: ' + b('usul yang bisa ditarik adalah usul yang benar-benar diperiksa') + '. Kebalikannya juga berlaku. Kalau dalam setahun timmu tidak pernah menarik satu usul pun, ada kemungkinan semua usulnya tepat, dan ada kemungkinan yang lebih besar bahwa tidak ada yang berani mengatakannya.') },
+          'Maka prinsipnya: ' + b('usul baru benar-benar diperiksa kalau hasil pemeriksaannya boleh membatalkannya') + '. Tandanya bisa dilihat di tim. Kalau dalam setahun timmu tidak pernah menarik satu usul pun, ada kemungkinan semua usulnya tepat, dan ada kemungkinan yang lebih besar bahwa tidak ada yang berani mengatakannya.') },
       { id: 'malu', title: 'Kenapa terasa memalukan', body:
         p('Kita cenderung melekat pada hal yang sudah diucapkan di depan orang. Semakin yakin nadanya, semakin mahal rasanya untuk berbalik. Ditambah lagi, orang lain sudah ikut bergerak. Ada yang mengangguk, ada yang mulai menyusun jadwal.',
           'Tenaga yang sudah keluar ikut menahan. Seminggu begadang membuat prototipe terasa sia-sia kalau usulnya dibatalkan. Padahal tenaga itu tidak akan kembali, dilanjutkan atau tidak. Yang masih bisa kamu pilih hanya ke mana tenaga berikutnya pergi. Prototipenya pun tidak sia-sia, karena dari sanalah kamu tahu apa yang kurang.') +
@@ -112,9 +112,9 @@ export const points: Point[] = [
           ['Usul menulis ulang saya tarik, karena ada 38 aturan yang belum termuat.', 'Keputusan dan temuannya, disebut bersamaan.'],
           ['Masalah jadwal bentrok tetap ada dan tetap harus diselesaikan.', 'Masalah awal diakui, supaya tidak ikut terkubur.'],
           ['Saya usul mulai dari pemeriksaan bentrok saja, dua pekan.', 'Langkah pengganti yang lebih kecil dan punya ukuran.']) +
-        p('Unsur kedua paling sering hilang. Tanpa itu, pengelola lapangan mengira keluhan bentrok hanya alasan untuk proyek baru yang menyenangkan, dan keluhan berikutnya akan ditanggapi dengan senyum.') },
+        p('Unsur kedua paling sering hilang. Tanpa itu, pengelola lapangan mengira keluhan mereka hanya dijadikan alasan untuk proyek baru yang menyenangkan, dan usulmu berikutnya akan ditanggapi dengan senyum.') },
       { id: 'lain', title: 'Contoh dari meja arsitek', body:
-        p('Seorang arsitek mengusulkan membongkar dinding tengah agar rumah lebih lapang. Pemilik menyukainya. Setelah melihat gambar struktur, ia menemukan dinding itu ikut menahan lantai atas. Ia kembali dan berkata usulnya tidak aman, ruangannya memang sempit, dan bukaan selebar pintu ganda masih bisa dibuat dengan balok penguat.',
+        p('Seorang arsitek mengusulkan membongkar dinding tengah agar rumah lebih lapang. Pemilik menyukainya. Setelah melihat gambar struktur, sang arsitek menemukan bahwa dinding itu ikut menahan lantai atas. Ia kembali dan berkata usulnya tidak aman, ruangannya memang sempit, dan bukaan selebar pintu ganda masih bisa dibuat dengan balok penguat.',
           'Pemilik rumah mungkin kecewa sebentar. Setelah itu ia akan lebih percaya pada saran arsitek tersebut mengenai atap, karena ia sudah melihat bagaimana orang ini memperlakukan kabar yang tidak enak. Kepercayaan semacam itu sulit didapat dari usul yang selalu mulus.') },
       { id: 'retak', title: 'Kapan jangan buru-buru menarik', body:
         ul(b('Yang berubah hanya keberanianmu.') + ' Satu orang mengernyit di rapat belum termasuk temuan. Tanyakan apa yang ia lihat.',

@@ -56,7 +56,7 @@ export const points: Point[] = [
           { who: 'Penjualan', text: 'Bisa, Bu. Senin rombongan sudah bisa pesan sendiri lewat aplikasi.' },
           { who: 'Penjualan', text: 'Betul, empat puluh orang. Silakan diumumkan ke peserta besok sore.' },
           { who: 'Penjualan', text: 'Terima kasih, Bu. Ditunggu ya.' }) +
-        p('Situasi ini tidak selalu berbentuk telepon. Kadang kamu melihatnya di poster yang lewat di grup, di bahan presentasi, atau di undangan pelatihan yang mencantumkan nama fiturmu. Rasanya sama: perut sedikit turun, lalu dorongan kuat untuk pura-pura tidak melihat.') },
+        p('Situasi ini tidak selalu berbentuk telepon. Kadang kamu melihatnya di poster yang lewat di grup, di bahan presentasi, atau di undangan pelatihan yang mencantumkan nama fiturmu. Rasanya sama: dada mendadak sesak, lalu muncul dorongan kuat untuk pura-pura tidak melihat.') },
       { id: 'terjadi', title: 'Yang sedang terjadi sebenarnya', body:
         p('Mudah sekali merasa kesal kepada rekan itu. Kenapa ia menjanjikan sesuatu tanpa memeriksa? Coba lihat dari mejanya. Ia bertanya di rapat, mendengar bahwa pekerjaannya berjalan, lalu melakukan tugasnya. Dari sisinya, ia sudah memeriksa.',
           'Ada celah antara informasi yang kamu punya dan informasi yang ia pakai. Telepon tadi hanya membuat celah itu terdengar. Tanpa sengaja kamu mendapat kesempatan yang langka: mengetahui janji sebelum ia menyebar ke empat puluh orang.',

@@ -95,7 +95,7 @@ export const points: Point[] = [
           'Dari situ lahir prinsip yang sederhana: ' + b('semakin jarang sebuah kejadian, semakin awal perekamnya harus menyala.') + ' Menyalakannya setelah kejadian pertama berarti kamu menunggu kejadian kedua dari nol.',
           'Ada satu akibat yang sering terlewat. Keputusan merekam harus dibuat saat kamu belum punya alasan yang jelas untuk melakukannya. Itulah kenapa ia lebih cocok dijadikan kebiasaan daripada dipikirkan ulang setiap kali.') },
       { id: 'hitungan', title: 'Kenapa perbandingannya selalu menguntungkan', body:
-        p('Biaya merekam bersifat kecil dan pasti: sedikit ruang simpan, satu ketukan tambahan, beberapa rekaman yang harus dihapus. Biaya tidak merekam bersifat besar dan kadang-kadang. Misalnya sebuah bug muncul rata-rata sekali dalam empat puluh percobaan dan satu percobaan memakan dua menit. Kehilangan satu kemunculan berarti membayar lagi kira-kira delapan puluh menit, itu pun kalau beruntung.') +
+        p('Biaya merekam bersifat kecil dan pasti: sedikit ruang simpan, satu ketukan tambahan, beberapa rekaman yang harus dihapus. Biaya tidak merekam jarang muncul, tetapi besar. Misalnya sebuah bug muncul rata-rata sekali dalam empat puluh percobaan dan satu percobaan memakan dua menit. Kehilangan satu kemunculan berarti membayar lagi rata-rata delapan puluh menit, dan bisa jauh lebih lama kalau sedang sial.') +
         dots('Harga dari dua pilihan', 'Titik hanya membandingkan berat ringan, tanpa pengukuran.',
           ['Merekam semua percobaan', 1, 'Sedikit ruang simpan dan satu ketukan.'],
           ['Menghapus rekaman biasa', 1, 'Beberapa detik di akhir sesi.'],
@@ -103,9 +103,9 @@ export const points: Point[] = [
           ['Menunggu kemunculan ulang', 5, 'Tidak ada yang tahu berapa lama.']) +
         p('Karena biayanya timpang, kamu tidak perlu yakin bahwa bugnya akan muncul hari ini. Kemungkinan kecil pun sudah membuat perekaman layak dilakukan.') },
       { id: 'jenis', title: 'Rekaman tidak selalu berupa video', body:
-        p('Ambil contoh aplikasi kasir di warung. Sesekali total belanja bertambah satu barang yang tidak pernah dipesan. Ada beberapa lapisan yang bisa direkam, dan masing-masing menjawab pertanyaan berbeda.') +
+        p('Ambil contoh aplikasi kasir di warung. Sesekali satu barang terhitung dua kali, padahal pembeli hanya mengambil satu. Ada beberapa lapisan yang bisa direkam, dan masing-masing menjawab pertanyaan berbeda.') +
         table(['Lapisan', 'Menjawab', 'Contoh di kasir'],
-          ['Video layar', 'Apa yang disentuh?', 'Tombol tambah tertekan dua kali'],
+          ['Video layar', 'Apa yang disentuh?', 'Tombol tambah hanya ditekan sekali'],
           ['Permintaan jaringan', 'Apa yang dikirim?', 'Satu ketukan, dua permintaan'],
           ['Log aplikasi', 'Apa yang diputuskan kode?', 'Barang yang sama dihitung sebagai baris baru'],
           ['Isi data', 'Apa yang akhirnya tersimpan?', 'Dua baris dengan jam identik']) +
@@ -119,7 +119,7 @@ export const points: Point[] = [
           b('Rekaman berisi data orang.') + ' Nama, nomor telepon, dan saldo ikut terekam. Pakai data latihan, dan jangan pernah menulis kata sandi atau kode OTP ke dalam log.',
           b('Terlalu banyak sama dengan tidak ada.') + ' Log yang mencatat segala hal tanpa jam dan tanda pengenal hanya memindahkan pekerjaan mencari ke tempat lain.',
           b('Ruang simpan terbatas.') + ' Atur supaya rekaman lama terhapus sendiri, seperti kamera dasbor yang menimpa hari-hari biasa.') +
-        p('Kalau kamu curiga perekamnya memengaruhi bug, kurangi satu lapisan. Matikan video dan sisakan log singkat, lalu bandingkan. Kalau bugnya hanya hidup tanpa perekam, kumpulkan catatan di memori dan tulis semuanya sekaligus di akhir, supaya jedanya tidak ikut mengganggu.') },
+        p('Kalau kamu curiga perekamnya memengaruhi bug, kurangi satu lapisan. Matikan video dan sisakan log singkat, lalu bandingkan. Kalau bugnya hanya hidup tanpa perekam, kumpulkan catatan di memori dan tulis semuanya sekaligus di akhir, supaya jedanya tidak ikut mengganggu. Ingat risikonya: kalau aplikasinya mati mendadak, catatan di memori ikut hilang.') },
       { id: 'pakai', title: 'Memulainya tanpa menambah beban', body:
         p('Jadikan perekaman bagian dari membuka sesi, seperti menyalakan lampu sebelum mulai bekerja. Nyalakan perekam, sebutkan data yang dipakai, baru sentuh aplikasinya. Di akhir sesi, hapus rekaman yang tidak menunjukkan apa pun.',
           'Untuk fitur yang sudah dipakai orang, pikirkan pertanyaan yang akan kamu ajukan kalau besok ada laporan aneh. “Siapa menekan apa, kapan, dan sistem memutuskan apa?” Kalau hari ini tidak ada catatan yang bisa menjawabnya, di sanalah perekam berikutnya perlu dipasang. Pertanyaan ini paling enak dijawab saat fiturnya masih ditulis, ketika kamu masih hafal keputusan apa saja yang diambil kode di setiap cabang.') },

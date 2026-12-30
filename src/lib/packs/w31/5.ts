@@ -17,7 +17,7 @@ export const points: Point[] = [
       { id: 'bentuk', title: 'Tiga keterangan yang membuatnya bisa ditagih', body:
         p('Kalian membongkar catatan lama. Yang sudah tidak berlaku dihapus. Yang tersisa ditulis ulang dalam satu bentuk:') +
         anatomy('Satu catatan yang bisa ditagih', 'Contoh. Setiap potongan menjawab satu pertanyaan yang dulu harus diselidiki.',
-          ['TODO(sari, 2027-09-30):', 'Siapa yang ditanya, dan kapan ia wajib dilihat lagi.'],
+          ['TODO(rekan-a, 2027-09-30):', 'Siapa yang ditanya, dan kapan ia wajib dilihat lagi.'],
           ['ongkir masih dihitung garis lurus,', 'Apa yang dilewati, cukup jelas bagi orang yang baru datang.'],
           ['ganti sebelum dapur ketiga', 'Kejadian yang membuatnya salah.']) +
         p('Nama memberi alamat. Tanggal memberi giliran. Akibat memberi alasan untuk peduli. Kalau salah satunya hilang, dua yang lain ikut melemah: nama tanpa tanggal hanya bisa ditanya kalau ada yang ingat, dan tanggal tanpa akibat mudah sekali digeser.') },
@@ -178,8 +178,8 @@ export const points: Point[] = [
         pre('TODO(nama, 2027-09-30): apa yang kurang, rusak kalau apa') +
         p('Tanggal ditulis tahun-bulan-hari supaya bisa dibandingkan sebagai teks. Nama memakai sebutan yang sama dengan yang dipakai di repositori, agar mudah dicari. Lihat bedanya pada aplikasi donor darah:') +
         vs('Mengubah tiga catatan', 'Sebelum', 'Sesudah',
-          ['TODO: jarak donor', 'TODO(lia, 2027-08-31): jeda donor masih 60 hari untuk semua, salah kalau aturan PMI per jenis donor dipakai'],
-          ['TODO: lebih cepat', 'TODO(adi, 2027-09-15): daftar dimuat sekaligus, lambat kalau lebih dari 5.000 pendonor'],
+          ['TODO: jarak donor', 'TODO(rekan-a, 2027-08-31): jeda donor masih 60 hari untuk semua, salah kalau aturan PMI per jenis donor dipakai'],
+          ['TODO: lebih cepat', 'TODO(rekan-b, 2027-09-15): daftar dimuat sekaligus, lambat kalau lebih dari 5.000 pendonor'],
           ['FIXME!!', 'Dihapus. Tidak ada yang tahu maksudnya']) +
         p('Bagian “rusak kalau apa” yang paling sulit ditulis. Kalau penulisnya tidak bisa mengisinya, ajak rekan berpikir sebentar. Sering kali di situlah kalian menemukan bahwa pekerjaannya sebaiknya tidak ditunda.') },
       { id: 'batas', title: 'Langkah 2: tentukan batas terjauh', body:
@@ -201,7 +201,7 @@ git grep -n 'TODO' -- '*.js' | grep -vE "$pola" |
   sed 's/^/TANPA TANGGAL: /'
 exit 0`) +
         p('Bagian pertama mengambil semua catatan yang bentuknya benar, lalu membandingkan tanggalnya dengan hari ini dan dengan batas terjauh. Bagian kedua mencari yang tidak mengikuti bentuk. Keluarannya seperti ini:') +
-        pre('LEWAT: src/jadwal.js:41:TODO(lia, 2027-08-31)\nTERLALU JAUH: src/peta.js:9:TODO(adi, 2099-12-31)\nTANPA TANGGAL: src/kartu.js:77:// TODO: rapikan') +
+        pre('LEWAT: src/jadwal.js:41:TODO(rekan-a, 2027-08-31)\nTERLALU JAUH: src/peta.js:9:TODO(rekan-b, 2099-12-31)\nTANPA TANGGAL: src/kartu.js:77:// TODO: rapikan') +
         p('Perintah ' + c("date -d '+3 months'") + ' berlaku di Linux, yang biasanya dipakai mesin build. Di macOS tulis ' + c('date -v+3m +%F') + '.') },
       { id: 'pasang', title: 'Langkah 4: pasang sebagai peringatan dulu', body:
         p('Jalankan skrip di build, dan biarkan ' + c('exit 0') + ' di baris terakhir supaya build tetap lulus. Selama dua atau tiga pekan, tim hanya membaca keluarannya. Kalian akan menemukan pengecualian yang tidak terpikir, misalnya teks “TODO” di halaman bantuan.') +

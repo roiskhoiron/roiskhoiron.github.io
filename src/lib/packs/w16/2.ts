@@ -72,7 +72,7 @@ export const points: Point[] = [
           { at: 'Menit 0–2', title: 'Tulis ganjalannya', text: '“Foto terkirim, halaman pinjam tidak.” Satu kalimat, tempel di tiket.' },
           { at: 'Menit 2–4', title: 'Buka pemantau', text: 'Muat halaman pinjam dengan simpanan peramban dimatikan. Lihat total ukuran.' },
           { at: 'Menit 4–6', title: 'Bandingkan', text: 'Cek ukuran foto dan pesan suara yang kamu terima. Berapa kali lipat bedanya?', tag: 'pembanding' },
-          { at: 'Menit 6–9', title: 'Cari yang terberat', text: 'Ternyata seluruh sampul buku ikut diunduh sebelum formulir muncul.' },
+          { at: 'Menit 6–9', title: 'Cari yang terberat', text: 'Ternyata aplikasi menunggu seluruh sampul buku selesai diunduh sebelum menampilkan formulir.' },
           { at: 'Menit 10', title: 'Kabari tim', text: 'Kirim angkanya beserta tangkapan layar.', mood: 'up' }) +
         p('Kalau pada menit keempat totalnya ternyata kecil, itu juga berguna. Kamu bisa beralih memeriksa jumlah permintaan, batas waktu, atau galat di server, tanpa harus menebak dari nol.') +
         p('Jaga agar sepuluh menit ini tidak melebar menjadi perbaikan. Dorongan untuk langsung mengecilkan sampul buku akan kuat, karena kamu sudah melihat pelakunya. Tetapi kamu belum tahu kenapa sampul itu dimuat di sana. Barangkali petugas memakainya untuk mencocokkan buku di tangan anak. Kumpulkan angkanya dulu, tanyakan kegunaannya, baru sentuh kodenya.') },
@@ -83,7 +83,7 @@ export const points: Point[] = [
         p('Pilih tempat bicara yang sesuai. Kalau temuannya menyangkut kode seseorang, kabari orang itu lebih dulu sebelum menulis di grup. Ia mungkin punya alasan yang belum kamu ketahui, dan ia lebih mudah membantu ketika tidak sedang ditonton banyak orang.') },
       { id: 'kapan-berhenti', title: 'Kapan membiarkan labelnya', body:
         p('Ganjalan tidak selalu berujung temuan. Kalau keluhan hanya datang sekali saat satu kota mengalami gangguan operator, halamanmu ringan, dan setelah itu tidak terulang, biarkan tiketnya beristirahat.',
-          'Balas saja petugasnya dengan kabar yang jujur dan cara sementara yang bisa dipakai, misalnya membuka halaman pinjam sebelum mobil berangkat. Sepuluh menitmu tetap tidak sia-sia, karena label “jaringan” sekarang punya alasan yang tertulis di bawahnya.') },
+          'Balas saja petugasnya dengan kabar yang jujur dan cara sementara yang bisa dipakai, misalnya mencatat peminjaman di kertas dulu, lalu memasukkannya saat sinyal membaik. Sepuluh menitmu tetap tidak sia-sia, karena label “jaringan” sekarang punya alasan yang tertulis di bawahnya.') },
     ],
   },
   {
