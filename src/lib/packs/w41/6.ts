@@ -33,6 +33,9 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Oke. Harganya kukunci di posisi yang sama untuk semua kartu ya, biar gampang dibandingkan.', me: true },
           { who: 'Desainer', text: 'Nah, itu yang paling penting.' }) +
         p('Pakai nama karangan yang meniru bentuk aslinya, terutama kalau datanya menyangkut orang. Yang dibutuhkan desainer hanyalah panjang dan bentuknya.') },
+      { id: 'empat', title: 'Empat keadaan yang menunggu di belakang', body:
+        p('Pada kartu kos, pertanyaan tentang kekosongan segera bercabang. Kamar tanpa foto bisa menampilkan gambar pengganti, dan bisa juga menampilkan ajakan “minta foto ke pemilik”. Pilihan kedua mengubah kekosongan menjadi sesuatu yang berguna bagi pencari kos. Kamu mungkin tidak akan memikirkannya, karena bagimu foto yang tidak ada hanyalah kolom yang kosong.',
+          'Pertanyaan tentang menunggu dan gagal terasa lebih teknis, padahal keduanya soal perasaan orang. Pencari kos yang membuka aplikasi di angkot dengan sinyal timbul tenggelam perlu tahu apakah ia harus menunggu, mencoba lagi, atau pindah ke hasil yang sudah tersimpan. Kamu tahu apa saja yang mungkin secara teknis. Desainer tahu mana yang paling menenangkan.') },
       { id: 'kapan', title: 'Layar yang tidak membutuhkannya', body:
         p('Layar sambutan dengan teks tetap hampir tidak punya kejutan. Halaman syarat dan ketentuan juga begitu. Untuk layar seperti ini, satu pemeriksaan pada ukuran huruf besar sudah memadai.',
           'Coretan yang dibuat untuk memilih arah juga sebaiknya dibiarkan dulu. Mungkin besok coretan itu dibuang, dan pertanyaan tentang data kosong hanya membebani orang yang sedang mencari bentuk. Pakai kelima pertanyaan ketika arahnya sudah dipilih dan isinya datang dari pengguna.') },
@@ -73,7 +76,11 @@ export const points: Point[] = [
           { who: 'Kamu', text: '[potret tabel dengan nama cabang terpanjang] Nama cabang kita ada yang sepanjang ini. Kolomnya sebaiknya turun baris, atau namanya disingkat?', me: true },
           { who: 'Desainer', text: 'Ya ampun, panjang sekali. Disingkat saja, tapi alamat lengkapnya muncul saat diketuk. Aku tidak punya daftar cabangnya, boleh kirim?' },
           { who: 'Kamu', text: 'Boleh, ini daftarnya. Santai, aku mulai tabelnya Kamis.', me: true }) +
-        p('Perhatikan permintaan di balasannya. Desainer meminta daftar cabang, sesuatu yang tidak akan ia minta kalau sedang sibuk membela tabelnya. Satu gambar membuat ia melihat celah yang sama, dan daftar itu akan memperbaiki rancangan berikutnya juga.') },
+        p('Perhatikan permintaan di balasannya. Desainer meminta daftar cabang, sesuatu yang tidak akan ia minta kalau sedang sibuk membela tabelnya. Satu gambar membuat ia melihat celah yang sama, dan daftar itu akan memperbaiki rancangan berikutnya juga.',
+          'Kalimat terakhirmu juga bekerja diam-diam. Dengan menyebut hari Kamis, kamu memberi ruang untuk berpikir tanpa membuat ia menebak seberapa mendesak urusannya. Pertanyaan tanpa batas waktu pada pukul empat sore mudah dibaca sebagai permintaan lembur.') },
+      { id: 'ternyata', title: 'Kalau ternyata dugaanmu keliru', body:
+        p('Ada kemungkinan nama terpanjang itu muat setelah ditempel. Berarti sepuluh menitmu menghasilkan ketenangan, dan desainernya terhindar dari teguran yang salah alamat. Kamu tidak perlu mengirim apa pun, atau cukup menulis, “Sudah kucoba dengan nama cabang terpanjang, aman.” Kabar baik seperti itu jarang diterima desainer, dan membuat pertanyaanmu berikutnya lebih mudah diterima.',
+          'Ada juga kemungkinan yang rusak ternyata hal lain. Kolom cabangnya baik-baik saja, tetapi nama pengajar di sebelahnya terdesak. Seandainya kalimat pertamamu telanjur terkirim, kalian akan sibuk membahas kolom yang keliru. Bukti yang ditempel sebelum bicara menjaga pembicaraan tetap di tempat yang benar.') },
       { id: 'tanda', title: 'Tanda bahwa kalimatmu perlu dihapus dulu', body:
         ul('Panjangnya kurang dari satu baris dan isinya sebuah vonis.',
           'Kamu memakai kata “jelas”, “pasti”, atau “masa”.',
@@ -110,6 +117,9 @@ export const points: Point[] = [
           ['“Memangnya ini bisa dibaca?”', '“Kalau hurufnya diperbesar 200 persen, susunannya jadi bagaimana?”'],
           ['“Sudah coba pakai data asli belum?”', '“Aku punya contoh yang panjang, boleh kutempel?”']) +
         p('Ujiannya sederhana: apakah ada jawaban yang bisa mengubah pikiranmu? Kalau tidak ada, kamu sedang menyampaikan pendapat. Itu boleh saja. Ucapkan terus terang sebagai pendapat, misalnya “aku khawatir hurufnya terlalu kecil untuk pasien lansia”, lengkap dengan alasannya. Pendapat yang jujur lebih mudah diterima daripada pertanyaan yang menjebak.') },
+      { id: 'balasan', title: 'Setelah jawabannya datang', body:
+        p('Menyerahkan keputusan berarti siap menerima jawaban yang tidak kamu sukai. Misalkan desainernya memilih gelar dokter tetap utuh dan kolom jam yang menyempit, padahal menurutmu sebaliknya. Tanyakan alasannya satu kali. Mungkin pasien memang memilih dokter berdasarkan spesialisasi yang tertulis di gelar itu.',
+          'Kalau setelah mendengar alasannya kamu tetap melihat risiko, sampaikan akibat yang kamu ketahui: “Dengan lebar segitu, jam praktik ganda tidak muat. Ada tiga dokter yang seperti itu.” Kamu menambahkan keadaan baru, dan ia bisa memutuskan ulang. Yang merusak kepercayaan adalah mengangguk di obrolan, lalu diam-diam membangun versimu sendiri.') },
       { id: 'dapur', title: 'Hal yang sama di tempat lain', body:
         p('Pemilik rumah berkata kepada tukang, “Dapurnya jelek.” Tukangnya hanya bisa tersinggung atau membongkar semuanya. Pemilik rumah lain berkata, “Kalau dua orang memasak bersamaan, mereka lewat mana?” Tukangnya langsung mengeluarkan meteran, menggeser letak kompor di gambar, dan menyebut dua pilihan beserta biayanya.',
           'Pemilik kedua tidak lebih sopan karena basa-basi. Ia membawa keadaan yang hanya ia ketahui, yaitu kebiasaan memasak berdua, dan membiarkan ahlinya bekerja. Kamu memegang peran yang sama ketika membawa nama terpanjang ke meja desainer.') },
@@ -119,7 +129,7 @@ export const points: Point[] = [
           'Ubah menjadi kalimat “kalau…”: kalau namanya memakai tiga gelar.',
           'Akhiri dengan hal yang harus dipilih: bagian mana yang mengalah?',
           'Tempelkan contohnya, lalu kirim.') +
-        p('Setelah beberapa kali, langkah pertama sampai keempat terjadi dalam satu tarikan napas. Kamu akan mulai melihat rancangan sebagai kumpulan keadaan, dan kalimat “kalau” muncul dengan sendirinya.') },
+        p('Setelah beberapa kali, langkah pertama sampai keempat terjadi dalam satu tarikan napas. Kamu akan mulai melihat rancangan sebagai kumpulan keadaan, dan kalimat “kalau” muncul dengan sendirinya. Rancangan yang dulu terasa salah pun mulai terbaca sebagai rancangan yang belum lengkap.') },
       { id: 'batas', title: 'Kapan sebaiknya menyatakan saja', body:
         p('Ada fakta yang tidak perlu dibungkus tanya. Kalau sebuah animasi tidak didukung perangkat yang kalian layani, katakan demikian. Kalau teksnya kurang kontras menurut pedoman yang kalian ikuti, sebutkan angkanya. Mengubah fakta menjadi pertanyaan membuat orang menebak-nebak apakah hal itu masih bisa ditawar.',
           'Bertanya juga bisa menjadi cara menghindari tanggung jawab. Kalau pilihannya kecil dan mudah diubah, ambil sendiri dan kabarkan.',
@@ -159,6 +169,9 @@ export const points: Point[] = [
         quad('Ke mana perginya setiap pertanyaan', 'Dua sumbu: apakah jawabannya mengubah rancangan, dan apakah kamu bisa mencari tahu sendiri.', ['Bisa kuperiksa sendiri', 'Hanya desainer yang tahu'], ['Mengubah rancangan', 'Tidak mengubahnya'],
           [['Periksa, lalu bawa hasilnya', 'Contoh: sisa tiket per jam ada atau tidak'], ['Tanyakan sekarang', 'Maksimal dua atau tiga'], ['Jawab sendiri', 'Contoh: warna saat ditekan'], ['Simpan untuk nanti', 'Tanyakan saat rancangan rinci']], 1) +
         p('Kotak kiri atas sering diremehkan. “Apakah kita punya data sisa tiket per jam?” sebenarnya pertanyaan untukmu. Memeriksanya lebih dulu mengubah satu beban menjadi satu kabar yang berguna.') },
+      { id: 'contoh', title: 'Contoh: dari lima belas menjadi dua', body:
+        p('Kembali ke halaman tiket museum. Setelah dipilah, tiga pertanyaan ternyata bisa kamu periksa sendiri di sistem. Empat menyangkut warna dan jarak yang sudah diatur di panduan tampilan. Enam baru bermakna setelah arahnya dipilih. Sisanya dua: orang datang membawa tanggal atau membawa nama pameran, dan bolehkah satu pesanan berisi dua pameran?',
+          'Kedua pertanyaan itu membantu desainer memilih arah hari itu juga. Kalau kebanyakan orang datang dengan tanggal yang sudah pasti, arah pertama menang, dan pertanyaan soal pameran yang panjang bisa berubah bentuk sama sekali.') },
       { id: 'susul', title: 'Yang disimpan jangan sampai hilang', body:
         p('Kekhawatiran yang tersisa: bagaimana kalau pertanyaan yang ditunda terlupakan? Tempelkan catatannya pada layar yang bersangkutan, dan sebutkan keberadaannya kepada desainer.') +
         quote('“Untuk sekarang aku cuma punya dua pertanyaan. Ada enam lagi yang lebih kecil, kusimpan sampai arahnya terpilih. Kabari kalau sudah, ya.”') +
@@ -203,6 +216,9 @@ export const points: Point[] = [
           ['Menunggu', 'Kerangka kartu', 'Tinggi layar tidak melompat'],
           ['Gagal', 'Tombol coba lagi dan nomor petugas', 'Ada jalan lain untuk mendaftar']) +
         p('Baris ketiga memperlihatkan sesuatu yang penting. Desainer mengusulkan “Semua golongan”, tetapi arti data kosong itu tidak bisa diputuskan oleh kalian berdua. Mungkin artinya memang semua, mungkin petugas lupa mengisi. Pertanyaan yang baik kadang berakhir dengan nama orang ketiga.') },
+      { id: 'macet', title: 'Kalau jawabannya “terserah kamu”', body:
+        p('Jawaban ini cukup sering muncul, terutama untuk keadaan gagal. Artinya bisa dua: desainer percaya kepadamu, atau ia belum sempat memikirkannya. Ajukan usulan yang jelas dan mintalah satu kata. “Kalau gagal, aku tampilkan tombol coba lagi dan nomor petugas. Setuju?” Dengan begitu keputusannya tetap milik berdua.',
+          'Kalau dua jawaban saling bertabrakan, kembalikan ke jawaban nomor lima. Pada layar donor, tempat harus utuh dan tombol Daftar diminta selalu terlihat tanpa menggulir. Dengan nama tiga baris di HP kecil, keduanya bisa berebut ruang. Tanyakan mana yang menang, lalu tulis pemenangnya.') },
       { id: 'pesan', title: 'Kalau tidak bisa bertemu', body:
         p('Untuk tim yang bekerja berjauhan, satu pesan bisa memuat semuanya. Susun seperti ini:') +
         anatomy('Satu pesan untuk satu layar', 'Tempel keempat potret di bawah pesannya.',
@@ -231,7 +247,7 @@ export const points: Point[] = [
     sections: [
       { id: 'tebak', title: 'Tebakanmu, ditulis dulu', body:
         p('Ambil kertas dan tulis tiga pertanyaan terakhir yang kamu ajukan kepada desainermu. Salin persis dari riwayat obrolan kalau perlu. Ingatan cenderung memperhalus kalimat kita sendiri.',
-          'Beri tanda pada setiap kalimat: apakah jawabannya mengubah sesuatu di rancangan, mengubah sesuatu di kodemu, atau tidak mengubah apa-apa. Kalau ketiganya jatuh ke golongan terakhir, kamu mungkin lebih banyak meminta konfirmasi daripada bertanya. Itu informasi, dan kamu tidak perlu malu karenanya.') },
+          'Beri tanda pada setiap kalimat: apakah jawabannya mengubah sesuatu di rancangan, mengubah sesuatu di kodemu, atau tidak mengubah apa-apa. Kalau ketiganya jatuh ke golongan terakhir, kamu mungkin lebih banyak meminta konfirmasi daripada bertanya. Itu informasi, dan kamu tidak perlu malu karenanya. Konfirmasi juga dibutuhkan, asalkan ada ruang untuk jenis yang lain.') },
       { id: 'jenis', title: 'Jenis pertanyaan dan rasanya di seberang', body:
         dots('Seberapa banyak ruang yang diberikan', 'Gambaran untuk bercermin. Desainermu bisa punya urutan yang berbeda, dan justru itu yang perlu kamu dengar.',
           ['“Ini berapa piksel?”', 1, 'Perlu, tetapi sering sudah tertulis di berkasnya'],
@@ -258,6 +274,8 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Kalau yang paling mengganggu?', me: true },
           { who: 'Desainer', text: 'Pertanyaan warna yang datang satu-satu. Kalau dikumpulkan sekalian, aku lebih enak.' }) +
         p('Jawaban kedua sama berharganya. Isinya murah untuk diubah, dan kamu mungkin tidak akan pernah mengetahuinya kalau tidak bertanya. Terima tanpa membela diri, lalu perlihatkan perubahannya pada layar berikutnya.') },
+      { id: 'diam', title: 'Pertanyaan yang tidak jadi diucapkan', body:
+        p('Ada satu golongan lagi yang tidak tercatat di riwayat obrolan, yaitu pertanyaan yang sempat terpikir lalu kamu simpan. Apa yang menahannya? Takut terdengar bodoh, takut terlambat, atau takut menambah pekerjaan? Pilih satu yang masih relevan dan kirim dengan pengantar jujur, misalnya “mungkin ini sudah kamu pikirkan”.') },
       { id: 'langkah', title: 'Satu langkah sesuai jawabanmu', body:
         ul(`${b('Kamu hampir tidak pernah bertanya.')} Mulai dengan satu untuk rancangan berikutnya: apa yang tidak boleh terpotong?`,
           `${b('Kamu bertanya, tetapi terlambat.')} Pindahkan pertanyaannya ke hari rancangan diterima, sebelum baris kode pertama.`,

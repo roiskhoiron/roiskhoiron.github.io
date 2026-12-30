@@ -101,7 +101,7 @@ export const points: Point[] = [
     sections: [
       { id: 'minggu', title: 'Kenapa minggu terakhir begitu buruk', body:
         p('Bayangkan kamu memegang aplikasi jadwal sif sebuah pabrik roti, dan hari Jumat adalah hari terakhirmu. Senin ada pertemuan perpisahan. Selasa kamu mengurus barang kantor. Rabu tim baru sudah mengirim undangan rapat. Di antara semua itu kamu membuka dokumen kosong berjudul “Serah Terima”.',
-          'Kepalamu sudah setengah pindah. Yang teringat hanya kejadian paling baru dan bagian yang paling sering kamu sentuh. Aturan aneh yang dibuat setahun lalu, yang kini berjalan tenang, tidak akan muncul. Justru yang tenang itulah yang akan mengejutkan penggantimu.',
+          'Kepalamu sudah setengah pindah. Yang mudah teringat hanya kejadian paling baru dan bagian yang paling sering kamu sentuh. Aturan aneh yang dibuat setahun lalu, yang kini berjalan tenang, tidak akan muncul. Justru yang tenang itulah yang akan mengejutkan penggantimu.',
           'Masalahnya ada pada waktu, bukan pada niat. Kamu diminta mengingat seluruh perjalanan pada saat ingatanmu paling sibuk, untuk pembaca yang belum kamu kenal, dalam satu dokumen yang tidak akan sempat dicoba siapa pun.') },
       { id: 'prinsip', title: 'Pindahkan saat pengetahuannya masih hangat', body:
         p('Prinsipnya sederhana: pengetahuan paling mudah dicatat pada saat ia dipakai. Hari ketika kamu membuat pengecualian untuk sif malam bulan Ramadan, kamu tahu alasannya, siapa yang meminta, dan kapan berakhir. Mencatatnya butuh satu menit. Enam bulan kemudian, menyusunnya kembali butuh menelusuri percakapan, dan hasilnya tetap berupa dugaan.') +
@@ -113,7 +113,7 @@ export const points: Point[] = [
         p('Baris ketiga yang paling menentukan. Kesalahan dalam catatan hanya ketahuan ketika orang lain memakainya. Kalau pemakaian pertama terjadi setelah kamu pindah, tidak ada lagi yang bisa membetulkan.') },
       { id: 'cuti', title: 'Cuti sebagai gladi resik', body:
         p('Ada ujian kecil yang tersedia beberapa kali setahun: hari liburmu. Sebelum cuti tiga hari, minta satu rekan memegang sistem itu tanpa pengarahan lisan. Beri ia catatanmu dan akses yang memang seharusnya ia miliki. Setelah kembali, tanyakan satu hal: “Kamu tersangkut di mana?”') +
-        story('Tiga hari tanpa kamu', 'Contoh untuk aplikasi jadwal sif. Setiap sandungan menjadi bahan catatan.',
+        story('Tiga hari tanpa kamu', 'Contoh untuk aplikasi jadwal sif tadi. Setiap sandungan menjadi bahan catatan.',
           { at: 'Hari 1', title: 'Tenang', text: 'Jadwal tercetak seperti biasa.', mood: 'up' },
           { at: 'Hari 2', title: 'Sif tertukar', text: 'Ia tidak tahu perubahan setelah pukul tiga harus dicetak ulang dengan tangan.', tag: 'lubang ketemu', mood: 'down' },
           { at: 'Hari 3', title: 'Akses kurang', text: 'Printer pabrik hanya mengenali akunmu.', tag: 'lubang ketemu', mood: 'down' },
@@ -127,7 +127,7 @@ export const points: Point[] = [
           'Semakin jarang sebuah perpindahan terjadi, semakin buruk orang melakukannya. Itulah alasan untuk membuatnya sering dan kecil. Bergiliran menjawab laporan pengguna, bertukar tugas seminggu, atau meminta orang lain merilis perubahanmu adalah serah terima mini yang tidak pernah disebut serah terima.') },
       { id: 'batas', title: 'Batas dan langkah pertamamu', body:
         p('Mencatat sepanjang jalan tidak menghapus kebutuhan akan pertemuan di akhir. Selalu ada pertanyaan yang hanya lahir ketika penerimanya duduk di depanmu. Catatan membuat pertemuan itu membahas hal yang sulit saja. Sebaliknya, sistem yang umurnya tinggal beberapa minggu tidak perlu gladi resik.',
-          'Untuk memulai, lihat kalendermu. Kapan kamu berikutnya tidak masuk? Pilih satu sistem dan satu rekan untuk hari itu, lalu sebelum pulang tulis tiga hal yang kira-kira akan ia tanyakan. Setelah kembali, bandingkan dengan yang sungguh ia tanyakan. Selisihnya adalah bahan catatanmu yang pertama.') },
+          'Untuk memulai, lihat kalendermu. Kapan kamu berikutnya tidak masuk? Pilih satu sistem dan satu rekan untuk hari itu, lalu sebelum pulang tulis tiga hal yang kira-kira akan ia tanyakan. Setelah kembali, bandingkan dengan yang sungguh ia tanyakan. Selisih di antara keduanya adalah bahan catatanmu yang pertama.') },
     ],
   },
   {
@@ -165,7 +165,7 @@ export const points: Point[] = [
           'Kelengkapan juga masuk akal untuk hal yang jumlahnya terbatas dan berbahaya kalau terlewat satu. Daftar akun dan kunci sebaiknya memang lengkap. Daftar alasan tidak perlu, asalkan yang paling mahal tertulis lebih dulu.') },
       { id: 'pakai', title: 'Yang bisa kamu lakukan sekarang', body:
         p('Kalau timmu punya templat panjang, kamu tidak perlu menghapusnya. Usulkan satu perubahan: pindahkan pertanyaan tentang kekhawatiran dan akun pribadi ke baris paling atas, dan izinkan isian lain dijawab “lihat kode”. Dengan begitu, tenaga terbaik penulisnya jatuh di tempat yang benar.',
-          'Lalu daftar semua yang kamu pegang, termasuk skrip kecil. Tandai umur dan akibat masing-masing. Kemungkinan besar hanya satu atau dua yang masuk ke kotak yang disorot. Mulai dari sana, dan beri sisanya satu paragraf tanpa rasa bersalah. Orang yang datang setelahmu akan lebih berterima kasih untuk satu halaman yang tepat daripada untuk satu map yang tebal.') },
+          'Lalu daftar semua yang kamu pegang, termasuk skrip kecil. Tandai umur dan akibat masing-masing. Kemungkinan besar hanya satu atau dua yang masuk ke kotak yang disorot. Mulai dari sana selagi tenagamu penuh, dan beri sisanya satu paragraf tanpa rasa bersalah. Orang yang datang setelahmu akan lebih berterima kasih untuk satu halaman yang tepat daripada untuk satu map yang tebal.') },
     ],
   },
   {
@@ -201,7 +201,7 @@ export const points: Point[] = [
           'Domain ditaruh paling atas karena akibatnya menyeluruh. Kalau ia kedaluwarsa, aplikasi tidak bisa dibuka sama sekali, sementara kodenya baik-baik saja. Orang yang belum tahu ceritanya akan mencari kesalahan di tempat yang salah.') },
       { id: 'uji', title: 'Uji dengan satu pembaca', body:
         p('Berikan lembar itu kepada rekan yang tidak memegang sistemnya. Minta ia menandai kalimat yang tidak ia mengerti, tanpa kamu jelaskan. Biasanya yang tertandai adalah singkatan, nama panggilan pelanggan, dan kata “seperti biasa”.',
-          'Betulkan hanya yang ditandai. Kalau ia bertanya “kenapa 10 galon?”, itu hadiah. Tulis alasannya: motor kurir hanya muat sepuluh. Dengan alasan itu, orang berikutnya tahu angkanya boleh berubah begitu depot membeli mobil bak.') },
+          'Betulkan hanya bagian yang ia tandai. Kalau ia bertanya “kenapa 10 galon?”, itu hadiah. Tulis alasannya: motor kurir hanya muat sepuluh. Dengan alasan itu, orang berikutnya tahu angkanya boleh berubah begitu depot membeli mobil bak.') },
       { id: 'templat', title: 'Lembar kosong untuk disalin', body:
         checks('Lembar serah terima dua puluh menit',
           'Aneh tapi sengaja: [apa], karena [alasan].',
@@ -224,7 +224,7 @@ export const points: Point[] = [
       { id: 'tulis', title: 'Tulis sebelum membaca lebih jauh', body:
         p('Ambil sepuluh detik dan tuliskan pertanyaannya persis seperti akan kamu ucapkan. Jangan diperbaiki. Untuk latihan ini, pilihan spontan lebih berguna daripada pilihan yang indah.',
           'Kalau kamu butuh gambaran, bayangkan sistem penjadwalan siaran radio kampus. Ia sudah dua tahun memegangnya. Besok kamu yang memegang, dan siaran pagi mulai pukul enam. Penyiar datang pukul setengah enam, menekan satu tombol, lalu berharap musiknya terdengar.',
-          'Simpan tulisanmu di dekatmu. Kita akan kembali ke sana beberapa kali, dan kamu mungkin ingin mengubahnya. Tahan dulu sampai selesai.') },
+          'Simpan tulisanmu di dekatmu. Kita akan kembali ke sana beberapa kali, dan di tengah jalan kamu mungkin ingin mengubahnya. Tahan dulu sampai selesai.') },
       { id: 'jenis', title: 'Pertanyaanmu masuk ke mana?', body:
         table(['Bunyinya mirip', 'Yang kamu cari', 'Yang mungkin terlewat'],
           ['“Kalau rusak, kuhubungi siapa?”', 'Pegangan saat darurat', 'Cara mencegah rusaknya'],

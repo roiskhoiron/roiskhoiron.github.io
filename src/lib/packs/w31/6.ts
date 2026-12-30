@@ -85,7 +85,7 @@ export const points: Point[] = [
           'Waspadai peniru pertama. Begitu ada orang kedua yang menulis nomor pelanggan langsung di kode karena melihat contohmu, itu tanda bahwa langkah tengahnya sudah waktunya dikerjakan.') },
       { id: 'tidak', title: 'Kalau jawabannya sebaiknya tidak', body:
         p('Ada kalanya jalan pintasnya menyentuh hal yang tidak boleh ditebak: hitungan pajak, hak akses, data orang lain. Di sana, menawar waktu lebih jujur daripada menyelesaikan malam ini. Tawarkan jalan luar: warung itu ditagih dengan harga biasa besok, lalu selisihnya dikembalikan kasir setelah fiturnya siap.',
-          'Orang sering menerima tawaran semacam itu. Yang mereka butuhkan adalah janji kepada pelanggannya terpenuhi, dan kode hanyalah salah satu cara untuk memenuhinya.') },
+          'Orang sering menerima tawaran semacam itu. Yang mereka butuhkan adalah janji kepada pelanggannya terpenuhi, dan kode hanyalah salah satu cara untuk memenuhinya. Kalau mereka tetap menolak, setidaknya risikonya dipilih bersama, oleh orang yang sudah mendengarnya.') },
     ],
   },
   {
@@ -138,7 +138,7 @@ export const points: Point[] = [
     sections: [
       { id: 'enak', title: 'Mitos yang terdengar seperti pujian', body:
         p('Kalimat ini enak diyakini. Ia menggambarkan orang yang teliti, tidak mau berkompromi, dan bangga pada pekerjaannya. Kebanyakan dari kita juga pernah disakiti jalan pintas orang lain, jadi menolaknya terasa seperti sikap yang bertanggung jawab.',
-          'Di tempat belajar pun ceritanya searah. Contoh kode yang baik selalu tampil utuh, tanpa tenggat dan tanpa pelanggan yang menunggu. Jarang ada bahan ajar yang memperlihatkan seseorang berkata, “Bagian ini sengaja kulewati, dan ini alasannya.”') },
+          'Di tempat belajar pun ceritanya searah. Contoh kode yang baik selalu tampil utuh, tanpa tenggat dan tanpa pelanggan yang menunggu. Jarang ada bahan ajar yang memperlihatkan seseorang berkata, “Bagian ini sengaja kulewati, dan ini alasannya.” Padahal percakapan seperti itulah yang terjadi hampir setiap hari di tempat kerja.') },
       { id: 'harga', title: 'Harga dari tidak pernah memotong', body:
         p('Lihat lagi tempat pangkas rambut tadi. Pemiliknya ingin pelanggan berhenti menelepon untuk memesan. Yang ia terima selama dua bulan adalah kabar bahwa fondasinya sedang disiapkan.') +
         receipt('Nota untuk cabang yang belum ada', 'Contoh. Semua barisnya dibayar sebelum satu pelanggan pun memesan.', 'dua bulan tanpa pemesanan',
@@ -207,7 +207,7 @@ export const points: Point[] = [
       { id: 'luar', title: 'Satu kalimat keluar dari kode', body:
         p('Admin kolam tidak akan pernah membaca komentarmu. Padahal ia yang pertama tahu kalau ada cuti bersama tambahan. Kirimkan versi pendeknya:') +
         quote('“Jadwal sudah mengenal tiga hari libur sampai akhir tahun. Kalau ada tanggal tutup lain, kabari aku, ya. Untuk tahun depan daftarnya kita isi lagi awal Desember.”') +
-        p('Sekarang ada dua jalan menuju pengingat yang sama: satu lewat kode, satu lewat orang yang merasakan akibatnya.') },
+        p('Sekarang ada dua jalan menuju pengingat yang sama: satu lewat kode, satu lewat orang yang merasakan akibatnya. Kalau salah satunya terlewat, yang lain masih punya kesempatan.') },
       { id: 'periksa', title: 'Sebelum menyimpan', body:
         checks('Papan penunjukku sudah lengkap',
           'Orang yang tidak ikut mengerjakan mengerti apa yang dilewati.',
@@ -229,7 +229,7 @@ export const points: Point[] = [
       { id: 'ingat', title: 'Cari satu yang berakhir baik', body:
         p('Jalan pintas yang gagal meninggalkan cerita. Yang berhasil hampir tidak terasa, karena tidak ada kejadian sesudahnya. Akibatnya kita belajar hanya dari separuh pengalaman, dan separuh yang lain hilang diam-diam.',
           'Jadi butuh sedikit usaha untuk mengingatnya. Telusuri proyek dua atau tiga tahun terakhir. Adakah bagian yang dulu kamu buat seadanya dan ternyata cukup? Halaman yang dikerjakan setengah hari lalu dipakai bertahun-tahun? Fitur yang sengaja tidak dibuat, dan tidak pernah ada yang menanyakan?',
-          'Tulis satu. Kalau belum ketemu, tanyakan kepada rekan, sebab orang lain sering lebih ingat hal baik yang kita lupakan.') },
+          'Tulis satu. Kalau belum ketemu, tanyakan kepada rekan, sebab orang lain sering lebih ingat hal baik yang kita lupakan. Pilih yang keputusannya kamu ambil sendiri, supaya kamu masih bisa mengingat apa yang dipertimbangkan waktu itu.') },
       { id: 'lewat', title: 'Apa yang sebenarnya kamu lewati?', body:
         p('Sebutkan dengan tepat. “Aku bikin cepat-cepat” belum cukup. Barangkali kamu melewati halaman admin, dukungan banyak bahasa, atau pengaman untuk seribu pengguna sekaligus.',
           'Lalu perhatikan apa yang ' + b('tidak') + ' kamu lewati. Pada jalan pintas yang berakhir baik, hampir selalu ada satu hal yang tetap dikerjakan dengan benar. Formulir pernikahan tadi tidak punya akun, tetapi daftar tamunya disalin setiap malam. Bagian itu yang membuat sisanya aman untuk disederhanakan.') +

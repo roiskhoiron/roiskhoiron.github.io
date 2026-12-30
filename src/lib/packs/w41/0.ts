@@ -23,7 +23,8 @@ export const points: Point[] = [
           { at: '6', title: 'Pertanyaan yang membantu', text: 'Lima kalimat pengganti keluhan.', mood: 'up' }) },
       { id: 'satu', title: 'Gambar menunjukkan satu keadaan', body:
         p('Sebuah rancangan harus memilih satu contoh, karena gambar tidak bisa menampilkan semua orang sekaligus. Contoh yang dipilih biasanya rapi, dan itu masuk akal untuk memperlihatkan niat tampilannya.',
-          'Kesulitan muncul ketika contoh diperlakukan sebagai batas. Kamu mengunci tinggi kotak nama karena di gambar tingginya sekian. Untuk Rani Putri kotak itu pas. Untuk Maria kotak itu terlalu kecil, dan teksnya mencari tempat sendiri di atas jabatan. Meniru gambar menyelesaikan satu keadaan, sedangkan pengguna membawa sisanya.') },
+          'Kesulitan muncul ketika contoh diperlakukan sebagai batas. Kamu mengunci tinggi kotak nama karena di gambar tingginya sekian. Untuk Rani Putri kotak itu pas. Untuk Maria kotak itu terlalu kecil, dan teksnya mencari tempat sendiri di atas jabatan. Meniru gambar menyelesaikan satu keadaan, sedangkan pengguna membawa sisanya.',
+          'Memperbaikinya sering tidak rumit. Biarkan kotaknya tumbuh mengikuti isi, dan pastikan jabatan selalu berada di bawah nama, berapa pun barisnya. Yang sulit adalah menyadarinya sebelum ada yang mengirim tangkapan layar.') },
       { id: 'sepi', title: 'Pesan yang membuat grup sepi', body:
         p('Kamu kesal, dan mengetik terlalu cepat.') +
         chat('Di grup, atasan ikut membaca', 'Keduanya punya alasan yang masuk akal. Percakapannya tetap berhenti di sini.',
@@ -66,7 +67,7 @@ export const points: Point[] = [
           ['Baru melihat rancangan setelah disetujui', '4. Duduk lebih awal'],
           ['Mencoba layar dengan “test test”', '5. Data berantakan'],
           ['Bingung menyampaikan keberatan', '6. Pertanyaan yang membantu']) +
-        p('Kalau kamu bekerja sendirian dan memegang kedua peran, perjalanannya tetap berlaku. Bedanya, percakapan itu terjadi di kepalamu, dan lebih mudah terlewat.',
+        p('Kalau kamu bekerja sendirian dan memegang kedua peran, perjalanannya tetap berlaku. Bedanya, percakapan itu terjadi di kepalamu, dan lebih mudah terlewat. Beri jeda semalam antara menggambar dan membangun supaya kedua peran itu sempat bergantian.',
           'Untuk pemanasan, buka satu layar buatanmu dan ganti nama di dalamnya dengan nama terpanjang yang kamu kenal. Lihat sebentar apa yang terjadi. Dari sana kamu akan tahu artikel mana yang perlu dibaca lebih dulu.') },
     ],
   },
@@ -115,6 +116,9 @@ export const points: Point[] = [
           `${b('Programmer melihatnya setelah persetujuan.')} Jadwalkan seperempat jam saat rancangan berikutnya masih berupa coretan.`,
           `${b('Contohnya berbeda.')} Susun berkas kecil bersama. Enam baris sudah cukup untuk memulai.`,
           `${b('Semuanya sama.')} Kalian sudah punya kebiasaan yang baik. Tuliskan supaya anggota baru bisa ikut.`) },
+      { id: 'batas', title: 'Yang tidak dijanjikan halaman ini', body:
+        p('Semua langkah di atas menambah pekerjaan di depan. Menggambar empat keadaan lebih lama daripada menggambar satu, dan membangunnya juga. Sampaikan hal itu kepada orang yang menunggu, supaya tambahan waktunya tidak tampak seperti keterlambatan.',
+          'Kejutan juga tetap akan datang. Berkas berisi dua belas orang rekaan tidak mewakili semua orang, dan coretan yang sudah dilihat berdua masih bisa meleset. Yang berubah adalah jumlahnya, dan siapa yang lebih dulu menemukannya.') },
       { id: 'maaf', title: 'Kalau hubungannya sedang tegang', body:
         p('Daftar periksa tidak banyak menolong ketika kalian sedang enggan berbicara. Mulai dari satu pengakuan kecil yang benar, tanpa menuntut balasan.') +
         quote('“Waktu itu aku sempat ragu soal nama panjang dan tidak bilang. Lain kali kukabari hari itu juga. Boleh aku lihat coretan halaman berikutnya?”') +
