@@ -22,6 +22,9 @@ export const points: Point[] = [
         p('Satu putaran tagihan penuh kamu biarkan keduanya bekerja. Tagihan tetap memakai angka lama. Setiap kali angkanya berbeda, sistem mencatat pelanggan, masukan, dan kedua hasilnya.',
           'Catatan itu kemudian dikelompokkan menurut sebab. Ratusan baris biasanya menyusut menjadi beberapa jenis saja: pembulatan, pelanggan yang pindah golongan di tengah bulan, meter yang diganti. Sebagian besar adalah kekeliruan modulmu, dan kamu membetulkannya. Kadang ada satu dua yang ternyata kekeliruan lama. Untuk yang itu, keputusannya milik pengelola, sebab menyangkut uang warga.',
           'Setelah tidak ada lagi perbedaan yang tidak bisa dijelaskan, barulah angka baru dipakai. Keempat hitungan lama dihapus satu per satu. Penghapusan ini bagian dari pekerjaan. Selama yang lama masih ada, seseorang akan tetap memperbaikinya di tempat yang keliru.') },
+      { id: 'temukan', title: 'Satu contoh perbedaan, dibaca sampai habis', body:
+        p('Seorang warga tercatat dengan dua angka: hitungan lama Rp48.000, modul baru Rp51.000. Pemakaiannya sama, golongannya sama. Kamu membuka riwayatnya dan menemukan bahwa meternya diganti di tengah bulan. Hitungan lama menjumlahkan pemakaian dari dua meter sebelum menerapkan tarif bertingkat. Modulmu menghitung masing-masing meter sendiri, sehingga jatah tarif murahnya terpakai dengan cara yang keliru.',
+          'Aturan itu tidak ada di daftar empat belas baris. Tanpa masa perbandingan, ia akan ditemukan oleh warga yang datang ke kantor desa membawa kertas tagihan. Sekarang ia ditemukan olehmu, di layar catatan, sebelum satu rupiah pun salah ditagih.') },
       { id: 'harga', title: 'Harga yang jarang disebut', body:
         p('Cara ini punya sisi yang menjemukan, dan lebih baik kamu tahu sejak awal.') +
         table(['Yang kamu rasakan', 'Kenapa terjadi', 'Yang menolong'],
@@ -72,6 +75,10 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Selama dua minggu perbandingan, 19 kendaraan. Mau tetap begini, atau mengikuti papan tarif?', me: true },
           { who: 'Pengelola', text: 'Ikuti papan. Tapi mulai tanggal satu, biar laporannya bersih.' }) +
         p('Perhatikan jawaban terakhir. Tanggal satu adalah hal yang tidak akan terpikir dari depan editor. Keputusan soal waktu, pemberitahuan, dan pengembalian uang memang tempatnya di sana.') },
+      { id: 'ragu', title: 'Kalau pengelola memilih membiarkannya', body:
+        p('Bisa jadi jawabannya mengejutkan: “Biarkan saja dulu.” Jangan buru-buru menyimpulkan ada niat buruk. Mungkin papan tarif memang akan diganti, atau ada perjanjian dengan pemilik lahan yang menyebut pembulatan ke atas. Minta alasannya dalam satu kalimat dan tuliskan di komentar kodenya. Aturan yang tadinya tampak seperti cacat kini punya penjelasan.',
+          'Kalau alasannya tidak ada dan pengendara jelas dirugikan, ulangi risikonya dengan tenang. Selisih yang kecil untuk satu mobil menjadi keluhan besar ketika seseorang memotret papan tarif dan karcisnya berdampingan. Sampaikan itu, catat bahwa sudah disampaikan, dan tawarkan tanggal untuk membicarakannya lagi.',
+          'Yang sebaiknya tidak terjadi adalah kamu menyimpan temuan itu sendirian. Pengetahuan yang hanya ada di kepalamu akan hilang bersama kesibukan pekan berikutnya, dan orang lain akan menemukannya lagi dari awal, mungkin pada waktu yang jauh lebih buruk.') },
       { id: 'sesudah', title: 'Setelah keputusan diambil', body:
         ol('Tulis keputusannya di tiket: apa yang diubah, siapa yang memutuskan, dan mulai kapan.',
           'Ubah aturan itu sebagai rilis tersendiri, terpisah dari peralihan modul.',
@@ -110,6 +117,10 @@ export const points: Point[] = [
           { name: 'Hitungan tarif per malam', from: 3, to: 5, note: 'masih terasa besar' },
           { name: 'Tarif akhir pekan saja', from: 1, to: 2, note: 'mulai di sini' }) +
         p('Tarif akhir pekan mungkin hanya sepotong kecil, tetapi itulah yang paling sering diminta berubah. Potongan yang tepat adalah yang kecil ukurannya dan tetap terasa hilangnya.') },
+      { id: 'asyik', title: 'Mengenali pilihan yang datang dari rasa asyik', body:
+        p('Tidak ada yang salah dengan menyukai pekerjaan. Hanya saja rasa suka pandai menyamar menjadi alasan teknis. “Laporan paling mandiri, jadi cocok untuk percobaan” terdengar masuk akal, dan kadang memang benar. Uji dengan satu pertanyaan: siapa di penginapan yang akan mengucapkan terima kasih kalau bagian itu selesai?',
+          'Kalau kamu bisa menyebut orangnya dan apa yang berubah dalam harinya, lanjutkan. Resepsionis yang tidak perlu lagi menghitung tarif akhir pekan dengan kalkulator adalah jawaban yang kuat. Kalau satu-satunya orang yang terbayang adalah dirimu sendiri, simpan bagian itu untuk hari yang longgar.',
+          'Rasa takut juga perlu diperiksa dengan cara serupa. Tim sering berkata, “Kalender nanti saja, terlalu berisiko.” Tanyakan apa yang membuatnya berisiko. Kalau jawabannya aturan yang belum dipahami, menunda tidak akan membuatnya lebih dipahami. Yang bisa dilakukan sekarang adalah memilih satu aturan dan mempelajarinya.') },
       { id: 'lain', title: 'Prinsip yang sama di klinik gigi', body:
         p('Kamu datang dengan satu gigi berlubang yang membuatmu sulit tidur dan beberapa gigi yang warnanya kusam. Dokter yang baik menangani lubang itu dulu. Pemutihan bisa dijadwalkan belakangan, dan kalau kamu tidak kembali, setidaknya kamu sudah bisa tidur.',
           'Perhatikan juga batasnya. Kalau ada infeksi yang harus ditenangkan sebelum tindakan, dokter mendahulukannya walaupun bukan itu yang kamu keluhkan. Di kode pun begitu.') },
@@ -141,6 +152,12 @@ export const points: Point[] = [
         p('Keadaan separuh jalan punya sifat yang menyebalkan: ia stabil. Aplikasinya berfungsi, tidak ada alarm, dan tidak ada orang di luar tim yang tahu. Maka tidak ada tekanan untuk menyelesaikannya.',
           'Kalau ini terjadi pada tiga bagian sekaligus, timmu merawat enam cara kerja. Orang yang datang belakangan tidak bisa menebak mana yang dianut. Ia akan meniru berkas pertama yang ditemukannya, dan kemungkinan besar itu yang lama, sebab yang lama masih lebih banyak.',
           'Pada titik tertentu seseorang akan berkata bahwa kodenya sudah terlalu campur aduk dan sebaiknya dimulai dari nol. Lingkaran itu kembali ke awal.') },
+      { id: 'tanda', title: 'Tanda penggantianmu mulai mengering', body:
+        ul('Tidak ada perubahan pada sisa pemindahan selama sebulan, dan tidak ada yang menanyakannya.',
+          'Orang mulai berkata “untuk sekarang pakai dua-duanya”.',
+          'Bagian kedua sudah dimulai padahal bagian pertama masih punya pemakai lama.',
+          'Layar baru dibuat dengan cara lama karena “contohnya lebih banyak”.') +
+        p('Tanda terakhir paling jelas. Selama jumlah pemakai cara lama masih bertambah, kamu sedang mundur walaupun terasa berjalan. Hitung sesekali: berapa tempat yang masih memanggil kode lama pekan lalu, dan berapa hari ini? Satu angka itu lebih jujur daripada status di papan tugas.') },
       { id: 'ganti', title: 'Kepercayaan yang lebih berguna', body:
         p('Pegang yang ini: penggantian bertahap aman sejauh setiap bagiannya benar-benar ditutup. Bagian pertama belum selesai ketika modul baru dipakai. Ia selesai ketika kode lama terakhir untuk urusan itu sudah hilang dari proyek.') +
         cycle('Satu putaran yang utuh', 'Jangan membuka putaran berikutnya sebelum nomor empat tercapai.', 'Satu bagian',
@@ -164,6 +181,9 @@ export const points: Point[] = [
     tags: ['Refactoring', 'Praktik'],
     lead: 'Siapkan satu hitungan yang disalin di beberapa tempat dan membuatmu mengeluh. Kita akan menggantinya sampai yang lama benar-benar hilang, memakai ongkos kirim toko tanaman sebagai contoh.',
     sections: [
+      { id: 'siap', title: 'Yang perlu ada sebelum mulai', body:
+        p('Kamu butuh tiga hal. Daftar aturan ongkos kirim yang sudah ditanyakan kepada pemilik toko. Tempat mencatat perbedaan yang bisa kamu baca, entah tabel khusus atau berkas log. Dan satu orang yang berwenang memutuskan ketika dua angka sama-sama masuk akal.',
+          'Yang ketiga sering terlewat. Tanpa orang itu, pekerjaanmu akan berhenti di langkah empat dengan setumpuk perbedaan yang tidak bisa kamu putuskan sendiri. Sebut namanya sejak awal dan beri tahu bahwa akan ada beberapa pertanyaan pendek dalam dua atau tiga pekan mendatang.') },
       { id: 'pintu', title: 'Langkah 1: kumpulkan pemanggil ke satu pintu', body:
         p('Toko tanaman itu menghitung ongkos kirim di keranjang, di halaman kasir, dan di cetakan faktur. Sebelum menulis yang baru, buat satu fungsi yang memanggil hitungan lama, lalu arahkan ketiga tempat itu ke sana.') +
         pre(`export function ongkir(pesanan) {
@@ -196,6 +216,9 @@ export const points: Point[] = [
           ['Pesanan 2 tahun lalu berbeda', 'Tarif lama sudah tidak berlaku', 'Abaikan, tulis alasannya']) +
         p('Berapa lama masa bandingnya? Ukur dengan putaran usahanya. Dua pekan mungkin cukup untuk toko yang ramai, tetapi aturan akhir bulan hanya muncul di akhir bulan. Kalau tidak bisa menunggu, masukkan pesanan lama sebagai bahan uji.',
           'Saat beralih, cukup ubah nilai yang dikembalikan. Biarkan perbandingannya berjalan beberapa hari lagi, dan siapkan cara kembali yang bisa dilakukan dalam hitungan menit.') },
+      { id: 'macet', title: 'Kalau perbedaannya terlalu banyak', body:
+        p('Hari pertama masa banding bisa mengecilkan hati. Catatanmu mungkin berisi ratusan baris. Jangan membacanya dari atas. Ambil sepuluh baris acak, cari satu sebab yang paling sering muncul, betulkan, lalu kosongkan catatan dan mulai lagi. Satu sebab biasanya menghapus sebagian besar baris sekaligus.',
+          'Kalau setelah beberapa putaran jumlahnya tidak juga turun, periksa langkah satu. Sering kali data yang diterima kedua fungsi ternyata tidak sama, misalnya yang lama membaca alamat terbaru sedangkan yang baru membaca alamat saat pesanan dibuat. Membetulkan hitungan tidak akan menolong selama masukannya berbeda.') },
       { id: 'hapus', title: 'Langkah 5: hapus yang lama', body:
         p(`Hapus ${c('ongkirLama')}, hapus pencatat perbandingannya, hapus tes yang hanya menguji keduanya sama. Cari namanya di seluruh proyek, termasuk skrip dan tugas terjadwal yang mudah terlupa.`,
           'Jangan menyimpan kode lama sebagai komentar “untuk jaga-jaga”. Riwayat Git sudah menyimpannya, dan kode yang dikomentari hanya membuat pembaca berikutnya ragu.') },
@@ -239,6 +262,10 @@ export const points: Point[] = [
           `${b('Orang yang memulainya pindah.')} Rencananya ikut pergi. Tanyakan apakah masih bisa dihubungi, sebab lima menit darinya mungkin menghemat satu pekan.`,
           `${b('Bagian yang tersisa ternyata paling sulit.')} Ini sebab yang paling jujur. Yang mudah dipindahkan dulu, dan sisanya menyimpan aturan yang belum dipahami.`,
           `${b('Manfaatnya tidak terasa.')} Bisa jadi penggantiannya memang tidak perlu, dan berhenti adalah keputusan yang tepat yang belum diakui.`) },
+      { id: 'awal', title: 'Dulu, janji apa yang membuatnya dimulai?', body:
+        p('Cari pesan atau tiket pertama yang mengusulkan cara baru itu. Biasanya ada satu kalimat yang penuh harap: lebih cepat, lebih mudah diuji, lebih konsisten. Bandingkan dengan keadaan sekarang di bagian yang sudah pindah.',
+          'Kalau janjinya terbukti di sana, kamu punya alasan kuat untuk meneruskan, dan alasan itu bisa disampaikan kepada orang yang mengatur jadwal. Kalau janjinya tidak terbukti, tanyakan apakah karena baru separuh yang pindah atau karena caranya memang tidak cocok. Dua jawaban itu mengarah ke keputusan yang bertolak belakang.',
+          'Kalau tidak ada yang ingat janjinya sama sekali, anggap itu jawaban juga. Penggantian tanpa tujuan yang bisa disebut sulit diselesaikan, sebab tidak ada yang tahu kapan ia sudah cukup.') },
       { id: 'ongkos', title: 'Berapa ongkos hidup berdua?', body:
         p('Ingat tiga bulan terakhir. Pernahkah satu perubahan harus dibuat dua kali karena ada dua cara? Pernahkah ada kekeliruan yang muncul karena seseorang membetulkan di sisi yang salah? Berapa kali pertanyaan “pakai yang mana” diajukan?',
           'Kalau ketiganya nol, pasangan itu mungkin cukup rukun. Tulis saja aturannya dan lanjutkan hidup. Kalau salah satunya sering, keadaan separuh jalan ini sedang memungut biaya, dan biayanya tidak akan turun dengan sendirinya.') },
