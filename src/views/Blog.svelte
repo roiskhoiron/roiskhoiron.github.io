@@ -2,21 +2,32 @@
   import ShareButton from './ShareButton.svelte';
   import Library from './Library.svelte';
   import PickBadge from './PickBadge.svelte';
-  import { allNotes } from '../lib/content';
+  import { allNotes, noteCount } from '../lib/content';
+  import { route } from '../lib/router';
   import { allPoints, type PointEntry } from '../lib/points';
   import { fmtDate } from '../lib/feed';
   import type { BlogPost } from '../lib/data';
 
+  const SIZE = 10;
   // the seven most used tags, most frequent first
   const freq = new Map<string, number>();
   for (const t of allNotes.flatMap((b) => b.tags)) freq.set(t, (freq.get(t) ?? 0) + 1);
   const filters = [...freq].sort((x, y) => y[1] - x[1]).slice(0, 7).map(([t]) => t);
   let filter = 'all', query = '';
   $: q = query.trim().toLowerCase();
-  // articles inside the weeks join in once the reader searches
-  let points: PointEntry[] = [], asked = false;
-  $: if (q && !asked) { asked = true; allPoints().then((l) => { const listed = new Set(allNotes.map((n) => n.slug)); points = l.filter((e) => !listed.has(e.slug)); }); }
-  $: pool = q && points.length ? [...allNotes, ...points] : allNotes;
+  // The list opens with the notes that ship with the page; the articles inside the weeks follow, week by week.
+  // Their titles are fetched only when they are needed: past the first pages, or for a search or filter.
+  let points: PointEntry[] = [], asked = false, failed = false;
+  $: narrowed = !!q || filter !== 'all';
+  $: if (!asked && (narrowed || $route.page * SIZE > allNotes.length)) {
+    asked = true;
+    allPoints()
+      .then((l) => { const listed = new Set(allNotes.map((n) => n.slug)); points = l.filter((e) => !listed.has(e.slug)); })
+      .catch(() => { failed = true; });
+  }
+  const retry = () => { failed = false; asked = false; };
+  $: pending = asked && !failed && !points.length;
+  $: pool = points.length ? [...allNotes, ...points] : allNotes;
   $: found = pool.filter((b) => (filter === 'all' || b.tags.includes(filter)) && (!q || (b.title + b.excerpt + b.tags.join(' ')).toLowerCase().includes(q)));
   // a recommended note leads page 1, then the featured one
   $: lead = found.find((b) => b.pick) ?? found.find((b) => b.featured) ?? found[0];
@@ -24,7 +35,7 @@
   const asNotes = (x: unknown) => x as BlogPost[];
 </script>
 
-<Library base="blog" label="Blog" title="Field notes." noun="notes" items={list} size={10} {filters} bind:filter bind:query let:shown let:page
+<Library base="blog" label="Blog" title="Field notes." noun="notes" items={list} total={narrowed ? undefined : noteCount} {pending} {failed} on:retry={retry} size={SIZE} {filters} bind:filter bind:query let:shown let:page
   intro="Write-ups of what I learn, teach and build. Mostly in Bahasa Indonesia."
   placeholder="Search notes: kmp, sql, keamanan…">
   <div class="entries">

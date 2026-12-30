@@ -1,5 +1,6 @@
 <script lang="ts">
   // Shared list page: heading, search, filter tabs, the current page of results, pagination.
+  import { createEventDispatcher } from 'svelte';
   import { split } from '../lib/fx';
   import { route } from '../lib/router';
   import Pager from './Pager.svelte';
@@ -13,12 +14,18 @@
   export let noun = 'items';
   export let items: T[] = [];
   export let size = 12;
+  export let total: number | undefined = undefined; // full count, when part of `items` loads later
+  export let pending = false; // more items are on their way
   export let filters: string[] = [];
   export let filter = 'all';
   export let query = '';
 
+  export let failed = false; // they could not be loaded
+  const dispatch = createEventDispatcher<{ retry: void }>();
+
   let anchor: HTMLElement;
-  $: pages = Math.max(1, Math.ceil(items.length / size));
+  $: count = total ?? items.length;
+  $: pages = Math.max(1, Math.ceil(count / size));
   $: page = Math.min($route.page, pages);
   $: shown = items.slice((page - 1) * size, page * size);
 
@@ -31,7 +38,7 @@
 </script>
 
 <header class="page-head">
-  <p class="label">{label} · {items.length} {noun}</p>
+  <p class="label">{label} · {count} {noun}</p>
   <h1 class="h1" use:split>{title}</h1>
   <p class="lead">{intro}</p>
 </header>
@@ -48,11 +55,19 @@
     </div>
   {/if}
 </div>
-{#if items.length === 0}
+{#if failed}
+  <p class="empty" role="status">Some {noun} could not be loaded. <button class="link" on:click={() => dispatch('retry')}>Try again</button></p>
+{/if}
+{#if pending && shown.length === 0}
+  <p class="empty" role="status">Loading…</p>
+{:else if items.length === 0 && !failed}
   <p class="empty">Nothing matches “{query}”. <button class="link" on:click={() => { query = ''; filter = 'all'; }}>Clear the search</button></p>
-{:else}
+{:else if shown.length}
   {#key page}
     <div class="page-flip"><slot {shown} {page} /></div>
   {/key}
-  <Pager {base} {page} {pages} {size} total={items.length} {anchor} />
+{/if}
+{#if count > 0}
+  <!-- stays mounted while a page loads, so keyboard focus is kept -->
+  <Pager {base} {page} {pages} {size} total={count} {anchor} />
 {/if}

@@ -116,7 +116,7 @@ staggered scroll reveal, count-up (`use:countUp`), stickers (`use:fling`).
 | Door | `article.path` | A/B/C choices: the three ways to connect at the end of home |
 | Stats | `.stats > div > .n[use:countUp]` | |
 | Sticker | `.sticker[use:fling]` | decoration only |
-| Pager | `<Pager base page pages total size anchor>` | page in the URL |
+| Pager | `<Pager base page pages total size anchor>` | page in the URL; two neighbours either side, one on phones |
 | Share | `<ShareButton item variant>` + `ShareSheet` / `ShareStudio` | |
 | Choice | `<Choice label options value look onPick>` in `src/views/Choice.svelte` | one option out of a few, as chips: `role=radiogroup`, arrow keys/Home/End, one tab stop, 40px (44px solid). `look`: `solid` main choice, `segment` joined pill, `sketch` tiny drawing per option (one swipeable row below 760px), `plain` |
 | Share studio | `ShareStudio` with `targets` and `KINDS` from `src/lib/share.ts` | three choices: where (LinkedIn, Instagram, Facebook, TikTok, YouTube Shorts, Threads, X) → what (video, gambar, teks; only what the target accepts, best one preselected) → style. The studio never asks for feed, reel or story: that belongs to the receiving app. Phones open the share sheet, the only way for a website to reach an installed app, with the text on the clipboard and, on Android, sent along (not to Facebook and Instagram). YouTube Shorts takes video only, and its text is the title (100 characters, no bold), with "Salin deskripsi" for the longer text. Computers download the file, copy the text and open the site. Threads and X open with the text filled in on both; a text post to Facebook copies and opens the site. The LinkedIn button in Kirim link also uses the share sheet on phones |

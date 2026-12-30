@@ -57,7 +57,7 @@
           {#if it === '…'}
             <span class="pg-gap" aria-hidden="true">…</span>
           {:else}
-            <a class="pg-num" href={href(it)} on:click={(e) => open(it, e)} aria-current={it === page ? 'page' : undefined} aria-label="Halaman {it}">{it}</a>
+            <a class="pg-num" class:far={Math.abs(it - page) === 2 && it > 2 && it < pages - 1} href={href(it)} on:click={(e) => open(it, e)} aria-current={it === page ? 'page' : undefined} aria-label="Halaman {it}">{it}</a>
           {/if}
         {/each}
       </div>
@@ -93,8 +93,12 @@
   .pg-bar { width: min(260px, 70vw); height: 6px; border-radius: var(--radius-pill); background: var(--line); overflow: hidden; }
   .pg-bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--a1), var(--a2), var(--a3)); transform-origin: 0 50%; transition: transform var(--dur-5) var(--spring); }
   @media (max-width: 560px) {
+    .pager-row { display: grid; grid-template-columns: auto auto; } /* numbers on top, both arrows together below */
+    .pg-track { grid-column: 1 / -1; order: -1; }
+    .pg-step:first-child { justify-self: end; }
     .pg-word { display: none; }
     .pg-step { width: 48px; padding: 0; justify-content: center; }
     .pg-num { min-width: 34px; height: 36px; }
+    .pg-num.far { display: none; } /* three-digit pages: one neighbour either side fits a phone */
   }
 </style>
