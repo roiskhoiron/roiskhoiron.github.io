@@ -12,7 +12,7 @@ export const points: Point[] = [
       { id: 'pagi', title: 'Seribu rupiah yang masih hilang', body:
         p('Pemilik toko kelontong mencatat penjualan hari Sabtu di buku tulisnya: 2.347.000. Laporan di aplikasi yang kamu rawat berkata 2.346.000. Uangnya kecil. Kepercayaannya yang besar, sebab kalau hari Sabtu bisa salah, hari lain juga bisa.',
           'Kemarin kamu yakin sebabnya pembulatan diskon. Kamu menghabiskan sehari untuk membuktikannya, dan ternyata keliru. Pagi ini kamu datang dengan perasaan yang mungkin kamu kenal: sudah bekerja keras, belum tahu apa-apa.',
-          'Tulisan ini mengikuti hari kedua itu dari pagi sampai sore. Ada enam gagasan yang muncul berurutan. Dua yang pertama dan ketiga adalah jalan memutar yang hampir semua orang tempuh. Sisanya menunjukkan apa yang terjadi setelah pertanyaannya diganti.') +
+          'Tulisan ini mengikuti hari kedua itu dari pagi sampai sore. Ada enam gagasan yang muncul berurutan. Tiga yang pertama adalah jalan memutar yang hampir semua orang tempuh. Tiga sisanya menunjukkan apa yang terjadi setelah pertanyaannya diganti.') +
         story('Peta hari kedua', 'Enam gagasan, satu selisih seribu rupiah.',
           { at: '1', title: 'Papan penuh dugaan', text: 'Empat belas kemungkinan, belum satu pun gugur.' },
           { at: '2', title: 'Baca semua kode', text: 'Banyak yang aneh, tidak ada yang menjelaskan.', mood: 'down' },
@@ -23,7 +23,8 @@ export const points: Point[] = [
       { id: 'papan', title: 'Papan yang penuh dan tidak bergerak', body:
         p('Langkah pertamamu masuk akal. Kamu mengambil spidol dan menulis semua yang mungkin: struk tidak terkirim, struk gagal disimpan, retur dihitung dua kali, rumus salah, tampilan salah, laporan lama tersimpan di HP. Setelah setengah jam ada empat belas baris.',
           'Menulisnya melegakan. Kepala menjadi longgar, dan rekanmu bisa ikut melihat. Lalu ia bertanya, “Kamu mau periksa semuanya?” Kamu melihat jam. Kalau setiap baris butuh satu jam, dua hari habis, itu pun dengan harapan bahwa penyebab aslinya memang tertulis di sana.',
-          'Mengurutkan dari yang paling mungkin tidak banyak menolong. Urutan itu berasal dari perasaan yang kemarin menunjuk pembulatan diskon. Yang kamu butuhkan adalah pemeriksaan yang mencoret banyak baris sekaligus, apa pun jawabannya. Pada titik ini kamu belum tahu bentuknya, jadi kamu mendengarkan saran orang lain.') },
+          'Mengurutkan dari yang paling mungkin tidak banyak menolong. Urutan itu berasal dari perasaan yang kemarin menunjuk pembulatan diskon. Yang kamu butuhkan adalah pemeriksaan yang mencoret banyak baris sekaligus, apa pun jawabannya. Pada titik ini kamu belum tahu bentuknya, jadi kamu mendengarkan saran orang lain.',
+          'Tidak ada yang bodoh di sini. Kebanyakan orang memang memperlakukan bug seperti teka-teki: kumpulkan petunjuk, pikirkan pelakunya, buktikan. Cara itu menyenangkan ketika berhasil, dan diam-diam mahal ketika tidak.') },
       { id: 'baca', title: 'Dua jalan rajin yang membuat lelah', body:
         p('“Baca semua kodenya saja. Nanti juga kelihatan yang aneh.” Kamu membuat teh dan mulai dari berkas pertama. Sejam kemudian sebelas berkas lewat. Ada nama yang membingungkan, komentar basi, fungsi yang tidak dipakai siapa pun. Semuanya aneh, dan tidak satu pun menghilangkan seribu rupiah.',
           'Di berkas kedua belas kamu mengangguk pada sebuah fungsi hanya karena namanya terdengar benar. Kode memang bercerita tentang apa yang seharusnya terjadi. Yang kamu cari adalah apa yang sungguh terjadi hari Sabtu, di satu toko, dengan data tertentu.',
@@ -40,7 +41,8 @@ export const points: Point[] = [
           'Satu angka itu mencoret semua dugaan di sisi kiri, termasuk yang belum sempat kamu tulis. Lalu kamu mengulang di sisi kanan. Apa yang dikirim server ke HP? 2.346.000. Sudah salah sebelum sampai di layar, jadi tampilan dan laporan lama ikut gugur.') +
         halve('Kotak yang masih mungkin', 'Dua pertanyaan, dan tidak ada dugaan yang perlu diurutkan.',
           [6, 'Semua kotak masih dicurigai'], [3, 'Data tersimpan benar'], [1, 'Kiriman balik sudah salah']) +
-        p('Yang tersisa hanya tempat server menghitung laporan. Kemarin sehari penuh menghasilkan satu dugaan yang keliru. Pagi ini, dua pertanyaan pendek menghasilkan sebuah alamat.') },
+        p('Yang tersisa hanya tempat server menghitung laporan. Kemarin sehari penuh menghasilkan satu dugaan yang keliru. Pagi ini, dua pertanyaan pendek menghasilkan sebuah alamat.',
+          'Perhatikan juga apa yang tidak kamu lakukan. Kamu tidak membuka kode sinkronisasi, tidak memeriksa retur, tidak mencurigai jaringan toko. Semua itu gugur karena satu jumlah yang cocok, dan kamu punya angkanya sebagai bukti kalau ada yang bertanya.') },
       { id: 'riwayat', title: 'Pertanyaan yang sama, untuk waktu', body:
         p('Ada petunjuk lain yang bisa ditarik. Dengan data yang sama, versi dua minggu lalu menghasilkan angka yang benar. Berarti selain satu tempat, ada juga satu saat ketika benar berubah menjadi salah. Di antara kedua versi itu ada 64 commit.',
           b('git bisect') + ' memilihkan commit di tengah, kamu menguji, lalu menjawab baik atau buruk. Enam puluh empat menjadi tiga puluh dua, enam belas, delapan. Di atas kertas hanya enam langkah. Kenyataannya lebih berantakan: setiap langkah menuntut aplikasi dibangun ulang, dan satu commit tidak bisa dijalankan sehingga harus dilewati. Dua setengah jam habis.',
@@ -74,7 +76,7 @@ export const points: Point[] = [
           ['Membaca semua berkas', 'Membaca satu bagian yang terbukti salah'],
           ['Log di setiap langkah', 'Log untuk satu pertanyaan'],
           ['“Kenapa selisih?”', '“Di sini masih benar?”']) +
-        p('Kolom kiri tidak sepenuhnya sia-sia. Membaca dan mencatat tetap diperlukan. Keduanya hanya bekerja lebih baik setelah ruangnya sempit.') },
+        p('Kolom kiri tidak sepenuhnya sia-sia. Membaca dan mencatat tetap diperlukan. Keduanya hanya bekerja lebih baik setelah ruangnya sempit. Kalau hari ini kamu berada di kolom kiri sejak pagi, kamu tidak perlu menyesalinya. Cukup berpindah kolom sekarang.') },
       { id: 'enam', title: 'Enam gagasan dan kalimat penggantinya', body:
         table(['Gagasan', 'Yang perlu diingat', 'Kalimat untuk dirimu'],
           ['Papan dugaan', 'Daftar panjang belum menjadi rencana.', '“Pemeriksaan mana yang mencoret paling banyak?”'],
@@ -105,7 +107,8 @@ export const points: Point[] = [
           b('Kasusnya tertukar.') + ' Titik pertama memakai data asli, titik kedua memakai data uji.',
           b('Pembandingnya keliru.') + ' Angka yang kamu anggap benar ternyata perlu dihitung ulang bersama orang yang memahami aturannya.',
           b('Ada satu bagian yang kamu lewati.') + ' Kamu menandainya “pasti aman” tanpa melihat nilainya.') +
-        p('Yang terakhir paling sering tidak disadari. Baca lagi papanmu dan cari coretan yang tidak punya angka di sampingnya. Kalau ada, mulai dari sana, walaupun rasanya tidak mungkin.') },
+        p('Yang terakhir paling sering tidak disadari. Baca lagi papanmu dan cari coretan yang tidak punya angka di sampingnya. Kalau ada, mulai dari sana, walaupun rasanya tidak mungkin.',
+          'Kalau setelah itu masih buntu, ajak satu orang yang belum mengikuti kasusnya. Minta ia membaca gambarmu dari kiri ke kanan dan bertanya “kamu tahu dari mana?” di setiap kotak. Pertanyaan sesederhana itu sering menemukan kotak yang selama ini hanya kamu percayai.') },
       { id: 'jujur', title: 'Tiga pertanyaan untuk menutup', body:
         ol('Dari enam gagasan tadi, mana yang paling sering kamu lewati ketika terburu-buru? Itu yang perlu ditempel di dekat layarmu.',
           'Pada bug terakhirmu, berapa jam terpakai untuk menambah bacaan, dan berapa untuk mengurangi kemungkinan? Perkiraan kasar sudah cukup.',

@@ -162,7 +162,8 @@ export const points: Point[] = [
           { name: 'Tampilan, mudah dikembalikan', from: 5, to: 15 },
           { name: 'Alur kerja sehari-hari', from: 20, to: 60 },
           { name: 'Uang, kesehatan, data pribadi', from: 60, to: 120, note: 'dan bertanya' }) +
-        p('Di dalam waktu itu, ketuk tiga pintu: riwayat perubahan, pemanggil kodenya, dan orang yang memakai hasilnya. Tiga sumber ini saling menutupi kekurangan. Kalau ketiganya diam, kemungkinan besar memang tidak ada yang bisa dikatakan.') },
+        p('Di dalam waktu itu, ketuk tiga pintu: riwayat perubahan, pemanggil kodenya, dan orang yang memakai hasilnya. Tiga sumber ini saling menutupi kekurangan. Kalau ketiganya diam, kemungkinan besar memang tidak ada yang bisa dikatakan.',
+          'Pasang pengingat sungguhan, sebab orang yang sedang asyik menebak tidak merasakan waktu lewat.') },
       { id: 'catat', title: 'Menutup pencarian yang kosong', body:
         p('Hasil kosong pun sebuah hasil, asalkan ditulis. Tinggalkan satu catatan pendek di dekat barisnya:') +
         pre('// 1370 ms: asal angkanya sudah dicari di riwayat dan ditanyakan\n// ke tim apotek (Juli 2027), tidak ditemukan alasannya.\n// Aman diubah, pantau apakah daftar obat berkedip lagi.') +
@@ -241,7 +242,7 @@ export const points: Point[] = [
     sections: [
       { id: 'buka', title: 'Buka perubahan terakhirmu', body:
         p('Refleksi ini lebih berguna dengan bahan nyata. Buka beberapa perubahan yang kamu simpan dalam sepekan terakhir, misalnya dengan ' + c('git log -p --author="namamu" --since="7 days ago"') + '. Gulir pelan, dan pura-puralah kamu belum pernah melihatnya.',
-          'Setiap kali muncul bagian yang akan membuat orang asing berhenti, beri tanda. Jangan diperbaiki dulu. Lima menit cukup untuk mendapat dua atau tiga tanda.') },
+          'Setiap kali muncul bagian yang akan membuat orang asing berhenti, beri tanda. Jangan diperbaiki dulu. Lima menit cukup untuk mendapat dua atau tiga tanda. Kalau tidak ada satu pun, kemungkinan besar kamu membacanya terlalu cepat.') },
       { id: 'mengernyit', title: 'Apa yang membuatnya mengernyit?', body:
         p('Lihat tanda-tandamu dan cocokkan dengan tabel ini. Setiap jenis kebingungan meminta jawaban yang berbeda.') +
         table(['Pertanyaan orang itu', 'Yang kamu tahu dan ia tidak'],

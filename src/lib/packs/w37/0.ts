@@ -31,7 +31,7 @@ export const points: Point[] = [
           { who: 'Produk', text: 'Tujuh pekan? Masih lama. Promo tinggal sembilan hari.' },
           { who: 'Kamu', text: 'Iya sih. Kayaknya sehari juga jadi. Aku buatkan tiket dulu.', me: true }) +
         p('Tiketnya kamu beri judul “Urus izin lokasi” dan kamu taruh di daftar tunggu. Tanggalnya lupa kamu tulis. Promo selesai, disusul perbaikan sesudah promo, lalu hari libur, lalu rapat rencana. Setiap Senin tiket itu lewat di layar, dan setiap Senin ada hal lain yang lebih berisik.',
-          'Dua pekan hilang tanpa satu orang pun berkata “kita tunda saja”. Kalau kalimat itu diucapkan, setidaknya ada yang akan bertanya ditunda sampai kapan. Pekerjaan yang hanya tergeser tidak pernah mendapat pertanyaan tersebut.') },
+          'Dua pekan hilang tanpa satu orang pun berkata “kita tunda saja”. Kalau kalimat itu diucapkan, setidaknya ada yang akan bertanya ditunda sampai kapan dan apa akibatnya kalau terlambat. Pekerjaan yang hanya tergeser tidak pernah mendapat pertanyaan tersebut.') },
       { id: 'empat', title: 'Satu aturan, empat cerita', body:
         p('Pada suatu Rabu yang lengang kamu membuka tiketnya, membaca ulang suratnya, dan menemukan kata yang tadi terlewat: setiap aplikasi di akun perusahaan. Akun itu punya empat.') +
         table(['Aplikasi', 'Untuk apa lokasinya', 'Kejutannya'],
@@ -47,7 +47,8 @@ export const points: Point[] = [
           row(node('Harus mulai', 'Delapan hari yang lalu', true), arr('4 pekan'), node('Uji lapangan', 'HP sungguhan'), arr('1 pekan'), node('Kirim', 'Mungkin ditolak'), arr('1 pekan'), node('Tenggat', 'Dari surat'))) +
         p('Garisnya melewati hari ini dan berhenti di Rabu pekan lalu. Manajer produk menatapnya lama. Selama ini ia hanya mendengar satu tanggal, dan tanggal itu memang masih jauh.') +
         quote(b('Surat dari luar memberi tahu kapan harus selesai. Kapan harus mulai, kita hitung sendiri.')) +
-        p('Hari itu tiga tanggal masuk ke kalender tim: mulai, kirim, dan tenggat. Yang diwarnai merah adalah tanggal mulai. Karena sudah telanjur lewat, percakapan berikutnya jelas: apa yang bisa dipangkas, dan apa yang bisa dikerjakan bersamaan.') },
+        p('Hitungan ini memang kasar, dan kasar sudah memadai. Selisih dua atau tiga hari tidak mengubah kesimpulannya: tidak ada lagi pekan longgar untuk ditunggu.',
+          'Hari itu tiga tanggal masuk ke kalender tim: mulai, kirim, dan tenggat. Yang diwarnai merah adalah tanggal mulai. Karena sudah telanjur lewat, percakapan berikutnya jelas: apa yang bisa dipangkas, dan apa yang bisa dikerjakan bersamaan.') },
       { id: 'risiko', title: 'Menahan tangan dari yang mudah', body:
         p('Tanganmu ingin mulai dari Belanja. Paling mudah, paling banyak dipakai, dan satu kotak bisa langsung dicoret. Kamu menahannya dengan dua pertanyaan: kalau aplikasi ini tertahan, siapa yang berhenti bekerja? Dan seberapa banyak yang belum kita ketahui?',
           'Kurir naik ke atas, sebab pengantaran akan kacau pada hari yang sama. Gudang kedua, karena isinya masih gelap. Kasir ketiga, Belanja terakhir.') +
@@ -112,6 +113,10 @@ export const points: Point[] = [
           `${b('Tanggal mulainya sudah lewat.')} Bawa tiga pilihan ke rapat: apa yang dicabut, apa yang dikerjakan bersamaan, dan apa yang mundur.`,
           `${b('Tenggatnya sudah lewat.')} Cari tahu akibat yang sebenarnya dari sumber resmi, kabari yang terdampak, lalu tanyakan apakah ada perpanjangan. Sebagian penyedia menyediakannya, sebagian lagi tidak.`) +
         p('Untuk pemberitahuan kecil yang selesai dalam satu jam, lupakan semua daftar di atas dan kerjakan sekarang.') },
+      { id: 'kabar', title: 'Pesan pertama yang bisa langsung dikirim', body:
+        p('Kabar yang baik memuat akibat, tanggal mulai, dan pertanyaan yang bisa dijawab. Salin, lalu isi kurungnya:') +
+        quote('“[Penyedia] mengubah [hal]. Berlaku [tanggal]. Kalau terlewat, [akibat bagi pengguna]. Yang terkena: [daftar aplikasi]. Hitunganku kita harus mulai paling lambat [tanggal], dan itu menggeser [pekerjaan]. Boleh diputuskan sebelum [hari]?”') +
+        p('Kalau ada isian yang belum kamu ketahui, tulis “belum diperiksa”. Kabar yang jujur dan datang hari ini lebih berguna daripada kabar lengkap yang menyusul dua pekan kemudian.') },
       { id: 'cermin', title: 'Tiga pertanyaan untuk timmu', body:
         ol('Pemberitahuan dari luar yang terakhir, siapa yang pertama tahu? Kalau jawabannya pengguna, mulailah dari kotak surat.',
           'Adakah tiket di daftar tunggu yang tenggatnya hanya tertulis di tempat lain? Kalau ada, salin tanggalnya sebelum rapat berikutnya.',
