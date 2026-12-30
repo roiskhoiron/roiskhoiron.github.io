@@ -34,7 +34,7 @@ lead page 1 of every list, newest first: `src/lib/packs/engineer-ai/` (prologue 
 - `src/lib/bugs.ts` — puzzles for "Tebak Bug" on the home console; each links to an existing article
 - `src/lib/packs/<id>/` — content packs (`meta.ts` eager, `content.ts` lazy)
 - `src/lib/packs/{membangun,memperbaiki,merawat,bertumbuh}/` — the journey "Di Luar Menulis Kode": four series, prologue + 3 parts
-- `src/lib/packs/wNN/` — one week of the owner's plan, one full article per point; recipe in `docs/content/POINTS.md`
+- `src/lib/packs/wNN/` — one week of the owner's plan, one full article per point; recipe in `docs/content/POINTS.md`, workflow in `.claude/skills/artikel-writer/SKILL.md`
 - `scripts/` — tokens, design check, share pages, screenshots
 - `docs/design/` — `DESIGN_SYSTEM.md` (rules) and `TOKENS.md` (generated)
 
