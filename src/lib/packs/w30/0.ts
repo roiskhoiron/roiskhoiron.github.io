@@ -74,7 +74,7 @@ export const points: Point[] = [
           ['Harus memberi taksiran', '4. Menghitung yang akan hilang'],
           ['Ingin memperbaiki tanpa berhenti', '5. Satu bagian dulu'],
           ['Yakin bahwa kali ini memang perlu', '6. Kapan memang tepat']) +
-        p('Sebelum pindah halaman, sisihkan setengah jam untuk satu berkas yang paling ingin kamu buang. Daftarkan percabangannya, lalu tandai yang kamu tahu alasannya. Baris tanpa tanda adalah barang yang masih tertinggal di rumah lama. Jangan berikan kuncinya kepada siapa pun sebelum kamu tahu isinya.') },
+        p('Sebelum pindah halaman, sisihkan setengah jam untuk satu berkas yang paling ingin kamu buang. Daftarkan percabangannya, lalu tandai yang kamu tahu alasannya. Baris tanpa tanda adalah barang yang masih tertinggal di rumah lama. Mungkin isinya memang sampah, mungkin juga surat rumahnya. Jangan berikan kuncinya kepada siapa pun sebelum kamu tahu isinya.') },
     ],
   },
   {

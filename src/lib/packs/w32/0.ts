@@ -26,7 +26,7 @@ export const points: Point[] = [
       { id: 'lambat', title: 'Tersangka pertama selalu orangnya', body:
         p('Jumat, di akhir rapat, kalimat itu keluar juga: “Aku merasa tim ini makin lambat.” Tidak ada yang membantah.',
           'Kamu mencoba obat yang biasa. Rapat dipangkas, daftar tugas dirinci, ponsel disimpan. Selama dua pekan semua orang bekerja lebih rapat dan pulang lebih malam. Hasilnya hampir sama. Tiket kecil tetap memakan dua atau tiga hari.',
-          'Petunjuknya datang dari anggota paling baru. Di proyek latihannya sendiri ia membuat halaman pencarian hotel dalam satu sore. Di aplikasi ini, menambah satu pilihan di halaman serupa butuh empat hari. Orangnya sama. Kalau kecepatannya berbeda, yang patut diperiksa adalah jalan yang ia lewati.') },
+          'Petunjuknya datang dari anggota paling baru. Di proyek latihannya sendiri ia membuat halaman pencarian hotel dalam satu sore. Di aplikasi ini, menambah satu pilihan di halaman serupa butuh empat hari. Orangnya sama. Menyuruhnya berlari lebih kencang tidak akan banyak menolong, dan menambah orang hanya akan memperpanjang antrean di berkas yang sama. Kalau kecepatannya berbeda, yang patut diperiksa adalah jalan yang ia lewati.') },
       { id: 'lima', title: 'Dua daftar yang ternyata kembar', body:
         p('Kamu mencetak daftar berkas yang berubah untuk urusan label, lalu menempelnya di papan. Di sebelahnya kamu tempel daftar dari tiket lain yang temanya jauh berbeda: menambah nama maskapai kedua untuk penerbangan transit.',
           'Layar pesanan, email, e-tiket, berkas ekspor, skrip keuangan. Kedua daftarnya sama persis.',

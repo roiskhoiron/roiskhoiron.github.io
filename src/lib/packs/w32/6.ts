@@ -33,7 +33,7 @@ export const points: Point[] = [
           ['Satu tanda, berulang', 'Cari berkas yang terlibat'],
           ['Dua tanda, tempat sama', 'Bicarakan di tim, siapkan contoh tiket'],
           ['Tiga atau lebih, tempat sama', 'Usulkan perbaikan dengan ukuran dan waktu']) +
-        p('Kata kuncinya adalah tempat. Tiga tanda yang tersebar di tiga modul berbeda mungkin menunjuk ke hal lain, misalnya proses yang berubah atau tim yang kelelahan.') },
+        p('Kata kuncinya adalah tempat, dan tempat itu harus bisa disebut namanya. Tiga tanda yang tersebar di tiga modul berbeda mungkin menunjuk ke hal lain, misalnya proses yang berubah atau tim yang kelelahan.') },
       { id: 'bukan', title: 'Penyebab lain yang memberi gejala mirip', body:
         p('Sebelum menyebut kata bunga di depan orang, singkirkan dulu tiga dugaan lain. Mungkin persetujuannya bertambah: tiket selesai dalam sehari, lalu menunggu tiga hari di meja seseorang. Mungkin pengujiannya sekarang lebih teliti, dan itu pilihan yang baik. Mungkin permintaannya sendiri yang membesar tanpa disadari.',
           'Cara membedakannya mudah. Lihat di mana waktunya habis. Kalau sebagian besar habis untuk mencari tempat, mengubah kembaran, dan memperbaiki hal yang ikut rusak, jejaknya menuju ke kode. Kalau habis untuk menunggu, merapikan kode tidak akan mengubah apa-apa.',
@@ -68,7 +68,7 @@ export const points: Point[] = [
           ['“Dampaknya besar.”', 'Kami tidak tahu apa saja yang tersentuh'],
           ['“Belum prioritas.”', 'Kami tidak ingin membuka berkas itu'],
           ['“Secara teknis sulit.”', 'Perubahannya mudah, akibatnya yang sulit ditebak']) +
-        p('Setiap kalimat di kolom kiri kadang memang benar. Ia menjadi tanda ketika diucapkan sebelum ada yang memeriksa apa pun.') },
+        p('Setiap kalimat di kolom kiri kadang memang benar dan jujur. Ia menjadi tanda ketika diucapkan sebelum ada yang memeriksa apa pun.') },
       { id: 'sepuluh', title: 'Yang bisa dilakukan sebelum rapat berakhir', body:
         p('Kamu tidak perlu menyetujui usul itu saat ini juga. Cukup ubah penolakan yang kabur menjadi pekerjaan yang jelas.') +
         chat('Dua menit yang mengubah suasana', 'Kejujurannya spesifik, dan ada waktu untuk kabar berikutnya.',
@@ -251,7 +251,7 @@ export const points: Point[] = [
           { at: '3 bulan', title: 'Tambah acara, tiga hari', text: 'Dianggap biasa karena sedang ramai.' },
           { at: '6 bulan', title: 'Usul siaran ulang ditolak', text: '“Nanti jadwalnya kacau,” kata seseorang.', tag: 'tanda jelas' },
           { at: '9 bulan', title: 'Kode jadwal disalin', text: 'Supaya halaman mitra selesai malam itu.' }) +
-        p('Hampir selalu ada satu titik di tengah yang sekarang tampak terang benderang. Lingkari titik itu di ceritamu.') },
+        p('Hampir selalu ada satu titik di tengah yang sekarang tampak terang benderang. Lingkari titik itu di ceritamu, lalu beri tanggal kira-kira.') },
       { id: 'kenapa', title: 'Kenapa waktu itu dilewatkan?', body:
         ul(`${b('Tidak ada yang mengucapkannya.')} Beberapa orang merasakan hal yang sama dan mengira hanya dirinya. Timmu butuh tempat rutin untuk keluhan kecil, lima menit saja.`,
           `${b('Sudah diucapkan, tetapi terdengar seperti mengeluh.')} Kalimatnya mungkin tidak membawa contoh. “Capek dengan modul jadwal” mudah diabaikan. “Dua tiket pekan ini tertahan di sana” lebih sulit.`,

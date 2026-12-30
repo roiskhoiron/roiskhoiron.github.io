@@ -60,7 +60,8 @@ export const points: Point[] = [
       { id: 'mengapa', title: 'Yang membuat kakimu berat', body:
         p('Ada bisikan bahwa reviewer harus terlihat yakin. Kalau kamu menarik komentar, nanti yang berikutnya tidak dipercaya. Ada juga pilihan yang lebih nyaman: diam-diam memperbaiki, atau berharap ia menyadarinya sendiri.',
           'Dari kursinya, keadaan terlihat lain. Ia sudah menghabiskan sore untuk komentarmu dan melihat kodenya memburuk. Ia tidak berani mengatakannya, sebab mungkin memang ia yang kurang mengerti. Selama kamu diam, ia menyimpulkan bahwa kode yang berantakan itulah yang kamu inginkan. Pelajaran itu akan ia bawa ke fitur berikutnya.',
-          'Jadi yang kamu timbang sebenarnya rasa malu selama satu menit melawan kebiasaan yang bisa menetap berbulan-bulan.') +
+          'Jadi yang kamu timbang sebenarnya rasa malu selama satu menit melawan kebiasaan yang bisa menetap berbulan-bulan.',
+          'Dilihat dari sisi itu, berjalan ke mejanya termasuk pekerjaan paling murah yang bisa kamu lakukan pagi ini.') +
         vs('Diam dan mengulang, dari dua kursi', 'Kalau kamu diam', 'Kalau kamu mengulang',
           ['Kamu aman dari rasa malu', 'Kamu malu sekitar satu menit'],
           ['Ia mengira standarnya memang begitu', 'Ia tahu mana yang penting'],
@@ -135,7 +136,8 @@ export const points: Point[] = [
           'Kekuasaannya timpang. “Saran” dari atasan langsung tetap terasa berat, jadi ia perlu menambahkan bahwa menolak sungguh tidak apa-apa, dan membuktikannya.',
           'Timnya hanya dua orang yang duduk bersebelahan. Mereka mungkin cukup saling menoleh.') +
         quote('Label adalah janji kecil: kalau kutulis boleh ditolak, aku tidak akan kecewa saat kamu menolaknya.') +
-        p('Janji itulah yang membuatnya bekerja. Katanya sendiri cuma tiga sampai lima huruf.') },
+        p('Janji itulah yang membuatnya bekerja. Katanya sendiri cuma tiga sampai lima huruf.',
+          'Orang di sekitarmu akan menguji janji itu pada penolakan pertama, jadi jawablah penolakan itu dengan tenang dan singkat.') },
       { id: 'coba', title: 'Percobaan kecil', body:
         p('Ambil satu review lama milikmu yang berisi lebih dari lima komentar. Minta seorang rekan menebak bobot setiap komentar tanpa bertanya kepadamu. Lalu bandingkan dengan jawabanmu.',
           'Setiap tebakan yang meleset adalah tempat di mana penerima aslinya mungkin juga meleset. Kamu tidak perlu menghitung nilainya. Cukup lihat komentar mana yang kamu anggap sambil lalu dan ia anggap genting, lalu bayangkan sore yang dihabiskan seseorang untuk mengerjakannya.') },
@@ -173,7 +175,8 @@ export const points: Point[] = [
       { id: 'pemilik', title: 'Siapa yang akan tinggal di sana', body:
         p('Penulis kode akan merawat bagian itu besok, lusa, dan mungkin tahun depan. Untuk hal yang memang bisa dipilih, wajar kalau pilihannya yang dipakai. Kamu tamu yang memberi tahu bahwa sofanya mungkin lebih enak di dekat jendela.',
           'Orang yang bebas menolak juga lebih ringan menerima. Saran yang diambil dengan sukarela dipahami alasannya, sehingga muncul lagi di pekerjaan berikutnya tanpa diminta. Yang dikerjakan karena takut biasanya berhenti di satu berkas itu saja.',
-          'Kamu juga mendapat keuntungan. Orang yang kemarin bebas menolak saranmu akan lebih percaya ketika hari ini kamu menulis “wajib”.') },
+          'Kamu juga mendapat keuntungan. Orang yang kemarin bebas menolak saranmu akan lebih percaya ketika hari ini kamu menulis “wajib”.',
+          'Kata itu menjadi jarang, sehingga orang berhenti dan membacanya.') },
       { id: 'ganti', title: 'Yang lebih layak dipercaya', body:
         ul('Saran yang baik dibaca karena alasannya, jadi tulis alasannya.',
           'Saran yang ditolak dengan alasan tetap menghasilkan sesuatu: kamu jadi tahu konteksnya.',
@@ -223,7 +226,8 @@ export const points: Point[] = [
           'Ragu antara tanya dan saran: pilih tanya. Pertanyaan bisa naik menjadi saran, sedangkan saran yang keliru harus ditarik.',
           'Merasa semuanya wajib: istirahat lima menit, lalu urutkan dari yang paling merugikan. Biasanya ada jurang yang jelas di tengah daftar.') +
         p('Keraguan tentang kerugian boleh dibawa ke orang yang tahu bisnisnya. Reviewer tidak harus memutuskan semuanya sendirian.',
-          'Pada contoh tadi, orang yang paling tahu tentang kotak yang berpindah alamat adalah petugas pengiriman. Satu pesan kepadanya lebih cepat daripada dua programmer yang berdebat tentang niat pelanggan.') },
+          'Pada contoh tadi, orang yang paling tahu tentang kotak yang berpindah alamat adalah petugas pengiriman. Satu pesan kepadanya lebih cepat daripada dua programmer yang berdebat tentang niat pelanggan.',
+          'Tulis jawabannya di utas supaya tidak ditanyakan lagi.') },
       { id: 'pakai', title: 'Daftar untuk ditempel', body:
         checks('Sebelum menekan Kirim',
           'Setiap komentar punya satu label.',
@@ -271,7 +275,8 @@ export const points: Point[] = [
           'Kalau sebagian besar kabur, periksa ke arah mana kaburnya. Ada orang yang terlalu halus sehingga hal genting terdengar sepele. Ada yang terlalu tegas sehingga selera terdengar genting.',
           'Kalau berbeda-beda menurut penerimanya, tanyakan siapa yang selalu mendapat versi kaburnya.') +
         p('Orang yang terlalu halus jarang ditegur, sebab tidak ada yang merasa disakiti. Padahal bug yang disampaikan sebagai “mungkin, kalau sempat” bisa sampai ke pengguna dengan sangat sopan.',
-          'Pilih satu dari kelima komentar itu dan tulis ulang supaya bobotnya terbaca. Bandingkan panjangnya. Biasanya hanya bertambah beberapa kata.') },
+          'Pilih satu dari kelima komentar itu dan tulis ulang supaya bobotnya terbaca. Bandingkan panjangnya. Biasanya hanya bertambah beberapa kata.',
+          'Itu harga yang ringan.') },
       { id: 'mulai', title: 'Membuka obrolan tanpa membuat aturan', body:
         chat('Usul yang ringan', 'Coba dulu sendiri. Orang lebih mudah meniru daripada disuruh.',
           { who: 'Kamu', text: 'Mulai hari ini komentarku kuberi kata di depan: wajib, saran, atau tanya. Yang saran sungguh boleh ditolak.', me: true },
