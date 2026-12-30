@@ -9,7 +9,7 @@ export const notes: BlogPost[] = [
   "slug": "w25-prolog-angka-tujuh-yang-diketik-tangan",
   "title": "Angka Tujuh yang Kamu Ketik dengan Tangan",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Akar masalah",

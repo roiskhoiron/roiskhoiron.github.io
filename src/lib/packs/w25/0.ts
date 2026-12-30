@@ -28,7 +28,8 @@ export const points: Point[] = [
           ['Setelah ditambah 7 jam', '23.25', 'Masih hari sebelumnya'],
           ['Seandainya ditambah 8 jam', '00.25', 'Hari baru']) +
         p('Makassar delapan jam di depan UTC. Tujuh tidak cukup. Setiap malam, antara tengah malam dan pukul satu, penjualan warung itu tercatat di hari yang salah.',
-          'Gagasan ketiga ada di balik angka tersebut. Tambalanmu tidak gagal total. Ia mengecilkan bugnya. Dulu toko mana pun yang ramai pada pagi hari bisa terkena. Sekarang hanya toko yang jamnya berbeda dan buka lewat tengah malam. Karena korbannya sedikit, bugnya menjadi lebih sulit terlihat.') },
+          'Gagasan ketiga ada di balik angka tersebut. Tambalanmu tidak gagal total. Ia mengecilkan bugnya. Dulu toko mana pun yang ramai pada pagi hari bisa terkena. Sekarang hanya toko yang jamnya berbeda dan buka lewat tengah malam. Karena korbannya sedikit, bugnya menjadi lebih sulit terlihat.',
+          'Seandainya warung itu tutup pukul sepuluh malam, laporannya akan selalu benar dan pesan hari Rabu tadi tidak pernah ada. Kamu akan terus yakin bahwa semuanya beres, sampai ada toko lain yang buka lewat tengah malam.') },
       { id: 'mengapa', title: 'Satu pertanyaan yang dulu terlewat', body:
         p('Kamu bisa mengganti tujuh dengan delapan. Warung itu puas, dan toko pertama rusak lagi. Kamu bisa menulis pengecualian khusus untuk Makassar. Jarimu sempat mengetik ' + c('if') + '. Lalu kamu menghapusnya dan mengambil kertas.') +
         stack('Turun satu lapis setiap kali bertanya', 'Tiga minggu lalu kamu berhenti di lapis ketiga.',
@@ -52,6 +53,10 @@ export const points: Point[] = [
           { who: 'Rekan', text: 'Kalau ditulis, bunyinya apa?' },
           { who: 'Kamu', text: '“Hanya benar untuk toko WIB.”', me: true }) +
         p('Lima kata itu akan membuat pendaftaran toko pertama di Makassar terasa seperti alarm. Gagasan keenam: tambalan boleh dipakai, dan kadang memang cukup, asalkan di sebelahnya tertulis apa yang belum beres, kapan ia gagal, dan siapa yang akan kembali.') },
+      { id: 'kabar', title: 'Pesan balasan untuk warung itu', body:
+        p('Masih ada satu pekerjaan yang tidak menyentuh kode. Pemilik warung menunggu jawaban, dan toko-toko lain di zona yang sama mungkin mengalami hal serupa tanpa menyadarinya.') +
+        quote('“Buku Bapak benar. Penjualan antara pukul 00.00 dan 01.00 selama ini masuk ke hari sebelumnya, karena aplikasi kami belum mengenal jam Makassar. Sekarang sudah. Laporan dua minggu terakhir ikut berubah, dan daftarnya kami kirim.”') +
+        p('Pesan ini lebih berat ditulis daripada “sudah diperbaiki, Pak”. Ia menyebut sebabnya, sejauh mana akibatnya, dan apa yang berubah pada angka lama. Orang yang menerimanya tidak perlu menjumlahkan ulang bukunya setiap malam untuk memastikan.') },
       { id: 'peta', title: 'Mulai dari yang paling mirip denganmu', body:
         story('Enam gagasan, satu perjalanan', 'Setiap titik punya artikel lanjutan yang lebih dalam.',
           { at: '1', title: 'Bug lama kembali', text: 'Dua kasus lebih terang daripada satu.' },
@@ -111,11 +116,16 @@ export const points: Point[] = [
           'Tes: [nama tes], merah sebelum perbaikan.',
           'Belum ditangani: [apa], gagal kalau [keadaan], kembali: [siapa, tiket].') +
         p('Baris terakhir boleh berisi “tidak ada”. Menulis dua kata itu pun berguna, karena berarti kamu sempat memikirkannya.') },
+      { id: 'cukup', title: 'Kapan halaman ini boleh dilewati', body:
+        p('Salah tulis di teks tombol tidak butuh empat pertanyaan. Begitu juga percobaan pribadi, atau bug pada fitur yang akan dimatikan besok. Kalau dipaksakan untuk segalanya, daftar periksa cepat berubah menjadi centang tanpa dibaca.',
+          'Pakai sepenuhnya untuk bug yang menyentuh uang, data orang, atau hitungan yang dipakai di beberapa tempat. Pakai juga setiap kali sebuah bug kembali untuk kedua kalinya, sekecil apa pun. Kedatangan kedua adalah cara bug berkata bahwa jawabanmu yang pertama belum selesai.') },
+      { id: 'obrol', title: 'Kalau tim ingin segera menutupnya', body:
+        p('Kadang yang menahan pertanyaan “mengapa sekali lagi” adalah papan yang harus hijau sebelum rapat. Kamu bisa mengusulkan jalan tengah: tutup tiket gejalanya, buka tiket baru untuk penyebabnya, dan tautkan keduanya. Papannya jujur, dan pekerjaan yang tersisa punya tempat tinggal.') },
       { id: 'langkah', title: 'Latihan dengan satu tiket lama', body:
         p('Buka papan tiketmu dan pilih satu bug yang kamu tutup bulan lalu. Isi templat di atas untuknya, sekarang, dari ingatan dan dari kodenya.') +
         ul('Kalau semuanya terisi dengan mudah, kamu punya contoh bagus untuk ditunjukkan kepada tim.',
           'Kalau baris sebab hanya berisi gejalanya, tanyakan “mengapa” sekali lagi.',
-          'Kalau baris tes kosong, itu pekerjaan kecil yang masih murah minggu ini juga.',
+          'Kalau baris tes kosong, itu pekerjaan kecil yang masih murah kalau dikerjakan sekarang.',
           'Kalau baris terakhir membuatmu gelisah, tulis tiga keterangannya di kode sebelum makan siang.') +
         p('Tiket itu boleh tetap hijau setelahnya. Bedanya, sekarang warna hijau itu sudah pernah ditanyai, dan ia bisa menjawab.') },
     ],

@@ -8,7 +8,7 @@ export const entries: PointEntry[] = [
   "slug": "w25-prolog-angka-tujuh-yang-diketik-tangan",
   "title": "Angka Tujuh yang Kamu Ketik dengan Tangan",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Akar masalah",
@@ -563,7 +563,7 @@ export const entries: PointEntry[] = [
   "slug": "w25-38-satu-halaman-sebelum-menutup-bug",
   "title": "Satu Halaman Sebelum Kamu Menutup Tiket Bug",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Ringkasan",
