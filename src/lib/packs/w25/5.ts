@@ -22,19 +22,23 @@ export const points: Point[] = [
           row(node('Perbaiki'), arr(), node('Tes', 'langsung hijau'), arr(), node('Menjaga?', 'belum tahu'))) },
       { id: 'kedua', title: 'Tes kedua untuk orang yang sedang baik-baik saja', body:
         p('Ada satu hal lagi sebelum kodenya disentuh. Toko pertama yang dulu melapor berada di zona WIB, dan laporannya sekarang benar. Perbaikanmu tidak boleh merusaknya. Jadi tulis tes untuk penjualan pukul 06.40 di toko WIB. Tes ini langsung hijau, dan tugasnya adalah tetap hijau.',
-          'Tanpa tes ini, godaan mengganti tujuh menjadi delapan akan lolos tanpa hambatan. Warung di Makassar puas, sedangkan toko di Bandung mulai kehilangan penjualan malamnya ke hari berikutnya.') +
+          'Apakah itu cukup? Coba bayangkan jalan pintas yang paling menggoda, yaitu mengganti tujuh dengan delapan. Warung di Makassar langsung puas, sedangkan penjualan larut malam toko di Bandung mulai pindah ke hari berikutnya. Mari lihat tes mana yang akan memergokinya.') +
         table(['Tes', 'Sebelum', 'Kalau 7 diganti 8', 'Perbaikan sungguhan'],
           ['Makassar, 00.25', 'Merah', 'Hijau', 'Hijau'],
           ['WIB, 06.40', 'Hijau', 'Hijau', 'Hijau'],
           ['WIB, 23.30', 'Hijau', 'Merah', 'Hijau']) +
-        p('Baris ketiga menarik. Penjualan pukul 06.40 ternyata tidak menangkap jalan pintas itu, karena ditambah delapan jam pun harinya tetap sama. Penjualan pukul 23.30 menangkapnya. Pilihlah waktu yang berada di dekat batas hari, dari kedua sisinya.') },
+        p('Baris ketiga menarik. Penjualan pukul 06.40 ternyata tidak menangkap jalan pintas itu, karena ditambah delapan jam pun harinya tetap sama. Penjualan pukul 23.30 menangkapnya, jadi tes itu ikut ditulis. Pilihlah waktu yang berada di dekat batas hari, dari kedua sisinya.') },
       { id: 'baru', title: 'Barulah perbaikannya', body:
         p('Setiap toko mendapat kolom ' + c('zona_waktu') + ', misalnya ' + c('Asia/Makassar') + '. Di PostgreSQL, dengan kolom waktu bertipe ' + c('timestamptz') + ', baris laporannya menjadi:') +
         pre('WHERE DATE(waktu AT TIME ZONE toko.zona_waktu) = :tanggal') +
-        p('Hasilnya adalah tanggal menurut jam dinding toko itu. Ketiga tes hijau, dan kali ini hijaunya punya cerita. Kamu melihat sendiri salah satunya berubah warna karena baris ini.') },
+        p('Hasilnya adalah tanggal menurut jam dinding toko itu. Ketiga tes hijau, dan kali ini hijaunya punya cerita. Kamu melihat sendiri salah satunya berubah warna karena baris ini.',
+          'Setelah itu tesnya disimpan bersama kode, dan dijalankan setiap kali ada perubahan. Setahun lagi, seseorang yang belum pernah mendengar soal kopi pukul 00.25 mungkin merapikan bagian laporan. Kalau ia tidak sengaja membawa angka tujuh kembali, ia akan tahu sebelum pemilik warung tahu.') },
       { id: 'harga', title: 'Harga yang perlu disebut', body:
         p('Satu baris tadi hanya ujungnya. Kolom baru harus diisi untuk semua toko lama, dan sebagian lokasinya tidak jelas sehingga pemiliknya perlu dihubungi. Angka tujuh ternyata sudah disalin ke laporan bulanan dan ekspor. Beberapa laporan lama angkanya berubah, dan seseorang harus menjelaskannya kepada pengguna.',
           'Pekerjaan seperti itu bisa memakan beberapa hari, dibandingkan beberapa menit untuk tambalan. Sebutkan harganya sejak awal kepada tim supaya tidak ada yang merasa ditipu oleh kata “cuma zona waktu”. Tesnya sendiri hanya sebagian kecil dari harga itu, dan ia yang membuat sisa pekerjaannya berani dilakukan.') },
+      { id: 'rasa', title: 'Kenapa urutannya terasa terbalik', body:
+        p('Hampir semua dorongan alami mengarah ke sebaliknya. Kamu baru saja menemukan penyebabnya, kepalamu panas oleh rasa lega, dan perbaikannya ada di ujung jari. Menulis tes pada saat itu seperti diminta mencuci piring ketika makanannya baru dihidangkan.',
+          'Tolong ingat bahwa selera itu juga yang membuat tes jarang ditulis sesudahnya. Setelah bugnya hilang, rasa mendesaknya ikut hilang. Dengan menaruh tes di depan, kamu meminjam semangat memperbaiki untuk mengerjakan bagian yang tidak pernah punya semangat sendiri.') },
       { id: 'batas', title: 'Kalau tesnya sulit ditulis', body:
         p('Kadang bugnya tinggal di tempat yang sukar dijangkau tes otomatis, misalnya tampilan di satu merek HP atau pesan dari layanan pihak lain. Prinsipnya tetap bisa dipakai dengan tangan: tulis langkahnya, lakukan sebelum perbaikan, lihat gagal, lalu lakukan lagi sesudahnya.',
           'Dan kalau kerugian sedang berjalan setiap menit, hentikan dulu dengan cara tercepat. Tes bisa ditulis sesudahnya, asalkan kamu sempat mencabut perbaikannya sebentar untuk melihat warna merah itu.',
@@ -64,7 +68,7 @@ export const points: Point[] = [
         table(['Pesan di layar', 'Artinya', 'Yang dilakukan'],
           ['Diharapkan 2, keluar 3', 'Merah yang benar', 'Lanjut ke perbaikan'],
           ['hitungMalam is not a function', 'Salah nama atau salah impor', 'Betulkan tesnya'],
-          ['Diharapkan 2, keluar NaN', 'Format tanggal di tes keliru', 'Betulkan datanya'],
+          ['Invalid Date', 'Format tanggal di tes keliru', 'Betulkan datanya'],
           ['Waktu habis, tidak ada jawaban', 'Tes menunggu server yang tidak menyala', 'Panggil fungsinya langsung']) +
         p('Ukurannya sederhana: apakah angka yang salah di layar sama dengan angka yang salah di laporan pengguna? Tiga malam di tagihan, tiga malam di terminal. Kalau berbeda, kamu sedang melihat masalah lain.') },
       { id: 'tanda', title: 'Tanda kamu hampir melewatkan momen ini', body:
@@ -80,6 +84,10 @@ export const points: Point[] = [
           b('Tambahkan satu tamu yang selama ini benar.') + ' Kalau ada. Di sini ternyata tidak ada: semua tamu kelebihan satu malam, dan yang lain belum sadar.',
           b('Simpan tesnya terpisah dari perbaikan.') + ' Satu commit untuk tes, satu lagi untuk perbaikannya, supaya orang lain bisa mengulang urutan ini. Kalau server CI-mu menolak commit yang merah, kirim keduanya bersamaan.') +
         p('Langkah keempat kadang membuka hal yang lebih besar daripada bugnya. Kalau semua tamu ditagih lebih, urusannya sudah menyangkut pengembalian uang, dan pemilik penginapan perlu tahu hari ini juga.') },
+      { id: 'godaan', title: 'Godaan untuk melonggarkan tesnya', body:
+        p('Ada satu momen kecil yang perlu diwaspadai. Kadang tesnya merah dengan angka yang tidak kamu duga, misalnya empat malam, bukan tiga. Reaksi yang mudah adalah mengubah datanya sampai keluar tiga, supaya cocok dengan cerita yang sudah kamu susun.',
+          'Tahan dulu. Angka empat itu sedang memberi tahu sesuatu. Mungkin ada pembulatan jam, mungkin tamu masuk lewat tengah malam. Tes yang membantah penjelasanmu sebelum kode diubah telah menghemat satu perbaikan yang keliru.',
+          'Kalau kamu perlu sepuluh menit lagi untuk memahami angka itu, pakailah. Bugnya sudah ditangkap dan tidak akan lari ke mana-mana.') },
       { id: 'cerita', title: 'Menjelaskan kepada orang yang tidak menulis kode', body:
         p('Pemilik penginapan mungkin ikut melihat layarmu dan bertanya hal yang sama. Kamu bisa menjawab tanpa istilah apa pun:') +
         quote('“Ini mesin hitungnya kusuruh menghitung tagihan Bapak tadi. Jawabannya masih salah, sama seperti di tagihan. Setelah kubetulkan, kusuruh menghitung lagi. Mulai sekarang ia menghitung ulang setiap kali aplikasinya kami ubah.”') +
@@ -105,7 +113,8 @@ export const points: Point[] = [
           'Kamu membetulkannya, lalu menulis tes ini:') +
         pre("test('voucher bisa dipakai sebelum habis masa berlaku', () => {\n  const v = { sampai: '2027-06-30' };\n  assert.equal(bisaDipakai(v, '2027-06-29T13:00'), true);\n});") +
         p('Hijau. Rapi. Dan sama sekali tidak menjaga apa pun, karena tanggal 29 dari dulu memang diterima. Kalau bulan depan seseorang mengembalikan bug itu tanpa sengaja, tes ini tetap hijau.',
-          'Seandainya tesnya dijalankan ketika bugnya masih ada, kamu akan langsung heran: “Lho, kok hijau?” Keheranan itu menuntunmu mengganti 29 menjadi 30, dan barulah muncul merah yang sebenarnya.') +
+          'Seandainya tesnya dijalankan ketika bugnya masih ada, kamu akan langsung heran: “Lho, kok hijau?” Keheranan itu menuntunmu mengganti 29 menjadi 30, dan barulah muncul merah yang sebenarnya.',
+          'Perhatikan bahwa penulisnya tidak malas. Ia menulis tes, memberi nama yang masuk akal, dan memilih tanggal yang wajar. Yang tidak ia miliki hanyalah kesempatan untuk melihat dirinya keliru.') +
         vs('Tes yang mirip, nasib yang berbeda', 'Tanggal 29', 'Tanggal 30',
           ['Hijau sebelum perbaikan', 'Merah sebelum perbaikan'],
           ['Hijau sesudahnya', 'Hijau sesudahnya'],
@@ -121,6 +130,9 @@ export const points: Point[] = [
         p('Kamu mungkin mewarisi ratusan tes yang selalu hijau. Tidak perlu mencurigai semuanya. Pilih satu bagian yang paling penting, lalu rusak kodenya dengan sengaja di komputermu sendiri. Balik satu perbandingan, hapus satu baris, ganti satu angka. Jalankan tesnya.',
           'Kalau ada yang merah, bagian itu dijaga. Kalau semuanya tetap hijau, kamu baru menemukan alarm tanpa baterai. Kembalikan kodenya sebelum melakukan hal lain.',
           'Ada alat yang melakukan ini secara otomatis, biasanya disebut mutation testing. Untuk memulai, tanganmu sendiri sudah cukup.') },
+      { id: 'tinjau', title: 'Saat meninjau pekerjaan rekan', body:
+        p('Prinsip ini memberi satu pertanyaan yang ringan untuk dipakai ketika memeriksa perbaikan orang lain: “Tesnya merah tanpa perubahan ini?” Kamu bahkan bisa memeriksanya sendiri. Ambil cabangnya, batalkan berkas perbaikannya saja, lalu jalankan tesnya.',
+          'Kalau tetap hijau, sampaikan sebagai temuan, tanpa nada menguji. “Waktu perbaikannya kucabut, tesnya masih lolos. Mungkin tanggalnya perlu digeser ke hari terakhir?” Orang biasanya berterima kasih, karena kesalahan ini hampir tidak mungkin terlihat dari membaca kode tesnya saja.') },
       { id: 'lain', title: 'Di luar kode', body:
         p('Pengelola gedung menguji genset dengan sengaja memutus listrik pada hari yang tenang. Penjaga toko menguji detektor uang palsu dengan contoh yang memang palsu. Bendahara menguji cadangan data dengan mencoba memulihkannya. Semua itu terasa seperti mencari-cari masalah, dan semuanya lebih murah daripada tahu saat dibutuhkan.') },
       { id: 'batas', title: 'Yang tidak dijanjikan', body:
@@ -157,12 +169,15 @@ export const points: Point[] = [
           { at: 'Bulan ke-2', title: 'Hilang', text: 'Versi barunya memakai > lagi. Terlihat wajar, tidak ada yang protes.', tag: 'kembali', mood: 'down' },
           { at: 'Bulan ke-4', title: 'Ditolak', text: 'Seorang pendonor yang sudah antre sejak pagi disuruh pulang.', mood: 'down' }) +
         p('Rekan yang merapikan kode itu tidak ceroboh. Ia tidak punya cara mengetahui bahwa satu karakter di sana pernah menjadi keluhan. Tes adalah satu-satunya catatan yang akan menghentikannya tepat ketika ia mengetik tanda yang salah.') },
+      { id: 'percaya', title: 'Yang ikut hilang: rasa penasaran', body:
+        p('Menulis tes sambil bugnya masih hangat sering memunculkan pertanyaan tambahan. Bagaimana kalau pendonor mendaftar untuk minggu depan, dihitung dari hari ini atau dari hari donornya? Bagaimana kalau tanggal donor terakhirnya kosong karena baru pertama kali?',
+          'Pertanyaan seperti itu muncul karena tes memaksamu menyebutkan kasus dengan tanggal yang jelas. Seminggu kemudian kamu akan menulis satu tes seadanya, memenuhi janji, dan tidak penasaran lagi. Dua kasus tadi akan ditemukan oleh pendonor.') },
       { id: 'kapan', title: 'Kapan menyusul memang pilihan yang benar', body:
         p('Kalau kerugian terus bertambah setiap menit, perbaiki dan rilis dulu. Petugas donor yang menghadapi empat puluh orang di aula tidak peduli pada tesmu.',
           'Ada juga perubahan yang tidak butuh tes baru, misalnya salah tulis di teks tombol, atau kode percobaan yang dibuang besok.',
           'Kalau memang harus menyusul, ubah kata itu menjadi janji yang punya bentuk. Biarkan tiketnya tetap terbuka, tulis siapa dan kapan, dan simpan angka kasusnya selagi ingat:') +
         quote('“Sudah dirilis. Tes belum ada. Besok pagi kutulis: terakhir donor 1 April, daftar 31 Mei, tepat 60 hari, harus diterima. Tiket ini belum kututup.”') +
-        p('Versi ini jauh lebih mungkin ditepati, karena separuh pekerjaannya sudah selesai di dalam kalimatnya.') },
+        p('Versi ini jauh lebih mungkin ditepati. Kasusnya sudah lengkap dengan tanggal, sehingga orang lain pun bisa mengerjakannya. Artinya separuh pekerjaannya sudah selesai di dalam kalimatnya.') },
       { id: 'susul', title: 'Kalau kamu sedang menyusulkan', body:
         p('Tes yang ditulis belakangan masih bisa dibuktikan. Caranya, rusak dulu kodenya untuk sementara.') +
         ol('Tulis tesnya dengan kasus asli, lalu jalankan. Hijau.',
@@ -194,7 +209,8 @@ export const points: Point[] = [
       { id: 'tiga', title: 'Langkah 3: tes untuk yang sekarang sudah benar', body:
         p('Sebagian besar patungan selama ini tidak bermasalah. Tagihan 90.000 bertiga menghasilkan 30.000 per orang, pas. Jaga keadaan itu:') +
         pre("test('patungan 90.000 bertiga tetap rata', () => {\n  assert.deepEqual(bagi(90000, 3), [30000, 30000, 30000]);\n});") +
-        p('Langsung hijau, dan memang begitu seharusnya. Tes ini mewakili semua orang yang tidak pernah melapor karena tidak punya alasan untuk melapor. Merekalah yang paling mudah terkena dampak perbaikan yang terburu-buru.') },
+        p('Langsung hijau, dan memang begitu seharusnya. Tes ini mewakili semua orang yang tidak pernah melapor karena tidak punya alasan untuk melapor. Merekalah yang paling mudah terkena dampak perbaikan yang terburu-buru.',
+          'Memilih kasusnya tidak perlu lama. Tanyakan, “Keadaan seperti apa yang paling sering terjadi dan hari ini berjalan lancar?” Untuk patungan, jawabannya tagihan yang habis dibagi. Untuk ongkos kirim, mungkin alamat dalam kota. Untuk jadwal, mungkin hari kerja biasa.') },
       { id: 'empat', title: 'Langkah 4: perbaiki, dengan satu kesalahan di tengah jalan', body:
         p('Ide pertama biasanya seperti ini: orang terakhir menanggung kekurangannya, jadi tambahkan satu rupiah kepadanya.') +
         pre('hasil[orang - 1] += 1;   // jangan ditiru') +
@@ -210,6 +226,10 @@ export const points: Point[] = [
           ['Hijau', 'Hijau', 'Beres untuk dua kasus ini']) +
         p('Baris kedua adalah alasan seluruh urutan ini ada. Dari sisi pelapor, baris kedua dan keempat terlihat sama persis. Hanya tes untuk kasus lama yang bisa membedakannya.',
           'Perhatikan pula bunyi baris terakhir: “untuk dua kasus ini”. Sisa dua rupiah belum dicoba. Kalau ingin lebih yakin, tambahkan 100.000 untuk tujuh orang, yang sisanya lima.') },
+      { id: 'rilis', title: 'Sebelum mengabari pelapor', body:
+        p('Kode yang baru membagi tagihan berikutnya dengan benar. Tagihan lama yang tersimpan dengan 33.333 tiga kali masih kurang serupiah di basis data, dan statusnya tetap belum lunas. Lima langkah tadi tidak menyentuhnya.',
+          'Jadi tambahkan satu pertanyaan: apakah ada data yang sudah telanjur salah? Kalau ada, hitung jumlahnya, tentukan cara membetulkannya, dan catat sebagai pekerjaan tersendiri. Untuk patungan, mungkin cukup menandai lunas semua tagihan yang selisihnya serupiah atau dua rupiah, setelah pemilik aplikasinya setuju.',
+          'Baru setelah itu kabarmu kepada kasir bisa berbunyi utuh: yang baru sudah benar, yang lama sedang dirapikan.') },
       { id: 'pakai', title: 'Daftar periksa untuk bugmu', body:
         checks('Lima langkah',
           'Tes ditulis dari kasus yang dilaporkan, dengan angka aslinya.',
@@ -258,6 +278,9 @@ export const points: Point[] = [
         fig('Dari keluhan menjadi surat', 'Nomor tiket cukup ditaruh di komentar.',
           row(node('Keluhan', 'nenekku ditagih penuh semalam'), arr(), node('Kasus', 'lansia, 21.10, setengah harga'), arr(), node('Nama tes', 'kalimat yang menjelaskan aturannya', true))) +
         p('Kalau nanti tes itu merah di tangan orang lain, ia tidak perlu mencarimu untuk bertanya apakah tesnya boleh dihapus.') },
+      { id: 'tanya', title: 'Tanyakan juga kepada timmu', body:
+        p('Pertanyaan pertama menarik kalau diajukan saat makan siang: “Tes apa yang pernah menyelamatkan kalian?” Biasanya seseorang langsung bercerita dengan semangat, dan yang lain baru tahu bahwa aturan itu ada.',
+          'Kalau meja mendadak sunyi, jangan buru-buru menyimpulkan bahwa timnya buruk. Bisa jadi tesnya bekerja diam-diam dan tidak pernah dibicarakan. Bisa juga memang belum ada. Kedua jawaban itu memberi kalian bahan untuk satu tes berikutnya.') },
       { id: 'terima', title: 'Yang tidak perlu kamu sesali', body:
         p('Kalau jawabanmu didominasi kolom kiri, kamu berada di tempat yang ramai. Banyak aplikasi berjalan bertahun-tahun dengan sedikit tes, dan orang-orangnya tetap bekerja dengan baik. Mengejar semuanya sekaligus juga jarang berhasil. Proyek “kita lengkapi semua tes” biasanya berhenti pada minggu kedua.',
           'Yang bertahan adalah kebiasaan kecil: setiap bug yang datang meninggalkan satu tes. Setelah setahun, bagian yang sering rusak menjadi bagian yang paling dijaga, tanpa ada yang merencanakannya.') },
