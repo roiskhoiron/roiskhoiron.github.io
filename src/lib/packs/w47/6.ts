@@ -95,7 +95,8 @@ export const points: Point[] = [
       { id: 'jaga', title: 'Supaya “oke” tetap berarti', body:
         p('“Oke” yang tulus tidak punya ekor. Jangan menambahkan “terserah kamu saja”, dan jangan mengungkitnya saat kamu ingin menang di perselisihan berikutnya. Mengalah yang ditagih kembali berubah menjadi utang, dan rekanmu tidak pernah merasa meminjam.',
           'Kadang kamu punya sedikit saran walau siap mengalah. Sebutkan sekali, dengan penanda yang jelas: “Aku lebih suka yang pendek karena layar kecil, tapi keputusannya di kamu.” Setelah itu benar-benar lepaskan.',
-          'Satu pengecualian: kalau kamu menjawab “oke” karena lelah atau takut, sementara dua pertanyaan tadi berkata seharusnya bertahan, jawaban itu perlu ditarik. Kembalilah hari ini juga. “Aku berubah pikiran soal yang tadi, boleh lima menit?” masih murah diucapkan sekarang, dan mahal setelah rilis.') },
+          'Satu pengecualian: kalau kamu menjawab “oke” karena lelah atau takut, sementara dua pertanyaan tadi berkata seharusnya bertahan, jawaban itu perlu ditarik. Kembalilah hari ini juga. “Aku berubah pikiran soal yang tadi, boleh lima menit?” masih murah diucapkan sekarang, dan mahal setelah rilis.') +
+        p('Menarik kembali persetujuan memang canggung. Rekanmu akan lebih memaklumi satu koreksi yang datang cepat daripada satu penyesalan yang datang bersama laporan pelanggan.') },
     ],
   },
   {
@@ -209,7 +210,8 @@ export const points: Point[] = [
         fig('Berhenti di “ya” pertama', 'Urutannya penting. Kerugian orang lain diperiksa lebih dulu daripada kenyamanan kalian.',
           row(ask('Ada yang dirugikan, atau sulit dibalik?'), arr('ya'), node('Bertahan', 'dengan bukti', true)),
           row(ask('Mudah diganti, atau dirawat orang lain?'), arr('ya'), node('Mengalah', 'sepenuhnya')),
-          row(ask('Tidak tahu?'), arr(), node('Coba kecil', 'dengan tanggal'))) },
+          row(ask('Tidak tahu?'), arr(), node('Coba kecil', 'dengan tanggal'))) +
+        p('Pertanyaan ketiga dan keempat sengaja datang belakangan. Kalau kamu mulai dari sana, hampir semua hal terlihat mudah diganti, dan kerugian orang lain tidak pernah sempat diperiksa.') },
       { id: 'contoh', title: 'Tiga perselisihan, tiga jawaban', body:
         p('Kamu dan tim membuat aplikasi pembayaran tagihan listrik. Dalam satu hari kamu tidak setuju pada tiga hal.') +
         table(['Usul rekanmu', 'Cek satu menit', 'Jawaban'],
@@ -294,7 +296,8 @@ export const points: Point[] = [
         p('Dari dua kejadian tadi, tulis dua kalimat dan simpan di tempat yang mudah terlihat:') +
         ol('“Aku perlu bicara kalau ...” Misalnya: kalau ada pertanyaan soal data yang dijawab dengan hening.',
           '“Aku perlu berhenti kalau ...” Misalnya: kalau yang masih peduli tinggal kami berdua.') +
-        p('Buat sesederhana mungkin, supaya masih teringat saat jantungmu sedang berdebar. Periksa lagi dalam sebulan: apakah salah satunya sempat menolongmu? Kalau tidak, gantilah tandanya. Kalimat yang tidak pernah terpakai biasanya terlalu umum, atau milik orang lain.') },
+        p('Buat sesederhana mungkin, supaya masih teringat saat jantungmu sedang berdebar. Periksa lagi dalam sebulan: apakah salah satunya sempat menolongmu? Kalau tidak, gantilah tandanya. Kalimat yang tidak pernah terpakai biasanya terlalu umum, atau milik orang lain.') +
+        p('Lakukan sendiri dulu, tanpa diumumkan. Kalau sudah terbukti menolong, ceritakan kepada satu rekan.') },
     ],
   },
 ];

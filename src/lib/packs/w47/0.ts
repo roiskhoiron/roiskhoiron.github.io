@@ -23,7 +23,8 @@ export const points: Point[] = [
       { id: 'utas', title: 'Rabu, empat puluh balasan', body:
         p('Pada hari ketiga, utas itu memuat potongan kode, tangkapan layar, dan kalimat “seperti yang sudah kujelaskan”. Rekan lain sudah lama berhenti membacanya. Fiturnya belum bergerak.',
           'Anehnya, kalian duduk berdekatan. Kamu bisa mendengar ketikannya dari kursimu. Sebuah pertanyaan pendek bisa diucapkan tanpa berdiri, dan tidak ada yang mengucapkannya.',
-          'Gagasan pertama lahir dari pemandangan ini: panjang utas adalah tanda. Selama balasan membawa hal baru, tulisan masih bekerja. Begitu alasan yang sama muncul kedua kalinya, tulisan sudah selesai menjalankan tugasnya, dan kalian perlu cara lain. Tim yang menyepakati batasnya saat masih akur tidak perlu berdebat tentang kapan harus berhenti berdebat.') },
+          'Gagasan pertama lahir dari pemandangan ini: panjang utas adalah tanda. Selama balasan membawa hal baru, tulisan masih bekerja. Begitu alasan yang sama muncul kedua kalinya, tulisan sudah selesai menjalankan tugasnya, dan kalian perlu cara lain. Tim yang menyepakati batasnya saat masih akur tidak perlu berdebat tentang kapan harus berhenti berdebat.') +
+        p('Biayanya tidak hanya tiga hari. Rekan yang menyaksikan dari jauh ikut belajar bahwa berkomentar bisa berujung seperti itu. Pada review berikutnya mereka akan menulis “sip” dan menyimpan keraguannya sendiri.') },
       { id: 'menang', title: 'Rabu malam, mencari celah', body:
         p('Di tempat tidur kamu membuka utas itu lagi. Di balasan terakhirnya ada kata “pasti”, dan kata itu bisa diserang. Kamu menyusun kalimat yang tajam, menghaluskannya, membayangkan ia tidak bisa menjawab.',
           'Kemudian muncul pertanyaan yang tidak kamu undang: selama tiga hari ini, adakah satu kalimatnya yang kamu baca untuk dimengerti?') +
@@ -41,7 +42,8 @@ export const points: Point[] = [
           ['Tahan atau tidak?', 'Kejadian buruk mana yang lebih sering?'],
           ['Siapa yang benar?', 'Siapa yang tahu jawabannya?'],
           ['Dua kubu', 'Dua kekhawatiran tentang salon yang sama']) +
-        p('Ini titik baliknya. Kalian berselisih soal cara karena masing-masing menjaga dari masalah yang berbeda. Pertanyaan di kolom kanan bisa dijawab, dan jawabannya tidak ada pada kalian berdua.') },
+        p('Ini titik baliknya. Kalian berselisih soal cara karena masing-masing menjaga dari masalah yang berbeda. Pertanyaan di kolom kanan bisa dijawab, dan jawabannya tidak ada pada kalian berdua.') +
+        p('Perhatikan bahwa kamu belum berubah pikiran. Kamu masih boleh lebih menyukai caramu sendiri. Yang berubah adalah gambaranmu tentang rekanmu: tadinya orang yang mempersulit, sekarang orang yang sedang menjaga kursi kosong di sebuah salon kecil.') },
       { id: 'warung', title: 'Kamis siang, bangku di depan warung', body:
         chat('Lima belas menit, dipadatkan', 'Percakapan contoh.',
           { who: 'Kamu', text: 'Aku sebutkan maksudmu dulu, ya. Kamu takut kursinya kelihatan penuh padahal orangnya sudah pergi.', me: true },
@@ -62,7 +64,8 @@ export const points: Point[] = [
       { id: 'pilih', title: 'Beberapa pekan kemudian', body:
         p('Kalian berselisih lagi, tentu saja. Suatu hari soal nomor telepon pelanggan yang ikut tersimpan di log, dan kamu bertahan sampai nomor itu dihapus dari sana. Esoknya soal nama sebuah fungsi, dan kamu hanya menjawab “oke”.',
           'Rekanmu heran. Kamu menjelaskan bahwa ada dua pertanyaan yang kamu pakai: ' + b('siapa yang rugi kalau ini keliru, dan seberapa sulit mengubahnya nanti') + '. Nomor yang tersebar tidak bisa ditarik pulang. Nama fungsi bisa diganti sebelum makan siang.',
-          'Itu gagasan keenam, dan ia menjaga lima gagasan sebelumnya tetap waras. Tanpa saringan ini, kamu akan mengajak orang ke warung untuk setiap nama variabel, dan tidak akan ada lagi yang mau ikut.') },
+          'Itu gagasan keenam, dan ia menjaga lima gagasan sebelumnya tetap waras. Tanpa saringan ini, kamu akan mengajak orang ke warung untuk setiap nama variabel, dan tidak akan ada lagi yang mau ikut.') +
+        p('Rekanmu mengangguk dan mulai memakai saringan yang sama. Perselisihan kalian tidak berkurang banyak. Umurnya yang memendek, dan setelahnya kalian masih makan siang di meja yang sama.') },
       { id: 'mulai', title: 'Mulai dari mana', body:
         table(['Kalau hari ini kamu...', 'Baca gagasan'],
           ['Menatap utas yang tidak ada ujungnya', '1. Utas memanjang'],
@@ -86,7 +89,8 @@ export const points: Point[] = [
         ol('Kalau alasan yang sama muncul dua kali, tulisannya sudah selesai bekerja. Ganti caranya.',
           'Sebutkan maksud lawan bicaramu sampai ia berkata “iya, itu”. Baru sampaikan maksudmu.',
           'Bertahan untuk yang merugikan orang atau sulit dibalik. Sisanya boleh dilepas dengan tulus.') +
-        p('Kalau hanya sempat memakai satu, pakai yang kedua. Ia memperlambatmu tepat ketika kamu ingin melaju, dan sering membuka bahwa kalian sedang membantah hal yang berbeda.') },
+        p('Kalau hanya sempat memakai satu, pakai yang kedua. Ia memperlambatmu tepat ketika kamu ingin melaju, dan sering membuka bahwa kalian sedang membantah hal yang berbeda.') +
+        p('Tiga kalimat itu juga bisa dipakai untuk menjelaskan caramu kepada rekan baru. Ceritakan saat tidak ada yang sedang berselisih, supaya tidak terdengar seperti teguran.') },
       { id: 'lapis', title: 'Bagaimana keenamnya saling menopang', body:
         stack('Berbeda pendapat dengan tenang', 'Dibaca dari bawah. Lapisan bawah membuat lapisan di atasnya mungkin.',
           { name: 'Catatan', does: 'Keputusan, alasan, pengorbanan, syarat tinjau.', without: 'perselisihan yang sama kembali tahun depan' },
@@ -103,7 +107,8 @@ export const points: Point[] = [
           ['Alasannya lebih kuat', '“Alasanmu soal [hal] lebih kuat. Kita pakai caramu.”'],
           ['Harus bertahan', '“Aku keberatan karena [orang] bisa [akibat]. Bagaimana kalau [jalan lain]?”'],
           ['Keputusan lama ditanyakan lagi', '“Bisa. Apa yang berubah sejak kita putuskan?”']) +
-        p('Ubah kata-katanya sampai terdengar seperti kamu. Kalimat pinjaman yang terlalu rapi membuat orang merasa sedang menghadapi naskah.') },
+        p('Ubah kata-katanya sampai terdengar seperti kamu. Kalimat pinjaman yang terlalu rapi membuat orang merasa sedang menghadapi naskah.') +
+        p('Kalau ragu memilih, ambil yang kedua. Pertanyaan tentang kejadian buruk hampir tidak pernah salah tempat, dan jawabannya memberi tahu kalimat mana yang kamu perlukan sesudahnya.') },
       { id: 'periksa', title: 'Daftar periksa', body:
         checks('Sebelum mengirim balasan berikutnya',
           'Balasan ini membawa hal yang belum disebut.',
@@ -126,7 +131,8 @@ export const points: Point[] = [
         ul('Siapa rekan yang pendapatnya paling sering kamu baca sambil menyiapkan bantahan?',
           'Kapan terakhir kali kamu berubah pikiran, dan apakah orangnya tahu?',
           'Keputusan mana yang kamu buat bulan ini dan hanya tersimpan di kepalamu?') +
-        p('Nama yang muncul di pertanyaan pertama adalah orang yang tepat untuk latihan berikut ini. Pertanyaan kedua bisa menjadi pesan pendek yang menyenangkan untuk dikirim. Yang ketiga selesai dalam empat baris.') },
+        p('Nama yang muncul di pertanyaan pertama adalah orang yang tepat untuk latihan berikut ini. Pertanyaan kedua bisa menjadi pesan pendek yang menyenangkan untuk dikirim. Yang ketiga selesai dalam empat baris.') +
+        p('Kalau ketiganya sulit dijawab, tidak apa-apa. Biarkan pertanyaannya menemanimu sampai perselisihan berikutnya datang, lalu buka lagi halaman ini.') },
       { id: 'langkah', title: 'Satu utas, hari ini', body:
         p('Cari satu utas yang sudah lewat lima balasan. Kalau kamu ikut di dalamnya, kirim pesan pribadi kepada orangnya:') +
         quote('“Aku mau memastikan sudah menangkap maksudmu soal [topik]. Bisa ngobrol lima belas menit hari ini?”') +
