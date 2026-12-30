@@ -1,4 +1,4 @@
-import { p, ul, ol, b, c, pre, quote, table, vs, checks, story, stack, fig, node, arr, row, cycle, range, quad, receipt } from '../../blog-html';
+import { p, ul, ol, b, c, pre, quote, table, vs, checks, story, fig, node, arr, row, cycle, range, quad, receipt } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -33,6 +33,10 @@ export const points: Point[] = [
         p('Surat yang baik tidak menyembunyikan ongkosnya. Mencatat membuatmu pulang beberapa menit lebih lambat. Bertanya berarti orang lain tahu apa yang belum kamu tahu. Memecah perubahan terasa seperti memperlambat diri, terutama saat semua orang di sekitarmu tampak berlari.',
           'Hasilnya juga datang terlambat. Pekan pertama, catatanmu mungkin memalukan. Biarkan. Nilainya baru terasa ketika masalah yang mirip muncul lagi dan kamu tidak perlu memulai dari nol.') +
         quote('Kebiasaan kecil bekerja seperti menabung receh. Kalau celengannya kamu guncang setiap hari, bunyinya selalu mengecewakan.') },
+      { id: 'alasan', title: 'Mengapa justru empat ini', body:
+        p('Keempatnya punya satu kesamaan: mereka memendekkan jarak antara kejadian dan pemahaman. Pesan error yang dibaca habis mendekatkanmu ke sebabnya. Catatan sore menyimpan pemahaman selagi masih hangat. Simpanan kecil membuatmu tahu persis perubahan mana yang merusak. Batas waktu mencegah kebingungan tinggal terlalu lama di satu kepala.',
+          'Mereka juga tidak bergantung pada bahasa pemrograman atau alat tertentu. Kalau tahun depan kamu pindah tim dan semua teknologinya berganti, keempatnya ikut pindah tanpa perlu dipelajari ulang. Tidak banyak hal di tahun pertama yang umurnya sepanjang itu.',
+          'Kamu boleh menukar salah satunya dengan milikmu sendiri. Syaratnya cukup dua: ia menempel pada sesuatu yang pasti terjadi, dan ia masih sanggup kamu lakukan pada hari rilis.') },
       { id: 'mulai', title: 'Mulai dari satu saja', body:
         p('Memulai keempatnya sekaligus akan mengulang cerita halaman depan tadi. Pilih yang menjawab gangguan terbesarmu saat ini.') +
         ul(b('Sering bingung membaca kegagalan?') + ' Mulai dari pesan error.',
@@ -78,6 +82,10 @@ export const points: Point[] = [
         fig('Dari satu masalah ke petunjuk yang matang', 'Setiap pertemuan menambah satu cabang.',
           row(node('April', 'Sebab: jam server terlambat'), arr(), node('Desember', 'Sebab: kunci baru belum merata', true), arr(), node('Panduan tim', 'Dua sebab, dua cara memeriksa'))) +
         p('Ketika masalah yang sama muncul untuk kedua kalinya, pertimbangkan memindahkannya ke panduan bersama. Rapikan bahasanya, hapus singkatan pribadimu, dan sebut siapa yang dihubungi. Masalah yang mampir dua kali kemungkinan besar akan mampir ke meja orang lain.') },
+      { id: 'dulu', title: 'Yang membuat catatan lama bisa dipakai', body:
+        p('Perhatikan kenapa enam baris berantakan tadi berhasil. Ia memuat pesan aslinya, sehingga bisa ditemukan. Ia memuat angka, yaitu batas lima menit. Ia memuat satu cara memeriksa yang bisa langsung dijalankan. Dan ia menyebut siapa yang akhirnya membereskan.',
+          'Bandingkan dengan catatan yang mungkin juga kamu tulis hari itu: “Masalah mitra sudah beres, ternyata soal server.” Kalimatnya lebih rapi, ejaannya benar, dan delapan bulan kemudian ia hampir tidak menolong siapa pun.',
+          'Jadi ketika menulis dalam keadaan terburu-buru, relakan bahasanya dan selamatkan empat hal itu. Merapikan kalimat bisa dilakukan kapan saja. Angka dan perintah yang tidak tercatat akan hilang bersama hari itu.') },
       { id: 'kosong', title: 'Kalau hasil pencariannya nol', body:
         p('Mungkin kamu membaca ini tanpa folder catatan sama sekali. Coba cari di tempat lain yang tanpa sengaja kamu isi: riwayat obrolan, komentar di tiket, dan pesan simpanan kode. Kata yang dicari sebaiknya potongan pesan aslinya, sebab itulah yang paling mungkin kamu tempel waktu itu.',
           'Kalau tetap nol, selesaikan masalahnya seperti biasa, lalu luangkan dua menit sebelum menutup layar. Tempel pesannya, tulis sebabnya, tulis cara memeriksanya. Salah ketik boleh dibiarkan.',
@@ -116,6 +124,10 @@ export const points: Point[] = [
       { id: 'lain', title: 'Prinsip yang sama pada warung sarapan', body:
         p('Penjual nasi uduk di ujung gang tidak menjual dua puluh macam lauk pada hari pertama buka. Ia mulai dari yang sanggup ia masak sendirian meski anaknya sedang demam. Pelanggan datang karena yakin warung itu buka. Lauk tambahan muncul belakangan, setelah bukanya bisa diandalkan.',
           'Kalau ia memulai dari menu lengkap, hari pertama anaknya sakit adalah hari warungnya tutup. Setelah beberapa kali tutup mendadak, orang mencari sarapan di tempat lain.') },
+      { id: 'menawar', title: 'Kalau ukuran kecil terasa memalukan', body:
+        p('Ada suara yang akan protes: “Sepuluh menit? Orang lain belajar sampai tengah malam.” Suara itu membandingkan rencanamu dengan cerita orang lain, dan cerita jarang menyebut berapa malam yang gagal.',
+          'Coba hitung dengan angka contoh. Rencana dua jam yang bertahan sembilan malam menghasilkan delapan belas jam, lalu berhenti. Rencana sepuluh menit yang berjalan dua ratus hari kerja menghasilkan sekitar tiga puluh tiga jam, dan pada akhir tahun masih hidup. Belum terhitung malam-malam ketika sepuluh menit itu memanjang.',
+          'Kamu tidak perlu mengumumkan ukurannya kepada siapa pun. Biarkan ia terlihat remeh. Kebiasaan yang remeh jarang ditunda, sebab menundanya terasa lebih repot daripada mengerjakannya.') },
       { id: 'batas', title: 'Kapan ukuran kecil kurang tepat', body:
         p('Beberapa hal memang butuh waktu utuh. Memahami cara dua layanan saling berbicara sulit dipotong menjadi sepuluh menit, sebab setiap kali mulai kamu harus menyusun ulang gambarnya di kepala. Untuk hal seperti itu, minta setengah hari di jam kerja, dan katakan alasannya kepada atasanmu.',
           'Tenggat juga mengubah hitungan. Kalau ada ujian sertifikasi dua pekan lagi, kebiasaan mungil jelas tidak cukup.',
@@ -151,6 +163,10 @@ export const points: Point[] = [
           'Lalu siapkan satu aturan untuk hari sesudah bolong: kembali dengan versi paling kecil, tanpa melunasi yang tertinggal. Mengganti tiga catatan sekaligus pada hari Jumat terdengar bertanggung jawab, tetapi ia mengubah kebiasaan ringan menjadi hukuman. Lagi pula, kamu sudah tidak ingat apa yang kamu pahami hari Rabu.') +
         quote('“Jumat. Dua hari kemarin kosong, rilis. Hari ini aku paham bahwa jadwal rilis menempel di dinding dekat dispenser.”') +
         p('Satu kalimat seperti itu cukup. Ia mengakui jedanya tanpa meminta maaf, lalu berjalan lagi.') },
+      { id: 'orang', title: 'Kita lebih adil kepada orang lain', body:
+        p('Bayangkan perpustakaan kecil di kampungmu tutup dua hari karena penjaganya sakit. Hari Jumat ia buka lagi. Tidak ada yang berkata, “Percuma, sudah bolong, tutup saja sampai bulan depan.” Orang datang mengembalikan buku seperti biasa, sebab yang mereka butuhkan adalah perpustakaan yang buka hari ini.',
+          'Kepada diri sendiri kita memakai ukuran yang jauh lebih kejam. Dua hari absen langsung dibaca sebagai watak. Padahal kalau seorang teman bercerita bahwa catatannya kosong dua hari karena rilis, kamu mungkin hanya akan bilang, “Ya wajar, lanjut saja.”',
+          'Kalimat itu berlaku juga untukmu. Ucapkan dengan nada yang sama.') },
       { id: 'benar', title: 'Kapan bolong memang perlu diperhatikan', body:
         p('Mitos ini punya inti yang benar. Ada hal yang kehilangan maknanya kalau sering terlewat:') +
         ul('Obat yang harus diminum teratur. Ikuti petunjuk dokter atau apoteker, termasuk soal dosis yang terlewat.',
@@ -195,6 +211,13 @@ export const points: Point[] = [
           ['Hal yang masih separuh jelas', 'Jadikan satu pertanyaan untuk Senin'],
           ['Hal yang juga dibutuhkan orang lain', 'Pindahkan ke panduan tim dengan bahasa yang rapi']) +
         p('Pada contoh tadi, baris hari Kamis cocok untuk panduan tim. Sementara itu, catatan Selasa memunculkan pertanyaan bagus: berapa lama paling lama sebuah pembayaran boleh berstatus tertunda?') },
+      { id: 'macet', title: 'Kalau sorenya tidak ada yang terpikir', body:
+        p('Pada hari yang penuh rapat, kalimat “hari ini aku paham bahwa …” kadang menggantung. Pakai salah satu pancingan ini.') +
+        ul('Apa yang tadi pagi kutebak dan ternyata keliru?',
+          'Kata apa yang hari ini kudengar lebih dari sekali?',
+          'Siapa yang menjawab pertanyaanku, dan tentang apa?',
+          'Kalau besok ada orang baru, hal apa yang akan kuberi tahu lebih dulu?') +
+        p('Kalau keempatnya tetap kosong, tulis “belum paham kenapa …” dan sebutkan satu hal. Kebingungan yang punya tanggal sama bergunanya dengan pemahaman. Setelah terjawab, tambahkan jawabannya tepat di bawahnya, sehingga kelak kamu bisa melihat berapa lama sebuah hal berpindah dari gelap ke terang.') },
       { id: 'jangan', title: 'Yang tidak boleh masuk', body:
         p('Berkas teks mudah dibuka, dan karena itu mudah bocor. Isinya harus aman seandainya laptopmu dipinjam rekan.') +
         checks('Sebelum menyimpan, periksa',
@@ -250,6 +273,10 @@ export const points: Point[] = [
         quad('Titik mana yang kurang?', 'Kebiasaan baru paling mudah hidup di kotak yang ditandai.', ['Hasil terasa lama', 'Hasil terasa cepat'], ['Pemicu jelas', 'Pemicu kabur'],
           [['Beri tanda kecil', 'Centang atau ceritakan supaya ada hasil hari ini.'], ['Jalankan', 'Biasanya bertahan sendiri.'], ['Rancang ulang', 'Tempelkan dulu pada kegiatan rutin.'], ['Cari jangkar', 'Pilih jam atau kejadian yang tetap.']]) +
         p('“Membaca dokumentasi” sering tumbang karena tidak punya pemicu. Ubah menjadi “membaca satu halaman dokumentasi sambil menunggu tes selesai”, dan mendadak ia punya tempat duduk.') },
+      { id: 'lama', title: 'Untuk kebiasaan yang ingin kamu lepas', body:
+        p('Latihan ini kadang memunculkan tamu yang tidak diundang: kebiasaan yang bertahan setahun dan tidak kamu sukai. Membuka grup kantor sebelum turun dari kasur, misalnya. Atau mengangguk sebelum paham.',
+          'Resep yang sama bisa dibaca terbalik. Pindahkan pemicunya, atau buat gerakan pertamanya sedikit lebih repot. HP yang diisi daya di ruang tengah mengubah pagi lebih banyak daripada janji yang kamu ucapkan malam sebelumnya. Anggukan yang terlalu cepat bisa ditukar dengan satu kalimat siap pakai: “Sebentar, boleh diulang bagian terakhir?”',
+          'Jangan mengerjakan keduanya bersamaan. Menumbuhkan satu dan melepas satu sudah cukup ramai untuk sebulan.') },
       { id: 'langkah', title: 'Satu langkah untuk besok', body:
         p('Pilih salah satu sesuai jawabanmu tadi. Kalau kamu menemukan kebiasaan yang berguna, tunjukkan kepada satu orang yang lebih baru darimu, beserta asal-usulnya. Kalau yang kamu temukan kebiasaan gagal dengan satu titik kosong, isi titik itu dan coba tiga hari.',
           'Kalau tidak menemukan apa pun, tanyakan kepada orang yang duduk di dekatmu: “Apa yang selalu kulakukan di kantor?” Orang lain melihat pola kita dengan jernih. Bersiaplah untuk jawaban yang lucu.') },

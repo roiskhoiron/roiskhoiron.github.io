@@ -33,6 +33,9 @@ export const points: Point[] = [
         quote('Kalau penyebabnya ini, aku akan melihat itu.') +
         p('Ganti “ini” dan “itu” dengan sesuatu yang bisa ditunjuk di layar. Setelah percobaan, tambahkan hasilnya di belakang, termasuk ketika kamu salah. Terutama ketika kamu salah, karena baris itulah yang menghematkan waktu besok.',
           'Kalimat ini juga enak dibagikan. Rekan yang membacanya bisa membantah sebelum kamu mulai: “Kalau diskonnya nol, bukannya pajaknya ikut berubah?” Bantahan yang datang sebelum percobaan jauh lebih murah daripada yang datang sesudahnya.') },
+      { id: 'jujur', title: 'Kolom ketiga ditulis apa adanya', body:
+        p('Ada satu godaan kecil di ujung. Hasilnya keluar, tidak sesuai kolom tengah, lalu kamu tergoda memperbaiki kolom tengahnya. “Maksudku sebenarnya selisihnya berkurang, bukan hilang.” Jangan. Biarkan kalimat yang meleset tetap di sana, dan tulis dugaan yang sudah diperbaiki di baris baru.',
+          'Dengan begitu kertasnya merekam jalan pikiranmu, termasuk belokannya. Ketika semua dugaan gugur, rekaman itulah yang menunjukkan anggapan mana yang selama ini ikut di setiap baris tanpa pernah diperiksa.') },
       { id: 'kapan', title: 'Tidak semua bug butuh kertas', body:
         p('Salah ketik yang langsung ditunjuk pesan error cukup dibetulkan. Dugaan yang bisa diperiksa dalam sepuluh detik cukup diperiksa. Menulis tabel untuk hal seperti itu hanya membuatmu kesal pada tabelnya.') +
         dots('Kapan mulai menulis', 'Perbandingan rasa, tanpa pengukuran.',
@@ -78,6 +81,10 @@ export const points: Point[] = [
           b('Tanyakan “apa bedanya dengan keadaan sehat?”') + ' Bandingkan dengan buruh lain yang lemburnya benar pada malam yang sama.',
           b('Tulis kalimatnya dengan angka atau nama.') + ' “Baris 20.30” lebih baik daripada “datanya”.',
           b('Kalau tetap buntu, lewati.') + ' Tulis dugaan lain di baris berikutnya. Dugaan yang tidak bisa diuji boleh menunggu.') },
+      { id: 'rekan', title: 'Pinjam orang lain untuk bertanya', body:
+        p('Kalau kertas terlalu diam, minta seorang rekan mengambil perannya. Ia tidak perlu paham aplikasi absensi. Tugasnya hanya mengulang satu pertanyaan setiap kali kamu selesai bicara: “Nanti kelihatan apa?”',
+          'Biasanya pada pengulangan ketiga kamu sudah menyebut nama tabel, jam, atau nama orang. Rekanmu belum mengatakan apa pun yang teknis, dan kamu akan berterima kasih kepadanya seolah ia yang menemukan jawabannya. Yang ia lakukan hanya menahanmu di kolom kedua sedikit lebih lama daripada yang sanggup kamu lakukan sendirian.',
+          'Pertanyaan itu juga ramah untuk rekan baru. Ia belum tahu apa yang “sudah jelas” di timmu, sehingga ia akan bertanya tentang hal yang tidak lagi ditanyakan siapa pun.') },
       { id: 'dua', title: 'Ketika jejaknya cocok dengan dua dugaan', body:
         p('Kadang kolom kedua terisi, tetapi isinya akan sama untuk dugaan lain. “Lemburnya kurang” muncul baik kalau data telat maupun kalau hitungannya membulatkan ke bawah. Isi seperti itu belum memisahkan apa pun.',
           'Cari jejak yang hanya muncul pada salah satunya. Pembulatan ke bawah akan mengenai semua orang yang pulang pada menit ke-30, termasuk pada malam ketika mesin bekerja lancar. Data yang telat hanya mengenai malam tertentu. Melihat satu malam lain sudah cukup untuk membedakan keduanya.') },
@@ -117,6 +124,9 @@ export const points: Point[] = [
           ['pengingat hanya datang satu,', 'Hasil yang bisa dihitung, tanpa kata “lebih” atau “membaik”.'],
           ['dan log server A menunjukkan satu pengiriman.', 'Bukti kedua dari tempat lain, supaya tidak tertipu kebetulan.']) +
         p('Angka juga membantu. “Turun dari delapan detik menjadi sekitar tiga” lebih berani daripada “lebih cepat”. Kalau yang keluar tujuh detik, kamu tahu dugaanmu tidak menjelaskan sebagian besar masalahnya, walaupun secara teknis memang lebih cepat.') },
+      { id: 'lain', title: 'Prinsip yang sama di dapur', body:
+        p('Seorang pembuat roti merasa adonannya kurang mengembang karena ragi yang sudah lama. Ia membeli ragi baru, dan rotinya terlihat “sedikit lebih baik”. Minggu berikutnya kembali bantat.',
+          'Coba ulangi dengan tebakan lebih dulu: “Kalau raginya yang lemah, adonan dengan ragi baru akan naik sampai garis di wadah dalam satu jam, dan yang lama tidak.” Dua wadah, satu garis, satu jam. Kalau keduanya sama-sama berhenti di bawah garis, ragi bebas dari tuduhan, dan ia bisa mulai melirik suhu dapurnya. Garis di wadah itu bekerja persis seperti tebakan tertulismu: ia digambar sebelum adonannya naik.') },
       { id: 'debat', title: 'Mengakhiri debat, termasuk dengan diri sendiri', body:
         p('Manfaat ini terasa sekali saat dua orang berbeda pendapat. Kamu yakin pada server, rekanmu yakin pada data. Berdebat bisa menghabiskan setengah jam. Menulis dua tebakan yang saling bertentangan butuh dua menit, dan satu percobaan bisa memutuskan keduanya.',
           'Bonusnya, tidak ada orang yang kalah. Yang gugur adalah kalimat di papan. Kalian berdua sama-sama sepakat pada aturan mainnya sebelum tahu siapa yang akan diuntungkan.',
@@ -152,6 +162,9 @@ export const points: Point[] = [
           b('Bantuan yang sulit masuk.') + ' Rekan bertanya apa saja yang sudah dicoba, dan jawabanmu “banyak”.',
           b('Malam yang tidak tenang.') + ' Kepala terus memutar daftar percobaan karena takut ada yang hilang sebelum pagi.') +
         p('Semua itu juga dialami orang yang berpengalaman. Bedanya, banyak dari mereka sudah cukup sering membayarnya untuk tahu bahwa selembar kertas lebih murah.') },
+      { id: 'lihat', title: 'Catatan yang tidak kelihatan', body:
+        p('Kalau kamu sempat duduk lebih lama di sebelah orang berpengalaman, perhatikan layarnya. Sering ada satu berkas teks yang selalu terbuka, penuh potongan perintah dan tanda tanya. Ada pesan kepada diri sendiri. Ada komentar panjang di tiket yang ditulis sambil mencari.',
+          'Itu semua catatan, hanya saja tidak pernah dipamerkan. Yang sampai ke telingamu cuma kalimat akhirnya. Jadi kalau kamu meniru orang hebat dengan cara tidak mencatat, yang kamu tiru adalah bagian yang kebetulan tidak kamu lihat.') },
       { id: 'kapan', title: 'Kapan mitos ini benar', body:
         p('Mencatat memang bisa berlebihan. Yang menentukan adalah bugnya, bukan jabatan orang yang memegangnya.') +
         quad('Perlu dicatat atau tidak?', 'Kotak yang disorot adalah tempat catatan paling menolong.',
@@ -198,6 +211,9 @@ export const points: Point[] = [
         pre('5. DUGAAN     : ukuran kecil tidak dapat poin\n   SEHARUSNYA : beli 1 kecil baru -> poin tetap 8\n                beli 1 sedang baru -> poin jadi 9\n   TERNYATA   : 8, lalu 9\n   PUTUSAN    : bertahan') +
         p('Sekarang ada dua hasil yang diramalkan dengan tepat, termasuk satu yang berbeda arah. Barulah kamu membuka kode dan mencari ukuran kecil. Di sana terlihat bahwa poin diberikan untuk harga mulai 15.000, sedangkan gelas kecil sekarang dijual 14.000 setelah ada promo.',
           'Mungkin itu memang aturannya, mungkin aturan lama yang terlupa. Tabelmu tidak bisa memutuskan. Pemilik kedai bisa, dan kamu datang kepadanya dengan pertanyaan yang tepat.') },
+      { id: 'urut', title: 'Mengapa urutannya begitu', body:
+        p('Keempat dugaan tadi tidak disusun berdasarkan rasa yakin. Yang pertama dipilih karena paling murah, cukup menghitung baris di tabel. Yang kedua dan ketiga memakai data yang sama, sehingga setelah tabelnya terbuka, ketiganya selesai dalam beberapa menit.',
+          'Dugaan pertama juga membuang wilayah paling luas. Begitu terbukti kesepuluh pembelian tersimpan, seluruh urusan kasir, jaringan, dan penyimpanan boleh ditinggalkan. Yang tersisa hanya cara poin dihitung. Kalau kamu ragu mau mulai dari mana, pilih baris yang kalau gugur paling banyak membebaskanmu.') },
       { id: 'macet', title: 'Kalau tabelnya macet', body:
         vs('Tiga kemacetan yang umum', 'Yang terjadi', 'Yang dilakukan',
           ['SEHARUSNYA tidak bisa diisi', 'Perjelas dugaannya sampai menyebut data atau layar tertentu'],
@@ -250,7 +266,12 @@ export const points: Point[] = [
           row(node('Selama mencari', 'kertas atau berkas teks'), arr(), node('Sebelum pulang', 'pilih yang masih berguna', true), arr(), node('Di tiket', 'dugaan dan hasilnya'))) +
         p('Pemindahan itu sekaligus menyaring. Dari dua belas coretan, barangkali hanya lima yang layak dibaca orang lain. Menuliskannya memaksamu merapikan apa yang benar-benar kamu ketahui, dan tidak jarang dugaan berikutnya muncul saat itu juga.',
           'Hati-hati dengan data orang. Coretan di kertasmu mungkin berisi nama dan nomor HP pelanggan. Jangan ikut dipindahkan ke tiket yang bisa dibaca semua orang.') },
-      { id: 'langkah', title: 'Satu langkah minggu ini', body:
+      { id: 'alasan', title: 'Alasan yang biasanya muncul', body:
+        p('“Nanti saja kalau sudah ketemu, sekalian.” Setelah ketemu, kamu lega dan ingin segera menutup laptop. Yang tertulis tinggal jawabannya.',
+          '“Belum ada yang pantas ditulis.” Hasil yang tidak menunjukkan apa-apa terasa memalukan untuk dipajang. Padahal itulah yang paling ingin diketahui orang berikutnya, supaya ia tidak masuk ke gang yang sama.',
+          '“Mencatat memutus konsentrasi.” Ini ada benarnya, kalau catatannya berupa laporan. Lima kata di kertas tidak memutus apa pun. Simpan kalimat lengkapnya untuk sore hari.',
+          'Alasan mana yang paling sering kamu pakai? Biasanya di sanalah tambalan kecilmu perlu dipasang.') },
+      { id: 'langkah', title: 'Satu langkah kecil', body:
         p('Pilih bug yang sekarang sedang terbuka, walaupun kecil. Tulis di tiketnya satu komentar dengan bentuk ini:') +
         quote('Sudah dicoba: [apa], hasilnya [apa]. Belum dicoba: [apa]. Kalau aku tidak ada, mulai dari [mana].') +
         p('Lalu lakukan uji demam sekali lagi. Minta seorang rekan membacanya tanpa penjelasan, dan tanyakan apa yang akan ia lakukan pertama kali. Kalau jawabannya sama dengan rencanamu, jejakmu sudah cukup.',
