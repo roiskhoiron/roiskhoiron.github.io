@@ -43,7 +43,7 @@ export const points: Point[] = [
           'Jawab dalam satu kalimat, termasuk kalau jawabannya “belum tahu”.',
           'Tambahkan satu pertanyaan tentang apa yang sebaiknya dilakukan.',
           'Hapus semua kalimat tentang waktu, orang lain, dan perasaanmu, kecuali yang mengubah keputusan.') +
-        p('Pengecualian di langkah terakhir itu penting. “Tenggatnya Kamis, jadi kuusulkan ini dikerjakan terpisah” menyebut waktu untuk membuat pilihan, dan itu berguna. Bedanya terletak pada ujungnya: ada usul yang bisa dijawab ya atau tidak.') },
+        p('Pengecualian di langkah terakhir itu penting. “Tenggatnya Kamis, jadi kuusulkan ini dikerjakan terpisah” menyebut waktu untuk membuat pilihan, dan itu berguna. Bedanya terletak pada ujungnya: ada usul yang bisa dijawab ya atau tidak, sehingga percakapannya bergerak maju.') },
     ],
   },
   {
@@ -90,7 +90,7 @@ export const points: Point[] = [
         p('Cara ketiga paling sederhana. Datangi mejanya, atau telepon. Pertanyaan tentang tarif parkir yang butuh enam baris tulisan sering selesai dalam satu menit obrolan. Setelahnya, tulis hasilnya di komentar supaya orang berikutnya tidak perlu bertanya lagi.') },
       { id: 'berguna', title: 'Alasan yang boleh tinggal', body:
         p('Ada bagian dari enam baris itu yang mungkin layak disimpan. Kalau tenggat memang memaksa kalian memilih, sebutkan sebagai pertimbangan: “Memindahkan ke server butuh dua hari. Boleh kubuat tiket terpisah, dan versi ini dipakai di satu lokasi dulu?”',
-          'Alasannya sama, waktunya sama. Yang berubah adalah gunanya: sekarang orang lain bisa memutuskan sesuatu dengannya.') },
+          'Alasannya sama, waktunya sama. Yang berubah adalah gunanya: sekarang orang lain bisa memutuskan sesuatu dengannya. Kalau sebuah alasan tidak bisa kamu ubah menjadi usul seperti itu, kemungkinan besar tempatnya memang di catatan pribadi.') },
     ],
   },
   {
@@ -237,7 +237,7 @@ export const points: Point[] = [
       { id: 'batas', title: 'Kalau tiga bentuk ini tidak cukup', body:
         p('Kadang jawabannya “dua-duanya benar”. Kadang satu balasan butuh gambar. Kalau kamu sudah menulis lebih dari dua alinea, itu tanda untuk bicara langsung, lalu menuliskan keputusannya dalam satu kalimat di komentar supaya jejaknya ada.',
           'Dan untuk komentar kecil yang datang bersepuluh, kamu tidak perlu membalas semuanya. Satu pesan “semua soal nama sudah kuubah” sudah cukup, asalkan memang semuanya.') +
-        p('Hari ini, ambil tiga komentar yang belum kamu balas dan beri huruf S, B, atau T di sampingnya sebelum mengetik. Kalau ketiganya mendapat S, periksa sekali lagi apakah kamu benar-benar paham yang kamu setujui.') },
+        p('Hari ini, ambil tiga komentar yang belum kamu balas dan beri huruf S, B, atau T di sampingnya sebelum mengetik. Kalau ketiganya mendapat S, periksa sekali lagi apakah kamu benar-benar paham yang kamu setujui, atau hanya ingin cepat selesai.') },
     ],
   },
   {
@@ -291,7 +291,7 @@ export const points: Point[] = [
         ol('Buat satu catatan bernama “draf”. Untuk satu pekan, ketik balasan yang membuatmu panas di sana, jauh dari tombol Kirim.',
           'Di akhir pekan baca semuanya. Garis bawahi fakta dan pertanyaan yang ternyata belum pernah kamu sampaikan.',
           'Kirim satu di antaranya, dalam dua kalimat.') +
-        p('Kalau catatannya kosong sampai akhir pekan, mungkin komentar yang kamu terima memang baik-baik saja. Mungkin juga kamu langsung mengirim semuanya. Kotak keluarmu bisa memberi tahu yang mana.') },
+        p('Kalau catatannya kosong sampai akhir pekan, mungkin komentar yang kamu terima memang baik-baik saja. Mungkin juga kamu langsung mengirim semuanya. Kotak keluarmu bisa memberi tahu yang mana, asalkan kamu membacanya sebagai penerima.') },
     ],
   },
 ];

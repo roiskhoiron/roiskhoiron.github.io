@@ -24,6 +24,13 @@ export const points: Point[] = [
           { at: 'Rabu', title: 'Mengerjakan dari atas', text: 'Tujuh selesai, yang berat dilewati.', tag: 'pelajaran 2' },
           { at: 'Kamis', title: 'Menulis pembelaan', text: 'Dihapus sebelum terkirim.', tag: 'pelajaran 3' },
           { at: 'Jumat', title: 'Digabungkan', text: 'Terlambat dua hari, dengan alasan yang jelas.', mood: 'up' }) },
+      { id: 'kenapa-tiga', title: 'Kenapa hanya tiga', body:
+        p('Kamu bisa saja menulis dua belas pelajaran. Bahannya ada: soal pembulatan, soal pesan gagal, soal nama, soal urutan fungsi. Tetapi kertas berisi dua belas baris akan menjadi hiasan dalam beberapa hari. Mata berhenti membacanya karena terlalu banyak yang diminta.',
+          'Tiga kalimat bisa kamu ucapkan dalam satu tarikan napas sebelum mengirim perubahan. Yang tidak masuk ke sana tidak hilang. Alasan soal tipe data uang sudah tersimpan di kodenya, lengkap dengan komentarnya, dan bisa dicari kapan saja.',
+          'Perhatikan juga bahwa ketiganya tentang cara menghadapi review, dan tidak satu pun tentang uang atau formulir. Pelajaran teknisnya berguna untuk halaman donasi. Pelajaran tentang cara bekerja ikut kamu ke proyek mana pun.') +
+        fig('Dua macam hasil dari satu pekan', 'Simpan masing-masing di tempat yang berbeda.',
+          row(node('Pelajaran teknis', 'di kode, tes, dan panduan tim'), node('Pelajaran cara kerja', 'di samping layar, tiga baris', true))) +
+        p('Pekan ini juga mengubah cara kamu melihat pemeriksanya. Orang yang duduk tiga langkah dari mejamu itu membaca seratus empat puluh baris dengan teliti, menandai setiap tempat yang berisiko, dan menyempatkan diri menulis bahwa tombolnya enak dijangkau jempol. Ia tidak pernah bersikap lain. Kamu yang baru sempat melihatnya.') },
       { id: 'pakai', title: 'Memakainya di review berikutnya', body:
         p('Kalau kamu ingin mencobanya, ini urutan yang ringkas:') +
         ol('Baca semua komentar sekali, tanpa membalas.',
@@ -87,6 +94,12 @@ export const points: Point[] = [
           ['Hampir semuanya sama', 'Komentar dulu dikerjakan tanpa sempat dipahami']) +
         p('Baris pertama sering luput dirayakan. Empat belas komentar tentang aturan jadwal bentrok menunjukkan bahwa kamu sekarang dipercaya mengerjakan jadwal bentrok. Bulan lalu kamu masih mengerjakan satu kolom angka.',
           'Untuk baris ketiga, jangan mengulang cara yang sama. Pilih satu masalah saja, dan minta pemeriksa menjelaskannya sambil duduk bersama.') },
+      { id: 'cepat', title: 'Mengukur jarak antara getar dan langkah pertama', body:
+        p('Kalau kamu ingin bukti bahwa ada yang berubah, jangan mengukur rasa cemasnya. Ukur jaraknya: berapa lama dari getar pertama sampai kamu melakukan hal yang berguna. Bulan lalu mungkin semalaman. Hari ini mungkin empat puluh menit, sudah termasuk makan.') +
+        fig('Yang memendek adalah bagian tengahnya', 'Rasa kagetnya tetap ada di kedua baris.',
+          row(node('Bulan lalu: kaget', ''), arr('semalam'), node('Membaca dengan tenang', '')),
+          row(node('Hari ini: kaget', ''), arr('40 menit'), node('Membaca dengan tenang', '', true))) +
+        p('Jarak itu mungkin akan memendek lagi, pelan-pelan. Bisa juga melompat panjang pada hari yang buruk, dan itu tidak menghapus kemajuan sebelumnya.') },
       { id: 'jujur', title: 'Kalau rasanya tidak pernah berkurang', body:
         p('Beberapa bulan adalah waktu yang wajar untuk terbiasa. Kalau setelah itu setiap getar masih merusak harimu, periksa sekelilingnya. Apakah komentarnya memang kasar? Apakah kesalahan dipakai sebagai bahan candaan di rapat? Mungkin tubuhmu sedang membaca sesuatu dengan benar.',
           'Bicarakan dengan orang yang kamu percaya, di dalam atau di luar tim. Dan kalau komentarnya baik-baik saja tetapi cemasnya meluas sampai mengganggu tidur atau pekerjaan lain, menemui tenaga profesional adalah langkah yang masuk akal. Untuk hari ini, makananmu masih hangat.') },
@@ -123,6 +136,14 @@ export const points: Point[] = [
         quote('“Reviewnya ramai, ada dua puluh komentar.”',
           '“Dari review ada tiga masalah. Yang terbesar cara menyimpan nominal, butuh sehari. Dua lainnya selesai sore ini.”') +
         p('Dengan kalimat pertama, atasanmu hanya bisa ikut khawatir. Dengan kalimat kedua, ia bisa menggeser jadwal, menawarkan bantuan, atau berkata bahwa satu hari itu tidak masalah. Kabar yang baik memberi orang sesuatu untuk diputuskan.') },
+      { id: 'tengah', title: 'Angka yang berubah selama bekerja', body:
+        p('Angka kerja punya kelebihan lain: ia turun dengan cara yang jujur. Ketika cara menyimpan nominal selesai diganti, tiga masalah menjadi dua, dan kamu tahu persis apa yang berubah bagi donatur.',
+          'Angka komentar turun dengan cara yang menyesatkan. Merapikan sembilan spasi menurunkannya hampir separuh dalam setengah jam, padahal aplikasinya sama berbahayanya dengan tadi pagi. Kalau kamu memakai angka itu sebagai ukuran kemajuan, kamu akan tertarik mengerjakan yang paling murah.') +
+        vs('Setengah jam yang sama', 'Angka ramai', 'Angka kerja',
+          ['20 menjadi 11', '3 tetap 3'],
+          ['Terasa hampir selesai', 'Terlihat bahwa yang berat belum disentuh'],
+          ['Mengundang spasi berikutnya', 'Mengundang masalah berikutnya']) +
+        p('Sesekali angkanya juga naik. Saat memperbaiki pesan gagal, kamu mungkin menemukan masalah keempat yang tidak ditandai siapa pun. Tambahkan saja. Daftar yang jujur boleh bertambah panjang di tengah jalan, dan kamu lebih baik mengetahuinya sekarang.') },
       { id: 'batas', title: 'Saat angka ramai layak dilihat', body:
         p('Jumlah komentar tetap punya kegunaan kalau dilihat sebagai pola. Naik tajam pada satu berkas mungkin berarti berkas itu sulit dipahami siapa pun. Selalu tinggi pada perubahan besar mungkin berarti perubahannya perlu dipotong. Selalu nol selama berbulan-bulan mungkin berarti tidak ada yang sungguh-sungguh membaca.',
           'Hati-hati juga dengan arah sebaliknya. “Cuma tiga masalah” bisa dipakai untuk mengecilkan sesuatu yang gawat. Satu masalah yang membocorkan data pelanggan jauh lebih berat daripada tiga puluh komentar tentang nama. Setelah menghitung, tetap tanyakan siapa yang terkena.') },
@@ -171,6 +192,10 @@ export const points: Point[] = [
           b('Sampaikan sebagai kejadian.') + ' Bunyinya, akibatnya pada pekerjaanmu, dan apa yang kamu minta.') +
         quote('“Di review hari Selasa ada komentar ‘begini saja tidak bisa’. Tidak ada bagian kode yang disebut, jadi aku tidak tahu harus memperbaiki apa. Boleh dibantu supaya komentarnya soal kodenya saja?”') +
         p('Kamu juga boleh berbicara langsung kepada penulisnya kalau merasa cukup aman: “Kalimat itu membuatku tidak tahu harus mengerjakan apa. Bagian mana yang maksudmu?” Sebagian orang sungguh tidak sadar, dan pertanyaan itu cukup membuat mereka berhenti.') },
+      { id: 'sakit', title: 'Boleh tetap sakit hati', body:
+        p('Memisahkan isi dari nada tidak membuatmu kebal. Kamu bisa mengerjakan perbaikannya dengan rapi dan tetap merasa kesal sampai malam. Itu reaksi yang wajar terhadap kalimat yang buruk, dan tidak menandakan bahwa kamu kurang dewasa.',
+          'Ceritakan kepada orang yang kamu percaya, dengan menyebut bunyi kalimatnya. Orang luar biasanya cepat mengenali mana yang keterlaluan. Kalau tiga orang yang kamu tanyai sama-sama mengernyit, kamu tidak sedang terlalu perasa.') +
+        p('Yang perlu dijaga hanya satu: jangan jadikan kalimat itu ukuran kemampuanmu. Penulisnya tidak menunjukkan bukti apa pun di sana.') },
       { id: 'saksi', title: 'Kalau kamu yang melihatnya', body:
         p('Orang yang direndahkan sering paling sulit bersuara. Satu kalimat dari rekan lain bisa mengubah suasana: “Yang perlu diperbaiki bagian mana, ya? Biar bisa langsung dikerjakan.” Kamu tidak menuduh siapa pun, dan percakapannya kembali ke kode.',
           'Setelah itu, kirim pesan pribadi kepada penerimanya. “Aku lihat komentarnya tadi. Itu bukan cara yang wajar.” Ia mungkin sedang mencari hikmah yang tidak ada.') },
@@ -218,6 +243,9 @@ export const points: Point[] = [
           'Berkas catatan yang selalu terbuka di editor.',
           'Kalau pelajarannya bisa diperiksa mesin, jadikan aturan otomatis dan hapus dari kertas.') +
         p('Pilihan terakhir adalah nasib terbaik untuk sebuah pelajaran. Spasi, impor yang tidak dipakai, dan panjang baris tidak perlu diingat oleh manusia.') },
+      { id: 'baik', title: 'Sisakan satu baris untuk yang berhasil', body:
+        p('Selama membaca ulang, kamu mungkin menemukan komentar seperti “penjelasan bunganya mudah dimengerti”. Jangan dilompati. Tulis di balik kertas: apa yang kamu lakukan sehingga hasilnya begitu? Mungkin kamu membacakannya dulu kepada seorang anggota koperasi.',
+          'Baris itu tidak termasuk tiga pelajaran tadi, karena tidak meminta perubahan. Gunanya untuk diulang dengan sengaja. Kebiasaan baik yang tidak kamu sadari mudah hilang saat tenggat berikutnya menyempit.') },
       { id: 'ganti', title: 'Mencoret dan mengganti', body:
         cycle('Umur sebuah pelajaran', 'Kertasnya tetap tiga baris, isinya berganti.', '3 baris',
           ['Baca', 'sebelum mengirim perubahan.'],
@@ -232,7 +260,8 @@ export const points: Point[] = [
           'Setiap kalimat menyebut tindakan atau pertanyaan.',
           'Kertasnya terlihat dari tempatku mengetik.',
           'Yang bisa diperiksa mesin sudah kuusulkan jadi aturan.') +
-        p('Kalau reviewnya hanya berisi satu komentar tentang salah ketik, tidak ada yang perlu dipanen. Tutup halamannya, dan pulanglah lebih awal sepuluh menit.') },
+        p('Kalau reviewnya hanya berisi satu komentar tentang salah ketik, tidak ada yang perlu dipanen. Tutup halamannya, dan pulanglah lebih awal sepuluh menit. Simpan kebiasaan ini untuk review yang membuatmu berpikir, karena di sanalah bahannya.',
+          'Kalau timmu bekerja berpasangan, coba bandingkan kertas kalian sebulan sekali. Baris yang sama di dua kertas pantas menjadi kesepakatan tim.') },
     ],
   },
   {
@@ -270,6 +299,9 @@ export const points: Point[] = [
         chat('Bedanya menyuruh dan menitipkan', 'Yang kedua terbawa sampai ke proyek lain.',
           { who: 'Menyuruh', text: 'Tombolnya dibesarkan.' },
           { who: 'Menitipkan', text: 'Bayangkan yang menekan sedang berdiri di bus. Kena tidak?' }) },
+      { id: 'tolak', title: 'Dan yang dulu kamu bantah', body:
+        p('Ada jenis komentar lain yang layak dicari: yang waktu itu kamu tolak, lalu diam-diam kamu lakukan juga. Mungkin kamu berdebat soal menulis tes, menang, dan enam bulan kemudian menulis tes tanpa ada yang menyuruh.',
+          'Tanyakan apa yang mengubahmu. Biasanya sebuah kejadian, dan jarang sekali sebuah argumen. Mengingatnya membuatmu lebih sabar ketika orang lain menolak saranmu hari ini. Kalimatmu mungkin sedang menunggu kejadiannya.') },
       { id: 'warisan', title: 'Komentar mana yang sedang kamu wariskan?', body:
         p('Mungkin ada orang yang akan mengingat satu kalimat darimu lima tahun lagi. Buka dua atau tiga review terakhir yang kamu tulis. Kalau hanya satu kalimat yang boleh bertahan dari sana, mana yang kamu pilih?',
           'Kalau semuanya soal spasi, kamu belum menitipkan apa-apa, dan itu mudah diperbaiki. Pada review berikutnya, pilih satu hal yang benar-benar kamu pedulikan, lalu tulis alasannya dalam satu kalimat tambahan.') },

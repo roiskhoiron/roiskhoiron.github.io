@@ -244,7 +244,7 @@ export const points: Point[] = [
           'Kerapian berada di urutan terakhir.',
           'Ide baru sudah pindah ke tiketnya sendiri.') +
         p('Tiga putaran itu bisa kamu selesaikan dalam satu kali duduk. Kalau kertas terasa kuno, daftar di aplikasi catatan sama baiknya. Yang perlu dijaga hanya satu: jangan memilah langsung di halaman review, karena tombol Balas selalu ada di sana dan jarimu akan menemukannya.',
-          'Simpan kertasnya sampai kodenya digabungkan. Coret nomor yang selesai. Daftar yang dicoret dengan tangan sendiri memberi rasa maju yang tidak bisa diberikan oleh angka di lonceng. Untuk review berisi tiga komentar pendek, lewati semua ini dan langsung kerjakan saja.') },
+          'Simpan kertasnya sampai kodenya digabungkan. Coret nomor yang selesai, dan tambahkan nomor baru kalau pemeriksa menulis lagi. Daftar yang dicoret dengan tangan sendiri memberi rasa maju yang tidak bisa diberikan oleh angka di lonceng. Untuk review berisi tiga komentar pendek, lewati semua ini dan langsung kerjakan saja.') },
     ],
   },
   {
