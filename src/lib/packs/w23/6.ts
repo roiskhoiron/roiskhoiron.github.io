@@ -12,7 +12,7 @@ export const points: Point[] = [
       { id: 'dua', title: 'Dua pertanyaan, dua sore yang berbeda', body:
         p('“Kenapa poinnya kurang sepuluh?” Pertanyaan itu wajar, dan dalam semenit kamu punya banyak jawaban. Mungkin satu tiket dianggap promo. Mungkin poin dihitung sebelum tiket ketiga masuk. Mungkin aplikasinya menampilkan angka lama. Setiap jawaban menarikmu ke berkas yang berbeda.',
           '“Di sebelah mana angkanya berubah dari 30 menjadi 20?” Pertanyaan ini terdengar lebih bodoh, dan justru karena itu lebih mudah dijawab. Kamu tidak perlu punya teori. Kamu hanya perlu memilih satu tempat, melihat angkanya, lalu berkata benar atau salah.',
-          'Bug yang sama, orang yang sama, jam yang sama. Yang pertama membuatmu berpikir keras tentang kemungkinan. Yang kedua membuatmu melihat kenyataan dalam potongan kecil.') },
+          'Bug yang sama, orang yang sama, jam yang sama. Yang pertama membuatmu berpikir keras tentang kemungkinan. Yang kedua membuatmu melihat kenyataan dalam potongan kecil, dan setiap potongan meninggalkan fakta yang tidak perlu diperiksa ulang.') },
       { id: 'jalan', title: 'Poin yang ditelusuri sampai ketemu', body:
         p('Gambar dulu jalan yang dilewati poin itu. Untuk aplikasi bioskop contoh ini, jalurnya ada enam tempat: pesanan di HP, kiriman ke server, pesanan tersimpan, perhitungan poin, saldo poin tersimpan, lalu layar.',
           'Titik pertama yang diperiksa adalah pesanan tersimpan. Isinya tiga tiket. Masih benar, jadi HP dan pengiriman boleh ditinggalkan. Titik kedua adalah saldo yang tersimpan. Nilainya bertambah 20. Sudah salah, jadi layar tidak perlu dibuka.') +
@@ -113,7 +113,7 @@ export const points: Point[] = [
           'Jadi tempatnya adalah langkah yang membuat tugas dari status “selesai”. Kodenya dua puluh baris. Setelah dibaca, penyebabnya terlihat: tugas dibuat ketika status berubah lewat halaman petugas, sedangkan hasil ini diselesaikan lewat impor dari mesin. Kamu baru belajar cara kerja surel di klinik itu setelah tahu bagian mana yang perlu dipelajari.') },
       { id: 'tim', title: 'Lebih mudah dikerjakan bersama', body:
         p('Teori sulit dibagi. Dua orang dengan dua teori akan berdebat, dan yang menang sering kali yang lebih senior atau lebih keras suaranya. Tempat mudah dibagi: “Aku cek catatan penyedia, kamu cek status di server.” Lima menit kemudian kalian punya dua fakta yang tidak perlu diperdebatkan.',
-          'Orang baru pun bisa ikut. Ia mungkin belum paham aturan bisnisnya, tetapi ia bisa menjawab apakah nomor tertentu ada di sebuah tabel. Sering kali justru di situ ia belajar bentuk sistemnya, satu titik demi satu titik.') +
+          'Orang baru pun bisa ikut. Ia mungkin belum paham aturan bisnisnya, tetapi ia bisa menjawab apakah nomor tertentu ada di sebuah tabel. Sering kali justru di situ ia belajar bentuk sistemnya, satu titik demi satu titik. Bagi yang senior, cara ini juga menahan godaan untuk langsung menyebut jawaban dari pengalaman lama yang mungkin sudah tidak berlaku.') +
         dots('Yang dibutuhkan untuk mulai', 'Perbandingan kasar, makin banyak titik makin berat syaratnya.',
           ['Mencari tempat', 2, 'Nilai pembanding dan akses untuk melihat'],
           ['Menjelaskan sebab', 4, 'Mengerti cara kerja bagian itu'],
@@ -157,7 +157,7 @@ export const points: Point[] = [
           ['Error sudah menunjuk satu baris', 'Membelah hanya menunda', 'Buka baris itu, baca nilai di sekitarnya'],
           ['Ada dua bug yang saling menutupi', 'Nilai di tengah tampak benar padahal dua kesalahan saling menghapus', 'Periksa bagian-bagiannya, jangan hanya jumlahnya'],
           ['Jalurnya bercabang', '“Sebelum” dan “sesudah” tidak jelas', 'Ikuti satu data tertentu lewat cabang yang benar-benar dilaluinya']) +
-        p('Baris kedua sering luput. Jumlah total bisa cocok karena satu barang terhitung lebih dan barang lain terhitung kurang. Karena itu, di titik tengah sebaiknya lihat jumlah baris dan jumlah nilainya sekaligus, lalu cocokkan juga satu atau dua contoh secara utuh.') },
+        p('Baris kedua sering luput. Jumlah total bisa cocok karena satu barang terhitung lebih dan barang lain terhitung kurang. Karena itu, di titik tengah sebaiknya lihat jumlah baris dan jumlah nilainya sekaligus, lalu cocokkan juga satu atau dua contoh secara utuh dari awal sampai akhir.') },
       { id: 'benar', title: 'Kapan mitos ini hampir benar', body:
         p('Untuk bug yang selalu muncul dengan masukan yang sama, membelah memang layak menjadi pilihan pertama. Sebagian besar kesalahan hitung, data yang hilang di perjalanan, dan perubahan perilaku setelah rilis termasuk di sini. Banyak bug yang tampak acak juga ternyata selalu muncul setelah satu syarat tersembunyi ditemukan, misalnya jam tertentu atau jenis akun tertentu. Keyakinanmu tidak salah tempat, hanya terlalu luas.',
           'Jadi, tambahkan satu pemeriksaan kecil sebelum menggambar kotak:') +
@@ -211,7 +211,7 @@ export const points: Point[] = [
           'Satu rekan sudah mencobanya tanpa bantuanku.') },
       { id: 'rawat', title: 'Berapa sering diulang', body:
         p('Simpan kartunya di dekat kode, dan coba lagi setiap kali strukturnya berubah. Kueri yang kolomnya sudah berganti nama akan gagal di saat yang paling tidak enak.',
-          'Tidak semua fitur butuh kartu. Halaman “tentang kami” bisa hidup tanpa titik tengah. Dua atau tiga jalur yang paling penting biasanya sudah menutup sebagian besar kecemasanmu, dan membuat kartu berikutnya jauh lebih cepat dari yang pertama.') },
+          'Tidak semua fitur butuh kartu. Halaman “tentang kami” bisa hidup tanpa titik tengah. Dua atau tiga jalur yang paling penting biasanya sudah menutup sebagian besar kecemasanmu, dan membuat kartu berikutnya jauh lebih cepat dari yang pertama, karena akses dan contoh kuerinya sudah tersedia.') },
     ],
   },
   {
@@ -235,7 +235,7 @@ export const points: Point[] = [
         p('Jawaban keempat lebih umum daripada yang diakui orang. Kalau itu jawabanmu, ini kabar baik, sebab lampunya sudah terpasang dan tinggal dinyalakan.') },
       { id: 'dua', title: 'Apa yang kamu lakukan saat bug mengarah ke sana?', body:
         p('Ingat kejadian terakhir. Apakah kamu memeriksa semua bagian lain dulu, dan baru masuk ke sana setelah kehabisan pilihan? Apakah kamu memasang perbaikan di sekitarnya, misalnya tombol “kirim ulang”, supaya tidak perlu tahu kenapa kirimannya gagal? Apakah kamu menunggu sampai satu orang tertentu masuk kerja?',
-          'Kebiasaan memutar itu menunjukkan harga dari kegelapan. Setiap jalan memutar masuk akal pada harinya. Dijumlahkan, jalan-jalan itu bisa lebih mahal daripada satu sore untuk memahami bagiannya.') +
+          'Kebiasaan memutar itu menunjukkan harga dari kegelapan. Setiap jalan memutar masuk akal pada harinya. Dijumlahkan, jalan-jalan itu bisa lebih mahal daripada satu sore yang disediakan khusus untuk memahami bagiannya.') +
         stack('Yang menumpuk di atas bagian gelap', 'Lapisan atas terlihat sebagai solusi, lapisan bawah tetap tidak tersentuh.',
           { name: 'Tombol “coba lagi”', does: 'Menolong pengguna saat itu juga.', without: 'keluhan datang lebih cepat.' },
           { name: 'Pengecekan manual tiap pagi', does: 'Menangkap yang gagal semalam.', without: 'kegagalan baru ketahuan siang.' },

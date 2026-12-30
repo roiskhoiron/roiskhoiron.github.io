@@ -87,7 +87,7 @@ export const points: Point[] = [
           'Reaksi kedua adalah meminta promonya digeser saat itu juga. Promo melibatkan stok, iklan yang sudah dibayar, dan janji kepada penerbit. Usul semacam ini wajar kalau pilihan lain sudah habis. Kalau diajukan di menit pertama, orang akan sibuk membela tanggal promo dan tidak sempat membahas dua pekerjaan kecil yang sebetulnya bisa dimajukan.') },
       { id: 'mentok', title: 'Kalau memang tidak bisa dimajukan', body:
         p('Sesekali ada tanggal yang benar-benar terkunci, misalnya aturan yang baru berlaku mulai hari itu. Pilihannya tinggal menyiapkan perubahannya lebih dulu dalam keadaan mati, lalu menyalakannya pada hari itu, atau menggeser promonya.',
-          'Apa pun pilihannya, tunjuk satu orang yang hari itu hanya menjaga hal tersebut. Tuliskan juga langkah untuk kembali ke keadaan semula, dan coba sekali sebelum pekannya tiba.',
+          'Apa pun pilihannya, tunjuk satu orang yang hari itu hanya menjaga hal tersebut. Tuliskan juga langkah untuk kembali ke keadaan semula, dan coba sekali sebelum pekannya tiba. Orang itu juga perlu tahu siapa yang boleh memutuskan untuk mundur.',
           'Sebagai penutup hari, geser layar kalendermu ke tiga pekan tersibuk tahun depan. Lihat apakah ada tanggal orang lain yang sudah menunggu di sana.') },
     ],
   },
@@ -130,7 +130,7 @@ export const points: Point[] = [
       { id: 'batas', title: 'Kapan pertanyaannya tidak perlu', body:
         p('Kalau pekerjaannya selesai dalam satu duduk dan tidak menunggu siapa pun, jarak menuju mulai dan menuju selesai hampir sama. Menanyakannya hanya terdengar rewel. Begitu pula untuk rencana yang tanggalnya memang bebas digeser.',
           'Hindari juga mengucapkannya sebagai jebakan di depan banyak orang. Kalau kamu sudah tahu tanggal mulainya Senin depan, katakan saja. Pertanyaan ini bekerja paling baik ketika kamu sungguh ingin tahu.',
-          'Untuk mencobanya hari ini, cari satu kalimat “masih lama” di riwayat obrolan tim. Balas dengan dua tanggal, lalu lihat apa yang ditanyakan orang sesudahnya.') },
+          'Untuk mencobanya hari ini, cari satu kalimat “masih lama” di riwayat obrolan tim. Balas dengan dua tanggal, lalu lihat apa yang ditanyakan orang sesudahnya. Kalau pertanyaannya mulai menyebut nama dan urutan kerja, arahnya sudah berubah.') },
     ],
   },
   {
@@ -172,7 +172,7 @@ export const points: Point[] = [
           'Baris yang kalimatnya tidak bisa kamu selesaikan, keluarkan.',
           'Baris yang kembar, gabungkan. Cukup satu orang dan satu pengingat.',
           'Lihat sisanya dalam satu layar. Kalau masih perlu menggulir jauh, ulangi dari langkah kedua dengan lebih tega.') +
-        p('Lakukan berdua. Penulis barisnya cenderung membela, orang kedua cenderung bertanya “lalu kenapa?”. Percakapan singkat itu menghasilkan saringan yang lebih baik daripada aturan tertulis.',
+        p('Lakukan berdua. Penulis barisnya cenderung membela, orang kedua cenderung bertanya “lalu kenapa?”. Percakapan singkat itu menghasilkan saringan yang lebih baik daripada aturan tertulis, dan keduanya jadi tahu alasan setiap baris yang bertahan.',
           'Untuk ragu yang tersisa, sediakan satu tempat bernama “dibaca, tidak ditindak”. Pengumuman tetap bisa dicari, dan tidak pernah membunyikan apa pun.') },
       { id: 'benar', title: 'Saat mencatat semuanya memang tepat', body:
         p('Beberapa bidang wajib menyimpan setiap pemberitahuan, misalnya karena audit atau aturan industri. Di sana catatan lengkap diperlukan. Simpan sebagai arsip, dan biarkan kalender tetap menjadi daftar pendek yang diambil dari arsip itu.',

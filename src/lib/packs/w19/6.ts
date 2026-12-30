@@ -63,7 +63,8 @@ export const points: Point[] = [
       { id: 'terjadi', title: 'Yang sebenarnya sedang diuji', body:
         p('Mudah sekali merasa bahwa rekanmu yang sedang dites. Ia pun mungkin merasa begitu, sehingga ia malu berhenti lama-lama. Luruskan sejak awal: yang sedang diuji adalah selembar kertas.',
           'Kamu menulis “versi yang terakhir stabil” karena kamu tahu versi mana itu. Pengetahuanmu mengisi bagian yang kosong, begitu mulus sampai kamu tidak melihat ada bagian yang kosong. Orang yang belum pernah melakukannya tidak bisa mengisi apa-apa, jadi ia menabrak setiap lubang yang kamu lompati.',
-          'Pada malam gangguan sungguhan, orang yang memegang kertas itu mungkin orang yang sama. Bedanya, kamu tidak duduk di sebelahnya.') },
+          'Pada malam gangguan sungguhan, orang yang memegang kertas itu mungkin orang yang sama. Bedanya, kamu tidak duduk di sebelahnya.',
+          'Ada juga keuntungan untukmu. Petunjuk yang bisa diikuti siapa saja berarti teleponmu boleh mati saat kamu cuti. Setiap baris yang diperbaiki pagi ini memindahkan sedikit beban dari kepalamu ke kertas.') },
       { id: 'tanda', title: 'Tanda petunjuknya masih bergantung padamu', body:
         ul('Ada kata yang hanya punya arti di dalam tim, misalnya “server lama” atau “cara biasa”.',
           'Pembaca membuka percakapan lama untuk mencari kata sandi atau alamat.',
@@ -145,7 +146,7 @@ export const points: Point[] = [
     sections: [
       { id: 'masuk-akal', title: 'Kenapa rasanya aman', body:
         p('Kamu mengelola aplikasi iuran sebuah bank sampah. Setiap malam pukul dua, basis datanya disalin ke tempat lain. Setiap pagi ada pesan otomatis: “Cadangan berhasil.” Paket versi lama juga masih tersimpan. Wajar kalau kamu menjawab “aman” ketika ada yang bertanya.',
-          'Pesan itu memang jujur. Hanya saja, yang ia laporkan adalah keberhasilan menyimpan. Tidak ada satu pun pesan yang melaporkan keberhasilan memulihkan, karena belum pernah ada yang melakukannya. Diamnya sisi yang satu lagi mudah terdengar seperti kabar baik.') },
+          'Pesan itu memang jujur. Pesan yang sama datang setiap pagi selama setahun, dan pengulangan itu ikut menambah rasa yakin. Hanya saja, yang ia laporkan adalah keberhasilan menyimpan. Tidak ada satu pun pesan yang melaporkan keberhasilan memulihkan, karena belum pernah ada yang melakukannya. Diamnya sisi yang satu lagi mudah terdengar seperti kabar baik.') },
       { id: 'lubang', title: 'Yang bisa salah di antara “ada” dan “bisa dipakai”', body:
         iceberg('Pesan pukul dua pagi', 'Semua yang ada di bawah air baru terlihat ketika seseorang mencoba memulihkan.', 'Cadangan berhasil',
           'Berkasnya kosong atau terpotong', 'Kunci pembukanya hilang bersama server lama', 'Satu tabel tidak ikut disalin', 'Foto bukti setor tersimpan di tempat lain', 'Memulihkannya butuh enam jam') +
@@ -262,7 +263,7 @@ kubectl rollout status deployment/ruang-rapat
           ['Pernah dilakukan, tahun lalu', 'Petunjuk yang baik, perlu diuji lagi'],
           ['Dikira-kira dari lama rilis', 'Hanya bagian menjalankan, belum bagian mencari'],
           ['Terasa masuk akal', 'Sebuah harapan yang kebetulan berbentuk angka']) +
-        p('Kalau jawabanmu ada di dua baris terbawah, jangan buru-buru merasa buruk. Banyak tim yang bekerja baik belum pernah mengukurnya, karena tidak pernah ada yang menanyakannya.') },
+        p('Kalau jawabanmu ada di dua baris terbawah, jangan buru-buru merasa buruk. Banyak tim yang bekerja baik belum pernah mengukurnya, karena tidak pernah ada yang menanyakannya. Simpan dulu angkanya. Di akhir halaman ini kamu akan tahu apakah ia perlu diganti.') },
       { id: 'mulai', title: 'Kapan jammu mulai berjalan?', body:
         p('Periksa sekali lagi apa yang kamu hitung. Banyak orang menghitung sejak perintah dijalankan sampai server menyala. Pembeli tiket kebun binatang yang tertahan di loket menghitung sejak tiketnya ditolak sampai ia bisa masuk.') +
         fig('Dua cara menghitung peristiwa yang sama', 'Bagian yang biasanya diukur hanya satu kotak di tengah.',
