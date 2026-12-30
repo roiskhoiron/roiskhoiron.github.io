@@ -323,7 +323,7 @@ footer { padding-bottom: 96px; }
 .prose li:nth-child(3n + 2)::before { background: var(--a2); } .prose li:nth-child(3n)::before { background: var(--a3); }
 .prose strong { font-weight: 750; background: var(--a1); color: var(--ink); padding: 0 5px; border-radius: var(--radius-sm); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .prose a { text-decoration: underline; text-decoration-color: var(--a1); text-decoration-thickness: 3px; text-underline-offset: 3px; }
-.prose code { font-family: var(--mono); font-size: 0.86em; padding: 2px 7px; border: var(--border-hair) solid var(--line); border-radius: var(--radius-sm); background: var(--card); }
+.prose code { font-family: var(--mono); font-size: 0.86em; padding: 2px 7px; border: var(--border-hair) solid var(--line); border-radius: var(--radius-sm); background: var(--card); overflow-wrap: anywhere; }
 .prose pre { font-family: var(--mono); font-size: 0.84rem; line-height: 1.65; background: var(--ink); color: var(--code-ink); padding: 20px 22px; border-radius: var(--radius-xl); border: var(--border-base) solid var(--fg); overflow-x: auto; white-space: pre; box-shadow: var(--lift-3) var(--a3); }
 .pager { display: grid; gap: 14px; margin-top: 56px; }
 @media (min-width: 620px) { .pager { grid-template-columns: 1fr 1fr; } }
@@ -772,8 +772,8 @@ footer { padding-bottom: 96px; }
 .sc-paper { justify-self: center; width: min(100%, 420px); padding: var(--space-5); border: var(--border-base) solid var(--fg); border-block: var(--border-heavy) dashed var(--fg); background: var(--bg); font-family: var(--mono); font-size: var(--text-small); transform: rotate(-0.8deg); transition: transform var(--dur-3) var(--spring); }
 .sc-paper:hover { transform: none; }
 .sc-paper dl { display: grid; gap: var(--space-2); margin: 0; }
-.sc-paper dl > div { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--space-3); }
-.sc-paper dd { margin: 0; text-align: right; font-weight: 700; }
+.sc-paper dl > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); }
+.sc-paper dd { margin: 0; text-align: right; font-weight: 700; overflow-wrap: anywhere; }
 .sc-paper .sum { margin-top: var(--space-2); padding: var(--space-3) var(--space-2) 0; border-top: var(--border-base) dashed var(--fg); font-weight: 800; }
 .prose .sc .sc-dots { gap: var(--space-3); }
 .sc-dots > li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px var(--space-3); align-items: center; }

@@ -33,7 +33,7 @@ for (const id of readdirSync(PACKS).filter((d) => /^w\d\d$/.test(d)).sort()) {
     const n = words(x.lead + x.sections.map((s) => s.body).join(' '));
     if (n < 480) bad(`only ${n} words`);
     const text = JSON.stringify(x);
-    if (/cerita ilustrasi|undefined|\bNaN\b|—/i.test(text)) bad('banned wording');
+    if (/cerita ilustrasi|undefined|\bNaN\b|—/i.test(text.replace(/<pre[\s\S]*?<\/pre>/g, ''))) bad('banned wording');
   }
   const nos = all.map((x) => x.no).sort((a, b) => a - b);
   if (nos.length !== 38 || nos.some((n, i) => n !== i + 1)) problems.push(`${id}: numbers are not 1 to 38`);

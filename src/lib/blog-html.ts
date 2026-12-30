@@ -74,7 +74,7 @@ export const screens = (title: string, caption: string, ...list: { name: string;
   scene('screens', title, `<ul class="sc-phones">${list.map((s) => `<li><div class="sc-phone ${s.state}"><i class="sc-art" aria-hidden="true"><u></u><u></u><u></u></i><span>${s.text}</span>${s.button ? `<em>${s.button}</em>` : ''}</div><b>${s.name}</b></li>`).join('')}</ul>`, caption);
 /** Ranges on one scale, e.g. an estimate from best to worst case. `max` is the end of the scale. */
 export const range = (title: string, caption: string, unit: string, max: number, ...rows: { name: string; from: number; to: number; note?: string }[]) =>
-  scene('range', title, `<ul class="sc-ranges">${rows.map((r) => `<li><b>${r.name}</b><span class="sc-track"><i style="--from:${(r.from / max) * 100}%;--to:${100 - (r.to / max) * 100}%"></i></span><small>${r.from === r.to ? r.to : `${r.from}–${r.to}`} ${unit}${r.note ? ` · ${r.note}` : ''}</small></li>`).join('')}</ul>`, caption);
+  scene('range', title, `<ul class="sc-ranges">${rows.map((r) => `<li><b>${r.name}</b><span class="sc-track"><i style="--from:${Math.min(94, (r.from / max) * 100)}%;--to:${100 - (r.to / max) * 100}%"></i></span><small>${r.from === r.to ? r.to : `${r.from}–${r.to}`} ${unit}${r.note ? ` · ${r.note}` : ''}</small></li>`).join('')}</ul>`, caption);
 /** A search space cut in half at each step: [how many are left, what the step checked]. */
 export const halve = (title: string, caption: string, ...steps: [number, string][]) =>
   scene('halve', title, `<ol class="sc-halves">${steps.map(([n, t]) => `<li><span class="sc-cut" style="--w:${Math.max(10, (n / steps[0][0]) * 100)}%">${n}</span><small>${t}</small></li>`).join('')}</ol>`, caption);

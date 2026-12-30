@@ -563,7 +563,7 @@ export const entries: PointEntry[] = [
   "slug": "w24-38-satu-halaman-saat-semua-tercentang",
   "title": "Satu Halaman untuk Dibuka Saat Semua Sudah Tercentang",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Ringkasan",

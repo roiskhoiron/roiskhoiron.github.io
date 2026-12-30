@@ -194,7 +194,7 @@ export const points: Point[] = [
           ['31', 'Baru lewat batas kedua', '79500'],
           ['10.1', 'Meteran digital berkoma', '15500'],
           ['-5', 'Salah catat', '15000'],
-          ['kosong (undefined)', 'Belum dicatat petugas', '15000']) +
+          ['kosong (belum ada angka)', 'Belum dicatat petugas', '15000']) +
         p('Baris terakhir pantas mendapat perhatian. Rumah yang meterannya belum dicatat ditagih biaya dasar, persis seperti rumah kosong. Mungkin itu kebijakan, mungkin kebetulan karena perbandingan dengan nilai kosong selalu menghasilkan salah.') },
       { id: 'tandai', title: 'Tandai yang aneh, jangan dibetulkan', body:
         p('Tuliskan semuanya dalam satu tes berbentuk tabel, dan pisahkan yang mencurigakan:') +

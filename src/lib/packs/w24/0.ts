@@ -110,7 +110,8 @@ export const points: Point[] = [
           'Ada tes yang gagal kalau bugnya kembali') },
       { id: 'secukupnya', title: 'Pakai secukupnya', body:
         p('Tidak setiap bug membutuhkan halaman ini. Kalau pesan kesalahannya sudah menunjuk ke satu baris, pergi saja ke sana. Kalau pencarianmu baru berjalan sepuluh menit, lanjutkan dengan caramu yang biasa. Halaman ini untuk putaran kedua dan seterusnya, ketika keyakinanmu sendiri mulai menjadi penghalang.',
-          'Kamu juga akan sesekali memeriksa sebuah keyakinan dan mendapati bahwa ia benar. Anggap itu keuntungan. Satu bagian sekarang bisa dicoret dengan tenang, dan buktinya bisa kamu tunjukkan kepada siapa pun.') },
+          'Kamu juga akan sesekali memeriksa sebuah keyakinan dan mendapati bahwa ia benar. Anggap itu keuntungan. Satu bagian sekarang bisa dicoret dengan tenang, dan buktinya bisa kamu tunjukkan kepada siapa pun.',
+          'Yang perlu dihindari adalah memeriksa semuanya sekaligus. Meragukan setiap baris sama melelahkannya dengan mempercayai setiap baris. Pilih satu keyakinan yang paling murah diuji dan paling besar akibatnya kalau salah. Uji itu dulu, tulis hasilnya, baru pilih yang berikutnya. Urutan kecil seperti ini membuatmu tetap bergerak, juga saat kepala sudah lelah.') },
       { id: 'mulai', title: 'Kalau hanya sempat melakukan satu hal', body:
         ol('Pilih satu bagian aplikasimu yang selalu kamu anggap benar.',
           'Coba sekali dengan data yang tidak biasa: yang paling pagi, yang kosong, atau yang tepat di batas.',

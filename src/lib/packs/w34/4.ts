@@ -101,7 +101,7 @@ if (kamar.status == "I") sembunyikan(kamar);`) +
           ['Syarat baru disisipkan di empat tempat', 'Hitungan ongkir disatukan di satu fungsi'],
           ['Hasil lama dan baru sulit dibandingkan', 'Hasil sebelum dan sesudah harus sama persis'],
           ['Satu tempat terlewat', 'Syarat baru ditulis sekali'],
-          ['Tiket berikutnya mengulang kesulitan', 'Tiket berikutnya mulai dari tempat rapi'])) },
+          ['Tiket berikutnya mengulang kesulitan', 'Tiket berikutnya mulai dari tempat rapi']) },
       { id: 'kecil', title: 'Persiapan secukupnya', body:
         p('Kata “siapkan” mudah melebar. Batasnya: ubah hanya bagian yang benar-benar akan dilewati fitur ini. Untuk ongkir gratis, yang perlu disatukan adalah hitungan ongkir. Cara menyimpan alamat, nama kolom kurir, dan tata letak halaman pembayaran boleh jelek sampai ada tiket yang melewatinya.',
           'Pertanyaan penguji yang bisa dipakai: apakah fitur ini tetap sulit ditulis kalau perapian itu tidak dilakukan? Kalau jawabannya tidak, berarti perapian tersebut sedang melayani seleramu. Simpan untuk lain waktu.',

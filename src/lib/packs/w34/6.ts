@@ -83,7 +83,9 @@ export const points: Point[] = [
           'Yang membedakan dari sekadar melanggar adalah orang lain tahu. Kalau kamu merasa perlu menyembunyikan tambahan waktunya, kemungkinan besar jawabannya adalah berhenti.') },
       { id: 'setelah', title: 'Rasa mengganjal sesudahnya', body:
         p('Kamu akan pulang dengan fungsi yang belum sempurna, dan itu tidak nyaman. Beri waktu sehari. Besok, saat membaca kiriman kemarin, yang terlihat adalah dua bagian yang sekarang bisa dibaca sendiri-sendiri, dan satu fitur yang selesai tepat waktu.',
-          'Perhatikan juga seberapa sering kamu sampai di menit kelima puluh delapan dengan pekerjaan terbuka. Kalau hampir selalu, kecilkan ambisimu sejak awal. Pilih satu bagian saja, dan biarkan sisa waktunya menjadi bonus.') },
+          'Perhatikan juga seberapa sering kamu sampai di menit kelima puluh delapan dengan pekerjaan terbuka. Kalau hampir selalu, kecilkan ambisimu sejak awal. Pilih satu bagian saja, dan biarkan sisa waktunya menjadi bonus.',
+          'Satu kebiasaan kecil yang membantu: pasang pengingat di menit keempat puluh lima, bukan di menit keenam puluh. Saat pengingat itu berbunyi, kamu masih punya waktu untuk memilih bagian mana yang diselesaikan dan mana yang ditinggal. Kalau pengingatnya baru berbunyi di menit terakhir, pilihannya tinggal dua, yaitu berhenti mendadak atau melanggar batas.',
+          'Cara ini juga lebih ramah untuk orang yang menunggu. Petugas perpustakaan tidak perlu tahu soal fungsi denda. Yang mereka lihat adalah pengingat jatuh tempo yang jadi pada hari yang dijanjikan.') },
     ],
   },
   {
