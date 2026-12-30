@@ -185,8 +185,8 @@ export const points: Point[] = [
     ],
   },
   {
-    no: 35, kind: 'Praktik', slug: 'w19-35-latihan-mundur-tiga-puluh-menit',
-    title: 'Latihan Mundur Tiga Puluh Menit di Server Uji',
+    no: 35, kind: 'Praktik', slug: 'w19-35-setengah-jam-kembali-ke-versi-lama',
+    title: 'Setengah Jam Berlatih Kembali ke Versi Lama',
     excerpt: 'Satu latihan lengkap dari menyiapkan server uji sampai catatan yang sudah diperbaiki, dengan contoh perintah, pembagian menit, dan lembar yang bisa dicentang.',
     tags: ['Rollback', 'Latihan'],
     lead: 'Pesan di kalender: “Latihan mundur, 10.00 sampai 10.30, dua orang.” Tidak ada presentasi. Yang dibutuhkan hanya server uji, catatan apa adanya, dan jam.',

@@ -35,7 +35,7 @@ export const points: Point[] = [
             pair(node('Denda mulai hari keenam', 'tertulis'), node('Siapa yang memilih enam?', '', true)),
             pair(node('Pengingat lewat layanan pesan', 'tertulis'), node('Akunnya atas nama siapa?', '', true)))) +
         p('Mudah untuk kesal kepada pemegang lama. Coba lihat dari tempatnya. Orang yang hidup bertahun-tahun dengan sebuah sistem merasa alasannya sudah jelas, seperti kamu tidak pernah menerangkan kenapa kunci rumahmu digantung di paku sebelah kiri. Ia menuliskan yang terlihat. Yang paling mahal tidak terasa perlu ditulis.',
-          'Perbedaan itu punya akibat praktis. Kalau angka enam hanya tebakan, kamu boleh menggantinya sore ini. Kalau angka itu janji kepada penghuni, menggantinya tanpa bicara berarti melanggar janji orang lain. Kode menampilkan keduanya dengan cara yang sama persis.',
+          'Perbedaan itu punya akibat praktis. Kalau angka enam hanya tebakan, kamu boleh menggantinya sore ini. Kalau angka itu janji kepada penghuni, menggantinya tanpa bicara berarti melanggar janji orang lain. Di layar, kode menampilkan keduanya dengan cara yang sama persis.',
           'Maka kamu berhenti mencari di layar. Kamu mengambil kertas, menulis lima pertanyaan yang tidak bisa dijawab oleh kode, lalu mengirim pesan: “Ada satu jam besok?”') },
       { id: 'jam', title: 'Satu jam yang tidak bisa diganti dengan membaca', body:
         p('Ia datang membawa teh. Kertasmu ada di meja, README tetap tertutup. Kamar 7 ternyata dulu ditempati penjaga kos yang tinggal gratis. Karena terburu-buru, nomornya ditulis langsung di kode. Penjaganya pensiun bulan lalu dan kamarnya disewakan. Kodenya tidak tahu.',
@@ -117,7 +117,7 @@ export const points: Point[] = [
         p('Kalau hanya sempat menjawab satu, pilih yang terakhir. Rasa ingin menghindar jarang salah menunjuk tempat. Tulis jawabannya untuk dirimu sendiri dulu, lalu putuskan siapa orang pertama yang perlu ikut tahu.') },
       { id: 'langkah', title: 'Satu tindakan sebelum menutup halaman', body:
         p('Pilih berdasarkan posisimu hari ini. Baru menerima sesuatu? Kirim pesan meminta satu jam, lengkap dengan tiga pertanyaan. Sudah lama memegang sesuatu? Tulis satu keputusan dalam tiga baris dan simpan di samping kodenya. Akan pindah? Cari kuitansi di surel pribadimu.',
-          'Ada saatnya pemegang lama sudah tidak bisa ditanya sama sekali. Kalau itu keadaanmu, kamu harus membaca jejak yang tersisa: riwayat, data, dan kebiasaan pengguna, lalu menandai mana yang pasti dan mana yang dugaan. Pekerjaannya lebih pelan. Itulah alasan terbaik untuk menulis tiga baris hari ini, ' + b('selagi kamu masih menjadi orang yang bisa ditanya') + '.') },
+          'Ada saatnya pemegang lama sudah tidak bisa ditanya sama sekali. Kalau itu keadaanmu, kamu harus membaca jejak yang tersisa: riwayat, data, dan kebiasaan pengguna, lalu menandai mana yang pasti dan mana yang dugaan. Pekerjaannya jauh lebih pelan, dan sebagian jawabannya mungkin tidak pernah ketemu. Itulah alasan terbaik untuk menulis tiga baris hari ini, ' + b('selagi kamu masih menjadi orang yang bisa ditanya') + '.') },
     ],
   },
 ];

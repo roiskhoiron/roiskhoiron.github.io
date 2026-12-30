@@ -37,7 +37,8 @@ export const points: Point[] = [
           { name: 'Ongkos kirim', does: 'Jarak dari satu titik.', without: 'pelanggan seberang sungai ditagih keliru' },
           { name: 'Stok dan setoran', does: 'Dihitung sebagai satu gudang.', without: 'galon berkurang di tempat yang salah' },
           { name: 'depotId = 1', does: 'Lima detik, tiga tahun lalu.', without: 'semua yang di atas harus ditinjau' }) +
-        p('Inilah alasan jalan pintas menjadi mahal tanpa pernah berubah. Harganya mengikuti jumlah kode yang mulai mempercayainya, dan kode itu ditulis oleh orang yang tidak tahu bahwa mereka sedang percaya pada sesuatu. Pekerjaan dua hari sudah tumbuh menjadi sesuatu yang belum bisa kamu sebut ukurannya.') },
+        p('Inilah alasan jalan pintas menjadi mahal tanpa pernah berubah. Harganya mengikuti jumlah kode yang mulai mempercayainya, dan kode itu ditulis oleh orang yang tidak tahu bahwa mereka sedang percaya pada sesuatu. Pekerjaan dua hari sudah tumbuh menjadi sesuatu yang belum bisa kamu sebut ukurannya.',
+          'Perhatikan juga bahwa mencari kata “depot” tidak akan menemukan mereka. Berkas yang paling bermasalah justru yang tidak pernah menyebutnya, dan baru ketahuan ketika kamu mencoba menghadirkan depot kedua lalu membuka halaman satu per satu.') },
       { id: 'sensus', title: 'Satu sore untuk melihat semuanya', body:
         p('Kalau satu baris saja bisa begini, berapa yang lain? Kamu menjalankan ' + c('git grep -n TODO') + ' dan mendapat 47 baris. Tanggal tiap baris disalin ke lembar kerja, lalu diurutkan dari yang tertua.') +
         range('Empat puluh tujuh catatan, dilihat dari dekat', 'Contoh hasil satu proyek. Sebuah baris bisa masuk ke lebih dari satu golongan.', 'baris', 47,
@@ -96,14 +97,17 @@ export const points: Point[] = [
           ['Fondasi', 'Kumpulkan anggapannya di satu tempat', 'Coba hadirkan yang kedua di lingkungan uji'],
           ['Sensus', 'Pakai satu kata kunci yang mudah dicari', 'Urutkan umur, dahulukan yang ditumpangi'],
           ['Tanggal dan pemilik', 'Paling jauh tiga bulan', 'Perpanjang dengan alasan, atau hapus'],
-          ['Pintasan jujur', 'Tulis kapan ia rusak', 'Lengkapi syaratnya sebelum pergi']) },
+          ['Pintasan jujur', 'Tulis kapan ia rusak', 'Lengkapi syaratnya sebelum pergi']) +
+        p('Kolom tengah murah karena kamu masih ingat semuanya. Kolom kanan mahal karena kamu harus menyelidiki. Setiap menit yang dipakai di kolom tengah mengurangi pekerjaan seseorang di kolom kanan, dan cukup sering orang itu kamu sendiri.',
+          'Kalau tidak yakin sedang berada di mana, tanyakan satu hal: apakah sudah ada kode lain yang mengandalkan bagian ini? Selama jawabannya belum, kamu masih berada di sisi yang murah.') },
       { id: 'salin', title: 'Bentuk siap salin', body:
         p('Ganti isinya, lalu tempel tepat di atas kode yang kamu potong:') +
         anatomy('Satu catatan lengkap', 'Contoh untuk aplikasi pesan antar galon.',
           ['TODO(yusuf, 2027-09-30):', 'Siapa yang ditanya dan kapan dilihat lagi.'],
           ['jarak masih garis lurus,', 'Apa yang dilewati.'],
           ['rusak kalau depot ketiga dibuka', 'Keadaan yang membuatnya berhenti benar.']) +
-        p('Untuk orang di luar tim, kirim versi manusianya: “Fitur ini bisa dipakai besok, dengan syarat [keadaan]. Kalau itu akan berubah, kabari aku sebelum [tanggal], ya.” Mereka tidak membaca kodemu, tetapi merekalah yang tahu lebih dulu kalau keadaannya bergeser.') },
+        p('Untuk orang di luar tim, kirim versi manusianya: “Fitur ini bisa dipakai besok, dengan syarat [keadaan]. Kalau itu akan berubah, kabari aku sebelum [tanggal], ya.” Mereka tidak membaca kodemu, tetapi merekalah yang tahu lebih dulu kalau keadaannya bergeser.',
+          'Untuk skrip yang dijalankan sekali lalu dihapus, tidak perlu menulis apa pun. Pastikan saja bagian “dihapus” benar-benar terjadi.') },
       { id: 'periksa', title: 'Daftar periksa', body:
         checks('Sebelum menyimpan jalan pintas',
           'Aku sudah bertanya apakah akan ada yang kedua.',
