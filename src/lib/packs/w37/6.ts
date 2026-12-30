@@ -10,8 +10,8 @@ export const points: Point[] = [
     lead: 'Setelah satu tenggat luar nyaris terlewat, tim biasanya berjanji akan lebih waspada. Janji itu bertahan sampai pekan sibuk berikutnya. Kalender bertahan lebih lama.',
     sections: [
       { id: 'dua-jenis', title: 'Dua jenis tanggal yang sering dicampur', body:
-        p('Bayangkan tim kecil yang merawat aplikasi jaringan apotek. Di jadwal mereka ada “fitur langganan obat, 12 Mei” dan “sertifikat server habis, 14 Mei”. Keduanya tampil dengan kotak yang sama besar.',
-          'Padahal sifatnya berlawanan. Fitur langganan bisa mundur sepekan lewat satu obrolan. Sertifikat tidak bisa diajak bicara. Ketika keduanya dicampur, orang memperlakukan semua tanggal seperti jenis pertama, karena jenis itulah yang mereka temui setiap hari.') +
+        p('Bayangkan tim kecil yang merawat aplikasi jaringan bioskop. Di jadwal mereka ada “fitur pesan camilan, 12 Mei” dan “sertifikat server habis, 14 Mei”. Keduanya tampil dengan kotak yang sama besar.',
+          'Padahal sifatnya berlawanan. Fitur camilan bisa mundur sepekan lewat satu obrolan. Sertifikat tidak bisa diajak bicara. Ketika keduanya dicampur, orang memperlakukan semua tanggal seperti jenis pertama, karena jenis itulah yang mereka temui setiap hari.') +
         vs('Kenali pemilik tanggalnya', 'Tanggal kalian', 'Tanggal orang lain',
           ['Bisa digeser lewat obrolan', 'Tetap berjalan tanpa kalian'],
           ['Ramai dibahas di rapat', 'Datang lewat surat atau dasbor'],
@@ -35,8 +35,12 @@ export const points: Point[] = [
           'Nama di sana tidak harus mengerjakan semuanya. Tugasnya memastikan pekerjaannya dimulai pada tanggal mulai, atau mengangkatnya di rapat ketika tidak bisa.') },
       { id: 'tabrakan', title: 'Manfaat terbesarnya baru terlihat saat ditumpuk', body:
         p('Kalender ini dibuat supaya tidak ada yang terlupa. Kegunaan keduanya sering lebih besar: kalian melihat tabrakan berbulan-bulan lebih awal.',
-          'Di contoh apotek tadi, tanggal mulai untuk syarat versi sistem jatuh pada 6 Juli, sementara tim berencana memindahkan basis data sepanjang Juli. Kalau baru ketahuan di bulan Juli, salah satunya dikerjakan lembur. Kalau ketahuan di bulan April, pemindahannya bisa digeser ke September dengan satu kalimat di rapat.') +
+          'Di contoh bioskop tadi, tanggal mulai untuk syarat versi sistem jatuh pada 6 Juli, sementara tim berencana memindahkan basis data sepanjang Juli. Kalau baru ketahuan di bulan Juli, salah satunya dikerjakan lembur. Kalau ketahuan di bulan April, pemindahannya bisa digeser ke September dengan satu kalimat di rapat.') +
         quote('“Juli sudah ada yang punya. Kalau basis datanya mulai September, dua-duanya muat.”') },
+      { id: 'percakapan', title: 'Percakapan yang ikut berubah', body:
+        p('Selama tanggal dari luar tersembunyi, orang yang mengingatkannya selalu tampak seperti pengganggu. Ia datang di tengah pekan sibuk, membawa pekerjaan yang tidak diminta siapa pun, dan harus meyakinkan semua orang bahwa ini penting.',
+          'Setelah tanggalnya terpampang sejak awal tahun, ia tidak perlu meyakinkan siapa pun. Pekerjaan itu sudah menempati tempatnya sebelum fitur lain datang. Yang harus menjelaskan diri sekarang adalah permintaan baru yang ingin menempati pekan yang sama.',
+          'Atasan juga terbantu. Ketika ditanya kenapa kapasitas bulan Juli lebih kecil, jawabannya bisa ditunjuk di layar. Untuk tim kecil, pergeseran ini terasa besar, karena pekerjaan perawatan akhirnya terlihat sebagai pekerjaan.') },
       { id: 'terawat', title: 'Supaya tidak berakhir seperti kotak surel', body:
         p('Kalender baru biasanya bagus selama sebulan. Dua kebiasaan kecil menjaganya. Pertama, siapa pun yang membaca pemberitahuan langsung menulis barisnya saat itu juga, sebelum suratnya ditutup. Kedua, buka kalendernya bersama saat menyusun rencana bulanan, sebelum fitur pertama disebut.',
           'Hal yang bisa diotomatiskan sebaiknya tetap diotomatiskan. Sertifikat yang memperbarui dirinya sendiri lebih baik daripada pengingat manual. Barisnya pun boleh berubah menjadi “periksa bahwa pembaruan otomatisnya berjalan”.') },
@@ -78,6 +82,9 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Usulku keduanya selesai 20 Oktober. Harganya: halaman daftar keinginan mundur empat hari. Setuju?', me: true },
           { who: 'Produk', text: 'Setuju. Daftar keinginan memang tidak wajib ada sebelum promo.' }) +
         p('Bandingkan dengan “teman-teman, pekan promo kita ada masalah”. Kalimat itu memancing belasan pertanyaan dan membuat semua orang menunggu jawabanmu. Sebutkan akibatnya dengan bahasa pembeli, karena yang membaca belum tentu tahu apa itu sertifikat.') },
+      { id: 'keliru', title: 'Dua reaksi yang membuatnya lebih buruk', body:
+        p('Reaksi pertama adalah diam sambil berniat mengurusnya sendiri. Niatnya baik, dan sering lahir dari rasa malu tadi. Akibatnya, tim terus menambah pekerjaan ke bulan Oktober tanpa tahu bahwa sebagian waktunya sudah terpakai. Ketika kamu akhirnya butuh bantuan, tidak ada lagi yang longgar.',
+          'Reaksi kedua adalah meminta promonya digeser saat itu juga. Promo melibatkan stok, iklan yang sudah dibayar, dan janji kepada penerbit. Usul semacam ini wajar kalau pilihan lain sudah habis. Kalau diajukan di menit pertama, orang akan sibuk membela tanggal promo dan tidak sempat membahas dua pekerjaan kecil yang sebetulnya bisa dimajukan.') },
       { id: 'mentok', title: 'Kalau memang tidak bisa dimajukan', body:
         p('Sesekali ada tanggal yang benar-benar terkunci, misalnya aturan yang baru berlaku mulai hari itu. Pilihannya tinggal menyiapkan perubahannya lebih dulu dalam keadaan mati, lalu menyalakannya pada hari itu, atau menggeser promonya.',
           'Apa pun pilihannya, tunjuk satu orang yang hari itu hanya menjaga hal tersebut. Tuliskan juga langkah untuk kembali ke keadaan semula, dan coba sekali sebelum pekannya tiba.',
@@ -108,6 +115,10 @@ export const points: Point[] = [
           ['“Kamu terlalu khawatir.”', '“Siapa yang pegang pekan depan?”'],
           ['“Nanti kita bahas lagi.”', '“Kalau mulai 9 Maret, apa yang digeser?”']) +
         p('Ada keuntungan lain. Pertanyaan ini tidak menuduh siapa pun. Kamu memberi lawan bicara dua pilihan yang sama-sama terhormat, sehingga ia tidak perlu membela kalimat sebelumnya.') },
+      { id: 'contoh', title: 'Contoh lengkap dalam satu rapat', body:
+        p('Sebuah aplikasi pemesanan lapangan futsal memakai peta dari penyedia luar. Penyedia itu akan mematikan versi lamanya pada 27 April. Di rapat tanggal 2 Maret, seseorang berkata bahwa itu masih lama, lalu pembicaraan hendak berpindah.',
+          'Kamu mengajukan pertanyaannya. Programmer menyebut empat pekan untuk mengganti layar peta di dua aplikasi. Penguji meminta sepekan. Pemeriksaan toko dan satu kemungkinan ditolak memakan sepekan lagi. Ditambah sepekan cadangan, jumlahnya tujuh pekan. Tanggal mulainya 9 Maret.',
+          'Rapat yang tadinya hampir selesai mendapat satu keputusan baru: halaman turnamen ditunda, dan orangnya pindah ke peta mulai Senin. Tidak ada yang perlu dimarahi, dan semuanya terjadi dalam beberapa menit.') },
       { id: 'tidak-tahu', title: 'Ketika jawabannya “tidak tahu”', body:
         p('Cukup sering orang terdiam, lalu mengaku belum pernah menghitung tanggal mulainya. Itu hasil yang berguna. Kamu baru menemukan bahwa rasa tenang di ruangan itu belum punya dasar.',
           'Jangan memaksa angka saat itu juga. Minta satu orang menghitungnya sebelum hari berakhir, dengan bekal daftar hal yang harus dilewati. Sampai hitungannya ada, perlakukan tanggal mulainya sebagai hari ini. Anggapan yang agak pesimis ini murah, sebab paling buruk kamu hanya memeriksa sesuatu terlalu cepat.') },
@@ -151,6 +162,10 @@ export const points: Point[] = [
           ['Pustaka peta tidak lagi dirawat', 'Belum', 'Menumpuk pelan-pelan', 'Daftar kerja'],
           ['Isi ulang satu formulir, sepuluh menit', 'Ada', 'Akun dibatasi', 'Kerjakan sekarang']) +
         p('Baris keempat dan kelima sering diperdebatkan. Hal penting tanpa tanggal lebih cocok tinggal di daftar kerja, tempat ia dibandingkan dengan pekerjaan lain. Hal yang selesai dalam sejam atau kurang lebih baik langsung diselesaikan, karena mencatat, mengingat, lalu membukanya lagi bisa lebih lama daripada mengerjakannya.') },
+      { id: 'takut', title: '“Kalau ternyata penting bagaimana?”', body:
+        p('Pertanyaan itu akan muncul, dan jawabannya jujur saja: sesekali kamu akan salah menyaring. Sebuah pengumuman yang tampak sepele bisa ternyata berpengaruh. Karena itu buang barisnya dari kalender dan simpan surat aslinya. Arsip masih bisa dicari saat dibutuhkan.',
+          'Bandingkan juga kedua jenis kesalahannya. Salah membuang satu baris berisiko pada satu hal. Membiarkan kalender penuh berisiko pada setiap hal di dalamnya, termasuk tenggat yang paling berat. Dalam contoh koperasi tadi, tanggal matinya layanan mutasi tercatat dengan benar. Ia lolos karena tetangganya terlalu banyak.',
+          'Kalau tetap ragu, tulis pertanyaannya ke penyedia layanan. “Apakah akun kami terdampak?” biasanya lebih cepat menyelesaikan keraguan daripada menyimpan barisnya selama enam bulan.') },
       { id: 'pangkas', title: 'Memangkas kalender yang telanjur penuh', body:
         ol('Salin seluruh barisnya ke satu tabel, supaya tidak ada yang hilang sungguhan.',
           'Untuk tiap baris, isi satu kalimat: “kalau kita diam sampai tanggal ini, maka…”.',
@@ -200,6 +215,10 @@ export const points: Point[] = [
         p('Buka jadwal rilis di sebelahnya. Di kasus ini, klinik cabang keempat dibuka 20 Juni. Pekerjaan SMS mulai 16 Juni, dengan orang yang sama. Tandai kolom bentrok, lalu tulis usulnya sekalian: penggantian SMS dimajukan ke 25 Mei.',
           'Kamu belum perlu menyelesaikan bentroknya di dalam setengah jam ini. Tugasmu membuatnya terlihat, lengkap dengan satu jalan keluar yang bisa dibahas.') +
         quote('“16 Juni bentrok dengan pembukaan cabang. Usul: SMS dikerjakan 25 Mei, halaman promo mundur sepekan. Butuh keputusan sebelum tanggal 15.”') },
+      { id: 'macet', title: 'Tempat orang biasanya macet', body:
+        p('Ada tiga jebakan yang memakan waktu. Yang pertama, membaca satu surat sampai habis lalu mulai memperbaikinya. Tahan. Setengah jam ini untuk melihat keseluruhan, dan perbaikan yang lebih dari lima menit mendapat tanggal mulai seperti yang lain.',
+          'Yang kedua, tenggat yang ditulis samar, misalnya “pada kuartal ketiga”. Pakai tanggal paling awal dari rentang itu, yaitu 1 Juli, dan tambahkan catatan “tanggal pasti belum ada”. Lebih aman mundur dari tanggal yang terlalu cepat.',
+          'Yang ketiga, akibat yang tidak jelas. Kalau suratnya hanya berkata “layanan mungkin terpengaruh”, tulis pertanyaannya di kolom akibat dan tunjuk siapa yang akan bertanya kepada penyedia. Kolom kosong mudah dilupakan, sedangkan kolom berisi pertanyaan mengajak orang menjawabnya.') },
       { id: 'periksa', title: 'Sebelum pengatur waktunya berbunyi', body:
         checks('Kalender ini siap dipakai kalau',
           'Setiap baris punya tenggat dan akibat, atau berupa pemeriksaan rutin.',
@@ -243,6 +262,9 @@ export const points: Point[] = [
           `${b('Bergantung pada semangat.')} Pembuatnya pindah tim dan tidak ada yang melanjutkan. Cantumkan tugasnya di daftar tanggung jawab, bersama pengganti.`,
           `${b('Tidak diberi waktu.')} Memantau dianggap sambilan. Dua puluh menit setiap Senin perlu diakui sebagai pekerjaan.`) +
         p('Kalau kamu menemukan sebabnya, cara lama itu mungkin cukup diperbaiki sedikit. Cara baru yang mengulangi sebab yang sama akan berhenti juga, hanya dengan nama yang lebih segar.') },
+      { id: 'contoh', title: 'Contoh satu jawaban yang dibaca jujur', body:
+        p('Misalkan kamu bekerja untuk aplikasi pemesanan gedung pertemuan. Kabar terakhirnya: cara masuk dengan akun media sosial berubah, dan kalian tahu dari tiga penyewa yang tidak bisa masuk. Jaraknya dari pengumuman sekitar dua bulan.',
+          'Setelah ditelusuri, pengumumannya ternyata pernah dibaca oleh seorang programmer. Ia mengira tim server sudah tahu, dan tim server mengira itu urusan aplikasi. Jadi kalian punya pembaca. Yang belum ada adalah kebiasaan menyerahkan kabar kepada orang yang harus bertindak. Menambah satu pemantau lagi tidak akan memperbaiki bagian itu.') },
       { id: 'sendiri', title: 'Kalau orang itu ternyata kamu', body:
         p('Bisa jadi selama ini kamulah yang diam-diam membaca semuanya. Dua hal layak dilakukan. Tulis daftar sumber yang kamu buka, karena kemungkinan besar belum ada di mana pun. Lalu ceritakan pekerjaan itu ketika membahas beban kerjamu.') +
         quote('“Selama ini aku yang membaca pengumuman toko dan layanan pembayaran, sekitar dua puluh menit sepekan. Aku ingin ada satu orang lagi yang bisa, supaya aman kalau aku cuti. Siapa yang mau kutemani dua kali?”') +

@@ -18,7 +18,8 @@ export const points: Point[] = [
           'Titik pertama yang diperiksa adalah pesanan tersimpan. Isinya tiga tiket. Masih benar, jadi HP dan pengiriman boleh ditinggalkan. Titik kedua adalah saldo yang tersimpan. Nilainya bertambah 20. Sudah salah, jadi layar tidak perlu dibuka.') +
         fig('Sisa pencarian setelah dua jawaban', 'Alamatnya sempit, walaupun penyebabnya belum diketahui.',
           row(node('Pesanan tersimpan', '3 tiket, benar'), arr(), node('Perhitungan poin', 'Perubahannya di sini', true), arr(), node('Saldo tersimpan', 'Tambah 20, salah'))) +
-        p('Baru sekarang “kenapa” layak diajukan, karena ruangnya tinggal satu bagian. Kamu membaca kode perhitungan poin saja, dengan data pesanan itu di sampingmu. Ternyata kursi yang dibeli dengan harga anak dilewati, padahal aturan bioskop memberi poin untuk semua kursi. Butuh beberapa menit membaca, sebab yang dibaca memang sedikit.') },
+        p('Baru sekarang “kenapa” layak diajukan, karena ruangnya tinggal satu bagian. Kamu membaca kode perhitungan poin saja, dengan data pesanan itu di sampingmu. Ternyata kursi yang dibeli dengan harga anak dilewati, padahal aturan bioskop memberi poin untuk semua kursi. Butuh beberapa menit membaca, sebab yang dibaca memang sedikit.',
+          'Perhatikan bahwa kursi anak tidak pernah muncul di daftar dugaan awal. Pencarian tempat tetap menemukannya, karena ia tidak bergantung pada seberapa luas imajinasimu pagi itu.') },
       { id: 'empat', title: 'Empat gerakan yang selalu sama', body:
         ol(b('Gambar jalurnya.') + ' Lima atau enam kotak dari sumber data sampai tempat kesalahannya terlihat.',
           b('Tulis nilai yang diharapkan.') + ' Tanpa angka pembanding, kata “benar” tidak punya arti.',
@@ -28,7 +29,8 @@ export const points: Point[] = [
       { id: 'ragu', title: 'Kalau kamu tidak bisa menjawab benar atau salah', body:
         p('Kadang kamu membuka titik tengah dan bengong. Datanya ada, tetapi kamu tidak tahu apakah itu nilai yang semestinya. Ini temuan berharga: kamu belum punya pembanding.',
           'Buat pembandingnya secara manual. Ambil satu pesanan, hitung poinnya di kertas menurut aturan bisnis, dan tanyakan kepada orang yang mengerti aturannya bila perlu. Satu kasus kecil yang jawabannya pasti lebih berguna daripada seribu kasus yang “kelihatannya normal”.',
-          'Perhatikan juga cara kamu melihat. Kalau angka di titik tengah diambil lewat fungsi yang sedang dicurigai, kamu sedang meminta tersangka menjadi saksi. Ambil lewat jalan lain, misalnya kueri baca langsung.') },
+          'Perhatikan juga cara kamu melihat. Kalau angka di titik tengah diambil lewat fungsi yang sedang dicurigai, kesalahan yang sama akan ikut mewarnai hasil pengamatanmu. Ambil lewat jalan lain, misalnya kueri baca langsung.',
+          'Satu hal lagi: pakai pesanan yang sama di setiap titik. Melihat pesanan milik penonton lain di titik kedua akan memberi jawaban yang tidak menyambung dengan titik pertama.') },
       { id: 'lewati', title: 'Saat upacara ini tidak diperlukan', body:
         p('Pesan error yang menyebut nama berkas dan nomor baris sudah menjawab pertanyaan “di sebelah mana”, setidaknya untuk langkah pertama. Buka baris itu. Menggambar enam kotak hanya akan menunda.',
           'Cara ini juga goyah pada bug yang kadang muncul kadang tidak. Satu jawaban “benar” bisa jadi hanya kebetulan, dan kamu membuang sisi yang keliru. Usahakan dulu bugnya muncul setiap kali.') +
@@ -57,8 +59,9 @@ export const points: Point[] = [
           { who: 'Rekan', text: 'Terus penyebabnya apa?' },
           { who: 'Kamu', text: 'Belum tahu. Tapi tempatnya sudah tahu.', me: true }) },
       { id: 'terjadi', title: 'Kemajuan yang sulit dipamerkan', body:
-        p('Jawaban “belum tahu” terdengar seperti kegagalan, terutama kalau diucapkan di akhir hari. Padahal isi pengetahuanmu berubah banyak. Pagi tadi bug itu bisa tinggal di mana saja, dari formulir pemesanan sampai penyedia pesan. Sore ini tinggal satu bagian yang perlu dibuka.',
-          'Kemajuan semacam ini tidak punya bentuk yang mudah ditunjukkan. Tidak ada commit, tidak ada tombol baru. Kalau kamu hanya melapor “masih dicari”, orang lain akan mengira hari ini kosong, dan lama-lama kamu sendiri ikut percaya. Akibatnya nyata: besok pagi kamu merasa harus cepat memberi hasil, lalu kembali menebak.') },
+        p('Jawaban “belum tahu” terdengar seperti kegagalan, terutama kalau diucapkan di akhir hari. Rekanmu mungkin mengangguk sopan. Padahal isi pengetahuanmu berubah banyak. Pagi tadi bug itu bisa tinggal di mana saja, dari formulir pemesanan sampai penyedia pesan. Sore ini tinggal satu bagian yang perlu dibuka.',
+          'Kemajuan semacam ini tidak punya bentuk yang mudah ditunjukkan. Tidak ada commit, tidak ada tombol baru. Kalau kamu hanya melapor “masih dicari”, orang lain akan mengira hari ini kosong, dan lama-lama kamu sendiri ikut percaya. Akibatnya nyata: besok pagi kamu merasa harus cepat memberi hasil, lalu kembali menebak.',
+          'Ada juga bahaya dari arah lain. Karena kotaknya tinggal satu, kamu tergoda untuk tinggal lebih lama dan menuntaskannya malam ini. Kadang berhasil. Lebih sering kamu membaca kode dengan mata lelah, mengubah sesuatu yang tampak masuk akal, dan pulang dengan dua pertanyaan baru.') },
       { id: 'tanda', title: 'Tanda bahwa hasil hari ini rawan hilang', body:
         ul('Coretan di papan tidak punya keterangan apa yang membuktikannya.',
           'Kueri yang kamu pakai hanya ada di riwayat terminal.',
@@ -72,11 +75,12 @@ export const points: Point[] = [
           { at: 'Menit 2-5', title: 'Tulis buktinya', text: 'Untuk setiap titik: apa yang dilihat, lewat perintah apa, berapa hasilnya.', tag: 'paling penting', mood: 'up' },
           { at: 'Menit 5-7', title: 'Tulis pertanyaan besok', text: 'Satu kalimat, bisa dijawab dengan melihat satu nilai.' },
           { at: 'Menit 7-10', title: 'Kabari yang menunggu', text: 'Sebut bagian yang sudah aman dan bagian yang tersisa.', mood: 'up' }) +
-        p('Bagian kedua paling sering dilewati. Coretan tanpa bukti hanya bisa dipercaya oleh orang yang mencoretnya, dan itu pun hanya selama ia masih ingat. Dengan bukti, siapa pun bisa mengulang pemeriksaanmu dalam satu menit.') },
+        p('Bagian kedua paling sering dilewati. Coretan tanpa bukti hanya bisa dipercaya oleh orang yang mencoretnya, dan itu pun hanya selama ia masih ingat. Dengan bukti, siapa pun bisa mengulang pemeriksaanmu dalam satu menit.',
+          'Kalau waktumu hanya cukup untuk satu hal, kerjakan bagian itu dan lewati yang lain. Foto papan tanpa angka cuma kenang-kenangan.') },
       { id: 'contoh', title: 'Catatan yang bisa dilanjutkan orang lain', body:
         p('Untuk kasus pengingat salon, catatannya boleh sependek ini:') +
         pre('Gejala   : 6 pelanggan hari Rabu tidak diingatkan (seharusnya 46, terkirim 40)\nTitik 1  : jadwal tersimpan untuk Rabu = 46 baris  -> BENAR\nTitik 2  : daftar yang diserahkan ke penyedia pesan = 40 -> SALAH\nGugur    : formulir, penyimpanan, penyedia pesan\nTersisa  : pemilihan penerima di server\nBesok    : apa kesamaan 6 jadwal yang tidak terpilih?') +
-        p('Baris terakhir membuat pagimu mudah. Kamu tidak perlu mengingat suasana hati kemarin atau membaca ulang papan. Buka enam jadwal itu, jajarkan, lalu cari kesamaannya. Mungkin semuanya dipesan pada hari yang sama, atau semuanya memakai cabang yang sama.',
+        p('Baris terakhir membuat pagimu mudah. Kamu tidak perlu mengingat suasana hati kemarin atau membaca ulang papan. Buka enam jadwal itu, jajarkan, lalu cari kesamaannya. Mungkin semuanya dipesan pada hari yang sama, atau semuanya memakai cabang yang sama. Dari enam contoh nyata, polanya biasanya lebih cepat terlihat daripada dari kodenya.',
           'Simpan catatan ini di tiket, tempat orang lain memang akan mencarinya. Ganti nama pelanggan dengan nomor jadwal supaya tidak ada data pribadi yang ikut tersebar.') },
       { id: 'kabar', title: 'Pesan untuk yang menunggu', body:
         p('Pemilik salon tidak membutuhkan cerita tentang kotak dan garis. Ia ingin tahu apakah besok aman. Kamu bisa menulis:',
@@ -94,7 +98,8 @@ export const points: Point[] = [
       { id: 'teori', title: 'Dua jenis pengetahuan', body:
         p('Ada pengetahuan tentang tempat, ada pengetahuan tentang sebab. Tukang ledeng itu bisa tahu bahwa bocornya di antara dapur dan kamar mandi tanpa tahu apakah pipanya retak, sambungannya longgar, atau pakunya menembus dinding.',
           'Untuk mendapat pengetahuan tempat, kamu hanya butuh dua hal: nilai yang seharusnya, dan cara melihat nilai yang sebenarnya. Untuk mendapat pengetahuan sebab, kamu butuh mengerti cara kerja bagian itu. Syarat pertama jauh lebih ringan, jadi masuk akal untuk mengerjakannya lebih dulu.',
-          'Kabar baiknya, pengetahuan tempat membuat pengetahuan sebab menjadi murah. Mempelajari satu fungsi memakan waktu sebentar. Mempelajari seluruh sistem demi satu bug bisa memakan waktu berhari-hari.') },
+          'Kabar baiknya, pengetahuan tempat membuat pengetahuan sebab menjadi murah. Mempelajari satu fungsi memakan waktu sebentar. Mempelajari seluruh sistem demi satu bug bisa memakan waktu berhari-hari.',
+          'Banyak orang menjalankan urutan terbalik. Mereka merasa belum pantas memeriksa sebelum paham, lalu menunda sampai ada rekan senior yang sempat menerangkan. Padahal melihat satu nilai tidak menuntut kelayakan apa pun.') },
       { id: 'arah', title: 'Mengapa “kenapa” membuat daftar tumbuh', body:
         p('Setiap jawaban atas “kenapa” melahirkan “kenapa” berikutnya. Hasil laboratorium tidak sampai ke pasien. Kenapa? Mungkin surelnya ditolak. Kenapa ditolak? Mungkin alamatnya salah, atau kotaknya penuh, atau pengirimnya dianggap spam. Kamu sudah tiga lapis ke dalam sebuah cerita yang lapis pertamanya belum diperiksa.',
           'Jawaban atas “di sebelah mana” bekerja ke arah sebaliknya. Apakah hasil itu pernah keluar dari server menuju penyedia surel? Kalau tidak pernah, seluruh cerita tentang kotak penuh dan spam selesai saat itu juga.') +
@@ -131,7 +136,8 @@ export const points: Point[] = [
     sections: [
       { id: 'terasa', title: 'Kenapa keyakinan ini mudah tumbuh', body:
         p('Sekali kamu merasakan belasan dugaan gugur karena dua pemeriksaan, cara lain terasa boros. Hitungannya juga meyakinkan: setiap jawaban membuang separuh, jadi ruang sebesar apa pun cepat habis. Tidak heran kalau kemudian semua bug tampak seperti jalur yang menunggu dibelah.',
-          'Hitungan itu benar dengan satu syarat yang jarang diucapkan. Setiap jawaban harus bisa dipercaya. Kalau satu jawaban saja keliru, kamu membuang sisi yang berisi bug dan mencari dengan sangat efisien di tempat yang kosong.') },
+          'Hitungan itu benar dengan satu syarat yang jarang diucapkan. Setiap jawaban harus bisa dipercaya. Kalau satu jawaban saja keliru, kamu membuang sisi yang berisi bug dan mencari dengan sangat efisien di tempat yang kosong.',
+          'Yang membuatnya licin, kamu tidak akan mendapat peringatan. Pencariannya tetap berjalan mulus, kotaknya tetap mengecil, dan di akhir tetap ada satu nama yang tersisa. Hasil yang keliru tampil sama rapinya dengan hasil yang tepat.') },
       { id: 'voucher', title: 'Voucher yang kadang terpakai dua kali', body:
         p('Sebuah toko daring punya voucher sekali pakai. Sesekali voucher itu berhasil dipakai dua kali. Kamu mencoba di laptop: percobaan pertama normal, kedua normal, ketiga normal, keempat bocor.',
           'Kamu lalu memakai pencarian lewat riwayat versi. Di sebuah versi lama kamu mencoba sekali, voucher bekerja dengan baik, dan kamu menjawab “bagus”. Padahal, kalau bugnya memang muncul kira-kira sekali dari empat percobaan, versi yang rusak pun akan terlihat sehat pada tiga dari empat percobaan pertama.') +
@@ -140,7 +146,8 @@ export const points: Point[] = [
           { name: '5 percobaan', from: 24, to: 24, note: 'masih rawan' },
           { name: '10 percobaan', from: 6, to: 6, note: 'mulai layak' },
           { name: '16 percobaan', from: 1, to: 1, note: 'cukup kuat' }) +
-        p('Pencarian lewat riwayat biasanya butuh beberapa jawaban berturut-turut. Satu jawaban palsu di awal sudah cukup untuk membuat hasil akhirnya menunjuk perubahan yang tidak bersalah, lengkap dengan nama pembuatnya.') },
+        p('Pencarian lewat riwayat biasanya butuh beberapa jawaban berturut-turut. Satu jawaban palsu di awal sudah cukup untuk membuat hasil akhirnya menunjuk perubahan yang tidak bersalah, lengkap dengan nama pembuatnya.',
+          'Jawaban “rusak” tidak punya masalah ini. Sekali voucher bocor di sebuah versi, versi itu pasti mengandung bugnya. Jadi keraguanmu cukup diarahkan ke satu sisi: setiap kali hendak menjawab “bagus”, tanyakan sudah berapa kali kamu mencobanya.') },
       { id: 'taat', title: 'Buat bugnya taat lebih dulu', body:
         p('Sebelum membelah, ubah “kadang-kadang” menjadi “setiap kali”. Tanyakan apa yang berbeda antara percobaan yang bocor dan yang tidak. Pada voucher tadi, yang membedakan ternyata waktu: dua permintaan datang hampir bersamaan, keduanya memeriksa bahwa voucher belum terpakai, lalu keduanya memakainya.',
           'Dengan dugaan itu kamu bisa memaksa keadaannya. Kirim dua permintaan sekaligus, dan tambahkan jeda sementara di antara langkah memeriksa dan langkah memakai, tentu hanya di lingkungan uji. Kalau bug sekarang muncul setiap kali, kamu punya pemeriksaan yang layak dipercaya. Kadang, pada saat itu penyebabnya sudah terlihat dan kamu tidak perlu membelah apa pun.',
@@ -152,7 +159,7 @@ export const points: Point[] = [
           ['Jalurnya bercabang', '“Sebelum” dan “sesudah” tidak jelas', 'Ikuti satu data tertentu lewat cabang yang benar-benar dilaluinya']) +
         p('Baris kedua sering luput. Jumlah total bisa cocok karena satu barang terhitung lebih dan barang lain terhitung kurang. Karena itu, di titik tengah sebaiknya lihat jumlah baris dan jumlah nilainya sekaligus, lalu cocokkan juga satu atau dua contoh secara utuh.') },
       { id: 'benar', title: 'Kapan mitos ini hampir benar', body:
-        p('Untuk bug yang selalu muncul dengan masukan yang sama, membelah memang layak menjadi pilihan pertama. Sebagian besar kesalahan hitung, data yang hilang di perjalanan, dan perubahan perilaku setelah rilis termasuk di sini. Keyakinanmu tidak salah tempat, hanya terlalu luas.',
+        p('Untuk bug yang selalu muncul dengan masukan yang sama, membelah memang layak menjadi pilihan pertama. Sebagian besar kesalahan hitung, data yang hilang di perjalanan, dan perubahan perilaku setelah rilis termasuk di sini. Banyak bug yang tampak acak juga ternyata selalu muncul setelah satu syarat tersembunyi ditemukan, misalnya jam tertentu atau jenis akun tertentu. Keyakinanmu tidak salah tempat, hanya terlalu luas.',
           'Jadi, tambahkan satu pemeriksaan kecil sebelum menggambar kotak:') +
         checks('Apakah bug ini siap dibelah?',
           'Dengan langkah yang sama, bugnya muncul setiap kali.',
@@ -171,12 +178,14 @@ export const points: Point[] = [
     sections: [
       { id: 'pilih', title: '1. Pilih fitur yang mahal kalau diam', body:
         p('Mulai dengan satu fitur saja. Ukurannya sederhana: kalau fitur ini salah pada hari Sabtu, siapa yang menelepon? Fitur yang membuat orang kehilangan uang, waktu, atau giliran layak didahulukan.',
-          'Untuk latihan ini, pakai pemesanan lapangan futsal. Orang memilih jam, membayar uang muka, lalu datang bersama sembilan temannya. Kalau dua regu datang untuk jam yang sama, penjaga lapangan yang menanggung ributnya.') },
+          'Untuk latihan ini, pakai pemesanan lapangan futsal. Orang memilih jam, membayar uang muka, lalu datang bersama sembilan temannya. Kalau dua regu datang untuk jam yang sama, penjaga lapangan yang menanggung ributnya.',
+          'Tulis juga satu contoh kasus yang benar dari hari ini. Misalnya: lapangan 3, pukul 19.00, satu pemesanan lunas. Contoh itu akan menjadi pembandingmu ketika suatu hari kamu ragu apakah isi yang terlihat memang wajar.') },
       { id: 'gambar', title: '2. Gambar jalurnya dalam lima kotak', body:
         fig('Perjalanan satu pemesanan', 'Kotak yang disorot adalah titik yang akan disiapkan.',
           row(node('Pilihan jam', 'di HP pemesan'), arr(), node('Kiriman', 'ke server'), arr(), node('Pemesanan tersimpan', 'jam, lapangan, status', true), arr(), node('Jadwal harian', 'disusun server'), arr(), node('Layar penjaga', 'yang dibaca di lokasi'))) +
         p('Gambar dari ingatan dulu, lalu cocokkan dengan kode. Perbedaannya menarik. Banyak orang baru sadar ada kotak yang terlupa, misalnya jawaban dari layanan pembayaran yang datang belakangan dan mengubah status.',
-          'Kalau kotakmu lebih dari enam, kamu mungkin menggambar fungsi, padahal yang dicari adalah tempat data berhenti atau berpindah.') },
+          'Kalau kotakmu lebih dari enam, kamu mungkin menggambar fungsi, padahal yang dicari adalah tempat data berhenti atau berpindah.',
+          'Kenapa penyimpanan yang dipilih? Letaknya dekat tengah, isinya menetap sehingga masih bisa dilihat besok, dan ia memisahkan dua jenis kesalahan: yang terjadi saat orang memesan, dan yang terjadi saat jadwal ditampilkan.') },
       { id: 'jalan', title: '3. Tulis satu cara melihat isinya', body:
         p('Untuk kotak tengah, cara yang paling sering cukup adalah satu kueri baca. Tulis lengkap, dengan bagian yang tinggal diganti:') +
         pre("-- Semua pemesanan satu lapangan pada satu hari\nSELECT id, jam_mulai, status, dibuat_pada, diubah_pada\nFROM pemesanan\nWHERE lapangan_id = 3\n  AND tanggal = '2026-08-15'\nORDER BY jam_mulai, dibuat_pada;") +
@@ -189,9 +198,10 @@ export const points: Point[] = [
           { at: 'Menit 4', title: 'Mencari alamat', text: 'Lupa nama basis data dan cara masuknya.', mood: 'down' },
           { at: 'Menit 13', title: 'Akses ditolak', text: 'Akun bacanya sudah kedaluwarsa. Harus minta ke orang lain.', tag: 'hambatan', mood: 'down' },
           { at: 'Menit 21', title: 'Baris terlihat', text: 'Kuerinya sendiri selesai dalam sekejap.', mood: 'up' }) +
-        p('Dua puluh satu menit, dan hampir semuanya habis di pintu masuk. Seandainya ini terjadi sungguhan pada Sabtu malam, orang yang memegang aksesnya mungkin sedang tidak bisa dihubungi.') },
+        p('Dua puluh satu menit, dan hampir semuanya habis di pintu masuk. Seandainya ini terjadi sungguhan pada Sabtu malam, orang yang memegang aksesnya mungkin sedang tidak bisa dihubungi.',
+          'Catat angkanya apa adanya, termasuk kalau memalukan. Angka itu yang akan meyakinkan timmu bahwa setengah jam untuk merapikan akses memang layak disediakan.') },
       { id: 'pendek', title: '5. Pendekkan jalannya', body:
-        p('Kalau hasilmu di bawah sepuluh menit, simpan caranya dan selesai. Kalau lebih, cari potongan terpanjang dan perbaiki itu saja. Pada contoh tadi: perpanjang akun baca, lalu tulis cara masuknya di samping kueri.',
+        p('Kalau hasilmu di bawah sepuluh menit, simpan caranya dan selesai. Kalau lebih, cari potongan terpanjang dan perbaiki itu saja. Pada contoh tadi: perpanjang akun baca, lalu tulis cara masuknya di samping kueri. Yang ditulis adalah langkahnya; kata sandinya tetap di pengelola kata sandi.',
           'Tahan keinginan membangun alat pemantau besar. Tujuan latihan ini hanya satu, yaitu supaya isi kotak tengah bisa dilihat dengan cepat oleh lebih dari satu orang.') +
         checks('Kartu titik tengah, isi untuk satu fitur',
           'Nama fitur dan gambar jalurnya, paling banyak enam kotak.',
