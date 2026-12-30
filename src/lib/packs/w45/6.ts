@@ -43,7 +43,8 @@ export const points: Point[] = [
       { id: 'mulai', title: 'Mulai dari yang sudah terkirim', body:
         p('Buka tiga komentar terakhir yang kamu tulis untuk orang lain. Cari “kodemu”, “kamu”, dan “kodeku”. Pilih satu yang menyebut kekurangan, lalu tulis ulang dengan “kode ini” atau nama fungsinya. Baca kedua versi dengan suara pelan.',
           'Kalau tidak terdengar bedanya, tidak apa-apa. Mungkin kalimatmu memang sudah jelas. Kalau terdengar, simpan versi barunya untuk dipakai pada komentar berikutnya.',
-          'Lama-lama kebiasaan ini bekerja ke dalam juga. Kamu menyebut hasil kerjamu sendiri sebagai “kode ini”, dan suatu hari seseorang menemukan kesalahan di sana. Kamu mendekat untuk melihatnya, seperti orang yang diberi tahu bahwa ada baut longgar.') },
+          'Lama-lama kebiasaan ini bekerja ke dalam juga. Kamu menyebut hasil kerjamu sendiri sebagai “kode ini”, dan suatu hari seseorang menemukan kesalahan di sana. Kamu mendekat untuk melihatnya, seperti orang yang diberi tahu bahwa ada baut longgar.',
+          'Kebiasaan sekecil ini tidak akan mengubah tim yang memang sedang bermusuhan. Ia hanya menyingkirkan satu kerikil dari sepatu orang yang sudah mau berjalan bersama.') },
     ],
   },
   {
@@ -129,7 +130,8 @@ export const points: Point[] = [
         p('Perhatikan bahwa bahkan pada baris ketiga dan keempat, yang disebut adalah tindakan atau perkataan. Watak orangnya tetap tidak perlu diadili. “Kamu menggabungkan tanpa menunggu” bisa diubah besok pagi. “Kamu orangnya sembrono” tidak memberi siapa pun pekerjaan yang jelas.') },
       { id: 'coba', title: 'Uji dengan satu pertanyaan', body:
         p('Sebelum mengirim kritik berikutnya, tanyakan: setelah membaca ini, matanya akan menuju ke mana? Kalau jawabannya “ke layar”, kirim. Kalau jawabannya “ke dirinya sendiri”, periksa lagi apakah memang itu yang kamu maksud.',
-          'Lakukan juga saat kamu menerima kritik yang masih menunjuk dirimu. Kamu boleh memindahkannya sendiri: “Yang gagal bagian jadwal Jumat, ya? Ayo kita lihat.” Orang yang tadi berdiri di depanmu sering kali ikut berputar tanpa sadar.') },
+          'Lakukan juga saat kamu menerima kritik yang masih menunjuk dirimu. Kamu boleh memindahkannya sendiri: “Yang gagal bagian jadwal Jumat, ya? Ayo kita lihat.” Orang yang tadi berdiri di depanmu sering kali ikut berputar tanpa sadar.',
+          'Kalau ia tetap menunjuk dirimu setelah dua kali kamu ajak ke layar, berarti ada hal lain yang ingin ia bicarakan. Tanyakan langsung, berdua.') },
     ],
   },
   {
@@ -171,7 +173,8 @@ export const points: Point[] = [
           'Kalau setelah itu ada rekan yang masih mencari siapa yang harus dimarahi, kamu sudah membuat pencarian itu tidak perlu. Orangnya sudah angkat tangan, dan pekerjaannya sudah berjalan.') },
       { id: 'benar', title: 'Bagian yang memang benar', body:
         p('Ada keadaan ketika kesalahan di kodemu sungguh tidak harus kamu tanggung sendirian. Kode yang sudah diperiksa dan digabungkan menjadi milik tim. Aturan yang berubah setelah rilis tidak bisa kamu ramalkan. Kamu juga tidak wajib siaga tengah malam untuk setiap baris yang pernah kamu tulis bertahun-tahun lalu.',
-          'Bedakan dengan satu pertanyaan: apakah sekarang sudah jelas siapa yang akan mengurusnya? Kalau sudah, dan orang itu tahu, kamu boleh melepasnya. Kalau belum, ucapkan satu kalimat lagi sebelum rapatnya bubar. Biasanya cukup diawali dengan “aku” atau “siapa yang bisa”.') },
+          'Bedakan dengan satu pertanyaan: apakah sekarang sudah jelas siapa yang akan mengurusnya? Kalau sudah, dan orang itu tahu, kamu boleh melepasnya. Kalau belum, ucapkan satu kalimat lagi sebelum rapatnya bubar. Biasanya cukup diawali dengan “aku” atau “siapa yang bisa”.',
+          'Coba pada rapat berikutnya: tunggu sampai semua orang selesai mengangguk, lalu tanyakan siapa yang akan mengerjakannya dan kapan. Rapatnya memang bertambah satu menit. Pedagang di pasar itu akan menganggapnya murah.') },
     ],
   },
   {
@@ -222,7 +225,8 @@ export const points: Point[] = [
           'Kalimatnya masih terdengar seperti aku yang bicara.') },
       { id: 'batas', title: 'Yang tidak bisa diperbaiki oleh latihan ini', body:
         p('Kata ganti yang tepat tidak menolong komentar yang isinya keliru. Kalau temuanmu cuma selera, “kode ini jelek” sama tidak bergunanya dengan “kodemu jelek”. Kalau kamu belum mencoba kasusnya, rapikan dulu pengetahuanmu sebelum merapikan kalimatnya.',
-          'Ulangi latihan ini sebulan lagi dengan tiga komentar baru. Letakkan di samping yang sekarang. Perubahan pada kata ganti biasanya terlihat lebih dulu, dan sesudah itu, pelan-pelan, komentarmu akan mulai menyebut kasusnya tanpa diingatkan.') },
+          'Ulangi latihan ini sebulan lagi dengan tiga komentar baru. Letakkan di samping yang sekarang. Perubahan pada kata ganti biasanya terlihat lebih dulu, dan sesudah itu, pelan-pelan, komentarmu akan mulai menyebut kasusnya tanpa diingatkan.',
+          'Kalau yang berubah hanya katanya dan kasusnya masih kosong, ulangi langkah kelima dengan lebih sabar.') },
     ],
   },
   {
@@ -268,7 +272,8 @@ export const points: Point[] = [
       { id: 'langkah', title: 'Satu langkah', body:
         p('Kirim komentar baik yang kamu temukan tadi kepada penulisnya, dengan pesan singkat seperti ini:') +
         quote('“Komentarmu soal [bagian] ini enak dibaca. Aku langsung tahu apa yang harus dicoba. Mau kutiru caranya.”') +
-        p('Kamu tidak perlu mengusulkan aturan kata ganti dalam rapat. Aturan semacam itu cepat berubah menjadi bahan saling menegur. Memuji satu contoh yang berhasil lebih ringan, dan perhatikan sendiri apakah kalimat berikutnya dari orang itu, dan darimu, mulai saling mirip.') },
+        p('Kamu tidak perlu mengusulkan aturan kata ganti dalam rapat. Aturan semacam itu cepat berubah menjadi bahan saling menegur. Memuji satu contoh yang berhasil lebih ringan, dan perhatikan sendiri apakah kalimat berikutnya dari orang itu, dan darimu, mulai saling mirip.',
+          'Kalau tidak ada satu pun kalimat yang layak disalin, kamu bebas menulis yang pertama. Mulai dari komentar yang kamu kirim besok.') },
     ],
   },
 ];

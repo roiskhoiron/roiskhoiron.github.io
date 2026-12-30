@@ -61,7 +61,7 @@ export const points: Point[] = [
         p('Pembayaran token listrik di aplikasimu gagal, tetapi hanya sebagian. Pesannya ' + c('signature mismatch') + '. Kamu yakin pernah bertemu kalimat itu, entah di proyek mana.',
           'Sebelum membuka peramban, kamu mencoba mencari potongan pesannya di folder catatan. Muncul satu hasil dari delapan bulan lalu, penuh salah ketik, tanpa huruf besar. Kamu membacanya sambil mengernyit, lalu sadar cara menyingkatnya terlalu kamu kenal.') +
         pre('12 apr\nsignature mismatch pas kirim ke mitra\ntrnyata jam server telat 6 mnit, mitra nolak\nkalo beda > 5 mnt\ncek pake: date -u\nyg bnerin: tim infra, sinkron jam') +
-        p('Enam baris. Penulisnya kamu, pada hari ketika kamu mungkin merasa tidak belajar apa-apa.') },
+        p('Enam baris saja. Penulisnya kamu, pada hari ketika kamu mungkin pulang dengan perasaan tidak belajar apa-apa.') },
       { id: 'rasa', title: 'Kenapa rasanya aneh', body:
         p('Ada geli karena salah ketiknya, dan ada sedikit kesal karena kamu lupa sama sekali. Lupa itu wajar. Delapan bulan terisi ratusan masalah lain, dan kepala memang membuang yang tidak dipakai.',
           'Perhatikan apa yang selamat dari pembuangan itu: rasa pernah melihat. Ingatanmu menyimpan penandanya, sedangkan isinya hilang. Catatan mengisi bagian yang hilang tersebut. Keduanya butuh satu sama lain, sebab tanpa rasa akrab tadi kamu tidak akan mencari ke folder itu.') },
@@ -159,14 +159,14 @@ export const points: Point[] = [
           ['Rabu dan Kamis yang terlewat', '2 catatan'], ['Sisa bulan yang ikut dikosongkan', '13 catatan'], ['Tenaga untuk memulai dari nol', 'Lebih besar dari sebelumnya'], ['Keyakinan “aku tidak konsisten”', 'Bertambah satu bukti palsu']) +
         p('Baris terakhir paling merusak. Setiap kali berhenti total, kamu mengumpulkan bukti bahwa kamu orang yang selalu berhenti. Bukti itu lalu dipakai untuk menyerah lebih cepat pada percobaan berikutnya.') },
       { id: 'ganti', title: 'Cara menghitung yang lebih ramah', body:
-        p('Ganti pertanyaannya. Alih-alih “berapa hari berturut-turut?”, tanyakan “berapa kali bulan ini?”. Hitungan ini hanya bisa naik. Hari kosong tidak menguranginya.',
+        p('Ganti pertanyaannya. Alih-alih “berapa hari berturut-turut?”, tanyakan “berapa kali bulan ini?”. Hitungan ini hanya bisa naik. Hari kosong tidak menguranginya, dan bulan yang berat pun tetap punya angka untuk ditunjukkan.',
           'Lalu siapkan satu aturan untuk hari sesudah bolong: kembali dengan versi paling kecil, tanpa melunasi yang tertinggal. Mengganti tiga catatan sekaligus pada hari Jumat terdengar bertanggung jawab, tetapi ia mengubah kebiasaan ringan menjadi hukuman. Lagi pula, kamu sudah tidak ingat apa yang kamu pahami hari Rabu.') +
         quote('“Jumat. Dua hari kemarin kosong, rilis. Hari ini aku paham bahwa jadwal rilis menempel di dinding dekat dispenser.”') +
         p('Satu kalimat seperti itu cukup. Ia mengakui jedanya tanpa meminta maaf, lalu berjalan lagi.') },
       { id: 'orang', title: 'Kita lebih adil kepada orang lain', body:
         p('Bayangkan perpustakaan kecil di kampungmu tutup dua hari karena penjaganya sakit. Hari Jumat ia buka lagi. Tidak ada yang berkata, “Percuma, sudah bolong, tutup saja sampai bulan depan.” Orang datang mengembalikan buku seperti biasa, sebab yang mereka butuhkan adalah perpustakaan yang buka hari ini.',
           'Kepada diri sendiri kita memakai ukuran yang jauh lebih kejam. Dua hari absen langsung dibaca sebagai watak. Padahal kalau seorang teman bercerita bahwa catatannya kosong dua hari karena rilis, kamu mungkin hanya akan bilang, “Ya wajar, lanjut saja.”',
-          'Kalimat itu berlaku juga untukmu. Ucapkan dengan nada yang sama.') },
+          'Kalimat itu berlaku juga untukmu. Ucapkan dengan nada yang sama, lalu buka berkasnya.') },
       { id: 'benar', title: 'Kapan bolong memang perlu diperhatikan', body:
         p('Mitos ini punya inti yang benar. Ada hal yang kehilangan maknanya kalau sering terlewat:') +
         ul('Obat yang harus diminum teratur. Ikuti petunjuk dokter atau apoteker, termasuk soal dosis yang terlewat.',
@@ -199,7 +199,7 @@ export const points: Point[] = [
           ['Baca kode pembayaran', 'Pembayaran punya empat status, dan “tertunda” bisa bertahan sehari']) },
       { id: 'error', title: 'Langkah 3: tempel pesannya apa adanya', body:
         p('Kalau hari itu ada error, salin potongan pesannya persis seperti di layar. Kamu akan mencarinya nanti dengan kata yang sama, dan kamu yang nanti tidak akan ingat bagaimana kamu mengartikannya. Cukup satu atau dua baris yang khas, disusul sebab dan cara memeriksanya.',
-          'Buang bagian yang berubah-ubah seperti jam dan nomor pesanan. Pencarian lebih mudah berhasil tanpa itu.') },
+          'Buang bagian yang berubah-ubah seperti jam dan nomor pesanan. Pencarian lebih mudah berhasil tanpa keduanya.') },
       { id: 'contoh', title: 'Lima hari yang sudah terisi', body:
         p('Begini jadinya untuk seseorang yang baru masuk tim aplikasi tiket bioskop. Ejaannya tidak rapi, dan tidak perlu.') +
         pre('SENIN 7\npaham bahwa kursi ditahan 10 menit sblm dibayar\n\nSELASA 8\npaham bahwa "tertunda" itu status resmi,\nbukan error\n\nRABU 9\n(kosong)\n\nKAMIS 10\nerror: duplicate key value violates unique\nconstraint "kursi_jadwal"\nsebab: dua orang klik kursi sama barengan\nini memang dijaga di basis data, tinggal\ntampilkan "kursi sudah diambil"\n\nJUMAT 11\npaham bahwa studio 3 punya denah sendiri\ntanya soal denah: ke bagian operasional') +
@@ -227,7 +227,7 @@ export const points: Point[] = [
           'Tidak ada komentar tentang rekan yang akan membuatmu malu.',
           'Kalimatnya menyebut apa yang dipahami.') +
         p('Kalau kamu perlu mengingat letak sebuah kunci, tulis letaknya: “kuncinya ada di pengelola rahasia tim, folder pembayaran”. Kuncinya sendiri tetap di sana.',
-          'Dan kalau setelah lima hari kamu merasa kegiatan ini tidak cocok, coba ganti bentuknya sebelum berhenti. Ada yang lebih lancar merekam suara satu menit, ada yang lebih suka buku kecil. Pencarian memang hilang di buku kertas, tetapi catatan yang terisi mengalahkan berkas rapi yang tidak pernah dibuka.') },
+          'Dan kalau setelah lima hari kamu merasa kegiatan ini tidak cocok, coba ganti bentuknya sebelum berhenti. Ada yang lebih lancar merekam suara satu menit, ada yang lebih suka buku kecil. Pencarian memang hilang di buku kertas, tetapi catatan yang terisi mengalahkan berkas rapi yang tidak pernah dibuka. Beri bentuk barunya lima hari juga sebelum kamu menilainya.') },
     ],
   },
   {
