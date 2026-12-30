@@ -1,4 +1,4 @@
-import { p, ul, ol, b, quote, table, vs, checks, story, chat, fig, node, arr, row, hub, quad, anatomy, dots } from '../../blog-html';
+import { p, ul, ol, b, quote, table, vs, checks, story, chat, fig, node, arr, row, quad, anatomy, dots } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -33,6 +33,9 @@ export const points: Point[] = [
       { id: 'atasan', title: 'Kalau yang bertanya adalah atasanmu', body:
         p('Bercerita kepada atasan punya sisi tambahan, karena ia juga memegang pembagian tugas dan penilaian. Ada atasan yang sangat menolong, ada yang belum bisa dipercaya untuk hal seperti ini. Kamu berhak menakar.',
           'Jalan tengahnya adalah membawa bagian yang bisa ia ubah. “Dua pekan ini bebanku berlebih dan tidurku terganggu. Bisa kita lihat mana yang bisa dipindah?” Kalimat itu jujur, cukup, dan tidak menuntutmu membuka semuanya. Sisanya boleh kamu ceritakan kepada orang lain.') },
+      { id: 'sesudah', title: 'Hari-hari setelah obrolan itu', body:
+        p('Jangan heran kalau besoknya rasa beratnya kembali. Bercerita membuka jendela, dan udara di dalam kamar tetap perlu waktu untuk berganti. Yang berbeda, kamu tidak perlu lagi mengulang dari kalimat pembuka. Orang itu sudah tahu latarnya. Cukup “masih kayak kemarin” dan ia mengerti.',
+          'Kamu bisa memudahkan kelanjutannya dengan satu permintaan kecil: “Kalau aku diam seminggu, tolong tanya, ya.” Permintaan ini menolong di hari ketika kamu tidak punya tenaga untuk memulai. Sebagai gantinya, beri kabar kalau ada yang berubah, sekecil apa pun. Pendengar sering bertanya-tanya sendirian apakah obrolan kemarin ada gunanya, dan jawabanmu membuatnya tahu bahwa duduk diam di depan semangkuk soto itu berarti.') },
       { id: 'jangan', title: 'Satu hal yang sebaiknya menunggu', body:
         p('Senior tadi mungkin menutup obrolan dengan kalimat seperti ini:') +
         quote('“Aku tidak tahu kamu harus bertahan atau pergi. Tapi jangan memutuskannya Minggu malam sambil kurang tidur.”') +
@@ -83,6 +86,10 @@ export const points: Point[] = [
           { at: 'Menit 7', title: 'Katakan yang kamu butuhkan', text: '“Aku cuma pengin cerita,” atau “Aku butuh pendapat.”', tag: 'menolong pendengar', mood: 'up' },
           { at: 'Menit 8', title: 'Pasang batasnya', text: '“Tolong jangan sampai ke yang lain dulu, ya.”' },
           { at: 'Menit 10', title: 'Tutup pelan-pelan', text: 'Boleh kembali membahas soto. Beban tidak harus selesai sebelum mangkuknya kosong.', mood: 'up' }) },
+      { id: 'keliru', title: 'Kalau tanggapannya tidak seperti yang kamu harapkan', body:
+        p('Bisa jadi ia panik dan langsung memberi lima saran. Bisa jadi ia tertawa gugup, atau berkata, “Ah, semua orang juga begitu.” Rasanya seperti pintu yang baru dibuka lalu tertutup angin.',
+          'Banyak orang menanggapi dengan kikuk karena terkejut, tanpa niat mengecilkan. Kamu bisa menolongnya sekali: “Aku nggak butuh saran dulu, didengerin aja.” Kalau sesudah itu ia bisa menyesuaikan diri, lanjutkan.',
+          'Kalau tidak bisa, selesaikan makan siangmu dengan topik lain. Ceritamu tetap penting. Orang ini mungkin cocok untuk hal lain, seperti teman bercanda atau teman mencari sebab bug. Kata “sebenarnya” masih bisa kamu ucapkan lagi di depan orang yang berbeda, dan yang kedua biasanya sedikit lebih mudah daripada yang pertama.') },
       { id: 'menyesal', title: 'Rasa menyesal di sore harinya', body:
         p('Sekembalinya ke meja, mungkin muncul rasa canggung. “Kenapa tadi aku cerita sebanyak itu?” Rasa itu umum sesudah membuka sesuatu yang lama ditutup, dan ia tidak membuktikan kamu salah langkah. Tunggu sampai besok sebelum menilai.',
           'Kalau perlu, kirim satu pesan pendek: “Makasih tadi sudah didengarkan.” Kalimat itu mengurangi canggung di kedua sisi. Bisa jadi ia juga sedang bertanya-tanya apakah tanggapannya tadi cukup.') },
@@ -114,9 +121,13 @@ export const points: Point[] = [
           'Tetangga itu tidak paham kurikulum. Ia hanya bertanya hari apa yang paling berat. Si guru menjawab Kamis, lalu terdiam, karena baru saat itu ia menyadari tiga kelas ditumpuk di hari yang sama. Jadwalnya tetap ia benahi sendiri. Yang diberikan tetangganya adalah satu pertanyaan dan waktu mengangkat jemuran.') },
       { id: 'berantakan', title: 'Ceritanya boleh berantakan', body:
         p('Banyak orang menunda karena merasa belum siap. Mereka ingin tahu dulu masalahnya apa, solusinya apa, dan bagaimana mengucapkannya tanpa menangis. Dengan syarat seperti itu, waktunya tidak akan pernah tiba.') +
-        fig('Urutan yang sebenarnya lebih umum', 'Kejelasan sering muncul di tengah cerita, bukan sebelumnya.',
+        fig('Urutan yang sebenarnya lebih umum', 'Kejelasan sering baru muncul di tengah cerita.',
           row(node('Kusut', '“Pokoknya berat”'), arr('mulai cerita'), node('Diucapkan', 'Lompat-lompat, diulang, berhenti', true), arr(), node('Mulai berbentuk', '“Ternyata yang paling berat itu…”'))) +
         p('Pendengar yang kamu percaya tidak sedang menilai alur ceritamu. Kalau ia bingung, ia akan bertanya.') },
+      { id: 'takaran', title: 'Seberapa banyak yang diceritakan', body:
+        p('Memilih satu orang tidak berarti membuka semua laci sekaligus. Kamu boleh mulai dari lapis yang paling luar: “Belakangan ini aku gampang capek.” Lihat bagaimana ia memperlakukan kalimat itu. Kalau ia menyimaknya dengan baik, lapis berikutnya bisa menyusul, hari itu atau sepekan kemudian.',
+          'Cara bertahap ini melindungimu dari dua hal. Kamu tidak menyerahkan cerita terdalam kepada orang yang ternyata belum siap, dan kamu tidak pulang dengan perasaan terlalu telanjang.',
+          'Ada satu pengecualian. Kalau keadaanmu sudah tidak aman, lewati tahapannya. Katakan bagian terberatnya lebih dulu, dengan kata yang jelas, supaya orang di depanmu tahu bahwa ini tidak bisa menunggu.') },
       { id: 'batas', title: 'Di mana prinsip ini berhenti', body:
         ul(b('Satu orang bisa kelelahan.') + ' Kalau kamu bercerita setiap malam kepada orang yang sama, tanyakan juga keadaannya. Tambahkan pendengar lain sebelum ia habis.',
           b('Satu orang bisa salah menanggapi.') + ' Kalau ia mengecilkan ceritamu, yang kurang cocok adalah orangnya atau waktunya. Coba orang kedua.',
@@ -161,6 +172,10 @@ export const points: Point[] = [
         fig('Dua jalur dari satu pertanyaan', 'Keduanya pertolongan. Yang satu tidak lebih rendah dari yang lain.',
           row(node('Ingin didengar'), arr(), node('Tanya, akui, temani', 'Tahan sarannya', true)),
           row(node('Ingin dibantu'), arr(), node('Mulai dari pilihannya', 'Baru tambahkan milikmu'))) },
+      { id: 'contoh', title: 'Obrolan yang sama, dimainkan dua kali', body:
+        p('Seorang teman yang bekerja di toko daring berkata, “Aku kayaknya mau berhenti.” Versi pertama: kamu menjawab, “Pasar kerja lagi susah, lho. Bertahan dulu setahun.” Ia mengangguk, berkata “iya, sih”, dan topiknya berpindah ke film. Kamu merasa sudah membantu. Ia pulang dengan beban yang sama ditambah kesan bahwa bercerita tidak ada gunanya.',
+          'Versi kedua: kamu menjawab, “Wah. Sejak kapan kepikiran?” Ia bilang sejak bulan lalu. “Ada kejadian apa bulan lalu?” Ternyata jadwal jaganya berubah menjadi malam, dan sejak itu ia hampir tidak bertemu anaknya. Tidak seorang pun di antara kalian menyebut solusi, tetapi sekarang ia tahu persis apa yang memberatkan.',
+          'Selisih kedua versi itu hanya dua pertanyaan pendek dan satu saran yang ditahan.') },
       { id: 'benar', title: 'Kapan solusi memang dibutuhkan', body:
         p('Mitos ini tidak sepenuhnya salah. Ada saat ketika mendengarkan saja kurang.') +
         ul('Ia bertanya langsung, “Menurutmu aku harus gimana?” Jawab dengan jujur, termasuk kalau jawabannya “aku tidak yakin”.',
@@ -212,6 +227,13 @@ export const points: Point[] = [
           ['“Ah, kamu mah kuat.”', 'Ulangi sekali: “Kali ini aku memang butuh didengar”'],
           ['Tidak dibalas sampai besok', 'Kirim ke orang lain, tanpa menafsirkan diamnya']) +
         p('Siapkan dua atau tiga nama sejak awal. Dengan begitu, satu jawaban yang mengecewakan tidak menutup seluruh jalan.') },
+      { id: 'suara', title: 'Kalau mengetik pun terasa berat', body:
+        p('Tidak semua orang nyaman menulis perasaannya. Ada jalan lain yang sama sahnya.') +
+        ul(b('Pesan suara.') + ' Setengah menit saja. Suaramu membawa keterangan yang tidak perlu kamu jelaskan.',
+          b('Ajakan berkegiatan.') + ' “Temani aku beli galon, yuk.” Bercerita sambil berjalan lebih ringan karena kalian tidak perlu bertatapan.',
+          b('Kode yang disepakati.') + ' Dengan sahabat dekat, kalian bisa punya satu tanda, misalnya gambar payung, yang artinya “hari ini berat, tolong telepon”.',
+          b('Lewat tulisan orang lain.') + ' Kirim satu paragraf yang terasa mirip keadaanmu, lalu tambahkan “ini aku banget akhir-akhir ini”.') +
+        p('Pilih yang tenaganya sanggup kamu keluarkan hari ini. Bentuknya tidak menentukan seberapa serius ceritamu ditanggapi.') },
       { id: 'obrolan', title: 'Ketika obrolannya dimulai', body:
         p('Buka dengan hal terakhir yang terjadi. “Tadi malam aku membuka laptop lagi jam sebelas” lebih mudah diucapkan daripada ringkasan setahun. Kamu boleh membawa catatan. Kamu boleh bilang “aku belum mau bahas bagian itu”.',
           'Kalau di tengah jalan kamu merasa ceritanya terlalu besar untuk obrolan ini, itu keterangan yang berharga. Katakan, “Kayaknya aku butuh orang yang memang ahlinya,” dan minta ditemani mencarinya.') },
@@ -259,6 +281,10 @@ export const points: Point[] = [
       { id: 'cermin', title: 'Kamu pernah menjadi orang itu bagi siapa?', body:
         p('Mungkin ada orang yang juga mengingatmu. Kamu barangkali tidak sadar, sebab bagi pendengar kejadian seperti itu tampak biasa: duduk, bertanya sedikit, pulang.',
           'Kalau yang terlintas justru kejadian ketika kamu memotong cerita seseorang dengan nasihat, tidak usah dihukum. Kirim pesan: “Waktu itu aku kebanyakan ngomong. Kalau masih mau cerita, sekarang aku dengar.” Kalimat itu jarang diterima orang, dan jarang dilupakan.') },
+      { id: 'tidakada', title: 'Kalau tidak ada nama yang muncul', body:
+        p('Ada yang sampai di sini dengan halaman kosong. Kamu mencoba mengingat, dan yang muncul hanya orang-orang yang buru-buru memberi nasihat atau membandingkan. Itu menyedihkan, dan masuk akal kalau kamu jadi enggan bercerita kepada siapa pun.',
+          'Cobalah membalik pertanyaannya: pendengar seperti apa yang kamu harapkan ada waktu itu? Tulis tiga cirinya. Daftar itu berguna untuk mengenali orang semacam itu ketika ia lewat, dan untuk memberi tahu orang yang sudah ada di dekatmu. Sebagian dari mereka tidak pernah tahu bahwa caranya menanggapi terasa menutup pintu.',
+          'Kamu juga boleh memulai dari orang yang belum mengenalmu sama sekali. Bagi sebagian orang, berbicara dengan konselor justru lebih lapang karena tidak ada riwayat bersama yang harus dijaga, dan tidak ada yang akan membahasnya di acara keluarga.') },
       { id: 'kabari', title: 'Kabari orangnya', body:
         p('Kalau orang yang kamu ingat tadi masih bisa dihubungi, tulislah kepadanya. Tidak perlu panjang.') +
         quote('“Tiba-tiba ingat waktu kamu dengerin aku di teras sampai malam. Kayaknya aku belum pernah bilang makasih. Itu nolong banget.”') +

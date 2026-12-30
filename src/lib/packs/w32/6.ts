@@ -34,6 +34,10 @@ export const points: Point[] = [
           ['Dua tanda, tempat sama', 'Bicarakan di tim, siapkan contoh tiket'],
           ['Tiga atau lebih, tempat sama', 'Usulkan perbaikan dengan ukuran dan waktu']) +
         p('Kata kuncinya adalah tempat. Tiga tanda yang tersebar di tiga modul berbeda mungkin menunjuk ke hal lain, misalnya proses yang berubah atau tim yang kelelahan.') },
+      { id: 'bukan', title: 'Penyebab lain yang memberi gejala mirip', body:
+        p('Sebelum menyebut kata bunga di depan orang, singkirkan dulu tiga dugaan lain. Mungkin persetujuannya bertambah: tiket selesai dalam sehari, lalu menunggu tiga hari di meja seseorang. Mungkin pengujiannya sekarang lebih teliti, dan itu pilihan yang baik. Mungkin permintaannya sendiri yang membesar tanpa disadari.',
+          'Cara membedakannya mudah. Lihat di mana waktunya habis. Kalau sebagian besar habis untuk mencari tempat, mengubah kembaran, dan memperbaiki hal yang ikut rusak, jejaknya menuju ke kode. Kalau habis untuk menunggu, merapikan kode tidak akan mengubah apa-apa.',
+          'Pada aplikasi kursus bahasa tadi, menampilkan zona waktu hanya butuh satu perhitungan. Yang membuat tim mundur adalah enam layar yang masing-masing menulis jam dengan caranya sendiri. Itu bunga, dan sekarang kamu bisa menyebutkan tempatnya kepada pemilik kursus dengan tenang.') },
       { id: 'kecuali', title: 'Kode jelek yang tidak berbunga', body:
         p('Pola-pola tadi juga berguna untuk membebaskanmu dari rasa bersalah. Modul cetak sertifikat yang kusut tetapi tidak pernah disentuh tidak akan memunculkan satu tanda pun. Ia jelek dan gratis. Aplikasi yang akan dihentikan tahun depan juga tidak perlu dirapikan, walaupun keempat tandanya menyala, karena tidak banyak lagi perubahan yang akan membayar bunganya.',
           'Sebaliknya, kode yang tampak rapi bisa berbunga besar. Enam salinan yang masing-masing ditulis dengan indah tetap harus diubah enam kali.') },
@@ -73,6 +77,10 @@ export const points: Point[] = [
           { who: 'Petugas', text: 'Oh iya, aku ingat malam itu.' },
           { who: 'Kamu', text: 'Beri aku sampai Kamis. Aku cek apa saja yang tersentuh, lalu kubawa dua pilihan.', me: true }) +
         p('Mengaku bahwa sebuah halaman rapuh terasa seperti membuka aib. Kenyataannya petugas itu sudah tahu, karena malam itu ia yang menelepon para pemilik hewan. Yang belum ia tahu adalah bahwa kejadian tersebut masih mempengaruhi keputusan hari ini.') },
+      { id: 'cek', title: 'Memeriksa sebelum hari Kamis', body:
+        p('Rasa takut membesar di tempat yang gelap, jadi nyalakan lampunya. Sisihkan satu atau dua jam untuk menjawab hal yang sebenarnya bisa diketahui: berkas apa saja yang membentuk halaman titipan, apa yang terjadi pada malam jadwal makan hilang, dan apakah sebabnya sudah dibetulkan atau hanya ditambal.',
+          'Hasilnya bisa mengejutkan ke dua arah. Mungkin sebabnya sudah lama beres, dan tim hanya mewarisi ketakutannya. Mungkin juga keadaannya lebih rapuh dari dugaan. Apa pun jawabannya, kamu sekarang membawa fakta. Kalimat “aku cek, ada dua hal yang bisa rusak” terdengar jauh berbeda dari “dampaknya besar”.',
+          'Libatkan orang yang paling takut dalam pemeriksaan itu. Ia biasanya mengingat rincian yang tidak tertulis di mana pun, dan setelah melihatnya bersama, ketakutannya sering mengecil menjadi ukuran yang wajar.') },
       { id: 'kamis', title: 'Dua pilihan untuk hari Kamis', body:
         vs('Dari penolakan ke pilihan', 'Pilihan kecil', 'Pilihan yang membereskan',
           ['Nama penjaga di halaman terpisah', 'Nama penjaga di halaman titipan'],
@@ -97,7 +105,7 @@ export const points: Point[] = [
           'Kode punya dua pertanyaan yang sama. Pokoknya: berapa lama membereskan ini sekarang? Bunganya: berapa waktu tambahan yang kita keluarkan karena belum dibereskan? “Kodenya jelek sekali” menjawab pertanyaan pertama. Keputusan untuk bertindak bergantung pada yang kedua.') },
       { id: 'contoh', title: 'Toko bunga dengan dua utang', body:
         p('Aplikasi sebuah toko bunga punya dua masalah lama. Pencetak kartu ucapan ditulis dengan pustaka yang sudah ditinggalkan, dan membereskannya butuh sepuluh hari. Penghitung ongkos antar disalin di tiga tempat, dan menyatukannya butuh dua hari.') +
-        table(['', 'Kartu ucapan', 'Ongkos antar'],
+        table(['Ukuran', 'Kartu ucapan', 'Ongkos antar'],
           ['Pokok', '10 hari', '2 hari'],
           ['Disentuh', 'sekali setahun', 'dua kali sebulan'],
           ['Tambahan tiap kali', 'setengah hari', 'setengah hari'],
@@ -107,6 +115,10 @@ export const points: Point[] = [
       { id: 'kenapa', title: 'Kenapa kita cenderung melihat pokoknya', body:
         p('Pokok terlihat dalam satu kali pandang. Kamu membuka berkas, mengernyit, dan langsung punya pendapat. Bunga tersebar di puluhan tiket yang judulnya tidak pernah menyebut “ongkos antar disalin tiga kali”. Tanpa sengaja mencarinya, kamu hanya merasa sibuk.',
           'Ada juga soal bahasa. “Kode ini jelek” adalah penilaian, jadi orang membalasnya dengan penilaian lain. “Kita kehilangan setengah hari setiap kali tarif berubah, dan bulan ini berubah dua kali” adalah kejadian. Orang bisa memeriksa, membantah angkanya, dan akhirnya sepakat.') },
+      { id: 'taksir', title: 'Menaksir bunga tanpa alat apa pun', body:
+        p('Ambil dua tiket terakhir yang melewati bagian itu. Untuk masing-masing, tanyakan kepada pengerjanya: berapa lama seandainya hanya ada satu tempat yang harus diubah? Kurangi waktu nyatanya dengan jawaban itu. Rata-rata selisihnya adalah tambahan tiap kali.',
+          'Lalu kalikan dengan seberapa sering bagian itu disentuh. Untuk toko bunga, tarif berubah menjelang hari raya dan setiap kali ada kecamatan baru, jadi dua kali sebulan terasa masuk akal. Sebutkan asal angkanya ketika menyampaikannya. Pendengar yang tahu dari mana sebuah taksiran datang akan membantu memperbaikinya, sedangkan angka tanpa asal hanya mengundang perdebatan baru.',
+          'Kalau kedua jawaban itu berbeda jauh, simpan sebagai rentang. “Antara dua jam dan satu hari setiap kali” tetap cukup untuk menentukan urutan, dan jauh lebih jujur daripada angka rata-rata yang kelihatan rapi.') },
       { id: 'ubah', title: 'Bunga bisa berubah tanpa kodenya berubah', body:
         p('Inilah bagian yang sering luput. Pokok kartu ucapan tetap sepuluh hari, tahun ini maupun tahun depan. Tetapi seandainya toko itu mulai menjual kartu bergambar khusus dan desainnya berganti setiap pekan, bunganya melonjak dalam semalam.') +
         dots('Apa yang menaikkan bunga', 'Kesan kasar, dari paling lemah sampai paling kuat pengaruhnya.',
@@ -159,6 +171,10 @@ export const points: Point[] = [
           ['Penuh berarti gagal', 'Penuh berarti jujur'],
           ['Dikerjakan sekaligus', 'Dicicil bersama tiket yang lewat'],
           ['Kartu lama membuat malu', 'Kartu lama yang sepi dihapus']) },
+      { id: 'jatah', title: 'Berapa yang wajar dikerjakan?', body:
+        p('Tidak ada persentase yang cocok untuk semua tim. Pegangan yang lebih berguna adalah mengaitkan perapian dengan pekerjaan yang sudah ada di antrean. Pelabuhan kedua ingin ikut? Bereskan nama pelabuhan yang tertanam di kode, karena permintaan itu memang melewatinya. Modul lain yang tidak dilewati siapa pun tetap di tempatnya.',
+          'Dengan cara ini, perapian selalu punya orang yang menunggu hasilnya, dan ukurannya terbatas dengan sendirinya. Kamu juga tidak perlu meminta izin untuk “bulan perapian” yang sulit dijelaskan. Cukup sebutkan bahwa taksiran fitur sudah memuat pekerjaan menyiapkan jalannya.',
+          'Kalau setelah beberapa bulan bunganya tetap naik, barulah minta waktu khusus untuk satu tempat, dengan batas yang jelas dan satu tiket yang akan membuktikan hasilnya.') },
       { id: 'hapus', title: 'Hapus kartu yang tidak pernah menagih', body:
         p('Coba baca kolom utang di papanmu. Untuk setiap kartu, tanyakan kapan terakhir kali hal itu memperlambat seseorang. Kalau tidak ada yang ingat, pindahkan alasannya menjadi komentar singkat di kode, lalu hapus kartunya.',
           'Rasanya seperti curang. Sebenarnya kamu sedang membuat daftarnya bisa dipercaya lagi. Kolom berisi tujuh kartu yang sungguh mengganggu akan dibaca orang. Kolom berisi delapan puluh kartu hanya akan digulir.') },
@@ -196,7 +212,7 @@ export const points: Point[] = [
           { name: 'Tiga atau empat “ya”', does: 'Bawa ke rapat berikutnya dengan usul berukuran jelas.', without: 'bunganya terus dibayar tanpa keputusan' },
           { name: 'Dua “ya”', does: 'Kumpulkan dua contoh tiket lagi, lalu periksa ulang.', without: 'usulmu mudah dipatahkan' },
           { name: 'Satu “ya”', does: 'Catat, lihat lagi bulan depan.', without: 'pola yang baru tumbuh terlewat' }) +
-        p('Batas tiga ini kesepakatan praktis, bukan hukum. Satu “ya” pada pertanyaan keempat, dengan ide yang sangat dibutuhkan warga, bisa lebih mendesak daripada tiga yang lain.') },
+        p('Batas tiga ini hanya kesepakatan praktis, jadi pakailah dengan akal sehat. Satu “ya” pada pertanyaan keempat, dengan ide yang sangat dibutuhkan warga, bisa lebih mendesak daripada tiga yang lain.') },
       { id: 'sampaikan', title: 'Menyampaikannya dalam satu menit', body:
         anatomy('Pembuka di rapat', 'Empat potong, tanpa istilah teknis.',
           ['Setiap perubahan pada surat sekarang makan tiga sampai lima hari, termasuk ganti nama jabatan.', 'Kejadian yang sudah dirasakan semua orang.'],
@@ -204,6 +220,10 @@ export const points: Point[] = [
           ['Akibatnya pratinjau yang diminta loket tertunda terus.', 'Menghubungkan ke orang yang menunggu.'],
           ['Aku minta empat hari untuk menyatukannya, lalu pratinjau dikerjakan sesudahnya.', 'Permintaan yang bisa dijawab ya atau tidak.']) +
         p('Hindari menyebut “kodenya jelek”. Kalimat itu mengundang pertanyaan siapa yang menulisnya, dan waktumu akan habis di sana.') },
+      { id: 'jujur', title: 'Dua cara menguji jawabanmu', body:
+        p('Pertama, isi lembar yang sama untuk satu bagian yang menurutmu sehat, misalnya halaman antrean. Kalau hasilnya juga empat “ya”, ukuranmu terlalu longgar, atau masalahnya ada pada cara kerja tim secara keseluruhan.',
+          'Kedua, minta rekan yang tidak setuju denganmu untuk mengisi tanpa melihat jawabanmu. Bicarakan hanya baris yang berbeda. Perbedaan itu biasanya datang dari contoh yang belum kamu ketahui, dan setelah digabungkan lembarnya menjadi jauh lebih kuat untuk dibawa ke rapat.',
+          'Kalau setelah dibicarakan kalian tetap berbeda pendapat, tulis kedua jawabannya. Rapat bisa memutuskan dengan perbedaan yang terbuka. Yang menyulitkan adalah perbedaan yang baru muncul setelah pekerjaannya dimulai.') },
       { id: 'salin', title: 'Lembar untuk disalin', body:
         checks('Periksa satu bagian: [nama bagian]',
           'Berkas yang sama muncul di tiga dari lima tiket kecil. Contoh: [tiket].',
@@ -241,6 +261,9 @@ export const points: Point[] = [
       { id: 'siapa', title: 'Siapa yang tahu lebih dulu?', body:
         p('Dalam banyak cerita ada seseorang yang sudah merasakannya jauh sebelum rapat besar itu. Petugas yang membuat catatan tangan karena layarnya tidak dipercaya. Orang baru yang bertanya kenapa sesuatu dilakukan dua kali. Penguji yang selalu meminta tambahan waktu untuk satu halaman.',
           'Siapa orang itu dalam kejadianmu? Apa yang mereka lakukan, dan apakah ada yang bertanya? Nama peran mereka adalah alat peringatan dini yang sudah kamu miliki. Tidak perlu membangun apa pun, cukup menyapa mereka secara teratur.') },
+      { id: 'pantas', title: 'Bagaimana kalau tandanya ternyata tidak ada?', body:
+        p('Kadang kamu berjalan mundur dan tidak menemukan apa-apa. Kode itu tenang selama bertahun-tahun, lalu satu hari kebutuhan berubah mendadak dan semuanya macet. Itu juga cerita yang sah. Radio yang tiba-tiba harus bersiaran di dua kota memang akan menemukan banyak hal yang tidak dirancang untuk itu.',
+          'Kalau begitu keadaannya, jangan memaksa diri menemukan kesalahan. Pelajarannya ada di tempat lain: seberapa cepat kabar tentang rencana dua kota itu sampai ke telingamu? Kalau kamu mendengarnya paling akhir, yang perlu dibenahi adalah jalur kabarnya. Menghadiri satu obrolan perencanaan setiap bulan bisa lebih berguna daripada satu pekan merapikan kode yang sebenarnya baik-baik saja.') },
       { id: 'ambang', title: 'Seberapa cepat kamu bereaksi?', body:
         range('Jarak dari tanda pertama ke tindakan', 'Contoh dari tiga kejadian di satu tim. Isi dengan kejadianmu sendiri.', 'bulan', 12,
           { name: 'Jadwal siaran', from: 0, to: 9, note: 'setelah bentrok' },

@@ -157,7 +157,7 @@ export const points: Point[] = [
         p('Tidak ada yang bekerja lebih cepat. Modul itu cantik dan tidak dipakai. Lebih buruk lagi, jatah merapikan sudah habis, dan pemilik anggaran akan ingat bahwa dua pekan terakhir tidak mengubah apa pun baginya.') },
       { id: 'harga', title: 'Harga yang menyusul belakangan', body:
         p('Kerugian terbesarnya sering muncul pada permintaan berikutnya. Ketika kamu mengajukan waktu merapikan lagi, orang bertanya apa hasil yang kemarin. Jawaban “kodenya sekarang jauh lebih bersih” tidak menjelaskan apa-apa kepada orang yang tidak membaca kode.',
-          'Kepercayaan untuk merapikan itu seperti saldo. Perbaikan yang terasa mengisinya. Perbaikan yang hanya bisa dilihat dari dalam menguranginya, walaupun mutunya tinggi.') },
+          'Kepercayaan untuk merapikan itu seperti saldo di tabungan bersama. Perbaikan yang terasa mengisinya. Perbaikan yang hanya bisa dilihat dari dalam menguranginya, walaupun mutunya tinggi.') },
       { id: 'ganti', title: 'Tiga pertanyaan sebelum memilih', body:
         ol(`${b('Tiket mana yang akan lebih cepat?')} Sebut satu tiket nyata yang sedang menunggu. Kalau tidak ada, pilihanmu mungkin untuk kepuasan sendiri.`,
           `${b('Kapan terakhir kali berkas ini berubah?')} Lebih dari setengah tahun biasanya berarti jalur sepi.`,
@@ -238,7 +238,7 @@ export const points: Point[] = [
           'Satu berkas dipilih, lengkap dengan alasannya dalam satu kalimat.',
           'Aku tahu berkas apa yang biasanya ikut berubah bersamanya.',
           'Ada satu tiket yang menunggu dan akan membuktikan hasilnya.') +
-        p('Butir terakhir menentukan apakah pekerjaan ini akan terasa. Kalau tiketnya ada, rapikan bagian yang dilewatinya saja, lalu kerjakan tiket itu dan catat waktunya.') },
+        p('Butir terakhir menentukan apakah pekerjaan ini akan terasa. Kalau tiketnya ada, rapikan bagian yang dilewatinya saja, lalu kerjakan tiket itu dan catat waktunya. Simpan juga keluaran perintahnya di tiket, supaya enam bulan lagi kamu bisa membandingkan apakah jalurnya sudah berpindah.') },
     ],
   },
   {
