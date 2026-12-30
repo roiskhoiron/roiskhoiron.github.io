@@ -19,7 +19,8 @@ export const points: Point[] = [
       { id: 'yakin', title: 'Pukul sembilan lewat sedikit: “pasti pembulatannya”', body:
         p('Dugaanmu datang dalam waktu kurang dari semenit. Toko itu sering memberi diskon persen, diskon menghasilkan pecahan, dan pecahan harus dibulatkan. Kalau setiap struk membuang sedikit, di ujung hari sedikit itu bisa menjadi seribu. Kamu pernah bertemu bug semacam itu di tempat lain, dan masih ingat rasa puasnya.',
           'Padahal ada yang janggal. Selisihnya tepat seribu. Kalau berasal dari recehan yang terkumpul, 870 atau 1.135 lebih wajar. Kamu sempat melihat keganjilan itu, lalu menepisnya dengan “ya kebetulan saja bulat”.',
-          'Gagasan kedua: pengalaman lama pandai menyamar menjadi bukti. Ia boleh menyarankan tempat pertama untuk dilihat. Ia tidak boleh menggantikan melihat.') },
+          'Gagasan kedua: pengalaman lama pandai menyamar menjadi bukti. Ia boleh menyarankan tempat pertama untuk dilihat. Ia tidak boleh menggantikan melihat.',
+          'Yang menarik, tidak ada yang bodoh di sini. Dugaan pembulatan itu masuk akal, dan pada bug lain bisa jadi benar. Yang kurang hanyalah satu pertanyaan sebelum berkas pertama dibuka: apa buktinya di toko ini?') },
       { id: 'siang', title: 'Pukul tiga: tujuh perubahan', body:
         p('Kamu mengganti cara membulatkan diskon. Angkanya bergerak, tetapi tidak menjadi benar. Jadi kamu menambah satu perubahan lagi tanpa membatalkan yang pertama. Lalu satu lagi. Tipe angka di pajak, urutan diskon dan pajak, cache, kembalian, jeda sinkronisasi, format ribuan.',
           'Pukul tiga sore laporannya menunjukkan 2.346.150. Selisihnya tinggal 850.') +
@@ -44,7 +45,8 @@ export const points: Point[] = [
       { id: 'pelan', title: 'Pukul empat: aturan yang menyebalkan', body:
         p('Mulai sekarang satu perubahan, satu pengamatan, lalu kembalikan. Pembulatan diuji sendirian, dan ternyata dialah asal angka 850 tadi. Ia menaikkan total sebesar 150 dan tidak pernah menyentuh uang yang hilang.',
           'Lalu kamu mencoba cara yang lebih tegas. Di salinan data, semua diskon dijadikan nol, baik di daftar struk maupun di laporan. Jarak antara keduanya tetap seribu. Tanpa diskon pun bugnya ada, jadi seluruh urusan diskon dicoret. Dua dugaan lain menyusul gugur.',
-          'Dalam satu jam kamu hanya menguji empat hal. Rasanya lambat. Tetapi inilah gagasan kelima: empat percobaan terpisah memberi empat jawaban, sedangkan tujuh perubahan sekaligus tidak memberi satu pun.') +
+          'Dalam satu jam kamu hanya menguji empat hal. Rasanya lambat. Tetapi inilah gagasan kelima: empat percobaan terpisah memberi empat jawaban, sedangkan tujuh perubahan sekaligus tidak memberi satu pun.',
+          'Dugaan yang gugur juga termasuk hasil. Setiap coretan menyempitkan tempat yang harus diperiksa besok, dan coretan itu tetap berlaku setelah kamu tidur, lupa, atau digantikan rekan.') +
         vs('Dua cara menghabiskan hari yang sama', 'Pagi sampai siang', 'Sore',
           ['Tujuh hal diubah', 'Empat hal diuji'],
           ['Hasil ditafsirkan', 'Hasil dicatat'],
@@ -57,6 +59,9 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Belum selesai, Bu. Buku Ibu yang benar. Yang sudah pasti, ini tidak ada hubungannya dengan diskon.', me: true },
           { who: 'Pemilik toko', text: 'Baik. Berarti saya lanjut pakai buku dulu ya.' },
           { who: 'Kamu', text: 'Iya, Bu. Besok siang saya kabari lagi.', me: true }) },
+      { id: 'jarak', title: 'Yang berubah antara pukul sembilan dan petang', body:
+        p('Coba bandingkan dirimu di kedua waktu itu. Pagi tadi kamu yakin sekali dan tidak tahu apa-apa. Petang ini kamu jauh lebih ragu, dan tahu beberapa hal: selisihnya stabil, diskon tidak terlibat, cache dan pajak juga tidak.',
+          'Rasa yakin turun, pengetahuan naik. Dari dalam, perubahan itu terasa seperti kemunduran, karena kita terbiasa mengukur kemajuan dengan seberapa mantap perasaan kita. Mencari bug meminta ukuran lain, yaitu seberapa sedikit tempat yang masih mungkin menyimpannya.') },
       { id: 'belum', title: 'Kenapa ceritanya berhenti di sini', body:
         p('Kamu mungkin menunggu jawabannya: ke mana seribu itu pergi? Hari ini memang belum ketemu, dan sengaja kita berhenti di sini. Kebanyakan cerita tentang bug langsung melompat ke momen ketemunya, sehingga hari-hari sebelum itu terlihat seperti kegagalan. Padahal di hari-hari itulah sebagian besar waktu kita habis.',
           'Tidak semua bug pantas diperlakukan seketat ini. Salah ketik yang ditunjuk pesan error cukup dibetulkan. Kalau layanan sedang mati, pulihkan dulu dengan cara apa pun yang aman, lalu telusuri belakangan. Enam gagasan tadi berguna sejak dugaan pertamamu meleset.') +
@@ -112,6 +117,11 @@ export const points: Point[] = [
           b('“Aku lupa sudah mencoba apa saja.”') + ' Mulai mencatat pada percobaan kedua. Lima kata per baris sudah cukup.',
           b('“Aku tahu harus mundur, tetapi tidak tega.”') + ' Pakai cara yang menyimpan, sehingga tidak ada yang dibuang. Beratnya akan jauh berkurang.',
           b('“Aku tidak enak bilang belum ketemu.”') + ' Siapkan satu kalimat pasti untuk dikirim. Kalau tidak ada yang bisa kamu pastikan, percobaanmu tadi terlalu bercampur.') },
+      { id: 'pesan', title: 'Pesan yang bisa langsung dikirim', body:
+        p('Dua templat untuk dua pembaca. Isi kurungnya, lalu kirim sebelum kamu lelah.') +
+        quote('Untuk pelapor: “Belum selesai. Yang sudah pasti, [satu hal]. Sementara ini tolong [yang aman dilakukan]. Saya kabari lagi [waktu], selesai atau belum.”') +
+        quote('Untuk rekan: “Titik awal: [angka salah], [stabil atau tidak]. Sudah gugur: [dugaan]. Berikutnya: [dugaan], seharusnya terlihat [hasil].”') +
+        p('Templat kedua sekaligus menjadi catatan untuk dirimu sendiri besok pagi.') },
       { id: 'longgar', title: 'Kapan semua ini boleh dilupakan', body:
         p('Disiplin yang dipakai untuk segala hal akan cepat ditinggalkan. Lewati saja kalau pesan error sudah menunjuk barisnya, kalau dugaanmu bisa diperiksa dalam hitungan detik, atau kalau yang kamu kerjakan adalah percobaan pribadi yang boleh rusak.',
           'Sebaliknya, pakai lebih awal dari biasanya kalau bugnya menyentuh uang, data orang, atau sesuatu yang sulit dimunculkan lagi. Di sana satu percobaan yang ceroboh bisa menghapus petunjuk yang hanya datang sekali.') },

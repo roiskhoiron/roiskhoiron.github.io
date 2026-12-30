@@ -9,7 +9,7 @@ export const notes: BlogPost[] = [
   "slug": "w22-prolog-seharian-mengejar-seribu",
   "title": "Seharian Mengejar Uang Seribu, dari Pagi sampai Petang",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Debugging",
