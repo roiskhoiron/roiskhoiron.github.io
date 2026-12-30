@@ -135,7 +135,7 @@ export const points: Point[] = [
         ul(b('Percakapan langsung.') + ' Dalam rapat kamu tidak bisa menghilang setengah jam. Gantinya kalimat penahan: “Aku cek dulu, sore ini kukabari.”',
           b('Keadaan darurat.') + ' Saat layanan mati, pesan yang cepat dan belum rapi lebih berguna daripada pesan yang indah dan terlambat.',
           b('Draf yang tidak pernah terkirim.') + ' Kalau catatanmu penuh balasan yang tidak pernah sampai, jedanya sudah berubah menjadi penghindaran. Rekanmu tetap tidak tahu apa pendapatmu.') +
-        p('Batas ketiga paling sulit terlihat karena rasanya seperti kedewasaan. Pasang waktu. Setelah pengingat berbunyi, harus ada sesuatu yang terkirim, walaupun hanya satu pertanyaan.') },
+        p('Batas ketiga paling sulit terlihat karena rasanya seperti kedewasaan. Pasang waktu. Setelah pengingat berbunyi, harus ada sesuatu yang terkirim, walaupun hanya satu pertanyaan. Kalimat pendek yang datang hari ini hampir selalu lebih menolong daripada jawaban sempurna minggu depan.') },
       { id: 'coba', title: 'Mencobanya hari ini', body:
         p('Buat satu catatan khusus berjudul “Belum dikirim”. Taruh di tempat yang mudah dibuka dari ponsel. Setiap kali ada pesan yang membuatmu ingin segera menjawab, tulis di sana dulu, tanpa disensor.',
           'Setelah seminggu, baca isinya dari atas. Hitung berapa yang akhirnya kamu kirim persis seperti draf pertamanya. Kalau hampir semua berubah, kamu punya bukti sendiri tentang gunanya jeda. Kalau hampir semua sama, mungkin kamu memang sudah pandai membalas, dan jedanya boleh kamu pendekkan.') },
@@ -185,7 +185,8 @@ export const points: Point[] = [
         p('Biaya ketiga paling menjengkelkan. Kamu membuka laporannya siang hari, mencoba lagi, dan semuanya beres. Bug yang bergantung pada jam mudah sekali dituduh sebagai kesalahan pengguna. Kalau suatu laporan hanya muncul “kadang-kadang”, mintalah jam kejadiannya sebelum meminta tangkapan layar.') },
       { id: 'benar', title: 'Kapan “sudah kuuji” memang cukup', body:
         p('Untuk banyak hal, pengujian siang hari sudah memadai. Warna tombol tidak berubah pada pukul lima pagi. Waktu yang hanya ditampilkan sebagai jam dan menit di perangkat pengguna juga jarang bermasalah, selama kodenya memang memakai zona waktu perangkat itu.',
-          'Jadi, kalau seseorang menulis “tanggalnya kurang tepat”, tahan kalimat “sudah kuuji”. Balas dengan satu pertanyaan: “Kejadiannya jam berapa?” Jawabannya sering kali sudah menunjuk ke barisnya.') },
+          'Jadi, kalau seseorang menulis “tanggalnya kurang tepat”, tahan kalimat “sudah kuuji”. Balas dengan satu pertanyaan: “Kejadiannya jam berapa?” Jawabannya sering kali sudah menunjuk ke barisnya.',
+          'Kalau hari ini kamu punya waktu sepuluh menit, cari kata “hari ini” atau “per hari” di fitur yang kamu rawat, lalu periksa dari mana tanggalnya diambil.') },
     ],
   },
   {
@@ -226,7 +227,8 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Maksudmu karena halaman petugas juga menghitungnya sendiri? Kalau iya, enaknya disatukan di server atau di satu fungsi bersama?', me: true },
           { who: 'Rekan', text: 'Iya itu. Satu fungsi dulu cukup, server nanti.' }) +
         p('Bandingkan dengan yang akan terjadi kalau draf pertama yang terkirim. Rekanmu akan membahas pertanyaan minggu lalu, kamu akan membahas tiga HP, dan sisa kursi baru dibicarakan besok.',
-          'Seandainya pada pukul 14.40 kamu tidak menemukan apa-apa, balasan yang jujur tetap ada: “Aku belum lihat anehnya di mana. Yang dimaksud letak kodenya atau hasil hitungannya?”') },
+          'Seandainya pada pukul 14.40 kamu tidak menemukan apa-apa, balasan yang jujur tetap ada: “Aku belum lihat anehnya di mana. Yang dimaksud letak kodenya atau hasil hitungannya?”',
+          'Setelah kodenya beres, barulah buka obrolan terpisah untuk pertanyaan minggu lalu: “Pertanyaanku soal data kursi hari Senin belum terjawab. Lain kali lebih enak kutanyakan di mana supaya tidak terlewat?”') },
       { id: 'periksa', title: 'Sebelum menekan Kirim', body:
         checks('Balasan sesudah setengah jam',
           'Aku sudah membuka baris yang dikomentari.',
