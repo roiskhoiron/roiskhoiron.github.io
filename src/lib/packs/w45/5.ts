@@ -31,7 +31,8 @@ export const points: Point[] = [
           'Pertama, perhatianmu berpindah. Mengerjakan sesuatu yang lain, meski kecil, membuat komentar itu berhenti menjadi satu-satunya hal di harimu. Kedua, kamu sempat membuka barisnya. Di situlah dugaan bertemu dengan kode.') +
         fig('Draf, jeda, baris, kirim', 'Langkah yang disorot sering dilewati, padahal di sanalah isi balasanmu berubah.',
           row(node('Tulis draf', 'Di catatan'), arr(), node('Kerjakan lain', '30 menit'), arr(), node('Buka barisnya', 'Cari kasusnya', true), arr(), node('Kirim', 'Satu maksud'))) +
-        p('Draf tetap perlu ditulis. Kalimat yang disimpan di kepala akan terus minta diulang supaya tidak lupa. Begitu sudah tertulis, ia bisa ditinggal.') },
+        p('Draf tetap perlu ditulis. Kalimat yang disimpan di kepala akan terus minta diulang supaya tidak lupa. Begitu sudah tertulis, ia bisa ditinggal.',
+          'Selama memeriksa, bawa satu pertanyaan: keadaan apa yang membuat komentar ini benar? Pertanyaan itu mengarahkan matamu ke kasus yang belum dicoba. Kalau kamu bertanya “apakah aku salah?”, matamu akan sibuk mencari alasan untuk menjawab tidak.') },
       { id: 'harga', title: 'Menunggu juga ada harganya', body:
         p('Dalam contoh ini, setengah hari lewat sebelum satu pertanyaan pendek terkirim. Fiturnya masuk sehari lebih lambat. Rekanmu mungkin sudah berpindah pekerjaan dan harus mengingat ulang apa yang ia maksud.',
           'Diam yang panjang juga mengirim pesan. Orang yang menulis komentar bisa mengira kamu tersinggung, tidak membaca, atau tidak peduli. Sekarang ada dua orang yang menebak isi kepala satu sama lain.',
@@ -66,6 +67,7 @@ export const points: Point[] = [
       { id: 'mendesak', title: 'Mengapa rasanya harus sekarang', body:
         p('Saat mengetik di halte, balasan itu terasa mendesak. Padahal tidak ada yang menunggu. Rekanmu mungkin masih di jalan, sama sepertimu. Fiturnya juga tidak akan rilis sebelum kamu sampai kantor.',
           'Yang mendesak adalah rasa tidak nyamannya. Selama komentar itu berdiri tanpa jawaban, ada bagian darimu yang merasa sedang dinilai di depan umum. Mengirim sesuatu terasa seperti menutup jendela yang membiarkan angin masuk.',
+          'Ada satu hal lagi. Pagi itu kamu belum punya bahan lain untuk dikerjakan. Laptop masih di dalam tas, kodenya tidak bisa dibuka, dan satu-satunya yang tersedia di tanganmu adalah kotak balasan. Orang mudah melakukan hal yang kebetulan bisa ia lakukan.',
           'Lega itu nyata, tetapi umurnya pendek. Begitu terkirim, kamu mulai menunggu reaksinya, dan sekarang ada kalimat yang harus kamu pertahankan. Orang cenderung membela apa yang sudah ia ucapkan di depan orang lain. Kalau siangnya kamu menemukan bahwa komentarnya benar, kamu punya dua pekerjaan: memperbaiki kode, dan menarik kalimat.') },
       { id: 'tanda', title: 'Tanda drafmu sedang membela diri', body:
         ul('Ada kata “sudah” di awal kalimat: sudah kuuji, sudah kubaca, sudah sesuai permintaan.',
@@ -86,7 +88,7 @@ export const points: Point[] = [
       { id: 'draf', title: 'Nasib draf itu sekarang', body:
         p('Sesudah melihat bahwa kelas pukul setengah enam pagi tercatat sebagai hari sebelumnya, coba baca lagi drafmu. “Sudah kuuji berkali-kali dan jalan.” Kalimat itu sekarang terlihat seperti foto lama: kamu tahu siapa yang ada di sana dan mengapa wajahnya begitu.',
           'Jangan memarahi dirimu karena pernah menulisnya. Draf itu sudah menunaikan tugasnya, yaitu mengeluarkan kesal dari kepala ke tempat yang aman. Hapus, lalu tulis yang baru dari apa yang kamu temukan: “Kelas pagi tercatat di hari yang salah, ya? Kalau itu maksudnya, kubetulkan siang ini.”',
-          'Kalau ternyata kamu sudah memeriksa dan kodemu benar, drafnya juga berubah. Sekarang kamu bisa menyertakan kasus yang kamu coba beserta hasilnya. Itu jauh lebih kuat daripada “sudah kuuji”.') },
+          'Kalau ternyata kamu sudah memeriksa dan kodemu benar, drafnya juga berubah. Sekarang kamu bisa menyertakan kasus yang kamu coba beserta hasilnya. Itu jauh lebih kuat daripada “sudah kuuji”. Misalnya: “Kucoba kelas 05.30 dan 23.45, dua-duanya masuk hari yang benar. Ada kasus lain yang kamu lihat?”') },
       { id: 'telanjur', title: 'Kalau sudah telanjur terkirim', body:
         p('Tidak setiap pagi ada bus. Kalau balasan pertamamu sudah sampai dan belakangan kamu tahu ia keliru, satu kalimat susulan sudah cukup:') +
         quote('“Aku balas terlalu cepat tadi. Sudah kulihat lagi, kelas paginya memang salah hari. Kuperbaiki sekarang.”') +
@@ -113,7 +115,8 @@ export const points: Point[] = [
         ol(b('Kepala berhenti mengulang.') + ' Kalimat yang takut terlupa akan kamu putar terus. Begitu tertulis, ia bisa ditinggalkan.',
           b('Kamu berganti peran.') + ' Tadi kamu penulisnya. Setengah jam kemudian kamu datang sebagai pembaca, dan pembaca lebih mudah melihat kalimat yang berlebihan.',
           b('Faktanya bertambah.') + ' Selama jeda, kamu bisa membuka kode, mencoba satu kasus, atau membaca ulang permintaannya. Draf kedua ditulis oleh orang yang tahu lebih banyak.') +
-        p('Alasan ketiga paling menentukan. Tanpa fakta baru, draf kedua hanyalah draf pertama dengan sopan santun yang lebih rapi.') },
+        p('Alasan ketiga paling menentukan. Tanpa fakta baru, draf kedua hanyalah draf pertama dengan sopan santun yang lebih rapi.',
+          'Itu juga menjelaskan mengapa nasihat “tarik napas dulu” kadang tidak mempan. Napas menenangkan badan, dan itu berguna, tetapi tidak menambah satu keterangan pun tentang apa yang sebenarnya dibicarakan orang itu.') },
       { id: 'pendek', title: 'Draf kedua biasanya menyusut', body:
         p('Misalkan rekanmu menulis bahwa laporan kas koperasi yang kamu buat “angkanya aneh”. Draf pertamamu mungkin seperti kolom kiri.') +
         vs('Menyusut setelah setengah jam', 'Draf pertama', 'Yang tersisa',
@@ -122,11 +125,11 @@ export const points: Point[] = [
           ['“Mungkin kamu membandingkannya dengan laporan lama.”', '“Kamu membandingkan dengan laporan yang mana?”'],
           ['“Kalau mau, silakan cek sendiri.”', '(dihapus)']) +
         p('Yang hilang adalah bagian tentang usaha dan bagian yang menyindir. Yang tersisa adalah satu fakta dan satu pertanyaan. Dugaan tentang laporan lama masih ada, hanya saja sekarang berbentuk pertanyaan yang bisa dijawab.',
-          'Kalau draf keduamu justru bertambah panjang, tengok lagi. Mungkin kamu memang menemukan temuan yang perlu dijelaskan. Mungkin juga kamu sedang menyusun pidato pembelaan yang lebih lengkap.') },
+          'Kalau draf keduamu justru bertambah panjang, tengok lagi. Mungkin kamu memang menemukan temuan yang perlu dijelaskan. Mungkin juga kamu sedang menyusun pidato pembelaan yang lebih lengkap. Cara membedakannya: hitung kalimat yang bisa diperiksa oleh penerimanya. Temuan bisa diperiksa. Pembelaan hanya bisa dipercaya atau tidak.') },
       { id: 'lain', title: 'Berlaku juga jauh dari kolom review', body:
         p('Pemilik warung makan mendapat ulasan bintang dua: “Lama banget.” Balasan yang muncul seketika adalah menjelaskan bahwa hari itu tiga pegawainya tidak masuk. Kalau ditulis di kertas dulu, lalu catatan pesanannya diperiksa, ia mungkin menemukan bahwa pesanan itu memang tercecer.',
           'Balasan yang terkirim kemudian berbunyi, “Pesanan Kakak terselip di antara pesanan daring. Maaf, sekarang keduanya kami pisah.” Pembaca lain yang melihat ulasan itu belajar sesuatu tentang warungnya.',
-          'Prinsip yang sama berguna untuk surat keluhan ke bank, pesan di grup wali murid, dan jawaban kepada saudara yang bertanya kapan kamu pulang.') },
+          'Prinsip yang sama berguna untuk surat keluhan ke bank, pesan di grup wali murid, dan jawaban kepada saudara yang bertanya kapan kamu pulang. Di semua tempat itu, orang yang membaca tidak ikut merasakan panas yang kamu rasakan saat mengetik. Yang sampai kepadanya hanya hurufnya.') },
       { id: 'batas', title: 'Di mana prinsip ini patah', body:
         p('Memisahkan menulis dan mengirim punya beberapa batas yang perlu kamu tahu.') +
         ul(b('Percakapan langsung.') + ' Dalam rapat kamu tidak bisa menghilang setengah jam. Gantinya kalimat penahan: “Aku cek dulu, sore ini kukabari.”',
@@ -147,7 +150,8 @@ export const points: Point[] = [
     sections: [
       { id: 'kedai', title: 'Kedai yang buka sebelum matahari', body:
         p('Sebuah kedai bubur buka pukul lima pagi. Pemiliknya melihat laporan penjualan harian dan heran: penjualan hari Senin ada yang masuk ke hari Minggu. Bukan semuanya, hanya sebagian. Yang siang selalu benar.',
-          'Kamu yang membuat laporan itu. Kamu sudah mengujinya berulang kali dari meja kerja, memasukkan transaksi, lalu membuka laporannya. Tanggalnya selalu pas. Jadi wajar kalau jawaban pertamamu adalah “di tempatku jalan”.') },
+          'Kamu yang membuat laporan itu. Kamu sudah mengujinya berulang kali dari meja kerja, memasukkan transaksi, lalu membuka laporannya. Tanggalnya selalu pas. Jadi wajar kalau jawaban pertamamu adalah “di tempatku jalan”.',
+          'Kalimat itu benar, dan di situlah letak kesulitannya. Kamu dan pemilik kedai sama-sama melaporkan apa yang kalian lihat. Yang berbeda hanyalah jam ketika kalian melihatnya.') },
       { id: 'percaya', title: 'Mengapa pengujianmu terasa cukup', body:
         p('Menguji sepuluh kali terdengar jauh lebih meyakinkan daripada sekali. Itu benar kalau setiap percobaan memeriksa hal yang berbeda. Kalau semuanya dilakukan pada jam yang mirip, kamu mengulang satu percobaan yang sama sepuluh kali.',
           'Jam adalah masukan yang tidak terlihat. Kamu sadar sedang memasukkan harga dan jumlah mangkuk. Kamu tidak sadar bahwa kamu juga sedang memasukkan “Selasa pukul 10.12”, karena komputer yang mengisinya.') +
@@ -170,6 +174,7 @@ export const points: Point[] = [
           ['Senin 23.50', 'Senin', 'Masuk Senin'],
           ['Tanggal 1 pukul 05.00', 'Bulan lalu', 'Masuk bulan ini']) +
         p('Kamu tidak perlu bangun sebelum subuh untuk mencobanya. Buat fungsinya menerima waktu sebagai masukan, lalu berikan waktu yang kamu mau. Fungsi yang diam-diam mengambil jam sekarang dari komputer jauh lebih sulit diuji.',
+          'Perhatikan juga zona waktu mesin tempat pengujian berjalan. Laptopmu mungkin memakai WIB, sedangkan server sering diatur ke UTC. Kode yang mengandalkan zona waktu bawaan mesin bisa lolos di laptop dan gagal di server, padahal isinya sama persis.',
           'Indonesia juga punya tiga zona. Di Makassar tanggal UTC tertinggal sampai pukul delapan pagi, di Jayapura sampai pukul sembilan. Kalau penggunamu tersebar, tentukan dulu hari itu milik siapa: pembeli, kedai, atau kantor pusat. Itu keputusan bisnis, jadi tanyakan kepada pemiliknya.') },
       { id: 'harga', title: 'Yang dibayar kalau mitos ini dibiarkan', body:
         receipt('Struk dari “di tempatku jalan”', 'Tidak ada angka rupiah di sini. Sebagian besar biayanya berupa waktu dan kepercayaan.', 'Lebih mahal daripada lima percobaan',
@@ -177,7 +182,7 @@ export const points: Point[] = [
           ['Rekan pemeriksa', 'Menjelaskan hal yang sama dua kali'],
           ['Kamu', 'Mencari bug yang hilang setiap siang'],
           ['Laporan lama', 'Harus dihitung ulang']) +
-        p('Biaya ketiga paling menjengkelkan. Kamu membuka laporannya siang hari, mencoba lagi, dan semuanya beres. Bug yang bergantung pada jam mudah sekali dituduh sebagai kesalahan pengguna.') },
+        p('Biaya ketiga paling menjengkelkan. Kamu membuka laporannya siang hari, mencoba lagi, dan semuanya beres. Bug yang bergantung pada jam mudah sekali dituduh sebagai kesalahan pengguna. Kalau suatu laporan hanya muncul “kadang-kadang”, mintalah jam kejadiannya sebelum meminta tangkapan layar.') },
       { id: 'benar', title: 'Kapan “sudah kuuji” memang cukup', body:
         p('Untuk banyak hal, pengujian siang hari sudah memadai. Warna tombol tidak berubah pada pukul lima pagi. Waktu yang hanya ditampilkan sebagai jam dan menit di perangkat pengguna juga jarang bermasalah, selama kodenya memang memakai zona waktu perangkat itu.',
           'Jadi, kalau seseorang menulis “tanggalnya kurang tepat”, tahan kalimat “sudah kuuji”. Balas dengan satu pertanyaan: “Kejadiannya jam berapa?” Jawabannya sering kali sudah menunjuk ke barisnya.') },
@@ -203,7 +208,7 @@ export const points: Point[] = [
         p('Bagus. Semuanya sudah keluar. Pasang pengingat pukul 14.40.') },
       { id: 'jeda', title: 'Mengisi tiga puluh menit', body:
         p('Pilih pekerjaan yang butuh sedikit perhatian dan bisa selesai. Memperbaiki teks tombol, membalas email jadwal, atau mencuci gelas. Pekerjaan yang terlalu berat membuatmu tambah lelah. Pekerjaan yang terlalu ringan, seperti menggulir media sosial, memberi ruang bagi komentar tadi untuk kembali berputar.') +
-        ul('Hindari menceritakan komentarnya kepada rekan lain selama jeda. Dukungan mereka menyenangkan, dan membuat drafmu semakin sulit dipangkas.',
+        ul('Hindari menceritakan komentarnya kepada rekan lain selama jeda. Dukungan mereka menyenangkan, dan membuat drafmu semakin sulit dipangkas. Kamu akan merasa harus membela cerita yang sudah kamu sebarkan.',
           'Hindari membuka profil atau riwayat komentar penulisnya. Kamu akan menemukan bukti untuk dugaan apa pun yang sedang kamu cari.') },
       { id: 'pangkas', title: 'Memeriksa dan memangkas', body:
         p('Pukul 14.40 kamu membuka barisnya sebelum membaca drafmu. Ternyata sisa kursi dihitung di dalam komponen tampilan. Halaman lain, yaitu halaman petugas dermaga, menghitungnya lagi dengan cara sedikit berbeda. Kalau aturan kursi cadangan berubah, dua tempat harus diubah. “Aneh” sekarang punya arti yang bisa dibahas.',
@@ -213,7 +218,8 @@ export const points: Point[] = [
           ['Aku sudah tanya dari minggu lalu', 'Keluhan yang sah', 'Pindahkan ke obrolan terpisah'],
           ['Sudah kucoba di tiga HP', 'Usaha', 'Hapus'],
           ['Kasih tahu dipindah ke mana', 'Permintaan arah', 'Simpan, lunakkan']) +
-        p('Baris kedua jangan dibuang begitu saja. Pertanyaan yang tidak dijawab selama seminggu adalah masalah nyata dalam tim. Hanya saja, tempatnya di percakapan tersendiri, ketika kamu tidak sedang membalas komentar tentang kursi kapal.') },
+        p('Baris kedua jangan dibuang begitu saja. Pertanyaan yang tidak dijawab selama seminggu adalah masalah nyata dalam tim. Hanya saja, tempatnya di percakapan tersendiri, ketika kamu tidak sedang membalas komentar tentang kursi kapal.',
+          'Baris ketiga paling berat untuk dihapus karena isinya benar. Tanyakan apa gunanya bagi penerima. Ia tidak meragukan bahwa halamannya jalan. Ia bertanya mengapa hitungannya diletakkan di sana, dan tiga HP tidak menjawab pertanyaan itu.') },
       { id: 'kirim', title: 'Yang terkirim pukul 14.45', body:
         chat('Balasan sesudah jeda', 'Panjang drafnya empat kalimat. Yang terkirim dua, dan keduanya bisa dijawab.',
           { who: 'Rekan', text: 'Kenapa ini dihitung di sini? Aneh.' },
@@ -245,7 +251,8 @@ export const points: Point[] = [
           ['Kode laporan (contoh)', '09.12', '09.13', 'Berdebat sampai siang'],
           ['Iuran arisan (contoh)', '19.40', 'Besok malam', 'Dikira menolak'],
           ['...', '...', '...', '...']) +
-        p('Kolom terakhir diisi dengan apa yang benar-benar terjadi, jangan dengan apa yang kamu maksudkan. Kalau tidak yakin, baca lagi percakapannya dari atas.') },
+        p('Kolom terakhir diisi dengan apa yang benar-benar terjadi, jangan dengan apa yang kamu maksudkan. Kalau tidak yakin, baca lagi percakapannya dari atas.',
+          'Perhatikan juga jamnya sendiri. Balasan yang kamu tulis pukul sebelas malam mungkin punya nada yang tidak pernah muncul pada pukul sepuluh pagi. Lelah dan lapar ikut mengetik bersamamu.') },
       { id: 'tipe', title: 'Tiga kecepatan, tiga hal yang dilindungi', body:
         ul(b('Dalam satu menit.') + ' Kamu ingin rasa tidak enaknya segera selesai. Kelebihannya, orang tidak pernah menebak pendapatmu. Risikonya, pendapat itu sering lahir sebelum faktanya.',
           b('Sekitar setengah jam.') + ' Kamu memberi ruang untuk memeriksa. Periksa juga apakah ruang itu benar-benar dipakai untuk memeriksa, atau untuk menyusun kalimat yang lebih menusuk.',
@@ -253,7 +260,8 @@ export const points: Point[] = [
         p('Tidak ada tipe yang paling dewasa. Orang yang membalas besok pagi bisa sama terbawanya dengan orang yang membalas dalam satu menit. Yang satu meledak keluar, yang lain menutup pintu.') },
       { id: 'tanya', title: 'Pertanyaan untuk setiap baris', body:
         ol('Saat pesan itu datang, bagian tubuh mana yang bereaksi lebih dulu?', 'Sebelum membalas, apakah kamu sudah melihat hal yang ia bicarakan?', 'Kalimat mana dalam balasanmu yang ditulis untuk dirimu sendiri?', 'Kalau kamu menunggu, apa yang kamu kerjakan selama menunggu?', 'Adakah orang yang terhambat oleh lamanya kamu diam?') +
-        p('Jawab dengan kalimat, walaupun pendek. Pertanyaan kedua dan kelima biasanya paling membuka. Yang kedua menemukan balasan yang terlalu cepat, dan yang kelima menemukan yang terlalu lambat.') },
+        p('Jawab dengan kalimat, walaupun pendek. Pertanyaan kedua dan kelima biasanya paling membuka. Yang kedua menemukan balasan yang terlalu cepat, dan yang kelima menemukan yang terlalu lambat.',
+          'Untuk pertanyaan ketiga, coba garis bawahi kalimatnya langsung di percakapan. Tandanya mudah: kalau kalimat itu dihapus, penerimanya tidak kehilangan keterangan apa pun, dan hanya kamu yang merasa ada yang hilang.') },
       { id: 'dua', title: 'Dua cerita yang perlu kamu cari', body:
         p('Sekarang ingat dua kejadian yang berlawanan. Tulis masing-masing beberapa baris.') +
         story('Jeda yang menolong dan jeda yang merugikan', 'Contoh isian. Ganti dengan kejadianmu sendiri.',
@@ -268,7 +276,7 @@ export const points: Point[] = [
           ['Jeda dipakai untuk menggerutu', 'Tentukan satu hal yang harus diperiksa sebelum waktunya habis'],
           ['Menghilang sampai besok', 'Kirim “sudah kubaca, kujawab besok pagi” dalam satu jam'],
           ['Cepat di kantor, lambat di rumah', 'Pinjam cara yang berhasil dari tempat yang lebih tenang']) +
-        p('Baris terakhir sering mengejutkan. Banyak orang sabar dengan rekan kerja dan meledak di grup keluarga, atau sebaliknya. Artinya kemampuannya sudah ada. Ia hanya belum dibawa ke semua ruangan.') },
+        p('Baris terakhir sering mengejutkan. Banyak orang sabar dengan rekan kerja dan meledak di grup keluarga, atau sebaliknya. Artinya kemampuannya sudah ada. Ia hanya belum dibawa ke semua ruangan. Coba ingat apa yang membuatmu lebih tenang di sana: orangnya, tempatnya, atau aturan tidak tertulis bahwa semua orang boleh berpikir dulu.') },
       { id: 'langkah', title: 'Satu langkah', body:
         p('Pilih satu orang yang pesannya paling sering memancing reaksimu. Tentukan sekarang, selagi tenang, berapa lama kamu akan menunggu ketika pesannya datang lagi, dan apa yang akan kamu periksa selama itu. Tulis dalam satu kalimat:') +
         quote('“Kalau pesan dari [siapa] membuatku kesal, aku menunggu [berapa lama], memeriksa [apa], lalu membalas.”') +
