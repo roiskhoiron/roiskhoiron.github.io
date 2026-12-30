@@ -83,7 +83,8 @@ export const points: Point[] = [
           { at: 'Menit 4', title: 'Tulis satu baris', text: '“Yang bikin ketawa: versi terburu-buru.”', tag: 'untuk hari datar' },
           { at: 'Menit 6', title: 'Mainkan sekali lagi', text: 'Sebagai penonton.', mood: 'up' },
           { at: 'Menit 8', title: 'Tutup laptop', text: 'Layar mati, lampu mati.' }) +
-        p('Menit keempat paling berguna untuk jangka panjang. Dalam beberapa hari, rasa malam ini akan memudar menjadi “ya, waktu itu lumayan”. Satu baris yang spesifik membuatnya bisa dipanggil lagi.') },
+        p('Menit keempat paling berguna untuk jangka panjang. Dalam beberapa hari, rasa malam ini akan memudar menjadi “ya, waktu itu lumayan”. Satu baris yang spesifik membuatnya bisa dipanggil lagi.') +
+        p('Kalau masih ada ide yang berteriak minta dikerjakan, tulis juga, dalam tiga kata saja. Kamu akan tidur lebih cepat setelah ia punya tempat.') },
       { id: 'cerita', title: 'Haruskah diceritakan ke orang?', body:
         p('Boleh, asal kamu memilih orangnya. Seseorang yang akan tertawa bersamamu cocok. Seseorang yang akan bertanya “terus gunanya apa?” sebaiknya menunggu sampai kamu cukup kebal.') +
         chat('Menjawab pertanyaan yang pasti datang', 'Percakapan contoh.',
@@ -290,7 +291,8 @@ export const points: Point[] = [
         p('Kalau nasibnya di baris pertama, nikmati saja. Tidak semua ciptaan harus bertahan supaya sah pernah ada. Kue ulang tahun juga habis dalam semalam, dan tidak ada yang menyebutnya gagal.') },
       { id: 'kosong', title: 'Kalau ternyata tidak ada', body:
         p('Ada orang yang belajar kode langsung untuk bekerja dan tidak pernah sempat iseng. Itu jalan yang terhormat, dan tidak ada yang kurang darimu. Keisenganmu mungkin muncul di tempat lain: resep yang asal campur, nama wifi yang aneh, cerita sebelum tidur untuk keponakan.',
-          'Pertanyaannya tetap bisa dipakai di sana. Apa yang menyalakannya, kenapa kamu bertahan, dan kapan terakhir kali kamu melakukannya?') },
+          'Pertanyaannya tetap bisa dipakai di sana. Apa yang menyalakannya, kenapa kamu bertahan, dan kapan terakhir kali kamu melakukannya?') +
+        p('Mungkin juga jawabannya “belum pernah, tapi ingin”. Simpan keinginan itu, satu jam saja sudah cukup untuk mencobanya.') },
       { id: 'langkah', title: 'Satu langkah', body:
         p('Kirimkan ceritanya kepada satu orang. Tidak perlu menyertakan kodenya. Cukup begini:') +
         quote('“Aku baru ingat pernah bikin [ciptaan]. Gunanya nggak ada. Kamu pernah bikin yang lebih parah?”') +
