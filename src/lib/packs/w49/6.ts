@@ -99,7 +99,7 @@ export const points: Point[] = [
         p('Beri waktu. Kamu sudah memikirkan ini berpekan-pekan, sedangkan ia baru mendengarnya empat menit lalu. Tanggapan yang sebenarnya kerap datang besok pagi, dalam bentuk pertanyaan pendek di depan pintu: “Semalam bisa tidur?”',
           'Kalau tanggapannya menyakitkan dan tetap begitu setelah kamu jelaskan, kamu boleh berhenti di sana. Satu percobaan sudah memberi keterangan. Kembalilah ke orang pertama yang namanya sudah tertulis, dan ceritakan juga bagian yang ini.') },
       { id: 'sesudah', title: 'Halaman yang berubah sedikit', body:
-        p('Kembali ke teras, kamu mungkin menulis satu nama lagi di bawah yang pertama. Tiga jawaban di atasnya tidak berubah. Tehmu sudah dingin, dan entah kenapa rasanya tetap enak diminum. Kamu masih belum tahu akan bertahan sampai kapan.',
+        p('Kembali ke teras, kamu mungkin menulis satu nama lagi di bawah yang pertama. Tiga jawaban di atasnya tidak berubah. Tehmu sudah dingin, dan entah kenapa rasanya tetap enak diminum pagi itu juga. Kamu masih belum tahu akan bertahan sampai kapan.',
           'Hanya saja, Minggu malam nanti, ketika pertanyaan “sudah makan?” terdengar dari ruang depan, kamu bisa menjawab “belum”. Lalu ada seseorang yang mengambilkan piring.') },
     ],
   },

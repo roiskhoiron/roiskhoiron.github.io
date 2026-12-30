@@ -8,7 +8,7 @@ export const entries: PointEntry[] = [
   "slug": "w49-prolog-hari-hari-ingin-berhenti",
   "title": "Hari-Hari Ketika Kamu Ingin Berhenti",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Kelelahan",

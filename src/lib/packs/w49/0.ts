@@ -12,7 +12,7 @@ export const points: Point[] = [
       { id: 'pintu', title: 'Untuk siapa tulisan ini', body:
         p('Tulisan ini untuk kamu yang masih berangkat kerja, masih membalas pesan, dan diam-diam bertanya apakah kamu masih mau melakukannya. Dari luar tidak ada yang tampak rusak. Di dalam, setiap hari terasa seperti naik tangga sambil membawa galon.',
           'Tidak ada ajakan untuk bertahan di sini, dan tidak ada ajakan untuk pergi. Yang ada adalah enam gagasan yang disusun seperti perjalanan, dari malam yang berat ke pagi yang lebih bisa dipakai berpikir. Masing-masing punya artikel lanjutan.',
-          'Satu hal lebih dulu. Kalau sekarang kamu merasa tidak aman dengan dirimu sendiri, tutup halaman ini dan hubungi seseorang yang kamu percaya, layanan darurat 119, atau IGD terdekat. Bacaan ini bisa menunggu.') +
+          'Satu hal lebih dulu. Kalau sekarang kamu merasa tidak aman dengan dirimu sendiri, tutup halaman ini dan hubungi seseorang yang kamu percaya, layanan darurat 119, atau IGD terdekat. Bacaan ini bisa menunggu sampai kamu ditemani seseorang.') +
         story('Peta perjalanannya', 'Kamu boleh masuk dari titik mana saja.',
           { at: '1', title: 'Malam yang berat', text: 'Rasa yang datang berulang mulai diperhatikan.', mood: 'down' },
           { at: '2', title: 'Semua orang tampak cepat', text: 'Kamu mengejar, dan makin lelah.', mood: 'down' },
@@ -28,7 +28,7 @@ export const points: Point[] = [
       { id: 'lomba', title: 'Lalu kepala mencari pelakunya', body:
         p('Penjelasan yang paling cepat datang biasanya menunjuk ke cermin: aku kurang pintar. Rekan yang masuk belakangan sudah memimpin fitur. Kartu tugas orang lain berpindah ke kolom selesai, sedangkan milikmu menempel di tempatnya.',
           'Maka kamu mengejar. Laptop dibuka lagi sesudah makan malam, kursus ditonton dengan kecepatan ganda di bus, Sabtu dipakai membaca kode orang. Beberapa pekan kemudian kamu malah salah membaca nama variabel yang kamu tulis sendiri, dan kesalahan itu masuk ke daftar bukti.',
-          'Ada yang ganjil pada lomba ini. Pesertanya tidak pernah diberi tahu bahwa mereka sedang berlomba, dan garis akhirnya bergeser setiap kali kamu mendekat.') },
+          'Ada yang ganjil pada lomba ini. Pesertanya tidak pernah diberi tahu bahwa mereka sedang berlomba, dan garis akhirnya bergeser setiap kali kamu mendekat. Tidak heran kalau lelahnya nyata sementara kemenangannya tidak pernah datang. Sebelum menambah kecepatan, tanyakan dulu siapa yang mengajakmu berlari.') },
       { id: 'dapur', title: 'Yang terlihat hanya etalasenya', body:
         p('Suatu siang kamu kebetulan duduk di sebelah rekan yang menurutmu tidak pernah bingung. Layarnya penuh tab. Ada catatan tempel bertuliskan “KENAPA INI JALAN”. Ia menghapus fungsi yang sama tiga kali, menggerutu, pergi membuat teh. Sejam kemudian grup menerima kabar pendek dan semua orang memberi jempol.') +
         iceberg('“Sudah beres ya”', 'Kamu biasanya hanya menerima baris paling atas.', 'Tiga kata di grup kantor',
