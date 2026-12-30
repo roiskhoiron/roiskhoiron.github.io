@@ -24,6 +24,8 @@ export const points: Point[] = [
           ['Yang menolongku pekan ini orang dari bagian gudang.', 'Satu nama atau peran.'],
           ['Kamu masih ingat ini terasa berat?', 'Satu pertanyaan untuk dijawab nanti.']) +
         p('Simpan di tempat yang akan kamu temukan, misalnya kalender dengan pengingat setahun lagi. Ketika dibuka, surat itu menunjukkan jarak yang sudah kamu tempuh. Ia juga mengingatkanmu bagaimana rasanya baru, dan ingatan itu cepat sekali hilang.') },
+      { id: 'bawaan', title: 'Barang yang ternyata tidak perlu ikut', body:
+        p('Beberapa hal boleh ditinggal di tahun pertama. Rasa malu karena pernah salah menyebut istilah di rapat, misalnya. Orang lain sudah lupa sejak sore itu. Tinggalkan juga daftar teknologi yang belum sempat kamu pelajari, sebab tahun depan daftarnya toh berganti.') },
       { id: 'pilih', title: 'Yang boleh kamu lewati', body:
         p('Sebuah surat ditulis tanpa tahu siapa yang membacanya, jadi sebagian isinya mungkin meleset. Ambil yang cocok.') +
         table(['Kalau kamu …', 'Maka …'],
@@ -82,6 +84,10 @@ export const points: Point[] = [
       { id: 'tolak', title: 'Kalau ia menjawab “aman, kok”', body:
         p('Terima saja. Mungkin ia memang baik-baik saja, mungkin belum siap. Memaksa orang mengaku bingung hanya menambah satu hal yang harus ia sembunyikan. Tinggalkan pintu terbuka: “Oke. Kalau nanti butuh daftar istilahnya, ada di aku.”',
           'Lalu lakukan sesuatu yang menolong tanpa menunjuk siapa pun. Pada rapat berikutnya, tanyakan singkatan itu dengan suaramu sendiri: “UAT kali ini siapa yang ikut?” Atau sebut kepanjangannya ketika memakainya. Semua orang mendapat penjelasan, termasuk mereka yang sudah lima tahun di sana dan diam-diam lupa.') },
+      { id: 'ingat', title: 'Kenapa kamu orang yang tepat', body:
+        p('Mungkin terlintas, “Biar senior saja yang menjelaskan, aku sendiri masih sering bingung.” Justru di situ kelebihanmu. Orang yang sudah sepuluh tahun memakai kata UAT tidak lagi mendengarnya sebagai singkatan. Ia akan kesulitan menebak kata mana yang gelap bagi orang baru.',
+          'Kamu masih punya peta kebingungan yang segar. Kamu tahu bahwa yang membuat pusing sering kali lima istilah yang datang berurutan, dan bahwa satu contoh dari pekerjaan nyata lebih melekat daripada kepanjangan hurufnya.',
+          'Ada untungnya juga bagimu. Ketika menjelaskan sesuatu dengan bahasa biasa, kamu segera menemukan bagian yang selama ini hanya kamu hafal. Kalau penjelasanmu tersendat di tengah, tertawakan berdua, lalu cari jawabannya. Orang baru itu pulang membawa satu istilah, dan kamu pulang dengan pengertian yang lebih rapi.') },
       { id: 'batas', title: 'Kamu tidak harus menjadi pembimbingnya', body:
         p('Menghampiri sekali tidak berarti menandatangani kontrak. Pekerjaanmu tetap ada. Kalau ia butuh pendampingan rutin, sampaikan kepada atasan supaya waktunya disediakan dengan resmi, dan supaya beban itu tidak jatuh hanya pada orang yang paling peka.',
           'Hati-hati pula dengan godaan menjadi satu-satunya tempat bertanya. Rasanya menyenangkan, lalu kalian berdua terjebak. Kenalkan ia kepada satu orang lain sebelum pekan berakhir.',
@@ -117,6 +123,10 @@ export const points: Point[] = [
       { id: 'masak', title: 'Juru masak dan soal garam', body:
         p('Orang yang baru belajar memasak bertanya seberapa banyak garamnya. Setelah beberapa bulan, ia bertanya kapan garam dimasukkan. Bertahun-tahun kemudian ia berdiri di depan panci dan bertanya apakah masakan ini perlu garam sama sekali, atau cukup asam.',
           'Kalau kamu menilainya dari jumlah pertanyaan, ia tampak tidak pernah pandai. Kalau kamu mendengarkan isinya, jaraknya jelas.') },
+      { id: 'teman', title: 'Dua orang, satu perubahan kode', body:
+        p('Bayangkan kamu dan orang baru membuka perubahan yang sama: jam kirim pengingat digeser dari pukul tujuh malam ke pukul sembilan pagi. Ia bertanya, “Angkanya diatur di mana?” Kamu bertanya, “Kalau pagi, apakah kadernya sudah selesai mengisi data kemarin?”',
+          'Kalian sama-sama bertanya, dan dari luar mungkin tampak sama bingungnya. Namun pertanyaanmu hanya bisa muncul karena kamu pernah melihat kader mengisi data menjelang malam. Pengalaman sering menyamar sebagai kegelisahan yang lebih spesifik.',
+          'Karena itu, menghitung berapa kali kamu bertanya dalam sepekan tidak memberi tahu banyak hal. Isi pertanyaannya yang bercerita.') },
       { id: 'pakai', title: 'Membaca kemajuanmu dari pertanyaan', body:
         p('Cara memeriksanya sederhana. Cari lima pertanyaan yang kamu ajukan pada bulan-bulan awal, di riwayat obrolan atau catatan. Lalu kumpulkan lima yang terbaru.') +
         ul('Beri masing-masing label: di mana, bagaimana, kenapa, atau haruskah.',
@@ -163,6 +173,13 @@ export const points: Point[] = [
           b('Coba satu permintaan yang jelas.') + ' “Bisa kita bahas kesalahan berdua dulu sebelum di rapat?” Tanggapannya memberi tahu banyak hal.',
           b('Ceritakan kepada orang di luar.') + ' Teman seprofesi, kakak kelas, keluarga yang kamu percaya.') +
         p('Kalau kamu menghadapi pelecehan, ancaman, atau diminta melakukan sesuatu yang melanggar hukum, langkah-langkah itu tidak perlu ditunggu. Cari bantuan segera, dari bagian yang berwenang di kantor, orang yang kamu percaya, atau lembaga pendamping di luar.') },
+      { id: 'pembanding', title: 'Pertanyaan yang bisa kamu bawa ke teman', body:
+        p('Teman di tempat lain tidak bisa menilai kantormu dari jauh, dan kamu pun sebaiknya tidak membocorkan rahasia pekerjaan. Yang bisa dibandingkan adalah kebiasaannya:') +
+        ul('“Kalau orang baru di tempatmu salah merilis, apa yang terjadi sesudahnya?”',
+          '“Berapa lama kamu diberi waktu sebelum diharapkan mandiri?”',
+          '“Kapan terakhir kali atasanmu bilang ‘aku juga tidak tahu’?”',
+          '“Kalau kamu bertanya hal yang sama dua kali, bagaimana tanggapannya?”') +
+        p('Tanyakan kepada dua atau tiga orang, sebab satu tempat yang sangat baik juga bisa memberi ukuran yang miring. Kalau jawaban mereka mirip dan keadaanmu jauh berbeda, kamu sudah mendapat keterangan yang tidak bisa diperoleh dari merenung sendirian di perjalanan pulang.') },
       { id: 'benar', title: 'Ketika sebagian memang dari diri sendiri', body:
         p('Mitos yang sebaliknya sama tidak membantunya: semua hal yang tidak enak adalah kesalahan kantor. Umpan balik yang jujur terasa perih di tempat paling sehat sekalipun. Bulan-bulan awal di tempat yang baik pun melelahkan, karena semuanya baru.',
           'Bisa juga keduanya benar sekaligus. Kamu masih perlu belajar menaksir waktu, dan atasanmu tetap tidak pantas membentak ketika taksiranmu meleset. Mengakui yang pertama tidak membuat yang kedua menjadi wajar.') },
@@ -201,6 +218,10 @@ export const points: Point[] = [
           ['Kalimat 2', 'Kamu belum mencoba apa pun', 'Coba satu hal selama lima belas menit, atau akui belum tahu mulai dari mana.'],
           ['Kalimat 3', 'Titik macetnya lebih dari satu', 'Pilih yang paling awal. Yang lain sering ikut hilang.']) +
         p('“Aku belum tahu harus mulai dari mana” juga pertanyaan yang sah, terutama pada pekan-pekan pertama. Lebih baik ia diucapkan pagi ini daripada menyamar menjadi kesibukan selama tiga hari.') },
+      { id: 'lisan', title: 'Versi lisan, untuk orang di sebelahmu', body:
+        p('Cetakan yang sama berlaku ketika kamu menghampiri meja seseorang. Ucapkan ketiganya sebelum menunjukkan layar: “Aku lagi bikin cetak ulang. Sudah kupanggil fungsi yang sama, kertasnya keluar kosong. Aku mentok di apa yang disiapkan halaman kasir. Sempat lima menit?”',
+          'Kalau langsung menyodorkan layar, orang akan membaca kode dari baris pertama yang terlihat dan mulai mengomentari hal lain, misalnya penamaan. Tujuan di awal menjaga percakapan tetap pada masalahmu.',
+          'Ada bonus kecil. Banyak pertanyaan terjawab saat diucapkan keras-keras, sebelum orang di depanmu sempat menarik napas. Kalau itu terjadi, katakan saja, “Eh, ketemu. Makasih sudah didengarkan.” Tidak ada waktu yang terbuang.') },
       { id: 'kirim', title: 'Kirim, lalu tutup lingkarannya', body:
         p('Targetnya sebelum makan siang. Alasannya praktis: orang masih punya sisa hari untuk menjawab, dan kamu tidak membawa masalah itu ke meja makan. Pilih saluran tim kalau isinya tidak rahasia, supaya siapa pun yang tahu bisa membantu.') +
         checks('Sebelum menekan kirim',
@@ -247,6 +268,10 @@ export const points: Point[] = [
           '“Apa yang sekarang kukejar dan ternyata tidak perlu?”',
           '“Siapa yang seharusnya kuajak bicara lebih cepat?”') +
         p('Pertanyaan yang kamu pilih menunjukkan apa yang paling menekan saat ini. Kalau isinya “apakah aku akan dianggap mampu?”, cobalah menanyakannya lebih dekat: kepada atasanmu, pekan ini, dengan kalimat “menurutmu apa yang sudah baik dan apa yang perlu kulatih?”. Tidak perlu menunggu setahun untuk sebagian jawabannya.') },
+      { id: 'dua', title: 'Tulis satu lagi dari sudut yang lain', body:
+        p('Sekarang bayangkan kertas itu ditulis oleh orang yang menemanimu waktu itu: rekan semeja, penguji, atau kakak yang mendengarkan keluhanmu di telepon. Apa yang akan ia tulis untukmu?',
+          'Kalimat mereka biasanya lebih ramah. Kamu menulis “jangan terlalu lambat”, sedangkan mereka mungkin menulis “kamu teliti, itu kenapa lama”. Dari dalam, yang terlihat hanya kekurangannya. Dari kursi sebelah, usahanya juga kelihatan.',
+          'Kalau orangnya masih bisa dihubungi, tanyakan sungguhan. “Waktu aku baru masuk, menurutmu aku seperti apa?” Pertanyaan ini agak canggung selama sepuluh detik, lalu sering berubah menjadi obrolan paling hangat pekan itu. Bandingkan jawabannya dengan kalimatmu, dan perhatikan bagian yang tidak pernah kamu sebutkan.') },
       { id: 'kini', title: 'Siapa yang butuh kertas itu hari ini?', body:
         p('Dirimu yang dulu tidak akan pernah menerima kertas itu. Ada dua orang yang bisa.') +
         fig('Dua alamat yang masih bisa dituju', 'Pilih satu untuk hari ini.',

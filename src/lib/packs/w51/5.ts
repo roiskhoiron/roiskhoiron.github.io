@@ -207,7 +207,7 @@ export const points: Point[] = [
       { id: 'jumat', title: 'Langkah 4: baca dari atas pada hari kelima', body:
         p('Sediakan lima menit. Sambil membaca, tandai tiga macam hal.') +
         table(['Yang kamu temukan', 'Yang dilakukan'],
-          ['Hal yang ternyata sudah kamu anggap biasa', 'Biarkan. Itu bukti kamu bergerak.'],
+          ['Hal yang ternyata sudah kamu anggap biasa', 'Biarkan saja. Itu bukti kecil bahwa kamu bergerak.'],
           ['Hal yang masih separuh jelas', 'Jadikan satu pertanyaan untuk Senin'],
           ['Hal yang juga dibutuhkan orang lain', 'Pindahkan ke panduan tim dengan bahasa yang rapi']) +
         p('Pada contoh tadi, baris hari Kamis cocok untuk panduan tim. Sementara itu, catatan Selasa memunculkan pertanyaan bagus: berapa lama paling lama sebuah pembayaran boleh berstatus tertunda?') },
