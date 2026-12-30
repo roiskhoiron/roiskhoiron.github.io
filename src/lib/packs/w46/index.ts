@@ -8,7 +8,7 @@ export const entries: PointEntry[] = [
   "slug": "w46-prolog-museum-di-atas-pantai",
   "title": "Museum 12 Km di Atas Pantai 3 Km",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Code review",

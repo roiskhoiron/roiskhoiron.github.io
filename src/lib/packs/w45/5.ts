@@ -135,7 +135,7 @@ export const points: Point[] = [
         ul(b('Percakapan langsung.') + ' Dalam rapat kamu tidak bisa menghilang setengah jam. Gantinya kalimat penahan: “Aku cek dulu, sore ini kukabari.”',
           b('Keadaan darurat.') + ' Saat layanan mati, pesan yang cepat dan belum rapi lebih berguna daripada pesan yang indah dan terlambat.',
           b('Draf yang tidak pernah terkirim.') + ' Kalau catatanmu penuh balasan yang tidak pernah sampai, jedanya sudah berubah menjadi penghindaran. Rekanmu tetap tidak tahu apa pendapatmu.') +
-        p('Batas ketiga paling sulit terlihat karena rasanya seperti kedewasaan. Pasang waktu. Setelah pengingat berbunyi, harus ada sesuatu yang terkirim, walaupun hanya satu pertanyaan. Kalimat pendek yang datang hari ini hampir selalu lebih menolong daripada jawaban sempurna minggu depan.') },
+        p('Batas ketiga paling sulit terlihat karena rasanya seperti kedewasaan. Pasang waktu. Setelah pengingat berbunyi, harus ada sesuatu yang terkirim, walaupun hanya satu pertanyaan. Kalimat pendek yang datang hari ini hampir selalu lebih menolong daripada jawaban sempurna beberapa hari kemudian.') },
       { id: 'coba', title: 'Mencobanya hari ini', body:
         p('Buat satu catatan khusus berjudul “Belum dikirim”. Taruh di tempat yang mudah dibuka dari ponsel. Setiap kali ada pesan yang membuatmu ingin segera menjawab, tulis di sana dulu, tanpa disensor.',
           'Setelah seminggu, baca isinya dari atas. Hitung berapa yang akhirnya kamu kirim persis seperti draf pertamanya. Kalau hampir semua berubah, kamu punya bukti sendiri tentang gunanya jeda. Kalau hampir semua sama, mungkin kamu memang sudah pandai membalas, dan jedanya boleh kamu pendekkan.') },

@@ -36,6 +36,12 @@ export const points: Point[] = [
         receipt('Harga menurunkan beban', 'Contoh. Milikmu bisa lebih murah, bisa juga lebih mahal.', 'Terasa, dan bisa dibayar',
           ['Fitur yang dilepas', 'Nama orang lain di catatan rilis'], ['Bicara dengan atasan', 'Satu pertanyaan yang tidak enak'], ['Kursus yang dibatalkan', 'Uangnya hangus'], ['Malam tanpa laptop', 'Cemas di beberapa hari pertama']) +
         p('“Kamu masih sanggup?” mungkin akan ditanyakan. Jawab dengan rencana: “Sanggup untuk dua tiket ini sampai akhir bulan. Yang ketiga akan membuat semuanya terlambat.”') },
+      { id: 'isi', title: 'Supaya catatannya jujur', body:
+        p('Kolom yang diisi asal-asalan akan memberi jawaban asal-asalan juga. Tiga hal kecil menjaganya tetap berguna.',
+          b('Tulis kejadian, baru perasaan.') + ' “Kesal” tidak memberi tahu apa-apa tiga pekan kemudian. “Kesal karena tugasku diubah tanpa kabar” menunjuk ke sesuatu.',
+          b('Jangan menyensor kolom kanan.') + ' Orang yang sedang ingin pergi kadang malu mengakui bahwa hari itu ia sempat menikmati pekerjaannya, seolah pengakuan itu melemahkan alasannya. Tulis saja. Kamu tidak sedang menyusun pembelaan di depan hakim.',
+          b('Jangan memaksakan kolom kanan.') + ' Arah sebaliknya sama kelirunya. Kalau hari itu memang tidak ada yang menyenangkan, garis kosong lebih jujur daripada “alhamdulillah masih bisa bekerja” yang ditulis sambil menahan napas.') +
+        p('Catatan ini hanya untukmu. Tidak ada orang yang perlu diyakinkan olehnya, jadi ia boleh berisi hal yang saling bertentangan dalam satu hari yang sama.') },
       { id: 'hasil', title: 'Hasilnya jarang berupa jawaban bulat', body:
         p('Sebulan kemudian, Minggu malam mungkin masih agak berat. Tetapi kolom pencarianmu dipakai untuk mencari resep. Itu kabar yang layak dicatat, meski belum menentukan apakah kamu akan bertahan setahun lagi.',
           'Kamu boleh berada di tengah tanpa keputusan untuk sementara. Bedanya dengan sebelumnya, sekarang kamu tahu apa yang sedang kamu amati.') },
@@ -75,6 +81,13 @@ export const points: Point[] = [
         fig('Satu kalimat berat, diurai', 'Hasil akhirnya sebuah permintaan yang bisa diucapkan.',
           row(node('Sebelum', '“Aku nggak cocok kerja di sini”'), arr('dibaca ulang'), node('Sesudah', '“Aku tidak pernah selesai bekerja”', true), arr(), node('Permintaan', '“Boleh pesan malam dijawab besok pagi?”'))) +
         p('Hasilnya bisa saja berlawanan. Mungkin kebanyakan bertanda P: menulis kode terasa hambar, memeriksanya hambar, merilisnya pun hambar, padahal jam kerjamu wajar. Itu keterangan yang sama berharganya, dan mengarah ke percakapan yang berbeda.') },
+      { id: 'ulang', title: 'Kalimat ringkas yang masih bisa dipertajam', body:
+        p('Kalimat pada menit kesembilan sering keluar terlalu besar. “Semuanya kacau” atau “kantornya memang begitu” terasa benar, tetapi tidak bisa diapa-apakan. Coba tanyakan sekali lagi: kacau di bagian mana, pada jam berapa, melibatkan siapa?') +
+        vs('Mengecilkan sampai bisa dipegang', 'Terlalu besar', 'Bisa ditindaklanjuti',
+          ['“Semuanya kacau”', '“Prioritas berubah setelah aku mulai mengerjakan”'],
+          ['“Aku memang lemah”', '“Tiga malam ini aku tidur kurang dari lima jam”'],
+          ['“Kantornya begitu”', '“Tidak ada yang menggantikan saat aku libur”']) +
+        p('Sisi kanan tidak membuat masalahnya lebih ringan. Ia membuat masalahnya punya pegangan. Kalau setelah dipertajam ternyata pegangannya ada di tangan orang lain, kamu tahu siapa yang perlu diajak bicara. Kalau tidak seorang pun mau memegangnya selama berbulan-bulan, itu pun jawaban, dan kamu mendapatkannya dari pembacaan yang tenang.') },
       { id: 'bawa', title: 'Jangan tafsirkan sendirian', body:
         p('Catatan pribadi punya satu kelemahan: penulis dan pembacanya orang yang sama. Tunjukkan ringkasannya kepada satu orang yang kamu percaya. Tidak perlu seluruh bukunya, cukup kalimat dari menit kesembilan dan tanda terbanyak. Tanyakan, “Menurutmu ini masuk akal?”',
           'Kalau ketika membaca ulang kamu menemukan banyak baris O tentang orang yang sama, atau baris yang membuat dadamu sesak, jangan paksakan sampai menit kesepuluh. Bawa bagian itu ke orang tepercaya atau ke tenaga profesional.',
@@ -107,6 +120,12 @@ export const points: Point[] = [
       { id: 'dapur', title: 'Contoh di dapur katering', body:
         p('Seorang juru masak katering merasa ingin berhenti memasak. Setelah musim pernikahan lewat dan pesanan kembali normal, ia mendapati dirinya mencoba bumbu baru pada hari libur. Ia mencintai dapurnya. Yang nyaris menghabisinya adalah empat acara dalam satu akhir pekan.',
           'Rekannya melewati musim yang sama dan juga beristirahat. Pada bulan yang sepi ia tetap menghindari kompor, dan yang membuatnya berbinar justru menyusun jadwal kiriman. Ia lalu pindah mengurus logistik di perusahaan yang sama. Keduanya memulai dari kalimat “aku capek masak”, dan keduanya tidak gagal.') },
+      { id: 'uji', title: 'Percobaan kecil yang memberi petunjuk', body:
+        p('Daripada menebak dari kursi, ubah satu hal dan perhatikan tanggapan tubuhmu. Pilih yang paling mudah dibatalkan.') +
+        ol(b('Kurangi beban, isi tetap.') + ' Selama dua pekan, minta satu tugas dipindahkan. Kalau rasa ingin tahumu muncul kembali, lelah adalah dugaan yang kuat.',
+          b('Ganti isi, beban tetap.') + ' Tukar satu tugas dengan jenis lain: menguji, menulis panduan, menemani pengguna. Kalau tiba-tiba waktu terasa cepat, mungkin yang kurang pas adalah peranmu, sedangkan bidangnya masih cocok.',
+          b('Ganti suasana.') + ' Kerjakan hal yang sama bersama rekan lain. Kalau bedanya besar, barangkali yang memberatkan adalah kesepian atau hubungan dengan seseorang.') +
+        p('Lakukan satu per satu. Kalau ketiganya diubah bersamaan, kamu mungkin merasa lebih baik tanpa tahu karena apa, dan pengetahuan itulah yang nanti kamu perlukan ketika beratnya datang lagi.') },
       { id: 'batas', title: 'Di mana pembedaan ini kurang membantu', body:
         ul(b('Tidak semua orang bisa istirahat dulu.') + ' Cuti yang habis, tanggungan, atau kontrak bisa membuat pengujian “setelah cukup istirahat” sulit dilakukan. Pakai jeda sekecil apa pun yang ada, seperti satu hari Minggu tanpa layar.',
           b('Ada sebab ketiga.') + ' Diperlakukan buruk, dilecehkan, atau dibayar tidak semestinya bukan soal lelah atau cocok. Itu masalah yang perlu dibantu pihak lain.',
@@ -148,6 +167,10 @@ export const points: Point[] = [
       { id: 'kalimat', title: 'Cara mengatakannya', body:
         quote('“Cutinya menolong, terima kasih. Supaya bulan depan tidak kembali ke titik yang sama, aku perlu satu hal berubah: laporan harian dipindah atau dijadikan mingguan. Mana yang lebih mungkin?”') +
         p('Kalimat ini mengakui bahwa istirahatnya bermanfaat, menyebut satu perubahan, dan memberi dua pilihan. Orang lebih mudah menyetujui pilihan daripada keluhan. Kalau jawabannya “nanti kita lihat”, tanyakan kapan, lalu tulis tanggalnya di depan kalian berdua.') },
+      { id: 'contoh', title: 'Dua orang, dua hari yang sama', body:
+        p('Bayangkan dua programmer di aplikasi reservasi vila. Keduanya mengambil cuti Kamis dan Jumat. Yang pertama menyelesaikan semuanya sampai Rabu tengah malam, membalas pesan dari kolam renang, lalu pulang ke tumpukan yang utuh. Pada Selasa berikutnya ia sudah kembali mencari contoh surat pengunduran diri.',
+          'Yang kedua berbicara dengan atasannya pada hari Senin. Satu tiket dipindahkan ke rekan, satu lagi diundur sepekan dengan sepengetahuan bagian layanan. Ada catatan satu halaman tentang apa yang harus dilakukan kalau pemesanan gagal. Rekannya sempat mengeluh, dan ia berjanji menggantikan bulan depan.',
+          'Cutinya sama panjang. Orang kedua membayar di muka dengan satu percakapan yang agak canggung. Setelah pulang, tumpukannya memang lebih pendek, dan ada seorang rekan yang kini juga paham bagian pemesanan. Manfaat terakhir itu tetap ada lama sesudah warna kulitnya kembali seperti semula.') },
       { id: 'benar', title: 'Kapan dua hari memang cukup', body:
         p('Mitos ini benar untuk lelah yang punya ujung. Setelah rilis besar yang sudah lewat, sesudah pindah rumah, atau selepas sakit ringan, dua hari bisa mengembalikan banyak hal, karena sebabnya sudah berhenti.',
           'Cuti juga berharga meskipun tidak menyelesaikan semuanya. Jangan menunda istirahat hanya karena beban kerjanya belum bisa diubah. Tubuh yang tidur cukup lebih sanggup membicarakan perubahan itu.',
@@ -173,6 +196,15 @@ export const points: Point[] = [
         p('Tulis kejadian, lalu perasaannya kalau perlu. “Capek” belum banyak menolong. “Rapat ketiga hari ini, tidak ada yang mencatat hasilnya” jauh lebih berguna.') +
         pre('SENIN\n- rapat 3x, kerja baru mulai jam 4\n+ (kosong)\n\nSELASA\n- janji selesai besok, padahal ragu\n+ ketemu sebab nilai rapor dobel\n\nRABU\n- grup bunyi jam 22.10\n+ guru SD telepon, bilang "sudah enak"\n\nKAMIS\n- (lupa nyatat)\n\nJUMAT\n- laporan harian, lagi\n+ ngopi sama penguji') +
         p('Contoh itu milik seseorang yang mengerjakan aplikasi rapor. Kosong boleh, lupa boleh. Jangan mengisi yang terlewat dengan menebak.') },
+      { id: 'contohbaik', title: 'Kalau bingung mau menulis apa', body:
+        p('Pada hari yang datar, kedua kolom terasa sama-sama tidak punya bahan. Pertanyaan pendek ini bisa memancingnya.') +
+        table(['Kolom', 'Pancingan'],
+          ['Berat', 'Kapan bahuku mengeras hari ini? Apa yang kutunda sampai tiga kali?'],
+          ['Berat', 'Kalimat siapa yang masih terngiang di jalan pulang?'],
+          ['Menyenangkan', 'Kapan aku lupa melihat jam?'],
+          ['Menyenangkan', 'Apa yang ingin kuceritakan kepada orang rumah?']) +
+        p('Batasi dirimu satu baris untuk tiap sisi. Batas ini melindungi dua hal: kebiasaannya tetap ringan, dan malammu tidak berubah menjadi sidang. Kalau ada lima hal berat hari itu, pilih yang paling lama tinggal di kepala. Empat lainnya akan muncul lagi besok kalau memang penting.',
+          'Untuk hari yang terasa biasa saja, tulis “biasa”. Kumpulan hari biasa di antara hari berat juga memberi tahu sesuatu, misalnya bahwa hari Selasa dan Kamis selalu lebih tenang karena tidak ada rapat pagi.') },
       { id: 'tandai', title: 'Langkah 3: setelah tiga pekan, beri tanda', body:
         p('Pilih pagi yang longgar. Gabungkan baris yang menceritakan hal sama, lalu beri satu huruf di setiap baris.') +
         table(['Tanda', 'Artinya', 'Contoh dari catatan tadi'],
@@ -233,6 +265,10 @@ export const points: Point[] = [
         p('Tulis “kosong” beserta tanggalnya. Mengakuinya sudah berarti, terutama kalau selama ini kamu mengisinya dengan hal yang seharusnya kamu sukai.',
           'Lalu cari tahu seberapa luas kosongnya. Kalau pekerjaan terasa hambar, sementara memancing dan bermain dengan keponakan masih menyenangkan, petunjuknya mengarah ke pekerjaan. Kalau memancing pun terasa datar, dan ini sudah berlangsung cukup lama, jangan menyimpulkan soal karier dulu. Ceritakan kepada orang terdekat dan temui psikolog atau dokter. Itu keadaan yang bisa dibantu.',
           'Satu pekan kosong setelah masa yang berat belum tentu berarti banyak. Beri waktu untuk pulih, lalu lihat lagi.') },
+      { id: 'dulu', title: 'Bandingkan dengan kolom kanan yang lama', body:
+        p('Kalau kamu sudah beberapa tahun bekerja, coba bayangkan kolom kanan dari tahun pertamamu. Mungkin isinya “akhirnya jalan!” atau “dipuji di rapat”. Lalu lihat yang sekarang.',
+          'Bisa jadi isinya bergeser dan kamu belum menyadarinya. Dulu kamu senang menulis kode sendirian sampai malam. Kini yang membuatmu pulang dengan ringan adalah melihat rekan muda berhasil tanpa bantuanmu. Pergeseran seperti ini sering disangka kehilangan minat, padahal minatnya pindah alamat. Kamu mungkin perlu peran yang sedikit berbeda di tempat yang sama.',
+          'Bisa pula isinya masih sama, hanya makin jarang. Orang yang dulu asyik mencari sebab bug kini mengisi harinya dengan persetujuan dan laporan. Yang berubah adalah pekerjaannya, dan itu bisa dibicarakan: bagian mana dari peran lama yang boleh kamu ambil kembali, meski hanya setengah hari dalam sepekan?') },
       { id: 'jebak', title: 'Dua cara keliru memakai kolom kanan', body:
         vs('Hati-hati dengan suara ini', 'Dipakai untuk menekan', 'Dipakai untuk mendengar',
           ['“Tuh, masih ada yang enak. Jangan mengeluh.”', '“Ada yang enak dan ada yang berat. Dua-duanya kucatat.”'],

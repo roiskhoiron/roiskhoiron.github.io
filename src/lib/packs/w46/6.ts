@@ -47,7 +47,9 @@ export const points: Point[] = [
       { id: 'coba', title: 'Pada review berikutnya', body:
         p('Pilih satu komentar saja, yang paling penting. Tulis seperti biasa dulu. Lalu tanyakan tiga hal: sudah kusebut apa yang terlihat? sudah kusebut kapan? sudah kuberi arah? Tambahkan yang belum ada.',
           'Kemudian perhatikan balasannya. Kalau yang datang adalah perbaikan, atau bantahan yang jelas, rumusnya bekerja. Kalau yang datang masih “maksudnya gimana?”, kamu tahu bagian mana yang perlu ditambah lain kali.',
-          'Jangan khawatir kalau tulisanmu terasa kaku pada awalnya. Setelah beberapa kali, ketiga bagian itu akan muncul dengan urutan yang berbeda-beda, dan bunyinya kembali seperti suaramu sendiri.') },
+          'Jangan khawatir kalau tulisanmu terasa kaku pada awalnya. Setelah beberapa kali, ketiga bagian itu akan muncul dengan urutan yang berbeda-beda, dan bunyinya kembali seperti suaramu sendiri.',
+          'Yang tersisa hanyalah kebiasaan memeriksa apakah ketiganya sudah ikut terkirim.',
+          'Itu cukup untuk dibawa.') },
     ],
   },
   {
@@ -94,7 +96,8 @@ export const points: Point[] = [
       { id: 'sesudah', title: 'Sesudah kodenya digabungkan', body:
         p('Sebelum pulang, sampaikan satu hal langsung kepadanya, di luar kolom review: “Pertanyaanmu tadi menyelamatkan orang yang sedang di gunung.” Jangan dibesar-besarkan. Cukup jika memang benar.',
           'Lalu minta ia memeriksa kodemu lagi minggu berikutnya. Undangan kedua mengatakan lebih banyak daripada pujian, sebab orang hanya mengundang kembali tamu yang kedatangannya ada gunanya.',
-          'Suatu hari ia akan memeriksa kode orang yang lebih baru lagi. Kalimat pertamanya mungkin meniru yang ia tulis untukmu hari ini.') },
+          'Suatu hari ia akan memeriksa kode orang yang lebih baru lagi. Kalimat pertamanya mungkin meniru yang ia tulis untukmu hari ini.',
+          'Rantai itu sudah berjalan.') },
     ],
   },
   {
@@ -187,7 +190,8 @@ export const points: Point[] = [
           'Dan jangan bersembunyi di balik kata mendidik kalau sebenarnya kamu sendiri belum tahu jawabannya. “Aku belum tahu sebabnya, tapi lambatnya terasa mulai 30 siswa” jauh lebih mendidik. Ia belajar bahwa orang yang lebih lama bekerja pun menyelidiki.') },
       { id: 'benar', title: 'Kapan menyuapi memang terjadi', body:
         p('Mitos ini menunjuk bahaya yang nyata di ujung yang lain. Kalau kamu selalu menempelkan kode jadi yang tinggal disalin, atau mengambil alih cabangnya dan membereskannya sendiri, ia bisa menyelesaikan sepuluh tiket tanpa mengerti satu pun. Beberapa alat review bahkan punya tombol untuk menerima usulan kode sekali klik. Tombol itu cocok untuk salah ketik.',
-          'Cara memeriksanya mudah. Pada masalah serupa berikutnya, apakah ia mengenalinya sebelum kamu? Kalau ya, bantuanmu pas. Kalau ia menunggu kodenya lagi, mundurlah selangkah: sebutkan kejadian dan waktunya, lalu tanyakan apa usulnya.') },
+          'Cara memeriksanya mudah. Pada masalah serupa berikutnya, apakah ia mengenalinya sebelum kamu? Kalau ya, bantuanmu pas. Kalau ia menunggu kodenya lagi, mundurlah selangkah: sebutkan kejadian dan waktunya, lalu tanyakan apa usulnya.',
+          'Jeda sebelum ia menjawab mungkin terasa lama, dan kali ini jedanya memang dipakai untuk berpikir.') },
     ],
   },
   {
@@ -275,14 +279,16 @@ export const points: Point[] = [
           ['Menghapus semuanya', 'Itu selera, dan sekarang kamu berani mengakuinya.']) +
         p('Lingkari baris yang paling menggambarkan selisihmu. Satu perubahan biasanya menonjol. Baris itulah kebiasaan yang paling pantas dilatih, sebab kemungkinan besar ia muncul juga di komentar lain.',
           'Kalau yang kamu buang hanya satu kata, jangan anggap remeh. Kadang jarak antara komentar yang diingat dengan rasa kesal dan yang diingat dengan terima kasih memang selebar itu.',
-          'Kalau versi barunya jauh lebih panjang, periksa sebaliknya. Apakah tambahannya keterangan, atau permintaan maaf yang bertele-tele? Penerima membutuhkan yang pertama.') },
+          'Kalau versi barunya jauh lebih panjang, periksa sebaliknya. Apakah tambahannya keterangan, atau permintaan maaf yang bertele-tele? Penerima membutuhkan yang pertama.',
+          'Sisanya boleh kamu pangkas.') },
       { id: 'tanya', title: 'Empat pertanyaan lanjutan', body:
         ol('Apa yang sebenarnya kamu inginkan dari komentar lama itu? Perbaikan, atau pengakuan bahwa kamu melihat kesalahannya?',
           'Apa yang akhirnya dilakukan penerimanya? Sesuai harapanmu?',
           'Kalau komentar itu ditujukan kepadamu, bagian mana yang akan kamu ingat sampai malam?',
           'Apa yang mencegahmu menulis versi barunya sejak awal?') +
         p('Pertanyaan keempat biasanya dijawab dengan “tidak sempat”. Periksa lagi. Ukur berapa lama kamu menulis versi baru tadi. Kalau ternyata hanya dua menit, mungkin yang kurang waktu itu adalah kebiasaan berhenti sebelum mengirim. Kalau ternyata lima belas menit, karena harus menjalankan aplikasinya dulu, berarti dulu kamu berkomentar sebelum memeriksa.',
-          'Kedua jawaban itu tidak perlu membuatmu malu. Keduanya menunjukkan tempat yang berbeda untuk diperbaiki: yang satu di ujung, tepat sebelum tombol Kirim, dan yang lain di awal, sebelum kalimat pertama.') },
+          'Kedua jawaban itu tidak perlu membuatmu malu. Keduanya menunjukkan tempat yang berbeda untuk diperbaiki: yang satu di ujung, tepat sebelum tombol Kirim, dan yang lain di awal, sebelum kalimat pertama.',
+          'Pilih satu dulu.') },
       { id: 'pinjam', title: 'Meminjam kalimat yang bagus', body:
         p('Sekarang cari satu komentar lama yang masih kamu sukai. Hampir semua orang punya. Letakkan di samping yang tadi. Biasanya keduanya ditulis pada hari yang berbeda, dengan tenaga yang berbeda, oleh orang yang sama. Jadi kamu sudah bisa. Yang belum hanyalah melakukannya pada hari yang sibuk.',
           'Lakukan juga dengan rekan yang kamu percaya. Tukarkan satu komentar yang ingin ditulis ulang, tanpa menyebut penerimanya, dan perbaiki milik satu sama lain.') +

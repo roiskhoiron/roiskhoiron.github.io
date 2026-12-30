@@ -20,9 +20,9 @@ export const points: Point[] = [
           { at: '1. Pagi', title: 'Komentar yang pendek', text: 'Enam hari kerja dibalas tiga kata.', mood: 'down' },
           { at: '2. Di bus', title: 'Kalimat yang tumbuh', text: 'Yang terdengar makin jauh dari yang tertulis.', mood: 'down' },
           { at: '3. Siang', title: 'Lem yang kuat', text: 'Kamu mulai mengerti mengapa rasanya pribadi.' },
-          { at: '4. Pukul dua', title: 'Penulis dari setahun lalu', text: 'Namamu muncul di kode yang baru saja kamu cela.', tag: 'titik balik' },
-          { at: '5. Pukul tiga', title: 'Draf yang tidak terkirim', text: 'Baris empat puluh menjelaskan semuanya.', mood: 'up' },
-          { at: '6. Sesudahnya', title: 'Satu kata yang diganti', text: '“Kodeku” menjadi “kode ini”.', mood: 'up' }) },
+          { at: '4. Pukul 14', title: 'Penulis dari setahun lalu', text: 'Namamu muncul di kode yang baru saja kamu cela.', tag: 'titik balik' },
+          { at: '5. Pukul 15', title: 'Draf yang tidak terkirim', text: 'Baris empat puluh menjelaskan semuanya.', mood: 'up' },
+          { at: '6. Sesudah', title: 'Satu kata yang diganti', text: '“Kodeku” menjadi “kode ini”.', mood: 'up' }) },
       { id: 'pendek', title: 'Yang bisa kamu ketahui dari tiga kata', body:
         p('Komentar tiga kata bisa ditulis oleh orang yang marah. Bisa juga oleh orang yang sedang mengantre kopi dan memegang ponsel dengan satu tangan. Dari hurufnya saja kamu tidak bisa membedakan keduanya.',
           'Yang bisa kamu ketahui cuma satu: ada sesuatu di bagian itu yang menurut rekanmu perlu dilihat lagi. Keterangan itu kecil, tetapi sudah cukup untuk mulai bekerja. Sisanya bisa ditanyakan dengan satu kalimat, misalnya “boleh sebutkan contoh kasus yang gagal?”',

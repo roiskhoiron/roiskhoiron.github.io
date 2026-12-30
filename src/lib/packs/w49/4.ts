@@ -29,7 +29,7 @@ export const points: Point[] = [
           ['Cara menyimpan', 'Ia tidak pernah membawakanmu rahasia orang lain'],
           ['Cara membandingkan', 'Ceritamu tetap menjadi ceritamu, tidak berubah menjadi ceritanya'],
           ['Kedudukannya', 'Kamu tidak cemas akibatnya pada pekerjaan atau penilaianmu']) +
-        p('Orangnya boleh dari luar kantor: kakak, pasangan, teman sekolah yang sekarang berjualan bahan kue. Ia tidak harus mengerti apa itu tiket atau rilis. Kamu tidak sedang meminta tinjauan teknis.') },
+        p('Orangnya boleh dari luar kantor: kakak, pasangan, teman sekolah yang sekarang berjualan bahan kue. Ia tidak harus mengerti apa itu tiket atau rilis. Kamu tidak sedang meminta tinjauan teknis. Yang kamu cari hanya telinga yang tidak tergesa-gesa.') },
       { id: 'atasan', title: 'Kalau yang bertanya adalah atasanmu', body:
         p('Bercerita kepada atasan punya sisi tambahan, karena ia juga memegang pembagian tugas dan penilaian. Ada atasan yang sangat menolong, ada yang belum bisa dipercaya untuk hal seperti ini. Kamu berhak menakar.',
           'Jalan tengahnya adalah membawa bagian yang bisa ia ubah. “Dua pekan ini bebanku berlebih dan tidurku terganggu. Bisa kita lihat mana yang bisa dipindah?” Kalimat itu jujur, cukup, dan tidak menuntutmu membuka semuanya. Sisanya boleh kamu ceritakan kepada orang lain.') },
@@ -78,7 +78,7 @@ export const points: Point[] = [
           { who: 'Rekan', text: 'Dari kapan?' },
           { who: 'Kamu', text: 'Nggak tahu. Sebulan? Aku belum bisa ceritain dengan urut.', me: true },
           { who: 'Rekan', text: 'Nggak usah urut. Sotonya juga masih panas.' }) +
-        p('Kalau matamu mulai panas, kamu boleh menyalahkan sambal. Orang yang baik akan ikut berpura-pura percaya.') },
+        p('Kalau matamu mulai panas, kamu boleh menyalahkan sambal. Orang yang baik akan ikut berpura-pura percaya. Kalau air matanya tetap keluar, tidak ada yang perlu dijelaskan. Lap wajahmu, minum sedikit, lalu lanjutkan atau berhenti sesuai keinginanmu. Pelayan warung sudah pernah melihat yang lebih aneh daripada orang menangis di depan soto.') },
       { id: 'menit', title: 'Sepuluh menit berikutnya', body:
         story('Kalau kamu memilih melanjutkan', 'Tidak ada langkah yang wajib. Kamu boleh berhenti di mana saja.',
           { at: 'Menit 1', title: 'Satu kalimat jujur', text: '“Lagi berat soal kerjaan.”' },
@@ -118,7 +118,7 @@ export const points: Point[] = [
           ['Dari dua ke seluruh kantor', 1, 'Lebih banyak tanggapan yang harus kamu kelola.']) },
       { id: 'contoh', title: 'Contoh: guru les dan tetangganya', body:
         p('Prinsip ini tidak khusus milik pekerja kantoran. Bayangkan seorang guru les yang kewalahan karena muridnya bertambah dua kali lipat. Ia tidak menulis pengumuman kepada semua orang tua. Suatu sore, sambil mengangkat jemuran, ia berkata kepada tetangganya, “Aku capek banget sebulan ini.”',
-          'Tetangga itu tidak paham kurikulum. Ia hanya bertanya hari apa yang paling berat. Si guru menjawab Kamis, lalu terdiam, karena baru saat itu ia menyadari tiga kelas ditumpuk di hari yang sama. Jadwalnya tetap ia benahi sendiri. Yang diberikan tetangganya adalah satu pertanyaan dan waktu mengangkat jemuran.') },
+          'Tetangga itu tidak paham kurikulum. Ia hanya bertanya hari apa yang paling berat. Si guru menjawab Kamis, lalu terdiam, karena baru saat itu ia menyadari tiga kelas ditumpuk di hari yang sama. Jadwalnya tetap ia benahi sendiri. Yang diberikan tetangganya adalah satu pertanyaan dan waktu mengangkat jemuran. Keduanya sudah cukup untuk membuat sore itu berbeda dari sore-sore sebelumnya.') },
       { id: 'berantakan', title: 'Ceritanya boleh berantakan', body:
         p('Banyak orang menunda karena merasa belum siap. Mereka ingin tahu dulu masalahnya apa, solusinya apa, dan bagaimana mengucapkannya tanpa menangis. Dengan syarat seperti itu, waktunya tidak akan pernah tiba.') +
         fig('Urutan yang sebenarnya lebih umum', 'Kejelasan sering baru muncul di tengah cerita.',
@@ -201,7 +201,7 @@ export const points: Point[] = [
           ['“Aku sedang berat soal kerjaan. Boleh cerita?”', 'Orangnya dekat dan kamu ingin langsung'],
           ['“Aku belum butuh saran, cuma butuh didengar.”', 'Ia suka menolong dengan nasihat'],
           ['“Ada waktu makan siang pekan ini? Ada yang mau kuceritakan.”', 'Kamu lebih nyaman bertatap muka']) +
-        p('Ketiganya pendek dengan sengaja. Pesan panjang menuntut keberanian lebih besar, dan sering berakhir sebagai draf. Isi ceritanya bisa menyusul setelah ada jawaban “boleh”.') },
+        p('Ketiganya pendek dengan sengaja. Pesan panjang menuntut keberanian lebih besar, dan sering berakhir sebagai draf. Isi ceritanya bisa menyusul setelah ada jawaban “boleh”. Kalau kamu biasa memakai bahasa daerah atau bercanda dengan orang itu, pakailah. Pesan yang terdengar seperti dirimu lebih mudah dikirim, dan penerimanya tidak akan mengira akunmu dibajak.') },
       { id: 'susun', title: 'Kalau mau menyusun sendiri', body:
         anatomy('Isi sebuah pembuka', 'Empat potong ini boleh dipakai semua, boleh dua saja.',
           ['Lagi sibuk nggak?', 'Memberi ruang untuk menolak dengan mudah.'],
@@ -257,7 +257,7 @@ export const points: Point[] = [
     sections: [
       { id: 'ingat', title: 'Panggil satu kejadian', body:
         p('Pilih satu saja. Boleh lama sekali, boleh orang yang hanya kamu temui sekali, seperti penumpang di kursi sebelah pada perjalanan malam. Ingat di mana kalian, apa yang sedang ia pegang, dan apa yang kamu ceritakan.',
-          'Lalu perhatikan apa yang tidak ia lakukan. Mungkin ia tidak melihat jam. Tidak berkata “sabar ya”. Tidak menarik ceritamu ke pengalamannya sendiri. Hal-hal yang ditahan itu sering lebih berjasa daripada yang diucapkan.') },
+          'Lalu perhatikan apa yang tidak ia lakukan. Mungkin ia tidak melihat jam. Tidak berkata “sabar ya”. Tidak menarik ceritamu ke pengalamannya sendiri. Hal-hal yang ditahan itu sering lebih berjasa daripada yang diucapkan. Tuliskan satu atau dua di antaranya sebelum lanjut, karena kamu akan memerlukannya di bagian berikut.') },
       { id: 'pertanyaan', title: 'Empat pertanyaan tentang orang itu', body:
         ol(b('Apa kalimat atau gerakan yang paling kamu ingat?'),
           b('Bagaimana badanmu sesudahnya?') + ' Lebih ringan, mengantuk, lapar, menangis?',
