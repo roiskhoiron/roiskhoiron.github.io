@@ -78,7 +78,7 @@ export const points: Point[] = [
           { who: 'Rekan', text: 'Dari kapan?' },
           { who: 'Kamu', text: 'Nggak tahu. Sebulan? Aku belum bisa ceritain dengan urut.', me: true },
           { who: 'Rekan', text: 'Nggak usah urut. Sotonya juga masih panas.' }) +
-        p('Kalau matamu mulai panas, kamu boleh menyalahkan sambal. Orang yang baik akan ikut berpura-pura percaya. Kalau air matanya tetap keluar, tidak ada yang perlu dijelaskan. Lap wajahmu, minum sedikit, lalu lanjutkan atau berhenti sesuai keinginanmu. Pelayan warung sudah pernah melihat yang lebih aneh daripada orang menangis di depan soto.') },
+        p('Kalau matamu mulai panas, kamu boleh menyalahkan sambal. Orang yang baik akan ikut berpura-pura percaya. Kalau air matanya tetap keluar, tidak ada yang perlu dijelaskan. Lap wajahmu, minum sedikit, lalu lanjutkan atau berhenti sesuai keinginanmu. Pelayan warung pasti sudah pernah melihat yang lebih aneh daripada orang menangis di depan soto.') },
       { id: 'menit', title: 'Sepuluh menit berikutnya', body:
         story('Kalau kamu memilih melanjutkan', 'Tidak ada langkah yang wajib. Kamu boleh berhenti di mana saja.',
           { at: 'Menit 1', title: 'Satu kalimat jujur', text: '“Lagi berat soal kerjaan.”' },
@@ -123,7 +123,7 @@ export const points: Point[] = [
         p('Banyak orang menunda karena merasa belum siap. Mereka ingin tahu dulu masalahnya apa, solusinya apa, dan bagaimana mengucapkannya tanpa menangis. Dengan syarat seperti itu, waktunya tidak akan pernah tiba.') +
         fig('Urutan yang sebenarnya lebih umum', 'Kejelasan sering baru muncul di tengah cerita.',
           row(node('Kusut', '“Pokoknya berat”'), arr('mulai cerita'), node('Diucapkan', 'Lompat-lompat, diulang, berhenti', true), arr(), node('Mulai berbentuk', '“Ternyata yang paling berat itu…”'))) +
-        p('Pendengar yang kamu percaya tidak sedang menilai alur ceritamu. Kalau ia bingung, ia akan bertanya.') },
+        p('Pendengar yang kamu percaya tidak sedang menilai alur ceritamu. Kalau ia bingung, ia akan bertanya. Kalau kamu berhenti di tengah, ia akan menunggu.') },
       { id: 'takaran', title: 'Seberapa banyak yang diceritakan', body:
         p('Memilih satu orang tidak berarti membuka semua laci sekaligus. Kamu boleh mulai dari lapis yang paling luar: “Belakangan ini aku gampang capek.” Lihat bagaimana ia memperlakukan kalimat itu. Kalau ia menyimaknya dengan baik, lapis berikutnya bisa menyusul, hari itu atau sepekan kemudian.',
           'Cara bertahap ini melindungimu dari dua hal. Kamu tidak menyerahkan cerita terdalam kepada orang yang ternyata belum siap, dan kamu tidak pulang dengan perasaan terlalu telanjang.',
@@ -272,7 +272,7 @@ export const points: Point[] = [
           ['“Ia membawakan makan”', 'Perhatian lewat tindakan', '“Makan bareng, yuk. Aku lagi berat.”'],
           ['“Ia bertanya hal yang tepat”', 'Bantuan merapikan pikiran', '“Tanyain aku, dong. Aku bingung sendiri.”'],
           ['“Ia mengecek lagi besoknya”', 'Rasa tidak dilupakan', '“Pekan depan tanyain aku lagi, ya.”']) +
-        p('Kebutuhan itu bisa berubah. Dulu kamu butuh diakui, sekarang mungkin kamu butuh orang yang mengajak makan. Tidak ada yang salah dengan meminta secara terang-terangan. Orang jarang bisa menebak.') },
+        p('Kebutuhan itu bisa berubah. Dulu kamu butuh diakui, sekarang mungkin kamu butuh orang yang mengajak makan. Tidak ada yang salah dengan meminta secara terang-terangan. Orang jarang bisa menebak, dan sering lega ketika diberi tahu.') },
       { id: 'peta', title: 'Letakkan orang-orangmu di peta', body:
         p('Sekarang tulis empat atau lima nama di sekitarmu dan letakkan mereka di sini. Tujuannya memilih, tanpa menilai siapa yang lebih baik.') +
         quad('Siapa untuk keperluan apa', 'Kotak yang ditandai adalah tempat memulai cerita berat.', ['Jarang bisa dihubungi', 'Mudah dihubungi'], ['Terasa aman', 'Belum tentu aman'],
