@@ -111,7 +111,7 @@ export const points: Point[] = [
           ['Saat mengobrol soal pekerjaan', 'Masih bersemangat, lalu ingat tumpukannya', 'Ingin ganti topik'],
           ['Yang kamu bayangkan saat pergi', 'Tidur sepekan', 'Mengerjakan hal yang lain sama sekali'],
           ['Hal yang masih asyik', 'Ada, hanya jarang sempat', 'Sulit diingat, juga dari bulan-bulan longgar']) +
-        p('Tidak ada baris yang menentukan sendirian. Baca semuanya sebagai arah angin saja, ya. Kalau empat dari lima condong ke sisi yang sama, dugaanmu cukup kuat untuk dicoba. Kalau terbagi rata, perhatikan dulu beberapa pekan lagi sebelum menamainya.') },
+        p('Tidak ada baris yang menentukan sendirian. Baca semuanya sebagai penunjuk arah angin saja, ya. Kalau empat dari lima condong ke sisi yang sama, dugaanmu cukup kuat untuk dicoba. Kalau terbagi rata, perhatikan dulu beberapa pekan lagi sebelum menamainya.') },
       { id: 'kenapa', title: 'Kenapa penting tidak tertukar', body:
         p('Kalau kelelahan dianggap ketidakcocokan, kamu bisa pindah ke tempat baru membawa pola yang sama: mudah berjanji, sulit menolak, bekerja sampai larut. Tiga bulan pertama terasa segar. Setelah itu tubuhmu mengenali jadwalnya.',
           'Kalau ketidakcocokan dianggap kelelahan, kamu akan beristirahat berkali-kali dan heran kenapa tidak pernah pulih. Setiap cuti menjadi bukti bahwa kamu kurang bersyukur, padahal yang kamu butuhkan adalah arah lain.') +

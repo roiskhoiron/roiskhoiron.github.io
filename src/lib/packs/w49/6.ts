@@ -62,7 +62,7 @@ export const points: Point[] = [
     sections: [
       { id: 'nama', title: 'Baru satu nama di sana', body:
         p('Kamu menulis nama seorang rekan, lalu pulpenmu melayang. Dari dapur terdengar bunyi minyak. Orang rumah sedang menggoreng tempe, seperti setiap Sabtu, sambil bersenandung lagu yang liriknya selalu salah.',
-          'Setiap Minggu malam orang itu bertanya apakah kamu sudah makan, dan setiap Minggu malam kamu menjawab sudah. Kamu menoleh ke arah pintu. Ia tinggal enam langkah darimu, dan ia tidak tahu apa-apa.') },
+          'Setiap Minggu malam orang itu bertanya apakah kamu sudah makan, dan setiap Minggu malam kamu menjawab sudah. Kamu menoleh ke arah pintu. Ia tinggal enam langkah darimu, dan ia tidak tahu apa-apa. Selama dua bulan ini kamu merasa sedang melindunginya. Sekarang, sambil memegang pulpen, kamu mulai bertanya siapa yang sebenarnya sedang dilindungi oleh diam itu.') },
       { id: 'sulit', title: 'Mengapa yang terdekat sering paling akhir', body:
         p('Kepada rekan kerja kamu bisa bercerita lalu pulang. Kepada orang rumah, kamu akan bertemu lagi saat makan malam. Taruhannya terasa lain.') +
         table(['Yang kamu takutkan', 'Yang juga mungkin'],
@@ -70,7 +70,7 @@ export const points: Point[] = [
           ['Ia bangga pada pekerjaanku, nanti kecewa', 'Yang ia banggakan mungkin kamu, dan pekerjaan itu kebetulan ikut'],
           ['Ia tidak mengerti dunia kerjaku', 'Ia mengerti wajahmu ketika lelah'],
           ['Nanti disuruh berdoa saja, atau disuruh bertahan', 'Bisa jadi. Kamu boleh memberi tahu apa yang kamu butuhkan']) +
-        p('Kolom kanan itu kemungkinan, dan tidak semua rumah aman untuk bercerita. Kamu yang paling tahu rumahmu.') },
+        p('Kolom kanan itu kemungkinan, dan tidak semua rumah aman untuk bercerita. Kamu yang paling tahu rumahmu. Pakai tabel ini untuk memeriksa apakah ketakutanmu datang dari kejadian yang pernah terjadi, atau dari adegan yang selama ini hanya diputar di kepala.') },
       { id: 'petunjuk', title: 'Tanda bahwa ia sudah menangkap sesuatu', body:
         ul('Pertanyaan “sudah makan?” makin sering dan makin lama ditunggu jawabannya.',
           'Ada lauk kesukaanmu tanpa ada acara apa pun.',
@@ -112,7 +112,7 @@ export const points: Point[] = [
     sections: [
       { id: 'prinsip', title: 'Keadaanmu ikut menjawab', body:
         p('Kita suka membayangkan pikiran sebagai hakim yang duduk tenang. Kenyataannya hakim itu punya badan. Ia bisa mengantuk, lapar, baru dimarahi, atau terlalu gembira. Semua itu ikut masuk ke putusannya.',
-          'Karena itu prinsipnya: ' + b('kalau keadaanmu aman dan tidak mendesak, bawa pertanyaan besar ke jam ketika kamu cukup tidur, cukup makan, dan tidak sendirian') + '. Pertanyaannya sama. Yang diperbaiki adalah kondisi orang yang menjawab.') },
+          'Karena itu prinsipnya: ' + b('kalau keadaanmu aman dan tidak mendesak, bawa pertanyaan besar ke jam ketika kamu cukup tidur, cukup makan, dan tidak sendirian') + '. Pertanyaannya sama. Yang diperbaiki adalah kondisi orang yang menjawab. Prinsip ini tidak menjanjikan jawaban yang benar. Ia hanya mengurangi peluang kamu menjawab atas nama rasa kantuk.') },
       { id: 'jam', title: 'Pertanyaan yang sama pada empat waktu', body:
         p('Coba bayangkan pertanyaan “apakah aku masih mau di sini?” dijawab oleh orang yang sama.') +
         dots('Seberapa layak jawabannya dipegang', 'Gambaran untuk membandingkan. Kenali jammu sendiri.',
@@ -178,7 +178,7 @@ export const points: Point[] = [
           'Teman-teman sudah mendengarkan, dan aku tetap berputar di tempat yang sama.',
           'Ada hal yang tidak bisa kuceritakan kepada siapa pun yang kukenal.',
           'Aku ingin dibantu memahami keadaanku, walaupun belum tahu namanya.') +
-        p('Daftar ini tidak bisa menyebut apa yang sedang kamu alami, dan tidak bermaksud begitu. Itu bagian dari pekerjaan mereka. Bagianmu hanya datang.') },
+        p('Daftar ini tidak bisa menyebut apa yang sedang kamu alami, dan tidak bermaksud begitu. Itu bagian dari pekerjaan mereka. Bagianmu hanya datang. Kalau ada satu saja yang kamu centang sambil berpikir “tapi kan masih ringan”, baca lagi judul daftarnya. Ringan pun sudah termasuk.') },
       { id: 'beda', title: 'Bedanya dengan bercerita kepada teman', body:
         p('Teman dan tenaga profesional tidak saling menggantikan. Masing-masing memberi hal yang tidak dimiliki yang lain.') +
         vs('Dua macam pertolongan', 'Teman', 'Tenaga profesional',
@@ -215,7 +215,7 @@ export const points: Point[] = [
           'Sekarang bukan Minggu malam, dan bukan sesudah kejadian yang membuatku marah.',
           'Aku tidak sedang dalam bahaya. Kalau iya, aku mencari bantuan, dan lembar ini kutinggalkan.',
           'Aku tidak berjanji akan memutuskan apa pun hari ini.') +
-        p('Butir terakhir membuat jawabannya lebih jujur. Orang yang tahu ia harus memutuskan di akhir halaman cenderung menulis jawaban yang mendukung pilihannya.') },
+        p('Butir terakhir membuat jawabannya lebih jujur. Orang yang tahu ia harus memutuskan di akhir halaman cenderung menulis jawaban yang mendukung pilihannya. Karena itu, simpan lembarnya terpisah dari berkas lamaran atau rancangan surat pengunduran dirimu. Hari ini kamu sedang mengamati, dan mengamati butuh meja yang kosong.') },
       { id: 'satu', title: 'Pertanyaan 1: apa yang paling berat?', body:
         p('Pilih satu dari empat: pekerjaannya, bebannya, orangnya, atau hal di luar kantor. Kalau semuanya terasa berat, pakai cara menyisihkan. Bayangkan satu hal hilang ajaib, lalu lihat apakah sisanya masih tertahankan.') +
         halve('Dari “semuanya” ke satu', 'Contoh milik seorang pengembang aplikasi klinik hewan. Angkanya jumlah kemungkinan yang tersisa.',
@@ -225,7 +225,7 @@ export const points: Point[] = [
         p('Ia menulis: “Bebannya. Aku satu-satunya yang dihubungi kalau aplikasinya mati, termasuk Lebaran.”') },
       { id: 'dua', title: 'Pertanyaan 2: kalau berkurang separuh?', body:
         p('Bayangkan dengan rinci, sebab “separuh” yang samar menghasilkan jawaban samar. Untuk contoh ini, separuh berarti giliran jaga dibagi dua orang. Ia menulis: “Kalau begitu aku mau tinggal, setidaknya setahun.”',
-          'Kalau jawabanmu “tetap ingin pergi”, tulis juga alasannya dalam satu kalimat. Itu bahan berharga untuk mencari tempat berikutnya.') },
+          'Kalau jawabanmu “tetap ingin pergi”, tulis juga alasannya dalam satu kalimat. Itu bahan berharga untuk mencari tempat berikutnya. “Tetap ingin pergi, karena aku ingin mengerjakan sesuatu yang bertemu langsung dengan pasien” jauh lebih menolong daripada “tetap ingin pergi”.') },
       { id: 'tiga', title: 'Pertanyaan 3: kapan terakhir asyik?', body:
         p('Sebutkan harinya kalau bisa. “Selasa dua pekan lalu, waktu jadwal vaksin akhirnya tidak bentrok.” Jawaban ini menunjukkan bahwa masih ada yang hidup, sekaligus memberi tahu apa yang perlu dibawa kalau suatu hari ia pindah.',
           'Kalau yang terakhir berjarak berbulan-bulan, catat apa adanya. Perhatikan juga apakah di luar pekerjaan pun kamu jarang merasa asyik. Kalau ya, itu alasan yang baik untuk berbicara dengan psikolog atau dokter sebelum menyimpulkan soal pekerjaan.') },
@@ -267,7 +267,7 @@ export const points: Point[] = [
           'Siapa yang kamu ajak bicara? Siapa yang sengaja tidak kamu beri tahu?',
           'Kapan tepatnya rasanya menjadi jelas? Sedang apa kamu waktu itu?',
           'Apa yang hampir membuatmu memilih sebaliknya?') +
-        p('Pertanyaan ketiga sering memberi jawaban yang lucu. Banyak kejelasan datang di kamar mandi, di atas motor, atau di tengah menjelaskan masalahnya kepada orang lain.') },
+        p('Pertanyaan ketiga sering memberi jawaban yang lucu. Banyak kejelasan datang di kamar mandi, di atas motor, atau di tengah menjelaskan masalahnya kepada orang lain. Catat tempatnya juga. Siapa tahu kamu perlu mampir ke sana lagi, dengan pertanyaan yang baru.') },
       { id: 'arti', title: 'Apa yang rupanya menolongmu', body:
         table(['Kalau yang menolong …', 'Untuk persimpangan yang sekarang'],
           ['Seseorang yang mendengarkan', 'Cari pendengar sebelum mencari jawaban'],
