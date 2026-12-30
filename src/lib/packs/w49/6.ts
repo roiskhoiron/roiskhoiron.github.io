@@ -99,7 +99,7 @@ export const points: Point[] = [
         p('Beri waktu. Kamu sudah memikirkan ini berpekan-pekan, sedangkan ia baru mendengarnya empat menit lalu. Tanggapan yang sebenarnya kerap datang besok pagi, dalam bentuk pertanyaan pendek di depan pintu: “Semalam bisa tidur?”',
           'Kalau tanggapannya menyakitkan dan tetap begitu setelah kamu jelaskan, kamu boleh berhenti di sana. Satu percobaan sudah memberi keterangan. Kembalilah ke orang pertama yang namanya sudah tertulis, dan ceritakan juga bagian yang ini.') },
       { id: 'sesudah', title: 'Halaman yang berubah sedikit', body:
-        p('Kembali ke teras, kamu mungkin menulis satu nama lagi di bawah yang pertama. Tiga jawaban di atasnya tidak berubah. Kamu masih belum tahu akan bertahan sampai kapan.',
+        p('Kembali ke teras, kamu mungkin menulis satu nama lagi di bawah yang pertama. Tiga jawaban di atasnya tidak berubah. Tehmu sudah dingin, dan entah kenapa rasanya tetap enak diminum. Kamu masih belum tahu akan bertahan sampai kapan.',
           'Hanya saja, Minggu malam nanti, ketika pertanyaan “sudah makan?” terdengar dari ruang depan, kamu bisa menjawab “belum”. Lalu ada seseorang yang mengambilkan piring.') },
     ],
   },
@@ -112,7 +112,7 @@ export const points: Point[] = [
     sections: [
       { id: 'prinsip', title: 'Keadaanmu ikut menjawab', body:
         p('Kita suka membayangkan pikiran sebagai hakim yang duduk tenang. Kenyataannya hakim itu punya badan. Ia bisa mengantuk, lapar, baru dimarahi, atau terlalu gembira. Semua itu ikut masuk ke putusannya.',
-          'Karena itu prinsipnya: ' + b('kalau keadaanmu aman dan tidak mendesak, bawa pertanyaan besar ke jam ketika kamu cukup tidur, cukup makan, dan tidak sendirian') + '. Pertanyaannya sama. Yang diperbaiki adalah kondisi orang yang menjawab. Prinsip ini tidak menjanjikan jawaban yang benar. Ia hanya mengurangi peluang kamu menjawab atas nama rasa kantuk.') },
+          'Karena itu prinsipnya: ' + b('kalau keadaanmu aman dan tidak mendesak, bawa pertanyaan besar ke jam ketika kamu cukup tidur, cukup makan, dan tidak sendirian') + '. Pertanyaannya sama. Orangnya pun sama. Yang diperbaiki adalah kondisi orang yang menjawab. Prinsip ini tidak menjanjikan jawaban yang benar. Ia hanya mengurangi peluang kamu menjawab atas nama rasa kantuk.') },
       { id: 'jam', title: 'Pertanyaan yang sama pada empat waktu', body:
         p('Coba bayangkan pertanyaan “apakah aku masih mau di sini?” dijawab oleh orang yang sama.') +
         dots('Seberapa layak jawabannya dipegang', 'Gambaran untuk membandingkan. Kenali jammu sendiri.',
@@ -199,7 +199,7 @@ export const points: Point[] = [
       { id: 'benar', title: 'Bagian yang benar dari mitos ini', body:
         p('Tidak setiap hari yang berat membutuhkan psikolog. Banyak yang reda dengan tidur, obrolan, atau satu tugas yang dipindahkan. Kamu boleh mulai dari sana.',
           'Benar pula bahwa ada keadaan yang memang mendesak dan perlu didahulukan. Kalau ada pikiran menyakiti diri, jangan menunggu jadwal konsultasi. Hubungi layanan darurat 119, datangi IGD terdekat, atau minta seseorang menemanimu sekarang.',
-          'Di antara keduanya terbentang wilayah yang sangat luas, dan mungkin kamu ada di sana. Tidak ada penjaga di gerbangnya yang memeriksa apakah kamu cukup menderita. Kalau malam ini satu tetes itu masih terdengar, besok pagi carilah satu nomor telepon. Menyimpannya saja sudah satu langkah.') },
+          'Di antara keduanya terbentang wilayah yang sangat luas, dan mungkin kamu ada di sana. Tidak ada penjaga di gerbangnya yang memeriksa apakah kamu cukup menderita. Kalau malam ini satu tetes itu masih terdengar, besok pagi carilah satu nomor telepon. Menyimpannya saja sudah satu langkah. Meneleponnya boleh menyusul lusa.') },
     ],
   },
   {
@@ -238,7 +238,7 @@ export const points: Point[] = [
           b('Menjawab nomor dua dengan “tidak mungkin berkurang”.') + ' Pertanyaannya hanya meminta bayangan. Mungkin atau tidaknya diurus belakangan, dan sering kali belum pernah benar-benar ditanyakan kepada siapa pun.',
           b('Berhenti lama di nomor tiga.') + ' Beri waktu dua menit, tulis yang terdekat, lanjutkan. Ingatannya biasanya muncul sendiri ketika kamu sudah di nomor empat.') +
         p('Setelah keempatnya terisi, baca dengan suara pelan. Telinga lebih peka daripada mata terhadap kalimat yang kamu sendiri tidak percaya. Beri tanda tanya di samping kalimat seperti itu dan biarkan. Kamu bisa membahasnya dengan orang yang namanya akan kamu tulis di nomor empat.',
-          'Seluruhnya memakan waktu sekitar setengah jam. Kalau sampai satu jam belum selesai, kemungkinan kamu sudah mulai memutuskan. Letakkan pulpennya dan habiskan minumanmu.') },
+          'Seluruhnya memakan waktu sekitar setengah jam. Kalau sampai satu jam belum selesai, kemungkinan kamu sudah mulai memutuskan. Letakkan pulpennya dan habiskan minumanmu. Lanjutkan besok.') },
       { id: 'langkah', title: 'Dari jawaban ke satu langkah', body:
         table(['Kalau hasilnya …', 'Satu langkahnya'],
           ['Berat di beban, dan ingin tinggal kalau berkurang', 'Minta satu perubahan, pasang tanggal memeriksanya'],
@@ -299,7 +299,7 @@ export const points: Point[] = [
         ul(b('Kamu sudah melewatinya.') + ' Kabari orang yang dulu menolongmu, atau tawarkan telinga kepada yang sedang menimbang.',
           b('Kamu sedang menimbang.') + ' Pakai satu cara lama yang pernah bekerja, pekan ini, pada jam yang tenang.',
           b('Sekarang terasa berat sekali.') + ' Jangan simpan sendirian. Hubungi orang yang kamu percaya atau tenaga profesional. Memutuskan soal pekerjaan bisa menunggu sampai kamu punya pijakan.') +
-        p('Kamu boleh menceritakan jawabanmu kepada orang lain atau menyimpannya di buku. Yang berharga dari latihan ini sudah kamu dapat ketika menulisnya: bukti bahwa kamu pernah bingung sebelumnya, dan pernah menemukan jalannya.') },
+        p('Kamu boleh menceritakan jawabanmu kepada orang lain atau menyimpannya di buku. Yang berharga dari latihan ini sudah kamu dapat ketika menulisnya: bukti bahwa kamu pernah bingung sebelumnya, dan pernah menemukan jalannya. Jalan itu mungkin berliku, dan kamu tetap sampai di sini.') },
     ],
   },
 ];

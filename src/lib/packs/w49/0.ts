@@ -50,6 +50,10 @@ export const points: Point[] = [
           row(node('Hambar meski sudah istirahat', 'Isi pekerjaannya sendiri'), arr(), node('Mungkin tidak cocok', 'Lihat jalan lain'))) +
         p('Mengubah keadaan ada ongkosnya. Fitur yang kamu lepas akan memuat nama orang lain. Atasan mungkin bertanya apakah kamu masih sanggup. Cuti dua hari menolong tubuh, tetapi tumpukan yang sama akan menunggu kalau tidak ada yang ikut berubah.',
           'Kalau yang memberatkan adalah perlakuan buruk atau rasa tidak aman, kamu tidak perlu menyelesaikan catatan apa pun sebelum mencari pertolongan.') },
+      { id: 'tengah', title: 'Ruang tengah yang jarang diceritakan', body:
+        p('Cerita tentang berhenti biasanya sampai kepadamu dalam bentuk yang sudah selesai. Ada yang pergi lalu bahagia. Ada yang bertahan lalu naik jabatan. Hampir tidak ada yang bercerita tentang bulan-bulan di antaranya, ketika seseorang bangun pada hari Selasa, belum tahu mau ke mana, dan tetap harus menyikat gigi.',
+          'Mungkin kamu sedang di sana. Belum pergi, belum juga yakin untuk tinggal. Keadaan itu tidak nyaman, tetapi bukan tanda kamu gagal mengambil sikap. Kamu sedang mengumpulkan keterangan yang tidak bisa didapat dalam semalam.',
+          'Yang membuat ruang tengah lebih tertahankan adalah batas yang kamu pasang sendiri. “Aku akan memperhatikan ini sampai akhir bulan depan, lalu duduk lagi dengan orang yang tahu.” Dengan kalimat seperti itu, kamu tidak perlu menjawab pertanyaan besarnya setiap malam. Kamu hanya perlu menjalani hari ini, dan mencatat satu baris sebelum tidur.') },
       { id: 'pagi', title: 'Sampai di pagi yang lebih jernih', body:
         p('Perjalanan ini berakhir di empat pertanyaan yang dijawab pada pagi hari, setelah cukup tidur:') +
         ol('Apa yang paling berat: pekerjaannya, bebannya, orangnya, atau hal di luar kantor?',
@@ -104,6 +108,14 @@ export const points: Point[] = [
           { at: 'Pekan 4', title: 'Empat pertanyaan', text: 'Dijawab pagi hari, lalu dibicarakan.' },
           { at: 'Setelahnya', title: 'Satu perubahan', text: 'Dengan tanggal untuk memeriksanya lagi.', mood: 'up' }) +
         p('Urutan ini untuk beban yang masih memberi waktu. Kalau kamu diperlakukan buruk atau merasa terancam di tempat kerja, lompati semuanya dan cari bantuan lebih dulu.') },
+      { id: 'tiga', title: 'Tiga hal yang mudah tertukar', body:
+        table(['Sering dikira', 'Padahal bisa jadi'],
+          ['Ingin pergi dari kantor', 'Ingin pergi dari satu keadaan di kantor'],
+          ['Istirahatnya kurang lama', 'Tumpukannya tidak ikut berubah'],
+          ['Pendengarnya harus paham pekerjaanmu', 'Ia hanya perlu mau duduk sampai ceritamu selesai']) +
+        p('Ketiganya layak diperiksa sebelum kamu menulis surat apa pun, sebab masing-masing meminta langkah yang berbeda. Yang pertama meminta percakapan dengan orang yang bisa mengubah keadaan. Yang kedua meminta satu tugas dipindahkan sebelum cuti dimulai. Yang ketiga membuka jauh lebih banyak nama di daftar kontakmu daripada yang kamu kira.',
+          'Kadang setelah diperiksa, jawabannya tetap sama: kamu memang ingin pergi. Tidak apa-apa. Sekarang kamu tahu alasannya, dan alasan yang jelas menolongmu memilih tempat berikutnya. Kamu bisa bertanya saat wawancara tentang hal yang dulu membuatmu berat, misalnya bagaimana mereka mengatur giliran jaga atau siapa yang menggantikan ketika seseorang libur.',
+          'Kalau jawabannya berubah menjadi ingin tinggal, sebutkan juga syaratnya. Bertahan tanpa ada yang berubah biasanya mengantarmu kembali ke Minggu malam yang sama, dengan kolom pencarian yang masih mengingat kalimatmu.') },
       { id: 'teman', title: 'Kalau halaman ini untuk temanmu', body:
         p('Mungkin kamu membacanya karena seseorang di dekatmu akhir-akhir ini terlalu sering menjawab “aman”.') +
         ul('Tanyakan ketika kalian duduk berdua, lalu tunggu sampai ia selesai.',
