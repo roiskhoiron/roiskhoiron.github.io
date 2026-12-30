@@ -8,7 +8,7 @@ export const entries: PointEntry[] = [
   "slug": "w48-prolog-satu-kata-yang-pernah-membuatmu-menoleh",
   "title": "Satu Kata yang Pernah Membuatmu Menoleh Kiri dan Kanan",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Semangat kerja",

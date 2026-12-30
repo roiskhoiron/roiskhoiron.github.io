@@ -241,7 +241,7 @@ export const points: Point[] = [
           'Kami menemukan satu fakta yang belum diketahui, atau siapa yang tahu.',
           'Ada pilihan, atau ada jam untuk memilih.',
           'Penulis ringkasannya sudah ditunjuk.') +
-        p('Susunan ini terlalu besar untuk urusan yang bisa dijawab satu pesan, dan terlalu kecil untuk rancangan yang melibatkan lima bagian sekaligus. Untuk yang kedua, pakai lima belas menit ini hanya guna memilih apa yang dibahas lebih dulu. Coba sekali minggu ini dengan perselisihan yang ringan, supaya kamu sudah terbiasa saat yang berat datang.') },
+        p('Susunan ini terlalu besar untuk urusan yang bisa dijawab satu pesan, dan terlalu kecil untuk rancangan yang melibatkan lima bagian sekaligus. Untuk yang kedua, pakai lima belas menit ini hanya guna memilih apa yang dibahas lebih dulu. Coba dalam beberapa hari ini dengan perselisihan yang ringan, supaya kamu sudah terbiasa saat yang berat datang.') },
     ],
   },
   {

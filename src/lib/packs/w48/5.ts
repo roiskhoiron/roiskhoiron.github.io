@@ -1,4 +1,4 @@
-import { p, ul, ol, b, quote, table, vs, checks, story, chat, stack, receipt, range, anatomy, cycle, fig, row, node, arr, loop } from '../../blog-html';
+import { p, ul, b, quote, table, vs, checks, story, chat, stack, receipt, range, anatomy, cycle, fig, row, node, arr, loop } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [

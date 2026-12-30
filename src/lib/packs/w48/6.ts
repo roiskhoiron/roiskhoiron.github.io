@@ -1,4 +1,4 @@
-import { p, ul, ol, b, c, pre, quote, table, vs, checks, story, chat, stack, dots, anatomy, quad, hub } from '../../blog-html';
+import { p, ul, ol, b, pre, quote, table, vs, checks, story, chat, stack, dots, anatomy, quad, hub } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -124,7 +124,8 @@ export const points: Point[] = [
       { id: 'bersalah', title: 'Rasa bersalah yang salah alamat', body:
         p('Banyak orang di pekerjaan ini merasa harus mencintainya. Ketika ditanya kenapa menjadi programmer, jawaban “karena gajinya” diucapkan sambil tertawa, seolah pengakuan. Padahal orang yang bekerja supaya adiknya bisa kuliah punya alasan yang sama kuatnya dengan orang yang ingin membuat gim.',
           'Alasan yang praktis bahkan punya kelebihan: ia tidak bergantung pada suasana hati. Pada hari ketika kode terasa membosankan, tagihan sekolah tetap masuk akal.') +
-        p('Kebalikannya juga patut diingat. Cinta pada pekerjaan kadang dipakai orang lain sebagai alasan untuk membayar lebih sedikit atau meminta lembur lebih banyak. Alasan praktis membantumu berkata tidak.') },
+        p('Kebalikannya juga patut diingat. Cinta pada pekerjaan kadang dipakai orang lain sebagai alasan untuk membayar lebih sedikit atau meminta lembur lebih banyak. Alasan praktis membantumu berkata tidak.') +
+        p('Kedua jenis alasan itu bisa hidup berdampingan. Kamu boleh menikmati sebuah masalah yang rumit pada pagi hari, lalu menolak lembur pada sore harinya.') },
       { id: 'contoh', title: 'Contoh di luar kode', body:
         p('Seorang pemilik warung mungkin mulai karena resep ibunya. Lima tahun kemudian ia membuka warung setiap pagi karena tiga orang bekerja di sana dan anak-anak sekolah menunggu nasi uduknya. Resep itu masih dipakai, tetapi yang membangunkannya pukul empat sudah lain.',
           'Kalau kamu bertanya kepadanya apakah ia masih mencintai memasak, ia mungkin tertawa dan menyodorkan piring. Pertanyaan itu penting bagi orang yang sedang memulai, dan sering terdengar aneh bagi orang yang sudah menjalani.') },
@@ -152,7 +153,8 @@ export const points: Point[] = [
     sections: [
       { id: 'terasa', title: 'Nasihat yang tidak bisa dibantah', body:
         p('Kalimat itu terdengar baik, murah, dan tidak menyinggung siapa pun. Kadang ia benar-benar menolong. Kamu pernah mengingat hari pertama programmu jalan dan merasa sedikit lebih ringan, jadi wajar kalau kamu mencobanya lagi, dan menyarankannya kepada orang lain.',
-          'Ada satu hal lagi yang membuatnya laris. Nasihat ini tidak meminta apa pun dari pihak yang membuat beban. Tidak ada jadwal yang harus diubah, tidak ada tugas yang dipindahkan. Seluruh perbaikannya terjadi di dalam kepala orang yang lelah.') },
+          'Ada satu hal lagi yang membuatnya laris. Nasihat ini tidak meminta apa pun dari pihak yang membuat beban. Tidak ada jadwal yang harus diubah, tidak ada tugas yang dipindahkan. Seluruh perbaikannya terjadi di dalam kepala orang yang lelah.') +
+        p('Jadi jangan heran kalau ia paling sering muncul di tempat yang bebannya paling tidak ingin dibicarakan.') },
       { id: 'dua', title: 'Datar dan berat adalah dua keadaan', body:
         p('Dari luar keduanya mirip: pandangan kosong, jawaban pendek, tiket yang bergerak pelan. Di dalamnya sangat berbeda.') +
         vs('Lihat bedanya dulu', 'Hari yang datar', 'Hari yang terlalu berat',
