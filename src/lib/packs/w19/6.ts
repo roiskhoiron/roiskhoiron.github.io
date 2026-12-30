@@ -134,7 +134,7 @@ export const points: Point[] = [
           'Latihan pun tidak bisa meliputi semua kemungkinan. Akan ada gangguan yang tidak mirip dengan apa pun yang pernah dicoba. Di sana, manfaat latihan bersifat tidak langsung. Karena langkah-langkah dasarnya sudah lancar, pikiranmu punya ruang untuk memikirkan bagian yang benar-benar baru.',
           'Ada juga latihan yang terlalu rapi. Kalau server ujinya selalu bersih dan datanya cuma sepuluh baris, tanganmu belajar keadaan yang tidak akan pernah kamu temui.') },
       { id: 'coba', title: 'Uji pada dirimu', body:
-        p('Pilih satu tindakan darurat di aplikasimu: mundur versi, mematikan fitur, atau mengalihkan ke pencatatan manual. Tanyakan kapan terakhir kali tanganmu melakukannya. Kalau jawabannya “belum pernah, tapi aku tahu caranya”, kamu baru punya pengetahuannya. Jadwalkan setengah jam minggu ini untuk mengubahnya menjadi sesuatu yang pernah kamu lakukan.') },
+        p('Pilih satu tindakan darurat di aplikasimu: mundur versi, mematikan fitur, atau mengalihkan ke pencatatan manual. Tanyakan kapan terakhir kali tanganmu melakukannya. Kalau jawabannya “belum pernah, tapi aku tahu caranya”, kamu baru punya pengetahuannya. Jadwalkan setengah jam dalam beberapa hari ini untuk mengubahnya menjadi sesuatu yang pernah kamu lakukan.') },
     ],
   },
   {

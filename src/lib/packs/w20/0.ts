@@ -33,7 +33,7 @@ export const points: Point[] = [
       { id: 'diam', title: 'Dua belas menit yang kosong', body:
         p('Pukul 16.55, sebuah pesan masuk dari pengelola gedung.') +
         quote('“Kalau memang tidak ada yang mengurus, saya buka semua palang. Terserah siapa yang belum bayar.”') +
-        p('Pengatur terkejut. Tiga orang sedang mati-matian mengurusnya, dan ia baru menelepon dua belas menit yang lalu. Dari pos parkir, dua belas menit itu kosong. Pengelola menjalankan satu permintaan, lalu tidak mendengar apa-apa lagi. Yang ia lihat hanya antrean dan HP yang sepi.',
+        p('Pengatur terkejut. Tiga orang sedang mati-matian mengurusnya, dan ia baru menelepon dua belas menit yang lalu. Rasanya tidak adil. Dari pos parkir, dua belas menit itu kosong. Pengelola menjalankan satu permintaan, lalu tidak mendengar apa-apa lagi. Yang ia lihat hanya antrean dan HP yang sepi.',
           'Di layarmu nadanya juga berubah. Pesan pukul 16.40 masih bertanya. Pesan pukul 16.55 sudah menyimpulkan: “percuma lapor”, “uangnya sudah masuk, makanya santai”. Lalu ada pelapor pertama yang tidak lagi menulis. Ia mengira pembayarannya gagal, membayar untuk kedua kalinya, dan berhenti berharap.') +
         iceberg('Yang dilihat dari depan palang', 'Semua yang ada di bawah air benar-benar terjadi. Tidak ada yang tahu, karena tidak ada yang mengatakannya.', 'Tidak ada balasan',
           'Tiga orang sedang mencari penyebab', 'Petugas sudah boleh membuka palang', 'Pembayaran sudah tercatat', 'Seseorang ingin menjawab dan belum diizinkan') +
@@ -45,7 +45,7 @@ export const points: Point[] = [
           ['Tunjukkan layar bertuliskan Lunas kepada petugas, palang akan dibukakan.', 'Apa yang bisa dilakukan sekarang juga.'],
           ['Kami sedang menanganinya dan akan memberi kabar lagi pukul 17.15, selesai atau belum.', 'Janji yang bisa ditepati, apa pun hasil pencariannya.']) +
         p('Tidak ada dugaan yang bisa meleset. Tidak ada janji jam selesai. Setiap kalimat sudah benar saat itu juga. “Tidak ada,” katanya akhirnya.',
-          'Kamu mengirimnya ke semua percakapan yang terbuka, ke halaman bantuan, dan ke pengelola gedung. Gangguannya tidak berkurang sedikit pun, tetapi kotak masukmu berubah. Pertanyaan yang sama mulai jarang. Seorang pengemudi menulis bahwa ia baru sadar ada petugas di sebelah kanannya. Pengelola membalas dengan satu kata: “Siap.”',
+          'Kamu mengirimnya ke semua percakapan yang terbuka, ke halaman bantuan, dan ke pengelola gedung. Gangguannya tidak berkurang sedikit pun, tetapi kotak masukmu berubah. Orang masih mengantre, palangnya masih diam, dan programmer di seberang masih mencari. Yang bergeser adalah cara orang menunggu. Pertanyaan yang sama mulai jarang. Seorang pengemudi menulis bahwa ia baru sadar ada petugas di sebelah kanannya. Pengelola membalas dengan satu kata: “Siap.”',
           'Menulisnya butuh dua menit. Bahannya sudah tersedia seperempat jam sebelumnya.') },
       { id: 'utang', title: 'Alarm pukul 17.10', body:
         p('Kalimat terakhir punya akibat. Sekarang kalian berutang kabar pukul 17.15. Kamu memasang alarm lima menit sebelumnya, dan kalian sepakat bahwa saat alarm berbunyi kamu boleh menyela siapa pun dengan satu pertanyaan: “Apa yang sudah pasti?”') +
@@ -53,7 +53,7 @@ export const points: Point[] = [
           ['17.15', 'Versi sebelumnya sudah dipasang lagi. Palang di lima gedung sedang diperiksa. Petugas tetap membantu. Kabar lagi 17.30.'],
           ['17.30', 'Semua palang normal. Sembilan orang membayar dua kali dan akan dihubungi satu per satu. Kabar lagi Senin siang.']) +
         p('Beberapa menit setelah kabar kedua itu, pelapor pertama akhirnya membalas. “Saya yang bayar dua kali. Terima kasih sudah dikabari.”',
-          'Harga jadwal ini adalah kewajiban. Kabarnya tetap harus berangkat pada jamnya, termasuk ketika isinya hanya “belum ada perubahan”. Satu jam yang terlewat akan mengembalikan semua orang ke pertanyaan pertama.') },
+          'Harga jadwal ini adalah kewajiban. Kabarnya tetap harus berangkat pada jamnya, termasuk ketika isinya hanya “belum ada perubahan”. Satu jam yang terlewat akan mengembalikan semua orang ke pertanyaan pertama. Pengatur sempat khawatir alarmmu akan mengganggu. Memang mengganggu, sekitar satu menit setiap kali, dan sebagai gantinya kamu tidak perlu bertanya di antara jam-jam itu.') },
       { id: 'pola', title: 'Yang tersisa di tepi monitor', body:
         p('Senin pagi kamu menempelkan tiga kata: dampak, tindakan, waktu. Penyebab sengaja tidak mendapat tempat, karena menarik dugaan jauh lebih sulit daripada menundanya. Dengan tiga kata itu, sore yang sama bisa berjalan berbeda.') +
         vs('Kalau polanya sudah ada pada Jumat itu', 'Yang terjadi', 'Yang mungkin terjadi',
@@ -81,11 +81,11 @@ export const points: Point[] = [
     sections: [
       { id: 'salin', title: 'Salin, isi, kirim', body:
         quote('“Sejak sekitar pukul [jam], [siapa] tidak bisa [melakukan apa]. Untuk sementara, [yang bisa dilakukan sekarang]. Kami sedang menanganinya dan akan memberi kabar lagi pukul [jam], selesai atau belum.”') +
-        p('Sebelum mengirim, baca sekali dengan suara pelan. Hapus semua yang masih dugaan. Kalau ada jam selesai, ganti dengan jam kabar berikutnya. Setelah terkirim, pasang alarm lima menit sebelum jam itu.') },
+        p('Sebelum mengirim, baca sekali dengan suara pelan. Hapus semua yang masih dugaan. Kalau tidak ada yang bisa dilakukan pengguna, tulis terus terang bahwa untuk sementara belum ada jalan lain. Kalau ada jam selesai, ganti dengan jam kabar berikutnya. Setelah terkirim, pasang alarm lima menit sebelum jam itu.') },
       { id: 'inti', title: 'Tiga hal yang membuat kotak itu bekerja', body:
-        ol(b('Kabar berbeda dari jawaban.') + ' Jawaban menunggu penyebab. Kabar hanya membutuhkan apa yang sudah terlihat, dan kamu hampir selalu sudah memilikinya.',
-          b('Diam ikut berbicara.') + ' Dari luar, tim yang sibuk dan tim yang tidak peduli tampak sama. Satu kalimat sudah cukup untuk membedakannya.',
-          b('Jam yang ditepati membangun kepercayaan.') + ' Kamu tidak menguasai kapan perbaikannya selesai. Kamu menguasai kapan pesan berikutnya dikirim.') },
+        ol(b('Kabar berbeda dari jawaban.') + ' Jawaban menunggu penyebab. Kabar hanya membutuhkan apa yang sudah terlihat, dan kamu hampir selalu sudah memilikinya. Pertanyaan pembukanya: apa yang tidak bisa dilakukan orang saat ini?',
+          b('Diam ikut berbicara.') + ' Dari luar, tim yang sibuk dan tim yang tidak peduli tampak sama. Satu kalimat sudah cukup untuk membedakannya. Tanpa kalimat itu, orang akan mengarang penjelasannya sendiri, dan karangan itu lebih sulit diluruskan daripada dicegah.',
+          b('Jam yang ditepati membangun kepercayaan.') + ' Kamu tidak menguasai kapan perbaikannya selesai. Kamu menguasai kapan pesan berikutnya dikirim. Dua kabar biasa yang datang tepat waktu lebih dipercaya daripada satu kabar indah yang terlambat.') },
       { id: 'putaran', title: 'Selama gangguannya belum selesai', body:
         cycle('Putaran kabar', 'Putarannya berhenti setelah kabar penutup, dan tidak berhenti hanya karena perbaikannya selesai.', 'Orang yang menunggu',
           ['Kumpulkan', 'tanyakan apa yang sudah pasti.'],

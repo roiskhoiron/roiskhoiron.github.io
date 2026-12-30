@@ -61,7 +61,7 @@ export const points: Point[] = [
         p('Kalimat terakhir itu mengubah segalanya. Kamu tidak mengajak berdebat soal selera menulis. Kamu mengajak membuka kotak masuk.') },
       { id: 'terjadi', title: 'Apa yang sebenarnya sedang terjadi', body:
         p('Kalian berdua membayangkan pembaca yang berbeda. Rekanmu membayangkan dirinya: orang yang membaca “resep ditolak” dan langsung ingin tahu layanan mana yang gagal. Kamu membayangkan seseorang di kursi tunggu apotek dengan anak yang demam di pangkuannya.',
-          'Dua pembaca itu sama-sama ada. Hanya saja, yang pertama duduk di ruanganmu dan bisa bertanya langsung. Yang kedua hanya menerima satu pesan. Kabar untuk umum ditulis bagi orang kedua, sedangkan orang pertama dilayani lewat catatan teknis tim.') },
+          'Dua pembaca itu sama-sama ada. Hanya saja, yang pertama duduk di ruanganmu dan bisa bertanya langsung. Yang kedua hanya menerima satu pesan. Kabar untuk umum ditulis bagi orang kedua, sedangkan orang pertama dilayani lewat catatan teknis tim. Kalau keduanya dipaksa berbagi satu pesan, yang kalah biasanya orang yang sedang terburu-buru, karena kalimat untuknya terkubur di bawah istilah yang tidak ia kenal. Padahal pesan itu dikirim terutama untuk dirinya.') },
       { id: 'hitung', title: 'Hitung pertanyaannya bersama', body:
         p('Buka percakapan kemarin dan golongkan setiap pertanyaan. Kegiatan ini hanya butuh beberapa menit, dan hasilnya lebih meyakinkan daripada pendapat siapa pun.') +
         table(['Yang ditanyakan', 'Contoh jumlah', 'Dijawab oleh'],
@@ -110,7 +110,7 @@ export const points: Point[] = [
         p('Bayangkan orang yang sedang mengajukan perpanjangan paspor lewat aplikasi, lalu unggahan fotonya selalu gagal. Selama belum ada pengakuan, ia mengira fotonya yang salah. Ia memotret ulang, ganti baju, mencari dinding putih. Satu kalimat tentang dampak menghentikan semua usaha yang sia-sia itu.') },
       { id: 'kendali', title: 'Kendali kecil di tengah hal yang tidak bisa diatur', body:
         p('Kebutuhan kedua sering diremehkan. Orang yang tertahan tidak bisa memperbaiki sistemmu. Ia bisa menentukan apa yang ia lakukan sekarang, asal diberi pilihan yang nyata.',
-          'Pilihannya tidak perlu hebat. “Data yang sudah diisi tersimpan, kamu bisa menutup aplikasi dan melanjutkan nanti” adalah tindakan. “Kalau berangkat dalam tiga hari, datang langsung ke kantor dengan berkas asli” juga tindakan, dan ditujukan kepada orang yang paling terdesak. Bahkan “tidak ada yang perlu dilakukan” menenangkan, karena mengizinkan orang untuk berhenti berusaha.') },
+          'Pilihannya tidak perlu hebat. “Data yang sudah diisi tersimpan, kamu bisa menutup aplikasi dan melanjutkan nanti” adalah tindakan. “Kalau berangkat dalam tiga hari, datang langsung ke kantor dengan berkas asli” juga tindakan, dan ditujukan kepada orang yang paling terdesak. Bahkan “tidak ada yang perlu dilakukan” menenangkan, karena mengizinkan orang untuk berhenti berusaha. Pilihan yang ditulis dengan jelas juga membagi orang dengan sendirinya: yang santai menunggu di rumah, yang terdesak berangkat ke kantor, dan antrean di loket tetap masuk akal.') },
       { id: 'dugaan', title: 'Kenapa dugaan merusak kabar berikutnya', body:
         p('Setiap kabar yang kamu kirim melakukan dua hal: menyampaikan isi, dan mengajari orang seberapa bisa kamu dipercaya. Pelajaran kedua ini bertahan lebih lama.') +
         dots('Kepercayaan setelah beberapa kabar', 'Titik menggambarkan arah perubahannya, bukan hasil pengukuran.',
@@ -146,7 +146,7 @@ export const points: Point[] = [
       { id: 'masuk-akal', title: 'Dari niat yang baik', body:
         p('Kebiasaan ini biasanya tumbuh setelah pengalaman buruk. Timmu pernah diam terlalu lama, orang marah, lalu dibuat aturan: apa pun yang terjadi, umumkan. Aturan yang tegas terasa aman, karena tidak ada lagi yang harus menimbang.',
           'Sekarang bayangkan aplikasi perpustakaan daerah dengan puluhan ribu anggota. Selasa malam, pencarian katalog melambat selama tiga menit pada pukul 23.40. Pagi harinya semua anggota menerima pemberitahuan: “Kami mengalami gangguan pada layanan pencarian. Layanan sudah normal. Mohon maaf atas ketidaknyamanan ini.”',
-          'Hampir semua penerimanya sedang tidur pada jam itu. Bagi mereka, pesan ini justru kabar pertama bahwa ada sesuatu yang rusak.') },
+          'Hampir semua penerimanya sedang tidur pada jam itu. Bagi mereka, pesan ini justru kabar pertama bahwa ada sesuatu yang rusak. Sebagian bertanya-tanya apakah pinjamannya ikut terhapus, lalu menelepon petugas yang baru membuka pintu dan belum tahu apa-apa soal semalam.') },
       { id: 'harga', title: 'Yang ikut terkirim bersama pengumuman', body:
         receipt('Biaya satu pengumuman yang tidak perlu', 'Tidak satu pun tampak di hari pengirimannya.', 'kabar penting berikutnya tidak dibaca',
           ['Orang yang tidak kena ikut cemas', 'pertanyaan baru di kotak masuk'],
