@@ -1,4 +1,4 @@
-import { p, ul, ol, b, c, quote, table, vs, checks, story, chat, iceberg, anatomy, quad, range, fig, node, arr, row, ask, loop } from '../../blog-html';
+import { p, ul, ol, b, quote, table, vs, checks, story, chat, iceberg, anatomy, quad, range, fig, node, arr, row, ask, loop } from '../../blog-html';
 import type { Point } from '../../points';
 
 export const points: Point[] = [
@@ -31,6 +31,9 @@ export const points: Point[] = [
       { id: 'beda', title: 'Saat kamu tidak setuju', body:
         p('Di antara komentar kerapian, ada satu yang menurutmu keliru. Pemeriksa meminta fungsi bantu dipindah ke berkas terpisah, dan kamu merasa lebih mudah dibaca kalau berdekatan. Kamu menulis alasannya dalam dua kalimat, lalu bertanya, “Apakah tim punya kebiasaan tertentu soal ini?”',
           'Ternyata punya, dan ada sebabnya: berkas bantu dipakai juga oleh tim lain. Kamu mengikutinya. Tidak ada yang kalah. Kamu menyampaikan pendapat, mendapat informasi yang belum kamu miliki, lalu berubah pikiran dengan alasan yang jelas.') },
+      { id: 'pemeriksa', title: 'Membantu orang lain agar tidak membela diri', body:
+        p('Kalau kamu yang bertanya, satu tambahan kecil bisa mencegah tiga alinea pembelaan. Sebutkan kenapa kamu ingin tahu. “Kenapa di setiap huruf?” mudah terdengar sebagai teguran. “Kenapa di setiap huruf? Aku khawatir pesan salahnya muncul terlalu cepat” terdengar seperti orang yang sedang berpikir bersama.',
+          'Dan ketika seseorang menjawab “aku belum tahu”, balaslah dengan penjelasan yang ramah. Cara kamu memperlakukan pengakuan pertamanya menentukan apakah akan ada pengakuan kedua.') },
       { id: 'harga', title: 'Harganya', body:
         p('Cara ini tidak gratis. Mengganti cara menyimpan nominal menyentuh tiga berkas dan memakan satu hari. Halaman yang dijanjikan hari Rabu baru masuk hari Jumat, dan kamu harus mengabarkan perubahan itu.',
           'Yang lebih berat, kamu menulis “belum memikirkan alasannya” di tempat yang bisa dibaca seluruh tim. Mungkin kalimat itulah yang paling lama kamu pandangi sebelum mengirim. Rasa itu wajar. Ada tim yang memang belum aman untuk kalimat seperti ini. Kalau pengakuan jujur di timmu biasa dipakai untuk mengejek, tanyakan lewat pesan pribadi kepada orang yang kamu percaya, dan bicarakan suasananya dengan ketua tim.') },
@@ -81,6 +84,10 @@ export const points: Point[] = [
       { id: 'terlanjur', title: 'Kalau sudah terkirim', body:
         p('Tidak perlu panik, dan tidak perlu menghapusnya diam-diam. Tambahkan satu balasan di bawahnya: “Maaf, tadi belum menjawab pertanyaannya. Aku meniru fitur tiket masuk. Menurutmu lebih aman dipindah ke server?”',
           'Kalimat itu biasanya langsung melonggarkan suasana. Orang jarang mengingat balasan pertama yang defensif kalau balasan keduanya membantu.') },
+      { id: 'bacakan', title: 'Kalau kamu masih ragu', body:
+        p('Kadang setelah sepuluh menit pun kamu tidak yakin apakah balasanmu terdengar ketus. Bacakan keras-keras dengan suara paling datar yang kamu bisa. Kalimat yang memuat sindiran biasanya terasa mengganjal di lidah, bahkan tanpa nada.',
+          'Cara kedua adalah meminjam mata orang lain. Kirim ke rekan yang tidak terlibat: “Kalau kamu yang bertanya, jawaban ini menolong tidak?” Jangan tanya apakah kalimatnya sopan, karena hampir semua orang akan menjawab sopan. Tanyakan apakah pertanyaannya terjawab.') +
+        p('Cara ketiga paling sederhana. Datangi mejanya, atau telepon. Pertanyaan tentang tarif parkir yang butuh enam baris tulisan sering selesai dalam satu menit obrolan. Setelahnya, tulis hasilnya di komentar supaya orang berikutnya tidak perlu bertanya lagi.') },
       { id: 'berguna', title: 'Alasan yang boleh tinggal', body:
         p('Ada bagian dari enam baris itu yang mungkin layak disimpan. Kalau tenggat memang memaksa kalian memilih, sebutkan sebagai pertimbangan: “Memindahkan ke server butuh dua hari. Boleh kubuat tiket terpisah, dan versi ini dipakai di satu lokasi dulu?”',
           'Alasannya sama, waktunya sama. Yang berubah adalah gunanya: sekarang orang lain bisa memutuskan sesuatu dengannya.') },
@@ -109,6 +116,10 @@ export const points: Point[] = [
           ['Aku mengerti urutannya bisa berubah,', 'Bagian yang sudah kamu pahami, supaya tidak dijelaskan ulang.'],
           ['tapi belum tahu kapan itu terjadi. Ada contohnya?', 'Tepi yang gelap, berbentuk pertanyaan.']) +
         p('Menulis potongan kedua sering membuatmu menemukan jawabannya sendiri. Kalau begitu, kamu cukup mengirim jawabannya dan meminta diperiksa.') },
+      { id: 'catat', title: 'Simpan jawabannya di luar kepalamu', body:
+        p('Penjelasan yang datang lewat kolom komentar akan terkubur begitu kodenya digabungkan. Pindahkan ke tempat yang bisa kamu temukan lagi, cukup dua baris: apa aturannya, dan apa yang terjadi kalau dilanggar.') +
+        quote('“Daftar berhalaman selalu diberi urutan yang tetap. Kalau tidak, buku bisa muncul dua kali atau terlewat di halaman berikutnya.”') +
+        p('Kalau aturannya berlaku untuk seluruh tim, usulkan masuk ke panduan bersama. Orang baru berikutnya akan membacanya di hari pertama, dan pemeriksamu tidak perlu menjelaskan hal yang sama untuk kesekian kali. Satu pengakuan kecil bisa menghemat waktu banyak orang.') },
       { id: 'lain', title: 'Di bengkel dan di dapur', body:
         p('Pemagang di bengkel yang berkata “sudah, sudah bisa” akan dibiarkan bekerja sendiri. Pemagang yang berkata “aku tahu bautnya harus kencang, tapi tidak tahu seberapa” akan dipegang tangannya, lalu diperlihatkan rasa berhenti yang tepat. Kepala bengkelnya sama. Ia hanya menanggapi apa yang diperlihatkan kepadanya.',
           'Pengetahuan yang paling berguna sering berbentuk seperti itu, yaitu rasa, kebiasaan, dan pengecualian. Tidak ada di buku panduan, dan keluar hanya ketika seseorang bertanya sambil menunjuk.') },
@@ -160,6 +171,10 @@ export const points: Point[] = [
         quote('“Nomor induk kubuat opsional karena murid pindahan baru mendapatnya bulan depan. Ada hal lain yang rusak kalau kosong?”') +
         p('Tidak ada kata “tapi”, tidak ada permintaan maaf yang berlebihan. Pemeriksa sekarang punya fakta yang tadinya hanya ada di kepalamu. Jawabannya mungkin, “Oh, kalau begitu tandai saja sebagai menyusul.” Usul ketiga seperti itu sering lebih baik daripada dua usul pertama.',
           'Kalau setelah dua putaran kalian masih berbeda, jangan berpanjang-panjang di kolom komentar. Ajak bicara langsung lima menit, atau minta orang ketiga memutuskan. Setelah diputuskan, kerjakan dengan sungguh-sungguh.') },
+      { id: 'sungkan', title: 'Kalau rasa sungkannya masih besar', body:
+        p('Mulailah dari bentuk yang paling ringan, yaitu bertanya sebelum mengubah: “Sebelum kuubah, aku mau pastikan murid pindahan tetap bisa didaftarkan. Bagaimana caranya?” Kamu tidak menolak apa pun. Kamu hanya menaruh fakta di atas meja, dan membiarkan orang yang lebih lama di sana melihatnya.',
+          'Kamu juga bisa memilih salurannya. Pesan pribadi terasa lebih aman daripada kolom komentar yang dibaca semua orang. Setelah sepakat, tulis hasilnya di kolom komentar supaya alasannya tidak hilang.') +
+        p('Setelah dua atau tiga kali, kamu akan melihat bagaimana tim itu menanggapi perbedaan. Kebanyakan akan menjawab biasa saja. Kalau setiap pertanyaan dibalas dengan “ikuti saja”, itu pun informasi penting tentang tempatmu bekerja, dan layak dibicarakan dengan atasanmu.') },
       { id: 'berubah', title: 'Siap juga untuk berubah pikiran', body:
         p('Keberanian berbeda pendapat datang satu paket dengan kesediaan untuk kalah. Kalau jawabannya masuk akal, katakan: “Oh, itu belum kepikiran. Kuubah sekarang.” Orang yang bisa mengatakan kalimat itu akan lebih mudah didengar pada kesempatan berikutnya.',
           'Hitung juga seberapa sering kamu membantah. Kalau hampir setiap komentar kamu debat, mungkin yang sedang bekerja adalah rasa tersinggung. Kalau tidak pernah sekali pun, mungkin ada yang sedang kamu telan.') },
@@ -210,6 +225,9 @@ export const points: Point[] = [
           'Yang belum kupahami kusebut dengan jelas bagiannya.',
           'Penolakanku punya alasan yang bisa diperiksa orang lain.',
           'Aku tidak keberatan kalau seluruh tim membacanya.') },
+      { id: 'lanjut', title: 'Kalau pemeriksa menjawab lagi', body:
+        p('Satu balasan jarang menutup semuanya. Untuk komentar ketiga tadi, pemeriksa mungkin menulis, “Dua petugas loket yang memanggil nomor berikutnya pada detik yang sama.” Sekarang bagian gelapnya terang, dan kamu kembali ke pertanyaan pertama di gambar: apakah aku paham? Ya. Apakah aku setuju? Ya.',
+          'Balasanmu berpindah bentuk: “Paham. Berarti nomor berikutnya harus diambil dan ditandai dalam satu langkah di basis data. Kukerjakan sekarang.” Menyebut ulang pemahamanmu seperti itu memberi pemeriksa kesempatan mengoreksi sebelum kamu menulis kodenya. Kalau ia menjawab “persis”, kamu bisa bekerja dengan tenang.') },
       { id: 'salah', title: 'Tiga balasan yang sebaiknya dihindari', body:
         vs('Perbaikan kecil pada balasan', 'Kurang menolong', 'Lebih menolong',
           ['“Done”, padahal baru separuh', '“Halaman ambil nomor selesai. Halaman loket besok.”'],
@@ -263,6 +281,9 @@ export const points: Point[] = [
           ['Fakta yang belum diketahui orang', 'Takut dianggap membantah', 'Sampaikan'],
           ['Pertanyaan yang terasa bodoh', 'Malu', 'Tanyakan']) +
         p('Dua baris terakhir adalah kerugian yang tidak terlihat. Tidak ada seorang pun yang tahu bahwa kamu punya informasi itu, jadi tidak ada yang akan menanyakannya.') },
+      { id: 'penerima', title: 'Dan draf yang ditujukan kepadamu', body:
+        p('Orang lain juga menghapus draf sebelum membalasmu. Kamu tidak akan pernah membacanya, tetapi kadang ada jejaknya: tanda “sedang mengetik” yang lama lalu hilang, atau jawaban “oke” yang terlalu pendek untuk pertanyaanmu.',
+          'Kalau kamu melihat jejak itu, tanyakan apakah komentarmu tadi terdengar lebih keras daripada maksudmu. “Pertanyaanku tadi sungguh ingin tahu, ya, bukan teguran” sering membuat orang berani menulis versi yang tadinya ia hapus.') },
       { id: 'pola', title: 'Tulis polamu dalam satu kalimat', body:
         p('Setelah satu atau dua contoh, coba lengkapi: “Aku cenderung membela diri ketika [pancingan], dan yang menolongku adalah [penahan].” Misalnya, “Aku cenderung membela diri ketika ditanya di depan banyak orang, dan yang menolongku adalah membacanya sekali lagi dari HP.”',
           'Kalimat itu tidak perlu ditunjukkan kepada siapa pun. Kalau kamu nyaman, ia berguna juga untuk rekan dekatmu. Orang yang tahu bahwa kamu kaget ditanya di forum terbuka mungkin akan mengirim pertanyaannya langsung kepadamu.') },
