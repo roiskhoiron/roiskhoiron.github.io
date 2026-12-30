@@ -20,7 +20,8 @@ export const points: Point[] = [
         vs('Mengandalkan ingatan atau berkas', 'Di kepala', 'Di berkas',
           ['Muncul saat kamu sudah senang', 'Bisa dibuka saat kamu lesu'],
           ['Makin lama makin umum: “dulu seru”', 'Tetap spesifik: kursi miring, nama di layar'],
-          ['Berubah mengikuti cerita terakhirmu', 'Kalimatnya masih yang dulu']) },
+          ['Berubah mengikuti cerita terakhirmu', 'Kalimatnya masih yang dulu']) +
+        p('Ada keuntungan kedua yang datang belakangan. Setelah beberapa tahun, orang cenderung menceritakan ulang hidupnya supaya masuk akal dari sudut hari ini. Kalimat lama menahan kecenderungan itu dengan lembut. Ia mengingatkan bahwa semuanya dulu lebih kebetulan, lebih lucu, dan lebih ringan daripada versi yang biasa kamu ceritakan.') },
       { id: 'isi', title: 'Apa yang ditulis', body:
         p('Alasan pertama jarang berbentuk alasan. Kalau kamu bertanya “kenapa aku mulai?”, yang keluar adalah jawaban wawancara kerja: suka memecahkan masalah, tertarik teknologi. Tidak salah, dan tidak menyalakan apa-apa.',
           'Tulis kejadiannya. Tempatnya, apa yang muncul di layar, siapa yang kamu panggil, apa yang kamu lakukan sesudahnya. Pembacanya nanti cukup pintar untuk menemukan maknanya sendiri, sebab pembacanya kamu.') +
@@ -38,7 +39,8 @@ export const points: Point[] = [
         p('Baris keempat perlu ditegaskan. Memaksa diri mengingat masa kecil sambil kurang tidur akan membuat kenangan itu ikut terasa seperti tuntutan. Simpan ia untuk hari yang layak.') },
       { id: 'wajib', title: 'Tidak ada utang kepada diri yang dulu', body:
         p('Mungkin sekarang kamu bekerja karena gajinya, karena jamnya cocok dengan jam sekolah anak, atau karena suka rekan-rekanmu. ' + b('Alasan pertama tidak wajib menjadi alasan sekarang.') + ' Anak di bilik warnet itu tidak menagih apa pun. Ia hanya senang komputernya menurut.',
-          'Kalau kamu merasa nyaman memperlakukan kode sebagai pekerjaan biasa, dan bahagiamu ada di kebun atau lapangan futsal, tidak ada yang perlu diperbaiki. Berkas itu tetap boleh ada, seperti foto lama di dompet orang yang hidupnya sudah berpindah kota.') },
+          'Kalau kamu merasa nyaman memperlakukan kode sebagai pekerjaan biasa, dan bahagiamu ada di kebun atau lapangan futsal, tidak ada yang perlu diperbaiki. Berkas itu tetap boleh ada, seperti foto lama di dompet orang yang hidupnya sudah berpindah kota.') +
+        p('Berkas itu juga tidak meminta kamu bertahan di pekerjaan ini. Orang bisa berpindah menjadi guru, petani, atau penjual kopi, dan tetap tersenyum membaca tentang kursi yang miring.') },
       { id: 'mulai', title: 'Dua hal kecil pekan ini', body:
         ol('Tulis tiga kalimat tentang program pertamamu yang jalan. Tempatnya, isi layarnya, siapa yang kamu panggil. Beri waktu sepuluh menit, jangan disunting.',
           'Sisihkan satu jam untuk membuat sesuatu yang tidak berguna. Berhenti saat jamnya habis, jadi atau tidak.') +
@@ -56,7 +58,8 @@ export const points: Point[] = [
       { id: 'layar', title: 'Berkas yang salah tempat', body:
         p('Kalian sudah satu jam memburu bug yang hanya muncul pada tanggal 31. Kamu membuka folder untuk mencari catatan uji coba. Di antara tangkapan layar dan berkas log, ada alasan.txt.',
           '“Ini dokumentasi apa?” tanya rekanmu.',
-          'Ada tiga detik yang panjang. Kamu bisa menjawab “bukan apa-apa” dan menutup foldernya. Bug tanggal 31 masih menunggu. Atau kamu bisa membukanya.') },
+          'Ada tiga detik yang panjang. Kamu bisa menjawab “bukan apa-apa” dan menutup foldernya. Bug tanggal 31 masih menunggu. Atau kamu bisa membukanya.') +
+        p('Bisa juga berkasnya berbeda: foto lama, daftar hal yang ingin dicoba, atau surat pendek untuk dirimu sendiri. Rasanya sama. Ada sesuatu yang tidak dimaksudkan untuk ditonton, dan sekarang ada penontonnya.') },
       { id: 'malu', title: 'Kenapa rasanya malu', body:
         p('Isinya cuma tiga kalimat tentang sebuah sore di lab komputer sekolah. Tidak ada rahasia di sana. Namun kalian berdua terbiasa saling memperlihatkan hasil, dan jarang memperlihatkan alasan. Membuka berkas itu seperti menerima tamu saat rumah belum disapu.',
           'Rasa malunya juga punya sebab yang lebih khusus. Di tempat kerja, orang yang sedang butuh pengingat bisa terlihat seperti orang yang sedang goyah. Kamu khawatir ia menyimpulkan bahwa kamu ingin berhenti.') +
@@ -66,7 +69,8 @@ export const points: Point[] = [
             ['Buka dan bacakan', 'Lalu tanya punyanya.'],
             ['Lewatkan', '“Catatan pribadi. Yuk, tanggal 31.”'],
             ['Tunda', '“Nanti kuceritakan pas makan siang.”']], 1) +
-        p('Kotak kiri bawah sama terhormatnya dengan yang lain. Catatan pribadi memang pribadi, dan kamu tidak perlu membukanya demi keakraban.') },
+        p('Kotak kiri bawah sama terhormatnya dengan yang lain. Catatan pribadi memang pribadi, dan kamu tidak perlu membukanya demi keakraban.') +
+        p('Sebagian kekhawatiran itu masuk akal, sebab kamu yang paling tahu suasana di tempatmu. Tetapi coba ingat, apa yang kamu pikirkan saat melihat rekan menyimpan foto anaknya di layar? Kemungkinan besar kamu hanya merasa ia lebih mudah didekati.') },
       { id: 'buka', title: 'Kalau kamu membukanya', body:
         chat('Dari tiga kalimat ke satu cerita', 'Percakapan contoh.',
           { who: 'Kamu', text: 'Ini soal program pertamaku. Kalkulator. Salah semua kalau angkanya negatif.', me: true },
@@ -74,14 +78,16 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Soalnya waktu itu aku lari ke kantin buat manggil teman, cuma buat lihat 2 + 2.', me: true },
           { who: 'Rekan', text: 'Hahaha. Punyaku dulu di HP adikku. Nggak ada yang percaya itu buatanku.' }) +
         p('Yang dibagikan hanya sebuah kejadian, dan kejadian mengundang kejadian lain. Seandainya kamu menjawab dengan kesimpulan, misalnya “buat jaga motivasi”, percakapannya mungkin berhenti di anggukan sopan.',
-          'Perhatikan juga bahwa rekanmu kini punya cerita yang tidak pernah kamu dengar selama bertahun-tahun duduk bersebelahan.') },
+          'Perhatikan juga bahwa rekanmu kini punya cerita yang tidak pernah kamu dengar selama bertahun-tahun duduk bersebelahan.') +
+        p('Hal kecil seperti ini berguna juga untuk pekerjaan. Orang yang pernah saling menertawakan program pertamanya akan lebih mudah berkata “aku nggak ngerti bagian ini” ketika memburu bug berikutnya. Kalian sudah pernah melihat satu sama lain sebagai pemula.') },
       { id: 'tanda', title: 'Tanda untuk melanjutkan atau berhenti', body:
         table(['Yang kamu lihat', 'Yang sebaiknya kamu lakukan'],
           ['Ia bertanya balik atau bercerita', 'Dengarkan sampai habis, bugnya bisa menunggu lima menit'],
           ['Ia tertawa ramah', 'Lanjutkan sebentar, lalu kembali bekerja'],
           ['Ia melirik jam', 'Tutup dengan ringan: “Lanjut nanti”'],
           ['Ia mendadak diam', 'Mungkin ia sedang butuh bicara. Tanyakan setelah sesi selesai']) +
-        p('Baris terakhir mudah terlewat. Pertanyaan tentang alasan pertama kadang mengenai orang yang sedang mempertanyakan alasannya sendiri. Kamu tidak perlu menjadi penasihat. Cukup katakan nanti, saat hanya berdua, “Tadi kamu diam. Lagi berat, ya?”') },
+        p('Baris terakhir mudah terlewat. Pertanyaan tentang alasan pertama kadang mengenai orang yang sedang mempertanyakan alasannya sendiri. Kamu tidak perlu menjadi penasihat. Cukup katakan nanti, saat hanya berdua, “Tadi kamu diam. Lagi berat, ya?”') +
+        p('Kalau ia ternyata menjawab “aku nggak punya cerita kayak gitu, aku kerja ya kerja”, terima saja. Itu juga cerita, dan sering diucapkan oleh orang yang sangat bisa diandalkan.') },
       { id: 'sepuluh', title: 'Sepuluh menit sesudahnya', body:
         story('Kembali ke tanggal 31', 'Contoh urutan yang tidak merusak pekerjaan maupun ceritanya.',
           { at: 'Menit 0', title: 'Tertawa', text: 'Biarkan ceritanya selesai tanpa pelajaran.' },
@@ -113,7 +119,8 @@ export const points: Point[] = [
           { name: 'Keahlian', does: 'Diandalkan untuk masalah yang sulit.', without: 'hari-hari terasa bisa digantikan siapa saja' },
           { name: 'Rekan', does: 'Orang yang membuat Senin tertahankan.', without: 'pekerjaan yang sama terasa dua kali lebih panjang' },
           { name: 'Penasaran', does: 'Ingin tahu apa yang terjadi kalau baris ini diubah.', without: 'semuanya mungkin tidak pernah dimulai' }) +
-        p('Gambar ini berguna saat salah satu lapisan retak. Kalau rekan kesayanganmu pindah dan tiba-tiba pekerjaan terasa kosong, kamu tahu lapisan mana yang hilang. Kodenya mungkin tidak berubah sama sekali.') },
+        p('Gambar ini berguna saat salah satu lapisan retak. Kalau rekan kesayanganmu pindah dan tiba-tiba pekerjaan terasa kosong, kamu tahu lapisan mana yang hilang. Kodenya mungkin tidak berubah sama sekali.') +
+        p('Coba gambar lapisanmu sendiri. Kalau hanya ada satu lapis, seluruh berat bertumpu di sana, dan satu kabar buruk bisa merobohkannya. Menambah satu lapis kecil, misalnya seorang rekan yang enak diajak bertukar pikiran, sering lebih mudah daripada mencari alasan besar yang baru.') },
       { id: 'bersalah', title: 'Rasa bersalah yang salah alamat', body:
         p('Banyak orang di pekerjaan ini merasa harus mencintainya. Ketika ditanya kenapa menjadi programmer, jawaban “karena gajinya” diucapkan sambil tertawa, seolah pengakuan. Padahal orang yang bekerja supaya adiknya bisa kuliah punya alasan yang sama kuatnya dengan orang yang ingin membuat gim.',
           'Alasan yang praktis bahkan punya kelebihan: ia tidak bergantung pada suasana hati. Pada hari ketika kode terasa membosankan, tagihan sekolah tetap masuk akal.') +
@@ -171,7 +178,8 @@ export const points: Point[] = [
           ['Mengingat alasan pertama', 1, 'Simpan dulu untuk nanti.'],
           ['Akhir pekan tanpa laptop', 3, 'Kalau bebannya tidak menunggu di hari Senin.'],
           ['Bercerita kepada orang tepercaya', 4, 'Pikiran yang diucapkan jadi punya ukuran.'],
-          ['Bebannya benar-benar dikurangi', 5, 'Mengenai penyebabnya.']) },
+          ['Bebannya benar-benar dikurangi', 5, 'Mengenai penyebabnya.']) +
+        p('Pertanyaan kedua bisa kamu coba sungguhan dalam ukuran kecil. Titipkan satu tugas kepada rekan selama dua hari, lalu perhatikan pundakmu. Tubuh biasanya menjawab lebih cepat daripada pikiran yang sudah lama terbiasa berkata “masih kuat, kok”.') },
       { id: 'bicara', title: 'Membicarakan bebannya', body:
         p('Permintaan “aku capek” mudah dijawab dengan “semangat, ya”. Beri bentuk yang bisa diputuskan:') +
         quote('“Dua pekan ini aku lembur hampir setiap malam, dan kesalahanku mulai bertambah. Dari empat tugas ini, aku sanggup dua. Mana yang bisa digeser atau dibagi?”') +
@@ -203,7 +211,8 @@ export const points: Point[] = [
           ['Tubuh', 'Berdiri? Memanggil orang? Menjalankannya lagi?'],
           ['Sesudahnya', 'Kamu pulang jam berapa? Cerita kepada siapa?']) +
         p('Tidak ingat program yang paling pertama? Pakai yang pertama kali membuatmu lupa makan. Urutan sejarahnya tidak penting, tidak akan ada yang memeriksa arsip.',
-          'Kalau sebagian detailnya kamu ragukan, tulis “kalau tidak salah”. Kenangan yang jujur soal keraguannya lebih enak dibaca daripada kenangan yang terlalu lengkap.') },
+          'Kalau sebagian detailnya kamu ragukan, tulis “kalau tidak salah”. Kenangan yang jujur soal keraguannya lebih enak dibaca daripada kenangan yang terlalu lengkap.') +
+        p('Foto lama, kartu pelajar, atau pesan kepada teman sebangku bisa menolong. Satu pertanyaan pendek, “dulu lab kita catnya warna apa, ya?”, kadang memanggil pulang seluruh sore itu. Kalau temanmu ternyata mengingat versi yang berbeda, tulis versimu dan simpan versinya sebagai bonus.') },
       { id: 'contoh', title: 'Satu contoh, dua versi', body:
         p('Versi pertama yang keluar biasanya begini:') +
         quote('“Saat itulah saya menyadari bahwa teknologi dapat mengubah dunia dan saya ingin menjadi bagian darinya.”') +
@@ -213,7 +222,8 @@ export const points: Point[] = [
           ['Lab SMK, komputer nomor 12, kipasnya bunyi.', 'Tempat, sampai ke suaranya.'],
           ['Benar untuk Rp10.000 dan salah untuk Rp20.000.', 'Layarnya, lengkap dengan kegagalannya.'],
           ['Aku tidak jadi ikut futsal.', 'Perbuatan yang menceritakan perasaannya.']) +
-        p('Kalimat terakhir paling kuat, dan tidak menyebut satu pun kata perasaan. Orang yang rela melewatkan futsal demi membetulkan kembalian kantin tidak perlu menjelaskan bahwa ia senang.') },
+        p('Kalimat terakhir paling kuat, dan tidak menyebut satu pun kata perasaan. Orang yang rela melewatkan futsal demi membetulkan kembalian kantin tidak perlu menjelaskan bahwa ia senang.') +
+        p('Kalau punyamu lebih sederhana daripada contoh ini, bagus. “Kos lantai dua. Muncul tulisan error yang berbeda dari sebelumnya. Aku membeli es teh untuk merayakan” sudah memenuhi semua syaratnya.') },
       { id: 'tulis', title: 'Sepuluh menitnya', body:
         table(['Menit', 'Lakukan'],
           ['0–2', 'Pejamkan mata, cari ruangannya'],
@@ -221,14 +231,16 @@ export const points: Point[] = [
           ['6–8', 'Coret kalimat yang bisa diucapkan siapa saja'],
           ['8–9', 'Sisakan tiga. Bacakan pelan'],
           ['9–10', 'Simpan, tutup, jangan disunting lagi']) +
-        p('Pada menit keenam kamu akan menemukan setidaknya satu kalimat yang terdengar bijak. Itu yang dicoret lebih dulu.') },
+        p('Pada menit keenam kamu akan menemukan setidaknya satu kalimat yang terdengar bijak. Itu yang dicoret lebih dulu.') +
+        p('Jangan mengetiknya di aplikasi yang menawarkan perbaikan kalimat. Kata-kata yang agak kikuk adalah bagian dari rekamannya. Kalau tulisan ini terdengar terlalu mulus, kamu akan mengira orang lain yang menulisnya.') },
       { id: 'simpan', title: 'Menyimpannya supaya ditemukan', body:
         p('Letaknya menentukan apakah berkas ini akan hidup. Folder bernama “motivasi” akan dibuka sekali, lalu tidak pernah lagi.') +
         ul('Di folder kerja yang sering kamu buka, di antara berkas biasa. Pakai catatan pribadi, jangan ikut tersimpan ke repositori tim.',
           'Di belakang kartu nama, di dalam dompet.',
           'Sebagai pengingat di kalender yang muncul setahun sekali, pada tanggal acak.',
           'Di halaman pertama buku catatan baru, disalin setiap kali berganti buku.') +
-        p('Kalau laptopmu milik kantor, simpan salinannya di tempat milikmu sendiri. Laptop itu suatu hari akan dikembalikan, dan sayang kalau komputer nomor 12 ikut diserahkan bersamanya.') },
+        p('Kalau laptopmu milik kantor, simpan salinannya di tempat milikmu sendiri. Laptop itu suatu hari akan dikembalikan, dan sayang kalau komputer nomor 12 ikut diserahkan bersamanya.') +
+        p('Uji tempatnya dengan pertanyaan sederhana: apakah aku akan melewati tempat ini tanpa berniat mencarinya, kira-kira beberapa kali dalam setahun? Terlalu sering membuatnya menjadi latar belakang yang tidak terbaca. Terlalu jarang membuatnya hilang bersama perangkatnya.') },
       { id: 'cek', title: 'Periksa, lalu lupakan', body:
         checks('Berkasnya selesai kalau',
           'Ada tempat yang bisa dibayangkan orang asing.',
@@ -250,7 +262,8 @@ export const points: Point[] = [
       { id: 'isi', title: 'Lengkapi keduanya', body:
         quote('“Dulu aku mulai menulis kode karena ...”', '“Sekarang aku masih melakukannya karena ...”') +
         p('Isi yang pertama dengan cepat. Untuk yang kedua, tulis tiga jawaban, lalu lingkari yang paling membuatmu enggan memperlihatkannya kepada orang lain. Biasanya itu yang paling dekat dengan kenyataan.',
-          'Tidak ada jawaban yang lebih mulia. “Karena dekat dari rumah” setara dengan “karena ingin menolong orang”. Kalau kamu baru mulai belajar dan kalimat keduamu belum ada, isi dengan harapan: “Dua tahun lagi, semoga aku masih melakukannya karena ...”') },
+          'Tidak ada jawaban yang lebih mulia. “Karena dekat dari rumah” setara dengan “karena ingin menolong orang”. Kalau kamu baru mulai belajar dan kalimat keduamu belum ada, isi dengan harapan: “Dua tahun lagi, semoga aku masih melakukannya karena ...”') +
+        p('Beri jeda semalam sebelum membacanya lagi. Kalimat yang ditulis setelah hari yang buruk dan setelah hari yang menyenangkan bisa sangat berbeda, dan kamu perlu tahu mana yang sedang berbicara. Kalau besok masih terasa benar, lanjutkan ke pertanyaan berikutnya.') },
       { id: 'jarak', title: 'Pertanyaan pertama: sejauh apa jaraknya?', body:
         table(['Bentuk jaraknya', 'Yang mungkin sedang terjadi'],
           ['Hampir sama', 'Kamu beruntung, atau belum memeriksanya lagi sejak lama'],
@@ -281,7 +294,8 @@ export const points: Point[] = [
           b('Memperlihatkan kepada orang.') + ' Tunjukkan hasil pekerjaanmu kepada satu rekan setiap kali selesai, sekecil apa pun.',
           b('Membuat sesuai keinginan sendiri.') + ' Mintalah satu tugas yang caranya kamu tentukan penuh.',
           b('Belajar bersama teman.') + ' Ajak seseorang memperbaiki satu bug berdua.') +
-        p('Kalau tidak ada yang ingin kamu bawa, itu juga jawaban. Kalimat pertama boleh tetap tinggal di tempatnya sebagai cerita yang bagus.') },
+        p('Kalau tidak ada yang ingin kamu bawa, itu juga jawaban. Kalimat pertama boleh tetap tinggal di tempatnya sebagai cerita yang bagus.') +
+        p('Pilih yang paling murah untuk dicoba pekan ini, dan jangan mengambil dua sekaligus. Unsur yang kembali pelan-pelan lebih mudah bertahan daripada rencana besar untuk menjadi seperti dulu lagi.') },
       { id: 'langkah', title: 'Satu langkah', body:
         p('Tulis kedua kalimat itu dengan rapi, beri tanggal, dan simpan. Kemudian tanyakan hal yang sama kepada satu orang yang sudah lama bekerja denganmu:') +
         chat('Pertanyaan untuk jam makan siang', 'Contoh pembuka. Isi dulu bagianmu supaya ia tidak merasa diwawancarai.',

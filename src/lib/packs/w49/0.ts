@@ -12,7 +12,7 @@ export const points: Point[] = [
       { id: 'pintu', title: 'Untuk siapa tulisan ini', body:
         p('Tulisan ini untuk kamu yang masih berangkat kerja, masih membalas pesan, dan diam-diam bertanya apakah kamu masih mau melakukannya. Dari luar tidak ada yang tampak rusak. Di dalam, setiap hari terasa seperti naik tangga sambil membawa galon.',
           'Tidak ada ajakan untuk bertahan di sini, dan tidak ada ajakan untuk pergi. Yang ada adalah enam gagasan yang disusun seperti perjalanan, dari malam yang berat ke pagi yang lebih bisa dipakai berpikir. Masing-masing punya artikel lanjutan.',
-          'Satu hal lebih dulu. Kalau sekarang kamu merasa tidak aman dengan dirimu sendiri, tutup halaman ini dan hubungi seseorang yang kamu percaya, layanan darurat 119, atau IGD terdekat. Bacaan ini bisa menunggu sampai kamu ditemani seseorang.') +
+          'Satu hal lebih dulu. Kalau sekarang kamu merasa tidak aman dengan dirimu sendiri, tutup halaman ini dan hubungi seseorang yang kamu percaya, layanan darurat 119 (ekstensi 8 untuk kesehatan jiwa), atau IGD terdekat. Bacaan ini bisa menunggu sampai kamu ditemani seseorang.') +
         story('Peta perjalanannya', 'Kamu boleh masuk dari titik mana saja.',
           { at: '1', title: 'Malam yang berat', text: 'Rasa yang datang berulang mulai diperhatikan.', mood: 'down' },
           { at: '2', title: 'Semua orang tampak cepat', text: 'Kamu mengejar, dan makin lelah.', mood: 'down' },
@@ -85,7 +85,7 @@ export const points: Point[] = [
           'Jauhkan laptop kantor dan bisukan grup.',
           'Pilih satu orang untuk dikabari besok.',
           'Jangan memutuskan apa pun soal pekerjaan sebelum pagi.') +
-        p(b('Kalau ada pikiran untuk menyakiti diri atau kamu merasa tidak aman, jangan menunggu besok.') + ' Hubungi orang terdekat sekarang, layanan darurat 119, atau datang ke IGD terdekat. Kamu boleh membangunkan orang untuk ini.') },
+        p(b('Kalau ada pikiran untuk menyakiti diri atau kamu merasa tidak aman, jangan menunggu besok.') + ' Hubungi orang terdekat sekarang, layanan darurat 119 (ekstensi 8 untuk kesehatan jiwa, atau healing119.id), atau datang ke IGD terdekat. Kamu boleh membangunkan orang untuk ini.') },
       { id: 'enam', title: 'Enam gagasan, enam kalimat pengganti', body:
         p('Kepala yang lelah punya kalimat andalan. Ini pasangannya, untuk diucapkan pelan-pelan.') +
         vs('Mengganti kalimat di kepala', 'Yang biasa muncul', 'Yang lebih adil',

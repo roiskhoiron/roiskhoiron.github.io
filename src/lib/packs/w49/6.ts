@@ -146,7 +146,7 @@ export const points: Point[] = [
         p('Menulis pertanyaannya malam itu penting. Kepala lebih mudah melepas sesuatu yang sudah punya tempat dan jadwal. “Sabtu jam delapan, di teras” terdengar sepele, dan itu cukup untuk membuat malam ini tidak perlu menyelesaikannya.') },
       { id: 'batas', title: 'Kapan kamu tidak perlu menunggu pagi', body:
         ul(b('Kamu tidak aman.') + ' Ancaman, kekerasan, atau pelecehan tidak menunggu akhir pekan. Pergi dan mencari pertolongan boleh dilakukan pada jam berapa pun.',
-          b('Pikirannya sudah mengarah ke menyakiti diri.') + ' Hubungi seseorang sekarang, layanan darurat 119, atau IGD terdekat. Yang tidak perlu diputuskan malam itu hanyalah soal pekerjaan.',
+          b('Pikirannya sudah mengarah ke menyakiti diri.') + ' Hubungi seseorang sekarang, layanan darurat 119 (ekstensi 8 untuk kesehatan jiwa), atau IGD terdekat. Yang tidak perlu diputuskan malam itu hanyalah soal pekerjaan.',
           b('Pagi yang baik tidak pernah datang.') + ' Kalau sudah lama kamu tidak merasakan satu pun jam yang tenang, jangan terus menunggunya. Itu alasan yang cukup untuk menemui psikolog, konselor, atau dokter.') +
         p('Ada pula batas dari sisi sebaliknya. “Menunggu waktu yang tepat” bisa menjadi cara halus untuk tidak pernah memutuskan. Kalau tiga Sabtu berturut-turut jawabanmu sama, percayai dirimu dan mulai menyiapkan langkahnya, ke arah mana pun itu.') },
     ],
@@ -198,7 +198,7 @@ export const points: Point[] = [
           'Kalau pertemuan pertama terasa kurang cocok, kamu boleh mencoba orang lain. Kecocokan dengan pendengar memang berpengaruh, dan berganti tidak menyinggung siapa pun.') },
       { id: 'benar', title: 'Bagian yang benar dari mitos ini', body:
         p('Tidak setiap hari yang berat membutuhkan psikolog. Banyak yang reda dengan tidur, obrolan, atau satu tugas yang dipindahkan. Kamu boleh mulai dari sana.',
-          'Benar pula bahwa ada keadaan yang memang mendesak dan perlu didahulukan. Kalau ada pikiran menyakiti diri, jangan menunggu jadwal konsultasi. Hubungi layanan darurat 119, datangi IGD terdekat, atau minta seseorang menemanimu sekarang.',
+          'Benar pula bahwa ada keadaan yang memang mendesak dan perlu didahulukan. Kalau ada pikiran menyakiti diri, jangan menunggu jadwal konsultasi. Hubungi layanan darurat 119 (ekstensi 8 untuk kesehatan jiwa), datangi IGD terdekat, atau minta seseorang menemanimu sekarang.',
           'Di antara keduanya terbentang wilayah yang sangat luas, dan mungkin kamu ada di sana. Tidak ada penjaga di gerbangnya yang memeriksa apakah kamu cukup menderita. Kalau malam ini satu tetes itu masih terdengar, besok pagi carilah satu nomor telepon. Menyimpannya saja sudah satu langkah. Meneleponnya boleh menyusul lusa.') },
     ],
   },

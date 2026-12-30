@@ -42,7 +42,7 @@ export const points: Point[] = [
         p('Pendengar yang baik tidak merebut kemudi. Ia membantumu memilih waktu yang lebih jernih untuk memegangnya. Kalau orang yang kamu ajak bicara langsung menyuruhmu bertahan atau langsung menyuruhmu keluar, ambil perhatiannya dan simpan dulu sarannya.') },
       { id: 'lebih', title: 'Ketika satu orang belum cukup', body:
         p('Teman bisa menemani, dan ia punya batas. Kalau bebanmu tidak kunjung reda, mengganggu makan, tidur, atau hubungan, ajak juga tenaga profesional seperti psikolog atau konselor. Keduanya bisa berjalan bersamaan. Kamu bahkan boleh meminta temanmu membantu mencarikan jadwalnya.',
-          'Kalau yang datang adalah pikiran untuk menyakiti diri, jangan menunggu waktu makan siang. Hubungi seseorang saat itu juga, layanan darurat 119, atau IGD terdekat.',
+          'Kalau yang datang adalah pikiran untuk menyakiti diri, jangan menunggu waktu makan siang. Hubungi seseorang saat itu juga, layanan darurat 119 (ekstensi 8 untuk kesehatan jiwa), atau IGD terdekat.',
           'Untuk hari-hari yang selebihnya, langkahnya lebih kecil. Pikirkan satu nama. Kamu belum harus menghubunginya sekarang. Cukup pastikan ada nama di situ, supaya lain kali kata “aman” berhenti di ujung lidah, kamu tahu ke mana melanjutkannya.') },
     ],
   },
@@ -180,7 +180,7 @@ export const points: Point[] = [
         p('Mitos ini tidak sepenuhnya salah. Ada saat ketika mendengarkan saja kurang.') +
         ul('Ia bertanya langsung, “Menurutmu aku harus gimana?” Jawab dengan jujur, termasuk kalau jawabannya “aku tidak yakin”.',
           'Kamu memegang sesuatu yang bisa mengubah keadaannya. Kalau kamu atasannya, mengangguk tanpa meninjau beban kerjanya hanya memindahkan masalah.',
-          'Ada bahaya. Kalau ia menyebut ingin menyakiti diri, tanyakan dengan tenang, jangan tinggalkan ia sendirian, dan hubungi bantuan saat itu juga: layanan darurat 119, IGD terdekat, atau orang dekatnya.') +
+          'Ada bahaya. Kalau ia menyebut ingin menyakiti diri, tanyakan dengan tenang, jangan tinggalkan ia sendirian, dan hubungi bantuan saat itu juga: layanan darurat 119 (ekstensi 8 untuk kesehatan jiwa), IGD terdekat, atau orang dekatnya.') +
         p('Untuk beban yang besar atau sudah lama, tawaranmu bisa berupa langkah: “Mau kutemani cari psikolog? Aku bisa bantu telepon.” Tawaran yang konkret lebih mudah diterima daripada “kamu harus ke psikolog”, yang gampang terdengar seperti penolakan.') },
       { id: 'jaga', title: 'Menjaga dirimu juga', body:
         p('Pendengar yang baik boleh punya batas. Kamu boleh berkata, “Malam ini aku lagi nggak kuat dengar cerita berat, besok siang ya?” Batas yang disebut dengan ramah lebih hangat daripada hadir sambil menahan kantuk dan jengkel.',
@@ -244,7 +244,7 @@ export const points: Point[] = [
           'Ada tawaran waktu.',
           'Aku punya nama kedua kalau yang ini sedang tidak bisa.',
           'Aku tidak meminta maaf karena ingin bercerita.') +
-        p('Pesan ini untuk hari-hari yang berat dan masih bisa menunggu balasan. Kalau kamu merasa tidak aman dengan dirimu sendiri, jangan menunggu balasan siapa pun. Telepon seseorang sampai diangkat, hubungi layanan darurat 119, atau datang ke IGD terdekat.',
+        p('Pesan ini untuk hari-hari yang berat dan masih bisa menunggu balasan. Kalau kamu merasa tidak aman dengan dirimu sendiri, jangan menunggu balasan siapa pun. Telepon seseorang sampai diangkat, hubungi layanan darurat 119 (ekstensi 8 untuk kesehatan jiwa), atau datang ke IGD terdekat.',
           'Kalau tidak, salin satu kalimat sekarang ke kolom pesan. Dikirim nanti sore pun boleh. Yang penting kolomnya sudah tidak kosong.') },
     ],
   },

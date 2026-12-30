@@ -188,7 +188,7 @@ export const points: Point[] = [
     lead: 'Alatnya satu halaman dan satu garis lurus. Bagian yang agak sulit adalah jujur pada kolom kanan ketika harimu sedang jelek.',
     sections: [
       { id: 'dulu', title: 'Periksa dulu: apakah ini waktunya?', body:
-        p('Latihan ini cocok untuk rasa berat yang datang berulang dan masih bisa kamu tanggung sambil mengamati. Kalau kamu sudah sulit makan, sulit tidur berhari-hari, merasa tidak aman, atau punya pikiran menyakiti diri, lewati halaman ini. Hubungi orang yang kamu percaya, tenaga profesional, atau layanan darurat 119. Mencatat bisa menyusul, atau tidak sama sekali.') },
+        p('Latihan ini cocok untuk rasa berat yang datang berulang dan masih bisa kamu tanggung sambil mengamati. Kalau kamu sudah sulit makan, sulit tidur berhari-hari, merasa tidak aman, atau punya pikiran menyakiti diri, lewati halaman ini. Hubungi orang yang kamu percaya, tenaga profesional, atau layanan darurat 119 (ekstensi 8 untuk kesehatan jiwa). Mencatat bisa menyusul, atau tidak sama sekali.') },
       { id: 'siap', title: 'Langkah 1: siapkan halamannya', body:
         p('Bagi menjadi dua: “berat” dan “masih menyenangkan”. Kata “masih” sengaja ada di situ, supaya kamu tidak mencari kebahagiaan besar. Buku kecil atau catatan di HP sama baiknya, asal tidak tersimpan di perangkat atau akun kantor. Isinya pribadi. Kalau kamu tinggal serumah dengan orang lain dan khawatir bukunya terbaca, pakai singkatan yang hanya kamu pahami. Catatan yang ditulis dengan rasa takut ketahuan cenderung menjadi sopan, dan kesopanan akan menyembunyikan justru hal yang ingin kamu lihat.',
           'Tentukan pemicunya. Misalnya setelah melepas sepatu, sebelum menyalakan TV.') },

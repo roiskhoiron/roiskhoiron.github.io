@@ -135,7 +135,8 @@ export const points: Point[] = [
           { name: 'Pekan 2', from: 0, to: 0, note: 'rilis malam, dilewati' },
           { name: 'Pekan 3', from: 0, to: 45, note: 'berhenti karena bosan' },
           { name: 'Pekan 4', from: 0, to: 60 }) +
-        p(b('Yang terlewat dianggap hangus, dan itu kabar baik.') + ' Aturan hangus menjaga supaya waktu bermain tidak pernah berubah menjadi utang. Pekan ketiga juga sah. Bosan setelah 45 menit adalah alasan yang cukup untuk menutup laptop.') },
+        p(b('Yang terlewat dianggap hangus, dan itu kabar baik.') + ' Aturan hangus menjaga supaya waktu bermain tidak pernah berubah menjadi utang. Pekan ketiga juga sah. Bosan setelah 45 menit adalah alasan yang cukup untuk menutup laptop.') +
+        p('Kalau dua pekan berturut-turut kosong, periksa jamnya sebelum memeriksa niatmu. Biasanya pagarnya dipasang di tempat yang ramai.') },
       { id: 'patah', title: 'Di mana pagar ini tidak cocok', body:
         p('Sebagian orang alergi pada jadwal. Begitu bermain ditulis di kalender, ia terasa seperti rapat. Kalau itu kamu, ganti jam dengan pemicu: setelah hujan turun, setelah cucian dijemur, setiap kali listrik menyala lagi. Pagar berhentinya tetap perlu.',
           'Orang yang jadwal kerjanya bergilir juga akan kesulitan dengan hari tetap. Pakai urutan sebagai gantinya, misalnya malam pertama setelah giliran libur.',
