@@ -35,6 +35,9 @@ export const points: Point[] = [
           ['Data sudah telanjur salah', 'Hentikan kerusakannya, lalu betulkan datanya'],
           ['Aplikasi sudah terpasang di HP orang', 'Sakelar fitur yang bisa dimatikan dari server']) +
         p('Baris terakhir sering mengejutkan orang yang terbiasa dengan web. Kamu bisa menghentikan peredaran versi baru di toko aplikasi, tetapi HP yang sudah memperbarui akan tetap memakainya. Karena itu bagian yang berisiko sebaiknya bisa dimatikan dari jauh. Sakelarnya pun perlu dicoba, dengan alasan yang sama seperti perintah rollback.') },
+      { id: 'temuan', title: 'Yang biasanya ditemukan pada percobaan pertama', body:
+        p('Jangan heran kalau percobaan pertamamu gagal. Paket versi lama ternyata sudah dihapus otomatis setelah beberapa hari. Hak akses hanya dimiliki orang yang sudah pindah tim. Perintahnya benar, tetapi pengaturan yang berubah bersama rilis tidak ikut kembali, sehingga versi lama menyala dengan nilai yang salah.',
+          'Setiap temuan seperti itu adalah gangguan panjang yang batal terjadi. Catat, betulkan satu per satu, lalu ulangi sampai satu putaran penuh berjalan tanpa bertanya kepada siapa pun. Kegagalan di hari Rabu hanya memakan waktumu. Kegagalan yang sama pada hari donor massal memakan waktu semua orang yang sudah meluangkan pagi dan datang dari jauh.') },
       { id: 'seberapa', title: 'Seberapa sering cukup?', body:
         p('Tidak ada angka yang berlaku untuk semua orang. Patokan yang masuk akal: ulangi setiap kali cara rilismu berubah, setiap ada orang baru yang ikut berjaga, dan setiap kali kamu tidak lagi yakin dengan jawabanmu. Kalau ketiganya tidak terjadi selama beberapa bulan, ulangi juga. Perintah yang benar tahun lalu bisa menunjuk ke server yang sudah tidak ada.',
           'Kalau kamu merilis beberapa kali seminggu, latihannya bisa ditumpangkan. Sekali waktu, setelah menaikkan versi ke server uji, mundurkan dulu lalu naikkan lagi. Tambahannya beberapa menit dan tidak perlu jadwal rapat.') },
@@ -76,6 +79,10 @@ export const points: Point[] = [
           { at: 'Menit 5', title: 'Catat jam tiap henti', text: 'Henti terpanjang menunjukkan baris terburuk.' },
           { at: 'Menit 8', title: 'Bantu kalau buntu', text: 'Berikan jawabannya, tandai barisnya, lanjutkan.', tag: 'jangan lama' }) +
         p('Membiarkan orang buntu selama setengah jam tidak menambah pelajaran apa pun. Dua menit tanpa kemajuan sudah cukup membuktikan bahwa barisnya perlu ditulis ulang.') },
+      { id: 'jebakan', title: 'Dua hal yang bisa merusak latihannya', body:
+        p('Yang pertama adalah bantuan kecil. “Oh, itu maksudnya yang atas,” katamu, dan rekanmu melanjutkan dengan lega. Semua orang senang, dan satu lubang baru saja ditutup dengan suaramu, yang tidak akan ada di kertas. Kalau telanjur membantu, tidak apa-apa. Tandai barisnya seolah-olah ia gagal di sana.',
+          'Yang kedua adalah penonton. Latihan yang disaksikan enam orang membuat pelaksana ingin terlihat cepat, sehingga ia menebak tanpa bertanya. Cukup kalian berdua. Hasilnya dibagikan sesudahnya, dan yang dibagikan adalah daftar baris yang diperbaiki, bukan nama orang yang berhenti.',
+          'Satu hal lagi: jangan memilih orang yang paling berpengalaman sebagai pelaksana. Ia akan menyelesaikan semuanya dengan mulus, dan kertasmu tetap sejelek semula.') },
       { id: 'tulis-ulang', title: 'Baris yang sama, setelah diperbaiki', body:
         p('Petunjuk yang bisa diikuti orang baru biasanya menyebut tiga hal pada setiap langkah: apa yang dilakukan, di mana, dan seperti apa layar kalau berhasil.') +
         vs('Tiga baris dari kertas pertama', 'Ditulis dari ingatan', 'Ditulis untuk orang baru',
@@ -110,6 +117,9 @@ export const points: Point[] = [
         p('Orang yang belajar menyetir diminta mengerem mendadak di lapangan kosong. Instrukturnya tidak sedang mengajarkan letak pedal rem. Ia ingin kaki murid pernah merasakan seberapa keras harus menekan.',
           'Di dapur, tukang masak yang baik tahu tangannya akan mencari tutup panci ketika minyak menyala. Ia menaruh tutup itu di tempat yang sama setiap hari. Ini bagian kedua dari prinsipnya: selain melatih tangan, atur tempatnya supaya gerakan yang benar menjadi gerakan yang paling mudah.',
           'Untuk aplikasi, artinya perintah mundur disimpan di tempat yang pertama kali dibuka orang saat gangguan. Mungkin di pesan yang disematkan pada kanal tim. Dokumen bagus di folder ketujuh kalah oleh catatan jelek yang terlihat.') },
+      { id: 'takut', title: 'Rasa takut juga ikut berkurang', body:
+        p('Ada alasan lain orang menunda rollback, dan jarang diakui: mereka takut memperburuk keadaan. Perintah yang belum pernah dijalankan terasa seperti tombol merah di film. Maka orang memilih kegiatan yang terasa lebih aman, yaitu membaca kode sedikit lagi, sementara pemain futsal di luar menunggu lapangannya.',
+          'Setelah kamu pernah mengembalikan versi tiga kali dan melihat hasilnya selalu sama, tombol merah itu berubah menjadi tombol biasa. Kamu bisa mengusulkan mundur pada menit kelima tanpa suara bergetar. Keberanian semacam ini sulit dibangun dengan nasihat. Ia muncul dari pengalaman kecil yang membosankan.') },
       { id: 'lingkaran', title: 'Latihan yang tidak menguap', body:
         p('Satu kali latihan lebih baik daripada tidak sama sekali, tetapi pengaruhnya memudar dan sistemnya terus berubah. Supaya bertahan, bentuknya perlu berputar.') +
         cycle('Putaran kecil jalan mundur', 'Setiap putaran memperbaiki catatannya, bukan hanya mengulang gerakannya.', 'Tetap dikenal',
@@ -158,6 +168,9 @@ export const points: Point[] = [
           ['Bisa dibuka di server lain', 3, 'tidak rusak'],
           ['Isinya cocok dengan catatan lain', 4, 'datanya lengkap'],
           ['Orang lain bisa mengulanginya', 5, 'tidak bergantung padamu']) },
+      { id: 'harga', title: 'Harga dari ketenangan yang belum diuji', body:
+        p('Keyakinan bahwa cadangan pasti bisa dipakai ikut memengaruhi keputusan lain. Kamu jadi berani menjalankan perubahan besar pada malam hari tanpa menyiapkan cara membatalkannya. Kamu menunda pembahasan soal data yang disimpan ganda. Kamu berkata “tenang, ada cadangan” kepada pengurus bank sampah, dan mereka berhenti menyimpan buku catatannya.',
+          'Hal terakhir itu yang paling mahal. Selama buku masih ditulis, ada sumber kedua. Begitu semua orang bersandar pada satu cadangan yang belum pernah dibuka, kegagalannya tidak lagi punya penahan. Jadi sebelum meyakinkan orang lain, pastikan kamu sendiri pernah melihat datanya hidup kembali.') },
       { id: 'benar', title: 'Kapan mitos ini boleh dibiarkan', body:
         p('Kalau datanya bisa dibuat ulang dengan mudah, seperti hasil hitungan dari sumber lain, bukti di tingkat dua mungkin cukup. Layanan basis data terkelola juga sering menyediakan pemulihan otomatis yang jauh lebih matang daripada skrip buatan sendiri. Meski begitu, kamu tetap perlu tahu tombolnya di mana, berapa lama prosesnya, dan sejauh mana ke belakang kamu bisa kembali. Baca dokumentasi layananmu untuk tiga hal itu.',
           'Untuk catatan uang, kesehatan, atau apa pun yang tidak bisa ditanyakan ulang kepada orangnya, jangan berhenti sebelum tingkat empat.') },
@@ -209,6 +222,10 @@ kubectl rollout status deployment/ruang-rapat
 # 5. Pesan satu ruang dengan akun uji. Harus muncul nomor pesanan.`) +
         p('Baris pertama lahir dari pertanyaan pelaksana, “ini servernya yang mana?” Baris kelima lahir karena ia mengira pekerjaannya sudah selesai ketika langkah empat berhasil.',
           'Ada satu jebakan yang layak ditulis di bawahnya. Perintah itu mengembalikan rancangan deployment, sedangkan isi ConfigMap dan Secret yang diubah terpisah tidak ikut kembali. Kalau rilismu mengubah pengaturan, tulis juga cara mengembalikannya.') },
+      { id: 'pencatat', title: 'Pekerjaan pencatat', body:
+        p('Peran pencatat terlihat ringan, padahal separuh hasil latihan bergantung padanya. Ia menulis jam setiap kali tangan pelaksana berhenti lebih dari beberapa detik, dan menulis kata-kata yang diucapkan saat itu. “10.09, mencari nama versi, buka percakapan bulan lalu.” Kalimat mentah seperti ini lebih berguna daripada kesimpulan “bagian versi kurang jelas”.',
+          'Ia juga menjaga satu aturan: jawaban lisan tidak boleh keluar sebelum barisnya ditandai. Kalau pelaksana sungguh buntu selama dua menit, pencatat memberi jawabannya, menandai baris itu sebagai gagal, dan latihan berlanjut.',
+          'Hentikan jam pada saat pemesanan percobaan berhasil dibuka, dan jangan menghentikannya ketika perintah selesai. Selisih antara keduanya sering kali beberapa menit, dan angka itulah yang nanti dirasakan orang yang menunggu.') },
       { id: 'tanda-tanya', title: 'Mengolah tanda tanya', body:
         p('Pencatat pulang membawa daftar henti. Setiap henti punya jenis, dan jenisnya menentukan perbaikannya.') +
         table(['Pelaksana bertanya', 'Jenisnya', 'Perbaikan'],
@@ -266,6 +283,10 @@ kubectl rollout status deployment/ruang-rapat
           { who: 'Kamu', text: 'Aku nulis lima menit. Kamu ngitung apa?', me: true },
           { who: 'Rekan', text: 'Nunggu kamu balik ke meja. Aku nggak punya aksesnya.' }) +
         p('Percakapan sependek itu bisa membuka masalah yang tidak akan muncul di dasbor mana pun. Kalau kamu bekerja sendirian, tanyakan kepada dirimu versi yang sedang demam dan hanya memegang HP.') },
+      { id: 'syarat', title: 'Kapan angkamu tidak berlaku?', body:
+        p('Angka yang baik pun punya syarat. Coba lengkapi kalimat ini: “Kami bisa mundur dalam sekian menit, asalkan...” Mungkin asalkan rilisnya tidak mengubah data. Asalkan hanya satu layanan yang naik. Asalkan jam kerja, karena malam hari tidak ada yang memegang akses.',
+          'Setiap kata “asalkan” menunjukkan satu keadaan tanpa jalan mundur. Kamu tidak harus menutup semuanya. Yang perlu kamu lakukan adalah mengenali rilis mana yang masuk ke keadaan itu, lalu memperlakukannya berbeda: dinaikkan pada pagi hari, sedikit demi sedikit, dengan orang yang siap di tempat.',
+          'Kalau daftar syaratmu kosong, periksa ulang. Biasanya itu berarti syaratnya belum pernah dipikirkan.') },
       { id: 'cukup', title: 'Apakah angkanya cukup kecil?', body:
         p('Tidak semua aplikasi harus kembali dalam lima menit. Bandingkan angkamu dengan kesabaran orang yang memakainya. Loket kebun binatang pada hari libur mungkin hanya sanggup mencatat manual selama seperempat jam. Laporan bulanan yang macet bisa menunggu sampai besok tanpa ada yang rugi.',
           'Jadi pertanyaan terakhirnya: apakah jalan mundurmu selesai sebelum jalan darurat kehabisan tenaga? Kalau ya, berhentilah memperbaiki angka itu dan kerjakan hal lain. Kalau tidak, kamu tahu berapa menit yang harus dipangkas dan dari kotak mana.') },
