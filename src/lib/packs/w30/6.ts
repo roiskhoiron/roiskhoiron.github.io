@@ -95,6 +95,7 @@ export const points: Point[] = [
         p('Kalau hasilnya “lanjut”, dukung sepenuhnya. Kamu tidak kalah, dan pengalamanmu sudah bekerja lewat pertanyaan tadi. Kalau hasilnya “batalkan”, biarkan rekanmu yang menyampaikannya. Orang yang menemukan sendiri alasannya akan mengingatnya jauh lebih lama.') },
       { id: 'cermin', title: 'Satu hal untuk dirimu sendiri', body:
         p('Perhatikan bila ada rasa puas kecil ketika usul orang lain goyah. Itu manusiawi, dan ia merusak penilaianmu. Tujuan percakapan tadi adalah menemukan jalan yang baik untuk modul laporan, termasuk kalau jalan itu dulu tertutup bagimu.',
+          'Setelah rapat, sempatkan menyapa rekanmu berdua saja. Tanyakan apa yang paling melelahkan dari dua hari kemarin. Kadang yang ia butuhkan sore ini adalah teman mencari selisihnya, dan usul besar itu bisa dibicarakan besok dengan kepala yang lebih ringan.',
           'Simpan empat pertanyaannya di tempat yang bisa dibuka semua orang. Dengan begitu usul berikutnya tidak perlu lagi melirik ke arahmu untuk mendapat izin.') },
     ],
   },
@@ -183,7 +184,7 @@ export const points: Point[] = [
       { id: 'ucap', title: 'Kalau ada yang mengutip nasihat itu', body:
         p('Jangan membalas dengan kutipan tandingan. Bawa ukurannya ke meja:') +
         quote('“Setuju untuk sistem kasirnya. Yang ini dua ratus baris, aturannya lima, dan sudah kutulis semua. Versi lama tetap jalan sampai yang baru cocok selama sepekan. Kalau dalam tiga hari belum selesai, aku berhenti dan kita tambal.”') +
-        p('Kalimat terakhir membuat usulmu mudah disetujui. Kerugian terbesarnya sudah diberi pagar. Coba tulis versi milikmu sekarang, untuk satu skrip kecil yang sudah terlalu lama kamu tambal.') },
+        p('Kalimat terakhir membuat usulmu mudah disetujui. Kerugian terbesarnya sudah diberi pagar, dan orang yang ragu tahu persis kapan ia boleh menagih janji itu. Coba tulis versi milikmu sekarang, untuk satu skrip kecil yang sudah terlalu lama kamu tambal.') },
     ],
   },
   {
@@ -195,7 +196,7 @@ export const points: Point[] = [
     sections: [
       { id: 'siap', title: 'Siapkan satu tiket', body:
         p('Contoh yang dipakai: modul jadwal sewa di tempat futsal. Pemesanan berulang sering bentrok, dan kamu ingin menulis ulang modul itu. Buat satu tiket berjudul “Periksa: tulis ulang modul jadwal?” dan sediakan empat bagian di dalamnya.',
-          'Pakai tanda tanya di judulnya. Tiket ini boleh berakhir dengan kata tidak, dan semua orang yang membacanya perlu tahu itu sejak awal.') +
+          'Tulis juga siapa yang akan membaca hasilnya. Pakai tanda tanya di judulnya. Tiket ini boleh berakhir dengan kata tidak, dan semua orang yang membacanya perlu tahu itu sejak awal.') +
         fig('Alur pemeriksaan', 'Syarat yang kurang menjadi pekerjaan berikutnya, lalu diperiksa lagi.',
           row(node('Tiket', 'empat syarat'), arr(), ask('Semua ada buktinya?'), arr('ya'), node('Mulai', 'dengan batas waktu', true))) +
         loop('Belum: kerjakan yang kurang, lalu kembali ke tiket') },
@@ -280,7 +281,7 @@ export const points: Point[] = [
           'Ukurannya jauh berbeda: cari potongan yang sebesar keberhasilanmu dulu, dan mulai dari sana.',
           'Hanya semangatnya yang sama: simpan dulu usulnya, kerjakan daftar aturannya.') +
         p('Lalu tulis satu kalimat untuk dirimu: “Tulis ulangku berhasil ketika …”. Isi dengan keadaan, jangan dengan sifat. “Ketika aturannya sudah kuhafal dan ukurannya satu halaman” bisa diperiksa lagi. “Ketika aku bekerja keras” tidak bisa.',
-          'Ceritakan juga kepada satu orang di timmu. Cerita gagal sudah banyak yang menyebarkan. Cerita berhasil yang menyebut syaratnya jauh lebih langka, dan orang yang sedang menimbang usulnya sendiri sangat membutuhkannya.') },
+          'Ceritakan juga kepada satu orang di timmu. Sebut ukurannya, lamanya, dan keberuntungan yang ikut membantu. Cerita gagal sudah banyak yang menyebarkan. Cerita berhasil yang menyebut syaratnya jauh lebih langka, dan orang yang sedang menimbang usulnya sendiri sangat membutuhkannya.') },
     ],
   },
 ];
