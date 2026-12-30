@@ -169,6 +169,8 @@ export const points: Point[] = [
           'Buat tiket penghapusan bersamaan dengan tiket pembuatan, dan sebut tanggal wajarnya.',
           'Kalau terpaksa berhenti lama, tinggalkan catatan satu paragraf di dekat kodenya: mana yang dipakai untuk pekerjaan baru, dan apa yang belum dipindah.') +
         p('Pagar keempat paling sering dilupakan, karena orang yang berhenti selalu yakin akan segera kembali.') },
+      { id: 'tanya', title: 'Sebelum membuka bagian berikutnya', body:
+        p('Ajukan satu pertanyaan kepada rekan yang tidak ikut mengerjakan: “Kalau aturan denda berubah besok, berkas mana yang kamu buka?” Kalau jawabannya satu nama, bagian itu sudah tertutup. Kalau ia menyebut dua, tunda dulu rencana berikutnya.') },
       { id: 'kapan', title: 'Kapan mitos ini nyaris benar', body:
         p('Pada bagian yang pemakainya hanya satu, risiko berhenti di tengah hampir tidak ada. Kamu memindahkan, menghapus, dan selesai dalam hari yang sama. Begitu juga bila bahasamu punya pemeriksa tipe yang ketat dan semua pemanggil ada dalam satu proyek: alat akan menunjukkan siapa yang belum pindah.',
           'Untuk urusan yang lebih menyebar, cari dulu sisa penggantian yang sekarang masih terbuka di proyekmu. Kalau ada, menutupnya lebih bernilai daripada memulai yang baru.') },

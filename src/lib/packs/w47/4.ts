@@ -89,7 +89,8 @@ export const points: Point[] = [
       { id: 'sesudah', title: 'Sebelum minumannya habis', body:
         p('Rangkum dengan suara: “Jadi kita sepakat masalah utamanya antrean, dan kita belum tahu jam berapa pasar paling padat.” Minta ia menambahkan. Dua orang bisa meninggalkan obrolan yang sama dengan ingatan berbeda, dan setengah menit ini mencegahnya.',
           'Setelah itu bicarakan hal lain sebentar, apa saja. Hubungan kalian perlu bukti bahwa ia masih ada di luar urusan parkir. Lalu siapkan satu pertanyaan untuk petugas pasar, dan pergi menanyakannya bersama.') +
-        p('Pengecualiannya satu: kalau rekanmu pernah merendahkanmu saat hanya berdua, jangan mengulang pertemuan tanpa orang lain. Ajak pimpinan tim atau seseorang yang kalian berdua percaya.') },
+        p('Pengecualiannya satu: kalau rekanmu pernah merendahkanmu saat hanya berdua, jangan mengulang pertemuan tanpa orang lain. Ajak pimpinan tim atau seseorang yang kalian berdua percaya.') +
+        p('Tidak perlu semua urusan selesai di bangku itu. Kalian sudah berpindah dari saling membantah menjadi sama-sama ingin tahu, dan sisanya jauh lebih ringan.') },
     ],
   },
   {
@@ -270,7 +271,8 @@ export const points: Point[] = [
           { who: 'Bertanya', text: 'Sebenarnya yang paling kamu takutkan apa?', me: true },
           { who: 'Memihak masalahnya', text: 'Kita berdua sama-sama nggak mau kasirnya repot, kan?' },
           { who: 'Meringankan', text: 'Aku capek ngetik. Kamu juga, pasti.', me: true }) +
-        p('Jenis kalimatnya memberi petunjuk tentang apa yang kurang waktu itu. Kalau yang membuka adalah pengakuan, utasnya macet karena gengsi. Kalau pertanyaan, macetnya karena maksud yang tidak pernah disebut. Kalau kalimat yang meringankan, mungkin kalian berdua sebenarnya sudah lama ingin berhenti.') },
+        p('Jenis kalimatnya memberi petunjuk tentang apa yang kurang waktu itu. Kalau yang membuka adalah pengakuan, utasnya macet karena gengsi. Kalau pertanyaan, macetnya karena maksud yang tidak pernah disebut. Kalau kalimat yang meringankan, mungkin kalian berdua sebenarnya sudah lama ingin berhenti.') +
+        p('Tuliskan kalimat itu persis seingatmu. Besok-besok, kamu tinggal meminjamnya.') },
       { id: 'pengucap', title: 'Siapa yang mengucapkannya?', body:
         ul(b('Kamu.') + ' Berarti kamu punya kemampuan itu. Pertanyaannya, apa yang membuatmu menunggu dua hari sebelum memakainya?',
           b('Orang itu.') + ' Ingat lagi rasanya menerima kalimat tersebut. Sudahkah kamu melakukan hal serupa untuk orang lain sejak itu?',

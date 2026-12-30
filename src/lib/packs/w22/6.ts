@@ -175,7 +175,7 @@ export const points: Point[] = [
         p('Kepala paling baik dipakai untuk menebak dan menghubungkan. Menyimpan daftar adalah pekerjaan kertas. Ketika daftarnya dipindahkan ke luar, kamu punya ruang untuk melihat pola, misalnya bahwa semua kegagalan terjadi pada foto besar di jaringan yang sama.',
           'Catatannya boleh jelek. Untuk siang tadi, ini sudah cukup:') +
         pre('13.10  kecil  wifi    ok\n13.30  besar  wifi    GAGAL\n14.15  besar  seluler ok\n-> cek batas ukuran di jalur wifi kantor') +
-        p('Empat baris, kurang dari semenit untuk menulis semuanya. Percobaan pukul 15.40 tidak perlu terjadi, dan arah berikutnya sudah terlihat sebelum pukul setengah tiga.') },
+        p('Empat baris, kurang dari semenit untuk menulis semuanya. Percobaan pukul 15.40 tidak perlu terjadi, dan arah berikutnya sudah terlihat sebelum pukul setengah tiga. Perhatikan pula kolom jamnya. Kalau nanti kamu perlu mencocokkan percobaan dengan log server, jam itulah yang menghubungkan keduanya.') },
       { id: 'mulai', title: 'Kalau kamu malu memulainya', body:
         p('Mungkin kamu khawatir terlihat lamban saat mencatat di depan orang lain. Coba perhatikan apa yang terjadi ketika seseorang bertanya, “Sudah sampai mana?” Orang yang punya empat baris tinggal memutar layarnya. Orang yang mengandalkan ingatan harus bercerita sepuluh menit, dan ceritanya berbeda setiap kali diulang.',
           'Mulailah pada percobaan kedua. Kalau yang pertama meleset, tulis yang pertama dan kedua sekaligus, dengan jam di depannya. Setelah bugnya beres, tempel catatan itu di tiket.',
@@ -227,7 +227,7 @@ export const points: Point[] = [
           'Aku tidak mengubah kode kalau membaca data sudah cukup.',
           'Setelah selesai, PUTUSAN langsung kuisi, termasuk “belum jelas”.') +
         p('Tabel ini tidak perlu dipakai sejak detik pertama. Dugaan pertama yang mudah boleh langsung dicoba. Ketika ia meleset, salin templatnya, tulis dugaan pertama yang gagal itu sebagai baris satu, dan lanjutkan dari sana.',
-          'Setelah bugnya beres, biarkan tabelnya di tiket. Orang yang bertanya, “Kenapa bukan soal ojek daring?” akan menemukan jawabannya sendiri.') },
+          'Setelah bugnya beres, biarkan tabelnya di tiket. Orang yang bertanya, “Kenapa bukan soal ojek daring?” akan menemukan jawabannya sendiri, lengkap dengan angka tiga dari sepuluh yang menggugurkannya.') },
     ],
   },
   {
@@ -258,7 +258,7 @@ export const points: Point[] = [
       { id: 'arti', title: 'Membaca jawabanmu', body:
         p('Kalau pertanyaan pertama langsung mengingatkanmu pada satu kejadian, kamu tidak sendirian. Itu gejala yang wajar dari menyimpan daftar di kepala, dan obatnya paling ringan: mulai menulis pada percobaan kedua.',
           'Kalau tersandung di pertanyaan ketiga, catatanmu mungkin panjang tetapi tidak membantu. Tambahkan tiga kata di belakang setiap baris, yaitu apa hasilnya.',
-          'Kalau tersandung di pertanyaan keempat, tiketmu menampilkan jalan yang lurus: ada bug, ini sebabnya, selesai. Pembaca berikutnya tidak tahu bahwa empat jalan lain sudah buntu, dan ia akan memasuki semuanya lagi.',
+          'Kalau tersandung di pertanyaan keempat, tiketmu menampilkan jalan yang lurus: ada bug, ini sebabnya, selesai. Pembaca berikutnya tidak tahu bahwa empat jalan lain sudah buntu, dan ia akan memasuki semuanya lagi. Satu baris “sudah dicek, bukan ini” menyelamatkannya dari sore yang panjang.',
           'Kalau pertanyaan kelima tidak punya jawaban, bisa jadi catatanmu bagus tetapi tersimpan di tempat yang tidak pernah dibuka orang.') },
       { id: 'padan', title: 'Memasangkan tempat dengan kebutuhan', body:
         p('Kamu tidak perlu pindah total. Banyak orang nyaman dengan dua tempat: satu yang cepat untuk selama mencari, dan satu yang bisa ditemukan untuk sesudahnya.') +

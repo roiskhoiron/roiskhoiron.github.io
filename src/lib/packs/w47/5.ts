@@ -12,7 +12,8 @@ export const points: Point[] = [
       { id: 'sepakat', title: 'Sepakat itu baru separuh jalan', body:
         p('Kembali ke aplikasi salon. Setelah mendengar bahwa pembatalan jauh lebih sering daripada rebutan, kalian memilih: jam tidak ditahan. Server memeriksa saat tombol Pesan ditekan, dan basis data menolak dua pesanan untuk kursi serta jam yang sama.',
           'Kamu mengajukan dua syarat. Kalau jamnya ternyata sudah terisi, isian pelanggan tidak boleh hilang, dan aplikasi langsung menawarkan tiga jam terdekat. Rekanmu setuju sebelum kalimatmu selesai.',
-          'Di titik ini hanya dua orang di dunia yang tahu keputusannya. Rekan yang berhenti membaca di balasan kelima belas masih mengira kalian bertengkar. Orang yang bergabung tahun depan akan membaca utasnya dari atas dan menebak-nebak siapa yang menang.') },
+          'Di titik ini hanya dua orang di dunia yang tahu keputusannya. Rekan yang berhenti membaca di balasan kelima belas masih mengira kalian bertengkar. Orang yang bergabung tahun depan akan membaca utasnya dari atas dan menebak-nebak siapa yang menang.') +
+        p('Ada godaan untuk menganggap kode sebagai catatannya. Kode memang menunjukkan bahwa jam diperiksa di akhir. Ia tidak bisa menunjukkan bahwa menahan jam pernah dipertimbangkan sungguh-sungguh, lalu dilepas karena satu telepon ke pemilik salon.') },
       { id: 'catatan', title: 'Catatannya', body:
         p('Kalian menulis satu catatan pendek, tepat di bawah balasan terakhir.') +
         anatomy('Satu catatan, empat pekerjaan', 'Contoh dari kasus salon. Angka sepuluh adalah pilihan tim, silakan disesuaikan.',
@@ -40,7 +41,8 @@ export const points: Point[] = [
           ['Deskripsi pull request, paling atas', 'Peninjau dan pembaca riwayat kode'],
           ['Komentar pendek di dekat kodenya, dengan tautan', 'Orang yang hendak mengubahnya'],
           ['Folder keputusan di repositori', 'Rekan baru yang ingin mengenal aplikasinya']) +
-        p('Tidak perlu semuanya. Dua tempat sudah cukup: di mana perdebatannya terjadi, dan di mana kodenya hidup. Yang pertama menjawab “bagaimana ujungnya”, yang kedua menjawab “kenapa begini”.') },
+        p('Tidak perlu semuanya. Dua tempat sudah cukup: di mana perdebatannya terjadi, dan di mana kodenya hidup. Yang pertama menjawab “bagaimana ujungnya”, yang kedua menjawab “kenapa begini”.') +
+        p('Sebutkan juga nama rekan yang sempat ikut berkomentar di awal. Mereka pernah meluangkan waktu untuk utas itu, dan satu pemberitahuan singkat lebih sopan daripada membiarkan mereka menemukan hasilnya sendiri.') },
       { id: 'ukuran', title: 'Seberapa banyak yang dicatat', body:
         p('Kalau setiap pilihan dicatat, tidak ada yang akan dibaca. Tulis kalau pilihannya sempat diperdebatkan, kalau ada kekurangan yang disengaja, atau kalau orang yang tidak hadir mungkin akan “memperbaikinya” dengan niat baik.',
           'Nama variabel tidak perlu catatan. Pilihan yang sudah menjadi kebiasaan umum juga tidak. Dan kalau keputusannya menyangkut kontrak atau aturan hukum, catatan lima baris hanya pelengkap bagi dokumen resminya.',
@@ -56,7 +58,8 @@ export const points: Point[] = [
     sections: [
       { id: 'lega', title: 'Lega yang membuat lupa', body:
         p('Kalian baru menyelesaikan perselisihan soal aplikasi nilai sekolah: apakah wali murid langsung melihat nilai begitu guru mengetiknya, atau setelah guru menekan tombol “terbitkan”. Setelah lama berputar, kalian memilih tombol terbitkan. Ada alasan yang bagus, dan ada kekurangan yang kalian terima.',
-          'Rekanmu sudah membuat cabang baru. Kamu melirik utasnya. Balasan terakhir di sana masih berbunyi, “Aku tetap tidak setuju.”') },
+          'Rekanmu sudah membuat cabang baru. Kamu melirik utasnya. Balasan terakhir di sana masih berbunyi, “Aku tetap tidak setuju.”') +
+        p('Tidak ada yang malas di sini. Kalian baru saja menghabiskan banyak tenaga untuk hal yang tidak menghasilkan kode, dan menulis satu catatan lagi terasa seperti memperpanjangnya. Otakmu sudah menandai urusan ini sebagai selesai, sehingga pengingat dari utas yang menggantung terasa mengganggu.') },
       { id: 'pembaca', title: 'Siapa yang akan membaca utas itu', body:
         p('Bayangkan seseorang membukanya setengah tahun lagi. Ada guru yang bertanya kenapa nilainya tidak muncul di HP wali murid, dan orang itu ditugaskan mencari tahu. Ia menemukan perdebatan kalian, membaca semuanya, dan sampai pada balasan terakhir.') +
         iceberg('Yang ia temukan, dan yang tidak', 'Contoh. Semua yang di bawah air hanya ada di kepala kalian sore ini.', 'Balasan terakhir: “Aku tetap tidak setuju.”',
@@ -71,7 +74,8 @@ export const points: Point[] = [
           'Penutup di utas hanya “sudah dibahas langsung, aman”.',
           'Rekan yang tidak ikut bertanya, “Jadi gimana?”, dan mendapat jawaban lisan.',
           'Kamu sendiri mulai ragu apakah pengingat itu ditunda atau dibatalkan.') +
-        p('Tanda terakhir bisa muncul di hari yang sama. Ingatan tentang keputusan cepat menyusut menjadi hasilnya saja. Alasannya memudar lebih dulu, dan pengecualiannya paling cepat hilang.') },
+        p('Tanda terakhir bisa muncul di hari yang sama. Ingatan tentang keputusan cepat menyusut menjadi hasilnya saja. Alasannya memudar lebih dulu, dan pengecualiannya paling cepat hilang.') +
+        p('Coba ujian kecil: minta rekanmu menyebutkan keputusannya dalam satu kalimat, sementara kamu menuliskan versimu. Kalau kedua kalimat itu berbeda, kalian baru saja menghemat satu perselisihan yang akan muncul saat kodenya ditinjau.') },
       { id: 'sepuluh', title: 'Sepuluh menit sebelum menulis kode', body:
         story('Tahan editornya sebentar', 'Contoh urutan. Kalian berdua masih duduk di tempat yang sama.',
           { at: 'Menit 0', title: '“Tunggu, kita tutup dulu.”', text: 'Satu orang mengucapkannya. Kamu juga boleh.' },
@@ -81,7 +85,8 @@ export const points: Point[] = [
           { at: 'Menit 9', title: 'Kirim di utas', text: 'Sebut rekan yang tadi menunggu kabar.', mood: 'up' }) +
         p('Perhatikan menit ketujuh. Mengubah kesepakatan lisan menjadi tulisan sering menemukan lubang kecil: “Tombolnya per kelas atau per mata pelajaran?” Lebih baik lubang itu muncul sekarang, saat orangnya masih di sebelahmu.',
           'Bagian yang mendikte dan mengetik itu punya gunanya sendiri. Kalau orang yang usulnya dipakai menulis sendirian, catatannya cenderung terdengar seperti laporan kemenangan. Dua kepala menghasilkan kalimat yang bisa diterima keduanya, dan itulah kalimat yang tidak akan digugat besok.') +
-        quote('“Nilai baru terlihat setelah guru menekan Terbitkan, karena guru sering membetulkan salah ketik. Risikonya, ada yang lupa menekan. Kita lihat lagi setelah rapor tengah semester.”') },
+        quote('“Nilai baru terlihat setelah guru menekan Terbitkan, karena guru sering membetulkan salah ketik. Risikonya, ada yang lupa menekan. Kita lihat lagi setelah rapor tengah semester.”') +
+        p('Contoh di atas hanya tiga kalimat. Orang yang ditugaskan setengah tahun lagi akan berhenti membaca di sana, mengirim pengingat ke gurunya, dan kembali mengerjakan hal lain sebelum makan siang.') },
       { id: 'telat', title: 'Kalau kodenya telanjur berjalan', body:
         p('Mungkin kamu baru ingat besok pagi. Tulis saja saat itu juga, dan tandai yang tidak pasti: “Seingatku kita juga sepakat soal pengingat, tolong dikoreksi.” Catatan yang mengaku ragu masih berguna. Catatan yang terdengar yakin padahal keliru akan menyesatkan orang lebih jauh.',
           'Kalau sudah lewat berbulan-bulan, jangan merekonstruksi alasan dengan mengarang. Tulis apa yang diketahui, misalnya “dipilih sekitar Maret, alasan yang tercatat tidak ada, dugaan kami karena salah ketik”. Pembacanya akan tahu bagian mana yang boleh ia pertanyakan.') },
@@ -115,7 +120,8 @@ export const points: Point[] = [
           b('Terasa sudah jelas.') + ' Hari ini memang jelas, karena kalian baru membicarakannya selama tiga hari.',
           b('Takut dipakai menyerang.') + ' Pihak yang tidak setuju bisa menunjuk kalimat itu dan berkata “tuh, kan”.') +
         p('Ketakutan ketiga layak dijawab. Kelemahan yang ditulis oleh pemiliknya jauh lebih sulit dijadikan senjata. “Tuh, kan” kehilangan tenaganya ketika jawabannya, “Iya, ada di baris ketiga.”') +
-        p('Keengganan pertama bisa dibalik juga. Catatan yang hanya berisi kelebihan membuat pembaca berpengalaman curiga, karena mereka tahu tidak ada rancangan seperti itu. Mengakui satu kekurangan membuat sisanya lebih dipercaya.') },
+        p('Keengganan pertama bisa dibalik juga. Catatan yang hanya berisi kelebihan membuat pembaca berpengalaman curiga, karena mereka tahu tidak ada rancangan seperti itu. Mengakui satu kekurangan membuat sisanya lebih dipercaya.') +
+        p('Yang kedua paling mudah diatasi. Bayangkan dirimu sendiri setelah cuti panjang. Hal yang hari ini terasa terlalu jelas untuk ditulis adalah hal pertama yang akan kamu tanyakan kepada rekan saat kembali.') },
       { id: 'tulis', title: 'Menuliskannya dengan tepat', body:
         table(['Terlalu samar', 'Bisa dipakai'],
           ['“Ada kekurangan di pengalaman pengguna.”', '“Penumpang tidak tahu kursinya sampai naik.”'],
@@ -123,10 +129,12 @@ export const points: Point[] = [
           ['“Belum ideal.”', '“Sopir harus mengatur kursi secara manual setiap berangkat.”'],
           ['“Akan diperbaiki nanti.”', '“Tidak akan dikerjakan selama armadanya campuran.”']) +
         p('Resepnya: sebut orangnya, sebut kejadiannya. Kalau pembaca bisa membayangkan siapa yang sedang kesal dan di mana ia berdiri, kalimatmu sudah cukup tepat.',
-          'Baris terakhir menunjukkan hal lain. “Nanti” menyamarkan pengorbanan menjadi janji. Kalau kalian memang tidak berniat mengerjakannya, tulislah begitu.') },
+          'Baris terakhir menunjukkan hal lain. “Nanti” menyamarkan pengorbanan menjadi janji. Kalau kalian memang tidak berniat mengerjakannya, tulislah begitu.') +
+        p('Kalau sulit memulai, pinjam mulut orang yang usulnya tidak terpilih. Minta ia menyelesaikan kalimat “yang akan kita rindukan dari caraku adalah ...”. Ia sudah memikirkan jawabannya selama berhari-hari, dan mencatat kalimatnya membuat ia tetap punya tempat di dalam keputusan itu.') },
       { id: 'lain', title: 'Berlaku di luar kode', body:
         p('Panitia acara yang memilih gedung murah menulis di undangan: “Parkir terbatas, disarankan naik angkutan umum.” Tamu yang datang tidak merasa dijebak. Dokter menyebut efek samping obat sebelum meresepkannya, sehingga pasien yang mengantuk tidak panik.',
-          'Polanya sama: menyebut harga di muka mengubah kejutan menjadi sesuatu yang sudah diperhitungkan.') },
+          'Polanya sama: menyebut harga di muka mengubah kejutan menjadi sesuatu yang sudah diperhitungkan.') +
+        p('Bengkel yang jujur juga melakukannya: “Kami pasang yang ini, lebih murah, tapi umurnya setengah dari yang asli.” Ketika suku cadang itu aus lebih cepat, kamu kembali ke bengkel yang sama tanpa rasa tertipu.') },
       { id: 'batas', title: 'Batasnya', body:
         p('Menulis sebuah pengorbanan tidak membuatnya boleh. “Kami tahu data penumpang bisa dibaca orang lain, dan menerimanya” tetap salah, serapi apa pun catatannya. Ada harga yang tidak berhak kalian bayarkan atas nama pengguna.',
           'Satu catatan juga cukup memuat satu atau dua pengorbanan terbesar. Daftar berisi lima belas kemungkinan buruk akan dibaca seperti syarat dan ketentuan: digulir sampai bawah, lalu dilupakan.',
@@ -165,7 +173,8 @@ export const points: Point[] = [
           ['Waktu', 'Setelah rapat anggota tahunan'],
           ['Perubahan luar', 'Aturan baru dari dinas terkait']) +
         p('Pilih satu atau dua, dan pastikan ada yang akan menyadarinya. Syarat “kalau pengurus kewalahan” terdengar masuk akal, tetapi tidak ada yang bisa menunjuk hari ketika itu terjadi. Dua puluh pengajuan sehari bisa dilihat di layar.',
-          'Sebelum syaratnya terpenuhi, jalankan dengan sungguh-sungguh, termasuk oleh orang yang dulu memilih cara lain. Keputusan yang dijalankan setengah hati tidak akan menghasilkan bukti apa pun, baik untuk membela maupun menggantinya.') },
+          'Sebelum syaratnya terpenuhi, jalankan dengan sungguh-sungguh, termasuk oleh orang yang dulu memilih cara lain. Keputusan yang dijalankan setengah hati tidak akan menghasilkan bukti apa pun, baik untuk membela maupun menggantinya.') +
+        p('Untuk koperasi tadi, satu baris yang ditulis dua tahun lalu sudah cukup mengubah ceritanya. Rekan baru tidak perlu memberanikan diri menggugat keputusan orang lama. Ia tinggal menunjuk angka di layar, lalu menunjuk catatannya.') },
       { id: 'jawab', title: 'Pengganti kalimat penutup telinga', body:
         chat('Rekan ingin membahas lagi', 'Contoh jawaban yang menjaga keputusan sekaligus menjaga orangnya.',
           { who: 'Rekan', text: 'Soal persetujuan pinjaman, bisa dibahas lagi nggak?' },
@@ -193,7 +202,8 @@ export const points: Point[] = [
       { id: 'draf', title: 'Draf pertama biasanya begini', body:
         p('Kalian membuat aplikasi sewa lapangan futsal. Perselisihannya soal pembatalan: uang muka dikembalikan penuh, atau hangus? Setelah berdiskusi dengan pengelola lapangan, kalian sepakat. Seseorang mengetik:') +
         quote('Keputusan: pakai aturan H-1. Alasan: lebih adil. Yang dikorbankan: fleksibilitas. Ditinjau kalau: perlu.') +
-        p('Keempat baris terisi dan hampir tidak ada yang bisa dipakai. Orang yang membacanya bulan depan akan bertanya hal yang sama seperti sebelum membaca. Mari dibetulkan satu per satu.') },
+        p('Keempat baris terisi dan hampir tidak ada yang bisa dipakai. Orang yang membacanya bulan depan akan bertanya hal yang sama seperti sebelum membaca. Mari dibetulkan satu per satu.') +
+        p('Draf seperti ini lahir karena penulisnya masih menyimpan seluruh konteks di kepala. Baginya “aturan H-1” sudah terang benderang. Karena itu mintalah orang lain membacanya, lebih baik lagi kalau ia tidak ikut berdiskusi. Setiap pertanyaan yang ia ajukan menunjukkan baris yang harus dibetulkan.') },
       { id: 'betul', title: 'Membetulkannya baris demi baris', body:
         table(['Baris', 'Pertanyaan penguji', 'Hasil perbaikan'],
           ['Keputusan', 'Bisakah orang menulis kodenya dari kalimat ini?', 'Uang muka kembali penuh kalau batal paling lambat 24 jam sebelum jam main. Setelah itu hangus.'],
@@ -213,7 +223,9 @@ export const points: Point[] = [
           ['Tunjuk pengawas', 'siapa yang akan melihat syarat tinjaunya.'],
           ['Jalankan', 'tanpa menggugat di tengah jalan.'],
           ['Tinjau', 'perbarui catatan yang sama, jangan buat perdebatan baru.']) +
-        p('Untuk contoh futsal, pengawasnya bisa orang yang memegang kotak keluhan pelanggan. Ia tidak perlu mengerti kodenya. Ia hanya perlu tahu bahwa keluhan soal hujan sedang dihitung.') },
+        p('Untuk contoh futsal, pengawasnya bisa orang yang memegang kotak keluhan pelanggan. Ia tidak perlu mengerti kodenya. Ia hanya perlu tahu bahwa keluhan soal hujan sedang dihitung.') +
+        p('Ketika saat meninjau tiba, buka catatan lamanya dan tambahkan hasilnya di bawah: tetap, atau diganti dengan apa dan karena apa. Jangan menghapus versi pertama. Rangkaian empat baris dari tahun ke tahun menceritakan bagaimana aplikasinya belajar, dan pembaca berikutnya bisa melihat alasan mana yang sudah gugur.',
+          'Kalau tidak seorang pun mau menjadi pengawas, syarat tinjaunya mungkin terlalu rumit. Ganti dengan tanggal, lalu pasang pengingat di kalender bersama. Kurang tepat, tetapi pasti datang.') },
       { id: 'cek', title: 'Periksa sebelum mengirim', body:
         checks('Catatan ini siap kalau',
           'Orang yang tidak hadir bisa menjalankannya tanpa bertanya.',
@@ -235,7 +247,8 @@ export const points: Point[] = [
     sections: [
       { id: 'pilih', title: 'Tunjuk satu sudutnya', body:
         p('Kamu mungkin langsung teringat satu bagian di aplikasimu. Bisa jeda yang aneh, kolom yang wajib diisi tanpa guna yang jelas, atau pengecualian untuk satu pelanggan lama. Kalau ditanya, orang menjawab “memang begitu dari dulu”.',
-          'Tulis satu saja. Gambarkan apa yang terlihat, tanpa menilai. “Laporan harian menolak cabang nomor tujuh” sudah cukup. Belum perlu menyebutnya kode jelek, karena kamu belum tahu ceritanya.') },
+          'Tulis satu saja. Gambarkan apa yang terlihat, tanpa menilai. “Laporan harian menolak cabang nomor tujuh” sudah cukup. Belum perlu menyebutnya kode jelek, karena kamu belum tahu ceritanya.') +
+        p('Pilih yang ukurannya sedang. Kalau terlalu besar, seperti “seluruh modul pembayaran”, kamu akan tersesat di jawabannya. Kalau terlalu kecil, tidak ada yang peduli untuk mengingatnya. Jeda sepuluh menit di tengah malam adalah ukuran yang pas: terlihat, aneh, dan pernah membuat seseorang mengernyit.') },
       { id: 'jawaban', title: 'Pertanyaan pertama: jawaban apa yang beredar?', body:
         p('Tanyakan ke dua atau tiga orang, dan bandingkan jawabannya. Yang kamu cari adalah jenisnya.') +
         chat('Satu pertanyaan, empat jawaban', 'Contoh untuk jeda tengah malam di atas.',
@@ -249,7 +262,8 @@ export const points: Point[] = [
         ul(b('Pernah, lalu sesuatu rusak.') + ' Catat apa yang rusak. Itu petunjuk terbaik tentang alasan aslinya.',
           b('Pernah, dan tidak terjadi apa-apa.') + ' Kenapa dikembalikan? Mungkin alasannya memang sudah gugur dan tidak ada yang berani menyatakannya.',
           b('Tidak pernah.') + ' Kalian sedang membayar sesuatu tanpa tahu apakah masih perlu.',
-          b('Tidak ada yang tahu.') + ' Coba lihat riwayat perubahannya. Pesan commit yang pendek pun kadang memuat nomor tiket atau nama pelanggan.') },
+          b('Tidak ada yang tahu.') + ' Coba lihat riwayat perubahannya. Pesan commit yang pendek pun kadang memuat nomor tiket atau nama pelanggan.') +
+        p('Jawaban kedua sering membawa kejutan. Orang yang pernah mencobanya mungkin sudah tahu bahwa bagian itu aman dihapus, lalu mundur karena tidak ada yang mau ikut bertanggung jawab. Kamu bisa menjadi orang kedua itu, dengan mencobanya bersama di lingkungan uji dan menuliskan hasilnya.') },
       { id: 'harga', title: 'Pertanyaan ketiga: berapa harganya sekarang?', body:
         p('Sudut yang tidak bisa dijelaskan tetap menagih. Bentuk tagihannya jarang disebut biaya, sehingga tidak masuk hitungan siapa pun.') +
         table(['Yang terjadi', 'Siapa yang membayar'],

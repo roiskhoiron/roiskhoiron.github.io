@@ -12,7 +12,7 @@ export const points: Point[] = [
       { id: 'kasus', title: 'Komputer kantin yang tidak bisa diganti', body:
         p('Kantin sebuah kampus memakai program kasir yang hanya mau berjalan di sistem operasi yang sudah lama tidak menerima pembaruan. Komputernya satu. Ketika kipasnya mati bulan lalu, pengurus kantin membeli suku cadang bekas karena program itu menolak dipasang di mesin baru.',
           'Kamu diminta melihatnya. Kodenya tidak terlalu buruk. Harga, potongan karyawan, dan rekap harian dihitung dengan cukup rapi. Kalau hanya menilai mutu kode, kamu akan membiarkannya.',
-          'Namun landasannya habis. Mengganti bagian demi bagian butuh tempat berpijak bersama, dan tempat itu yang justru hilang. Di sini menulis ulang bukan pelarian dari rasa kesal. Ada alasan yang bisa ditunjuk dengan jari.') },
+          'Namun landasannya habis. Mengganti bagian demi bagian butuh tempat berpijak bersama, dan tempat itu yang justru hilang. Usul menulis ulang kali ini punya alasan yang bisa ditunjuk dengan jari.') },
       { id: 'syarat', title: 'Empat syarat yang saling menopang', body:
         p('Alasan yang kuat baru satu dari empat. Sisanya menentukan apakah pekerjaan itu akan selamat sampai selesai.') +
         stack('Penopang sebuah penulisan ulang', 'Dibaca dari bawah. Tanpa aturan yang tertulis, tiga lapis di atasnya berdiri di udara.',
@@ -32,11 +32,17 @@ export const points: Point[] = [
       { id: 'kurang', title: 'Kalau salah satunya belum terpenuhi', body:
         p('Syarat yang kosong memberi tahu pekerjaan berikutnya. Aturan belum tertulis? Duduklah bersama kasir. Ukurannya berbulan-bulan? Cari potongan yang bisa berdiri sendiri, misalnya pencatatan penjualan dulu dan laporan belakangan. Versi lama tidak ada yang merawat? Sepakati siapa dan berapa jam seminggu.',
           'Kalau yang kosong adalah syarat terakhir, dan satu-satunya alasan adalah kodenya tidak enak dibaca, hentikan usulnya di sini. Penggantian sebagian akan memberimu hampir semua manfaatnya, dengan taruhan yang jauh lebih kecil.') },
+      { id: 'jalan', title: 'Setelah syaratnya lengkap, jaga supaya tetap lengkap', body:
+        p('Lolos di awal tidak menjamin apa pun di tengah jalan. Pengurus kantin melihat kemajuanmu dan berkata, “Sekalian bisa pesan dari kelas, ya?” Permintaannya bagus. Kalau kamu menerimanya sekarang, taksiran lima pekan sudah tidak berlaku, dan syarat kedua diam-diam gugur.',
+          'Tetapkan satu aturan main sejak hari pertama: versi baru melakukan apa yang dilakukan versi lama, tidak lebih. Ide tambahan dicatat dan dikerjakan setelah peralihan. Dengan begitu kamu selalu punya pembanding yang jelas. Kalau rekap harian kedua versi berbeda, ada yang keliru, dan kamu tahu harus mencari di mana.',
+          'Lalu periksa ulang keempat syarat di tengah pekerjaan, misalnya setelah pekan kedua. Taksiran yang sudah meleset jauh pada titik itu jarang membaik sendiri. Lebih baik memperkecil cakupan selagi masih ada waktu untuk memilih.') },
       { id: 'bebas', title: 'Yang tidak perlu melewati pintu ini', body:
         ul('Prototipe yang sejak awal dibuat untuk menjawab satu pertanyaan. Setelah terjawab, buang.',
           'Skrip pribadi yang hanya kamu pakai dan bisa kamu jelaskan dari awal sampai akhir.',
           'Latihan belajar. Menulis ulang untuk memahami adalah cara belajar yang baik, asalkan hasilnya tidak diam-diam dipasang.') +
         p('Pembedanya sederhana: siapa yang terganggu kalau hasilnya salah? Kalau hanya kamu, silakan bersenang-senang. Kalau ada orang yang bekerja dengannya setiap hari, periksa keempat syarat itu dulu.') },
+      { id: 'lama', title: 'Hari versi lama dimatikan', body:
+        p('Rencana yang baik menyebut akhir dari versi lama. Untuk kantin, komputer tua itu disimpan sampai akhir semester, dinyalakan hanya kalau perlu, lalu datanya dipindahkan ke tempat yang bisa dibaca bertahun-tahun kemudian. Tanpa tanggal seperti itu, penulisan ulang yang berhasil pun meninggalkan dua sistem yang harus dijaga.') },
       { id: 'coba', title: 'Setengah jam dengan modul yang ingin kamu buang', body:
         p('Pilih satu modul yang paling sering kamu maki. Buka satu berkasnya, pasang pengatur waktu tiga puluh menit, dan daftarkan setiap percabangannya. Beri tanda pada yang kamu tahu alasannya.',
           'Yang tidak bertanda itulah yang akan hilang kalau kamu memulai dari nol hari ini. Kalau daftarnya hampir penuh tanda, usulmu mungkin memang sudah matang. Kalau sebagian besar kosong, kamu baru saja menemukan langkah pertamamu, dan langkah itu tidak butuh persetujuan siapa pun.') },
@@ -69,6 +75,10 @@ export const points: Point[] = [
           { who: 'Kamu', text: 'Kalau ditulis ulang, berapa lama, dan laporan bulan ini pakai apa?', me: true },
           { who: 'Rekan', text: 'Dua pekan. Bulan ini pakai yang lama, sekalian buat pembanding.' }) +
         p('Lihat apa yang terjadi. Rekanmu ternyata sudah memikirkan lebih banyak daripada yang ia ucapkan. Pertanyaan yang tenang memberi ruang untuk mengeluarkannya. Sanggahan akan membuatnya membela diri, dan rincian itu mungkin tidak pernah muncul.') },
+      { id: 'ukur', title: 'Mengapa kasus laporan menarik', body:
+        p('Modul yang hanya membaca data punya satu kemewahan: hasil lama bisa dijadikan kunci jawaban. Rekanmu dapat menjalankan laporan versi baru untuk enam bulan terakhir dan mencocokkannya dengan yang sudah tersimpan. Setiap selisih menunjuk ke satu aturan yang belum dikenal, dan tidak seorang pun terganggu selama pencarian berlangsung.',
+          'Ada satu jebakan. Total bulan lalu yang tidak cocok itulah sebab usul ini muncul. Jadi sebagian kunci jawabannya mungkin memang keliru. Sepakati dari awal siapa yang memutuskan ketika hasil baru dan hasil lama berbeda. Untuk studio itu, orangnya pengurus kas.',
+          'Sampaikan kedua hal ini kepada rekanmu sebagai bahan, tanpa nada menguji. Ia akan merasakan bahwa kamu sedang ikut memikirkan usulnya, dan percakapan berikutnya menjadi jauh lebih ringan.') },
       { id: 'hindari', title: 'Kalimat yang sebaiknya ditelan dulu', body:
         table(['Yang ingin diucapkan', 'Yang terdengar', 'Gantinya'],
           ['“Dulu aku juga berpikir begitu.”', 'Kamu belum cukup dewasa', '“Dulu aku tersandung di aturan. Di sini bagaimana?”'],
@@ -117,6 +127,12 @@ export const points: Point[] = [
       { id: 'domain', title: 'Resep yang ditulis ulang', body:
         p('Ada warung yang ingin membukukan resep rendang milik nenek pemiliknya supaya bisa dimasak di cabang. Menyalin daftar bahannya mudah. Hasilnya berbeda di setiap cabang, karena sang nenek mengecilkan api “kalau minyaknya sudah keluar” dan tidak pernah menganggap itu bagian dari resep.',
           'Yang harus dilakukan adalah berdiri di dapurnya dan bertanya pada saat apinya dikecilkan. Setelah itu resepnya boleh ditulis dengan gaya apa pun. Pengetahuannya sudah selamat.') },
+      { id: 'cara', title: 'Menutup lubang tanpa membaca semua baris', body:
+        p('Kamu tidak harus membaca kode lama dari atas sampai bawah. Mulai dari lubang yang ditemukan di kertas, lalu cari jawabannya lewat jalan terpendek.') +
+        ul('Tanyakan kepada pemakainya dengan contoh: “Kemarin ada pewarnaan yang dikerjakan dua orang. Siapa dapat berapa?”',
+          'Cari satu kejadian nyata di data, dan telusuri bagaimana angkanya terbentuk.',
+          'Buka hanya bagian kode yang menyangkut kejadian itu, lalu tulis aturannya dalam satu kalimat biasa.') +
+        p('Bandingkan ketiga jawabannya. Kalau pemakai, data, dan kode sepakat, lubangnya tertutup. Kalau tidak sepakat, kamu menemukan sesuatu yang bahkan pemilik salon belum tahu, dan itu lebih penting daripada rencana tulis ulangnya.') },
       { id: 'cukup', title: 'Seberapa paham disebut cukup?', body:
         p('Pemahaman sempurna tidak akan pernah datang, dan menunggunya adalah cara halus untuk tidak memulai. Pakai tiga tanda ini sebagai garis cukup:') +
         ol('Kamu bisa menjelaskan jalan utama dan pengecualiannya kepada orang yang memakainya, dan ia tidak mengoreksi hal besar.',
@@ -152,6 +168,10 @@ export const points: Point[] = [
           [['Pelajari dulu', 'Sehari bertanya, lalu putuskan'], ['Silakan', 'Sering lebih murah daripada ditambal'],
            ['Jangan', 'Di sinilah cerita pahit itu berasal'], ['Pecah dulu', 'Ganti potongan demi potongan']], 1) +
         p('Skrip sensor tadi berada di kanan atas. Sistem kasir jaringan toko yang aturannya hanya diketahui orang yang sudah pindah berada di kiri bawah. Memakai satu nasihat untuk keduanya pasti keliru di salah satunya.') },
+      { id: 'tambal', title: 'Menambal juga keputusan yang punya risiko', body:
+        p('Larangan ini menyimpan anggapan bahwa tidak menulis ulang berarti aman. Padahal setiap tambalan mengubah kode yang sulit dipahami, sering tanpa tes, dan sering dalam keadaan terburu-buru. Skrip kebun tadi pernah mengirim peringatan palsu justru karena tambalan sebelumnya.',
+          'Jadi bandingkan dua pilihan dengan ukuran yang sama. Untuk menulis ulang, tanyakan apa yang bisa hilang. Untuk menambal, tanyakan berapa kali lagi kamu akan kembali ke berkas ini dalam setengah tahun, dan apa yang bisa rusak setiap kali. Kadang jawabannya “sekali, dan kecil”. Kalau begitu, tambal saja dengan tenang.',
+          'Kalau jawabannya “hampir setiap bulan”, pilihan yang terdengar hati-hati itu ternyata yang lebih berisiko. Ia hanya membagi risikonya menjadi potongan kecil sehingga tidak ada yang merasa perlu membicarakannya di rapat.') },
       { id: 'lain', title: 'Keadaan yang tidak memberi pilihan', body:
         ul(`${b('Landasannya berakhir.')} Layanan yang kamu tumpangi mengumumkan tanggal penutupan, atau perangkatnya tidak lagi diproduksi. Pertanyaannya tinggal kapan dan bagaimana.`,
           `${b('Prototipe yang telanjur dipakai.')} Ia dibuat dalam tiga hari untuk mencoba gagasan, tanpa pemeriksaan hak akses. Menambalnya menjadi produk bisa lebih mahal daripada membuatnya dengan benar.`,
@@ -191,6 +211,12 @@ export const points: Point[] = [
       { id: 'empat', title: 'Syarat 4: tidak bisa dicapai bertahap', body:
         p('Ini syarat yang paling sering dicentang dengan malas. Paksa dirimu menulis cara bertahap yang terbaik, lalu jelaskan di mana cara itu buntu. Untuk modul jadwal, cara bertahapnya begini: pisahkan pemeriksaan bentrok ke satu fungsi, arahkan semua layar ke sana, lalu ganti isinya.',
           'Setelah ditulis, ternyata tidak buntu. Pemeriksaan bentrok bisa dipisahkan dalam beberapa hari, dan keluhan utamanya hilang. Syarat keempat gagal, dan itu kabar baik.') },
+      { id: 'jebakan', title: 'Tiga cara centang menipu', body:
+        p('Sebelum menulis keputusan, baca lagi buktimu dengan sikap orang yang tidak setuju. Yang paling sering lolos adalah ini:') +
+        ul(`${b('Bukti yang ditulis oleh pengusulnya sendiri.')} Daftar aturan yang hanya diperiksa programmer masih berupa ingatan programmer. Cari koreksi dari loket.`,
+          `${b('Percobaan yang memilih aturan termudah.')} Dua aturan mudah akan memberi taksiran yang manis. Setidaknya satu harus yang membuatmu enggan memulai.`,
+          `${b('Perawat yang belum ditanya.')} Menulis “rekan backend” di tiket tidak berarti ia tahu dan bersedia. Minta ia sendiri yang mencentangnya.`) +
+        p('Kalau ada satu bukti yang goyah, turunkan centangnya. Lebih baik malu sebentar di tiket daripada menjelaskan jadwal yang meleset kepada pemilik lapangan sebulan kemudian. Seluruh pemeriksaan ini cukup dikerjakan dalam dua atau tiga hari di sela pekerjaan biasa. Kalau terasa lebih lama, tandanya aturan yang belum diketahui masih banyak, dan syarat pertama yang perlu kamu kejar.') },
       { id: 'hasil', title: 'Tulis keputusannya', body:
         table(['Syarat', 'Bukti', 'Hasil'],
           ['Aturan tertulis', '13 aturan, diperiksa penjaga loket', 'Terpenuhi'],
@@ -240,6 +266,11 @@ export const points: Point[] = [
           ['Panitia yang tahu aturan', 'Kebetulan', 'Minta seorang pemakai senior sejak hari pertama'],
           ['Satu halaman saja', 'Dipilih', 'Pertahankan: tolak tambahan di tengah jalan']) +
         p('Yang masuk kolom kebetulan layak diubah menjadi kebiasaan. Dengan begitu kamu tidak perlu berharap keberuntungannya datang dua kali.') },
+      { id: 'tolak', title: 'Apa yang kamu tolak waktu itu?', body:
+        p('Pekerjaan yang selesai hampir selalu punya daftar hal yang tidak dikerjakan. Ingat permintaan yang datang di tengah jalan. Panitia lomba mungkin ingin sekalian ada pilihan ukuran kaus, atau pembayaran langsung di formulir. Apa jawabanmu?') +
+        ul(`${b('Kamu menolak atau menundanya.')} Itu kemampuan, walaupun waktu itu terasa seperti kemalasan. Catat kalimat yang kamu pakai, karena kamu akan membutuhkannya lagi.`,
+          `${b('Tidak ada yang meminta apa-apa.')} Pekerjaannya mungkin tidak terlihat oleh siapa pun. Lain kali, saat orang memperhatikan, permintaan tambahan akan datang dan kamu perlu bersiap.`,
+          `${b('Kamu menerimanya, dan tetap selesai.')} Periksa seberapa kecil tambahannya. Kelonggaran itu ada batasnya, dan pada pekerjaan yang lebih besar batasnya lebih cepat tercapai.`) },
       { id: 'hampir', title: 'Bagian mana yang hampir gagal?', body:
         p('Keberhasilan yang mulus di ingatan biasanya punya satu malam yang buruk. Mungkin data lama tidak cocok, atau ada aturan yang baru ketahuan di hari peluncuran. Ingat malam itu, dan tanyakan apa yang menyelamatkanmu.',
           'Kalau jawabannya “aku begadang”, catat sebagai peringatan. Cara itu tidak akan cukup untuk pekerjaan yang tiga kali lebih besar. Kalau jawabannya “versi lamanya masih bisa dinyalakan”, kamu baru saja menemukan alasan kenapa jalan kembali harus selalu disediakan.') },
