@@ -41,6 +41,9 @@ export const points: Point[] = [
           ['Di satu tempat, menyentuh uang', 'Beri catatan dan tanggal'],
           ['Sudah tersalin ke tempat lain', 'Kerjakan akarnya sekarang'],
           ['“Gagal kalau”-nya sudah terjadi', 'Ini sudah menjadi bug']) },
+      { id: 'siapa', title: 'Baris yang paling sering dikosongkan', body:
+        p('Dari tiga keterangan tadi, “siapa yang kembali” paling sering dilewati. Orang merasa cukup menulis apa dan kapan. Padahal tanpa nama, tambalan menjadi milik semua orang, dan yang seperti itu biasanya tidak diurus siapa pun.',
+          'Namanya tidak harus namamu. Menulis nama tim dan nomor tiket lebih awet, karena orang berpindah tempat. Yang penting ada satu alamat yang bisa didatangi ketika syarat gagalnya terjadi.') },
       { id: 'jujur', title: 'Menyebutnya dengan nama yang benar', body:
         p('Catatan di kode dibaca programmer. Orang lain mendengar kabar darimu, dan di sana pun kata yang dipilih menentukan.') +
         quote('“Laporannya sudah benar untuk toko Ibu. Ini perbaikan sementara. Kalau nanti Ibu membuka cabang di luar Jawa dan Sumatra, kabari kami dulu, karena bagian itu masih kami kerjakan.”') +
@@ -79,6 +82,9 @@ export const points: Point[] = [
           'Kamu berkata, “Yang penting jalan dulu.” Kalimat ini sah, asalkan ikut ditulis.',
           'Kamu merasa sedikit tidak enak saat menulis pesan perubahannya, lalu memendekkannya.') +
         p('Tanda terakhir paling jujur. Rasa tidak enak itu biasanya berisi persis kalimat yang perlu ditulis.') },
+      { id: 'kenapa', title: 'Kenapa kalimatnya tidak tertulis', body:
+        p('Kemalasan jarang menjadi sebabnya. Pada saat perbaikan itu berhasil, orang di sekitarmu bersyukur. Menulis “ini akan gagal lagi” di tengah suasana lega terasa seperti merusak pesta. Ada juga sedikit kekhawatiran bahwa peninjau akan menolaknya dan memintamu mengerjakan versi lengkap malam itu juga.',
+          'Kekhawatiran itu ada dasarnya di sebagian tim. Kalau timmu begitu, sepakati satu hal bersama: perubahan bertanda sementara boleh lolos, selama keterangannya lengkap. Tanpa kesepakatan itu, orang akan terus memilih diam karena diam lebih cepat disetujui.') },
       { id: 'jawab', title: 'Menjawab rekanmu', body:
         p('Ada dua jawaban yang menggoda. “Waktu itu buru-buru” memang benar, tetapi menutup percakapan. “Maaf, aku ceroboh” terdengar rendah hati, tetapi juga tidak memberi rekanmu apa pun untuk dikerjakan.',
           'Yang menolong adalah memindahkan isi kepalamu yang lama ke meja:') +
@@ -113,7 +119,7 @@ export const points: Point[] = [
       { id: 'prinsip', title: 'Prinsipnya', body:
         p('Risiko sebuah tambalan datang dari dua sumber: kelemahannya, dan kesalahpahaman tentang kelemahannya. Sumber pertama sering tidak bisa kamu hilangkan hari ini. Sumber kedua bisa, dalam satu menit, dengan tulisan.',
           b('Tambalan menjadi berbahaya ketika semua orang mengira ia perbaikan.') + ' Selama ada catatannya, ia pilihan yang sah.') +
-        table(['', 'Ada catatan', 'Tidak ada catatan'],
+        table(['Jenis', 'Ada catatan', 'Tidak ada catatan'],
           ['Tambalan', 'Pilihan yang diketahui batasnya', 'Kejutan yang menunggu'],
           ['Perbaikan', 'Baik', 'Tetap baik']) +
         p('Perhatikan baris bawah. Perbaikan sejati masih baik-baik saja tanpa keterangan. Tambalanlah yang membutuhkannya, dan ironisnya tambalan pula yang paling sering ditulis sambil terburu-buru.') },
@@ -136,6 +142,11 @@ export const points: Point[] = [
           ['Tidak cocok untuk semua kasus', 'Salah untuk sampan yang disewa lewat tengah malam'],
           ['Harus diganti nanti', 'Tidak berlaku lagi setelah pindah server']) +
         p('Ukurannya: seseorang yang tidak ikut menulis tambalan itu harus bisa menjawab “sudah terjadi atau belum?” hanya dengan membaca kalimatnya. Kalau bisa diubah menjadi peringatan otomatis, lebih baik lagi. Hitungan pesanan harian di atas 5.000 bisa mengirim pesan sendiri kepada tim.') },
+      { id: 'tempat', title: 'Di mana tulisannya diletakkan', body:
+        p('Batas kecepatan dicetak di ban, dan tidak hanya di buku manual di dalam laci. Pengemudi melihatnya tepat ketika ia memasang ban itu. Tambalan pun sebaiknya begitu. Catatan di tiket mudah dilupakan, sedangkan catatan di sebelah barisnya terbaca oleh siapa saja yang akan mengubahnya.',
+          'Kalau orang yang perlu tahu tidak pernah membuka kode, taruh satu salinan di tempat mereka bekerja. Untuk danau tadi, pengelola yang merencanakan promo musim libur perlu tahu soal batas pengunjung. Satu kalimat di dokumen perencanaan mereka lebih berguna daripada komentar yang rapi di berkas server.') },
+      { id: 'lain', title: 'Prinsip yang sama di tempat lain', body:
+        p('Plester bertuliskan “jangan kena air” di tangan pasien, kertas “AC dimatikan sampai teknisi datang” di ruang rapat, papan “jembatan sementara, maksimal 3 ton”. Semuanya mengakui bahwa keadaannya belum ideal, lalu memberi tahu orang cara memakainya dengan selamat sampai yang sebenarnya datang.') },
       { id: 'batas', title: 'Batas dari kejujuran', body:
         p('Catatan tidak membuat tambalan menjadi kuat. Ban kurus dengan tulisan yang jelas tetap tidak boleh dipakai melintasi pulau. Kalau tambalanmu bisa membuat orang salah minum obat atau kehilangan uang, menuliskan batasnya belum cukup. Kerjakan penyebabnya, atau matikan dulu bagian itu.',
           'Catatan juga bisa membuat hati terlalu tenang. Kode yang penuh tulisan “sementara” menandakan bahwa menulisnya sudah menjadi kebiasaan, sedangkan kembali ke sana belum. Kalau jumlahnya terus naik, masalahnya ada pada cara tim menyediakan waktu.',
@@ -170,6 +181,9 @@ export const points: Point[] = [
       { id: 'risiko', title: 'Ketika obatnya lebih keras daripada sakitnya', body:
         p('Ada satu keadaan lagi yang sering luput. Perbaikan sampai akar biasanya menyentuh lebih banyak kode daripada tambalan. Kalau bagian itu tua, tidak punya tes, dan dipakai semua orang, perbaikannya bisa melahirkan bug yang lebih buruk.',
           'Misalnya daftar kota di formulir tidak terurut rapi untuk nama yang diawali spasi. Akarnya ada di cara data diimpor bertahun-tahun lalu, dan memperbaikinya berarti mengubah data yang dibaca oleh enam laporan. Memangkas spasi saat menampilkan jauh lebih aman untuk hari ini. Akarnya dikerjakan ketika impor itu memang akan disentuh, dengan tes yang disiapkan dulu.') },
+      { id: 'tahu', title: 'Berapa banyak yang perlu diketahui', body:
+        p('Supaya bisa menjawab pertanyaan rugi tadi, kamu tidak perlu menelusuri semuanya. Biasanya cukup tiga hal: kira-kira di mana sebabnya, siapa lagi yang terkena, dan apakah ada data yang ikut rusak. Beri dirimu batas waktu, misalnya satu jam.',
+          'Kalau setelah satu jam sebabnya masih gelap, jangan otomatis menambal. Gejala yang tidak bisa dijelaskan pada bagian yang penting justru alasan untuk melanjutkan. Pada undangan pernikahan, gejala gelap yang sama boleh ditinggalkan dengan hati ringan.') },
       { id: 'benarnya', title: 'Kapan keyakinan ini tetap benar', body:
         p('Jangan memakai tulisan ini sebagai surat izin. Untuk uang, data pengguna, dan hal yang menyangkut keselamatan, kejarlah sampai penyebabnya, walaupun gejalanya kecil. Begitu juga kalau hitungannya sudah atau akan disalin ke banyak tempat.',
           'Dan kalau bug yang sama sudah datang untuk ketiga kalinya, perdebatannya selesai. Ember itu sudah kamu kosongkan tiga kali. Jumlahkan waktunya, dan sering kali mengganti pipa ternyata lebih murah sejak kedatangan kedua.') },
@@ -206,6 +220,10 @@ export const points: Point[] = [
           'Jadi sebelum menyimpan, tambahkan sedikit pagar supaya tambalannya gagal dengan suara keras:') +
         pre("if (semuaNilai.length > 500) {\n  throw new Error('Ekspor dibatasi 500 baris. Lihat tiket 731.');\n}") +
         p('Wali kelas akan melihat pesan kesalahan, dan itu lebih baik daripada tujuh nilai yang hilang diam-diam. Kalau kamu bisa menampilkan pesan yang ramah, misalnya menyarankan ekspor per semester, lebih baik lagi.') },
+      { id: 'pesan', title: 'Tiketnya cukup lima baris', body:
+        p('Baris KEMBALI hanya berguna kalau tiketnya berisi sesuatu. Kamu tidak perlu merancang solusinya sekarang. Tulis secukupnya supaya orang lain bisa mulai:') +
+        quote('Tiket 731. Ekspor nilai dibatasi 500 baris karena berkas disusun di memori. Kelas besar akan ditolak. Arah perbaikan: tulis berkasnya sedikit demi sedikit. Contoh data: kelas 9C. Kerjakan sebelum rapor semester depan.') +
+        p('Dua hal membuatnya mudah dilanjutkan, yaitu contoh data yang jelas dan tenggat yang berasal dari dunia nyata. Musim rapor akan datang, baik tiketnya dikerjakan maupun tidak.') },
       { id: 'periksa', title: 'Menguji label sebelum disimpan', body:
         checks('Labelnya sudah berguna kalau',
           'Kata kuncinya persis sama dengan yang dipakai di tempat lain.',
@@ -221,7 +239,8 @@ export const points: Point[] = [
           ['Ekspor 500 baris', 'Kelas di atas 500 baris', 'Hampir: ada kelas berisi 38 siswa'],
           ['Logo ditulis langsung', 'Ada sekolah kedua', 'Belum'],
           ['Kirim ulang 3 kali', 'Penyedia SMS diganti', 'Sudah, kontraknya berakhir']) +
-        p('Hasil rondanya mengurutkan pekerjaan dengan sendirinya. Yang ketiga dikerjakan segera, yang pertama dijadwalkan sebelum tahun ajaran baru, yang kedua dibiarkan. Tidak perlu rapat panjang tentang utang teknis.') },
+        p('Hasil rondanya mengurutkan pekerjaan dengan sendirinya. Yang ketiga dikerjakan segera, yang pertama dijadwalkan sebelum tahun ajaran baru, yang kedua dibiarkan. Tidak perlu rapat panjang tentang utang teknis.',
+          'Ajak satu rekan bergantian setiap bulan. Ia akan bertanya tentang label yang bagimu sudah jelas, dan pertanyaan itu menunjukkan label mana yang perlu ditulis ulang.') },
       { id: 'jaga', title: 'Supaya tidak menjadi tumpukan', body:
         p('Kalau hasil pencarian makin panjang setiap bulan, tetapkan aturan kecil. Misalnya, setiap ronda harus mengakhiri satu tambalan, entah dengan dibereskan atau dengan disahkan sebagai aturan biasa. Sebagian tambalan ternyata sudah pas dan boleh naik pangkat, lalu labelnya dihapus.',
           'Jangan pula menempelkan label pada semua hal yang tidak kamu sukai. Kode yang jelek tetapi benar untuk semua keadaan bukan tambalan. Kalau baris “gagal kalau” tidak bisa kamu isi, labelnya memang tidak diperlukan.',
@@ -259,6 +278,9 @@ export const points: Point[] = [
         fig('Empat lapis dari satu masalah', 'Tiga lapis teratas hanya melayani lapis di bawahnya.',
           row(node('Kursi ganda', 'dua orang memesan bersamaan', true), arr(), node('Jeda 2 detik'), arr(), node('Layar tunggu'), arr(), node('Tombol muat ulang'))) +
         p('Kalau kamu menemukan rangkaian seperti ini, perhatikan bahwa membereskan lapis pertama akan menghapus tiga lainnya sekaligus. Hitungan untung ruginya berubah. Pekerjaan yang terlihat mahal untuk satu baris menjadi murah untuk empat.') },
+      { id: 'harga', title: 'Hitung sewanya', body:
+        p('Tambalan tua jarang meledak. Ia lebih sering menagih sedikit demi sedikit. Coba taksir untuk tambalan yang kamu pilih: berapa kali dalam setahun terakhir seseorang bertanya tentangnya, menghindarinya, atau menunda pekerjaan karenanya?',
+          'Misalkan setiap orang baru di tim menghabiskan satu jam untuk memahami jeda dua detik tadi, dan setiap perubahan di halaman pemesanan memakan setengah jam lebih lama. Angkanya hanya contoh, tetapi setelah dijumlahkan setahun kamu bisa membandingkannya dengan ongkos perbaikan. Kadang hasilnya mengejutkan. Kadang pula sewanya memang murah, dan kamu boleh meneruskannya dengan tenang.') },
       { id: 'cermin', title: 'Tentang dirimu, sebentar', body:
         p('Tambalan tertua juga bercerita tentang kebiasaan. Kalau kamu yang menulisnya, apakah waktu itu kamu sungguh berniat kembali? Kebanyakan dari kita berniat. Niat itu kalah oleh hal yang lebih berisik, dan itu bukan cacat watak.',
           'Tanyakan apa yang dulu bisa menolongmu kembali. Tiket yang terbuka? Tanggal di kalender? Orang lain yang tahu? Jawabannya memberi tahu apa yang perlu kamu pasang pada tambalan berikutnya, dan tidak perlu sama dengan yang dipakai orang lain.') },
@@ -267,7 +289,7 @@ export const points: Point[] = [
           b('Kalau masih menahan sesuatu:') + ' tulis apa yang ditahan, kapan gagalnya, dan siapa yang tahu.',
           b('Kalau ternyata sudah cukup:') + ' hapus kata “sementara” dan jelaskan alasannya dalam satu kalimat.') +
         p('Ketiganya bisa selesai dalam setengah jam, dan tidak satu pun menuntutmu membongkar kode lama hari ini.',
-          'Kamu boleh juga merayakannya. Sebutkan umurnya kepada tim, dengan nada seperti mengumumkan ulang tahun. “Tambalan kursi ganda kita genap empat tahun.” Orang akan tertawa, lalu biasanya ada satu yang bertanya, “Sebenarnya itu apa, sih?” Dari pertanyaan itulah umurnya mulai bisa dihitung mundur.') },
+          'Kamu boleh juga merayakannya. Sebutkan umurnya kepada tim, dengan nada seperti mengumumkan ulang tahun. “Tambalan kursi ganda kita genap empat tahun.” Orang akan tertawa, lalu biasanya ada satu yang bertanya, “Sebenarnya itu apa, sih?” Kamu akan menjelaskan, seseorang akan mengernyit, dan dari sanalah umurnya mulai bisa dihitung mundur.') },
     ],
   },
 ];

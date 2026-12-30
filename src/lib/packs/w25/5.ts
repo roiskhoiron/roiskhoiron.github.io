@@ -92,7 +92,7 @@ export const points: Point[] = [
         p('Pemilik penginapan mungkin ikut melihat layarmu dan bertanya hal yang sama. Kamu bisa menjawab tanpa istilah apa pun:') +
         quote('“Ini mesin hitungnya kusuruh menghitung tagihan Bapak tadi. Jawabannya masih salah, sama seperti di tagihan. Setelah kubetulkan, kusuruh menghitung lagi. Mulai sekarang ia menghitung ulang setiap kali aplikasinya kami ubah.”') +
         p('Kalimat terakhir biasanya yang membuatnya mengangguk. Ia tidak membeli tes. Ia membeli kepastian bahwa keluhan yang sama tidak datang dua kali.',
-          'Setelah kamu mengubah satu karakter itu, tesnya hijau. Rekanmu masih di sana, menunggu senyum berikutnya. Anehnya, yang ini terasa biasa saja. Bagian yang menegangkan sudah lewat.') },
+          'Setelah kamu mengubah satu karakter itu, tesnya hijau. Rekanmu masih di sana, menunggu senyum berikutnya. Anehnya, yang ini terasa biasa saja. Bagian yang menegangkan sudah lewat sejak angka tiga itu muncul di tempat yang kamu harapkan.') },
     ],
   },
   {
@@ -171,7 +171,7 @@ export const points: Point[] = [
         p('Rekan yang merapikan kode itu tidak ceroboh. Ia tidak punya cara mengetahui bahwa satu karakter di sana pernah menjadi keluhan. Tes adalah satu-satunya catatan yang akan menghentikannya tepat ketika ia mengetik tanda yang salah.') },
       { id: 'percaya', title: 'Yang ikut hilang: rasa penasaran', body:
         p('Menulis tes sambil bugnya masih hangat sering memunculkan pertanyaan tambahan. Bagaimana kalau pendonor mendaftar untuk minggu depan, dihitung dari hari ini atau dari hari donornya? Bagaimana kalau tanggal donor terakhirnya kosong karena baru pertama kali?',
-          'Pertanyaan seperti itu muncul karena tes memaksamu menyebutkan kasus dengan tanggal yang jelas. Seminggu kemudian kamu akan menulis satu tes seadanya, memenuhi janji, dan tidak penasaran lagi. Dua kasus tadi akan ditemukan oleh pendonor.') },
+          'Pertanyaan seperti itu muncul karena tes memaksamu menyebutkan kasus dengan tanggal yang jelas. Seminggu kemudian kamu akan menulis satu tes seadanya, memenuhi janji, dan tidak penasaran lagi. Dua kasus tadi akan ditemukan oleh pendonor, di meja pendaftaran, dengan lengan baju yang sudah tergulung.') },
       { id: 'kapan', title: 'Kapan menyusul memang pilihan yang benar', body:
         p('Kalau kerugian terus bertambah setiap menit, perbaiki dan rilis dulu. Petugas donor yang menghadapi empat puluh orang di aula tidak peduli pada tesmu.',
           'Ada juga perubahan yang tidak butuh tes baru, misalnya salah tulis di teks tombol, atau kode percobaan yang dibuang besok.',
@@ -286,7 +286,7 @@ export const points: Point[] = [
           'Yang bertahan adalah kebiasaan kecil: setiap bug yang datang meninggalkan satu tes. Setelah setahun, bagian yang sering rusak menjadi bagian yang paling dijaga, tanpa ada yang merencanakannya.') },
       { id: 'langkah', title: 'Satu langkah', body:
         p('Pilih satu bug yang pernah kembali. Tulis satu tes untuknya, rusak kodenya sebentar untuk melihat merahnya, lalu pulihkan. Beri nama dengan kalimat yang akan dimengerti rekan yang baru bergabung.',
-          'Dan kalau kamu tadi ingat siapa yang menulis tes penolong di ingatan pertama, kirimi ia pesan. “Tesmu tahun lalu baru saja menyelamatkanku.” Orang jarang mendapat kabar bahwa sesuatu yang tidak terjadi adalah berkat pekerjaannya.') },
+          'Dan kalau kamu tadi ingat siapa yang menulis tes penolong di ingatan pertama, kirimi ia pesan. “Tesmu tahun lalu baru saja menyelamatkanku.” Orang jarang mendapat kabar bahwa sesuatu yang tidak terjadi adalah berkat pekerjaannya, dan pesan sependek itu bisa membuatnya menulis satu tes lagi sore ini.') },
     ],
   },
 ];
