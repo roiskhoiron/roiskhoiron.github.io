@@ -62,7 +62,7 @@ export const points: Point[] = [
           ['Perintah dicari di catatan lama', 'Perintah disalin dari satu halaman'],
           ['Pulih pukul 17.25', 'Pulih sebelum jalan raya macet']) },
       { id: 'batas', title: 'Ini tidak berlaku untuk semua gangguan', body:
-        p('Memulihkan dulu masuk akal ketika ada orang yang tertahan dan ada keadaan sehat untuk dituju. Kalau layanan pihak lain yang mati, mundur versi tidak menolong. Kalau data terlanjur rusak, menghentikan kerusakannya lebih mendesak daripada menghidupkan layanan. Kalau alatnya hanya dipakai olehmu sendiri, cari saja penyebabnya dengan santai sambil jalan.',
+        p('Memulihkan dulu masuk akal ketika ada orang yang tertahan dan ada keadaan sehat untuk dituju. Kalau layanan pihak lain yang mati, mundur versi tidak menolong. Kalau data telanjur rusak, menghentikan kerusakannya lebih mendesak daripada menghidupkan layanan. Kalau alatnya hanya dipakai olehmu sendiri, cari saja penyebabnya dengan santai sambil jalan.',
           'Memulihkan dulu juga tidak berarti penyebabnya boleh dilupakan. Versi yang rusak masih tersimpan, catatannya masih ada, dan suatu saat ia harus naik lagi dalam keadaan sembuh. Pencarian hanya dipindahkan ke waktu ketika tidak ada yang membunyikan klakson.') },
       { id: 'mulai', title: 'Dari mana kamu ingin masuk?', body:
         ul('Tanganmu membuka editor sebelum kamu duduk? Mulai dari refleks membuka kode.',
@@ -114,7 +114,8 @@ export const points: Point[] = [
         p('Ingat satu kejadian nyata, sebesar apa pun. Jawab singkat saja.') +
         ul(b('Berapa lama jarak antara “kita bisa mundur” dan “ayo mundur”?') + ' Jarak yang panjang biasanya diisi oleh gengsi atau oleh ketakutan memperburuk keadaan. Yang pertama perlu dibicarakan, yang kedua perlu dilatih.',
           b('Siapa yang tahu jumlah orang yang tertahan?') + ' Kalau tidak ada, keputusanmu waktu itu diambil dengan mata setengah tertutup.',
-          b('Apa bukti bahwa layanannya sudah pulih?') + ' Kalau buktinya “tidak ada yang protes lagi”, tambahkan satu percobaan nyata ke daftarmu.') },
+          b('Apa bukti bahwa layanannya sudah pulih?') + ' Kalau buktinya “tidak ada yang protes lagi”, tambahkan satu percobaan nyata ke daftarmu.') +
+        p('Kalau tidak ada kejadian yang bisa kamu ingat, pakai rilis terakhirmu dan bayangkan ia gagal sepuluh menit setelah naik. Jawaban yang muncul biasanya sama jujurnya, dan jauh lebih murah.') },
       { id: 'siap', title: 'Dibaca saat hari tenang', body:
         p('Centang yang sudah ada. Yang kosong tidak perlu dikerjakan sekaligus.') +
         checks('Kesiapan mundur',

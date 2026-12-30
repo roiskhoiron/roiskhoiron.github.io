@@ -90,7 +90,7 @@ export const points: Point[] = [
           'Bayangkan kamu diminta menyederhanakan alur sewa. Tanpa komentar baris 58, langkah foto adalah calon pertama yang dihapus karena terasa menambah kerja. Dengan komentar itu, kamu tahu harus memotong di tempat lain.') },
       { id: 'kalau-tidak', title: 'Kalau tidak ada satu pun', body:
         p('Kadang kamu memilah sampai habis dan kolom terakhir tetap kosong. Jangan langsung menyimpulkan apa pun. Banyak pemeriksa hanya menulis hal yang perlu dikerjakan, dan menganggap diam sebagai tanda setuju. Baris yang tidak dikomentari sering berarti “ini sudah baik”.',
-          'Kamu boleh bertanya, “Ada bagian yang menurutmu sudah pas dan sebaiknya jangan kuubah?” Pertanyaan itu terdengar seperti pertanyaan kerja, karena memang begitu. Jawabannya melindungi bagian yang bagus ketika kamu mulai membongkar sisanya.') },
+          'Kamu boleh bertanya, “Ada bagian yang menurutmu sudah pas dan sebaiknya jangan kuubah?” Pertanyaan itu terdengar seperti pertanyaan kerja, karena memang begitu. Jawabannya melindungi bagian yang bagus ketika kamu mulai membongkar sisanya. Simpan jawabannya di kolom terakhir itu, supaya kertasmu tetap berisi dua hal: apa yang harus berubah dan apa yang harus tinggal.') },
     ],
   },
   {
@@ -113,7 +113,7 @@ export const points: Point[] = [
         p('Enam baris di kiri, tiga sebab di kanan. Yang kamu kerjakan adalah kolom kanan.') },
       { id: 'kenapa', title: 'Kenapa perbedaannya penting', body:
         p('Pertama, soal ukuran pekerjaan. Kamu bisa memperkirakan waktu dengan lebih jujur ketika tahu bahwa tiga komentar soal jam selesai oleh satu perubahan.',
-          'Kedua, soal mutu perbaikan. Kalau kamu menambal per komentar, halaman pesan mendapat penyesuaian satu jam, struk mendapat penyesuaian lain, dan pengingat mendapat yang ketiga. Semua komentar tertutup. Lalu toko itu membuka cabang di zona waktu lain, dan keempat tempat yang tidak pernah ditandai ikut salah.',
+          'Kedua, soal mutu perbaikan. Kalau kamu menambal per komentar, halaman pesan mendapat penyesuaian satu jam, struk mendapat penyesuaian lain, dan pengingat mendapat yang ketiga. Semua komentar tertutup. Lalu toko itu membuka cabang di zona waktu lain, dan tempat keempat yang tidak pernah ditandai ikut salah.',
           'Ketiga, soal belajar. Enam komentar sulit diingat. “Aku menyimpan waktu tanpa zona” adalah satu kalimat yang bisa kamu bawa ke proyek berikutnya.') },
       { id: 'cara', title: 'Menemukan sebab yang sama', body:
         p('Komentar yang bersaudara jarang memakai kata yang sama. Coba tiga pertanyaan ini pada setiap pasang yang terasa mirip:') +
@@ -138,7 +138,7 @@ export const points: Point[] = [
       { id: 'batas', title: 'Kapan jangan digabung', body:
         p('Menggabungkan bisa kebablasan. “Semuanya karena aku kurang teliti” terdengar seperti satu sebab, padahal tidak menunjuk ke kode mana pun dan tidak bisa dikerjakan. Sebab yang berguna selalu berujung pada satu tindakan.',
           'Dua komentar tentang tempat yang sama juga belum tentu bersaudara. Satu mungkin soal kecepatan dan satu lagi soal hak akses. Kalau perbaikannya berbeda, biarkan terpisah.',
-          'Terakhir, setelah memperbaiki sumbernya, kunjungi lagi setiap tempat yang ditandai. Penggabungan adalah dugaan, dan membuka tiga layar itu satu per satu adalah cara memastikannya.') },
+          'Terakhir, setelah memperbaiki sumbernya, kunjungi lagi setiap tempat yang ditandai. Penggabungan adalah dugaan, dan membuka tiga layar itu satu per satu adalah cara memastikannya. Kalau satu di antaranya masih salah, kamu tahu bahwa sebabnya memang dua.') },
     ],
   },
   {
@@ -186,7 +186,7 @@ export const points: Point[] = [
           b('Kamu memilah untuk menghindar.') + ' Kalau sudah dua kali menyalin daftar ke tabel yang lebih cantik, itu penundaan yang rapi. Tutup tabelnya dan mulai.',
           b('Ada gangguan yang sedang berjalan.') + ' Kerjakan komentar yang menghentikan kerugiannya sekarang. Sisanya dipilah setelah tenang.') +
         p('Cara mudah untuk memutuskan: baca semuanya sekali. Membaca sampai habis selalu sepadan, berapa pun jumlahnya. Setelah itu, kalau urutannya sudah jelas di kepala, kamu tidak memerlukan kertas. Kalau kamu harus menggulir ke atas untuk mengingat apa isi nomor empat, ambil pulpen.',
-          'Dan kalau rekanmu bertanya kenapa belum ada perubahan yang masuk, jawab apa adanya: “Lagi kupetakan dulu, sepuluh menit lagi mulai.” Hampir tidak ada orang yang keberatan dengan sepuluh menit seperti itu.') },
+          'Dan kalau rekanmu bertanya kenapa belum ada perubahan yang masuk, jawab apa adanya: “Lagi kupetakan dulu, sepuluh menit lagi mulai.” Hampir tidak ada orang yang keberatan dengan sepuluh menit seperti itu, apalagi kalau setelahnya kamu bisa menyebut urutan kerjamu.') },
     ],
   },
   {
@@ -244,7 +244,7 @@ export const points: Point[] = [
           'Kerapian berada di urutan terakhir.',
           'Ide baru sudah pindah ke tiketnya sendiri.') +
         p('Tiga putaran itu bisa kamu selesaikan dalam satu kali duduk. Kalau kertas terasa kuno, daftar di aplikasi catatan sama baiknya. Yang perlu dijaga hanya satu: jangan memilah langsung di halaman review, karena tombol Balas selalu ada di sana dan jarimu akan menemukannya.',
-          'Simpan kertasnya sampai kodenya digabungkan. Coret nomor yang selesai. Daftar yang dicoret dengan tangan sendiri memberi rasa maju yang tidak bisa diberikan oleh angka di lonceng.') },
+          'Simpan kertasnya sampai kodenya digabungkan. Coret nomor yang selesai. Daftar yang dicoret dengan tangan sendiri memberi rasa maju yang tidak bisa diberikan oleh angka di lonceng. Untuk review berisi tiga komentar pendek, lewati semua ini dan langsung kerjakan saja.') },
     ],
   },
   {
@@ -283,7 +283,7 @@ export const points: Point[] = [
       { id: 'balik', title: 'Sekarang dari kursi pemeriksa', body:
         p('Buka satu review yang kamu tulis untuk orang lain. Adakah satu kalimat yang memberi tahu apa yang sudah baik? Kalau tidak ada, apakah memang tidak ada yang baik, atau kamu mengira ia sudah tahu?') +
         chat('Dua cara menyebut yang baik', 'Kalimat kedua memberi tahu apa yang jangan diubah.',
-          { who: 'Umum', text: 'Good job!' },
+          { who: 'Umum', text: 'Bagus, mantap!' },
           { who: 'Khusus', text: 'Pesan gagalnya menyebut bahwa isian masih tersimpan. Pertahankan ya, ini menenangkan.' }) +
         p('Kamu tidak perlu memaksakan pujian di setiap review. Kalimat yang dibuat-buat mudah terbaca dan melemahkan kalimat berikutnya. Cukup jangan menahan yang memang kamu pikirkan saat membaca. Kalau kamu sempat bergumam “oh, rapi juga”, tulis itu.') },
       { id: 'simpan', title: 'Apa yang bisa dipelajari dari yang baik', body:
@@ -297,7 +297,7 @@ export const points: Point[] = [
           ['Beri kolom', 'untuk kalimat yang tidak meminta perbaikan.'],
           ['Balas', 'yang spesifik, meskipun hanya satu baris.'],
           ['Teruskan', 'dengan menyebut hal baik di kode orang lain.']) +
-        p('Dan kalau kamu menemukan kalimat lama yang belum pernah dibalas, kamu masih boleh membalasnya. “Baru kubaca lagi reviewmu yang dulu. Waktu itu aku terlalu panik sampai tidak melihat kalimat ini. Makasih ya.” Pesan yang terlambat beberapa bulan tetap sampai dengan utuh.') },
+        p('Dan kalau kamu menemukan kalimat lama yang belum pernah dibalas, kamu masih boleh membalasnya. “Baru kubaca lagi reviewmu yang dulu. Waktu itu aku terlalu panik sampai tidak melihat kalimat ini. Makasih ya.” Pesan yang terlambat beberapa bulan tetap sampai dengan utuh, dan penulisnya jadi tahu bahwa kalimat seperti itu memang dibaca.') },
     ],
   },
 ];
