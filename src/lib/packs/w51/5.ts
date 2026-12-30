@@ -201,7 +201,7 @@ export const points: Point[] = [
         p('Kalau hari itu ada error, salin potongan pesannya persis seperti di layar. Kamu akan mencarinya nanti dengan kata yang sama, dan kamu yang nanti tidak akan ingat bagaimana kamu mengartikannya. Cukup satu atau dua baris yang khas, disusul sebab dan cara memeriksanya.',
           'Buang bagian yang berubah-ubah seperti jam dan nomor pesanan. Pencarian lebih mudah berhasil tanpa keduanya.') },
       { id: 'contoh', title: 'Lima hari yang sudah terisi', body:
-        p('Begini jadinya untuk seseorang yang baru masuk tim aplikasi tiket bioskop. Ejaannya tidak rapi, dan tidak perlu.') +
+        p('Begini jadinya untuk seseorang yang baru masuk tim aplikasi tiket bioskop. Ejaannya tidak rapi, dan memang tidak perlu rapi.') +
         pre('SENIN 7\npaham bahwa kursi ditahan 10 menit sblm dibayar\n\nSELASA 8\npaham bahwa "tertunda" itu status resmi,\nbukan error\n\nRABU 9\n(kosong)\n\nKAMIS 10\nerror: duplicate key value violates unique\nconstraint "kursi_jadwal"\nsebab: dua orang klik kursi sama barengan\nini memang dijaga di basis data, tinggal\ntampilkan "kursi sudah diambil"\n\nJUMAT 11\npaham bahwa studio 3 punya denah sendiri\ntanya soal denah: ke bagian operasional') +
         p('Lihat hari Rabu. Kosong, dan pekannya tetap berguna. Perhatikan pula catatan Jumat yang menyimpan nama bagian yang bisa ditanya. Kerap kali, tahu harus bertanya ke mana lebih berharga daripada jawabannya.') },
       { id: 'jumat', title: 'Langkah 4: baca dari atas pada hari kelima', body:
