@@ -8,7 +8,7 @@ export const entries: PointEntry[] = [
   "slug": "w44-prolog-dua-puluh-getar-sebelum-sore",
   "title": "Dua Puluh Getar Sebelum Sore",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Code review",
@@ -563,7 +563,7 @@ export const entries: PointEntry[] = [
   "slug": "w44-38-satu-halaman-saat-review-ramai",
   "title": "Satu Halaman untuk Dibuka Saat Reviewmu Ramai",
   "date": "2026-12-26",
-  "mins": 2,
+  "mins": 3,
   "tags": [
    "di-luar-kode",
    "Ringkasan",

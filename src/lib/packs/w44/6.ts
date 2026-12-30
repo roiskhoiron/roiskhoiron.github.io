@@ -99,7 +99,7 @@ export const points: Point[] = [
         fig('Yang memendek adalah bagian tengahnya', 'Rasa kagetnya tetap ada di kedua baris.',
           row(node('Bulan lalu: kaget', ''), arr('semalam'), node('Membaca dengan tenang', '')),
           row(node('Hari ini: kaget', ''), arr('40 menit'), node('Membaca dengan tenang', '', true))) +
-        p('Jarak itu mungkin akan memendek lagi, pelan-pelan. Bisa juga melompat panjang pada hari yang buruk, dan itu tidak menghapus kemajuan sebelumnya.') },
+        p('Jarak itu mungkin akan memendek lagi, pelan-pelan. Bisa juga melompat panjang pada hari yang buruk, dan itu tidak menghapus kemajuan sebelumnya. Kalau suka, tulis angkanya di pojok kertas setiap kali ada review yang ramai. Setelah beberapa lembar, kamu punya bukti yang lebih bisa dipercaya daripada perasaanmu siang ini.') },
       { id: 'jujur', title: 'Kalau rasanya tidak pernah berkurang', body:
         p('Beberapa bulan adalah waktu yang wajar untuk terbiasa. Kalau setelah itu setiap getar masih merusak harimu, periksa sekelilingnya. Apakah komentarnya memang kasar? Apakah kesalahan dipakai sebagai bahan candaan di rapat? Mungkin tubuhmu sedang membaca sesuatu dengan benar.',
           'Bicarakan dengan orang yang kamu percaya, di dalam atau di luar tim. Dan kalau komentarnya baik-baik saja tetapi cemasnya meluas sampai mengganggu tidur atau pekerjaan lain, menemui tenaga profesional adalah langkah yang masuk akal. Untuk hari ini, makananmu masih hangat.') },
@@ -143,7 +143,7 @@ export const points: Point[] = [
           ['20 menjadi 11', '3 tetap 3'],
           ['Terasa hampir selesai', 'Terlihat bahwa yang berat belum disentuh'],
           ['Mengundang spasi berikutnya', 'Mengundang masalah berikutnya']) +
-        p('Sesekali angkanya juga naik. Saat memperbaiki pesan gagal, kamu mungkin menemukan masalah keempat yang tidak ditandai siapa pun. Tambahkan saja. Daftar yang jujur boleh bertambah panjang di tengah jalan, dan kamu lebih baik mengetahuinya sekarang.') },
+        p('Sesekali angkanya juga naik. Saat memperbaiki pesan gagal, kamu mungkin menemukan masalah keempat yang tidak ditandai siapa pun. Tambahkan saja. Daftar yang jujur boleh bertambah panjang di tengah jalan, dan kamu lebih baik mengetahuinya sekarang daripada dari keluhan donatur.') },
       { id: 'batas', title: 'Saat angka ramai layak dilihat', body:
         p('Jumlah komentar tetap punya kegunaan kalau dilihat sebagai pola. Naik tajam pada satu berkas mungkin berarti berkas itu sulit dipahami siapa pun. Selalu tinggi pada perubahan besar mungkin berarti perubahannya perlu dipotong. Selalu nol selama berbulan-bulan mungkin berarti tidak ada yang sungguh-sungguh membaca.',
           'Hati-hati juga dengan arah sebaliknya. “Cuma tiga masalah” bisa dipakai untuk mengecilkan sesuatu yang gawat. Satu masalah yang membocorkan data pelanggan jauh lebih berat daripada tiga puluh komentar tentang nama. Setelah menghitung, tetap tanyakan siapa yang terkena.') },
@@ -213,7 +213,8 @@ export const points: Point[] = [
     sections: [
       { id: 'kapan', title: 'Kenapa tepat setelah selesai', body:
         p('Saat review berlangsung, perhatianmu habis untuk memperbaiki. Seminggu kemudian, kamu sudah lupa kenapa sebuah baris diubah. Di antara keduanya ada jendela pendek ketika tekanannya sudah hilang dan ingatannya masih hangat.',
-          'Sepuluh menit cukup, dan batas waktunya membantu. Tanpa batas, kegiatan ini mudah berubah menjadi laporan panjang yang tidak pernah kamu buka lagi.') },
+          'Sepuluh menit cukup, dan batas waktunya membantu. Tanpa batas, kegiatan ini mudah berubah menjadi laporan panjang yang tidak pernah kamu buka lagi.',
+          'Kalau sepuluh menit itu terasa sulit dicari, tempelkan pada sesuatu yang sudah pasti terjadi. Misalnya, kamu baru boleh memindahkan tiketnya ke kolom Selesai setelah tiga barismu ditulis. Kebiasaan yang menumpang pada kebiasaan lain lebih mudah bertahan daripada pengingat di kalender.') },
       { id: 'langkah', title: 'Lima langkahnya', body:
         ol(b('Buka lagi semua komentarnya (2 menit).') + ' Termasuk yang sudah ditandai selesai.',
           b('Cari yang muncul lebih dari sekali (3 menit).') + ' Kata yang berbeda boleh dihitung sama kalau sebabnya sama.',
@@ -301,7 +302,7 @@ export const points: Point[] = [
           { who: 'Menitipkan', text: 'Bayangkan yang menekan sedang berdiri di bus. Kena tidak?' }) },
       { id: 'tolak', title: 'Dan yang dulu kamu bantah', body:
         p('Ada jenis komentar lain yang layak dicari: yang waktu itu kamu tolak, lalu diam-diam kamu lakukan juga. Mungkin kamu berdebat soal menulis tes, menang, dan enam bulan kemudian menulis tes tanpa ada yang menyuruh.',
-          'Tanyakan apa yang mengubahmu. Biasanya sebuah kejadian, dan jarang sekali sebuah argumen. Mengingatnya membuatmu lebih sabar ketika orang lain menolak saranmu hari ini. Kalimatmu mungkin sedang menunggu kejadiannya.') },
+          'Tanyakan apa yang mengubahmu. Biasanya sebuah kejadian, dan jarang sekali sebuah argumen. Mengingatnya membuatmu lebih sabar ketika orang lain menolak saranmu hari ini. Kalimatmu mungkin sedang menunggu kejadiannya. Kalau kejadian itu datang, tahan keinginan untuk berkata “kan sudah kubilang”, dan tawarkan bantuan saja.') },
       { id: 'warisan', title: 'Komentar mana yang sedang kamu wariskan?', body:
         p('Mungkin ada orang yang akan mengingat satu kalimat darimu lima tahun lagi. Buka dua atau tiga review terakhir yang kamu tulis. Kalau hanya satu kalimat yang boleh bertahan dari sana, mana yang kamu pilih?',
           'Kalau semuanya soal spasi, kamu belum menitipkan apa-apa, dan itu mudah diperbaiki. Pada review berikutnya, pilih satu hal yang benar-benar kamu pedulikan, lalu tulis alasannya dalam satu kalimat tambahan.') },

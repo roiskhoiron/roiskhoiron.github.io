@@ -9,7 +9,7 @@ export const notes: BlogPost[] = [
   "slug": "w44-prolog-dua-puluh-getar-sebelum-sore",
   "title": "Dua Puluh Getar Sebelum Sore",
   "date": "2026-12-26",
-  "mins": 5,
+  "mins": 6,
   "tags": [
    "di-luar-kode",
    "Code review",

@@ -47,7 +47,8 @@ export const points: Point[] = [
           ['Kerapian', '9 komentar'],
           ['Pujian', '1 komentar']) +
         p('Enam komentar di kolom pertama menyusut lagi. Tiga membahas ' + c('double') + ' yang sama di tiga tempat, dua membahas ' + c('catch') + ' kosong, satu soal nominal nol yang masih bisa dikirim. Tiga masalah. Itu ukuran yang bisa diselesaikan manusia.',
-          'Dan nomor tujuh belas, yang tidak cocok di kolom mana pun, berbunyi: “Pilihan cepatnya enak dipakai. Jempol langsung sampai.” Pujian itu sudah menunggumu sejak Selasa siang. Kamu membacanya kemarin dan tidak melihatnya, karena kamu sedang mencari keluhan.') },
+          'Dan nomor tujuh belas, yang tidak cocok di kolom mana pun, berbunyi: “Pilihan cepatnya enak dipakai. Jempol langsung sampai.” Pujian itu sudah menunggumu sejak Selasa siang. Matamu sudah melewatinya berkali-kali tanpa mengenalinya, karena kamu sedang mencari keluhan.',
+          'Tidak ada satu baris kode pun yang berubah selama lima belas menit itu. Yang berubah adalah ukurannya di kepalamu. Tumpukan yang terasa seperti vonis sekarang muat di selembar kertas, dan kamu tahu persis harus mulai dari mana.') },
       { id: 'balas', title: 'Tiga alasan yang tidak menjawab', body:
         p('Kamu mulai dari kolom pertanyaan. “Kenapa validasinya dijalankan setiap huruf diketik?” Balasan pertamamu berisi tenggat yang mepet, halaman lain yang juga begitu, dan pengakuan bahwa kamu sebenarnya sudah tahu. Tiga alasan, dan pertanyaannya masih utuh.') +
         vs('Sebelum dan sesudah tombol hapus', 'Draf pertama', 'Yang terkirim',
@@ -113,6 +114,17 @@ export const points: Point[] = [
         quote('“Sudah kubaca semua, terima kasih. Kulihat ada [jumlah] masalah utama: [nama-namanya]. Kukerjakan mulai dari [yang pertama]. Ada yang terlewat?”',
           '“Semua yang wajib sudah kuubah di [tempat]. Satu hal belum: [apa], karena [alasan], tiketnya di [tautan]. Yang paling berguna buatku penjelasan soal [topik].”') +
         p('Kalimat terakhir di pesan kedua boleh dihapus kalau tidak ada yang sungguh berguna. Kalau ada, sebutkan. Pemeriksamu jarang tahu komentar mana yang benar-benar sampai.') },
+      { id: 'macet', title: 'Kalau macet di tengah jalan', body:
+        p('Beberapa tempat hampir selalu membuat orang berhenti. Cari yang mirip dengan keadaanmu.') +
+        vs('Dari macet ke langkah berikutnya', 'Yang terjadi', 'Yang bisa dicoba',
+          ['Semua terasa wajib', 'Tanya siapa yang rugi untuk tiap nomor'],
+          ['Satu komentar tidak kamu pahami', 'Minta satu contoh kasus'],
+          ['Balasanmu sudah enam baris', 'Potong ke catatan, tulis dua kalimat'],
+          ['Yang berat terus dilewati', 'Balas dengan jam pengerjaannya'],
+          ['Dua pemeriksa berlawanan', 'Ajak keduanya bicara sebentar']) +
+        p('Kalau tidak ada yang cocok, datangi pemeriksanya. Sepuluh menit duduk berdampingan di depan kode yang sama sering menyelesaikan apa yang tidak selesai oleh belasan balasan, dan kamu akan mendengar nada aslinya. Biasanya jauh lebih ramah daripada yang dibacakan kepalamu semalam.') },
+      { id: 'ukur', title: 'Tanda bahwa caranya bekerja', body:
+        p('Jangan menunggu loncengnya sepi, karena mungkin itu tidak akan terjadi. Perhatikan tiga hal lain dalam beberapa review ke depan. Pertama, kamu bisa menyebut isi review saat ditanya. Kedua, masalah yang sama makin jarang muncul. Ketiga, kamu pernah berbeda pendapat setidaknya sekali, dan hubungan kalian baik-baik saja sesudahnya.') },
       { id: 'batas', title: 'Yang tidak termasuk di sini', body:
         ul(b('Kalimat tentang orangnya.') + ' Kalau tidak ada yang bisa dikerjakan di sana, jangan mencari hikmahnya. Simpan, lalu bicarakan dengan ketua tim.',
           b('Gangguan yang sedang berjalan.') + ' Dahulukan yang menghentikan kerugian. Peta bisa menyusul.',
